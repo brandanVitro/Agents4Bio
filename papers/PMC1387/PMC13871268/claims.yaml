@@ -1,0 +1,1864 @@
+schema_version: '0.4'
+paper_id: PMC13871268
+claims:
+- subject:
+    kind: measured_outcome
+    label: 12-month attrition
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: pancreatic cancer
+    id: MONDO:0009831
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: As a result, 70 participants were included in the present study and completed data collection at T1. A total of
+      65, 65, 59, and 58 participants completed data collection at T2, T3, T4, and T5. From T1 to T2, five participants were
+      lost to follow-up (3 died and 2 withdrew). No participants were lost from T2 to T3. From T3 to T4, six participants
+      were lost to follow-up (4 died and 2 withdrew because of time constraints). From T4 to T5, one participant was lost
+      to follow-up due to death. The overall attrition rate was 17.1%.
+  notes: Questionnaire counts were 70, 65, 65, 59 and 58. Deaths were documented during follow-up only. Available-case GEE
+    estimates may be affected by selective attrition.
+  reported_stats:
+    numerator: 12
+    denominator: 70
+    percent: 17.1
+    deaths: 8
+    withdrawals: 4
+  claim_id: PMC13871268.c01
+  context_id: c1
+- subject:
+    kind: other
+    label: most frequent baseline self-care activities
+    description: Medication taking, diet and physical activity in descending order of mean days per week
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: pancreatic cancer
+    id: MONDO:0009831
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: At baseline, taking medications regularly (mean = 6.44 days, standard deviation [SD] = 1.75), following a healthy
+      diet (mean = 5.30 days, SD = 2.04), and engaging in physical activity (mean = 4.50 days, SD = 2.49) were ranked as the
+      top three behaviors over the past 7 days.
+  notes: Self-report for the prior seven days. Medication includes oral agents and insulin but omits other injectables.
+  reported_stats:
+    n: 70
+    medication: 6.44
+    medication_sd: 1.75
+    diet: 5.3
+    diet_sd: 2.04
+    activity: 4.5
+    activity_sd: 2.49
+  claim_id: PMC13871268.c02
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: diet self-care frequency
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: 12 months after entry
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Over time, participants reported a statistically significant increase in the frequency of taking medication at
+      T2 (β = 0.49, 95% CI 0.08 to 0.89, P = 0.019), following a healthy diet at T5 (β = 0.64, 95% CI 0.13 to 1.15, P = 0.014),
+      and engaging in physical activity at T5 (β = 0.67, 95% CI 0.13 to 1.22, P = 0.016) compared to baseline.
+  notes: Adjusted GEE change in days per week. Exploratory, no multiplicity adjustment. The two restrictions attenuate this
+    result.
+  reported_stats:
+    n: 58
+    mean: 5.92
+    baseline_mean: 5.3
+    beta: 0.64
+    ci:
+      low: 0.13
+      high: 1.15
+      level: 95
+    p_value: 0.014
+  comparison:
+    type: two_group
+    time:
+      value: 12
+      unit: month
+    comparator:
+      label: study entry
+    adjusted_for:
+    - label: baseline age
+    - label: months since surgery
+    - label: pancreatic surgical site
+    - label: stage IV disease
+    - label: time-varying combined oral and injectable diabetes medication use
+    - label: time-varying chemotherapy
+  claim_id: PMC13871268.c03
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: foot care frequency
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: 3 months after entry
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Foot care had increased significantly at T2 (β = 0.96, 95% CI 0.34 to 1.59, P = 0.003), T3 (β = 1.10, 95% CI 0.48
+      to 1.73, P < 0.001), T4 (β = 1.67, 95% CI 1.02 to 2.32, P < 0.001), and T5 (β = 1.25, 95% CI 0.61 to 1.88, P < 0.001)
+      compared with T1.
+  notes: Adjusted GEE change in days per week. Exploratory, no multiplicity adjustment. S2 and S5 also show increases of 0.88
+    and 0.86.
+  reported_stats:
+    n: 65
+    mean: 4.74
+    baseline_mean: 3.76
+    beta: 0.96
+    ci:
+      low: 0.34
+      high: 1.59
+      level: 95
+    p_value: 0.003
+  comparison:
+    type: two_group
+    time:
+      value: 3
+      unit: month
+    comparator:
+      label: study entry
+    adjusted_for:
+    - label: baseline age
+    - label: months since surgery
+    - label: pancreatic surgical site
+    - label: stage IV disease
+    - label: time-varying combined oral and injectable diabetes medication use
+    - label: time-varying chemotherapy
+  claim_id: PMC13871268.c04
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: foot care frequency
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: 6 months after entry
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Foot care had increased significantly at T2 (β = 0.96, 95% CI 0.34 to 1.59, P = 0.003), T3 (β = 1.10, 95% CI 0.48
+      to 1.73, P < 0.001), T4 (β = 1.67, 95% CI 1.02 to 2.32, P < 0.001), and T5 (β = 1.25, 95% CI 0.61 to 1.88, P < 0.001)
+      compared with T1.
+  notes: Adjusted GEE change in days per week. Exploratory, no multiplicity adjustment. S2 and S5 also show increases of 0.77
+    and 0.86.
+  reported_stats:
+    n: 65
+    mean: 4.88
+    baseline_mean: 3.76
+    beta: 1.1
+    ci:
+      low: 0.48
+      high: 1.73
+      level: 95
+    p_value:
+      value: 0.001
+      relation: below
+  comparison:
+    type: two_group
+    time:
+      value: 6
+      unit: month
+    comparator:
+      label: study entry
+    adjusted_for:
+    - label: baseline age
+    - label: months since surgery
+    - label: pancreatic surgical site
+    - label: stage IV disease
+    - label: time-varying combined oral and injectable diabetes medication use
+    - label: time-varying chemotherapy
+  claim_id: PMC13871268.c05
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: foot care frequency
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: 9 months after entry
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Foot care had increased significantly at T2 (β = 0.96, 95% CI 0.34 to 1.59, P = 0.003), T3 (β = 1.10, 95% CI 0.48
+      to 1.73, P < 0.001), T4 (β = 1.67, 95% CI 1.02 to 2.32, P < 0.001), and T5 (β = 1.25, 95% CI 0.61 to 1.88, P < 0.001)
+      compared with T1.
+  notes: Adjusted GEE change in days per week. Exploratory, no multiplicity adjustment. S2 and S5 also show increases of 1.47
+    and 1.53.
+  reported_stats:
+    n: 59
+    mean: 5.35
+    baseline_mean: 3.76
+    beta: 1.67
+    ci:
+      low: 1.02
+      high: 2.32
+      level: 95
+    p_value:
+      value: 0.001
+      relation: below
+  comparison:
+    type: two_group
+    time:
+      value: 9
+      unit: month
+    comparator:
+      label: study entry
+    adjusted_for:
+    - label: baseline age
+    - label: months since surgery
+    - label: pancreatic surgical site
+    - label: stage IV disease
+    - label: time-varying combined oral and injectable diabetes medication use
+    - label: time-varying chemotherapy
+  claim_id: PMC13871268.c06
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: foot care frequency
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: 12 months after entry
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Foot care had increased significantly at T2 (β = 0.96, 95% CI 0.34 to 1.59, P = 0.003), T3 (β = 1.10, 95% CI 0.48
+      to 1.73, P < 0.001), T4 (β = 1.67, 95% CI 1.02 to 2.32, P < 0.001), and T5 (β = 1.25, 95% CI 0.61 to 1.88, P < 0.001)
+      compared with T1.
+  notes: Adjusted GEE change in days per week. Exploratory, no multiplicity adjustment. S2 and S5 also show increases of 1.11
+    and 1.16.
+  reported_stats:
+    n: 58
+    mean: 4.98
+    baseline_mean: 3.76
+    beta: 1.25
+    ci:
+      low: 0.61
+      high: 1.88
+      level: 95
+    p_value:
+      value: 0.001
+      relation: below
+  comparison:
+    type: two_group
+    time:
+      value: 12
+      unit: month
+    comparator:
+      label: study entry
+    adjusted_for:
+    - label: baseline age
+    - label: months since surgery
+    - label: pancreatic surgical site
+    - label: stage IV disease
+    - label: time-varying combined oral and injectable diabetes medication use
+    - label: time-varying chemotherapy
+  claim_id: PMC13871268.c07
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: diabetes medication adherence frequency
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: 3 months after entry
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Over time, participants reported a statistically significant increase in the frequency of taking medication at
+      T2 (β = 0.49, 95% CI 0.08 to 0.89, P = 0.019), following a healthy diet at T5 (β = 0.64, 95% CI 0.13 to 1.15, P = 0.014),
+      and engaging in physical activity at T5 (β = 0.67, 95% CI 0.13 to 1.22, P = 0.016) compared to baseline.
+  notes: Adjusted GEE change in days per week. Exploratory, no multiplicity adjustment. S2 and S5 also show increases of 0.48
+    and 0.45.
+  reported_stats:
+    n: 65
+    mean: 6.94
+    baseline_mean: 6.44
+    beta: 0.49
+    ci:
+      low: 0.08
+      high: 0.89
+      level: 95
+    p_value: 0.019
+  comparison:
+    type: two_group
+    time:
+      value: 3
+      unit: month
+    comparator:
+      label: study entry
+    adjusted_for:
+    - label: baseline age
+    - label: months since surgery
+    - label: pancreatic surgical site
+    - label: stage IV disease
+    - label: time-varying combined oral and injectable diabetes medication use
+    - label: time-varying chemotherapy
+  claim_id: PMC13871268.c08
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: physical activity frequency
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: 12 months after entry
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Over time, participants reported a statistically significant increase in the frequency of taking medication at
+      T2 (β = 0.49, 95% CI 0.08 to 0.89, P = 0.019), following a healthy diet at T5 (β = 0.64, 95% CI 0.13 to 1.15, P = 0.014),
+      and engaging in physical activity at T5 (β = 0.67, 95% CI 0.13 to 1.22, P = 0.016) compared to baseline.
+  notes: Adjusted GEE change in days per week. Exploratory, no multiplicity adjustment. S2 and S5 also show increases of 0.65
+    and 0.74.
+  reported_stats:
+    n: 58
+    mean: 5.19
+    baseline_mean: 4.5
+    beta: 0.67
+    ci:
+      low: 0.13
+      high: 1.22
+      level: 95
+    p_value: 0.016
+  comparison:
+    type: two_group
+    time:
+      value: 12
+      unit: month
+    comparator:
+      label: study entry
+    adjusted_for:
+    - label: baseline age
+    - label: months since surgery
+    - label: pancreatic surgical site
+    - label: stage IV disease
+    - label: time-varying combined oral and injectable diabetes medication use
+    - label: time-varying chemotherapy
+  claim_id: PMC13871268.c09
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: health-related quality of life measurement
+    id: EFO:0011014
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: 3 months after entry
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Participants' quality of life significantly increased at T2 (β = 4.99, 95% CI 0.15 to 9.83, P = 0.043), T3 (β =
+      6.03, 95% CI 0.83 to 11.23, P = 0.023), T4 (β = 8.70, 95% CI 3.20 to 14.19, P = 0.002), and T5 (β = 8.99, 95% CI 2.63
+      to 15.35, P = 0.006) compared to baseline.
+  notes: Adjusted GEE change in global QLQ-C30 points out of 100. Exploratory, no multiplicity adjustment. In S2 and S5 the
+    corresponding intervals cross zero.
+  reported_stats:
+    n: 65
+    mean: 66.15
+    baseline_mean: 60.12
+    beta: 4.99
+    ci:
+      low: 0.15
+      high: 9.83
+      level: 95
+    p_value: 0.043
+  comparison:
+    type: two_group
+    time:
+      value: 3
+      unit: month
+    comparator:
+      label: study entry
+    adjusted_for:
+    - label: baseline age
+    - label: months since surgery
+    - label: pancreatic surgical site
+    - label: stage IV disease
+    - label: time-varying combined oral and injectable diabetes medication use
+    - label: time-varying chemotherapy
+  claim_id: PMC13871268.c10
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: health-related quality of life measurement
+    id: EFO:0011014
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: 6 months after entry
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Participants' quality of life significantly increased at T2 (β = 4.99, 95% CI 0.15 to 9.83, P = 0.043), T3 (β =
+      6.03, 95% CI 0.83 to 11.23, P = 0.023), T4 (β = 8.70, 95% CI 3.20 to 14.19, P = 0.002), and T5 (β = 8.99, 95% CI 2.63
+      to 15.35, P = 0.006) compared to baseline.
+  notes: Adjusted GEE change in global QLQ-C30 points out of 100. Exploratory, no multiplicity adjustment. Persists in S5
+    only, beta 5.52, P = 0.040.
+  reported_stats:
+    n: 65
+    mean: 66.92
+    baseline_mean: 60.12
+    beta: 6.03
+    ci:
+      low: 0.83
+      high: 11.23
+      level: 95
+    p_value: 0.023
+  comparison:
+    type: two_group
+    time:
+      value: 6
+      unit: month
+    comparator:
+      label: study entry
+    adjusted_for:
+    - label: baseline age
+    - label: months since surgery
+    - label: pancreatic surgical site
+    - label: stage IV disease
+    - label: time-varying combined oral and injectable diabetes medication use
+    - label: time-varying chemotherapy
+  claim_id: PMC13871268.c11
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: health-related quality of life measurement
+    id: EFO:0011014
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: 9 months after entry
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Participants' quality of life significantly increased at T2 (β = 4.99, 95% CI 0.15 to 9.83, P = 0.043), T3 (β =
+      6.03, 95% CI 0.83 to 11.23, P = 0.023), T4 (β = 8.70, 95% CI 3.20 to 14.19, P = 0.002), and T5 (β = 8.99, 95% CI 2.63
+      to 15.35, P = 0.006) compared to baseline.
+  notes: Adjusted GEE change in global QLQ-C30 points out of 100. Exploratory, no multiplicity adjustment. S2 and S5 retain
+    this increase, 7.22 and 7.85 points.
+  reported_stats:
+    n: 59
+    mean: 69.21
+    baseline_mean: 60.12
+    beta: 8.7
+    ci:
+      low: 3.2
+      high: 14.19
+      level: 95
+    p_value: 0.002
+  comparison:
+    type: two_group
+    time:
+      value: 9
+      unit: month
+    comparator:
+      label: study entry
+    adjusted_for:
+    - label: baseline age
+    - label: months since surgery
+    - label: pancreatic surgical site
+    - label: stage IV disease
+    - label: time-varying combined oral and injectable diabetes medication use
+    - label: time-varying chemotherapy
+  claim_id: PMC13871268.c12
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: health-related quality of life measurement
+    id: EFO:0011014
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: 12 months after entry
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Participants' quality of life significantly increased at T2 (β = 4.99, 95% CI 0.15 to 9.83, P = 0.043), T3 (β =
+      6.03, 95% CI 0.83 to 11.23, P = 0.023), T4 (β = 8.70, 95% CI 3.20 to 14.19, P = 0.002), and T5 (β = 8.99, 95% CI 2.63
+      to 15.35, P = 0.006) compared to baseline.
+  notes: Adjusted GEE change in global QLQ-C30 points out of 100. Exploratory, no multiplicity adjustment. S2 and S5 retain
+    this increase, 7.82 and 8.38 points.
+  reported_stats:
+    n: 58
+    mean: 69.25
+    baseline_mean: 60.12
+    beta: 8.99
+    ci:
+      low: 2.63
+      high: 15.35
+      level: 95
+    p_value: 0.006
+  comparison:
+    type: two_group
+    time:
+      value: 12
+      unit: month
+    comparator:
+      label: study entry
+    adjusted_for:
+    - label: baseline age
+    - label: months since surgery
+    - label: pancreatic surgical site
+    - label: stage IV disease
+    - label: time-varying combined oral and injectable diabetes medication use
+    - label: time-varying chemotherapy
+  claim_id: PMC13871268.c13
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: diet self-care frequency
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: 3, 6, 9 months after entry
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: T4 59 5.68 (1.85) 0.37 (0.27) −0.17, 0.91 0.181 T3 65 5.52 (1.84) 0.20 (0.26) −0.32, 0.72 0.446 T2 65 5.05 (2.10)
+      −0.32 (0.31) −0.93, 0.30 0.309 T1 70 5.30 (2.04) 0
+  notes: Individual adjusted differences in days per week. These contrasts also missed significance in S2 and S5.
+  reported_stats:
+    read_from_figure: true
+    beta_month_3: -0.32
+    p_month_3: 0.309
+    beta_month_6: 0.2
+    p_month_6: 0.446
+    beta_month_9: 0.37
+    p_month_9: 0.181
+  comparison:
+    type: two_group
+    time:
+      label: 3, 6, 9 months
+    comparator:
+      label: study entry
+    adjusted_for:
+    - label: baseline age
+    - label: months since surgery
+    - label: pancreatic surgical site
+    - label: stage IV disease
+    - label: time-varying combined oral and injectable diabetes medication use
+    - label: time-varying chemotherapy
+  claim_id: PMC13871268.c14
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: diabetes medication adherence frequency
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: 6, 9, 12 months after entry
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: T5 58 6.82 (0.79) 0.38 (0.23) −0.07, 0.83 0.095 T4 59 6.69 (1.21) 0.24 (0.22) −0.19, 0.67 0.278 T3 65 6.67 (1.14)
+      0.22 (0.24) −0.24, 0.69 0.349 T2 65 6.94 (0.35) 0.49 (0.21) 0.08, 0.89 0.019
+  notes: Individual adjusted differences in days per week. These contrasts also missed significance in S2 and S5.
+  reported_stats:
+    read_from_figure: true
+    beta_month_6: 0.22
+    p_month_6: 0.349
+    beta_month_9: 0.24
+    p_month_9: 0.278
+    beta_month_12: 0.38
+    p_month_12: 0.095
+  comparison:
+    type: two_group
+    time:
+      label: 6, 9, 12 months
+    comparator:
+      label: study entry
+    adjusted_for:
+    - label: baseline age
+    - label: months since surgery
+    - label: pancreatic surgical site
+    - label: stage IV disease
+    - label: time-varying combined oral and injectable diabetes medication use
+    - label: time-varying chemotherapy
+  claim_id: PMC13871268.c15
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: physical activity frequency
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: 3, 6, 9 months after entry
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: T4 59 4.85 (2.35) 0.35 (0.33) −0.30, 1.00 0.285 T3 65 4.76 (2.36) 0.27 (0.29) −0.30, 0.84 0.356 T2 65 4.65 (2.41)
+      0.15 (0.33) −0.49, 0.80 0.642 T1 70 4.50 (2.49) 0
+  notes: Individual adjusted differences in days per week. These contrasts also missed significance in S2 and S5.
+  reported_stats:
+    read_from_figure: true
+    beta_month_3: 0.15
+    p_month_3: 0.642
+    beta_month_6: 0.27
+    p_month_6: 0.356
+    beta_month_9: 0.35
+    p_month_9: 0.285
+  comparison:
+    type: two_group
+    time:
+      label: 3, 6, 9 months
+    comparator:
+      label: study entry
+    adjusted_for:
+    - label: baseline age
+    - label: months since surgery
+    - label: pancreatic surgical site
+    - label: stage IV disease
+    - label: time-varying combined oral and injectable diabetes medication use
+    - label: time-varying chemotherapy
+  claim_id: PMC13871268.c16
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: blood glucose self-monitoring frequency
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: 3, 6, 9, 12 months after entry
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Self-monitoring of blood glucose did not differ significantly from baseline at any assessment.
+  notes: Individual adjusted differences in days per week. These contrasts also missed significance in S2 and S5.
+  reported_stats:
+    read_from_figure: true
+    beta_month_3: -0.17
+    p_month_3: 0.599
+    beta_month_6: 0.14
+    p_month_6: 0.681
+    beta_month_9: -0.31
+    p_month_9: 0.374
+    beta_month_12: -0.12
+    p_month_12: 0.732
+  comparison:
+    type: two_group
+    time:
+      label: 3, 6, 9, 12 months
+    comparator:
+      label: study entry
+    adjusted_for:
+    - label: baseline age
+    - label: months since surgery
+    - label: pancreatic surgical site
+    - label: stage IV disease
+    - label: time-varying combined oral and injectable diabetes medication use
+    - label: time-varying chemotherapy
+  claim_id: PMC13871268.c17
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: HbA1c measurement
+    id: EFO:0004541
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: 3, 6, 9, 12 months after entry
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: HbA1c levels decreased from T1 (mean = 7.47%, SD = 1.44) to T5 (mean = 7.18%, SD = 1.21) but the changes were statistically
+      nonsignificant.
+  notes: Individual adjusted differences in percentage points, using available values from the preceding three months. These
+    contrasts also missed significance in S2 and S5.
+  reported_stats:
+    read_from_figure: true
+    beta_month_3: 0.03
+    p_month_3: 0.853
+    beta_month_6: -0.13
+    p_month_6: 0.501
+    beta_month_9: -0.2
+    p_month_9: 0.287
+    beta_month_12: -0.26
+    p_month_12: 0.154
+    baseline_mean_percent: 7.47
+    final_mean_percent: 7.18
+    baseline_n: 68
+    final_n: 56
+  comparison:
+    type: two_group
+    time:
+      label: 3, 6, 9, 12 months
+    comparator:
+      label: study entry
+    adjusted_for:
+    - label: baseline age
+    - label: months since surgery
+    - label: pancreatic surgical site
+    - label: stage IV disease
+    - label: time-varying combined oral and injectable diabetes medication use
+    - label: time-varying chemotherapy
+  claim_id: PMC13871268.c18
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: depressive symptoms
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: diet self-care frequency
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: The results showed that having lower levels of depressive symptoms (β = −0.05, 95% CI −0.08 to −0.02, P = 0.002)
+      was associated with more frequent performance of diet self-care over time.
+  notes: Baseline predictor of days per week across assessments. Per CES-D point. S3 and S6 retain negative associations,
+    beta −0.07 and −0.05. Benefits of adding mental health support remain untested.
+  reported_stats:
+    beta: -0.05
+    ci:
+      low: -0.08
+      high: -0.02
+      level: 95
+    p_value: 0.002
+  comparison:
+    type: continuous
+    adjusted_for:
+    - label: baseline age
+    - label: months since surgery
+    - label: pancreatic surgical site
+    - label: stage IV disease
+    - label: time-varying combined oral and injectable diabetes medication use
+    - label: time-varying chemotherapy
+    - label: assessment time
+    - label: access to diabetes care
+    - label: diabetes duration
+    - label: perceived social support
+  claim_id: PMC13871268.c19
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: perceived social support
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: foot care frequency
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: For foot care, higher levels of social support (β = 0.03, 95% CI 0.001 to 0.05, P = 0.046) were related to more
+      frequent foot self-care over time.
+  notes: Baseline predictor of days per week across assessments. Per MSPSS point. Significant among completers (S3, P = 0.041).
+  reported_stats:
+    beta: 0.03
+    ci:
+      low: 0.001
+      high: 0.05
+      level: 95
+    p_value: 0.046
+  comparison:
+    type: continuous
+    adjusted_for:
+    - label: baseline age
+    - label: months since surgery
+    - label: pancreatic surgical site
+    - label: stage IV disease
+    - label: time-varying combined oral and injectable diabetes medication use
+    - label: time-varying chemotherapy
+    - label: assessment time
+    - label: access to diabetes care
+    - label: diabetes duration
+    - label: depressive symptoms
+  claim_id: PMC13871268.c20
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: blood glucose self-monitoring frequency
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: access to diabetes care
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Access to diabetes care (β = 1.20, 95% CI 0.06 to 2.34, P = 0.040) and longer diabetes duration (β = 0.07, 95%
+      CI 0.01 to 0.13, P = 0.030) were associated with more frequent blood glucose self-monitoring.
+  notes: Baseline predictor of days per week across assessments. Self-reported provider access. S3 and S6 also positive, beta
+    1.51 and 1.34. Sustained support and service coordination remain untested.
+  reported_stats:
+    beta: 1.2
+    ci:
+      low: 0.06
+      high: 2.34
+      level: 95
+    p_value: 0.04
+  comparison:
+    type: two_group
+    comparator:
+      label: no access
+    adjusted_for:
+    - label: baseline age
+    - label: months since surgery
+    - label: pancreatic surgical site
+    - label: stage IV disease
+    - label: time-varying combined oral and injectable diabetes medication use
+    - label: time-varying chemotherapy
+    - label: assessment time
+    - label: diabetes duration
+    - label: depressive symptoms
+    - label: perceived social support
+  claim_id: PMC13871268.c21
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: diabetes duration
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: blood glucose self-monitoring frequency
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Access to diabetes care (β = 1.20, 95% CI 0.06 to 2.34, P = 0.040) and longer diabetes duration (β = 0.07, 95%
+      CI 0.01 to 0.13, P = 0.030) were associated with more frequent blood glucose self-monitoring.
+  notes: Baseline predictor of days per week across assessments. Per year. Neither restriction retains significance.
+  reported_stats:
+    beta: 0.07
+    ci:
+      low: 0.01
+      high: 0.13
+      level: 95
+    p_value: 0.03
+  comparison:
+    type: continuous
+    adjusted_for:
+    - label: baseline age
+    - label: months since surgery
+    - label: pancreatic surgical site
+    - label: stage IV disease
+    - label: time-varying combined oral and injectable diabetes medication use
+    - label: time-varying chemotherapy
+    - label: assessment time
+    - label: access to diabetes care
+    - label: depressive symptoms
+    - label: perceived social support
+  claim_id: PMC13871268.c22
+  context_id: c1
+- subject:
+    kind: other
+    label: access to diabetes care, diabetes duration, perceived social support
+    description: access to diabetes care, diabetes duration, perceived social support. Separate baseline factors entered together.
+      Access yes versus no, duration in years and scale totals where applicable.
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: diet self-care frequency
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Access to diabetes care (yes vs. no) 0.35 0.37 0.86 −0.39, 1.08 0.355 Diabetes duration (years) 0.01 0.01 1.03
+      −0.01, 0.04 0.310 Depressive symptoms −0.05 0.02 9.93 −0.08, −0.02 0.002 Social support −0.01 0.01 0.65 −0.03, 0.01
+      0.419
+  notes: Separate tests for days per week over 12 months. No joint test inferred.
+  reported_stats:
+    read_from_figure: true
+    beta_access: 0.35
+    p_access: 0.355
+    beta_years: 0.01
+    p_years: 0.31
+    beta_mspss: -0.01
+    p_mspss: 0.419
+  comparison:
+    type: multi_level
+    adjusted_for:
+    - label: baseline age
+    - label: months since surgery
+    - label: pancreatic surgical site
+    - label: stage IV disease
+    - label: time-varying combined oral and injectable diabetes medication use
+    - label: time-varying chemotherapy
+    - label: assessment time
+    - label: other factors in the four-predictor model
+  claim_id: PMC13871268.c23
+  context_id: c1
+- subject:
+    kind: other
+    label: access to diabetes care, diabetes duration, depressive symptoms
+    description: access to diabetes care, diabetes duration, depressive symptoms. Separate baseline factors entered together.
+      Access yes versus no, duration in years and scale totals where applicable.
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: foot care frequency
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Access to diabetes care (yes vs. no) 0.45 0.71 0.41 −0.93, 1.83 0.524 Diabetes duration (years) 0.02 0.02 0.49
+      −0.03, 0.06 0.482 Depressive symptoms −0.04 0.02 2.50 −0.08, 0.01 0.114
+  notes: Separate tests for days per week over 12 months. No joint test inferred.
+  reported_stats:
+    read_from_figure: true
+    beta_access: 0.45
+    p_access: 0.524
+    beta_years: 0.02
+    p_years: 0.482
+    beta_cesd: -0.04
+    p_cesd: 0.114
+  comparison:
+    type: multi_level
+    adjusted_for:
+    - label: baseline age
+    - label: months since surgery
+    - label: pancreatic surgical site
+    - label: stage IV disease
+    - label: time-varying combined oral and injectable diabetes medication use
+    - label: time-varying chemotherapy
+    - label: assessment time
+    - label: other factors in the four-predictor model
+  claim_id: PMC13871268.c24
+  context_id: c1
+- subject:
+    kind: other
+    label: access, duration, mood and support
+    description: access to diabetes care, diabetes duration, depressive symptoms, perceived social support. Separate baseline
+      factors entered together. Access yes versus no, duration in years and scale totals where applicable.
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: diabetes medication adherence frequency
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: The authors did not observe statistically significant associations of access to diabetes care, diabetes duration,
+      depressive symptoms, and social support with medication taking and engagement in physical activity over time.Table 3Baseline
+      factors associated with diabetes self-care over 12 monthsa.VariableβSEWald χ295% CIPDiet Access to diabetes care (yes
+      vs.
+  notes: Separate tests for days per week over 12 months. No joint test inferred.
+  reported_stats:
+    read_from_figure: true
+    beta_access: -0.13
+    p_access: 0.473
+    beta_years: 0.01
+    p_years: 0.437
+    beta_cesd: -0.01
+    p_cesd: 0.171
+    beta_mspss: 0.01
+    p_mspss: 0.263
+  comparison:
+    type: multi_level
+    adjusted_for:
+    - label: baseline age
+    - label: months since surgery
+    - label: pancreatic surgical site
+    - label: stage IV disease
+    - label: time-varying combined oral and injectable diabetes medication use
+    - label: time-varying chemotherapy
+    - label: assessment time
+    - label: other factors in the four-predictor model
+  claim_id: PMC13871268.c25
+  context_id: c1
+- subject:
+    kind: other
+    label: access, duration, mood and support
+    description: access to diabetes care, diabetes duration, depressive symptoms, perceived social support. Separate baseline
+      factors entered together. Access yes versus no, duration in years and scale totals where applicable.
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: physical activity frequency
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: The authors did not observe statistically significant associations of access to diabetes care, diabetes duration,
+      depressive symptoms, and social support with medication taking and engagement in physical activity over time.Table 3Baseline
+      factors associated with diabetes self-care over 12 monthsa.VariableβSEWald χ295% CIPDiet Access to diabetes care (yes
+      vs.
+  notes: Separate tests for days per week over 12 months. No joint test inferred.
+  reported_stats:
+    read_from_figure: true
+    beta_access: -0.35
+    p_access: 0.522
+    beta_years: 0.02
+    p_years: 0.452
+    beta_cesd: -0.03
+    p_cesd: 0.208
+    beta_mspss: 0.002
+    p_mspss: 0.9
+  comparison:
+    type: multi_level
+    adjusted_for:
+    - label: baseline age
+    - label: months since surgery
+    - label: pancreatic surgical site
+    - label: stage IV disease
+    - label: time-varying combined oral and injectable diabetes medication use
+    - label: time-varying chemotherapy
+    - label: assessment time
+    - label: other factors in the four-predictor model
+  claim_id: PMC13871268.c26
+  context_id: c1
+- subject:
+    kind: other
+    label: depressive symptoms, perceived social support
+    description: depressive symptoms, perceived social support. Separate baseline factors entered together. Access yes versus
+      no, duration in years and scale totals where applicable.
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: blood glucose self-monitoring frequency
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Depressive symptoms −0.06 0.03 3.31 −0.12, 0.005 0.069 Social support 0.01 0.02 0.20 −0.03, 0.05 0.653
+  notes: Separate tests for days per week over 12 months. No joint test inferred.
+  reported_stats:
+    read_from_figure: true
+    beta_cesd: -0.06
+    p_cesd: 0.069
+    beta_mspss: 0.01
+    p_mspss: 0.653
+  comparison:
+    type: multi_level
+    adjusted_for:
+    - label: baseline age
+    - label: months since surgery
+    - label: pancreatic surgical site
+    - label: stage IV disease
+    - label: time-varying combined oral and injectable diabetes medication use
+    - label: time-varying chemotherapy
+    - label: assessment time
+    - label: other factors in the four-predictor model
+  claim_id: PMC13871268.c27
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: physical activity frequency
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: health-related quality of life measurement
+    id: EFO:0011014
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: For each one-point higher physical activity score (representing one additional day per week on average), the estimated
+      difference in subsequent quality of life was 0.48 points (95% CI −0.51 to 1.47, P = 0.343).
+  notes: Lagged GEE per extra day per week for next QLQ-C30 score. All five intervals also span zero in S4 and S7 (232 pairs
+    in 58 completers and 236 in 60 without documented death).
+  reported_stats:
+    n: 65
+    pairs: 247
+    beta: 0.48
+    ci:
+      low: -0.51
+      high: 1.47
+      level: 95
+    p_value: 0.343
+  comparison:
+    type: continuous
+    time:
+      value: 3
+      unit: month
+    adjusted_for:
+    - label: baseline age
+    - label: months since surgery
+    - label: pancreatic surgical site
+    - label: stage IV disease
+    - label: time-varying combined oral and injectable diabetes medication use
+    - label: time-varying chemotherapy
+    - label: time
+    - label: preceding outcome
+    - label: other preceding self-care domains
+  claim_id: PMC13871268.c28
+  context_id: c1
+- subject:
+    kind: other
+    label: other preceding self-care domains for quality of life
+    description: diet, foot_care, medication, monitoring
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: health-related quality of life measurement
+    id: EFO:0011014
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: None of the diabetes self-care domains showed a statistically significant association with subsequent quality of
+      life or HbA1c levels.
+  notes: Lagged GEE per extra day per week for next QLQ-C30 score. All five intervals also span zero in S4 and S7 (232 pairs
+    in 58 completers and 236 in 60 without documented death).
+  reported_stats:
+    read_from_figure: true
+    n: 65
+    pairs: 247
+    beta_diet: -0.08
+    p_diet: 0.854
+    beta_foot_care: -0.19
+    p_foot_care: 0.655
+    beta_medication: 0.26
+    p_medication: 0.777
+    beta_monitoring: 0.25
+    p_monitoring: 0.447
+  comparison:
+    type: continuous
+    time:
+      value: 3
+      unit: month
+    adjusted_for:
+    - label: baseline age
+    - label: months since surgery
+    - label: pancreatic surgical site
+    - label: stage IV disease
+    - label: time-varying combined oral and injectable diabetes medication use
+    - label: time-varying chemotherapy
+    - label: time
+    - label: preceding outcome
+    - label: other preceding self-care domains
+  claim_id: PMC13871268.c29
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: diet self-care frequency
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: HbA1c measurement
+    id: EFO:0004541
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: For each one-point higher diet score, the estimated difference in subsequent HbA1c level was −0.06 percentage points
+      (95% CI −0.15 to 0.03, P = 0.182).
+  notes: Lagged GEE per extra day per week for next HbA1c in percentage points. All five intervals also span zero in S4 and
+    S7 (204 pairs in 57 completers and 208 in 59 without documented death).
+  reported_stats:
+    n: 63
+    pairs: 217
+    beta: -0.06
+    ci:
+      low: -0.15
+      high: 0.03
+      level: 95
+    p_value: 0.182
+  comparison:
+    type: continuous
+    time:
+      value: 3
+      unit: month
+    adjusted_for:
+    - label: baseline age
+    - label: months since surgery
+    - label: pancreatic surgical site
+    - label: stage IV disease
+    - label: time-varying combined oral and injectable diabetes medication use
+    - label: time-varying chemotherapy
+    - label: time
+    - label: preceding outcome
+    - label: other preceding self-care domains
+  claim_id: PMC13871268.c30
+  context_id: c1
+- subject:
+    kind: other
+    label: other preceding self-care domains for HbA1c
+    description: foot_care, medication, activity, monitoring
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: HbA1c measurement
+    id: EFO:0004541
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: None of the diabetes self-care domains showed a statistically significant association with subsequent quality of
+      life or HbA1c levels.
+  notes: Lagged GEE per extra day per week for next HbA1c in percentage points. All five intervals also span zero in S4 and
+    S7 (204 pairs in 57 completers and 208 in 59 without documented death).
+  reported_stats:
+    read_from_figure: true
+    n: 63
+    pairs: 217
+    beta_foot_care: 0.04
+    p_foot_care: 0.263
+    beta_medication: 0.04
+    p_medication: 0.541
+    beta_activity: 0.01
+    p_activity: 0.868
+    beta_monitoring: 0.02
+    p_monitoring: 0.464
+  comparison:
+    type: continuous
+    time:
+      value: 3
+      unit: month
+    adjusted_for:
+    - label: baseline age
+    - label: months since surgery
+    - label: pancreatic surgical site
+    - label: stage IV disease
+    - label: time-varying combined oral and injectable diabetes medication use
+    - label: time-varying chemotherapy
+    - label: time
+    - label: preceding outcome
+    - label: other preceding self-care domains
+  claim_id: PMC13871268.c31
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: months since surgery
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: non-completion
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table S1
+    quote: Compared with the 58 completers, the 12 non-completers had a shorter baseline time since surgery (mean = 4.25 versus
+      mean = 13.93 months, P = 0.029) and higher depressive symptom scores (mean = 14.42 versus mean = 7.55, P = 0.019; Supplementary
+      Table S1).
+  notes: Baseline means with Mann–Whitney test. Attrition may bias observed trajectories.
+  reported_stats:
+    noncompleters_n: 12
+    completers_n: 58
+    noncompleters_mean: 4.25
+    completers_mean: 13.93
+    p_value: 0.029
+  comparison:
+    type: two_group
+    comparator:
+      label: completed all five visits
+  claim_id: PMC13871268.c32
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: depressive symptoms
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: non-completion
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table S1
+    quote: Compared with the 58 completers, the 12 non-completers had a shorter baseline time since surgery (mean = 4.25 versus
+      mean = 13.93 months, P = 0.029) and higher depressive symptom scores (mean = 14.42 versus mean = 7.55, P = 0.019; Supplementary
+      Table S1).
+  notes: Baseline means with Mann–Whitney test. Attrition may bias observed trajectories.
+  reported_stats:
+    noncompleters_n: 12
+    completers_n: 58
+    noncompleters_mean: 14.42
+    completers_mean: 7.55
+    p_value: 0.019
+  comparison:
+    type: two_group
+    comparator:
+      label: completed all five visits
+  claim_id: PMC13871268.c33
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: diet self-care frequency
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: 12 months after entry
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table S2
+    quote: However, the estimated T5 diet score differences were smaller than in the primary analysis, and their confidence
+      intervals included zero (i.e., β = 0.46, 95% CI −0.06 to 0.97 for the completers and β = 0.46, 95% CI −0.05 to 0.96
+      for the documented deaths-excluded cohort).
+  notes: Restricted to 58 completers. Adjusted days per week.
+  reported_stats:
+    beta: 0.46
+    ci:
+      low: -0.06
+      high: 0.97
+      level: 95
+    p_value: 0.082
+  comparison:
+    type: two_group
+    time:
+      value: 12
+      unit: month
+    comparator:
+      label: study entry
+    adjusted_for:
+    - label: baseline age
+    - label: months since surgery
+    - label: pancreatic surgical site
+    - label: stage IV disease
+    - label: time-varying combined oral and injectable diabetes medication use
+    - label: time-varying chemotherapy
+  claim_id: PMC13871268.c34
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: diabetes duration
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: blood glucose self-monitoring frequency
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table S3
+    quote: The association between diabetes duration and blood glucose self-monitoring was not statistically significant in
+      either sensitivity analysis.
+  notes: Restricted to 58 completers. Monitoring days per week per year of diabetes.
+  reported_stats:
+    read_from_figure: true
+    beta: 0.05
+    p_value: 0.16
+  comparison:
+    type: continuous
+    adjusted_for:
+    - label: baseline age
+    - label: months since surgery
+    - label: pancreatic surgical site
+    - label: stage IV disease
+    - label: time-varying combined oral and injectable diabetes medication use
+    - label: time-varying chemotherapy
+    - label: time
+    - label: access to diabetes care
+    - label: depressive symptoms
+    - label: perceived social support
+  claim_id: PMC13871268.c35
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: health-related quality of life measurement
+    id: EFO:0011014
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: early follow-up
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table S2
+    quote: Quality of life remained higher at T4 and T5 in both analyses; however, the T2 and T3 differences were less consistent.
+  notes: Restricted to 58 completers. Early QLQ-C30 contrasts that lost significance.
+  reported_stats:
+    read_from_figure: true
+    beta_month_3: 4.32
+    p_month_3: 0.1
+    beta_month_6: 4.83
+    p_month_6: 0.072
+  comparison:
+    type: two_group
+    time:
+      label: 3 and 6 months
+    comparator:
+      label: study entry
+    adjusted_for:
+    - label: baseline age
+    - label: months since surgery
+    - label: pancreatic surgical site
+    - label: stage IV disease
+    - label: time-varying combined oral and injectable diabetes medication use
+    - label: time-varying chemotherapy
+  claim_id: PMC13871268.c36
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: diet self-care frequency
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: 12 months after entry
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table S5
+    quote: However, the estimated T5 diet score differences were smaller than in the primary analysis, and their confidence
+      intervals included zero (i.e., β = 0.46, 95% CI −0.06 to 0.97 for the completers and β = 0.46, 95% CI −0.05 to 0.96
+      for the documented deaths-excluded cohort).
+  notes: Restricted to 62 without documented death. Adjusted days per week.
+  reported_stats:
+    beta: 0.46
+    ci:
+      low: -0.05
+      high: 0.96
+      level: 95
+    p_value: 0.078
+  comparison:
+    type: two_group
+    time:
+      value: 12
+      unit: month
+    comparator:
+      label: study entry
+    adjusted_for:
+    - label: baseline age
+    - label: months since surgery
+    - label: pancreatic surgical site
+    - label: stage IV disease
+    - label: time-varying combined oral and injectable diabetes medication use
+    - label: time-varying chemotherapy
+  claim_id: PMC13871268.c37
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: diabetes duration
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: blood glucose self-monitoring frequency
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table S6
+    quote: The association between diabetes duration and blood glucose self-monitoring was not statistically significant in
+      either sensitivity analysis.
+  notes: Restricted to 62 without documented death. Monitoring days per week per year of diabetes.
+  reported_stats:
+    read_from_figure: true
+    beta: 0.05
+    p_value: 0.133
+  comparison:
+    type: continuous
+    adjusted_for:
+    - label: baseline age
+    - label: months since surgery
+    - label: pancreatic surgical site
+    - label: stage IV disease
+    - label: time-varying combined oral and injectable diabetes medication use
+    - label: time-varying chemotherapy
+    - label: time
+    - label: access to diabetes care
+    - label: depressive symptoms
+    - label: perceived social support
+  claim_id: PMC13871268.c38
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: health-related quality of life measurement
+    id: EFO:0011014
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: early follow-up
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table S5
+    quote: Quality of life remained higher at T4 and T5 in both analyses; however, the T2 and T3 differences were less consistent.
+  notes: Restricted to 62 without documented death. Early QLQ-C30 contrasts that lost significance.
+  reported_stats:
+    read_from_figure: true
+    beta: 4.85
+    p_value: 0.068
+  comparison:
+    type: two_group
+    time:
+      label: 3 months
+    comparator:
+      label: study entry
+    adjusted_for:
+    - label: baseline age
+    - label: months since surgery
+    - label: pancreatic surgical site
+    - label: stage IV disease
+    - label: time-varying combined oral and injectable diabetes medication use
+    - label: time-varying chemotherapy
+  claim_id: PMC13871268.c39
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: perceived social support
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: foot care frequency
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table S6
+    quote: That is, the association between social support and foot care was similar among completers (β = 0.03, 95% CI 0.001
+      to 0.05) and after excluding documented deaths (β = 0.02, 95% CI −0.003 to 0.05); however, the latter interval included
+      zero.
+  notes: Excluding eight documented deaths, foot care days per MSPSS point. Vital status after withdrawal unknown.
+  reported_stats:
+    beta: 0.02
+    ci:
+      low: -0.003
+      high: 0.05
+      level: 95
+    p_value: 0.088
+  comparison:
+    type: continuous
+    adjusted_for:
+    - label: baseline age
+    - label: months since surgery
+    - label: pancreatic surgical site
+    - label: stage IV disease
+    - label: time-varying combined oral and injectable diabetes medication use
+    - label: time-varying chemotherapy
+    - label: time
+    - label: access to diabetes care
+    - label: diabetes duration
+    - label: depressive symptoms
+  claim_id: PMC13871268.c40
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: depressive symptoms
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: foot care frequency
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table S6
+    quote: Results for completers are shown in Supplementary Tables S2-S4 and those for participants without documented deaths
+      in Supplementary Tables S5-S7.
+  notes: Foot care days per CES-D point, significant only after excluding documented deaths. Completers had beta −0.04, P
+    = 0.079 (S3).
+  reported_stats:
+    read_from_figure: true
+    beta: -0.05
+    ci:
+      low: -0.09
+      high: -0.005
+      level: 95
+    p_value: 0.029
+  comparison:
+    type: continuous
+    adjusted_for:
+    - label: baseline age
+    - label: months since surgery
+    - label: pancreatic surgical site
+    - label: stage IV disease
+    - label: time-varying combined oral and injectable diabetes medication use
+    - label: time-varying chemotherapy
+    - label: time
+    - label: access to diabetes care
+    - label: diabetes duration
+    - label: perceived social support
+  claim_id: PMC13871268.c41
+  context_id: c1

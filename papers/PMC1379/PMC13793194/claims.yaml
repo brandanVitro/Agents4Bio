@@ -1,0 +1,2349 @@
+schema_version: '0.4'
+paper_id: PMC13793194
+claims:
+- subject:
+    kind: measured_outcome
+    label: textbook outcome achievement
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: pancreatic ductal adenocarcinoma
+    id: MONDO:0005184
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2
+    quote: Ultimately, 220 out of the 334 patients (65.87%) successfully met all the above criteria, thereby achieving the
+      composite TO.
+  notes: All seven criteria met after laparoscopic surgery. Selection at one experienced center and exclusion of conversions
+    may inflate this proportion.
+  reported_stats:
+    numerator: 220
+    denominator: 334
+    percent: 65.87
+  claim_id: PMC13793194.c01
+  context_id: c1
+- subject:
+    kind: other
+    label: individual textbook criteria achieved
+    description: Freedom from early death, severe complications, fistula, hemorrhage, bile leak, readmission and prolonged
+      stay
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: pancreatic ductal adenocarcinoma
+    id: MONDO:0005184
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2
+    quote: 'The achievement rates for each of the seven individual components were as follows: no 30-day mortality, 99.70%;
+      no complications of Clavien-Dindo grade III or higher, 86.53%; no POPF, 89.22%; no PPH, 91.62%; no bile leakage, 92.51%;
+      no 30-day readmission, 98.50%; and no prolonged LOS, <16 days [median (IQR) = 14 (10-16) days, 78.44%].'
+  notes: Individual bars. Local stay threshold is least often met. Text and caption differ on inclusion of day 16.
+  reported_stats:
+    n: 334
+    no_30d_death_pct: 99.7
+    no_grade_iii_or_higher_pct: 86.53
+    no_fistula_pct: 89.22
+    no_hemorrhage_pct: 91.62
+    no_bile_leak_pct: 92.51
+    no_30d_readmission_pct: 98.5
+    no_prolonged_stay_pct: 78.44
+    stay_median_days: 14
+    q1: 10
+    q3: 16
+  claim_id: PMC13793194.c02
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: preoperative comorbidity prevalence
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: textbook outcome achievement
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: text
+  locator:
+    section: Results
+    quote: Patients in the TO group exhibited lower rates of preoperative comorbidities (26.4% vs. 40.4%, p = 0.009) and higher
+      platelet levels than those in the non-TO group (220 × 109/L vs.
+  notes: Combined measure as stated in prose, absent as a separate row in Table 1.
+  reported_stats:
+    to_pct: 26.4
+    other_pct: 40.4
+    p_value: 0.009
+  comparison:
+    type: two_group
+    comparator:
+      label: failure of at least one textbook criterion
+  claim_id: PMC13793194.c03
+  context_id: c1
+- subject:
+    kind: disease
+    label: heart disorder
+    id: MONDO:0005267
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: textbook outcome achievement
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Cardiac disease 0.007 Yes 28 (8.4) 12 (5.5) 16 (14.0)
+  notes: Specific cardiac disease contrast. Do not conflate with the aggregate comorbidity percentage.
+  reported_stats:
+    read_from_figure: true
+    to: 12
+    other: 16
+    to_pct: 5.5
+    other_pct: 14
+    p_value: 0.007
+  comparison:
+    type: two_group
+    comparator:
+      label: failure of at least one textbook criterion
+  claim_id: PMC13793194.c04
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: platelet count
+    id: EFO:0004309
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: textbook outcome achievement
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: 40.4%, p = 0.009) and higher platelet levels than those in the non-TO group (220 × 109/L vs. 207 × 109/L, p = 0.034).
+  notes: Preoperative, ×10⁹/L.
+  reported_stats:
+    to_median: 220
+    other_median: 207
+    p_value: 0.034
+  comparison:
+    type: two_group
+    comparator:
+      label: failure of at least one textbook criterion
+  claim_id: PMC13793194.c05
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: estimated blood loss
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: textbook outcome achievement
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: The TO group exhibited reduced intraoperative estimated blood loss compared with the non-TO group (200 vs. 250
+      ml, p < 0.001).
+  notes: 220 versus 114, median mL.
+  reported_stats:
+    to_value: 200
+    other_value: 250
+    p_value:
+      value: 0.001
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: failure of at least one textbook criterion
+  claim_id: PMC13793194.c06
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: hard or tough pancreas
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: textbook outcome achievement
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: In addition, a greater proportion of patients in the TO group had a hard or tough pancreatic texture (37.7% vs.
+      21.9%, p = 0.003) and a main pancreatic duct (MPD) >3 mm (45.9% vs.
+  notes: 220 versus 114, percent.
+  reported_stats:
+    to_value: 37.7
+    other_value: 21.9
+    p_value: 0.003
+  comparison:
+    type: two_group
+    comparator:
+      label: failure of at least one textbook criterion
+  claim_id: PMC13793194.c07
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: main pancreatic duct >3 mm
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: textbook outcome achievement
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: 21.9%, p = 0.003) and a main pancreatic duct (MPD) >3 mm (45.9% vs. 29.8%, p = 0.005).
+  notes: 220 versus 114, percent in prose. Table gives 49.1% vs 35.1%. P from table, prose P = 0.005.
+  reported_stats:
+    to_value: 45.9
+    other_value: 29.8
+    p_value: 0.015
+    table_to_pct: 49.1
+    table_other_pct: 35.1
+    prose_p: 0.005
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: failure of at least one textbook criterion
+  claim_id: PMC13793194.c08
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: R0 resection
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: textbook outcome achievement
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: An R0 resection was achieved in 91.6% of the entire cohort, with rates of 92.3% in the TO group and 90.4% in the
+      non-TO group (p = 0.548).
+  notes: 220 versus 114, percent, 306 of 334 overall.
+  reported_stats:
+    to_value: 92.3
+    other_value: 90.4
+    p_value: 0.548
+  comparison:
+    type: two_group
+    comparator:
+      label: failure of at least one textbook criterion
+  claim_id: PMC13793194.c09
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: lymph node yield
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: textbook outcome achievement
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: The median lymph node yield was 14.0 (IQR = 10.0-19.0) overall, with similar counts between the TO and non-TO groups
+      (14.5 vs. 14.0, p = 0.697).
+  notes: 220 versus 114, median nodes.
+  reported_stats:
+    to_value: 14.5
+    other_value: 14
+    p_value: 0.697
+  comparison:
+    type: two_group
+    comparator:
+      label: failure of at least one textbook criterion
+  claim_id: PMC13793194.c10
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: adjuvant treatment
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: textbook outcome achievement
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Adjuvant treatment was administered to 72.5% of all patients, with a higher but non-significant rate in the TO
+      group compared with the non-TO group (75.5% vs. 66.7%, p = 0.088).
+  notes: 220 versus 114, percent, 166 versus 76 recipients.
+  reported_stats:
+    to_value: 75.5
+    other_value: 66.7
+    p_value: 0.088
+  comparison:
+    type: two_group
+    comparator:
+      label: failure of at least one textbook criterion
+  claim_id: PMC13793194.c11
+  context_id: c1
+- subject:
+    kind: other
+    label: other perioperative measures
+    description: Duration, size, transfusion, vascular invasion or resection, perineural invasion, nodal metastasis, stage
+      and differentiation
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: textbook outcome achievement
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: No statistically significant differences were observed between the two groups in terms of the remaining intraoperative
+      and postoperative data (all p > 0.05).
+  notes: Separate tests. Continuous operative time differs from the dichotomized predictor in Table 3.
+  reported_stats:
+    read_from_figure: true
+    p_duration: 0.064
+    p_size: 0.113
+    p_transfusion: 0.995
+    p_vascular_invasion: 0.372
+    p_vascular_resection: 0.488
+    p_perineural: 0.096
+    p_nodes: 0.125
+    p_stage: 0.187
+    p_grade: 0.432
+  comparison:
+    type: two_group
+    comparator:
+      label: failure of at least one textbook criterion
+  claim_id: PMC13793194.c12
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: textbook outcome achievement
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: duration >360 minutes
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: The univariate logistic regression analysis showed that preexisting cardiac disease [odds ratio (OR) = 0.529, 95%
+      confidence interval (CI) = 0.328-0.855, p = 0.009], operative duration >360 min (OR = 0.353, 95%CI = 0.161-0.776, p
+      = 0.012), intraoperative blood loss >200 ml (OR = 0.477, 95%CI = 0.301-0.755, p = 0.012), a tough or hard pancreatic
+      texture (OR = 2.157, 95%CI = 1.281-3.630, p = 0.004), and MPD >3 mm (OR = 1.784, 95%CI = 1.119-2.845, p = 0.015) were
+      significantly associated with TO.
+  notes: Univariable. Prose OR and CI with table P. Table OR 0.558 (0.342–0.909), prose P = 0.012.
+  reported_stats:
+    odds_ratio: 0.353
+    ci:
+      low: 0.161
+      high: 0.776
+      level: 95
+    p_value: 0.019
+    read_from_figure: true
+    table_or: 0.558
+    table_ci_low: 0.342
+    table_ci_high: 0.909
+    prose_p: 0.012
+  comparison:
+    type: two_group
+    comparator:
+      label: duration ≤360 minutes
+  claim_id: PMC13793194.c13
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: textbook outcome achievement
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: duration >360 minutes
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: The multivariate logistic regression analysis showed that operative duration >360 min (OR = 0.559, 95%CI = 0.316-0.883,
+      p = 0.015) was an independent risk factor, while a tough or hard pancreatic texture (OR = 2.240, 95%CI = 1.307-3.840,
+      p = 0.003) and MPD >3 mm (OR = 1.837, 95%CI = 1.128-2.990, p = 0.015) were independent protective factors for TO (Table
+      3).
+  notes: Adjustment set reflects variables with multivariable estimates displayed. Odds of achievement.
+  reported_stats:
+    odds_ratio: 0.559
+    ci:
+      low: 0.316
+      high: 0.883
+      level: 95
+    p_value: 0.015
+    read_from_figure: false
+  comparison:
+    type: two_group
+    comparator:
+      label: duration ≤360 minutes
+    adjusted_for:
+    - label: hard or tough pancreas
+    - label: main pancreatic duct >3 mm
+  claim_id: PMC13793194.c14
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: textbook outcome achievement
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: hard or tough pancreas
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: The univariate logistic regression analysis showed that preexisting cardiac disease [odds ratio (OR) = 0.529, 95%
+      confidence interval (CI) = 0.328-0.855, p = 0.009], operative duration >360 min (OR = 0.353, 95%CI = 0.161-0.776, p
+      = 0.012), intraoperative blood loss >200 ml (OR = 0.477, 95%CI = 0.301-0.755, p = 0.012), a tough or hard pancreatic
+      texture (OR = 2.157, 95%CI = 1.281-3.630, p = 0.004), and MPD >3 mm (OR = 1.784, 95%CI = 1.119-2.845, p = 0.015) were
+      significantly associated with TO.
+  notes: Univariable. Odds of meeting all seven criteria.
+  reported_stats:
+    odds_ratio: 2.157
+    ci:
+      low: 1.281
+      high: 3.63
+      level: 95
+    p_value: 0.004
+    read_from_figure: false
+  comparison:
+    type: two_group
+    comparator:
+      label: soft pancreas
+  claim_id: PMC13793194.c15
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: textbook outcome achievement
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: hard or tough pancreas
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: The multivariate logistic regression analysis showed that operative duration >360 min (OR = 0.559, 95%CI = 0.316-0.883,
+      p = 0.015) was an independent risk factor, while a tough or hard pancreatic texture (OR = 2.240, 95%CI = 1.307-3.840,
+      p = 0.003) and MPD >3 mm (OR = 1.837, 95%CI = 1.128-2.990, p = 0.015) were independent protective factors for TO (Table
+      3).
+  notes: Adjustment set reflects variables with multivariable estimates displayed. Odds of achievement.
+  reported_stats:
+    odds_ratio: 2.24
+    ci:
+      low: 1.307
+      high: 3.84
+      level: 95
+    p_value: 0.003
+    read_from_figure: false
+  comparison:
+    type: two_group
+    comparator:
+      label: soft pancreas
+    adjusted_for:
+    - label: duration >360 minutes
+    - label: main pancreatic duct >3 mm
+  claim_id: PMC13793194.c16
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: textbook outcome achievement
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: main pancreatic duct >3 mm
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: The univariate logistic regression analysis showed that preexisting cardiac disease [odds ratio (OR) = 0.529, 95%
+      confidence interval (CI) = 0.328-0.855, p = 0.009], operative duration >360 min (OR = 0.353, 95%CI = 0.161-0.776, p
+      = 0.012), intraoperative blood loss >200 ml (OR = 0.477, 95%CI = 0.301-0.755, p = 0.012), a tough or hard pancreatic
+      texture (OR = 2.157, 95%CI = 1.281-3.630, p = 0.004), and MPD >3 mm (OR = 1.784, 95%CI = 1.119-2.845, p = 0.015) were
+      significantly associated with TO.
+  notes: Univariable. Odds of meeting all seven criteria.
+  reported_stats:
+    odds_ratio: 1.784
+    ci:
+      low: 1.119
+      high: 2.845
+      level: 95
+    p_value: 0.015
+    read_from_figure: false
+  comparison:
+    type: two_group
+    comparator:
+      label: duct ≤3 mm
+  claim_id: PMC13793194.c17
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: textbook outcome achievement
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: main pancreatic duct >3 mm
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: The multivariate logistic regression analysis showed that operative duration >360 min (OR = 0.559, 95%CI = 0.316-0.883,
+      p = 0.015) was an independent risk factor, while a tough or hard pancreatic texture (OR = 2.240, 95%CI = 1.307-3.840,
+      p = 0.003) and MPD >3 mm (OR = 1.837, 95%CI = 1.128-2.990, p = 0.015) were independent protective factors for TO (Table
+      3).
+  notes: Adjustment set reflects variables with multivariable estimates displayed. Odds of achievement.
+  reported_stats:
+    odds_ratio: 1.837
+    ci:
+      low: 1.128
+      high: 2.99
+      level: 95
+    p_value: 0.015
+    read_from_figure: false
+  comparison:
+    type: two_group
+    comparator:
+      label: duct ≤3 mm
+    adjusted_for:
+    - label: duration >360 minutes
+    - label: hard or tough pancreas
+  claim_id: PMC13793194.c18
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: textbook outcome achievement
+  predicate: differs_between
+  object:
+    kind: disease
+    label: heart disorder
+    id: MONDO:0005267
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: The univariate logistic regression analysis showed that preexisting cardiac disease [odds ratio (OR) = 0.529, 95%
+      confidence interval (CI) = 0.328-0.855, p = 0.009], operative duration >360 min (OR = 0.353, 95%CI = 0.161-0.776, p
+      = 0.012), intraoperative blood loss >200 ml (OR = 0.477, 95%CI = 0.301-0.755, p = 0.012), a tough or hard pancreatic
+      texture (OR = 2.157, 95%CI = 1.281-3.630, p = 0.004), and MPD >3 mm (OR = 1.784, 95%CI = 1.119-2.845, p = 0.015) were
+      significantly associated with TO.
+  notes: Univariable estimate in prose. Table shows OR 0.353 (0.161–0.776) with same P value.
+  reported_stats:
+    odds_ratio: 0.529
+    ci:
+      low: 0.328
+      high: 0.855
+      level: 95
+    p_value: 0.009
+    read_from_figure: true
+    table_or: 0.353
+    table_ci_low: 0.161
+    table_ci_high: 0.776
+  comparison:
+    type: two_group
+    comparator:
+      label: no cardiac disease
+  claim_id: PMC13793194.c19
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: textbook outcome achievement
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: blood loss >200 mL
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: The univariate logistic regression analysis showed that preexisting cardiac disease [odds ratio (OR) = 0.529, 95%
+      confidence interval (CI) = 0.328-0.855, p = 0.009], operative duration >360 min (OR = 0.353, 95%CI = 0.161-0.776, p
+      = 0.012), intraoperative blood loss >200 ml (OR = 0.477, 95%CI = 0.301-0.755, p = 0.012), a tough or hard pancreatic
+      texture (OR = 2.157, 95%CI = 1.281-3.630, p = 0.004), and MPD >3 mm (OR = 1.784, 95%CI = 1.119-2.845, p = 0.015) were
+      significantly associated with TO.
+  notes: Univariable odds of meeting the composite.
+  reported_stats:
+    odds_ratio: 0.477
+    ci:
+      low: 0.301
+      high: 0.755
+      level: 95
+    p_value: 0.012
+    read_from_figure: false
+  comparison:
+    type: two_group
+    comparator:
+      label: blood loss ≤200 mL
+  claim_id: PMC13793194.c20
+  context_id: c1
+- subject:
+    kind: exposure
+    label: surgeon volume 40–100 cases
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: textbook outcome achievement
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Discussion
+    figure_or_table: Table 3
+    quote: Surgeon-specific volume showed no significant association with TO in the univariate analysis, and higher published
+      learning-curve thresholds mean that subtle inter-surgeon technical heterogeneity cannot be fully excluded.
+  notes: Univariable, experienced surgeons at one center.
+  reported_stats:
+    odds_ratio: 0.862
+    ci:
+      low: 0.478
+      high: 1.554
+      level: 95
+    p_value: 0.622
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: over 100 cases
+  claim_id: PMC13793194.c21
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: textbook outcome achievement
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3A
+    quote: Survival analyses indicated that the patients with PDAC in the TO group exhibited OS rates at 1-, 3-, and 5-year
+      intervals of 87.5%, 49.4%, and 15.7%, respectively, and RFS rates of 74.5%, 28.4%, and 6.6%, respectively. The median
+      OS and RFS for this group were 35.9 and 19.7 months, respectively. Conversely, in the non-TO group, the OS rates at
+      the 1-, 3-, and 5-year intervals were 86.0%, 39.7%, and 4.7%, respectively, while the RFS rates were 65.8%, 22.2%, and
+      0%, respectively. The median OS and RFS for the non-TO group were 23.9 and 15.8 months, respectively. Further analysis
+      using the log-rank test revealed a statistically significant difference in the OS between the TO and non-TO groups (p
+      = 0.044).
+  notes: Unmatched log-rank from surgery, marginal significance. TO includes absence of 30-day death. Only three versus two
+    at risk at 60 months.
+  reported_stats:
+    to_months: 35.9
+    other_months: 23.9
+    to_pct_1y: 87.5
+    to_pct_3y: 49.4
+    to_pct_5y: 15.7
+    other_pct_1y: 86
+    other_pct_3y: 39.7
+    other_pct_5y: 4.7
+    p_value: 0.044
+  comparison:
+    type: survival
+    comparator:
+      label: failure of at least one textbook criterion
+  claim_id: PMC13793194.c22
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: recurrence-free survival
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: textbook outcome achievement
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3B
+    quote: Survival analyses indicated that the patients with PDAC in the TO group exhibited OS rates at 1-, 3-, and 5-year
+      intervals of 87.5%, 49.4%, and 15.7%, respectively, and RFS rates of 74.5%, 28.4%, and 6.6%, respectively. The median
+      OS and RFS for this group were 35.9 and 19.7 months, respectively. Conversely, in the non-TO group, the OS rates at
+      the 1-, 3-, and 5-year intervals were 86.0%, 39.7%, and 4.7%, respectively, while the RFS rates were 65.8%, 22.2%, and
+      0%, respectively. The median OS and RFS for the non-TO group were 23.9 and 15.8 months, respectively. Further analysis
+      using the log-rank test revealed a statistically significant difference in the OS between the TO and non-TO groups (p
+      = 0.044). Although the RFS differences between the two groups were not statistically significant, they were notable
+      (Figure 3).
+  notes: Log-rank from surgery to progression or death. Five-year percentages from prose. Zero non-TO patients remain at risk
+    at month 60.
+  reported_stats:
+    to_months: 19.7
+    other_months: 15.8
+    to_pct_1y: 74.5
+    to_pct_3y: 28.4
+    to_pct_5y: 6.6
+    other_pct_1y: 65.8
+    other_pct_3y: 22.2
+    other_pct_5y: 0
+    p_value: 0.14
+  comparison:
+    type: survival
+    comparator:
+      label: failure of at least one textbook criterion
+  claim_id: PMC13793194.c23
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: textbook outcome achievement
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table S1
+    quote: We performed a subgroup analysis restricted to patients who received adjuvant therapy (n = 242). Among these patients,
+      those achieving TO exhibited a significantly longer median OS compared with those who did not [40.7 months (95%CI =
+      35.9-45.5) vs. 26.8 months (95%CI = 16.3-37.3), p = 0.015].
+  notes: Adjuvant recipients only. Median survival with 95% limits. Group identities from table and prose, supplemental curve
+    labels use unexplained numeric codes.
+  reported_stats:
+    n: 242
+    to_months: 40.7
+    to_lcl: 35.9
+    to_ucl: 45.5
+    other_months: 26.8
+    other_lcl: 16.3
+    other_ucl: 37.3
+    to_pct_1y: 93.9
+    to_pct_3y: 58
+    to_pct_5y: 19.5
+    other_pct_1y: 90.8
+    other_pct_3y: 41.4
+    other_pct_5y: 0
+    p_value: 0.015
+  comparison:
+    type: survival
+    comparator:
+      label: failure of at least one textbook criterion
+  claim_id: PMC13793194.c24
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: estimated blood loss
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: textbook outcome achievement
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Statistical analysis
+    figure_or_table: Table S5
+    quote: A 1:1 propensity score matching (PSM) was performed using the nearest-neighbor matching method to minimize the
+      selection bias between the TO and non-TO groups. A caliper radius equal to a standard deviation of 0.2 was set to prevent
+      poor matching.
+  notes: After 1:1 propensity matching, median mL. Covariates not specified. Matched comorbidity coding is unclear in Table
+    S4.
+  reported_stats:
+    read_from_figure: true
+    to_value: 200
+    other_value: 250
+    p_value:
+      value: 0.001
+      relation: below
+    n_pairs: 99
+  comparison:
+    type: two_group
+    comparator:
+      label: failure of at least one textbook criterion
+  claim_id: PMC13793194.c25
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: hard or tough pancreas
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: textbook outcome achievement
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Statistical analysis
+    figure_or_table: Table S5
+    quote: A 1:1 propensity score matching (PSM) was performed using the nearest-neighbor matching method to minimize the
+      selection bias between the TO and non-TO groups. A caliper radius equal to a standard deviation of 0.2 was set to prevent
+      poor matching.
+  notes: After 1:1 propensity matching, patients. Covariates not specified. Matched comorbidity coding is unclear in Table
+    S4.
+  reported_stats:
+    read_from_figure: true
+    to_value: 37
+    other_value: 21
+    p_value: 0.012
+    n_pairs: 99
+  comparison:
+    type: two_group
+    comparator:
+      label: failure of at least one textbook criterion
+  claim_id: PMC13793194.c26
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: main pancreatic duct >3 mm
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: textbook outcome achievement
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Statistical analysis
+    figure_or_table: Table S5
+    quote: A 1:1 propensity score matching (PSM) was performed using the nearest-neighbor matching method to minimize the
+      selection bias between the TO and non-TO groups. A caliper radius equal to a standard deviation of 0.2 was set to prevent
+      poor matching.
+  notes: After 1:1 propensity matching, patients. Covariates not specified. Matched comorbidity coding is unclear in Table
+    S4.
+  reported_stats:
+    read_from_figure: true
+    to_value: 47
+    other_value: 33
+    p_value: 0.043
+    n_pairs: 99
+  comparison:
+    type: two_group
+    comparator:
+      label: failure of at least one textbook criterion
+  claim_id: PMC13793194.c27
+  context_id: c1
+- subject:
+    kind: other
+    label: other matched perioperative measures
+    description: Duration, size, nodal yield, transfusion, vascular invasion and resection, perineural invasion, nodal metastasis,
+      R0, stage, differentiation, adjuvant therapy
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: textbook outcome achievement
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Statistical analysis
+    figure_or_table: Table S5
+    quote: A 1:1 propensity score matching (PSM) was performed using the nearest-neighbor matching method to minimize the
+      selection bias between the TO and non-TO groups. A caliper radius equal to a standard deviation of 0.2 was set to prevent
+      poor matching.
+  notes: Separate comparisons after propensity matching, 99 patients per arm.
+  reported_stats:
+    read_from_figure: true
+    p_duration: 0.155
+    p_size: 0.057
+    p_yield: 0.832
+    p_transfusion: 0.836
+    p_vascular_invasion: 0.415
+    p_resection: 0.267
+    p_perineural: 0.885
+    p_nodes: 0.564
+    p_r0: 0.096
+    p_stage: 0.192
+    p_grade: 0.179
+    p_adjuvant: 0.641
+  comparison:
+    type: two_group
+    comparator:
+      label: failure of at least one textbook criterion
+  claim_id: PMC13793194.c28
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: BMI >25 kg/m²
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table S2
+    quote: The number of dissected lymph nodes (>14 vs. ≤14) did not serve as an independent prognostic factor for either
+      OS or RFS in the multivariate analyses (Supplementary Tables S2, S3).
+  notes: Cox table labels estimates OR. Event coding unclear. No survival direction inferred from ratio. Univariable.
+  reported_stats:
+    reported_or: 0.696
+    ci:
+      low: 0.516
+      high: 0.939
+      level: 95
+    p_value: 0.018
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: BMI ≤25 kg/m²
+  claim_id: PMC13793194.c29
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: BMI >25 kg/m²
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table S2
+    quote: The number of dissected lymph nodes (>14 vs. ≤14) did not serve as an independent prognostic factor for either
+      OS or RFS in the multivariate analyses (Supplementary Tables S2, S3).
+  notes: Cox table labels estimates OR. Event coding unclear. No survival direction inferred from ratio. Adjustment inferred
+    from displayed model terms.
+  reported_stats:
+    reported_or: 0.788
+    ci:
+      low: 0.574
+      high: 1.082
+      level: 95
+    p_value: 0.14
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: BMI ≤25 kg/m²
+    adjusted_for:
+    - label: non-R0 resection
+    - label: TNM stage II
+    - label: TNM stage III
+    - label: moderate differentiation
+    - label: adjuvant treatment
+  claim_id: PMC13793194.c30
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: non-R0 resection
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table S2
+    quote: R0 resection was a significant independent predictor of improved OS (multivariate OR = 0.499, p = 0.011), but was
+      not significantly associated with RFS.
+  notes: Cox table labels estimates OR. Event coding unclear. No survival direction inferred from ratio. Univariable.
+  reported_stats:
+    reported_or: 0.577
+    ci:
+      low: 0.342
+      high: 0.971
+      level: 95
+    p_value: 0.039
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: R0 resection
+  claim_id: PMC13793194.c31
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: non-R0 resection
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table S2
+    quote: R0 resection was a significant independent predictor of improved OS (multivariate OR = 0.499, p = 0.011), but was
+      not significantly associated with RFS.
+  notes: Cox table labels estimates OR. Event coding unclear. Direction follows stated survival interpretation. Adjustment
+    inferred from displayed model terms.
+  reported_stats:
+    reported_or: 0.499
+    ci:
+      low: 0.292
+      high: 0.851
+      level: 95
+    p_value: 0.011
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: R0 resection
+    adjusted_for:
+    - label: BMI >25 kg/m²
+    - label: TNM stage II
+    - label: TNM stage III
+    - label: moderate differentiation
+    - label: adjuvant treatment
+  claim_id: PMC13793194.c32
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: TNM stage II
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table S2
+    quote: The number of dissected lymph nodes (>14 vs. ≤14) did not serve as an independent prognostic factor for either
+      OS or RFS in the multivariate analyses (Supplementary Tables S2, S3).
+  notes: Cox table labels estimates OR. Event coding unclear. No survival direction inferred from ratio. Univariable.
+  reported_stats:
+    reported_or: 0.374
+    ci:
+      low: 0.233
+      high: 0.602
+      level: 95
+    p_value:
+      value: 0.001
+      relation: below
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: stage ≤I
+  claim_id: PMC13793194.c33
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: TNM stage II
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table S2
+    quote: The number of dissected lymph nodes (>14 vs. ≤14) did not serve as an independent prognostic factor for either
+      OS or RFS in the multivariate analyses (Supplementary Tables S2, S3).
+  notes: Cox table labels estimates OR. Event coding unclear. No survival direction inferred from ratio. Adjustment inferred
+    from displayed model terms.
+  reported_stats:
+    reported_or: 0.398
+    ci:
+      low: 0.24
+      high: 0.658
+      level: 95
+    p_value:
+      value: 0.001
+      relation: below
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: stage ≤I
+    adjusted_for:
+    - label: BMI >25 kg/m²
+    - label: non-R0 resection
+    - label: TNM stage III
+    - label: moderate differentiation
+    - label: adjuvant treatment
+  claim_id: PMC13793194.c34
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: TNM stage III
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table S2
+    quote: The number of dissected lymph nodes (>14 vs. ≤14) did not serve as an independent prognostic factor for either
+      OS or RFS in the multivariate analyses (Supplementary Tables S2, S3).
+  notes: Cox table labels estimates OR. Event coding unclear. No survival direction inferred from ratio. Univariable.
+  reported_stats:
+    reported_or: 0.511
+    ci:
+      low: 0.319
+      high: 0.818
+      level: 95
+    p_value: 0.005
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: stage ≤I
+  claim_id: PMC13793194.c35
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: TNM stage III
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table S2
+    quote: The number of dissected lymph nodes (>14 vs. ≤14) did not serve as an independent prognostic factor for either
+      OS or RFS in the multivariate analyses (Supplementary Tables S2, S3).
+  notes: Cox table labels estimates OR. Event coding unclear. No survival direction inferred from ratio. Adjustment inferred
+    from displayed model terms.
+  reported_stats:
+    reported_or: 0.484
+    ci:
+      low: 0.294
+      high: 0.795
+      level: 95
+    p_value: 0.004
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: stage ≤I
+    adjusted_for:
+    - label: BMI >25 kg/m²
+    - label: non-R0 resection
+    - label: TNM stage II
+    - label: moderate differentiation
+    - label: adjuvant treatment
+  claim_id: PMC13793194.c36
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: moderate differentiation
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table S2
+    quote: The number of dissected lymph nodes (>14 vs. ≤14) did not serve as an independent prognostic factor for either
+      OS or RFS in the multivariate analyses (Supplementary Tables S2, S3).
+  notes: Cox table labels estimates OR. Event coding unclear. No survival direction inferred from ratio. Univariable.
+  reported_stats:
+    reported_or: 0.436
+    ci:
+      low: 0.283
+      high: 0.671
+      level: 95
+    p_value:
+      value: 0.001
+      relation: below
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: well differentiated
+  claim_id: PMC13793194.c37
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: moderate differentiation
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table S2
+    quote: The number of dissected lymph nodes (>14 vs. ≤14) did not serve as an independent prognostic factor for either
+      OS or RFS in the multivariate analyses (Supplementary Tables S2, S3).
+  notes: Cox table labels estimates OR. Event coding unclear. No survival direction inferred from ratio. Adjustment inferred
+    from displayed model terms.
+  reported_stats:
+    reported_or: 0.45
+    ci:
+      low: 0.289
+      high: 0.699
+      level: 95
+    p_value:
+      value: 0.001
+      relation: below
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: well differentiated
+    adjusted_for:
+    - label: BMI >25 kg/m²
+    - label: non-R0 resection
+    - label: TNM stage II
+    - label: TNM stage III
+    - label: adjuvant treatment
+  claim_id: PMC13793194.c38
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: adjuvant treatment
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table S2
+    quote: Adjuvant therapy was strongly associated with better outcomes for both OS (OR = 3.215, p < 0.001) and RFS (OR =
+      2.157, p < 0.001).
+  notes: Cox table labels estimates OR. Event coding unclear. No survival direction inferred from ratio. Univariable.
+  reported_stats:
+    reported_or: 3.086
+    ci:
+      low: 2.237
+      high: 4.258
+      level: 95
+    p_value:
+      value: 0.001
+      relation: below
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: no adjuvant treatment
+  claim_id: PMC13793194.c39
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: adjuvant treatment
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table S2
+    quote: Adjuvant therapy was strongly associated with better outcomes for both OS (OR = 3.215, p < 0.001) and RFS (OR =
+      2.157, p < 0.001).
+  notes: Cox table labels estimates OR. Event coding unclear. Direction follows stated survival interpretation. Adjustment
+    inferred from displayed model terms.
+  reported_stats:
+    reported_or: 3.215
+    ci:
+      low: 2.312
+      high: 4.472
+      level: 95
+    p_value:
+      value: 0.001
+      relation: below
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: no adjuvant treatment
+    adjusted_for:
+    - label: BMI >25 kg/m²
+    - label: non-R0 resection
+    - label: TNM stage II
+    - label: TNM stage III
+    - label: moderate differentiation
+  claim_id: PMC13793194.c40
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: lymph node yield >14
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table S2
+    quote: The number of dissected lymph nodes (>14 vs. ≤14) did not serve as an independent prognostic factor for either
+      OS or RFS in the multivariate analyses (Supplementary Tables S2, S3).
+  notes: Only a univariable estimate is printed, Cox table labeled OR. No multivariable estimate established.
+  reported_stats:
+    read_from_figure: true
+    reported_or: 0.858
+    ci:
+      low: 0.501
+      high: 1.493
+      level: 95
+    p_value: 0.601
+  comparison:
+    type: survival
+    comparator:
+      label: ≤14 nodes
+  claim_id: PMC13793194.c41
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: recurrence-free survival
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: preoperative jaundice
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table S3
+    quote: The number of dissected lymph nodes (>14 vs. ≤14) did not serve as an independent prognostic factor for either
+      OS or RFS in the multivariate analyses (Supplementary Tables S2, S3).
+  notes: Cox table labels estimates OR. Event coding unclear. No survival direction inferred from ratio. Univariable.
+  reported_stats:
+    reported_or: 0.75
+    ci:
+      low: 0.585
+      high: 0.96
+      level: 95
+    p_value: 0.022
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: no jaundice
+  claim_id: PMC13793194.c42
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: recurrence-free survival
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: preoperative jaundice
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table S3
+    quote: The number of dissected lymph nodes (>14 vs. ≤14) did not serve as an independent prognostic factor for either
+      OS or RFS in the multivariate analyses (Supplementary Tables S2, S3).
+  notes: Cox table labels estimates OR. Event coding unclear. No survival direction inferred from ratio. Adjustment inferred
+    from displayed model terms.
+  reported_stats:
+    reported_or: 0.866
+    ci:
+      low: 0.672
+      high: 1.116
+      level: 95
+    p_value: 0.266
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: no jaundice
+    adjusted_for:
+    - label: TNM stage II
+    - label: TNM stage III
+    - label: moderate differentiation
+    - label: low differentiation
+    - label: adjuvant treatment
+  claim_id: PMC13793194.c43
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: recurrence-free survival
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: TNM stage II
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table S3
+    quote: The number of dissected lymph nodes (>14 vs. ≤14) did not serve as an independent prognostic factor for either
+      OS or RFS in the multivariate analyses (Supplementary Tables S2, S3).
+  notes: Cox table labels estimates OR. Event coding unclear. No survival direction inferred from ratio. Univariable.
+  reported_stats:
+    reported_or: 0.458
+    ci:
+      low: 0.298
+      high: 0.705
+      level: 95
+    p_value:
+      value: 0.001
+      relation: below
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: stage ≤I
+  claim_id: PMC13793194.c44
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: recurrence-free survival
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: TNM stage II
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table S3
+    quote: The number of dissected lymph nodes (>14 vs. ≤14) did not serve as an independent prognostic factor for either
+      OS or RFS in the multivariate analyses (Supplementary Tables S2, S3).
+  notes: Cox table labels estimates OR. Event coding unclear. No survival direction inferred from ratio. Adjustment inferred
+    from displayed model terms.
+  reported_stats:
+    reported_or: 0.515
+    ci:
+      low: 0.333
+      high: 0.795
+      level: 95
+    p_value: 0.003
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: stage ≤I
+    adjusted_for:
+    - label: preoperative jaundice
+    - label: TNM stage III
+    - label: moderate differentiation
+    - label: low differentiation
+    - label: adjuvant treatment
+  claim_id: PMC13793194.c45
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: recurrence-free survival
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: TNM stage III
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table S3
+    quote: The number of dissected lymph nodes (>14 vs. ≤14) did not serve as an independent prognostic factor for either
+      OS or RFS in the multivariate analyses (Supplementary Tables S2, S3).
+  notes: Cox table labels estimates OR. Event coding unclear. No survival direction inferred from ratio. Univariable.
+  reported_stats:
+    reported_or: 0.63
+    ci:
+      low: 0.412
+      high: 0.965
+      level: 95
+    p_value: 0.033
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: stage ≤I
+  claim_id: PMC13793194.c46
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: recurrence-free survival
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: TNM stage III
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table S3
+    quote: The number of dissected lymph nodes (>14 vs. ≤14) did not serve as an independent prognostic factor for either
+      OS or RFS in the multivariate analyses (Supplementary Tables S2, S3).
+  notes: Cox table labels estimates OR. Event coding unclear. No survival direction inferred from ratio. Adjustment inferred
+    from displayed model terms.
+  reported_stats:
+    reported_or: 0.633
+    ci:
+      low: 0.413
+      high: 0.971
+      level: 95
+    p_value: 0.036
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: stage ≤I
+    adjusted_for:
+    - label: preoperative jaundice
+    - label: TNM stage II
+    - label: moderate differentiation
+    - label: low differentiation
+    - label: adjuvant treatment
+  claim_id: PMC13793194.c47
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: recurrence-free survival
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: moderate differentiation
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table S3
+    quote: The number of dissected lymph nodes (>14 vs. ≤14) did not serve as an independent prognostic factor for either
+      OS or RFS in the multivariate analyses (Supplementary Tables S2, S3).
+  notes: Cox table labels estimates OR. Event coding unclear. No survival direction inferred from ratio. Univariable.
+  reported_stats:
+    reported_or: 0.281
+    ci:
+      low: 0.183
+      high: 0.421
+      level: 95
+    p_value:
+      value: 0.001
+      relation: below
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: high differentiation
+  claim_id: PMC13793194.c48
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: recurrence-free survival
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: moderate differentiation
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table S3
+    quote: The number of dissected lymph nodes (>14 vs. ≤14) did not serve as an independent prognostic factor for either
+      OS or RFS in the multivariate analyses (Supplementary Tables S2, S3).
+  notes: Cox table labels estimates OR. Event coding unclear. No survival direction inferred from ratio. Adjustment inferred
+    from displayed model terms.
+  reported_stats:
+    reported_or: 0.312
+    ci:
+      low: 0.206
+      high: 0.472
+      level: 95
+    p_value:
+      value: 0.001
+      relation: below
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: high differentiation
+    adjusted_for:
+    - label: preoperative jaundice
+    - label: TNM stage II
+    - label: TNM stage III
+    - label: low differentiation
+    - label: adjuvant treatment
+  claim_id: PMC13793194.c49
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: recurrence-free survival
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: low differentiation
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table S3
+    quote: The number of dissected lymph nodes (>14 vs. ≤14) did not serve as an independent prognostic factor for either
+      OS or RFS in the multivariate analyses (Supplementary Tables S2, S3).
+  notes: Cox table labels estimates OR. Event coding unclear. No survival direction inferred from ratio. Univariable.
+  reported_stats:
+    reported_or: 0.686
+    ci:
+      low: 0.526
+      high: 0.894
+      level: 95
+    p_value: 0.005
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: high differentiation
+  claim_id: PMC13793194.c50
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: recurrence-free survival
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: low differentiation
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table S3
+    quote: The number of dissected lymph nodes (>14 vs. ≤14) did not serve as an independent prognostic factor for either
+      OS or RFS in the multivariate analyses (Supplementary Tables S2, S3).
+  notes: Cox table labels estimates OR. Event coding unclear. No survival direction inferred from ratio. Adjustment inferred
+    from displayed model terms.
+  reported_stats:
+    reported_or: 0.751
+    ci:
+      low: 0.574
+      high: 0.981
+      level: 95
+    p_value: 0.036
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: high differentiation
+    adjusted_for:
+    - label: preoperative jaundice
+    - label: TNM stage II
+    - label: TNM stage III
+    - label: moderate differentiation
+    - label: adjuvant treatment
+  claim_id: PMC13793194.c51
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: recurrence-free survival
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: adjuvant treatment
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table S3
+    quote: Adjuvant therapy was strongly associated with better outcomes for both OS (OR = 3.215, p < 0.001) and RFS (OR =
+      2.157, p < 0.001).
+  notes: Cox table labels estimates OR. Event coding unclear. No survival direction inferred from ratio. Univariable.
+  reported_stats:
+    reported_or: 2.891
+    ci:
+      low: 2.178
+      high: 3.387
+      level: 95
+    p_value:
+      value: 0.001
+      relation: below
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: no adjuvant treatment
+  claim_id: PMC13793194.c52
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: recurrence-free survival
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: adjuvant treatment
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table S3
+    quote: Adjuvant therapy was strongly associated with better outcomes for both OS (OR = 3.215, p < 0.001) and RFS (OR =
+      2.157, p < 0.001).
+  notes: Cox table labels estimates OR. Event coding unclear. Direction follows stated survival interpretation. Adjustment
+    inferred from displayed model terms.
+  reported_stats:
+    reported_or: 2.157
+    ci:
+      low: 1.281
+      high: 3.63
+      level: 95
+    p_value:
+      value: 0.001
+      relation: below
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: no adjuvant treatment
+    adjusted_for:
+    - label: preoperative jaundice
+    - label: TNM stage II
+    - label: TNM stage III
+    - label: moderate differentiation
+    - label: low differentiation
+  claim_id: PMC13793194.c53
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: recurrence-free survival
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: lymph node yield >14
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table S3
+    quote: The number of dissected lymph nodes (>14 vs. ≤14) did not serve as an independent prognostic factor for either
+      OS or RFS in the multivariate analyses (Supplementary Tables S2, S3).
+  notes: Only a univariable estimate is printed, Cox table labeled OR. No multivariable estimate established.
+  reported_stats:
+    read_from_figure: true
+    reported_or: 1.169
+    ci:
+      low: 0.905
+      high: 1.512
+      level: 95
+    p_value: 0.232
+  comparison:
+    type: survival
+    comparator:
+      label: ≤14 nodes
+  claim_id: PMC13793194.c54
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: recurrence-free survival
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: non-R0 resection
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table S3
+    quote: R0 resection was a significant independent predictor of improved OS (multivariate OR = 0.499, p = 0.011), but was
+      not significantly associated with RFS.
+  notes: Only a univariable estimate is printed, Cox table labeled OR. No multivariable estimate established.
+  reported_stats:
+    read_from_figure: true
+    reported_or: 0.815
+    ci:
+      low: 0.507
+      high: 1.308
+      level: 95
+    p_value: 0.396
+  comparison:
+    type: survival
+    comparator:
+      label: R0 resection
+  claim_id: PMC13793194.c55
+  context_id: c1
+- subject:
+    kind: other
+    label: other clinical and surgical survival covariates
+    description: Age >60, male sex, ASA III, cardiac disease, duration >360 minutes, blood loss >200 mL, transfusion, vascular
+      reconstruction, tough pancreas and duct >3 mm
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table S2
+    quote: The number of dissected lymph nodes (>14 vs. ≤14) did not serve as an independent prognostic factor for either
+      OS or RFS in the multivariate analyses (Supplementary Tables S2, S3).
+  notes: Separate univariable tests. Table S2 also shows nonsignificant jaundice (P = 0.083) and poor versus well differentiated
+    tumor (P = 0.051).
+  reported_stats:
+    read_from_figure: true
+    p_age: 0.439
+    p_sex: 0.225
+    p_asa: 0.474
+    p_cardiac: 0.562
+    p_duration: 0.215
+    p_loss: 0.09
+    p_transfusion: 0.5
+    p_reconstruction: 0.623
+    p_texture: 0.554
+    p_duct: 0.094
+  comparison:
+    type: survival
+    comparator:
+      label: respective complementary categories
+  claim_id: PMC13793194.c56
+  context_id: c1
+- subject:
+    kind: other
+    label: other clinical and surgical survival covariates
+    description: Age >60, male sex, ASA III, cardiac disease, duration >360 minutes, blood loss >200 mL, transfusion, vascular
+      reconstruction, tough pancreas and duct >3 mm
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: recurrence-free survival
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table S3
+    quote: The number of dissected lymph nodes (>14 vs. ≤14) did not serve as an independent prognostic factor for either
+      OS or RFS in the multivariate analyses (Supplementary Tables S2, S3).
+  notes: Separate univariable tests. BMI >25 also nonsignificant (P = 0.076).
+  reported_stats:
+    read_from_figure: true
+    p_age: 0.471
+    p_sex: 0.944
+    p_asa: 0.919
+    p_cardiac: 0.545
+    p_duration: 0.19
+    p_loss: 0.078
+    p_transfusion: 0.358
+    p_reconstruction: 0.826
+    p_texture: 0.293
+    p_duct: 0.219
+  comparison:
+    type: survival
+    comparator:
+      label: respective complementary categories
+  claim_id: PMC13793194.c57
+  context_id: c1
+discrepancies:
+- discrepancy_id: d1
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+      figure_or_table: Figure 2
+    quote: 'The achievement rates for each of the seven individual components were as follows: no 30-day mortality, 99.70%;
+      no complications of Clavien-Dindo grade III or higher, 86.53%; no POPF, 89.22%; no PPH, 91.62%; no bile leakage, 92.51%;
+      no 30-day readmission, 98.50%; and no prolonged LOS, <16 days [median (IQR) = 14 (10-16) days, 78.44%].'
+  - locator:
+      section: Results
+      figure_or_table: Figure 2
+    quote: 7, postoperative length of stay (LOS) less than or equal to 75th percentile of the cohort.
+  claim_ids:
+  - PMC13793194.c01
+  - PMC13793194.c02
+- discrepancy_id: d2
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+      figure_or_table: Table 1
+    quote: Jaundice 182 (54.5) 115 (52.3) 76 (58.8) 0.258
+  - locator:
+      section: Results
+      figure_or_table: Table 1
+    quote: Jaundice counts 115 and 76 do not sum to the stated total of 182. The second count is also inconsistent with 58.8%
+      of 114.
+    read_from_figure: true
+  claim_ids: []
+- discrepancy_id: d3
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+      figure_or_table: Table 1
+    quote: Cardiac disease 0.007 Yes 28 (8.4) 12 (5.5) 16 (14.0)
+  - locator:
+      section: Results
+      figure_or_table: Table S4
+    quote: The matched subset lists 90 cardiac cases per arm, exceeding both full-cohort counts. Hypertension and diabetes
+      show similar reversals.
+    read_from_figure: true
+  claim_ids: []
+- discrepancy_id: d4
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+      figure_or_table: Table 2
+    quote: 21.9%, p = 0.003) and a main pancreatic duct (MPD) >3 mm (45.9% vs. 29.8%, p = 0.005).
+  - locator:
+      section: Results
+      figure_or_table: Table 2
+    quote: Main pancreatic duct > 3 mm 148 (44.3) 108 (49.1) 40 (35.1) 0.015
+  claim_ids:
+  - PMC13793194.c08
+- discrepancy_id: d5
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+      figure_or_table: Table 3
+    quote: The univariate logistic regression analysis showed that preexisting cardiac disease [odds ratio (OR) = 0.529, 95%
+      confidence interval (CI) = 0.328-0.855, p = 0.009], operative duration >360 min (OR = 0.353, 95%CI = 0.161-0.776, p
+      = 0.012), intraoperative blood loss >200 ml (OR = 0.477, 95%CI = 0.301-0.755, p = 0.012), a tough or hard pancreatic
+      texture (OR = 2.157, 95%CI = 1.281-3.630, p = 0.004), and MPD >3 mm (OR = 1.784, 95%CI = 1.119-2.845, p = 0.015) were
+      significantly associated with TO.
+  - locator:
+      section: Results
+      figure_or_table: Table 3
+    quote: Operative duration, >360 mins vs. ≤360 mins -0.584 0.558 (0.342-0.909) 0.019 -0.582 0.559 (0.316-0.883) 0.015
+  claim_ids:
+  - PMC13793194.c13
+- discrepancy_id: d6
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+      figure_or_table: Table 3
+    quote: The univariate logistic regression analysis showed that preexisting cardiac disease [odds ratio (OR) = 0.529, 95%
+      confidence interval (CI) = 0.328-0.855, p = 0.009], operative duration >360 min (OR = 0.353, 95%CI = 0.161-0.776, p
+      = 0.012), intraoperative blood loss >200 ml (OR = 0.477, 95%CI = 0.301-0.755, p = 0.012), a tough or hard pancreatic
+      texture (OR = 2.157, 95%CI = 1.281-3.630, p = 0.004), and MPD >3 mm (OR = 1.784, 95%CI = 1.119-2.845, p = 0.015) were
+      significantly associated with TO.
+  - locator:
+      section: Results
+      figure_or_table: Table 3
+    quote: Cardiac disease, yes vs. no -1.040 0.353 (0.161-0.776) 0.009
+  claim_ids:
+  - PMC13793194.c19
+- discrepancy_id: d7
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+      figure_or_table: Table 3
+    quote: Main pancreatic duct diameter, >3 mm vs. ≤3 mm 0.579 1.784 (1.119-2.845) 0.015 0.589 1.837 (1.128-2.990) 0.015
+  - locator:
+      section: Discussion
+    quote: Operative duration >360 min, a soft pancreatic texture, and MPD diameter <3 mm are independent risk factors that
+      reduce TO likelihood.
+  claim_ids:
+  - PMC13793194.c18
+- discrepancy_id: d8
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+      figure_or_table: Figure 3A
+    quote: Conversely, in the non-TO group, the OS rates at the 1-, 3-, and 5-year intervals were 86.0%, 39.7%, and 4.7%,
+      respectively, while the RFS rates were 65.8%, 22.2%, and 0%, respectively.
+  - locator:
+      section: Results
+      figure_or_table: Figure 3A
+    quote: The red OS curve appears near 9% at 60 months, above the 4.7% in prose. The plotted three-year estimates also appear
+      higher than reported.
+    read_from_figure: true
+  claim_ids:
+  - PMC13793194.c22
+- discrepancy_id: d9
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: R0 resection was a significant independent predictor of improved OS (multivariate OR = 0.499, p = 0.011), but was
+      not significantly associated with RFS.
+  - locator:
+      section: Results
+      figure_or_table: Table S2
+    quote: The Cox table labels the estimate as an OR for non-R0 versus R0, 0.499, with B = −0.238. This coefficient does
+      not exponentiate to 0.499.
+    read_from_figure: true
+  claim_ids:
+  - PMC13793194.c32
+- discrepancy_id: d10
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: Adjuvant therapy was strongly associated with better outcomes for both OS (OR = 3.215, p < 0.001) and RFS (OR =
+      2.157, p < 0.001).
+  - locator:
+      section: Results
+      figure_or_table: Tables S2 and S3
+    quote: Cox tables label adjuvant therapy yes versus no estimates above one as ORs, with outcome coding unspecified. Conventional
+      event hazards would imply the opposite direction to the prose.
+    read_from_figure: true
+  claim_ids:
+  - PMC13793194.c40
+  - PMC13793194.c53
+- discrepancy_id: d11
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: The number of dissected lymph nodes (>14 vs. ≤14) did not serve as an independent prognostic factor for either
+      OS or RFS in the multivariate analyses (Supplementary Tables S2, S3).
+  - locator:
+      section: Results
+      figure_or_table: Tables S2 and S3
+    quote: For more than 14 nodes, only univariable estimates are displayed. Multivariable columns are empty.
+    read_from_figure: true
+  claim_ids:
+  - PMC13793194.c41
+  - PMC13793194.c54

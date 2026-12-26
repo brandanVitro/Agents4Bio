@@ -1,0 +1,145 @@
+schema_version: '0.4'
+paper_id: PMC13886190
+models: []
+contexts:
+- context_id: c1
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: pancreas
+    id: UBERON:0001264
+  cell_type: []
+  model_system: human_in_vivo
+  sex: mixed
+  age_or_stage: adult
+  strain_or_population: Chinese borderline resectable pancreatic cancer pilot, 23 men and 7 women, 2022–2024
+  disease_state:
+    kind: disease
+    label: pancreatic cancer
+    id: MONDO:0009831
+- context_id: c2
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: pancreas
+    id: UBERON:0001264
+  cell_type: []
+  model_system: human_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: adult
+  strain_or_population: Tumor specimens in the borderline resectable pilot
+  disease_state:
+    kind: disease
+    label: pancreatic cancer
+    id: MONDO:0009831
+experiments:
+- experiment_id: e1
+  locator: Efficacy, Figure 1, Table 3
+  assay: UNRESOLVED:RECIST v1.1 and clinical follow-up
+  design: non_randomised_intervention
+  context_id: c1
+  reported_n: 30
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+  variable:
+    components:
+    - action: treatment
+      entity:
+        kind: chemical
+        label: tislelizumab
+    - action: treatment
+      entity:
+        kind: chemical
+        label: gemcitabine
+        id: CHEBI:175901
+    - action: treatment
+      entity:
+        kind: chemical
+        label: paclitaxel
+        id: CHEBI:45863
+      detail: albumin bound
+    delivery:
+      mode: systemic
+- experiment_id: e2
+  locator: Efficacy and Figure 1B
+  assay: UNRESOLVED:surgical pathology and follow-up
+  design: non_randomised_intervention
+  context_id: c1
+  reported_n: 24
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+  variable:
+    components:
+    - action: treatment
+      entity:
+        kind: chemical
+        label: tislelizumab
+    - action: treatment
+      entity:
+        kind: chemical
+        label: gemcitabine
+        id: CHEBI:175901
+    - action: treatment
+      entity:
+        kind: chemical
+        label: paclitaxel
+        id: CHEBI:45863
+      detail: albumin bound
+    delivery:
+      mode: systemic
+- experiment_id: e3
+  locator: Table 2
+  assay: UNRESOLVED:univariate Cox regression
+  design: prospective_cohort
+  context_id: c1
+  reported_n: not reported per model
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: e4
+  locator: Figure 2
+  assay: UNRESOLVED:DIA protein profiling
+  design: cross_sectional
+  context_id: c2
+  reported_n: 3 resistant and 3 sensitive
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: e5
+  locator: Figure 3
+  assay: UNRESOLVED:receiver operating characteristic analysis
+  design: in_silico_reanalysis
+  context_id: c2
+  reported_n: not reported for ROC
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+- experiment_id: e6
+  locator: Figure 4
+  assay: UNRESOLVED:immunofluorescence and histology
+  design: cross_sectional
+  context_id: c2
+  reported_n: not reported separately
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: e7
+  locator: Figure 5
+  assay: OBI:0001986
+  design: cross_sectional
+  context_id: c2
+  reported_n: not reported separately
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: e8
+  locator: Figure 6
+  assay: UNRESOLVED:multiplex immunofluorescence
+  design: prospective_cohort
+  context_id: c2
+  reported_n: 3
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited

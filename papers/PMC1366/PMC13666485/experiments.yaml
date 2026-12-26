@@ -1,0 +1,105 @@
+schema_version: '0.4'
+paper_id: PMC13666485
+models: []
+contexts:
+- context_id: c1
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: pancreas
+    id: UBERON:0001264
+  cell_type: []
+  model_system: human_in_vivo
+  sex: mixed
+  age_or_stage: adult
+  strain_or_population: Kagoshima, Japan. Health examinations in 2017 at Izumi, pancreatic cases in 2023–25 at a
+    university hospital. All cancer cases histologically confirmed PDAC, tested after imaging suspicion and before
+    therapy.
+  disease_state: null
+- context_id: c2
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: pancreas
+    id: UBERON:0001264
+  cell_type: []
+  model_system: human_in_vivo
+  sex: male
+  age_or_stage: adult
+  strain_or_population: Kagoshima, Japan. Health examinations in 2017 at Izumi, pancreatic cases in 2023–25 at a
+    university hospital. All cancer cases histologically confirmed PDAC, tested after imaging suspicion and before
+    therapy.
+  disease_state: null
+- context_id: c3
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: pancreas
+    id: UBERON:0001264
+  cell_type: []
+  model_system: human_in_vivo
+  sex: female
+  age_or_stage: adult
+  strain_or_population: Kagoshima, Japan. Health examinations in 2017 at Izumi, pancreatic cases in 2023–25 at a
+    university hospital. All cancer cases histologically confirmed PDAC, tested after imaging suspicion and before
+    therapy.
+  disease_state: null
+experiments:
+- experiment_id: e1
+  locator: Tables 1–3 and Figure 2
+  assay: UNRESOLVED:acetaldehyde breath test by gas chromatography
+  design: case_control
+  context_id: c1
+  reported_n: 483 enrolled (287 checkup, 131 benign, 65 cancer). Models use available complete cases, with five
+    benign alcohol histories missing from categories.
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: e2
+  locator: Table 2 and Supplementary Table S1
+  assay: UNRESOLVED:sex-stratified acetaldehyde breath test
+  design: case_control
+  context_id: c2
+  reported_n: 177 checkup, 51 benign, 39 cancer before complete-case exclusions
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: e3
+  locator: Table 2 and Supplementary Table S1
+  assay: UNRESOLVED:sex-stratified acetaldehyde breath test
+  design: case_control
+  context_id: c3
+  reported_n: 110 checkup, 80 benign, 26 cancer before complete-case exclusions
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: e4
+  locator: Table S3A
+  assay: UNRESOLVED:complete-case acetaldehyde breath test sensitivity analysis
+  design: case_control
+  context_id: c1
+  reported_n: 287 checkup, 71 IPMN, 65 cancer
+  reported_unit: patient
+  data_availability:
+    kind: supplementary_table
+    accession_or_file: jcm-4523594-supplementary.xlsx
+- experiment_id: e5
+  locator: Table S3B
+  assay: UNRESOLVED:complete-case acetaldehyde breath test sensitivity analysis
+  design: case_control
+  context_id: c1
+  reported_n: 287 checkup, 55 non-IPMN benign, 65 cancer
+  reported_unit: patient
+  data_availability:
+    kind: supplementary_table
+    accession_or_file: jcm-4523594-supplementary.xlsx
+- experiment_id: e6
+  locator: Table S4
+  assay: UNRESOLVED:complete-case acetaldehyde breath test sensitivity analysis
+  design: case_control
+  context_id: c1
+  reported_n: 50 checkup at least 60 years old, 126 benign, 65 cancer
+  reported_unit: patient
+  data_availability:
+    kind: supplementary_table
+    accession_or_file: jcm-4523594-supplementary.xlsx

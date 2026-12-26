@@ -1,0 +1,2235 @@
+schema_version: '0.4'
+paper_id: PMC13762233
+claims:
+- subject:
+    kind: other
+    label: baseline clinical characteristics and CEA and PNI
+    description: Age, sex, ECOG, HbA1c above 8%, CEA and PNI
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: initial resectability category
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: As shown in Table 1, no significant differences were observed among the four groups in age, sex, ECOG-PS, the prevalence
+      of poorly controlled diabetes mellitus (HbA1c > 8.0%), pretreatment CEA levels, or pretreatment PNI.
+  notes: Order is resectable (49), biological borderline (24), portal venous (43), arterial (90). Global test only. Separate
+    comparisons, 39 HbA1c values missing.
+  reported_stats:
+    read_from_figure: true
+    p_age: 0.515
+    p_sex: 0.43
+    p_ecog: 0.591
+    p_hba1c: 0.738
+    p_cea: 0.204
+    p_pni: 0.745
+  comparison:
+    type: multi_level
+  claim_id: PMC13762233.c01
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: tumor location
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: initial resectability category
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: In contrast, tumor location differed significantly among the groups (p = 0.025), with pancreatic head tumors being
+      more frequent in the anatomical BR groups.
+  notes: Order is resectable (49), biological borderline (24), portal venous (43), arterial (90). Global test only. Head counts,
+    more frequent with anatomical borderline disease.
+  reported_stats:
+    resectable: 32
+    biological: 18
+    venous: 41
+    arterial: 72
+    p_value: 0.025
+  comparison:
+    type: multi_level
+    time:
+      label: before CRT
+  claim_id: PMC13762233.c02
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: serum CA19-9
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: initial resectability category
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Pretreatment CA19-9 levels were significantly higher in the biological BR group than in the other groups (p < 0.001),
+      whereas tumor size before CRT was larger in the anatomical BR groups (p < 0.001).
+  notes: Order is resectable (49), biological borderline (24), portal venous (43), arterial (90). Global test only. Median
+    U/mL. Initial CA19-9 partly defines these groups. Lewis status unavailable.
+  reported_stats:
+    resectable: 77.5
+    biological: 1234.7
+    venous: 173
+    arterial: 223.5
+    p_value:
+      value: 0.001
+      relation: below
+  comparison:
+    type: multi_level
+    time:
+      label: before CRT
+  claim_id: PMC13762233.c03
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: serum CA19-9
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: initial resectability category
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Similar differences were observed after CRT, with higher CA19-9 levels in the biological BR group and larger tumor
+      sizes in the anatomical BR groups (both p < 0.001).
+  notes: Order is resectable (49), biological borderline (24), portal venous (43), arterial (90). Global test only. Median
+    U/mL. Lower in all groups with biological borderline still highest.
+  reported_stats:
+    resectable: 30.5
+    biological: 141.2
+    venous: 31.8
+    arterial: 58.8
+    p_value:
+      value: 0.001
+      relation: below
+  comparison:
+    type: multi_level
+    time:
+      label: after CRT
+  claim_id: PMC13762233.c04
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: tumor size
+    id: EFO:0004134
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: initial resectability category
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Pretreatment CA19-9 levels were significantly higher in the biological BR group than in the other groups (p < 0.001),
+      whereas tumor size before CRT was larger in the anatomical BR groups (p < 0.001).
+  notes: Order is resectable (49), biological borderline (24), portal venous (43), arterial (90). Global test only. Median
+    mm, larger with anatomical involvement.
+  reported_stats:
+    resectable: 23.5
+    biological: 26.8
+    venous: 30.8
+    arterial: 31.8
+    p_value:
+      value: 0.001
+      relation: below
+  comparison:
+    type: multi_level
+    time:
+      label: before CRT
+  claim_id: PMC13762233.c05
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: tumor size
+    id: EFO:0004134
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: initial resectability category
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Similar differences were observed after CRT, with higher CA19-9 levels in the biological BR group and larger tumor
+      sizes in the anatomical BR groups (both p < 0.001).
+  notes: Order is resectable (49), biological borderline (24), portal venous (43), arterial (90). Global test only. Median
+    mm, larger with anatomical involvement.
+  reported_stats:
+    resectable: 21.8
+    biological: 23.2
+    venous: 27.3
+    arterial: 30.3
+    p_value:
+      value: 0.001
+      relation: below
+  comparison:
+    type: multi_level
+    time:
+      label: after CRT
+  claim_id: PMC13762233.c06
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: surgical resection rate
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: initial resectability category
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: The resection rates differed significantly among the groups (p = 0.004). The resection rate of biological BR was
+      83.3% and similar to that of R (85.7%). Anatomical BR had lower resection rate (69.8% for BR-PV and 55.6% for BR-A),
+      compared to biological BR.
+  notes: Order is resectable (49), biological borderline (24), portal venous (43), arterial (90). Global test only. Percent
+    resected. Figure 1 confirms counts of 42, 20, 30 and 50.
+  reported_stats:
+    resectable: 85.7
+    biological: 83.3
+    venous: 69.8
+    arterial: 55.6
+    p_value: 0.004
+  comparison:
+    type: multi_level
+    time:
+      label: after CRT
+  claim_id: PMC13762233.c07
+  context_id: c1
+- subject:
+    kind: other
+    label: post-CRT CEA and PNI
+    description: Serum carcinoembryonic antigen and prognostic nutritional index
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: initial resectability category
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: CEA, ng/mL 2.9 [1.7-4.0] 4.0 [2.5-5.6] 2.7 [1.7-4.9] 3.2 [2.4-5.2] 0.133 PNI 43.8 [40.1-45.7] 44.0 [40.3-46.6]
+      41.5 [38.4-44.2] 39.4 [36.9-42.7] 0.252
+  notes: Order is resectable (49), biological borderline (24), portal venous (43), arterial (90). Global test only. Separate
+    tests.
+  reported_stats:
+    read_from_figure: true
+    p_cea: 0.133
+    p_pni: 0.252
+  comparison:
+    type: multi_level
+    time:
+      label: after CRT
+  claim_id: PMC13762233.c08
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: initial resectability category
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2
+    quote: The median OS was 59 months in patients with R disease, 22 months in those with biological BR, 22 months in those
+      with BR-PV, and 21 months in those with BR-A. The corresponding 5-year OS rates were 48.0%, 19.7%, 28.2%, and 19.2%,
+      respectively. In Figure 2, OS differed significantly among the four groups (p = 0.002), with patients with R disease
+      showing more favorable survival than those with BR disease.
+  notes: Order is resectable (49), biological borderline (24), portal venous (43), arterial (90). Global test only. Median
+    from CRT start, best for resectable disease. Median survivor follow-up 62.5 months.
+  reported_stats:
+    resectable_months: 59
+    biological_months: 22
+    venous_months: 22
+    arterial_months: 21
+    resectable_5y_percent: 48
+    biological_5y_percent: 19.7
+    venous_5y_percent: 28.2
+    arterial_5y_percent: 19.2
+    p_value: 0.002
+  comparison:
+    type: multi_level
+  claim_id: PMC13762233.c09
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: borderline resectability subtype
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2
+    quote: In contrast, OS did not differ significantly across the three BR subgroups (overall log-rank test, p = 0.760).
+  notes: Overall log-rank across borderline subgroups only.
+  reported_stats:
+    p_value: 0.76
+    n: 157
+  comparison:
+    type: multi_level
+  claim_id: PMC13762233.c10
+  context_id: c1
+- subject:
+    kind: exposure
+    label: portal venous borderline
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure 2
+    quote: In Cox regression analysis among the 157 patients with BR-PDAC, the HRs for OS were 0.908 (95% CI, 0.598-1.378)
+      for BR-PV and 0.858 (95% CI, 0.518-1.423) for biological BR, using BR-A as the reference group.
+  notes: Confidence interval includes one. No separate P value supplied.
+  reported_stats:
+    hazard_ratio: 0.908
+    ci:
+      low: 0.598
+      high: 1.378
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: arterial borderline
+  claim_id: PMC13762233.c11
+  context_id: c1
+- subject:
+    kind: exposure
+    label: biological borderline
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure 2
+    quote: In Cox regression analysis among the 157 patients with BR-PDAC, the HRs for OS were 0.908 (95% CI, 0.598-1.378)
+      for BR-PV and 0.858 (95% CI, 0.518-1.423) for biological BR, using BR-A as the reference group.
+  notes: Confidence interval includes one. No separate P value supplied.
+  reported_stats:
+    hazard_ratio: 0.858
+    ci:
+      low: 0.518
+      high: 1.423
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: arterial borderline
+  claim_id: PMC13762233.c12
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: resection in all borderline
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3A
+    quote: Among patients with BR-PDAC, surgical resection after CRT was associated with longer OS (median OS, 35 vs. 13 months
+      in resected and unresected patients, respectively). The 3- and 5-year OS rates in the resected group were 50.0% and
+      33.8%, respectively, whereas the 3-year OS rate in the unresected group was 6.4% and no patient survived beyond 5 years
+      (p < 0.001, Figure 3A).
+  notes: From CRT initiation. Unresected 5-year value printed NR, no survival beyond five years reported. Selection and immortal
+    time may contribute.
+  reported_stats:
+    n_resected: 100
+    n_unresected: 57
+    median_months: 35
+    unresected_months: 13
+    resected_5y_percent: 33.8
+    p_value:
+      value: 0.001
+      relation: below
+    resected_3y_percent: 50
+    unresected_3y_percent: 6.4
+  comparison:
+    type: survival
+    comparator:
+      label: unresected in same stratum
+  claim_id: PMC13762233.c13
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: resection in biological borderline
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3B
+    quote: Median OS was 34 versus 9 months in biological BR, 39 versus 13 months in BR-PV, and 32 versus 13 months in BR-A
+      for resected versus non-resected patients, respectively (all p < 0.001).
+  notes: From CRT initiation. Unresected 5-year value printed NR, no survival beyond five years reported. Selection and immortal
+    time may contribute.
+  reported_stats:
+    n_resected: 20
+    n_unresected: 4
+    median_months: 34
+    unresected_months: 9
+    resected_5y_percent: 23.6
+    p_value:
+      value: 0.001
+      relation: below
+  comparison:
+    type: survival
+    comparator:
+      label: unresected in same stratum
+  claim_id: PMC13762233.c14
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: resection in portal venous borderline
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3C
+    quote: Median OS was 34 versus 9 months in biological BR, 39 versus 13 months in BR-PV, and 32 versus 13 months in BR-A
+      for resected versus non-resected patients, respectively (all p < 0.001).
+  notes: From CRT initiation. Unresected 5-year value printed NR, no survival beyond five years reported. Selection and immortal
+    time may contribute.
+  reported_stats:
+    n_resected: 30
+    n_unresected: 13
+    median_months: 39
+    unresected_months: 13
+    resected_5y_percent: 38.5
+    p_value:
+      value: 0.001
+      relation: below
+  comparison:
+    type: survival
+    comparator:
+      label: unresected in same stratum
+  claim_id: PMC13762233.c15
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: resection in arterial borderline
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3D
+    quote: Median OS was 34 versus 9 months in biological BR, 39 versus 13 months in BR-PV, and 32 versus 13 months in BR-A
+      for resected versus non-resected patients, respectively (all p < 0.001).
+  notes: From CRT initiation. Unresected 5-year value printed NR, no survival beyond five years reported. Selection and immortal
+    time may contribute.
+  reported_stats:
+    n_resected: 50
+    n_unresected: 40
+    median_months: 32
+    unresected_months: 13
+    resected_5y_percent: 34.3
+    p_value:
+      value: 0.001
+      relation: below
+  comparison:
+    type: survival
+    comparator:
+      label: unresected in same stratum
+  claim_id: PMC13762233.c16
+  context_id: c1
+- subject:
+    kind: exposure
+    label: time-dependent resection
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table S2
+    quote: To account for differences in background characteristics and immortal time bias, a time-dependent Cox regression
+      analysis with post-CRT reassessment as the time origin was performed in all 157 patients with BR-PDAC (128 deaths).
+      Surgical resection remained significantly associated with a lower hazard of death in both the unadjusted analysis (HR
+      0.263, 95% CI, 0.177-0.392, p < 0.001) and the multivariable analysis adjusted for age, post-CRT CA19-9, post-CRT tumor
+      size, and BR classification (adjusted HR 0.270, 95% CI, 0.172-0.425, p < 0.001; Table S2).
+  notes: Time origin reset to post-CRT reassessment. 128 deaths. Residual confounding by operability remains.
+  reported_stats:
+    hazard_ratio: 0.263
+    ci:
+      low: 0.177
+      high: 0.392
+      level: 95
+    p_value:
+      value: 0.001
+      relation: below
+  comparison:
+    type: survival
+    comparator:
+      label: before or without resection
+  claim_id: PMC13762233.c17
+  context_id: c1
+- subject:
+    kind: exposure
+    label: time-dependent resection
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table S2
+    quote: To account for differences in background characteristics and immortal time bias, a time-dependent Cox regression
+      analysis with post-CRT reassessment as the time origin was performed in all 157 patients with BR-PDAC (128 deaths).
+      Surgical resection remained significantly associated with a lower hazard of death in both the unadjusted analysis (HR
+      0.263, 95% CI, 0.177-0.392, p < 0.001) and the multivariable analysis adjusted for age, post-CRT CA19-9, post-CRT tumor
+      size, and BR classification (adjusted HR 0.270, 95% CI, 0.172-0.425, p < 0.001; Table S2).
+  notes: Time origin reset to post-CRT reassessment. 128 deaths. Residual confounding by operability remains.
+  reported_stats:
+    hazard_ratio: 0.27
+    ci:
+      low: 0.172
+      high: 0.425
+      level: 95
+    p_value:
+      value: 0.001
+      relation: below
+  comparison:
+    type: survival
+    comparator:
+      label: before or without resection
+    adjusted_for:
+    - label: age
+    - label: ordinal borderline category
+    - label: log post-CRT CA19-9
+    - label: post-CRT tumor size
+  claim_id: PMC13762233.c18
+  context_id: c1
+- subject:
+    kind: phenotype
+    label: age
+    id: EFO:0000246
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table S2
+    quote: Surgical resection remained significantly associated with a lower hazard of death in both the unadjusted analysis
+      (HR 0.263, 95% CI, 0.177-0.392, p < 0.001) and the multivariable analysis adjusted for age, post-CRT CA19-9, post-CRT
+      tumor size, and BR classification (adjusted HR 0.270, 95% CI, 0.172-0.425, p < 0.001; Table S2).
+  notes: From reassessment, 128 deaths. Per year.
+  reported_stats:
+    hazard_ratio: 1.004
+    ci:
+      low: 0.985
+      high: 1.023
+      level: 95
+    p_value: 0.694
+    read_from_figure: true
+  comparison:
+    type: survival
+    adjusted_for:
+    - label: time-dependent resection
+    - label: ordinal borderline category
+    - label: log post-CRT CA19-9
+    - label: post-CRT tumor size
+  claim_id: PMC13762233.c19
+  context_id: c1
+- subject:
+    kind: exposure
+    label: borderline resectability subtype
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table S2
+    quote: Surgical resection remained significantly associated with a lower hazard of death in both the unadjusted analysis
+      (HR 0.263, 95% CI, 0.177-0.392, p < 0.001) and the multivariable analysis adjusted for age, post-CRT CA19-9, post-CRT
+      tumor size, and BR classification (adjusted HR 0.270, 95% CI, 0.172-0.425, p < 0.001; Table S2).
+  notes: From reassessment, 128 deaths. Arterial 0, venous 1, biological 2.
+  reported_stats:
+    hazard_ratio: 1.238
+    ci:
+      low: 0.701
+      high: 2.187
+      level: 95
+    p_value: 0.463
+    read_from_figure: true
+  comparison:
+    type: survival
+    adjusted_for:
+    - label: time-dependent resection
+    - label: age
+    - label: log post-CRT CA19-9
+    - label: post-CRT tumor size
+  claim_id: PMC13762233.c20
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: serum CA19-9
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table S2
+    quote: Surgical resection remained significantly associated with a lower hazard of death in both the unadjusted analysis
+      (HR 0.263, 95% CI, 0.177-0.392, p < 0.001) and the multivariable analysis adjusted for age, post-CRT CA19-9, post-CRT
+      tumor size, and BR classification (adjusted HR 0.270, 95% CI, 0.172-0.425, p < 0.001; Table S2).
+  notes: From reassessment, 128 deaths. Post-CRT per natural log unit.
+  reported_stats:
+    hazard_ratio: 1.017
+    ci:
+      low: 0.93
+      high: 1.112
+      level: 95
+    p_value: 0.716
+    read_from_figure: true
+  comparison:
+    type: survival
+    adjusted_for:
+    - label: time-dependent resection
+    - label: age
+    - label: ordinal borderline category
+    - label: post-CRT tumor size
+  claim_id: PMC13762233.c21
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: tumor size
+    id: EFO:0004134
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table S2
+    quote: Surgical resection remained significantly associated with a lower hazard of death in both the unadjusted analysis
+      (HR 0.263, 95% CI, 0.177-0.392, p < 0.001) and the multivariable analysis adjusted for age, post-CRT CA19-9, post-CRT
+      tumor size, and BR classification (adjusted HR 0.270, 95% CI, 0.172-0.425, p < 0.001; Table S2).
+  notes: From reassessment, 128 deaths. Post-CRT per mm.
+  reported_stats:
+    hazard_ratio: 1.003
+    ci:
+      low: 0.985
+      high: 1.021
+      level: 95
+    p_value: 0.761
+    read_from_figure: true
+  comparison:
+    type: survival
+    adjusted_for:
+    - label: time-dependent resection
+    - label: age
+    - label: ordinal borderline category
+    - label: log post-CRT CA19-9
+  claim_id: PMC13762233.c22
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: recurrence-free survival
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: borderline resectability subtype
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4
+    quote: The median RFS was 10 months for biological BR, 53 months for BR-PV, and 14 months for BR-A, with corresponding
+      5-year RFS rates of 18.0%, 45.4%, and 26.1%, respectively. Postoperative RFS did not differ significantly across the
+      three groups (overall log-rank test, p = 0.144; Figure 4).
+  notes: Surgery to recurrence or death. Medians and rates follow prose and inset. Dashed and dash-dot curves appear exchanged
+    relative to legend.
+  reported_stats:
+    biological_months: 10
+    venous_months: 53
+    arterial_months: 14
+    biological_5y_percent: 18
+    venous_5y_percent: 45.4
+    arterial_5y_percent: 26.1
+    p_value: 0.144
+  comparison:
+    type: multi_level
+  claim_id: PMC13762233.c23
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: first recurrence site distribution
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: pancreatic ductal adenocarcinoma
+    id: MONDO:0005184
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table S3
+    quote: Among patients who developed recurrence after resection, the most common sites of first recurrence were the liver
+      and lung (25.8% each), followed by the peritoneum (19.4%), local recurrence (11.3%), other sites (8.1%), and simultaneous
+      recurrence at multiple sites (9.7%; Table S3). Recurrence sites could not be determined in three patients who received
+      treatment at other institutions.
+  notes: Among resected borderline patients, liver and lung each account for 25.8% of known sites. Three sites unknown.
+  reported_stats:
+    recurrences: 65
+    known_sites: 62
+    liver: 16
+    lung: 16
+    peritoneum: 12
+    local: 7
+    other: 5
+    multiple: 6
+  claim_id: PMC13762233.c24
+  context_id: c1
+- subject:
+    kind: phenotype
+    label: age
+    id: EFO:0000246
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: subsequent resection of borderline disease
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Patients who underwent resection were younger than those who did not (median, 68 vs. 71 years, p = 0.034), whereas
+      sex, ECOG performance status, and PNI (before CRT) were comparable (Table 2).
+  notes: 100 versus 57. Medians in years. Between-group test. CA19-9 fell in both groups and size fell mainly among resected
+    patients.
+  reported_stats:
+    resected_median: 68
+    unresected_median: 71
+    p_value: 0.034
+    read_from_figure: false
+  comparison:
+    type: two_group
+    time:
+      label: at diagnosis
+    comparator:
+      label: unresected
+  claim_id: PMC13762233.c25
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: serum CA19-9
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: subsequent resection of borderline disease
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Before GS-CRT, tumor markers and tumor size tended to be lower in the resected group without reaching significance
+      (CA19-9, 348.0 vs. 603.0 U/mL, p = 0.064; tumor size, 30.4 vs.
+  notes: 100 versus 57. Medians in U/mL. Between-group test. CA19-9 fell in both groups and size fell mainly among resected
+    patients.
+  reported_stats:
+    resected_median: 348
+    unresected_median: 603
+    p_value: 0.064
+    read_from_figure: false
+  comparison:
+    type: two_group
+    time:
+      label: before CRT
+    comparator:
+      label: unresected
+  claim_id: PMC13762233.c26
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: tumor size
+    id: EFO:0004134
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: subsequent resection of borderline disease
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: 603.0 U/mL, p = 0.064; tumor size, 30.4 vs. 32.7 mm, p = 0.090).
+  notes: 100 versus 57. Medians in mm. Between-group test. CA19-9 fell in both groups and size fell mainly among resected
+    patients.
+  reported_stats:
+    resected_median: 30.4
+    unresected_median: 32.7
+    p_value: 0.09
+    read_from_figure: false
+  comparison:
+    type: two_group
+    time:
+      label: before CRT
+    comparator:
+      label: unresected
+  claim_id: PMC13762233.c27
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: serum CA19-9
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: subsequent resection of borderline disease
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: CA19-9 decreased in both groups but remained higher in the unresected group (48.0 vs. 153.9 U/mL, p < 0.001).
+  notes: 100 versus 57. Medians in U/mL. Between-group test. CA19-9 fell in both groups and size fell mainly among resected
+    patients.
+  reported_stats:
+    resected_median: 48
+    unresected_median: 153.9
+    p_value:
+      value: 0.001
+      relation: below
+    read_from_figure: false
+  comparison:
+    type: two_group
+    time:
+      label: after CRT
+    comparator:
+      label: unresected
+  claim_id: PMC13762233.c28
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: tumor size
+    id: EFO:0004134
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: subsequent resection of borderline disease
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: After GS-CRT, tumor size decreased in the resected group but not in the unresected group (26.4 vs. 32.6 mm, p <
+      0.001).
+  notes: 100 versus 57. Medians in mm. Between-group test. CA19-9 fell in both groups and size fell mainly among resected
+    patients.
+  reported_stats:
+    resected_median: 26.4
+    unresected_median: 32.6
+    p_value:
+      value: 0.001
+      relation: below
+    read_from_figure: false
+  comparison:
+    type: two_group
+    time:
+      label: after CRT
+    comparator:
+      label: unresected
+  claim_id: PMC13762233.c29
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: prognostic nutritional index
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: subsequent resection of borderline disease
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: The post-CRT PNI was also higher in the resected group (41.9 vs. 40.0, p = 0.014).
+  notes: 100 versus 57. Medians in points. Between-group test. CA19-9 fell in both groups and size fell mainly among resected
+    patients.
+  reported_stats:
+    resected_median: 41.9
+    unresected_median: 40
+    p_value: 0.014
+    read_from_figure: false
+  comparison:
+    type: two_group
+    time:
+      label: after CRT
+    comparator:
+      label: unresected
+  claim_id: PMC13762233.c30
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: serum carcinoembryonic antigen measurement
+    id: EFO:0005760
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: subsequent resection of borderline disease
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: CEA, ng/mL 3.0 [2.0-5.1] 3.9 [2.7-5.8] 0.043
+  notes: 100 versus 57. Medians in ng/mL. Between-group test. CA19-9 fell in both groups and size fell mainly among resected
+    patients.
+  reported_stats:
+    resected_median: 3
+    unresected_median: 3.9
+    p_value: 0.043
+    read_from_figure: true
+  comparison:
+    type: two_group
+    time:
+      label: after CRT
+    comparator:
+      label: unresected
+  claim_id: PMC13762233.c31
+  context_id: c1
+- subject:
+    kind: other
+    label: clinical characteristics, CEA and PNI before CRT
+    description: Sex, ECOG, location, HbA1c above 8%, CEA, PNI
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: subsequent resection of borderline disease
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: 71 years, p = 0.034), whereas sex, ECOG performance status, and PNI (before CRT) were comparable (Table 2).
+  notes: Separate comparisons, 27 missing HbA1c measurements.
+  reported_stats:
+    read_from_figure: true
+    p_sex: 0.811
+    p_ecog: 0.837
+    p_location: 0.532
+    p_hba1c: 0.678
+    p_cea: 0.104
+    p_pni: 0.491
+  comparison:
+    type: two_group
+    comparator:
+      label: unresected
+  claim_id: PMC13762233.c32
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: post-CRT neutrophil × lymphocyte / monocyte count
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: In the multivariable analysis using forward stepwise selection, only post-CRT NL/M was retained in the final model
+      (HR 1.020, 95% CI 1.005-1.035, p = 0.009), while NL/M was not significant when the four variables were entered simultaneously
+      (HR 1.013, 95% CI 0.996-1.030, p = 0.137, Table 3).
+  notes: Per 1000. Sole variable retained after forward selection from four candidates, same estimate as univariable S1 and
+    S4. 68 deaths among 94 with counts. Index chosen after screening.
+  reported_stats:
+    hazard_ratio: 1.02
+    ci:
+      low: 1.005
+      high: 1.035
+      level: 95
+    p_value: 0.009
+  comparison:
+    type: survival
+  claim_id: PMC13762233.c33
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: post-CRT neutrophil × lymphocyte / monocyte count
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: In the multivariable analysis using forward stepwise selection, only post-CRT NL/M was retained in the final model
+      (HR 1.020, 95% CI 1.005-1.035, p = 0.009), while NL/M was not significant when the four variables were entered simultaneously
+      (HR 1.013, 95% CI 0.996-1.030, p = 0.137, Table 3).
+  notes: Full enter model, 68 deaths. NL/M time dependence P = 0.010, nonlinearity P = 0.054. NL/M per 1000, CA19-9 per natural
+    log unit.
+  reported_stats:
+    hazard_ratio: 1.013
+    ci:
+      low: 0.996
+      high: 1.03
+      level: 95
+    p_value: 0.137
+  comparison:
+    type: survival
+    adjusted_for:
+    - label: log post-CRT CA19-9
+    - label: positive margin
+    - label: Evans grade ≥III
+  claim_id: PMC13762233.c34
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: log post-CRT CA19-9
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: CA19-9, per 1-unit increase in ln[CA19-9] - - 0.971 (0.850-1.109) 0.661 1.003 (0.879-1.145) 0.966
+  notes: Full enter model, 68 deaths. NL/M time dependence P = 0.010, nonlinearity P = 0.054. NL/M per 1000, CA19-9 per natural
+    log unit.
+  reported_stats:
+    hazard_ratio: 0.971
+    ci:
+      low: 0.85
+      high: 1.109
+      level: 95
+    p_value: 0.661
+    read_from_figure: true
+  comparison:
+    type: survival
+    adjusted_for:
+    - label: post-CRT neutrophil × lymphocyte / monocyte count
+    - label: positive margin
+    - label: Evans grade ≥III
+  claim_id: PMC13762233.c35
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: positive margin
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Margin positive resection - - 1.753 (0.675-4.555) 0.249 1.740 (0.711-4.256) 0.225
+  notes: Full enter model, 68 deaths. NL/M time dependence P = 0.010, nonlinearity P = 0.054. NL/M per 1000, CA19-9 per natural
+    log unit.
+  reported_stats:
+    hazard_ratio: 1.753
+    ci:
+      low: 0.675
+      high: 4.555
+      level: 95
+    p_value: 0.249
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: negative margin
+    adjusted_for:
+    - label: post-CRT neutrophil × lymphocyte / monocyte count
+    - label: log post-CRT CA19-9
+    - label: Evans grade ≥III
+  claim_id: PMC13762233.c36
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: Evans grade ≥III
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Evans grade ≥III - - 0.643 (0.376-1.098) 0.105 0.647 (0.377-1.109) 0.113
+  notes: Full enter model, 68 deaths. NL/M time dependence P = 0.010, nonlinearity P = 0.054. NL/M per 1000, CA19-9 per natural
+    log unit.
+  reported_stats:
+    hazard_ratio: 0.643
+    ci:
+      low: 0.376
+      high: 1.098
+      level: 95
+    p_value: 0.105
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: Evans grade below III
+    adjusted_for:
+    - label: post-CRT neutrophil × lymphocyte / monocyte count
+    - label: log post-CRT CA19-9
+    - label: positive margin
+  claim_id: PMC13762233.c37
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: post-CRT neutrophil × lymphocyte / monocyte count
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: A sensitivity analysis was performed after excluding one patient with an extreme NL/M value of 106.6 × 103 (neutrophil
+      count 2600/µL, lymphocyte count 410/µL, and monocyte count 10/µL, Figure S2). Post-CRT NL/M was significantly associated
+      with OS in the enter-method model (HR 1.077, 95% CI 1.027-1.130, p = 0.002, Table 3).
+  notes: Enter model without NL/M 106.6 × 1000, 67 deaths. NL/M time dependence P = 0.447, nonlinearity P = 0.925. NL/M per
+    1000, CA19-9 per natural log unit.
+  reported_stats:
+    hazard_ratio: 1.077
+    ci:
+      low: 1.027
+      high: 1.13
+      level: 95
+    p_value: 0.002
+  comparison:
+    type: survival
+    adjusted_for:
+    - label: log post-CRT CA19-9
+    - label: positive margin
+    - label: Evans grade ≥III
+  claim_id: PMC13762233.c38
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: log post-CRT CA19-9
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: CA19-9, per 1-unit increase in ln[CA19-9] - - 0.971 (0.850-1.109) 0.661 1.003 (0.879-1.145) 0.966
+  notes: Enter model without NL/M 106.6 × 1000, 67 deaths. NL/M time dependence P = 0.447, nonlinearity P = 0.925. NL/M per
+    1000, CA19-9 per natural log unit.
+  reported_stats:
+    hazard_ratio: 1.003
+    ci:
+      low: 0.879
+      high: 1.145
+      level: 95
+    p_value: 0.966
+    read_from_figure: true
+  comparison:
+    type: survival
+    adjusted_for:
+    - label: post-CRT neutrophil × lymphocyte / monocyte count
+    - label: positive margin
+    - label: Evans grade ≥III
+  claim_id: PMC13762233.c39
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: positive margin
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Margin positive resection - - 1.753 (0.675-4.555) 0.249 1.740 (0.711-4.256) 0.225
+  notes: Enter model without NL/M 106.6 × 1000, 67 deaths. NL/M time dependence P = 0.447, nonlinearity P = 0.925. NL/M per
+    1000, CA19-9 per natural log unit.
+  reported_stats:
+    hazard_ratio: 1.74
+    ci:
+      low: 0.711
+      high: 4.256
+      level: 95
+    p_value: 0.225
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: negative margin
+    adjusted_for:
+    - label: post-CRT neutrophil × lymphocyte / monocyte count
+    - label: log post-CRT CA19-9
+    - label: Evans grade ≥III
+  claim_id: PMC13762233.c40
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: Evans grade ≥III
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Evans grade ≥III - - 0.643 (0.376-1.098) 0.105 0.647 (0.377-1.109) 0.113
+  notes: Enter model without NL/M 106.6 × 1000, 67 deaths. NL/M time dependence P = 0.447, nonlinearity P = 0.925. NL/M per
+    1000, CA19-9 per natural log unit.
+  reported_stats:
+    hazard_ratio: 0.647
+    ci:
+      low: 0.377
+      high: 1.109
+      level: 95
+    p_value: 0.113
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: Evans grade below III
+    adjusted_for:
+    - label: post-CRT neutrophil × lymphocyte / monocyte count
+    - label: log post-CRT CA19-9
+    - label: positive margin
+  claim_id: PMC13762233.c41
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: positive margin
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table S4
+    quote: The results of the univariable analysis are shown in Table S4.
+  notes: Univariable in resected borderline cases, 68 deaths. Association attenuated in enter models.
+  reported_stats:
+    hazard_ratio: 2.543
+    ci:
+      low: 1.134
+      high: 5.7
+      level: 95
+    p_value: 0.023
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: negative margin
+  claim_id: PMC13762233.c42
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: Evans grade ≥III
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table S4
+    quote: The results of the univariable analysis are shown in Table S4.
+  notes: Univariable in resected borderline cases, 68 deaths. Association attenuated in enter models.
+  reported_stats:
+    hazard_ratio: 0.61
+    ci:
+      low: 0.378
+      high: 0.986
+      level: 95
+    p_value: 0.044
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: Evans grade below III
+  claim_id: PMC13762233.c43
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: post-CRT lymphocyte to monocyte ratio
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: both
+  locator:
+    section: Discussion
+    figure_or_table: Table S1
+    quote: Among the conventional peripheral blood cell-based indices (NLR, LMR, and SIRI), only the post-CRT LMR was significantly
+      associated with OS in the univariable analysis (HR 1.046, p = 0.034), although its association was weaker than that
+      of NL/M (HR 1.020, p = 0.009) (Table S1).
+  notes: Per unit, univariable, resected borderline patients.
+  reported_stats:
+    hazard_ratio: 1.046
+    ci:
+      low: 1.004
+      high: 1.091
+      level: 95
+    p_value: 0.034
+  comparison:
+    type: survival
+  claim_id: PMC13762233.c44
+  context_id: c1
+- subject:
+    kind: other
+    label: blood indices before CRT
+    description: NL/M, SIRI, LM/N, NLR and LMR
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: figure
+  locator:
+    section: Discussion
+    figure_or_table: Table S1
+    quote: Among the conventional peripheral blood cell-based indices (NLR, LMR, and SIRI), only the post-CRT LMR was significantly
+      associated with OS in the univariable analysis (HR 1.046, p = 0.034), although its association was weaker than that
+      of NL/M (HR 1.020, p = 0.009) (Table S1).
+  notes: Separate univariable tests in resected borderline patients. Three-count indices per 1000.
+  reported_stats:
+    read_from_figure: true
+    nlm_hr: 0.99
+    nlm_p: 0.613
+    siri_hr: 1.05
+    siri_p: 0.689
+    lmn_hr: 3.462
+    lmn_p: 0.121
+    nlr_hr: 0.934
+    nlr_p: 0.462
+    lmr_hr: 0.952
+    lmr_p: 0.441
+  comparison:
+    type: survival
+  claim_id: PMC13762233.c45
+  context_id: c1
+- subject:
+    kind: other
+    label: blood indices after CRT
+    description: SIRI, LM/N and NLR
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: figure
+  locator:
+    section: Discussion
+    figure_or_table: Table S1
+    quote: Among the conventional peripheral blood cell-based indices (NLR, LMR, and SIRI), only the post-CRT LMR was significantly
+      associated with OS in the univariable analysis (HR 1.046, p = 0.034), although its association was weaker than that
+      of NL/M (HR 1.020, p = 0.009) (Table S1).
+  notes: Separate univariable tests in resected borderline patients. Three-count indices per 1000.
+  reported_stats:
+    read_from_figure: true
+    siri_hr: 0.984
+    siri_p: 0.635
+    lmn_hr: 1.11
+    lmn_p: 0.877
+    nlr_hr: 0.99
+    nlr_p: 0.716
+  comparison:
+    type: survival
+  claim_id: PMC13762233.c46
+  context_id: c1
+- subject:
+    kind: other
+    label: CA19-9 and nutritional index
+    description: Natural log CA19-9 and PNI before and after CRT
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: both
+  locator:
+    section: Discussion
+    figure_or_table: Table S4
+    quote: CA19-9 and PNI were not significantly associated with OS (Table S4).
+  notes: Univariable analyses among resected borderline patients.
+  reported_stats:
+    read_from_figure: true
+    pre_ca_hr: 0.994
+    pre_ca_p: 0.421
+    post_ca_hr: 0.999
+    post_ca_p: 0.985
+    pre_pni_hr: 1.016
+    pre_pni_p: 0.533
+    post_pni_hr: 0.997
+    post_pni_p: 0.889
+  comparison:
+    type: survival
+  claim_id: PMC13762233.c47
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: high post-CRT NL/M
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5
+    quote: Patients with a high post-CRT NL/M had significantly poorer prognosis than those with a low post-CRT NL/M (median
+      OS, 26 vs. 65 months). The 3- and 5-year OS rates were 37.5% and 20.6% in the high NL/M group and 65.2% and 52.0% in
+      the low NL/M group, respectively (p = 0.001, Figure 5).
+  notes: Outcome-optimized split at 3.785 × 1000 in this cohort. External validity and immune mechanisms remain open. From
+    CRT start. Baseline risk counts conflict with Table 4 and S2 histogram caption.
+  reported_stats:
+    n: 94
+    high_months: 26
+    low_months: 65
+    high_3y_percent: 37.5
+    low_3y_percent: 65.2
+    high_5y_percent: 20.6
+    low_5y_percent: 52
+    p_value: 0.001
+  comparison:
+    type: survival
+    comparator:
+      label: low post-CRT NL/M
+  claim_id: PMC13762233.c48
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: high post-CRT NL/M
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e6
+  rests_on: text
+  locator:
+    section: Discussion
+    quote: To explore the potential complementary prognostic value of post-CRT NL/M and CA19-9, we further evaluated the association
+      between NL/M and OS in patients with post-CRT CA19-9 levels ≤100 U/mL. A low post-CRT NL/M was still associated with
+      longer survival than a high NL/M (Low Group, median OS 94 months, 5-y OS 51.0%; high Group, median OS 26 months, 5-y
+      OS 15.5%; log-rank p = 0.003).
+  notes: Exploratory subgroup with post-CRT CA19-9 ≤100 U/mL. Outcome-optimized split at 3.785 × 1000 in this cohort. External
+    validity and immune mechanisms remain open.
+  reported_stats:
+    high_months: 26
+    low_months: 94
+    high_5y_percent: 15.5
+    low_5y_percent: 51
+    p_value: 0.003
+  comparison:
+    type: survival
+    comparator:
+      label: low post-CRT NL/M
+  claim_id: PMC13762233.c49
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: lymphocyte count
+    id: EFO:0004587
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: high post-CRT NL/M
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: The lymphocyte count was higher in the high-NL/M group (1540 vs. 1309/µL, p = 0.015), whereas neutrophil and monocyte
+      counts did not differ.
+  notes: median per µL. Outcome-optimized split at 3.785 × 1000 in this cohort. External validity and immune mechanisms remain
+    open.
+  reported_stats:
+    high: 1540
+    low: 1309
+    high_n: 48
+    low_n: 46
+    p_value: 0.015
+  comparison:
+    type: two_group
+    time:
+      label: before CRT
+    comparator:
+      label: low post-CRT NL/M
+  claim_id: PMC13762233.c50
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: lymphocyte count
+    id: EFO:0004587
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: high post-CRT NL/M
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: After CRT, the high-NL/M group had a higher lymphocyte count (900 vs. 500/µL, p < 0.001) and a lower monocyte count
+      (450 vs.
+  notes: median per µL. Outcome-optimized split at 3.785 × 1000 in this cohort. External validity and immune mechanisms remain
+    open.
+  reported_stats:
+    high: 900
+    low: 500
+    high_n: 48
+    low_n: 46
+    p_value:
+      value: 0.001
+      relation: below
+  comparison:
+    type: two_group
+    time:
+      label: after CRT
+    comparator:
+      label: low post-CRT NL/M
+  claim_id: PMC13762233.c51
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: monocyte count
+    id: EFO:0005091
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: high post-CRT NL/M
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: 500/µL, p < 0.001) and a lower monocyte count (450 vs. 580/µL, p < 0.001).
+  notes: median per µL. Outcome-optimized split at 3.785 × 1000 in this cohort. External validity and immune mechanisms remain
+    open.
+  reported_stats:
+    high: 450
+    low: 580
+    high_n: 48
+    low_n: 46
+    p_value:
+      value: 0.001
+      relation: below
+  comparison:
+    type: two_group
+    time:
+      label: after CRT
+    comparator:
+      label: low post-CRT NL/M
+  claim_id: PMC13762233.c52
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: operative duration
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: high post-CRT NL/M
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: The operation time was longer in the high-NL/M group (p = 0.016), whereas blood loss, the rates of portal vein
+      and arterial resection, Clavien-Dindo grade ≥III complications were comparable.
+  notes: median minutes. Outcome-optimized split at 3.785 × 1000 in this cohort. External validity and immune mechanisms remain
+    open.
+  reported_stats:
+    high: 540
+    low: 472
+    high_n: 48
+    low_n: 46
+    p_value: 0.016
+  comparison:
+    type: two_group
+    time:
+      label: surgery
+    comparator:
+      label: low post-CRT NL/M
+  claim_id: PMC13762233.c53
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: positive surgical margin
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: high post-CRT NL/M
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Pathologically, T and N categories, local extension factors, and Evans grade were comparable, whereas margin positive
+      resection was observed in the high-NL/M group (14.6% vs. 0%, p = 0.006).
+  notes: patients. Outcome-optimized split at 3.785 × 1000 in this cohort. External validity and immune mechanisms remain
+    open.
+  reported_stats:
+    high: 7
+    low: 0
+    high_n: 48
+    low_n: 46
+    p_value: 0.006
+  comparison:
+    type: two_group
+    time:
+      label: surgery
+    comparator:
+      label: low post-CRT NL/M
+  claim_id: PMC13762233.c54
+  context_id: c1
+- subject:
+    kind: other
+    label: pre-CRT comparisons
+    description: Age, sex, tumor location, resectability, ECOG, HbA1c above 8%, CA19-9, CEA, neutrophils, monocytes and size
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: high post-CRT NL/M
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Before CRT, the low and high NL/M groups were comparable in age, sex, tumor location, resectability category, ECOG
+      performance status, tumor markers, and tumor size (Table 4).
+  notes: Separate comparisons with 48 high and 46 low. Nine missing HbA1c and two missing nodal values.
+  reported_stats:
+    read_from_figure: true
+    p_age: 0.542
+    p_sex: 0.482
+    p_location: 0.126
+    p_category: 0.236
+    p_ecog: 0.66
+    p_hba1c: 0.286
+    p_ca: 0.232
+    p_cea: 0.826
+    p_neutrophils: 0.395
+    p_monocytes: 0.553
+    p_size: 0.62
+  comparison:
+    type: two_group
+    comparator:
+      label: low post-CRT NL/M
+  claim_id: PMC13762233.c55
+  context_id: c1
+- subject:
+    kind: other
+    label: post-CRT tumor measures and neutrophils
+    description: CA19-9, CEA, tumor size, neutrophils
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: high post-CRT NL/M
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Tumor markers and tumor size remained comparable.
+  notes: Separate comparisons with 48 high and 46 low. Nine missing HbA1c and two missing nodal values.
+  reported_stats:
+    read_from_figure: true
+    p_ca: 0.235
+    p_cea: 0.113
+    p_size: 0.344
+    p_neutrophils: 0.204
+  comparison:
+    type: two_group
+    comparator:
+      label: low post-CRT NL/M
+  claim_id: PMC13762233.c56
+  context_id: c1
+- subject:
+    kind: other
+    label: operative and postoperative measures
+    description: Blood loss, portal and arterial resection, grade III or worse complications and at least three months of
+      adjuvant therapy
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: high post-CRT NL/M
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: The operation time was longer in the high-NL/M group (p = 0.016), whereas blood loss, the rates of portal vein
+      and arterial resection, Clavien-Dindo grade ≥III complications were comparable. The proportion of patients who received
+      adjuvant chemotherapy for ≥3 months did not differ.
+  notes: Separate comparisons with 48 high and 46 low. Nine missing HbA1c and two missing nodal values.
+  reported_stats:
+    read_from_figure: true
+    p_blood_loss: 0.294
+    p_portal: 0.676
+    p_arterial: 0.077
+    p_complications: 0.751
+    p_adjuvant: 0.235
+  comparison:
+    type: two_group
+    comparator:
+      label: low post-CRT NL/M
+  claim_id: PMC13762233.c57
+  context_id: c1
+- subject:
+    kind: other
+    label: pathological measures
+    description: T and N categories, local extension factors, Evans grade ≥III
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: high post-CRT NL/M
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Pathologically, T and N categories, local extension factors, and Evans grade were comparable, whereas margin positive
+      resection was observed in the high-NL/M group (14.6% vs.
+  notes: Separate comparisons with 48 high and 46 low. Nine missing HbA1c and two missing nodal values.
+  reported_stats:
+    read_from_figure: true
+    p_t_stage: 0.167
+    p_n_stage: 0.316
+    p_pch: 0.991
+    p_pdu: 0.43
+    p_ps: 0.46
+    p_prp: 0.245
+    p_ppv: 0.127
+    p_pa: 0.157
+    p_ppl: 0.506
+    p_poo: 0.315
+    p_evans: 1.0
+  comparison:
+    type: two_group
+    comparator:
+      label: low post-CRT NL/M
+  claim_id: PMC13762233.c58
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: CTCAE grade ≥3 adverse events
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: high post-CRT NL/M
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: The incidence of CTCAE Grade ≥3 adverse events did not differ significantly between the high- and low-NL/M groups-(37.5%
+      vs. 47.8%, p = 0.311).
+  notes: Outcome-optimized split at 3.785 × 1000 in this cohort. External validity and immune mechanisms remain open.
+  reported_stats:
+    high_n: 48
+    low_n: 46
+    high_events: 18
+    low_events: 22
+    high_percent: 37.5
+    low_percent: 47.8
+    p_value: 0.311
+  comparison:
+    type: two_group
+    comparator:
+      label: low post-CRT NL/M
+  claim_id: PMC13762233.c59
+  context_id: c1
+discrepancies:
+- discrepancy_id: d1
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+      figure_or_table: Figure 4
+    quote: The median RFS was 10 months for biological BR, 53 months for BR-PV, and 14 months for BR-A, with corresponding
+      5-year RFS rates of 18.0%, 45.4%, and 26.1%, respectively.
+  - locator:
+      section: Results
+      figure_or_table: Figure 4
+    quote: At five years the dashed curve keyed to BR-A lies near 18%, while the dash-dot curve keyed to biological BR lies
+      near 26%.
+    read_from_figure: true
+  claim_ids:
+  - PMC13762233.c23
+- discrepancy_id: d2
+  kind: within_paper
+  statements:
+  - locator:
+      section: Supplementary Materials
+      figure_or_table: Figure S2
+    quote: This classified 48 patients (51.1%) into the high NL/M group and 46 (48.9%) into the low NL/M group.
+  - locator:
+      section: Results
+      figure_or_table: Figure 5
+    quote: Numbers at risk start at 47 in each group, whereas Table 4 and the supplement give 46 low and 48 high.
+    read_from_figure: true
+  claim_ids:
+  - PMC13762233.c48
+- discrepancy_id: d3
+  kind: within_paper
+  statements:
+  - locator:
+      section: Methods
+    quote: S-1 was given orally for 4 consecutive weeks followed by a 2-week rest period, constituting one 6-week cycle, and
+      treatment was continued for approximately 6 months.
+  - locator:
+      section: Results
+      figure_or_table: Figure S1
+    quote: Adjuvant S-1 diagram labels 24 six-week cycles, whereas Methods describe about six months.
+    read_from_figure: true
+  claim_ids: []

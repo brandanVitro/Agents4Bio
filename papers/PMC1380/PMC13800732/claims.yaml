@@ -1,0 +1,552 @@
+schema_version: '0.4'
+paper_id: PMC13800732
+claims:
+- subject:
+    kind: measured_outcome
+    label: concordant subtype calls across repeat samples
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: pancreatic ductal adenocarcinoma
+    id: MONDO:0005184
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: text
+  locator:
+    section: Materials and Methods
+    quote: Although there were 814 sample IDs (SLIDs), 34 individuals were sequenced multiple times. To account for sample
+      inflation, we matched the duplicate ORIEN Avatar IDs to the SLIDs and ensured that only the first entry was included
+      in downstream analyses. We determined that this choice would have no effect on downstream analyses since all 34 individuals
+      had the same reported PurIST molecular subtype classification regardless of when the sample was collected.
+  notes: All repeat-sampled patients had consistent subtype calls. Confidence labels may still vary.
+  reported_stats:
+    numerator: 34
+    denominator: 34
+  claim_id: PMC13800732.c01
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: borderline sequencing metric
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: at least one PurIST gene expression outlier
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: text
+  locator:
+    section: Materials and Methods
+    quote: We found that 125 out of 814 total samples (including individuals who were sequenced multiple times since some,
+      but not all, of those individuals had a FLAG for one sample and PASS for another) had outlier gene expression for at
+      least one gene. Of those 125 samples, 12/125 (9.6%) had a FLAG in the QC metric column, whereas 47/689 (6.82%) of the
+      samples without any outlier gene expression had a FLAG in the QC metric column. There was no significant difference
+      between those two groups (p = 0.27).
+  notes: Includes repeated samples. All samples passed minimum quality criteria.
+  reported_stats:
+    flagged_outliers: 12
+    outlier_n: 125
+    flagged_others: 47
+    other_n: 689
+    p_value: 0.27
+  comparison:
+    type: two_group
+    comparator:
+      label: no expression outlier
+  claim_id: PMC13800732.c02
+  context_id: c1
+- subject:
+    kind: phenotype
+    label: age
+    id: EFO:0000246
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Appalachian treatment site
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: text
+  locator:
+    section: Results
+    quote: A Mann-Whitney U test showed that the distribution of ages at clinical record creation in Appalachia (mean age
+      = 64.40 ± 12.60) was significantly lower than non-Appalachian regions (mean age = 68.0 ± 12.40; Mann-Whitney U p = 0.00052).
+  notes: Mann–Whitney test. Values at least 90 capped at 90. Age at last contact substituted for three missing ages. This
+    need not equal age at diagnosis.
+  reported_stats:
+    appalachian_n: 237
+    other_n: 543
+    mean_years: 64.4
+    sd: 12.6
+    other_mean: 68
+    other_sd: 12.4
+    p_value: 0.00052
+  comparison:
+    type: two_group
+    time:
+      label: clinical record creation
+    comparator:
+      label: non-Appalachian treatment site
+  claim_id: PMC13800732.c03
+  context_id: c1
+- subject:
+    kind: phenotype
+    label: age
+    id: EFO:0000246
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Appalachian treatment site
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: text
+  locator:
+    section: Results
+    quote: 'However, individuals in Appalachia had a non-significant difference in the age at last contact compared to non-Appalachian
+      regions (Appalachian age at last contact: 66.19 ± 12.35; non-Appalachian age at last contact: 68.05 ± 12.02; p = 0.078).'
+  notes: Age in years at last contact.
+  reported_stats:
+    appalachian_n: 237
+    other_n: 543
+    mean_years: 66.19
+    sd: 12.35
+    other_mean: 68.05
+    other_sd: 12.02
+    p_value: 0.078
+  comparison:
+    type: two_group
+    time:
+      label: last contact
+    comparator:
+      label: non-Appalachian treatment site
+  claim_id: PMC13800732.c04
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: sex distribution
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Appalachian treatment site
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: text
+  locator:
+    section: Results
+    quote: There was not a significant difference in the female-male ratio in Appalachia (103:134; 43.5% female) compared
+      to non-Appalachian regions (269:274; 49.5% female; p = 0.12; odds ratio = 1.28 [95% CI = 0.94-1.74]).
+  notes: Reported odds ratio is consistent with male versus female odds at Appalachian relative to other sites.
+  reported_stats:
+    appalachian_n: 237
+    other_n: 543
+    female: 103
+    male: 134
+    other_female: 269
+    other_male: 274
+    p_value: 0.12
+    odds_ratio: 1.28
+    ci:
+      low: 0.94
+      high: 1.74
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: non-Appalachian treatment site
+  claim_id: PMC13800732.c05
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: PurIST molecular subtype distribution
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: pancreatic ductal adenocarcinoma
+    id: MONDO:0005184
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2
+    quote: A total of 695 (89.10%) were classified as classical (604 strong classical, including 195 Appalachian and 409 non-Appalachian)
+      and 85 (10.90%) were classified as basal-like (28 strong basal-like, including 9 Appalachian and 19 non-Appalachian)
+      (Table 4).
+  notes: At Appalachian sites another 22 classical and 11 basal-like calls had lower confidence, compared with 69 and 46 elsewhere.
+  reported_stats:
+    n: 780
+    classical: 695
+    basal_like: 85
+    strong_classical: 604
+    strong_basal_like: 28
+    app_strong_classical: 195
+    app_strong_basal: 9
+    other_strong_classical: 409
+    other_strong_basal: 19
+  claim_id: PMC13800732.c06
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: classical versus basal-like PDAC classification
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Appalachian treatment site
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: The observed difference in the proportion of Appalachian tumors classified as the classical molecular subtype was
+      not significantly different than non-Appalachian tumors (p = 0.15).
+  notes: Unadjusted Wald test. Geography based on treating institution. Selection at academic centers and unmeasured case
+    mix limit generalization.
+  reported_stats:
+    appalachian_n: 237
+    other_n: 543
+    basal_like: 20
+    other_basal_like: 65
+    p_value: 0.15
+  comparison:
+    type: two_group
+    comparator:
+      label: non-Appalachian treatment site
+  claim_id: PMC13800732.c07
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: strong PurIST subtype confidence
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Appalachian treatment site
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: A z-test showed that individuals in Appalachia were significantly more frequently classified with a "strong" confidence
+      in the reported molecular subtype (either classical or basal-like) compared to individuals from non-Appalachian regions;
+      conversely, tumors of individuals from non-Appalachian regions were significantly more frequently classified with lower
+      confidence "likely" or "lean" subtype classifications (p = 0.018; odds ratio = 1.66 [95% CI = 1.09-2.53]).
+  notes: Strong versus pooled likely or lean, post hoc, both subtypes. Whether treatment response differs by confidence remains
+    open. No accuracy or treatment outcome benchmark.
+  reported_stats:
+    appalachian_n: 237
+    other_n: 543
+    strong: 204
+    other_strong: 428
+    percent: 86.1
+    other_percent: 78.8
+    odds_ratio: 1.66
+    ci:
+      low: 1.09
+      high: 2.53
+      level: 95
+    p_value: 0.018
+  comparison:
+    type: two_group
+    comparator:
+      label: non-Appalachian treatment site
+  claim_id: PMC13800732.c08
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: borderline sequencing metric
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Appalachian treatment site
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: text
+  locator:
+    section: Results
+    quote: 'Regional differences in individuals with a sequencing FLAG exist: 29/237 (12.2%) of Appalachian and 30/543 (5.5%)
+      of non-Appalachian samples had sequencing FLAGs (p = 0.0015; odds ratio= 2.38 [95% CI = 1.40-4.07]).'
+  notes: At least one borderline sequencing metric with no failures. Distinct from transcript expression outliers.
+  reported_stats:
+    appalachian_n: 237
+    other_n: 543
+    flagged: 29
+    other_flagged: 30
+    odds_ratio: 2.38
+    ci:
+      low: 1.4
+      high: 4.07
+      level: 95
+    p_value: 0.0015
+  comparison:
+    type: two_group
+    comparator:
+      label: non-Appalachian treatment site
+  claim_id: PMC13800732.c09
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: strong PurIST subtype confidence
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Appalachian treatment site
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Excluding individuals with a sequencing FLAG resulted in non-significant differences in high-confidence molecular
+      subtypes between Appalachian individuals and non-Appalachian individuals (p = 0.11; odds ratio = 1.43 [95% CI = 0.9252-2.22]).
+  notes: Strong versus likely or lean after excluding flagged samples. Cannot distinguish a quality effect from loss of precision.
+  reported_stats:
+    appalachian_n: 208
+    other_n: 513
+    odds_ratio: 1.43
+    ci:
+      low: 0.9252
+      high: 2.22
+      level: 95
+    p_value: 0.11
+  comparison:
+    type: two_group
+    comparator:
+      label: non-Appalachian treatment site
+  claim_id: PMC13800732.c10
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: smoking history
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Appalachian treatment site
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: Additionally, Appalachian patients were significantly more likely to report a history of smoking (Current/Former/Ever
+      59.6% in Appalachia vs. 49.9% in non-Appalachian regions; p = 0.018; odds ratio = 1.48 [95% CI = 1.07-2.05]; Table 5)
+      and less likely to report a history of alcohol consumption (Current/Former/Ever 50.5% in Appalachia vs.
+  notes: Self-reported current or former/ever versus never among known responses only. Percentages in separate table rows
+    use all participants. Unadjusted.
+  reported_stats:
+    current: 36
+    former_or_ever: 91
+    never: 86
+    other_current: 62
+    other_former_or_ever: 183
+    other_never: 246
+    known_percent: 59.6
+    other_known_percent: 49.9
+    odds_ratio: 1.48
+    ci:
+      low: 1.07
+      high: 2.05
+      level: 95
+    p_value: 0.018
+  comparison:
+    type: two_group
+    comparator:
+      label: non-Appalachian treatment site
+  claim_id: PMC13800732.c11
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: alcohol use history
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Appalachian treatment site
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 6
+    quote: 49.9% in non-Appalachian regions; p = 0.018; odds ratio = 1.48 [95% CI = 1.07-2.05]; Table 5) and less likely to
+      report a history of alcohol consumption (Current/Former/Ever 50.5% in Appalachia vs. 65.6% in non-Appalachian regions;
+      p = 0.00023; odds ratio = 0.53 [95% CI = 0.38-0.75]; Table 6).
+  notes: Self-reported current or former/ever versus never among known responses only. Percentages in separate table rows
+    use all participants. Unadjusted.
+  reported_stats:
+    current: 71
+    former_or_ever: 30
+    never: 99
+    other_current: 251
+    other_former_or_ever: 70
+    other_never: 168
+    known_percent: 50.5
+    other_known_percent: 65.6
+    odds_ratio: 0.53
+    ci:
+      low: 0.38
+      high: 0.75
+      level: 95
+    p_value: 0.00023
+  comparison:
+    type: two_group
+    comparator:
+      label: non-Appalachian treatment site
+  claim_id: PMC13800732.c12
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: basal-like PurIST subtype
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: age at clinical record creation ≥84 years
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 7
+    quote: 'Significantly more basal-like tumors were identified in individuals with age at clinical record creation ≥ 84
+      (Table 7; p = 0.0012; odds ratio = 3.04 [95% CI: 1.55-5.95]).'
+  notes: Exploratory cut point across 30 thresholds, Bonferroni criterion. Classical calls still outnumber basal-like calls
+    within older adults. All first samples.
+  reported_stats:
+    older_n: 52
+    older_basal: 13
+    younger_n: 728
+    younger_basal: 72
+    odds_ratio: 3.04
+    ci:
+      low: 1.55
+      high: 5.95
+      level: 95
+    p_value: 0.0012
+    threshold_p: 0.0017
+  comparison:
+    type: two_group
+    comparator:
+      label: age below 84 years
+  claim_id: PMC13800732.c13
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: basal-like PurIST subtype
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: age at clinical record creation ≥84 years
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 7
+    quote: 'Excluding individuals with a sequencing FLAG resulted in age ≥ 84 was still significantly associated with basal-like
+      tumors in the ORIEN cohort (p = 0.0016; odds ratio = 3.11 [95% CI: 1.54-6.27]) when α = 0.0017.'
+  notes: Exploratory cut point across 30 thresholds, Bonferroni criterion. Classical calls still outnumber basal-like calls
+    within older adults. After borderline sequencing exclusions.
+  reported_stats:
+    older_n: 47
+    older_basal: 12
+    younger_n: 674
+    younger_basal: 67
+    odds_ratio: 3.11
+    ci:
+      low: 1.54
+      high: 6.27
+      level: 95
+    p_value: 0.0016
+    threshold_p: 0.0017
+  comparison:
+    type: two_group
+    comparator:
+      label: age below 84 years
+  claim_id: PMC13800732.c14
+  context_id: c1
+discrepancies:
+- discrepancy_id: d1
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+      figure_or_table: Table 7
+    quote: 'Individuals age ≥84 are more likely to have a basal-like PDAC molecular tumor subtype than a classical subtype
+      with (p = 0.0012; odds ratio = 3.037 [95% CI: 1.55-5.95]) or without including sequencing FLAG samples (p = 0.0016;
+      odds ratio = 3.11 [95% CI: 1.54-6.27]).'
+  - locator:
+      section: Results
+      figure_or_table: Table 7
+    quote: At age 84 and over, 13 basal-like versus 39 classical, or 12 versus 35 with borderline samples removed. Increased
+      basal odds apply relative to younger adults.
+    read_from_figure: true
+  claim_ids:
+  - PMC13800732.c13
+  - PMC13800732.c14

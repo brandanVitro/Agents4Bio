@@ -1,0 +1,57 @@
+schema_version: '0.4'
+paper_id: PMC13800732
+models: []
+contexts:
+- context_id: c1
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: pancreas
+    id: UBERON:0001264
+  cell_type: []
+  model_system: human_in_vivo
+  sex: mixed
+  age_or_stage: adult
+  strain_or_population: Adults with PDAC from 13 US ORIEN centers, assigned by treatment site, 237 Appalachian and
+    543 other. First sample per patient, no ECOG or stage restriction.
+  disease_state:
+    kind: disease
+    label: pancreatic ductal adenocarcinoma
+    id: MONDO:0005184
+experiments:
+- experiment_id: e1
+  locator: Results, Figure 2 and Tables 4–7
+  assay: UNRESOLVED:PurIST tumor transcriptomic classification and clinical record comparison
+  design: retrospective_cohort
+  context_id: c1
+  reported_n: 780
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: e2
+  locator: Table 4 and Table 7
+  assay: UNRESOLVED:PurIST subtyping after excluding borderline sequencing
+  design: retrospective_cohort
+  context_id: c1
+  reported_n: 208 Appalachian and 513 non-Appalachian
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: e3
+  locator: Methods, running PurIST
+  assay: UNRESOLVED:RNA sequencing flags and expression outliers
+  design: retrospective_cohort
+  context_id: c1
+  reported_n: 814 samples including repeat measurements
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+- experiment_id: e4
+  locator: Methods, ORIEN Avatar
+  assay: UNRESOLVED:PurIST subtype agreement in repeat samples
+  design: retrospective_cohort
+  context_id: c1
+  reported_n: 34
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
