@@ -1,0 +1,72 @@
+schema_version: review-0.1
+paper_id: PMC5438707
+claims_sha256: 81615967224797aaf7055970478e893b08f428730a0a6c665f63e08b0a5e6adc
+claims_content_sha256: 42113773d4c8622576f565c08b761193ce11186fa08629dae51f1ebd8cec6126
+experiments_sha256: 1959f51a7824d8c6ee1c7000c95d40a252f411e00b26c3fe4a5f25d845bc2c76
+provenance:
+  reviewer: brandanVitro
+  reviewer_id: 207126911
+  model: gpt-6.3-astra
+  reviewed_at: '2026-12-26'
+verdicts:
+- claim_id: PMC5438707.c105
+  verdict: agrees
+  where: Table 6, WebGestalt DEG enrichment
+  quote: Neuroactive ligand-receptor interaction 4080 6.42 4.41e-06 2.25e-05
+  note: Ratio and both P values also agree with Supplementary Data 12 for KEGG 04080.
+- claim_id: PMC5438707.c01
+  verdict: agrees
+  where: Results, differential methylation
+  quote: We observed a total of 23,688 CpG sites that are differentially methylated (Δβ≥0.1) between tumor and normal
+    samples; out of these 13,501 are hypermethylated and 10,187 are hypomethylated (Supplementary Data 1).
+  note: Supplementary Data 1 reproduces both directional counts at this threshold.
+- claim_id: PMC5438707.c837e
+  verdict: conflicts
+  where: Results, differential methylation of homeobox genes
+  quote: In Msh homeobox (MSX) gene cluster, both MSX1 and MSX2 are hypermethylated.
+  note: MSX1 has higher methylation in pancreatic tumors. Supplementary Data 6 shows positive delta beta values
+    for its differential sites.
+- claim_id: PMC5438707.c42
+  verdict: agrees
+  where: Results, histone acetylation erasers
+  quote: Histone acetylation eraser genes, SIRT6, SIRT7 and histone deacetylase 11 (HDA11), are hypermethylated
+    while HDAC5 and HDAC9 are hypomethylated.
+  note: The HDAC9 site in Supplementary Data 5 has a negative delta beta.
+- claim_id: PMC5438707.c102
+  verdict: agrees
+  where: Table 6, WebGestalt DEG enrichment
+  quote: B cell receptor signaling pathway 4662 18.62 1.25e-08 1.15e-07
+  note: The ratio and raw and adjusted P values also match KEGG 04662 in Supplementary Data 12.
+- claim_id: PMC5438707.c76
+  verdict: agrees
+  where: Results, clustering analysis and Figure 4
+  quote: Similarly, high copy number deletion of CDKN2A, SMAD4, KDM6A and KMT2C and KMT2D genes (P < 0.05) was noticed
+    in cluster 2.
+  note: The CDKN2A deletion track is enriched in cluster 2. The authors give a Fisher test threshold.
+- claim_id: PMC5438707.c37
+  verdict: agrees
+  where: Results, histone lysine demethylases
+  quote: Histone lysine demethylase (KDM) genes such as KDM2A, KDM2B, KDM3B and KDM4B are hypomethylated, while
+    KDM3A and KDM6B are hypermethylated (Table 4).
+- claim_id: PMC5438707.c54
+  verdict: agrees
+  where: Results, pancreatic development genes
+  quote: In pancreatic cancer, GATA3, FOXA1, NEUROG3, NKX2-2, NKX6-1, ISL1, PAX6 and HLX are all hypermethylated.
+  note: Supplementary Data 7 shows positive differences at GATA3 sites. This concerns methylation only.
+- claim_id: PMC5438707.c114
+  verdict: agrees
+  where: Results, regulatory element landscape
+  quote: In case of hypermethylated, 914 distal enhancer probes showed statistically significant correlation with
+    gene expression (Supplementary Data 18).
+  note: This matches the wording in Results for distal enhancers. Supplementary Data 18 has 914 hypermethylated
+    probe-gene pairs but only 512 distinct probe identifiers, so the count should be interpreted as pairs.
+- claim_id: PMC5438707.c26
+  verdict: agrees
+  where: Results, epigenetic regulators
+  quote: Our results show that BRD1 and BRD3 have hypomethylated CpGs, while BRD4 is hypermethylated (Table 4).
+  note: Both BRD1 entries in Supplementary Data 1 have negative differences.
+- claim_id: PMC5438707.c36
+  verdict: agrees
+  where: Results, histone lysine demethylases
+  quote: Histone lysine demethylase (KDM) genes such as KDM2A, KDM2B, KDM3B and KDM4B are hypomethylated, while
+    KDM3A and KDM6B are hypermethylated (Table 4).

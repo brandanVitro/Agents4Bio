@@ -1,0 +1,85 @@
+schema_version: review-0.1
+paper_id: PMC4630377
+claims_sha256: 5688dccdafaf0007aa3ddcc48158c00a37280af4dba6a8e2a4ee8425645f2032
+claims_content_sha256: f9bcba9996b1fdc1d05aabe2f1567bb0d8e6a9accad2b26bf960ce6010dab9f1
+experiments_sha256: bdb13e6d70944eccdb694286571f45e487d7d58018441b4c75fd544f602dd01b
+provenance:
+  reviewer: brandanVitro
+  reviewer_id: 207126911
+  model: gpt-6.3-astra
+  reviewed_at: '2026-12-26'
+verdicts:
+- claim_id: PMC4630377.c01
+  verdict: agrees
+  where: Results 4.1
+  quote: The results of the Log-Rank test of 14,811 genes were published at http://www.tcga4u.org:8888/SurvivalLogRank
+    (please select "breast invasive carcinoma" in disease type and "Expression_HighLow" in characteristic type dropdown
+    list). As mentioned before, Log-Rank test p value < 0.005 and observed times more than 4 were used to filter
+    out 201 genes whose gene expression pattern significantly related to patients survival.
+  note: 14,811 is the number with log-rank results. The 14,819 figure in Methods refers to the expression survey.
+- claim_id: PMC4630377.c22
+  verdict: agrees
+  where: Table 1, pattern II and Figure 3a
+  quote: RPS27 0.0009400 162.7/77.4
+  note: Mean survival in months is longer for high RPS27. The survival plot rounds the P value.
+- claim_id: PMC4630377.c48
+  verdict: conflicts
+  where: Results 4.4 and Supplement Figure 1a
+  quote: Patients with high MRPL28 expression level have 101.1-month mean survival time, and the low expression
+    group has 157.0-month mean survival.
+  note: The increase direction contradicts the shorter mean survival for high MRPL28. The two values and the negative
+    association predicate agree with the paper.
+- claim_id: PMC4630377.c05
+  verdict: agrees
+  where: Table 1, oxidative phosphorylation
+  quote: ATP5E 0.0029381 117.8/182.1
+  note: ATP5E is the older symbol for ATP5F1E. Values are high then low in months.
+- claim_id: PMC4630377.c41
+  verdict: agrees
+  where: Results 4.3 and Figure 2
+  quote: Thirty-one genes that related to mitochondrion were identified in pattern I gene lists. It supported the
+    findings that we mentioned above. Among these genes, 7 genes were located on KEGG oxidative phosphorylation
+    pathway as shown in Figure 2. It is obvious to notice that 7 genes covered the entire electron transport chain
+    except complex I.
+  note: The seven map to complexes II through IV and ATP synthase. The analysis concerns expression, with activity
+    inferred.
+- claim_id: PMC4630377.c37
+  verdict: agrees
+  where: Results 4.2 and Table 1
+  quote: Another enrichment annotation of pattern I gene list is related to the protein synthesis and degradation.
+    Five genes of two subunits of mitochondrial ribosome are found in pattern I gene list and four genes that encoded
+    proteins of proteasome are found in pattern I gene list.
+  note: The five are named in section 4.4. The pattern I list has 107 entries in the supplement.
+- claim_id: PMC4630377.c02
+  verdict: agrees
+  where: Results 4.1
+  quote: 'As mentioned before, Log-Rank test p value < 0.005 and observed times more than 4 were used to filter
+    out 201 genes whose gene expression pattern significantly related to patients survival. This gene list was further
+    divided into two gene lists based on its gene expression pattern: patients with high gene expression have poor
+    outcome (pattern I) or patients with low gene expression have poor outcome (pattern II). Total 107 genes were
+    grouped into pattern I and 94 genes were grouped into pattern II (please check supplementary files for details
+    of two gene lists in Supplementary Material available online at http://dx.doi.org/10.1155/2015/878546).'
+  note: Confirmed the 107 and 94 entries in the two supplemental lists.
+- claim_id: PMC4630377.c04
+  verdict: agrees
+  where: Table 1, pattern I
+  quote: Oxidative phosphorylation ATP5G3 0.0000572 79.4/156.5
+  note: ATP5G3 maps to the current ATP5MC3 symbol. The high group has shorter mean survival.
+- claim_id: PMC4630377.c33
+  verdict: agrees
+  where: Results 4.5 and Figure 5c
+  quote: Considering that the relative small group of low HSPA2 expression was not convincing, K-means was used
+    to group patients into three groups, high, medium, and low. As show in Figure 5(c), patients that with low level
+    HSPA2 gene expression have a shorter overall survival time.
+  note: Low expression has the shorter survival curve. Figure 5c gives P=0.0018 specifically for high versus low,
+    without an omnibus P value across all three clusters.
+- claim_id: PMC4630377.c07
+  verdict: agrees
+  where: Table 1, pattern I
+  quote: COX5B 0.0013046 120.4/158.3
+- claim_id: PMC4630377.c45
+  verdict: agrees
+  where: Results 4.4 and Figure 4a
+  quote: Through cluster analysis of the 28s subunit of mitochondrial ribosome, MRPS7 and MRPS23 that are both identified
+    in our pattern I gene list and have similar expression profile are clustered together.
+  note: The evidence is co-clustering of expression profiles. No pairwise correlation coefficient is reported.
