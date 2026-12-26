@@ -1,0 +1,814 @@
+schema_version: '0.4'
+paper_id: PMC12329519
+claims:
+- subject:
+    kind: measured_outcome
+    label: selection for orbital irradiation
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: ocular adnexal lymphoma
+    id: MONDO:0020646
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Methods
+    quote: We identified 152 patients with OAMZL treated in the first line with doxycycline, 85 of them progressed/relapsed,
+      28 of them received rescue orbital RT as a second line or more advanced line (eg, after doxycycline rechallenge, intraconjunctival
+      rituximab, high-dose clarithromycin).
+  backed_by:
+  - e02
+  notes: 85 of the initial 152 had progression or relapse. The salvage cohort comprises 28 of those 85. No comparison with
+    immediate irradiation or other salvage approaches.
+  reported_stats:
+    numerator: 28
+    denominator: 85
+    first_line_n: 152
+  claim_id: PMC12329519.c01
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: site of ocular involvement
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: ocular adnexal lymphoma
+    id: MONDO:0020646
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Orbital soft tissues were the most common site of disease (68%) with 4 patients having bilateral lesions.
+  backed_by:
+  - e01
+  notes: Table lists mutually distinguished categories. Prose states 68% orbital soft tissue, not reconciled by the table.
+  reported_stats:
+    orbit_only: 11
+    conjunctiva_only: 8
+    lacrimal_gland: 2
+    orbit_and_conjunctiva: 7
+    bilateral: 4
+    read_from_figure: true
+  claim_id: PMC12329519.c02
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: MALT-IPI distribution
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: ocular adnexal lymphoma
+    id: MONDO:0020646
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Only 1 patient had MALT-IPI score over 1.
+  backed_by:
+  - e01
+  notes: One score above one despite printed zero percent.
+  reported_stats:
+    zero: 13
+    one: 11
+    two: 1
+    undefined: 3
+    read_from_figure: true
+  claim_id: PMC12329519.c03
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: documented Chlamydia psittaci infection at lymphoma diagnosis
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: ocular adnexal lymphoma
+    id: MONDO:0020646
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: At diagnosis, 18/24 (75%) patients had Cp infection; other infections at initial lymphoma diagnosis were gastric
+      H.
+  backed_by:
+  - e01
+  notes: Among patients with available baseline results.
+  reported_stats:
+    numerator: 18
+    denominator: 24
+    percent: 75
+  claim_id: PMC12329519.c04
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: concurrent or prior infections at diagnosis
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: ocular adnexal lymphoma
+    id: MONDO:0020646
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: At diagnosis, 18/24 (75%) patients had Cp infection; other infections at initial lymphoma diagnosis were gastric
+      H. pylori infection in 43% of patients, eradicated in all patients but 1 before doxycycline treatment, previous hepatitis
+      B (HBV) infection in 4 (20%) patients, and previous hepatitis C (HCV) infection in 2 (10%).
+  backed_by:
+  - e01
+  notes: Separate available denominators. Viral histories were previous infections.
+  reported_stats:
+    h_pylori: 9
+    h_pylori_n: 21
+    hbv: 4
+    hbv_n: 20
+    hcv: 2
+    hcv_n: 20
+    read_from_figure: true
+  claim_id: PMC12329519.c05
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: progressive lymphoma after initial treatment
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: ocular adnexal lymphoma
+    id: MONDO:0020646
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: 'All patients received first-line Cp-eradicating therapy with doxycycline: 9 patients received doxycycline 100
+      mg twice daily for 3 weeks13 and 19 were treated with doxycycline 100 mg twice daily for 4 weeks followed by 1 month
+      interval, repeated for 3 cycles.16 All patients but 2 experienced progressive disease during (n = 11) or after (n =
+      15) doxycycline, with a median time to progression from doxycycline of 9 months (IQR, 4-40); the remaining 2 patients
+      experienced lymphoma relapse after an initial partial response that lasted 14 and 58 months, respectively.'
+  backed_by:
+  - e01
+  notes: Eleven during and 15 after first-line doxycycline. Time from initial treatment in this selected failure cohort.
+  reported_stats:
+    numerator: 26
+    denominator: 28
+    during: 11
+    after: 15
+    median_months: 9
+    q1: 4
+    q3: 40
+  claim_id: PMC12329519.c06
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: relapse following initial partial response
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: ocular adnexal lymphoma
+    id: MONDO:0020646
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: 'All patients received first-line Cp-eradicating therapy with doxycycline: 9 patients received doxycycline 100
+      mg twice daily for 3 weeks13 and 19 were treated with doxycycline 100 mg twice daily for 4 weeks followed by 1 month
+      interval, repeated for 3 cycles.16 All patients but 2 experienced progressive disease during (n = 11) or after (n =
+      15) doxycycline, with a median time to progression from doxycycline of 9 months (IQR, 4-40); the remaining 2 patients
+      experienced lymphoma relapse after an initial partial response that lasted 14 and 58 months, respectively.'
+  backed_by:
+  - e01
+  notes: Two patients with responses lasting 14 and 58 months.
+  reported_stats:
+    numerator: 2
+    denominator: 28
+    months_first: 14
+    months_second: 58
+  claim_id: PMC12329519.c07
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: persistent detection of Chlamydia psittaci DNA
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: ocular adnexal lymphoma
+    id: MONDO:0020646
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: At relapse/progression after doxycycline, 2 of the 10 tested patients had detectable Cp DNA in conjunctival swab
+      and peripheral blood, respectively.
+  backed_by:
+  - e01
+  notes: At lymphoma relapse or progression. Selected tested subset. Does not establish viable infection or cause of relapse.
+  reported_stats:
+    numerator: 2
+    denominator: 10
+  claim_id: PMC12329519.c08
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: radiotherapy completion
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: ocular adnexal lymphoma
+    id: MONDO:0020646
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: All patients completed planned RT, which was well tolerated, with only 3 cases of grade-2 cataract, all treated
+      surgically with benefit, 3 cases of grade-1 blepharitis, 1 case of grade-1 epiphora, and 1 case of grade-1 conjunctival
+      hyperemia; all grade-1 toxicities were transient and solved without treatment interruption.
+  backed_by:
+  - e01
+  notes: All planned treatments completed. No interruptions for grade one events.
+  reported_stats:
+    numerator: 28
+    denominator: 28
+  claim_id: PMC12329519.c09
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: cataract
+    id: MP:0001304
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: ocular adnexal lymphoma
+    id: MONDO:0020646
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: All patients completed planned RT, which was well tolerated, with only 3 cases of grade-2 cataract, all treated
+      surgically with benefit, 3 cases of grade-1 blepharitis, 1 case of grade-1 epiphora, and 1 case of grade-1 conjunctival
+      hyperemia; all grade-1 toxicities were transient and solved without treatment interruption.
+  backed_by:
+  - e01
+  notes: Worst toxicity per patient and organ. Surgery beneficial in all three.
+  reported_stats:
+    numerator: 3
+    denominator: 28
+    grade: 2
+  claim_id: PMC12329519.c10
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: blepharitis
+    id: MP:0005251
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: ocular adnexal lymphoma
+    id: MONDO:0020646
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: All patients completed planned RT, which was well tolerated, with only 3 cases of grade-2 cataract, all treated
+      surgically with benefit, 3 cases of grade-1 blepharitis, 1 case of grade-1 epiphora, and 1 case of grade-1 conjunctival
+      hyperemia; all grade-1 toxicities were transient and solved without treatment interruption.
+  backed_by:
+  - e01
+  notes: Worst toxicity per patient and organ. Transient.
+  reported_stats:
+    numerator: 3
+    denominator: 28
+    grade: 1
+  claim_id: PMC12329519.c11
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: epiphora
+    id: MP:0001349
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: ocular adnexal lymphoma
+    id: MONDO:0020646
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: All patients completed planned RT, which was well tolerated, with only 3 cases of grade-2 cataract, all treated
+      surgically with benefit, 3 cases of grade-1 blepharitis, 1 case of grade-1 epiphora, and 1 case of grade-1 conjunctival
+      hyperemia; all grade-1 toxicities were transient and solved without treatment interruption.
+  backed_by:
+  - e01
+  notes: Worst toxicity per patient and organ. Transient.
+  reported_stats:
+    numerator: 1
+    denominator: 28
+    grade: 1
+  claim_id: PMC12329519.c12
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: conjunctival hyperemia
+    id: MP:0031096
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: ocular adnexal lymphoma
+    id: MONDO:0020646
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: All patients completed planned RT, which was well tolerated, with only 3 cases of grade-2 cataract, all treated
+      surgically with benefit, 3 cases of grade-1 blepharitis, 1 case of grade-1 epiphora, and 1 case of grade-1 conjunctival
+      hyperemia; all grade-1 toxicities were transient and solved without treatment interruption.
+  backed_by:
+  - e01
+  notes: Worst toxicity per patient and organ. Transient.
+  reported_stats:
+    numerator: 1
+    denominator: 28
+    grade: 1
+  claim_id: PMC12329519.c13
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: objective response
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: ocular adnexal lymphoma
+    id: MONDO:0020646
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: All irradiated patients achieved an objective response (ORR = 100%), with a complete response in 25 (89%; 95% CI,
+      77%-100%).
+  backed_by:
+  - e01
+  notes: Primary endpoint of this retrospective series. No control group.
+  reported_stats:
+    numerator: 28
+    denominator: 28
+    percent: 100
+  claim_id: PMC12329519.c14
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: complete response
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: ocular adnexal lymphoma
+    id: MONDO:0020646
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: All irradiated patients achieved an objective response (ORR = 100%), with a complete response in 25 (89%; 95% CI,
+      77%-100%).
+  backed_by:
+  - e01
+  notes: Results interval retained. Abstract gives 80–97% for the same point estimate.
+  reported_stats:
+    numerator: 25
+    denominator: 28
+    percent: 89
+    ci:
+      low: 77
+      high: 100
+      level: 95
+  claim_id: PMC12329519.c15
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: disease recurrence
+    id: EFO:0004952
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: ocular adnexal lymphoma
+    id: MONDO:0020646
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: 'At a median follow-up of 60 months (range, 12-166) after orbit irradiation, 8 patients experienced relapse: within
+      the irradiated orbit in 2 (7%), at the contralateral orbit in 1 (4%) and at distant organs in 5 (18%), with a 5-year
+      PFS of 67% (95% CI, 64%-70%) (Fig.'
+  backed_by:
+  - e01
+  notes: Relapse after irradiation. Median follow-up from irradiation 60 months, range 12–166. Only two in-field recurrences.
+  reported_stats:
+    numerator: 8
+    denominator: 28
+    ipsilateral_in_field: 2
+    contralateral: 1
+    distant: 5
+  claim_id: PMC12329519.c16
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: progression free survival
+    id: EFO:0004920
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: ocular adnexal lymphoma
+    id: MONDO:0020646
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Abstract
+    figure_or_table: Figure 1A
+    quote: At a median follow-up of 60 months (range, 12-166) from radiation therapy, 8 patients experienced relapse, within
+      the irradiated volume only in 2 (7%), with a 4-year progression-free survival of 74% (95% CI, 72%-75%).
+  backed_by:
+  - e01
+  notes: Four years from irradiation. Graph plateau before the decline around month 51. Interval unusually narrow for cohort
+    size, retained as reported.
+  reported_stats:
+    percent: 74
+    ci:
+      low: 72
+      high: 75
+      level: 95
+  claim_id: PMC12329519.c17
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: progression free survival
+    id: EFO:0004920
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: ocular adnexal lymphoma
+    id: MONDO:0020646
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1A
+    quote: 'At a median follow-up of 60 months (range, 12-166) after orbit irradiation, 8 patients experienced relapse: within
+      the irradiated orbit in 2 (7%), at the contralateral orbit in 1 (4%) and at distant organs in 5 (18%), with a 5-year
+      PFS of 67% (95% CI, 64%-70%) (Fig. 1A).'
+  backed_by:
+  - e01
+  notes: Five years from irradiation. Kaplan-Meier for relapse, progression or death. Narrow interval as printed, calculation
+    unavailable.
+  reported_stats:
+    percent: 67
+    ci:
+      low: 64
+      high: 70
+      level: 95
+  claim_id: PMC12329519.c18
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: responses following post-irradiation recurrence
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: ocular adnexal lymphoma
+    id: MONDO:0020646
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: Relapses after orbit irradiation were treated with 6-month doxycycline in 2 patients (2 partial responses lasting
+      124+ and 133+ months), clarithromycin in 3 (1 complete response lasting 152+ months and 2 partial responses lasting
+      11+ and 49+ months), lenalidomide plus clarithromycin in 1 (progressive disease), pulmonary irradiation in 1 (partial
+      response lasting 49+ months), and partial resection of relapsing lesion in the palate (57+ months).Figure 1(A) Progression-free
+      survival (PFS) of the whole study population; (B) PFS curves of the 8 patients with conjunctival lesions (continuous
+      line) and the 20 patients with orbit ± conjunctival lesions (dotted line) treated with salvage radiation therapy (HR
+      4.06; 95% CI, 0.47-34.47; P = .19).Figure 1
+  backed_by:
+  - e01
+  notes: Doxycycline retreatment yielded two partial responses, clarithromycin one complete and two partial, lenalidomide
+    plus clarithromycin one progression, pulmonary irradiation one partial. Partial palate resection has follow-up only. Durations
+    ongoing at cutoff.
+  reported_stats:
+    doxycycline_pr: 2
+    doxycycline_months_1: 124
+    doxycycline_months_2: 133
+    clarithromycin_cr: 1
+    cr_months: 152
+    clarithromycin_pr: 2
+    pr_months_1: 11
+    pr_months_2: 49
+    combination_pd: 1
+    pulmonary_rt_pr: 1
+    pulmonary_months: 49
+    resection_followup_months: 57
+  claim_id: PMC12329519.c19
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: age
+    id: EFO:0000246
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: progression free survival
+    id: EFO:0004920
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: qualitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: Exploratory analyses showed that age, gender, viral hepatitis, and site of disease were not associated with PFS
+      (data not shown); however, the 8 patients with conjunctival lesions as exclusive sites of disease showed a nonsignificant
+      trend to better outcome, with a 5-year PFS of 88% (95% CI, 87%-89%) versus 59% (95% CI, 52%-65%) for the 20 patients
+      with orbit lesions, associated or not with conjunctival infiltration (Fig.
+  backed_by:
+  - e01
+  notes: Exploratory analysis. No numerical estimate or test details supplied.
+  comparison:
+    type: continuous
+  claim_id: PMC12329519.c20
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: sex
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: progression free survival
+    id: EFO:0004920
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: qualitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: Exploratory analyses showed that age, gender, viral hepatitis, and site of disease were not associated with PFS
+      (data not shown); however, the 8 patients with conjunctival lesions as exclusive sites of disease showed a nonsignificant
+      trend to better outcome, with a 5-year PFS of 88% (95% CI, 87%-89%) versus 59% (95% CI, 52%-65%) for the 20 patients
+      with orbit lesions, associated or not with conjunctival infiltration (Fig.
+  backed_by:
+  - e01
+  notes: Exploratory analysis. No numerical estimate or test details supplied.
+  comparison:
+    type: multi_level
+  claim_id: PMC12329519.c21
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: viral hepatitis history
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: progression free survival
+    id: EFO:0004920
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: qualitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: Exploratory analyses showed that age, gender, viral hepatitis, and site of disease were not associated with PFS
+      (data not shown); however, the 8 patients with conjunctival lesions as exclusive sites of disease showed a nonsignificant
+      trend to better outcome, with a 5-year PFS of 88% (95% CI, 87%-89%) versus 59% (95% CI, 52%-65%) for the 20 patients
+      with orbit lesions, associated or not with conjunctival infiltration (Fig.
+  backed_by:
+  - e01
+  notes: Exploratory analysis. No numerical estimate or test details supplied.
+  comparison:
+    type: multi_level
+  claim_id: PMC12329519.c22
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: progression free survival
+    id: EFO:0004920
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: conjunctiva only
+  direction: increase
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1B
+    quote: Exploratory analyses showed that age, gender, viral hepatitis, and site of disease were not associated with PFS
+      (data not shown); however, the 8 patients with conjunctival lesions as exclusive sites of disease showed a nonsignificant
+      trend to better outcome, with a 5-year PFS of 88% (95% CI, 87%-89%) versus 59% (95% CI, 52%-65%) for the 20 patients
+      with orbit lesions, associated or not with conjunctival infiltration (Fig. 1B).
+  backed_by:
+  - e01
+  notes: Numerically higher five-year estimate. Caption gives HR 4.06 (0.47–34.47) without explicit reference coding. No directional
+    hazard assigned. Intervals unusually narrow.
+  reported_stats:
+    conjunctiva_n: 8
+    orbit_n: 20
+    conjunctiva_percent: 88
+    orbit_percent: 59
+    conjunctiva_low: 87
+    conjunctiva_high: 89
+    orbit_low: 52
+    orbit_high: 65
+    p_value: 0.19
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: orbital disease with or without conjunctiva
+  claim_id: PMC12329519.c23
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: death
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: ocular adnexal lymphoma
+    id: MONDO:0020646
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: At a median follow-up from lymphoma diagnosis of 96 months (IQR, 47-128), all patients but 1 (died due to bronchioloalveolar
+      carcinoma) are alive, 22 (79%) are disease free, and no patient experienced ocular function alteration.
+  backed_by:
+  - e01
+  notes: One death attributed to another carcinoma. Follow-up from diagnosis differs from the radiation-based clock.
+  reported_stats:
+    numerator: 1
+    denominator: 28
+    median_months: 96
+    q1: 47
+    q3: 128
+  claim_id: PMC12329519.c24
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: disease-free status
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: ocular adnexal lymphoma
+    id: MONDO:0020646
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: At a median follow-up from lymphoma diagnosis of 96 months (IQR, 47-128), all patients but 1 (died due to bronchioloalveolar
+      carcinoma) are alive, 22 (79%) are disease free, and no patient experienced ocular function alteration.
+  backed_by:
+  - e01
+  notes: At last follow-up from diagnosis.
+  reported_stats:
+    numerator: 22
+    denominator: 28
+    percent: 79
+  claim_id: PMC12329519.c25
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: ocular functional impairment
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: ocular adnexal lymphoma
+    id: MONDO:0020646
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: At a median follow-up from lymphoma diagnosis of 96 months (IQR, 47-128), all patients but 1 (died due to bronchioloalveolar
+      carcinoma) are alive, 22 (79%) are disease free, and no patient experienced ocular function alteration.
+  backed_by:
+  - e01
+  notes: None documented. Cataracts were treated surgically. Applicability of lower-dose approaches remains open.
+  reported_stats:
+    numerator: 0
+    denominator: 28
+  claim_id: PMC12329519.c26
+  context_id: ctx1
+discrepancies:
+- discrepancy_id: d01
+  kind: within_paper
+  claim_ids:
+  - PMC12329519.c02
+  statements:
+  - locator:
+      section: Results
+    quote: Orbital soft tissues were the most common site of disease (68%) with 4 patients having bilateral lesions.
+  - locator:
+      section: Results
+    quote: Conjunctiva 8 (29) Orbit (soft tissue) 11 (39) Lachrymal gland 2 (7) Orbit and conjunctiva 7 (25)
+- discrepancy_id: d02
+  kind: within_paper
+  claim_ids:
+  - PMC12329519.c15
+  statements:
+  - locator:
+      section: Abstract
+    quote: Radiation therapy (30-36 Gy in 15-18 fractions) was well tolerated, with only 3 cases of grade-2 cataract and 3
+      cases of grade-1 blepharitis; all irradiated patients achieved a lymphoma regression (overall response rate = 100%),
+      with a complete response rate of 89% (95% CI, 80%-97%).
+  - locator:
+      section: Results
+    quote: All irradiated patients achieved an objective response (ORR = 100%), with a complete response in 25 (89%; 95% CI,
+      77%-100%).

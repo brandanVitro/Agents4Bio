@@ -1,0 +1,3624 @@
+schema_version: '0.4'
+paper_id: PMC10335766
+claims:
+- subject:
+    kind: measured_outcome
+    label: no first-line radiotherapy
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: second-line ICE
+  direction: increase
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Clinicopathological characteristics were quite similar in the two protocols, except 47.6% of the ICE group did
+      not receive radiotherapy versus 30% of the GV (P = 0.047).
+  backed_by:
+  - e01
+  notes: Different calendar eras and pretreatment exposure.
+  reported_stats:
+    ice_n: 39
+    gv_n: 15
+    ice_percent: 47.6
+    gv_percent: 30
+    p_value: 0.047
+  comparison:
+    type: two_group
+    comparator:
+      label: second-line GV
+  claim_id: PMC10335766.c01
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: lung involvement
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: second-line ICE
+  direction: increase
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Furthermore, there was a trend of higher lung involvement in the ICE (29.3%), versus the GV group (16%), but it
+      did not reach statistical significance (P = 0.06).
+  backed_by:
+  - e01
+  notes: Numerical difference only.
+  reported_stats:
+    ice_n: 24
+    gv_n: 8
+    ice_percent: 29.3
+    gv_percent: 16
+    p_value: 0.06
+  comparison:
+    type: two_group
+    comparator:
+      label: second-line GV
+  claim_id: PMC10335766.c02
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: early response distribution
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: second-line ICE
+  direction: not_stated
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: The early response could be evaluated in 131 (99.2%) and ORR before consolidation in 130 (98.5%) patients, as one
+      died after the second-cycle ICE and one after the fourth-cycle GV. On early response evaluation, 54.3% of the ICE group
+      achieved CR, 40.7% had PR, and 5% had PD versus 34%, 50%, and 16%, of the GV group, respectively (P = 0.024).
+  backed_by:
+  - e01
+  notes: After two to three cycles, 131 evaluable. Higher complete response fraction with ICE. Global test.
+  reported_stats:
+    ice_cr: 54.3
+    ice_pr: 40.7
+    ice_pd: 5
+    gv_cr: 34
+    gv_pr: 50
+    gv_pd: 16
+    p_value: 0.024
+  comparison:
+    type: two_group
+    comparator:
+      label: second-line GV
+  claim_id: PMC10335766.c03
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: preconsolidation response distribution
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: second-line ICE
+  direction: not_stated
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: Rates of CR, PR, and PD before consolidation were 50.6%, 3.7%, and 45.7%, respectively, for ICE and 28.5%, 0%,
+      and 71.5%, respectively for GV (P = 0.011).
+  backed_by:
+  - e02
+  notes: Percentages as printed. Small rounding differences from Figure 1 for GV. Three-category test distinct from binary
+    response.
+  reported_stats:
+    ice_cr: 50.6
+    ice_pr: 3.7
+    ice_pd: 45.7
+    gv_cr: 28.5
+    gv_pr: 0
+    gv_pd: 71.5
+    p_value: 0.011
+  comparison:
+    type: two_group
+    comparator:
+      label: second-line GV
+  claim_id: PMC10335766.c04
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: loss of complete response
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: classic Hodgkin lymphoma
+    id: MONDO:0009348
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: There were 18 patients who achieved CR while receiving the ICE regimen but lost response and had PD. There were
+      12 of them who were found to have PD on routine evaluation after chemotherapy cycles and six patients on routine PET/CT
+      assessment before ASCT with a mean of 127 days between the last ICE cycle and pre-transplant evaluation due to the waiting
+      list for transplant. Eight patients of the GV regimen lost response and had PD after achieving CR. Six of them had PD
+      on routine evaluation after chemotherapy cycles, and two patients had PD in pre-transplant assessment with a mean of
+      86.5 days between the last GV cycle and pre-transplant evaluation.
+  backed_by:
+  - e01
+  notes: Counts after initial CR. Six ICE and two GV progressions found at pretransplant assessment after mean waits of 127
+    and 86.5 days.
+  reported_stats:
+    ice: 18
+    gv: 8
+    ice_routine: 12
+    gv_routine: 6
+    ice_pretransplant: 6
+    gv_pretransplant: 2
+  claim_id: PMC10335766.c05
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: autologous transplantation after second line
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: second-line ICE
+  direction: increase
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figures 1 and 2
+    quote: Due to the higher remission status achieved by the ICE regimen, 46.3% of patients underwent ASCT as consolidation
+      therapy after ICE chemotherapy versus 26% of the GV patients (P = 0.02).
+  backed_by:
+  - e01
+  notes: Figure 1 shows 37 ICE and 13 GV responding transplant recipients. Figure 2 adds one ICE nonresponder transplanted
+    with positive PET.
+  reported_stats:
+    ice_percent: 46.3
+    gv_percent: 26
+    ice_responder_asct: 37
+    gv_responder_asct: 13
+    read_from_figure: true
+    p_value: 0.02
+  comparison:
+    type: two_group
+    comparator:
+      label: second-line GV
+  claim_id: PMC10335766.c06
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: complete or partial response before consolidation
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: second-line GV
+  direction: decrease
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: As demonstrated in Table 2 , by univariate analysis, the following factors were statistically significant for lower
+      ORR before consolidation; the GV regimen (P = 0.004), female sex (P = 0.04), age ≥ 13 years (P = 0.01), refractory disease
+      (P = 0.0001) on ABVD, higher stage (P = 0.01), lung involvement (P = 0.005), liver involvement (P = 0.01), B-symptoms
+      (P=0.001), partial response on early evaluation, ESR ≥ 50, mm/h (P = 0.0001), hemoglobin < 10.5 gm/dl (P = 0.02), and
+      leukocytes ≥ 13.5 × 10(3)/mcl (P = 0.01).
+  backed_by:
+  - e02
+  notes: Unadjusted percentages. P is global for variables with more than two levels. 14/49 vs 44/81.
+  reported_stats:
+    index_percent: 28.6
+    reference_percent: 54.3
+    p_value: 0.004
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: second-line ICE
+  claim_id: PMC10335766.c07
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: complete or partial response before consolidation
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: female
+  direction: decrease
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: As demonstrated in Table 2 , by univariate analysis, the following factors were statistically significant for lower
+      ORR before consolidation; the GV regimen (P = 0.004), female sex (P = 0.04), age ≥ 13 years (P = 0.01), refractory disease
+      (P = 0.0001) on ABVD, higher stage (P = 0.01), lung involvement (P = 0.005), liver involvement (P = 0.01), B-symptoms
+      (P=0.001), partial response on early evaluation, ESR ≥ 50, mm/h (P = 0.0001), hemoglobin < 10.5 gm/dl (P = 0.02), and
+      leukocytes ≥ 13.5 × 10(3)/mcl (P = 0.01).
+  backed_by:
+  - e02
+  notes: 'Unadjusted percentages. P is global for variables with more than two levels. '
+  reported_stats:
+    index_percent: 31.7
+    reference_percent: 50.6
+    p_value: 0.04
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: male
+  claim_id: PMC10335766.c08
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: complete or partial response before consolidation
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: age ≥13
+  direction: decrease
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: As demonstrated in Table 2 , by univariate analysis, the following factors were statistically significant for lower
+      ORR before consolidation; the GV regimen (P = 0.004), female sex (P = 0.04), age ≥ 13 years (P = 0.01), refractory disease
+      (P = 0.0001) on ABVD, higher stage (P = 0.01), lung involvement (P = 0.005), liver involvement (P = 0.01), B-symptoms
+      (P=0.001), partial response on early evaluation, ESR ≥ 50, mm/h (P = 0.0001), hemoglobin < 10.5 gm/dl (P = 0.02), and
+      leukocytes ≥ 13.5 × 10(3)/mcl (P = 0.01).
+  backed_by:
+  - e02
+  notes: Unadjusted percentages. P is global for variables with more than two levels. Age counts for the younger group exceed
+    Table 1.
+  reported_stats:
+    index_percent: 29.8
+    reference_percent: 53
+    p_value: 0.01
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: age <13
+  claim_id: PMC10335766.c09
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: complete or partial response before consolidation
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: first-line refractory
+  direction: decrease
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: As demonstrated in Table 2 , by univariate analysis, the following factors were statistically significant for lower
+      ORR before consolidation; the GV regimen (P = 0.004), female sex (P = 0.04), age ≥ 13 years (P = 0.01), refractory disease
+      (P = 0.0001) on ABVD, higher stage (P = 0.01), lung involvement (P = 0.005), liver involvement (P = 0.01), B-symptoms
+      (P=0.001), partial response on early evaluation, ESR ≥ 50, mm/h (P = 0.0001), hemoglobin < 10.5 gm/dl (P = 0.02), and
+      leukocytes ≥ 13.5 × 10(3)/mcl (P = 0.01).
+  backed_by:
+  - e02
+  notes: Unadjusted percentages. P is global for variables with more than two levels. Early relapse 50%. Discussion calls
+    these CR alone.
+  reported_stats:
+    index_percent: 10.3
+    reference_percent: 55.8
+    p_value: 0.0001
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: late relapse
+  claim_id: PMC10335766.c10
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: complete or partial response before consolidation
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: stage IV
+  direction: decrease
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: As demonstrated in Table 2 , by univariate analysis, the following factors were statistically significant for lower
+      ORR before consolidation; the GV regimen (P = 0.004), female sex (P = 0.04), age ≥ 13 years (P = 0.01), refractory disease
+      (P = 0.0001) on ABVD, higher stage (P = 0.01), lung involvement (P = 0.005), liver involvement (P = 0.01), B-symptoms
+      (P=0.001), partial response on early evaluation, ESR ≥ 50, mm/h (P = 0.0001), hemoglobin < 10.5 gm/dl (P = 0.02), and
+      leukocytes ≥ 13.5 × 10(3)/mcl (P = 0.01).
+  backed_by:
+  - e02
+  notes: Unadjusted percentages. P is global for variables with more than two levels. Stages II and III 59.1% and 50%.
+  reported_stats:
+    index_percent: 31.3
+    reference_percent: 75
+    p_value: 0.01
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: stage I
+  claim_id: PMC10335766.c11
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: complete or partial response before consolidation
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: lung involvement
+  direction: decrease
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: As demonstrated in Table 2 , by univariate analysis, the following factors were statistically significant for lower
+      ORR before consolidation; the GV regimen (P = 0.004), female sex (P = 0.04), age ≥ 13 years (P = 0.01), refractory disease
+      (P = 0.0001) on ABVD, higher stage (P = 0.01), lung involvement (P = 0.005), liver involvement (P = 0.01), B-symptoms
+      (P=0.001), partial response on early evaluation, ESR ≥ 50, mm/h (P = 0.0001), hemoglobin < 10.5 gm/dl (P = 0.02), and
+      leukocytes ≥ 13.5 × 10(3)/mcl (P = 0.01).
+  backed_by:
+  - e02
+  notes: 'Unadjusted percentages. P is global for variables with more than two levels. '
+  reported_stats:
+    index_percent: 22.6
+    reference_percent: 51.5
+    p_value: 0.005
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: no lung involvement
+  claim_id: PMC10335766.c12
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: complete or partial response before consolidation
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: liver involvement
+  direction: decrease
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: As demonstrated in Table 2 , by univariate analysis, the following factors were statistically significant for lower
+      ORR before consolidation; the GV regimen (P = 0.004), female sex (P = 0.04), age ≥ 13 years (P = 0.01), refractory disease
+      (P = 0.0001) on ABVD, higher stage (P = 0.01), lung involvement (P = 0.005), liver involvement (P = 0.01), B-symptoms
+      (P=0.001), partial response on early evaluation, ESR ≥ 50, mm/h (P = 0.0001), hemoglobin < 10.5 gm/dl (P = 0.02), and
+      leukocytes ≥ 13.5 × 10(3)/mcl (P = 0.01).
+  backed_by:
+  - e02
+  notes: 'Unadjusted percentages. P is global for variables with more than two levels. '
+  reported_stats:
+    index_percent: 16.7
+    reference_percent: 49.1
+    p_value: 0.01
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: no liver involvement
+  claim_id: PMC10335766.c13
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: complete or partial response before consolidation
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: B symptoms
+  direction: decrease
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: As demonstrated in Table 2 , by univariate analysis, the following factors were statistically significant for lower
+      ORR before consolidation; the GV regimen (P = 0.004), female sex (P = 0.04), age ≥ 13 years (P = 0.01), refractory disease
+      (P = 0.0001) on ABVD, higher stage (P = 0.01), lung involvement (P = 0.005), liver involvement (P = 0.01), B-symptoms
+      (P=0.001), partial response on early evaluation, ESR ≥ 50, mm/h (P = 0.0001), hemoglobin < 10.5 gm/dl (P = 0.02), and
+      leukocytes ≥ 13.5 × 10(3)/mcl (P = 0.01).
+  backed_by:
+  - e02
+  notes: Unadjusted percentages. P is global for variables with more than two levels. Only 85 evaluable. GV baseline missing
+    count conflicts with available total.
+  reported_stats:
+    index_percent: 31.7
+    reference_percent: 68.2
+    p_value: 0.001
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: no B symptoms
+  claim_id: PMC10335766.c14
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: complete or partial response before consolidation
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: ESR ≥50 mm/h
+  direction: decrease
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: As demonstrated in Table 2 , by univariate analysis, the following factors were statistically significant for lower
+      ORR before consolidation; the GV regimen (P = 0.004), female sex (P = 0.04), age ≥ 13 years (P = 0.01), refractory disease
+      (P = 0.0001) on ABVD, higher stage (P = 0.01), lung involvement (P = 0.005), liver involvement (P = 0.01), B-symptoms
+      (P=0.001), partial response on early evaluation, ESR ≥ 50, mm/h (P = 0.0001), hemoglobin < 10.5 gm/dl (P = 0.02), and
+      leukocytes ≥ 13.5 × 10(3)/mcl (P = 0.01).
+  backed_by:
+  - e02
+  notes: 'Unadjusted percentages. P is global for variables with more than two levels. '
+  reported_stats:
+    index_percent: 30
+    reference_percent: 66
+    p_value: 0.0001
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: ESR <50 mm/h
+  claim_id: PMC10335766.c15
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: complete or partial response before consolidation
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: WBC ≥13.5 thousand/µL
+  direction: decrease
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: As demonstrated in Table 2 , by univariate analysis, the following factors were statistically significant for lower
+      ORR before consolidation; the GV regimen (P = 0.004), female sex (P = 0.04), age ≥ 13 years (P = 0.01), refractory disease
+      (P = 0.0001) on ABVD, higher stage (P = 0.01), lung involvement (P = 0.005), liver involvement (P = 0.01), B-symptoms
+      (P=0.001), partial response on early evaluation, ESR ≥ 50, mm/h (P = 0.0001), hemoglobin < 10.5 gm/dl (P = 0.02), and
+      leukocytes ≥ 13.5 × 10(3)/mcl (P = 0.01).
+  backed_by:
+  - e02
+  notes: 'Unadjusted percentages. P is global for variables with more than two levels. '
+  reported_stats:
+    index_percent: 26.5
+    reference_percent: 51
+    p_value: 0.01
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: WBC <13.5 thousand/µL
+  claim_id: PMC10335766.c16
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: complete or partial response before consolidation
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: hemoglobin <10.5 g/dL
+  direction: decrease
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: As demonstrated in Table 2 , by univariate analysis, the following factors were statistically significant for lower
+      ORR before consolidation; the GV regimen (P = 0.004), female sex (P = 0.04), age ≥ 13 years (P = 0.01), refractory disease
+      (P = 0.0001) on ABVD, higher stage (P = 0.01), lung involvement (P = 0.005), liver involvement (P = 0.01), B-symptoms
+      (P=0.001), partial response on early evaluation, ESR ≥ 50, mm/h (P = 0.0001), hemoglobin < 10.5 gm/dl (P = 0.02), and
+      leukocytes ≥ 13.5 × 10(3)/mcl (P = 0.01).
+  backed_by:
+  - e02
+  notes: 'Unadjusted percentages. P is global for variables with more than two levels. '
+  reported_stats:
+    index_percent: 33.9
+    reference_percent: 54.4
+    p_value: 0.02
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: hemoglobin ≥10.5 g/dL
+  claim_id: PMC10335766.c17
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: complete or partial response before consolidation
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: early progressive disease
+  direction: decrease
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: As demonstrated in Table 2 , by univariate analysis, the following factors were statistically significant for lower
+      ORR before consolidation; the GV regimen (P = 0.004), female sex (P = 0.04), age ≥ 13 years (P = 0.01), refractory disease
+      (P = 0.0001) on ABVD, higher stage (P = 0.01), lung involvement (P = 0.005), liver involvement (P = 0.01), B-symptoms
+      (P=0.001), partial response on early evaluation, ESR ≥ 50, mm/h (P = 0.0001), hemoglobin < 10.5 gm/dl (P = 0.02), and
+      leukocytes ≥ 13.5 × 10(3)/mcl (P = 0.01).
+  backed_by:
+  - e02
+  notes: Unadjusted percentages. P is global for variables with more than two levels. Early partial response group 26.3%.
+  reported_stats:
+    index_percent: 0
+    reference_percent: 70.5
+    p_value: 0.0001
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: early complete response
+  claim_id: PMC10335766.c18
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: complete or partial response before consolidation
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: second-line GV
+  direction: decrease
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: As demonstrated in Table 2 , by univariate analysis, the following factors were statistically significant for lower
+      ORR before consolidation; the GV regimen (P = 0.004), female sex (P = 0.04), age ≥ 13 years (P = 0.01), refractory disease
+      (P = 0.0001) on ABVD, higher stage (P = 0.01), lung involvement (P = 0.005), liver involvement (P = 0.01), B-symptoms
+      (P=0.001), partial response on early evaluation, ESR ≥ 50, mm/h (P = 0.0001), hemoglobin < 10.5 gm/dl (P = 0.02), and
+      leukocytes ≥ 13.5 × 10(3)/mcl (P = 0.01). By multivariate analysis, only regimen (P = 0.002), time to relapse (P = 0.002),
+      and B-symptoms (P = 0.002) were statistically significant.
+  backed_by:
+  - e02
+  notes: 'Retained logistic predictor, no odds ratios supplied. Covariates reflect reported retained terms. '
+  reported_stats:
+    p_value: 0.002
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: second-line ICE
+    adjusted_for:
+    - label: first-line refractory
+    - label: B symptoms
+  claim_id: PMC10335766.c19
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: complete or partial response before consolidation
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: first-line refractory
+  direction: decrease
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: As demonstrated in Table 2 , by univariate analysis, the following factors were statistically significant for lower
+      ORR before consolidation; the GV regimen (P = 0.004), female sex (P = 0.04), age ≥ 13 years (P = 0.01), refractory disease
+      (P = 0.0001) on ABVD, higher stage (P = 0.01), lung involvement (P = 0.005), liver involvement (P = 0.01), B-symptoms
+      (P=0.001), partial response on early evaluation, ESR ≥ 50, mm/h (P = 0.0001), hemoglobin < 10.5 gm/dl (P = 0.02), and
+      leukocytes ≥ 13.5 × 10(3)/mcl (P = 0.01). By multivariate analysis, only regimen (P = 0.002), time to relapse (P = 0.002),
+      and B-symptoms (P = 0.002) were statistically significant.
+  backed_by:
+  - e02
+  notes: Retained logistic predictor, no odds ratios supplied. Covariates reflect reported retained terms. Global P=.002,
+    early vs late P=.261. Abstract gives the refractory contrast for timing.
+  reported_stats:
+    p_value: 0.0001
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: late relapse
+    adjusted_for:
+    - label: second-line GV
+    - label: B symptoms
+  claim_id: PMC10335766.c20
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: complete or partial response before consolidation
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: B symptoms
+  direction: decrease
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: As demonstrated in Table 2 , by univariate analysis, the following factors were statistically significant for lower
+      ORR before consolidation; the GV regimen (P = 0.004), female sex (P = 0.04), age ≥ 13 years (P = 0.01), refractory disease
+      (P = 0.0001) on ABVD, higher stage (P = 0.01), lung involvement (P = 0.005), liver involvement (P = 0.01), B-symptoms
+      (P=0.001), partial response on early evaluation, ESR ≥ 50, mm/h (P = 0.0001), hemoglobin < 10.5 gm/dl (P = 0.02), and
+      leukocytes ≥ 13.5 × 10(3)/mcl (P = 0.01). By multivariate analysis, only regimen (P = 0.002), time to relapse (P = 0.002),
+      and B-symptoms (P = 0.002) were statistically significant.
+  backed_by:
+  - e02
+  notes: 'Retained logistic predictor, no odds ratios supplied. Covariates reflect reported retained terms. '
+  reported_stats:
+    p_value: 0.002
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: no B symptoms
+    adjusted_for:
+    - label: second-line GV
+    - label: first-line refractory
+  claim_id: PMC10335766.c21
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: complete or partial response before consolidation
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: bone involvement
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+  backed_by:
+  - e02
+  notes: Univariable comparison using available observations. Multivariable column marked NS.
+  reported_stats:
+    index_percent: 34.5
+    reference_percent: 47.5
+    p_value: 0.2
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: without bone involvement
+  claim_id: PMC10335766.c22
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: complete or partial response before consolidation
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: marrow involvement
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+  backed_by:
+  - e02
+  notes: Univariable comparison using available observations. Multivariable column marked NS.
+  reported_stats:
+    index_percent: 36
+    reference_percent: 46.7
+    p_value: 0.34
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: without marrow involvement
+  claim_id: PMC10335766.c23
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: complete or partial response before consolidation
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: bulky disease
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+  backed_by:
+  - e02
+  notes: Univariable comparison using available observations. Multivariable column marked NS.
+  reported_stats:
+    index_percent: 33.3
+    reference_percent: 46.4
+    p_value: 0.3
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: without bulky disease
+  claim_id: PMC10335766.c24
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: complete or partial response before consolidation
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: nodular sclerosis
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+  backed_by:
+  - e02
+  notes: Univariable comparison using available observations. Multivariable column marked NS.
+  reported_stats:
+    index_percent: 41.9
+    reference_percent: 43.9
+    p_value: 0.8
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: other histology
+  claim_id: PMC10335766.c25
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: complete or partial response before consolidation
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: albumin <3.5 g/dL
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+  backed_by:
+  - e02
+  notes: Univariable comparison using available observations. Multivariable column marked NS.
+  reported_stats:
+    index_percent: 48.3
+    reference_percent: 54.5
+    p_value: 0.7
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: without albumin <3.5 g/dL
+  claim_id: PMC10335766.c26
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: complete or partial response before consolidation
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: LDH ≥700 IU/L
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+  backed_by:
+  - e02
+  notes: Univariable comparison using available observations. Multivariable column marked NS.
+  reported_stats:
+    index_percent: 29.4
+    reference_percent: 47.4
+    p_value: 0.2
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: without LDH ≥700 IU/L
+  claim_id: PMC10335766.c27
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: remission maintained after transplant in second-line responders
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: classic Hodgkin lymphoma
+    id: MONDO:0009348
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: For responding patients to ICE chemotherapy, the conditioning regimens used before stem cell rescue were CMV for
+      25 and BEAM for 13 patients, while 13 patients received BEAM, in the GV group. A total of 76% and 77% of patients maintained
+      their CR after ASCT for the ICE, respectively, after CMV and BEAM versus 92% for the GV who received the BEAM preparative
+      regimen.
+  backed_by:
+  - e01
+  notes: Percent after CMV or BEAM. ICE conditioning counts sum to 38 whereas responder diagram shows 37 and Figure 2 adds
+    one nonresponder. Alive in CR on diagram is a separate status.
+  reported_stats:
+    ice_cmv_n: 25
+    ice_cmv_percent: 76
+    ice_beam_n: 13
+    ice_beam_percent: 77
+    gv_beam_n: 13
+    gv_beam_percent: 92
+  claim_id: PMC10335766.c28
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: alive in complete response following second-line consolidation
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: classic Hodgkin lymphoma
+    id: MONDO:0009348
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+  backed_by:
+  - e01
+  notes: Responders only. Transplant vs radiotherapy counts in ICE and GV eras, respectively. No controlled comparison.
+  reported_stats:
+    ice_transplant: 27
+    ice_transplant_n: 37
+    ice_radiotherapy: 6
+    ice_radiotherapy_n: 6
+    gv_transplant: 12
+    gv_transplant_n: 13
+    gv_radiotherapy: 1
+    gv_radiotherapy_n: 1
+    read_from_figure: true
+  claim_id: PMC10335766.c29
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: third-line salvage
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: second-line ICE
+  direction: decrease
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3 and Figure 2
+    quote: Thirty-five (70%) of the GV patients required salvage third-line chemotherapy after failure of the GV regimen versus
+      35 (42.7%) of the ICE regimen (P = 0.002).
+  backed_by:
+  - e01
+  notes: 35 patients per arm. 34 after GV received ICE, 27 after ICE received GV.
+  reported_stats:
+    ice_percent: 42.7
+    gv_percent: 70
+    ice_n: 35
+    gv_n: 35
+    p_value: 0.002
+  comparison:
+    type: two_group
+    comparator:
+      label: second-line GV
+  claim_id: PMC10335766.c30
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: third-line complete response
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: second-line ICE
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3 and Figure 2
+    quote: However, 34/35 (97%) patients of the GV group received the ICE regimen as a third line, and 15 of 32 evaluable
+      patients achieved CR (46.9%). On the other hand, of the 35 patients who failed the ICE regimen, 27 of them received
+      the GV as a salvage third-line chemotherapy, but only eight of them attained CR (29.6%).
+  backed_by:
+  - e01
+  notes: All evaluable third-line therapies by second-line era. GV salvage specifically after ICE yielded eight CRs among
+    27.
+  reported_stats:
+    ice_cr: 9
+    ice_evaluable: 33
+    gv_cr: 15
+    gv_evaluable: 32
+    read_from_figure: true
+    p_value: 0.1
+  comparison:
+    type: two_group
+    comparator:
+      label: second-line GV
+  claim_id: PMC10335766.c31
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: response to later brentuximab-containing salvage
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: classic Hodgkin lymphoma
+    id: MONDO:0009348
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: Eight patients of the ICE group received brentuximab vedotin with or without bendamustine during third or fourth
+      lines, but only 2 patients responded versus 12 patients in the GV group with 50% of them achieving CR.
+  backed_by:
+  - e01
+  notes: Two responses among eight after ICE. Half of 12 after GV achieved complete response. Discussion reports pooled 40%
+    CR.
+  reported_stats:
+    ice_responses: 2
+    ice_n: 8
+    gv_percent: 50
+    gv_n: 12
+  claim_id: PMC10335766.c32
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: receipt of fourth line
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: second-line ICE
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3 and Figure 2
+  backed_by:
+  - e01
+  notes: Among those with progression after third line.
+  reported_stats:
+    ice: 8
+    ice_n: 24
+    gv: 11
+    gv_n: 17
+    read_from_figure: true
+    p_value: 0.06
+  comparison:
+    type: two_group
+    comparator:
+      label: second-line GV
+  claim_id: PMC10335766.c33
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: fourth-line response distribution
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: second-line ICE
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3 and Figure 2
+  backed_by:
+  - e01
+  notes: GV-era CR 4/11 or 36.4% per table despite 63.4% label in diagram.
+  reported_stats:
+    ice_cr: 1
+    ice_pr: 1
+    ice_pd: 6
+    gv_cr: 4
+    gv_pr: 0
+    gv_pd: 7
+    read_from_figure: true
+    p_value: 0.4
+  comparison:
+    type: two_group
+    comparator:
+      label: second-line GV
+  claim_id: PMC10335766.c34
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: fifth-line complete response
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: classic Hodgkin lymphoma
+    id: MONDO:0009348
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3 and Figure 2
+  backed_by:
+  - e01
+  notes: Only GV-era patients received fifth-line therapy. One further progression.
+  reported_stats:
+    numerator: 2
+    denominator: 3
+    read_from_figure: true
+  claim_id: PMC10335766.c35
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: transplantation after later salvage
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: second-line ICE
+  direction: decrease
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3 and Figure 2
+    quote: Twenty-one (65.6%) patients of the GV group underwent ASCT post third, fourth, or fifth lines of chemotherapy versus
+      10 (30.3%) of the ICE group (P = 0.004).
+  backed_by:
+  - e01
+  notes: Third through fifth lines by second-line era. Denominator restricted to third-line evaluable patients.
+  reported_stats:
+    ice: 10
+    ice_n: 33
+    gv: 21
+    gv_n: 32
+    read_from_figure: true
+    p_value: 0.004
+  comparison:
+    type: two_group
+    comparator:
+      label: second-line GV
+  claim_id: PMC10335766.c36
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: complete response following later transplantation
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: second-line ICE
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3 and Figure 2
+  backed_by:
+  - e01
+  notes: Selected later recipients. Table disease status differs from Figure 2 vital status categories.
+  reported_stats:
+    ice: 7
+    ice_n: 10
+    gv: 18
+    gv_n: 21
+    read_from_figure: true
+    p_value: 0.3
+  comparison:
+    type: two_group
+    comparator:
+      label: second-line GV
+  claim_id: PMC10335766.c37
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: maintenance of remission after later transplant by conditioning
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: classic Hodgkin lymphoma
+    id: MONDO:0009348
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: For responding patients to further salvage regimens after ICE failure, the conditioning regimens used prior to
+      stem cell rescue were CMV for six and BEAM for four patients. There were 21 patients who received BEAM, as conditioning
+      regimens before ASCT for responding patients after GV failure. A total of 67% and 60% of patients maintained their CR
+      after ASCT for the ICE, respectively, after CMV and BEAM versus 90% for the GV who received the BEAM preparative regimen.
+  backed_by:
+  - e01
+  notes: Reported ICE percentages 67% and 60% for groups of six and four. Latter percentage incompatible with n=4. GV 90%
+    differs from T3 disease-status percentage.
+  reported_stats:
+    ice_cmv_percent: 67
+    ice_beam_percent: 60
+    gv_beam_percent: 90
+  claim_id: PMC10335766.c38
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: treatment-related mortality
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: second-line ICE
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Only two (0.26%) treatment-related deaths were reported. One died of a diffuse alveolar hemorrhage after the second
+      cycle and one of sepsis after the sixth cycle.
+  backed_by:
+  - e01
+  notes: Per patient. Two deaths among 82, one among 50. Table percentages agree with abstract despite prose giving 0.26%
+    for ICE.
+  reported_stats:
+    ice: 2
+    ice_percent: 2.4
+    gv: 1
+    gv_percent: 2
+    read_from_figure: true
+    p_value: 0.861623
+  comparison:
+    type: two_group
+    comparator:
+      label: second-line GV
+  claim_id: PMC10335766.c39
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: admission for supportive care
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: second-line ICE
+  direction: increase
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Hospital admissions for supportive care with fever neutropenia (FN) and/or hemorrhagic cystitis were required in
+      54.2% of cycles.
+  backed_by:
+  - e03
+  notes: 'Cycle-based comparison, repeated cycles per patient. No clustering correction stated. '
+  reported_stats:
+    ice_count: 211
+    gv_count: 5
+    ice_cycles: 389
+    gv_cycles: 235
+    read_from_figure: true
+    p_value:
+      value: 0.0001
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: second-line GV
+  claim_id: PMC10335766.c40
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: hospital days
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: second-line ICE
+  direction: increase
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+  backed_by:
+  - e03
+  notes: Cycle-based comparison, repeated cycles per patient. No clustering correction stated. Total days across all cycles.
+  reported_stats:
+    ice_count: 2038
+    gv_count: 49
+    ice_cycles: 389
+    gv_cycles: 235
+    read_from_figure: true
+    p_value:
+      value: 0.0001
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: second-line GV
+  claim_id: PMC10335766.c41
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: intensive care admission
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: second-line ICE
+  direction: increase
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+  backed_by:
+  - e03
+  notes: 'Cycle-based comparison, repeated cycles per patient. No clustering correction stated. '
+  reported_stats:
+    ice_count: 13
+    gv_count: 2
+    ice_cycles: 389
+    gv_cycles: 235
+    read_from_figure: true
+    p_value: 0.044688
+  comparison:
+    type: two_group
+    comparator:
+      label: second-line GV
+  claim_id: PMC10335766.c42
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: septic shock
+    id: EFO:0006834
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: second-line ICE
+  direction: increase
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Clinically documented infections (CDIs), bloodstream infection (BSI), and septic shock were reported in 17.5%,
+      4.8%, and 5.6% of ICE cycles, respectively; however, no patients were removed from the ICE regimen on account of persistent
+      toxicities.
+  backed_by:
+  - e03
+  notes: 'Cycle-based comparison, repeated cycles per patient. No clustering correction stated. '
+  reported_stats:
+    ice_count: 22
+    gv_count: 0
+    ice_cycles: 389
+    gv_cycles: 235
+    read_from_figure: true
+    p_value:
+      value: 0.0001
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: second-line GV
+  claim_id: PMC10335766.c43
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: grade 3–4 low white cell count
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: second-line ICE
+  direction: increase
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+  backed_by:
+  - e03
+  notes: Cycle-based comparison, repeated cycles per patient. No clustering correction stated. Text calls these percentages
+    neutropenia.
+  reported_stats:
+    ice_count: 376
+    gv_count: 44
+    ice_cycles: 389
+    gv_cycles: 235
+    read_from_figure: true
+    p_value:
+      value: 0.0001
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: second-line GV
+  claim_id: PMC10335766.c44
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: grade 3–4 low neutrophil count
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: second-line ICE
+  direction: increase
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+  backed_by:
+  - e03
+  notes: Cycle-based comparison, repeated cycles per patient. No clustering correction stated. Text instead uses WBC percentages.
+    Printed 97.1% for ICE does not fit 372/389.
+  reported_stats:
+    ice_count: 372
+    gv_count: 91
+    ice_cycles: 389
+    gv_cycles: 235
+    read_from_figure: true
+    p_value:
+      value: 0.0001
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: second-line GV
+  claim_id: PMC10335766.c45
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: grade 3 anemia
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: second-line ICE
+  direction: increase
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Of the 389 ICE cycles given, grade 3/4 neutropenia were documented in 96.6%, grade 3/4 thrombocytopenia in 82%,
+      and grade 3 anemia in 69.4% of all cycles.
+  backed_by:
+  - e03
+  notes: 'Cycle-based comparison, repeated cycles per patient. No clustering correction stated. '
+  reported_stats:
+    ice_count: 270
+    gv_count: 19
+    ice_cycles: 389
+    gv_cycles: 235
+    read_from_figure: true
+    p_value:
+      value: 0.0001
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: second-line GV
+  claim_id: PMC10335766.c46
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: grade 3–4 thrombocytopenia
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: second-line ICE
+  direction: increase
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Of the 389 ICE cycles given, grade 3/4 neutropenia were documented in 96.6%, grade 3/4 thrombocytopenia in 82%,
+      and grade 3 anemia in 69.4% of all cycles.
+  backed_by:
+  - e03
+  notes: 'Cycle-based comparison, repeated cycles per patient. No clustering correction stated. '
+  reported_stats:
+    ice_count: 319
+    gv_count: 11
+    ice_cycles: 389
+    gv_cycles: 235
+    read_from_figure: true
+    p_value:
+      value: 0.0001
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: second-line GV
+  claim_id: PMC10335766.c47
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: grade 3 AST increase
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: second-line ICE
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+  backed_by:
+  - e03
+  notes: 'Cycle-based comparison, repeated cycles per patient. No clustering correction stated. '
+  reported_stats:
+    ice_count: 11
+    gv_count: 13
+    ice_cycles: 389
+    gv_cycles: 235
+    read_from_figure: true
+    p_value: 0.100801
+  comparison:
+    type: two_group
+    comparator:
+      label: second-line GV
+  claim_id: PMC10335766.c48
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: grade 3 ALT increase
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: second-line ICE
+  direction: decrease
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+  backed_by:
+  - e03
+  notes: Cycle-based comparison, repeated cycles per patient. No clustering correction stated. Higher in GV. Discussion notes
+    the exception to the general liver toxicity statement.
+  reported_stats:
+    ice_count: 5
+    gv_count: 25
+    ice_cycles: 389
+    gv_cycles: 235
+    read_from_figure: true
+    p_value:
+      value: 0.0001
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: second-line GV
+  claim_id: PMC10335766.c49
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: grade 3 total bilirubin increase
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: second-line ICE
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+  backed_by:
+  - e03
+  notes: 'Cycle-based comparison, repeated cycles per patient. No clustering correction stated. '
+  reported_stats:
+    ice_count: 6
+    gv_count: 2
+    ice_cycles: 389
+    gv_cycles: 235
+    read_from_figure: true
+    p_value: 0.438883
+  comparison:
+    type: two_group
+    comparator:
+      label: second-line GV
+  claim_id: PMC10335766.c50
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: hypokalemia
+    id: MP:0004119
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: second-line ICE
+  direction: increase
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+  backed_by:
+  - e03
+  notes: Cycle-based comparison, repeated cycles per patient. No clustering correction stated. Grade 3.
+  reported_stats:
+    ice_count: 112
+    gv_count: 0
+    ice_cycles: 389
+    gv_cycles: 235
+    read_from_figure: true
+    p_value:
+      value: 0.0001
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: second-line GV
+  claim_id: PMC10335766.c51
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: hypophosphatemia
+    id: MP:0000198
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: second-line ICE
+  direction: increase
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+  backed_by:
+  - e03
+  notes: Cycle-based comparison, repeated cycles per patient. No clustering correction stated. Grade 3. Count used despite
+    percentage mismatch.
+  reported_stats:
+    ice_count: 54
+    gv_count: 0
+    ice_cycles: 389
+    gv_cycles: 235
+    read_from_figure: true
+    p_value:
+      value: 0.0001
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: second-line GV
+  claim_id: PMC10335766.c52
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: hypomagnesemia
+    id: MP:0010093
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: second-line ICE
+  direction: increase
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+  backed_by:
+  - e03
+  notes: Cycle-based comparison, repeated cycles per patient. No clustering correction stated. Grade 3.
+  reported_stats:
+    ice_count: 102
+    gv_count: 0
+    ice_cycles: 389
+    gv_cycles: 235
+    read_from_figure: true
+    p_value:
+      value: 0.0001
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: second-line GV
+  claim_id: PMC10335766.c53
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: grade 3 hemorrhagic cystitis
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: second-line ICE
+  direction: increase
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+  backed_by:
+  - e03
+  notes: 'Cycle-based comparison, repeated cycles per patient. No clustering correction stated. '
+  reported_stats:
+    ice_count: 31
+    gv_count: 0
+    ice_cycles: 389
+    gv_cycles: 235
+    read_from_figure: true
+    p_value:
+      value: 0.0001
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: second-line GV
+  claim_id: PMC10335766.c54
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: bloodstream infection
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: second-line ICE
+  direction: increase
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Clinically documented infections (CDIs), bloodstream infection (BSI), and septic shock were reported in 17.5%,
+      4.8%, and 5.6% of ICE cycles, respectively; however, no patients were removed from the ICE regimen on account of persistent
+      toxicities.
+  backed_by:
+  - e03
+  notes: 'Cycle-based comparison, repeated cycles per patient. No clustering correction stated. '
+  reported_stats:
+    ice_count: 19
+    gv_count: 0
+    ice_cycles: 389
+    gv_cycles: 235
+    read_from_figure: true
+    p_value:
+      value: 0.0001
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: second-line GV
+  claim_id: PMC10335766.c55
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: clinically documented infection
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: second-line ICE
+  direction: increase
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Clinically documented infections (CDIs), bloodstream infection (BSI), and septic shock were reported in 17.5%,
+      4.8%, and 5.6% of ICE cycles, respectively; however, no patients were removed from the ICE regimen on account of persistent
+      toxicities.
+  backed_by:
+  - e03
+  notes: 'Cycle-based comparison, repeated cycles per patient. No clustering correction stated. '
+  reported_stats:
+    ice_count: 68
+    gv_count: 5
+    ice_cycles: 389
+    gv_cycles: 235
+    read_from_figure: true
+    p_value:
+      value: 0.0001
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: second-line GV
+  claim_id: PMC10335766.c56
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: grade 3–4 ejection fraction reduction
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: second-line ICE
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Seizures, cardiac, and hepatic toxicities were low and not statistically different between both groups.
+  backed_by:
+  - e03
+  notes: 'Cycle-based comparison, repeated cycles per patient. No clustering correction stated. '
+  reported_stats:
+    ice_count: 8
+    gv_count: 1
+    ice_cycles: 389
+    gv_cycles: 235
+    read_from_figure: true
+    p_value: 0.1638
+  comparison:
+    type: two_group
+    comparator:
+      label: second-line GV
+  claim_id: PMC10335766.c57
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: seizures
+    id: MP:0002064
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: second-line ICE
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Seizures, cardiac, and hepatic toxicities were low and not statistically different between both groups.
+  backed_by:
+  - e03
+  notes: Cycle-based comparison, repeated cycles per patient. No clustering correction stated. Grade 3.
+  reported_stats:
+    ice_count: 2
+    gv_count: 0
+    ice_cycles: 389
+    gv_cycles: 235
+    read_from_figure: true
+    p_value: 0.527
+  comparison:
+    type: two_group
+    comparator:
+      label: second-line GV
+  claim_id: PMC10335766.c58
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: transfusion requirements after ICE
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: classic Hodgkin lymphoma
+    id: MONDO:0009348
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: Sixty percent of patients required platelet transfusions and 61.3% red blood cell (RBC) transfusions.
+  backed_by:
+  - e01
+  notes: Red cells and platelets. Prose refers to patients, denominator unclear given cycle-based toxicity analysis.
+  reported_stats:
+    platelet_percent: 60
+    red_cell_percent: 61.3
+  claim_id: PMC10335766.c59
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: transfusion requirements after GV
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: classic Hodgkin lymphoma
+    id: MONDO:0009348
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: Only 5.1% of patients required RBC transfusions and 0.8% platelet transfusions.
+  backed_by:
+  - e01
+  notes: Red cells and platelets. Reported as patient percentages but incompatible with n=50.
+  reported_stats:
+    platelet_percent: 0.8
+    red_cell_percent: 5.1
+  claim_id: PMC10335766.c60
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: withdrawal for persistent toxicity after ICE
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: classic Hodgkin lymphoma
+    id: MONDO:0009348
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: Clinically documented infections (CDIs), bloodstream infection (BSI), and septic shock were reported in 17.5%,
+      4.8%, and 5.6% of ICE cycles, respectively; however, no patients were removed from the ICE regimen on account of persistent
+      toxicities.
+  backed_by:
+  - e01
+  notes: No removals attributed to persistent toxicity.
+  reported_stats:
+    numerator: 0
+    denominator: 82
+  claim_id: PMC10335766.c61
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: event free survival time
+    id: EFO:0000482
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: second-line ICE
+  direction: increase
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3 and Table 5
+    quote: As shown in ( Figures 3 , 4 ) and Table 5 , the 3-year EFS was 39.3% ± 11.4% for the ICE regimen versus 24.9% ±
+      12.5% for the GV (P = 0.0001).
+  backed_by:
+  - e01
+  notes: Three-year estimates from salvage initiation. Table univariate P shown. Figure P<.001. Text gives adjusted P=.0001.
+    Plus-minus terms not identified.
+  reported_stats:
+    ice_percent: 39.3
+    ice_spread: 11.4
+    gv_percent: 24.9
+    gv_spread: 12.5
+    read_from_figure: true
+    p_value: 0.001
+  comparison:
+    type: two_group
+    comparator:
+      label: second-line GV
+  claim_id: PMC10335766.c62
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: second-line ICE
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4 and Table 5
+    quote: The 3-year OS was 69.3% ± 10.6% for the ICE regimen and 74% ± 12.9% for the GV (P = 0.3).
+  backed_by:
+  - e01
+  notes: Three years from diagnosis. Follow-up shorter after GV. Plus-minus terms not specified.
+  reported_stats:
+    ice_percent: 69.3
+    ice_spread: 10.6
+    gv_percent: 74
+    gv_spread: 12.9
+    p_value: 0.3
+  comparison:
+    type: two_group
+    comparator:
+      label: second-line GV
+  claim_id: PMC10335766.c63
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: event free survival time
+    id: EFO:0000482
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: female
+  direction: decrease
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: When analyzing the prognostic factors by univariate analysis, regimen (P = 0.001), female sex (P = 0.03), age ≥
+      13 years (P = 0.01), refractory disease during first line (P = 0.001), higher-stage (P = 0.008), liver involvement (P
+      = 0.02), lung involvement (P = 0.001), B-symptoms (P = 0.001), ESR ≥ 50 mm/h (P = 0.001), leukocyte count ≥ 13.5 × 10(3)/mcl
+      (P = 0.002), Hemoglobin < 10 gm/dl (P = 0.004), PD or PR on early evaluation (P = 0.0001) were statistically significant
+      associated with lower EFS.
+  backed_by:
+  - e01
+  notes: 'Univariable three-year percentages. Global tests for multilevel groups. '
+  reported_stats:
+    index_percent: 28.4
+    reference_percent: 43.5
+    p_value: 0.03
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: male
+  claim_id: PMC10335766.c64
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: female
+  direction: decrease
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: The following factors were statistically significant for lower OS by univariate analysis, including, female sex
+      (P = 0.02), RD during first-line (P = 0.001), higher-stage (P = 0.02), liver involvement (P = 0.004), lung involvement
+      (P = 0.001), B-symptoms (P = 0.03), ESR ≥ 50 mm/h (P = 0.01), leukocyte count ≥ 13.5 × 10(3)/mcl (P = 0.002), hemoglobin
+      < 10 gm/dl (P = 0.002), PD or PR at early evaluation (P = 0.0001), and PD before consolidation as ORR (P = 0.001).
+  backed_by:
+  - e01
+  notes: 'Univariable three-year percentages. Global tests for multilevel groups. '
+  reported_stats:
+    index_percent: 59.4
+    reference_percent: 77.4
+    p_value: 0.02
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: male
+  claim_id: PMC10335766.c65
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: event free survival time
+    id: EFO:0000482
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: age ≥13
+  direction: decrease
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: When analyzing the prognostic factors by univariate analysis, regimen (P = 0.001), female sex (P = 0.03), age ≥
+      13 years (P = 0.01), refractory disease during first line (P = 0.001), higher-stage (P = 0.008), liver involvement (P
+      = 0.02), lung involvement (P = 0.001), B-symptoms (P = 0.001), ESR ≥ 50 mm/h (P = 0.001), leukocyte count ≥ 13.5 × 10(3)/mcl
+      (P = 0.002), Hemoglobin < 10 gm/dl (P = 0.004), PD or PR on early evaluation (P = 0.0001) were statistically significant
+      associated with lower EFS.
+  backed_by:
+  - e01
+  notes: 'Univariable three-year percentages. Global tests for multilevel groups. '
+  reported_stats:
+    index_percent: 24.7
+    reference_percent: 47
+    p_value: 0.01
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: age <13
+  claim_id: PMC10335766.c66
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: age ≥13
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 5
+  backed_by:
+  - e01
+  notes: 'Univariable three-year percentages. Global tests for multilevel groups. '
+  reported_stats:
+    index_percent: 68.3
+    reference_percent: 71.8
+    p_value: 0.4
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: age <13
+  claim_id: PMC10335766.c67
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: event free survival time
+    id: EFO:0000482
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: first-line refractory
+  direction: decrease
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: When analyzing the prognostic factors by univariate analysis, regimen (P = 0.001), female sex (P = 0.03), age ≥
+      13 years (P = 0.01), refractory disease during first line (P = 0.001), higher-stage (P = 0.008), liver involvement (P
+      = 0.02), lung involvement (P = 0.001), B-symptoms (P = 0.001), ESR ≥ 50 mm/h (P = 0.001), leukocyte count ≥ 13.5 × 10(3)/mcl
+      (P = 0.002), Hemoglobin < 10 gm/dl (P = 0.004), PD or PR on early evaluation (P = 0.0001) were statistically significant
+      associated with lower EFS.
+  backed_by:
+  - e01
+  notes: Univariable three-year percentages. Global tests for multilevel groups. Early relapse EFS 40.7%, OS 78.7%.
+  reported_stats:
+    index_percent: 6.5
+    reference_percent: 51
+    p_value: 0.001
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: late relapse
+  claim_id: PMC10335766.c68
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: first-line refractory
+  direction: decrease
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: The following factors were statistically significant for lower OS by univariate analysis, including, female sex
+      (P = 0.02), RD during first-line (P = 0.001), higher-stage (P = 0.02), liver involvement (P = 0.004), lung involvement
+      (P = 0.001), B-symptoms (P = 0.03), ESR ≥ 50 mm/h (P = 0.01), leukocyte count ≥ 13.5 × 10(3)/mcl (P = 0.002), hemoglobin
+      < 10 gm/dl (P = 0.002), PD or PR at early evaluation (P = 0.0001), and PD before consolidation as ORR (P = 0.001).
+  backed_by:
+  - e01
+  notes: Univariable three-year percentages. Global tests for multilevel groups. Early relapse EFS 40.7%, OS 78.7%.
+  reported_stats:
+    index_percent: 47.4
+    reference_percent: 79.6
+    p_value: 0.001
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: late relapse
+  claim_id: PMC10335766.c69
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: event free survival time
+    id: EFO:0000482
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: stage IV
+  direction: decrease
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: When analyzing the prognostic factors by univariate analysis, regimen (P = 0.001), female sex (P = 0.03), age ≥
+      13 years (P = 0.01), refractory disease during first line (P = 0.001), higher-stage (P = 0.008), liver involvement (P
+      = 0.02), lung involvement (P = 0.001), B-symptoms (P = 0.001), ESR ≥ 50 mm/h (P = 0.001), leukocyte count ≥ 13.5 × 10(3)/mcl
+      (P = 0.002), Hemoglobin < 10 gm/dl (P = 0.004), PD or PR on early evaluation (P = 0.0001) were statistically significant
+      associated with lower EFS.
+  backed_by:
+  - e01
+  notes: Univariable three-year percentages. Global tests for multilevel groups. Stages II and III EFS 53.4% and 35.7%, OS
+    83.4% and 76.3%.
+  reported_stats:
+    index_percent: 29.1
+    reference_percent: 75
+    p_value: 0.008
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: stage I
+  claim_id: PMC10335766.c70
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: stage IV
+  direction: decrease
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: The following factors were statistically significant for lower OS by univariate analysis, including, female sex
+      (P = 0.02), RD during first-line (P = 0.001), higher-stage (P = 0.02), liver involvement (P = 0.004), lung involvement
+      (P = 0.001), B-symptoms (P = 0.03), ESR ≥ 50 mm/h (P = 0.01), leukocyte count ≥ 13.5 × 10(3)/mcl (P = 0.002), hemoglobin
+      < 10 gm/dl (P = 0.002), PD or PR at early evaluation (P = 0.0001), and PD before consolidation as ORR (P = 0.001).
+  backed_by:
+  - e01
+  notes: Univariable three-year percentages. Global tests for multilevel groups. Stages II and III EFS 53.4% and 35.7%, OS
+    83.4% and 76.3%.
+  reported_stats:
+    index_percent: 60
+    reference_percent: 100
+    p_value: 0.02
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: stage I
+  claim_id: PMC10335766.c71
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: event free survival time
+    id: EFO:0000482
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: liver involvement
+  direction: decrease
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: When analyzing the prognostic factors by univariate analysis, regimen (P = 0.001), female sex (P = 0.03), age ≥
+      13 years (P = 0.01), refractory disease during first line (P = 0.001), higher-stage (P = 0.008), liver involvement (P
+      = 0.02), lung involvement (P = 0.001), B-symptoms (P = 0.001), ESR ≥ 50 mm/h (P = 0.001), leukocyte count ≥ 13.5 × 10(3)/mcl
+      (P = 0.002), Hemoglobin < 10 gm/dl (P = 0.004), PD or PR on early evaluation (P = 0.0001) were statistically significant
+      associated with lower EFS.
+  backed_by:
+  - e01
+  notes: 'Univariable three-year percentages. Global tests for multilevel groups. '
+  reported_stats:
+    index_percent: 17.6
+    reference_percent: 41.9
+    p_value: 0.02
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: no liver involvement
+  claim_id: PMC10335766.c72
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: liver involvement
+  direction: decrease
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: The following factors were statistically significant for lower OS by univariate analysis, including, female sex
+      (P = 0.02), RD during first-line (P = 0.001), higher-stage (P = 0.02), liver involvement (P = 0.004), lung involvement
+      (P = 0.001), B-symptoms (P = 0.03), ESR ≥ 50 mm/h (P = 0.01), leukocyte count ≥ 13.5 × 10(3)/mcl (P = 0.002), hemoglobin
+      < 10 gm/dl (P = 0.002), PD or PR at early evaluation (P = 0.0001), and PD before consolidation as ORR (P = 0.001).
+  backed_by:
+  - e01
+  notes: 'Univariable three-year percentages. Global tests for multilevel groups. '
+  reported_stats:
+    index_percent: 37.8
+    reference_percent: 76.4
+    p_value: 0.004
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: no liver involvement
+  claim_id: PMC10335766.c73
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: event free survival time
+    id: EFO:0000482
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: lung involvement
+  direction: decrease
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: When analyzing the prognostic factors by univariate analysis, regimen (P = 0.001), female sex (P = 0.03), age ≥
+      13 years (P = 0.01), refractory disease during first line (P = 0.001), higher-stage (P = 0.008), liver involvement (P
+      = 0.02), lung involvement (P = 0.001), B-symptoms (P = 0.001), ESR ≥ 50 mm/h (P = 0.001), leukocyte count ≥ 13.5 × 10(3)/mcl
+      (P = 0.002), Hemoglobin < 10 gm/dl (P = 0.004), PD or PR on early evaluation (P = 0.0001) were statistically significant
+      associated with lower EFS.
+  backed_by:
+  - e01
+  notes: 'Univariable three-year percentages. Global tests for multilevel groups. '
+  reported_stats:
+    index_percent: 18.8
+    reference_percent: 45.2
+    p_value: 0.001
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: no lung involvement
+  claim_id: PMC10335766.c74
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: lung involvement
+  direction: decrease
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: The following factors were statistically significant for lower OS by univariate analysis, including, female sex
+      (P = 0.02), RD during first-line (P = 0.001), higher-stage (P = 0.02), liver involvement (P = 0.004), lung involvement
+      (P = 0.001), B-symptoms (P = 0.03), ESR ≥ 50 mm/h (P = 0.01), leukocyte count ≥ 13.5 × 10(3)/mcl (P = 0.002), hemoglobin
+      < 10 gm/dl (P = 0.002), PD or PR at early evaluation (P = 0.0001), and PD before consolidation as ORR (P = 0.001).
+  backed_by:
+  - e01
+  notes: 'Univariable three-year percentages. Global tests for multilevel groups. '
+  reported_stats:
+    index_percent: 44.9
+    reference_percent: 76.7
+    p_value: 0.001
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: no lung involvement
+  claim_id: PMC10335766.c75
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: event free survival time
+    id: EFO:0000482
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: B symptoms
+  direction: decrease
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: When analyzing the prognostic factors by univariate analysis, regimen (P = 0.001), female sex (P = 0.03), age ≥
+      13 years (P = 0.01), refractory disease during first line (P = 0.001), higher-stage (P = 0.008), liver involvement (P
+      = 0.02), lung involvement (P = 0.001), B-symptoms (P = 0.001), ESR ≥ 50 mm/h (P = 0.001), leukocyte count ≥ 13.5 × 10(3)/mcl
+      (P = 0.002), Hemoglobin < 10 gm/dl (P = 0.004), PD or PR on early evaluation (P = 0.0001) were statistically significant
+      associated with lower EFS.
+  backed_by:
+  - e01
+  notes: 'Univariable three-year percentages. Global tests for multilevel groups. '
+  reported_stats:
+    index_percent: 28.7
+    reference_percent: 59.9
+    p_value: 0.001
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: no B symptoms
+  claim_id: PMC10335766.c76
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: B symptoms
+  direction: decrease
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: The following factors were statistically significant for lower OS by univariate analysis, including, female sex
+      (P = 0.02), RD during first-line (P = 0.001), higher-stage (P = 0.02), liver involvement (P = 0.004), lung involvement
+      (P = 0.001), B-symptoms (P = 0.03), ESR ≥ 50 mm/h (P = 0.01), leukocyte count ≥ 13.5 × 10(3)/mcl (P = 0.002), hemoglobin
+      < 10 gm/dl (P = 0.002), PD or PR at early evaluation (P = 0.0001), and PD before consolidation as ORR (P = 0.001).
+  backed_by:
+  - e01
+  notes: 'Univariable three-year percentages. Global tests for multilevel groups. '
+  reported_stats:
+    index_percent: 55.2
+    reference_percent: 82
+    p_value: 0.03
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: no B symptoms
+  claim_id: PMC10335766.c77
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: event free survival time
+    id: EFO:0000482
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: ESR ≥50 mm/h
+  direction: decrease
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: When analyzing the prognostic factors by univariate analysis, regimen (P = 0.001), female sex (P = 0.03), age ≥
+      13 years (P = 0.01), refractory disease during first line (P = 0.001), higher-stage (P = 0.008), liver involvement (P
+      = 0.02), lung involvement (P = 0.001), B-symptoms (P = 0.001), ESR ≥ 50 mm/h (P = 0.001), leukocyte count ≥ 13.5 × 10(3)/mcl
+      (P = 0.002), Hemoglobin < 10 gm/dl (P = 0.004), PD or PR on early evaluation (P = 0.0001) were statistically significant
+      associated with lower EFS.
+  backed_by:
+  - e01
+  notes: 'Univariable three-year percentages. Global tests for multilevel groups. '
+  reported_stats:
+    index_percent: 25.1
+    reference_percent: 58.5
+    p_value: 0.001
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: ESR <50 mm/h
+  claim_id: PMC10335766.c78
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: ESR ≥50 mm/h
+  direction: decrease
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: The following factors were statistically significant for lower OS by univariate analysis, including, female sex
+      (P = 0.02), RD during first-line (P = 0.001), higher-stage (P = 0.02), liver involvement (P = 0.004), lung involvement
+      (P = 0.001), B-symptoms (P = 0.03), ESR ≥ 50 mm/h (P = 0.01), leukocyte count ≥ 13.5 × 10(3)/mcl (P = 0.002), hemoglobin
+      < 10 gm/dl (P = 0.002), PD or PR at early evaluation (P = 0.0001), and PD before consolidation as ORR (P = 0.001).
+  backed_by:
+  - e01
+  notes: 'Univariable three-year percentages. Global tests for multilevel groups. '
+  reported_stats:
+    index_percent: 63
+    reference_percent: 83.8
+    p_value: 0.01
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: ESR <50 mm/h
+  claim_id: PMC10335766.c79
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: event free survival time
+    id: EFO:0000482
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: WBC ≥13.5 thousand/µL
+  direction: decrease
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: When analyzing the prognostic factors by univariate analysis, regimen (P = 0.001), female sex (P = 0.03), age ≥
+      13 years (P = 0.01), refractory disease during first line (P = 0.001), higher-stage (P = 0.008), liver involvement (P
+      = 0.02), lung involvement (P = 0.001), B-symptoms (P = 0.001), ESR ≥ 50 mm/h (P = 0.001), leukocyte count ≥ 13.5 × 10(3)/mcl
+      (P = 0.002), Hemoglobin < 10 gm/dl (P = 0.004), PD or PR on early evaluation (P = 0.0001) were statistically significant
+      associated with lower EFS.
+  backed_by:
+  - e01
+  notes: Univariable three-year percentages. Global tests for multilevel groups. Text calls OS significant at .002, unlike
+    table.
+  reported_stats:
+    index_percent: 19.6
+    reference_percent: 46.1
+    p_value: 0.002
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: WBC <13.5 thousand/µL
+  claim_id: PMC10335766.c80
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: WBC ≥13.5 thousand/µL
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 5
+  backed_by:
+  - e01
+  notes: Univariable three-year percentages. Global tests for multilevel groups. Text calls OS significant at .002, unlike
+    table.
+  reported_stats:
+    index_percent: 31.2
+    reference_percent: 74.1
+    p_value: 0.5
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: WBC <13.5 thousand/µL
+  claim_id: PMC10335766.c81
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: event free survival time
+    id: EFO:0000482
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: hemoglobin <10.5 g/dL
+  direction: decrease
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: When analyzing the prognostic factors by univariate analysis, regimen (P = 0.001), female sex (P = 0.03), age ≥
+      13 years (P = 0.01), refractory disease during first line (P = 0.001), higher-stage (P = 0.008), liver involvement (P
+      = 0.02), lung involvement (P = 0.001), B-symptoms (P = 0.001), ESR ≥ 50 mm/h (P = 0.001), leukocyte count ≥ 13.5 × 10(3)/mcl
+      (P = 0.002), Hemoglobin < 10 gm/dl (P = 0.004), PD or PR on early evaluation (P = 0.0001) were statistically significant
+      associated with lower EFS.
+  backed_by:
+  - e01
+  notes: Univariable three-year percentages. Global tests for multilevel groups. Text threshold 10 vs table and Methods 10.5.
+  reported_stats:
+    index_percent: 28.6
+    reference_percent: 52.4
+    p_value: 0.004
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: hemoglobin ≥10.5 g/dL
+  claim_id: PMC10335766.c82
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: hemoglobin <10.5 g/dL
+  direction: decrease
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: The following factors were statistically significant for lower OS by univariate analysis, including, female sex
+      (P = 0.02), RD during first-line (P = 0.001), higher-stage (P = 0.02), liver involvement (P = 0.004), lung involvement
+      (P = 0.001), B-symptoms (P = 0.03), ESR ≥ 50 mm/h (P = 0.01), leukocyte count ≥ 13.5 × 10(3)/mcl (P = 0.002), hemoglobin
+      < 10 gm/dl (P = 0.002), PD or PR at early evaluation (P = 0.0001), and PD before consolidation as ORR (P = 0.001).
+  backed_by:
+  - e01
+  notes: Univariable three-year percentages. Global tests for multilevel groups. Text threshold 10 vs table and Methods 10.5.
+  reported_stats:
+    index_percent: 62.1
+    reference_percent: 84
+    p_value: 0.002
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: hemoglobin ≥10.5 g/dL
+  claim_id: PMC10335766.c83
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: event free survival time
+    id: EFO:0000482
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: prior radiotherapy
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 5
+  backed_by:
+  - e01
+  notes: Univariable three-year percentages. Global tests for multilevel groups. Discussion describes worse OS without radiotherapy
+    despite opposite table estimates.
+  reported_stats:
+    index_percent: 44.6
+    reference_percent: 30.1
+    p_value: 0.08
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: no prior radiotherapy
+  claim_id: PMC10335766.c84
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: prior radiotherapy
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 5
+  backed_by:
+  - e01
+  notes: Univariable three-year percentages. Global tests for multilevel groups. Discussion describes worse OS without radiotherapy
+    despite opposite table estimates.
+  reported_stats:
+    index_percent: 63.7
+    reference_percent: 76.9
+    p_value: 0.2
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: no prior radiotherapy
+  claim_id: PMC10335766.c85
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: event free survival time
+    id: EFO:0000482
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: early progressive disease
+  direction: decrease
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: When analyzing the prognostic factors by univariate analysis, regimen (P = 0.001), female sex (P = 0.03), age ≥
+      13 years (P = 0.01), refractory disease during first line (P = 0.001), higher-stage (P = 0.008), liver involvement (P
+      = 0.02), lung involvement (P = 0.001), B-symptoms (P = 0.001), ESR ≥ 50 mm/h (P = 0.001), leukocyte count ≥ 13.5 × 10(3)/mcl
+      (P = 0.002), Hemoglobin < 10 gm/dl (P = 0.004), PD or PR on early evaluation (P = 0.0001) were statistically significant
+      associated with lower EFS.
+  backed_by:
+  - e01
+  notes: Univariable three-year percentages. Global tests for multilevel groups. Early PR EFS 21.9%, OS 40.4%. Discussion
+    gives different pooled OS figures.
+  reported_stats:
+    index_percent: 0
+    reference_percent: 62.7
+    p_value: 0.0001
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: early complete response
+  claim_id: PMC10335766.c86
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: early progressive disease
+  direction: decrease
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: The following factors were statistically significant for lower OS by univariate analysis, including, female sex
+      (P = 0.02), RD during first-line (P = 0.001), higher-stage (P = 0.02), liver involvement (P = 0.004), lung involvement
+      (P = 0.001), B-symptoms (P = 0.03), ESR ≥ 50 mm/h (P = 0.01), leukocyte count ≥ 13.5 × 10(3)/mcl (P = 0.002), hemoglobin
+      < 10 gm/dl (P = 0.002), PD or PR at early evaluation (P = 0.0001), and PD before consolidation as ORR (P = 0.001).
+  backed_by:
+  - e01
+  notes: Univariable three-year percentages. Global tests for multilevel groups. Early PR EFS 21.9%, OS 40.4%. Discussion
+    gives different pooled OS figures.
+  reported_stats:
+    index_percent: 41.7
+    reference_percent: 82.1
+    p_value: 0.0001
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: early complete response
+  claim_id: PMC10335766.c87
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: event free survival time
+    id: EFO:0000482
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: presence of other prognostic features
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 5
+  backed_by:
+  - e01
+  notes: Separate univariable tests for bone and marrow involvement, bulky disease, nodular sclerosis, LDH ≥700 and albumin
+    <3.5. Adjusted columns marked NS.
+  reported_stats:
+    bone_p: 0.5
+    marrow_p: 0.4
+    bulk_p: 0.13
+    histology_p: 0.8
+    ldh_p: 0.3
+    albumin_p: 0.58
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: respective reference categories
+  claim_id: PMC10335766.c88
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: presence of other prognostic features
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 5
+  backed_by:
+  - e01
+  notes: Separate univariable tests for bone and marrow involvement, bulky disease, nodular sclerosis, LDH ≥700 and albumin
+    <3.5. Adjusted columns marked NS.
+  reported_stats:
+    bone_p: 0.4
+    marrow_p: 0.6
+    bulk_p: 0.7
+    histology_p: 0.76
+    ldh_p: 0.12
+    albumin_p: 0.1
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: respective reference categories
+  claim_id: PMC10335766.c89
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: progression before consolidation
+  direction: decrease
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: The following factors were statistically significant for lower OS by univariate analysis, including, female sex
+      (P = 0.02), RD during first-line (P = 0.001), higher-stage (P = 0.02), liver involvement (P = 0.004), lung involvement
+      (P = 0.001), B-symptoms (P = 0.03), ESR ≥ 50 mm/h (P = 0.01), leukocyte count ≥ 13.5 × 10(3)/mcl (P = 0.002), hemoglobin
+      < 10 gm/dl (P = 0.002), PD or PR at early evaluation (P = 0.0001), and PD before consolidation as ORR (P = 0.001).
+  backed_by:
+  - e01
+  notes: Reported in prose only. No corresponding row in Table 5.
+  reported_stats:
+    p_value: 0.001
+  comparison:
+    type: two_group
+    comparator:
+      label: response before consolidation
+  claim_id: PMC10335766.c90
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: event free survival time
+    id: EFO:0000482
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: second-line GV
+  direction: not_stated
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: By multivariate analysis, regimen (P = 0.0001), time to relapse (P = 0.011), B-symptoms (P = 0.001), leukocyte
+      count ≥ 13.5 × 10(3)/mcl (P = 0.007), and radiotherapy during the first line (P = 0.025), were dominating over all other
+      parameters.
+  backed_by:
+  - e01
+  notes: Stepwise Cox model. Other reported significant terms listed as adjustment variables. No hazard ratio or signed coefficient
+    shown.
+  reported_stats:
+    p_value: 0.0001
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: second-line ICE
+    adjusted_for:
+    - label: first-line refractory
+    - label: B symptoms
+    - label: WBC ≥13.5 thousand/µL
+    - label: prior radiotherapy
+  claim_id: PMC10335766.c91
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: event free survival time
+    id: EFO:0000482
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: first-line refractory
+  direction: not_stated
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: By multivariate analysis, regimen (P = 0.0001), time to relapse (P = 0.011), B-symptoms (P = 0.001), leukocyte
+      count ≥ 13.5 × 10(3)/mcl (P = 0.007), and radiotherapy during the first line (P = 0.025), were dominating over all other
+      parameters.
+  backed_by:
+  - e01
+  notes: Stepwise Cox model. Other reported significant terms listed as adjustment variables. No hazard ratio or signed coefficient
+    shown. Global timing P=.011. Early vs late P=.024.
+  reported_stats:
+    p_value: 0.008
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: late relapse
+    adjusted_for:
+    - label: second-line GV
+    - label: B symptoms
+    - label: WBC ≥13.5 thousand/µL
+    - label: prior radiotherapy
+  claim_id: PMC10335766.c92
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: event free survival time
+    id: EFO:0000482
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: B symptoms
+  direction: not_stated
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: By multivariate analysis, regimen (P = 0.0001), time to relapse (P = 0.011), B-symptoms (P = 0.001), leukocyte
+      count ≥ 13.5 × 10(3)/mcl (P = 0.007), and radiotherapy during the first line (P = 0.025), were dominating over all other
+      parameters.
+  backed_by:
+  - e01
+  notes: Stepwise Cox model. Other reported significant terms listed as adjustment variables. No hazard ratio or signed coefficient
+    shown.
+  reported_stats:
+    p_value: 0.001
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: no B symptoms
+    adjusted_for:
+    - label: second-line GV
+    - label: first-line refractory
+    - label: WBC ≥13.5 thousand/µL
+    - label: prior radiotherapy
+  claim_id: PMC10335766.c93
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: event free survival time
+    id: EFO:0000482
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: WBC ≥13.5 thousand/µL
+  direction: not_stated
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: By multivariate analysis, regimen (P = 0.0001), time to relapse (P = 0.011), B-symptoms (P = 0.001), leukocyte
+      count ≥ 13.5 × 10(3)/mcl (P = 0.007), and radiotherapy during the first line (P = 0.025), were dominating over all other
+      parameters.
+  backed_by:
+  - e01
+  notes: Stepwise Cox model. Other reported significant terms listed as adjustment variables. No hazard ratio or signed coefficient
+    shown.
+  reported_stats:
+    p_value: 0.007
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: WBC <13.5 thousand/µL
+    adjusted_for:
+    - label: second-line GV
+    - label: first-line refractory
+    - label: B symptoms
+    - label: prior radiotherapy
+  claim_id: PMC10335766.c94
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: event free survival time
+    id: EFO:0000482
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: prior radiotherapy
+  direction: not_stated
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: By multivariate analysis, regimen (P = 0.0001), time to relapse (P = 0.011), B-symptoms (P = 0.001), leukocyte
+      count ≥ 13.5 × 10(3)/mcl (P = 0.007), and radiotherapy during the first line (P = 0.025), were dominating over all other
+      parameters.
+  backed_by:
+  - e01
+  notes: Stepwise Cox model. Other reported significant terms listed as adjustment variables. No hazard ratio or signed coefficient
+    shown.
+  reported_stats:
+    p_value: 0.025
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: no prior radiotherapy
+    adjusted_for:
+    - label: second-line GV
+    - label: first-line refractory
+    - label: B symptoms
+    - label: WBC ≥13.5 thousand/µL
+  claim_id: PMC10335766.c95
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: hemoglobin <10.5 g/dL
+  direction: not_stated
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: By multivariate analysis, only anemia (P = 0.008), and progressive disease on early response evaluation (P = 0.022)
+      remain significant for OS.
+  backed_by:
+  - e01
+  notes: Stepwise Cox model. Other reported significant terms listed as adjustment variables. No hazard ratio or signed coefficient
+    shown.
+  reported_stats:
+    p_value: 0.008
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: hemoglobin ≥10.5 g/dL
+    adjusted_for:
+    - label: early progressive disease
+  claim_id: PMC10335766.c96
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: early progressive disease
+  direction: not_stated
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: By multivariate analysis, only anemia (P = 0.008), and progressive disease on early response evaluation (P = 0.022)
+      remain significant for OS.
+  backed_by:
+  - e01
+  notes: Stepwise Cox model. Other reported significant terms listed as adjustment variables. No hazard ratio or signed coefficient
+    shown. Global early response P=.07. Early PR P=.35.
+  reported_stats:
+    p_value: 0.022
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: early complete response
+    adjusted_for:
+    - label: hemoglobin <10.5 g/dL
+  claim_id: PMC10335766.c97
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: event free survival time
+    id: EFO:0000482
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: second-line ICE
+  direction: decrease
+  significance: not_reported
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: The 3-year EFS for patients who underwent ASCT after second-line ICE was 79% ± 13.9% and 88.9% ± 20.6% after the
+      second-line GV, while the 3-year EFS for patients who underwent ASCT after multiple lines in the ICE group was 71.4
+      ± 33.5% versus 70.5 ± 25.9% in the GV group.
+  backed_by:
+  - e01
+  notes: Descriptive three-year estimates among selected transplant recipients after second line. No comparison P value supplied.
+  reported_stats:
+    ice_percent: 79
+    gv_percent: 88.9
+  comparison:
+    type: two_group
+    comparator:
+      label: second-line GV
+  claim_id: PMC10335766.c98
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: event free survival time
+    id: EFO:0000482
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: second-line ICE
+  direction: increase
+  significance: not_reported
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: The 3-year EFS for patients who underwent ASCT after second-line ICE was 79% ± 13.9% and 88.9% ± 20.6% after the
+      second-line GV, while the 3-year EFS for patients who underwent ASCT after multiple lines in the ICE group was 71.4
+      ± 33.5% versus 70.5 ± 25.9% in the GV group.
+  backed_by:
+  - e01
+  notes: Descriptive three-year estimates among selected transplant recipients after multiple lines. No comparison P value
+    supplied.
+  reported_stats:
+    ice_percent: 71.4
+    gv_percent: 70.5
+  comparison:
+    type: two_group
+    comparator:
+      label: second-line GV
+  claim_id: PMC10335766.c99
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: maintenance of complete response after transplantation
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: BEAM conditioning
+  direction: increase
+  significance: not_reported
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Discussion
+    quote: Our study is not designed to test the efficacy of the condition pretransplant preparative regimen; however, in
+      our whole cohort of both groups, 51 patients received BEAM, and 31 received the CMV regimen before stem cell rescue.
+      Forty-three (84%) maintained their CR after ASCT after BEAM versus (74%) after the CMV preparative regimen.
+  backed_by:
+  - e01
+  notes: Both treatment eras combined. Later use of BEAM and unequal follow-up limit interpretation.
+  reported_stats:
+    beam_n: 51
+    beam_maintained: 43
+    beam_percent: 84
+    cmv_n: 31
+    cmv_percent: 74
+  comparison:
+    type: two_group
+    comparator:
+      label: CMV conditioning
+  claim_id: PMC10335766.c100
+  context_id: ctx1
+discrepancies:
+- discrepancy_id: d01
+  kind: within_paper
+  claim_ids:
+  - PMC10335766.c09
+  statements:
+  - locator:
+      section: Results
+    quote: <13 43 (52.4) 19 (38) 0.1
+  - locator:
+      section: Results
+    quote: <13 44 (53) 39 (47) 83 0.01 NS
+- discrepancy_id: d02
+  kind: within_paper
+  claim_ids:
+  - PMC10335766.c10
+  statements:
+  - locator:
+      section: Results
+    quote: Refractory 3 (10.3) 26 (89.7) 29 0.0001 0.0001 Early relapse 12 (50) 12 (50) 24 0.261 Late relapse (ref) 43 (55.8)
+      34 (44.2) 77
+  - locator:
+      section: Discussion
+    quote: In our analysis, only 10.3% of the patients with refractory disease achieved CR to SDCT, compared to 50% and 55.8%
+      for those with early and late relapse, respectively.
+- discrepancy_id: d03
+  kind: within_paper
+  claim_ids:
+  - PMC10335766.c14
+  statements:
+  - locator:
+      section: Results
+    quote: Present 27 (45) 16 (59.3) 0.2 Absent 33 (55) 11 (40.7) Missing 22 (26.8) 27 (54)
+  - locator:
+      section: Results
+    quote: Absent 30 (68.2) 14 (31.8) 44 0.001 0.002 Present 13 (31.7) 28 (68.3) 41
+- discrepancy_id: d04
+  kind: within_paper
+  claim_ids:
+  - PMC10335766.c20
+  statements:
+  - locator:
+      section: Abstract
+    quote: By multivariate analysis, regimen (P = 0.002), time to relapse (P = 0.0001), and B-symptoms (P = 0.002) were independent
+      factors to lower response rates.
+  - locator:
+      section: Results
+    quote: By multivariate analysis, only regimen (P = 0.002), time to relapse (P = 0.002), and B-symptoms (P = 0.002) were
+      statistically significant.
+- discrepancy_id: d05
+  kind: within_paper
+  claim_ids:
+  - PMC10335766.c28
+  statements:
+  - locator:
+      section: Results
+    quote: For responding patients to ICE chemotherapy, the conditioning regimens used before stem cell rescue were CMV for
+      25 and BEAM for 13 patients, while 13 patients received BEAM, in the GV group.
+  - locator:
+      section: Results
+      figure_or_table: Figure 1
+    read_from_figure: true
+    quote: 37 responding ICE patients underwent ASCT.
+- discrepancy_id: d06
+  kind: within_paper
+  claim_ids:
+  - PMC10335766.c34
+  statements:
+  - locator:
+      section: Results
+    quote: CR 1 (12.5) 4 (36.4) 0.4
+  - locator:
+      section: Results
+      figure_or_table: Figure 2
+    read_from_figure: true
+    quote: Four complete responses are labeled 63.4% among 11 fourth-line patients.
+- discrepancy_id: d07
+  kind: within_paper
+  claim_ids:
+  - PMC10335766.c38
+  statements:
+  - locator:
+      section: Results
+    quote: A total of 67% and 60% of patients maintained their CR after ASCT for the ICE, respectively, after CMV and BEAM
+      versus 90% for the GV who received the BEAM preparative regimen.
+  - locator:
+      section: Results
+    quote: CR 7 (70) 18 (85.7) 0.3
+- discrepancy_id: d08
+  kind: within_paper
+  claim_ids:
+  - PMC10335766.c39
+  statements:
+  - locator:
+      section: Results
+    quote: Only two (0.26%) treatment-related deaths were reported.
+  - locator:
+      section: Results
+    quote: Treatment-related mortality 2 (2.4) 1 (2) 0.861623
+- discrepancy_id: d09
+  kind: within_paper
+  claim_ids:
+  - PMC10335766.c44
+  - PMC10335766.c45
+  statements:
+  - locator:
+      section: Results
+    quote: Of the 389 ICE cycles given, grade 3/4 neutropenia were documented in 96.6%, grade 3/4 thrombocytopenia in 82%,
+      and grade 3 anemia in 69.4% of all cycles.
+  - locator:
+      section: Results
+    quote: WBC decreased (grade 3/4) 376 (96.6) 44 (18.7) <0.0001 Neutrophil count decreased (grade 3/4) 372 (97.1) 91 (38.7)
+      <0.0001
+- discrepancy_id: d10
+  kind: within_paper
+  claim_ids:
+  - PMC10335766.c44
+  - PMC10335766.c45
+  statements:
+  - locator:
+      section: Results
+    quote: Of the 235 GV cycles given, grade 3/4 neutropenia was documented in 18.7%, grade 3/4 thrombocytopenia in 4.6%,
+      and grade 3 anemia in 8% of all courses.
+  - locator:
+      section: Results
+    quote: WBC decreased (grade 3/4) 376 (96.6) 44 (18.7) <0.0001 Neutrophil count decreased (grade 3/4) 372 (97.1) 91 (38.7)
+      <0.0001
+- discrepancy_id: d11
+  kind: within_paper
+  claim_ids:
+  - PMC10335766.c49
+  statements:
+  - locator:
+      section: Results
+    quote: Seizures, cardiac, and hepatic toxicities were low and not statistically different between both groups.
+  - locator:
+      section: Results
+    quote: ALT increased (grade 3)* 5 (1.2) 25 (10.6) <0.0001
+- discrepancy_id: d12
+  kind: within_paper
+  claim_ids:
+  - PMC10335766.c62
+  statements:
+  - locator:
+      section: Results
+    quote: As shown in ( Figures 3 , 4 ) and Table 5 , the 3-year EFS was 39.3% ± 11.4% for the ICE regimen versus 24.9% ±
+      12.5% for the GV (P = 0.0001).
+  - locator:
+      section: Results
+    quote: ICE 39.3 ± 11.4 0.001 0.0001 69.3 ± 10.6 0.3 NS
+- discrepancy_id: d13
+  kind: within_paper
+  claim_ids:
+  - PMC10335766.c81
+  statements:
+  - locator:
+      section: Results
+    quote: The following factors were statistically significant for lower OS by univariate analysis, including, female sex
+      (P = 0.02), RD during first-line (P = 0.001), higher-stage (P = 0.02), liver involvement (P = 0.004), lung involvement
+      (P = 0.001), B-symptoms (P = 0.03), ESR ≥ 50 mm/h (P = 0.01), leukocyte count ≥ 13.5 × 10(3)/mcl (P = 0.002), hemoglobin
+      < 10 gm/dl (P = 0.002), PD or PR at early evaluation (P = 0.0001), and PD before consolidation as ORR (P = 0.001).
+  - locator:
+      section: Results
+    quote: <13.5 46.1 ± 10 0.002 0.007 74.1 ± 9 0.5 NS ≥13.5 19.6± 13.3 31.2 ± 44.1
+- discrepancy_id: d14
+  kind: within_paper
+  claim_ids:
+  - PMC10335766.c82
+  - PMC10335766.c83
+  statements:
+  - locator:
+      section: Results
+    quote: When analyzing the prognostic factors by univariate analysis, regimen (P = 0.001), female sex (P = 0.03), age ≥
+      13 years (P = 0.01), refractory disease during first line (P = 0.001), higher-stage (P = 0.008), liver involvement (P
+      = 0.02), lung involvement (P = 0.001), B-symptoms (P = 0.001), ESR ≥ 50 mm/h (P = 0.001), leukocyte count ≥ 13.5 × 10(3)/mcl
+      (P = 0.002), Hemoglobin < 10 gm/dl (P = 0.004), PD or PR on early evaluation (P = 0.0001) were statistically significant
+      associated with lower EFS.
+  - locator:
+      section: Results
+    quote: <10.5 28.6 ± 10.4 0.004 NS 62.1 ± 11.4 0.002 0.008 ≥10.5 52.4 ± 13.5 84 ± 10.2
+- discrepancy_id: d15
+  kind: within_paper
+  claim_ids:
+  - PMC10335766.c85
+  statements:
+  - locator:
+      section: Discussion
+    quote: In the current study, patients who did not receive radiotherapy during first line had a lower response rate, and
+      inferior EFS and OS, but this was confounded by the fact that patients who did not receive radiotherapy had worse prognostic
+      factors as a higher percentage had PD during first line (42.5%), B-symptoms (57.6%), ESR ≥50, mm/h (70%), and hemoglobin
+      <10.5 gm/dl (13%) versus (9%), (44%), (53.6%), and (6.4%), respectively, for patients who received radiotherapy.
+  - locator:
+      section: Results
+    quote: Yes 44.6 ± 11.6 0.08 0.025 63.7 ± 13.1 0.2 NS No 30.1 ± 12.4 76.9 ± 10
+- discrepancy_id: d16
+  kind: within_paper
+  claim_ids:
+  - PMC10335766.c87
+  statements:
+  - locator:
+      section: Discussion
+    quote: Furthermore, the 3-year EFS was 62.7% ± 12.5% of patients who achieved CR on early evaluation versus 21.9% ± 11%,
+      who had PR and the 3-year OS was 94% ± 6.7% for patients who achieved CR/PR at early evaluation vs. 56% ± 12%, for PD.
+  - locator:
+      section: Results
+    quote: CR 62.7 ± 12.5 0.0001 NS 82.1 ± 10.2 0.0001 PR 21.9 ± 11 40.4 ± 18 0.35 PD 0 41.7 ± 27.8 0.022

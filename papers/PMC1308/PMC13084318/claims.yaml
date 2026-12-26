@@ -1,0 +1,1081 @@
+schema_version: '0.4'
+paper_id: PMC13084318
+claims:
+- subject:
+    kind: measured_outcome
+    label: disease characteristics at diagnosis
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: mantle cell lymphoma
+    id: MONDO:0018876
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Of the total, 144 (87%), 107 (64%), 62 (37%), and 18 (11%) had Stage III-IV disease, bone marrow involvement, B
+      symptoms, and blastoid morphology, respectively.
+  backed_by:
+  - e01
+  notes: 12 unknown stage. MIPI missing for 71, biological MIPI for 114, limiting interpretation of risk strata. Ki-67 data
+    incomplete.
+  reported_stats:
+    advanced_stage: 144
+    marrow_involvement: 107
+    b_symptoms: 62
+    blastoid: 18
+    high_mipi: 28
+    mipi_unknown: 71
+    mipib_unknown: 114
+    read_from_figure: true
+  claim_id: PMC13084318.c01
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: prior therapy exposure
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: mantle cell lymphoma
+    id: MONDO:0018876
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Prior to transplant, 165/166 (99%) and 140/166 (84%) received rituximab and HiDAC, respectively.
+  backed_by:
+  - e01
+  notes: Overlapping exposures before transplant. R-CHOP with R-DHAP most frequent.
+  reported_stats:
+    n: 166
+    rituximab: 165
+    high_dose_cytarabine: 140
+    r_chop_r_dhap: 94
+    read_from_figure: true
+  claim_id: PMC13084318.c02
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: pretransplant response
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: mantle cell lymphoma
+    id: MONDO:0018876
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Abstract
+    figure_or_table: Table 2
+    quote: The pretransplant status was complete response in 145 (87%) patients.
+  backed_by:
+  - e01
+  notes: Complete response in 145. Partial response in 17 and status unknown in four despite eligibility criterion.
+  reported_stats:
+    numerator: 145
+    denominator: 166
+    percent: 87
+    partial: 17
+    unknown: 4
+    read_from_figure: true
+  claim_id: PMC13084318.c03
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: remission at transplant
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: mantle cell lymphoma
+    id: MONDO:0018876
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+  backed_by:
+  - e01
+  notes: Predominantly transplanted during first remission. Median one prior treatment line (1–5).
+  reported_stats:
+    first: 139
+    second: 27
+    median_lines: 1
+    min_lines: 1
+    max_lines: 5
+    read_from_figure: true
+  claim_id: PMC13084318.c04
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: rituximab maintenance
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: mantle cell lymphoma
+    id: MONDO:0018876
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: Following ASCT, 58 (35%) patients received rituximab maintenance therapy.
+  backed_by:
+  - e01
+  notes: After transplant at physician discretion.
+  reported_stats:
+    numerator: 58
+    denominator: 166
+    percent: 35
+  claim_id: PMC13084318.c05
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: day 100 response
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: mantle cell lymphoma
+    id: MONDO:0018876
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: Disease status at Day +100 post-transplant was CR (n = 146; 88%), PR (n = 2; 1%), progressive disease (n = 4; 2%),
+      and unknown (n = 14; 9%).
+  backed_by:
+  - e01
+  notes: After autologous transplantation. Unknown status retained, no paired conversion inferred.
+  reported_stats:
+    n: 166
+    complete: 146
+    complete_percent: 88
+    partial: 2
+    progression: 4
+    unknown: 14
+  claim_id: PMC13084318.c06
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: mantle cell lymphoma
+    id: MONDO:0018876
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: 'After a median follow-up of 38.4 months (interquartile range: 14.2-71.2), the median OS and PFS were 102 (range:
+      85.5-not reached months) and 48.8 months (range: 41.2-74 months), respectively. The estimated 3-year OS and PFS were
+      74.9% (95% confidence interval: 66.5-81.5) and 62.1% (95% confidence interval: 53.1-69.8), respectively.'
+  backed_by:
+  - e01
+  notes: From transplant to death. Median follow-up 38.4 months (IQR 14.2–71.2). Median OS bounds labeled range, 85.5 months
+    to not reached. CI for three-year percentage.
+  reported_stats:
+    median_months: 102
+    three_year_percent: 74.9
+    ci:
+      low: 66.5
+      high: 81.5
+      level: 95
+  claim_id: PMC13084318.c07
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: progression free survival
+    id: EFO:0004920
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: mantle cell lymphoma
+    id: MONDO:0018876
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: 'After a median follow-up of 38.4 months (interquartile range: 14.2-71.2), the median OS and PFS were 102 (range:
+      85.5-not reached months) and 48.8 months (range: 41.2-74 months), respectively. The estimated 3-year OS and PFS were
+      74.9% (95% confidence interval: 66.5-81.5) and 62.1% (95% confidence interval: 53.1-69.8), respectively.'
+  backed_by:
+  - e01
+  notes: From transplant to progression, relapse or death. Median bounds labeled range. CI for three-year estimate.
+  reported_stats:
+    median_months: 48.8
+    range_low_months: 41.2
+    range_high_months: 74
+    three_year_percent: 62.1
+    ci:
+      low: 53.1
+      high: 69.8
+      level: 95
+  claim_id: PMC13084318.c08
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: age at transplant at least 55 years
+  direction: decrease
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+  backed_by:
+  - e01
+  notes: Unadjusted log-rank. Lower curve for the named stratum. First displayed risk counts fall short of enrollment. Separate
+    from multivariable hazard.
+  reported_stats:
+    first_printed_group_at_risk: 103
+    first_printed_reference_at_risk: 57
+    p_value:
+      value: 0.001
+      relation: below
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: under 55 years
+  claim_id: PMC13084318.c09
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: age at transplant at least 55 years
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: 'In the multivariate analysis, the blastoid variant (Hazard ratio [HR]: 5.81; p-value <0.001), age ≥55 years (HR:
+      3.95; p-value = 0.006) and transplant comorbidity index ≥2 (HR: 3.09; p-value = 0.008) were independent predictors of
+      OS (Fig.'
+  backed_by:
+  - e01
+  notes: Multivariable death hazard. No HR interval, exact model size or complete adjustment list given. Distinct from unadjusted
+    curves.
+  reported_stats:
+    hazard_ratio: 3.95
+    p_value: 0.006
+  comparison:
+    type: survival
+    comparator:
+      label: under 55 years
+  claim_id: PMC13084318.c10
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: blastoid morphology
+  direction: decrease
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 2
+  backed_by:
+  - e01
+  notes: Unadjusted log-rank. Lower curve for the named stratum. First displayed risk counts fall short of enrollment. Separate
+    from multivariable hazard.
+  reported_stats:
+    first_printed_group_at_risk: 18
+    first_printed_reference_at_risk: 118
+    p_value: 0.02
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: nonblastoid morphology
+  claim_id: PMC13084318.c11
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: blastoid morphology
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: 'In the multivariate analysis, the blastoid variant (Hazard ratio [HR]: 5.81; p-value <0.001), age ≥55 years (HR:
+      3.95; p-value = 0.006) and transplant comorbidity index ≥2 (HR: 3.09; p-value = 0.008) were independent predictors of
+      OS (Fig.'
+  backed_by:
+  - e01
+  notes: Multivariable death hazard. No HR interval, exact model size or complete adjustment list given. Distinct from unadjusted
+    curves.
+  reported_stats:
+    hazard_ratio: 5.81
+    p_value:
+      value: 0.001
+      relation: below
+  comparison:
+    type: survival
+    comparator:
+      label: nonblastoid morphology
+  claim_id: PMC13084318.c12
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: HCT-CI at least 2
+  direction: decrease
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3
+  backed_by:
+  - e01
+  notes: Unadjusted log-rank. Lower curve for the named stratum. First displayed risk counts fall short of enrollment. This
+    panel starts its risk table at five months. Separate from multivariable hazard.
+  reported_stats:
+    first_printed_group_at_risk: 20
+    first_printed_reference_at_risk: 113
+    p_value: 0.07
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: HCT-CI below 2
+  claim_id: PMC13084318.c13
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: HCT-CI at least 2
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: 'In the multivariate analysis, the blastoid variant (Hazard ratio [HR]: 5.81; p-value <0.001), age ≥55 years (HR:
+      3.95; p-value = 0.006) and transplant comorbidity index ≥2 (HR: 3.09; p-value = 0.008) were independent predictors of
+      OS (Fig.'
+  backed_by:
+  - e01
+  notes: Multivariable death hazard. No HR interval, exact model size or complete adjustment list given. Distinct from unadjusted
+    curves.
+  reported_stats:
+    hazard_ratio: 3.09
+    p_value: 0.008
+  comparison:
+    type: survival
+    comparator:
+      label: HCT-CI below 2
+  claim_id: PMC13084318.c14
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: complete response before transplant
+  direction: increase
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: The 3-year OS for those transplanted in CR was 76% versus 55% for those transplanted in PR (p-value = 0.064).
+  backed_by:
+  - e01
+  notes: Three years. Discussion describes longer survival, but P exceeded .05. Results also describe this comparison as null.
+  reported_stats:
+    cr_percent: 76
+    pr_percent: 55
+    p_value: 0.064
+  comparison:
+    type: two_group
+    comparator:
+      label: partial response before transplant
+  claim_id: PMC13084318.c15
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: post-transplant rituximab maintenance
+  direction: 'null'
+  significance: not_reported
+  asserted_strength: associational
+  claim_type: qualitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: While OS was similar for those who received rituximab maintenance after ASCT versus those who did not, the 3-year
+      PFS for those who received rituximab maintenance was 66% versus 49% for those who did not (p-value = 0.016).
+  backed_by:
+  - e01
+  notes: Reported similar. No effect size, time-specific OS or P value supplied.
+  comparison:
+    type: two_group
+    comparator:
+      label: no maintenance
+  claim_id: PMC13084318.c16
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: progression free survival
+    id: EFO:0004920
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: post-transplant rituximab maintenance
+  direction: increase
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: While OS was similar for those who received rituximab maintenance after ASCT versus those who did not, the 3-year
+      PFS for those who received rituximab maintenance was 66% versus 49% for those who did not (p-value = 0.016).
+  backed_by:
+  - e01
+  notes: Three years. Clinician-selected maintenance, no adjustment described. Selection and treatment timing may confound
+    the comparison.
+  reported_stats:
+    maintenance_percent: 66
+    no_maintenance_percent: 49
+    p_value: 0.016
+  comparison:
+    type: two_group
+    comparator:
+      label: no maintenance
+  claim_id: PMC13084318.c17
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: induction regimen
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall and progression-free survival
+  direction: 'null'
+  significance: not_reported
+  asserted_strength: associational
+  claim_type: qualitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: Induction and conditioning regimens, pre-transplant response (CR versus PR), B symptoms, elevated mantle cell lymphoma
+      international prognostic index, and Stage III-IV did not affect OS or PFS.Fig.
+  backed_by:
+  - e01
+  notes: Authors report no detectable difference for either endpoint. No estimates or tests shown. Missing prognostic data
+    limit comparisons.
+  comparison:
+    type: multi_level
+  claim_id: PMC13084318.c18
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: conditioning regimen
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall and progression-free survival
+  direction: 'null'
+  significance: not_reported
+  asserted_strength: associational
+  claim_type: qualitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: Induction and conditioning regimens, pre-transplant response (CR versus PR), B symptoms, elevated mantle cell lymphoma
+      international prognostic index, and Stage III-IV did not affect OS or PFS.Fig.
+  backed_by:
+  - e01
+  notes: Authors report no detectable difference for either endpoint. No estimates or tests shown. Missing prognostic data
+    limit comparisons.
+  comparison:
+    type: multi_level
+  claim_id: PMC13084318.c19
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: B symptoms
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall and progression-free survival
+  direction: 'null'
+  significance: not_reported
+  asserted_strength: associational
+  claim_type: qualitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: Induction and conditioning regimens, pre-transplant response (CR versus PR), B symptoms, elevated mantle cell lymphoma
+      international prognostic index, and Stage III-IV did not affect OS or PFS.Fig.
+  backed_by:
+  - e01
+  notes: Authors report no detectable difference for either endpoint. No estimates or tests shown. Missing prognostic data
+    limit comparisons.
+  comparison:
+    type: multi_level
+  claim_id: PMC13084318.c20
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: elevated MIPI
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall and progression-free survival
+  direction: 'null'
+  significance: not_reported
+  asserted_strength: associational
+  claim_type: qualitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: Induction and conditioning regimens, pre-transplant response (CR versus PR), B symptoms, elevated mantle cell lymphoma
+      international prognostic index, and Stage III-IV did not affect OS or PFS.Fig.
+  backed_by:
+  - e01
+  notes: Authors report no detectable difference for either endpoint. No estimates or tests shown. Missing prognostic data
+    limit comparisons.
+  comparison:
+    type: multi_level
+  claim_id: PMC13084318.c21
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: stage III–IV disease
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall and progression-free survival
+  direction: 'null'
+  significance: not_reported
+  asserted_strength: associational
+  claim_type: qualitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: Induction and conditioning regimens, pre-transplant response (CR versus PR), B symptoms, elevated mantle cell lymphoma
+      international prognostic index, and Stage III-IV did not affect OS or PFS.Fig.
+  backed_by:
+  - e01
+  notes: Authors report no detectable difference for either endpoint. No estimates or tests shown. Missing prognostic data
+    limit comparisons.
+  comparison:
+    type: multi_level
+  claim_id: PMC13084318.c22
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: progression free survival
+    id: EFO:0004920
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: complete response before transplant
+  direction: 'null'
+  significance: not_reported
+  asserted_strength: associational
+  claim_type: qualitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: Induction and conditioning regimens, pre-transplant response (CR versus PR), B symptoms, elevated mantle cell lymphoma
+      international prognostic index, and Stage III-IV did not affect OS or PFS.Fig.
+  backed_by:
+  - e01
+  notes: No difference reported. Numerical P pertains to OS only.
+  comparison:
+    type: two_group
+    comparator:
+      label: partial response before transplant
+  claim_id: PMC13084318.c23
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: disease recurrence
+    id: EFO:0004952
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: mantle cell lymphoma
+    id: MONDO:0018876
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: Of the total number of patients, 56 (34%) relapsed.
+  backed_by:
+  - e01
+  notes: Observed relapses over follow-up.
+  reported_stats:
+    numerator: 56
+    denominator: 166
+    percent: 34
+  claim_id: PMC13084318.c24
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: disease recurrence
+    id: EFO:0004952
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: mantle cell lymphoma
+    id: MONDO:0018876
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: The cumulative incidences of relapse at 12, 24, and 36 months were 9.1% (5.2-14.4%), 17.4% (11.7-24.1%), and 25.3%
+      (18.2-33%), respectively.
+  backed_by:
+  - e01
+  notes: Competing-risk cumulative estimates at 12, 24 and 36 months. Reported bounds without specified confidence level.
+  reported_stats:
+    month12_percent: 9.1
+    m12_low: 5.2
+    m12_high: 14.4
+    month24_percent: 17.4
+    m24_low: 11.7
+    m24_high: 24.1
+    month36_percent: 25.3
+    m36_low: 18.2
+    m36_high: 33
+  claim_id: PMC13084318.c25
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: at least two prior lines
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: disease recurrence
+    id: EFO:0004952
+  direction: increase
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: In the multivariate analysis, the only factor independently associated with a higher cumulative incidence of relapse
+      was having undergone ≥2 lines of therapy prior to ASCT (p-value ≤0.001).
+  backed_by:
+  - e01
+  notes: Only reported independent association with higher cumulative relapse incidence. P ≤ .001. No effect size or adjustment
+    terms supplied.
+  reported_stats:
+    p_upper_bound_inclusive: 0.001
+  comparison:
+    type: survival
+    comparator:
+      label: one prior line
+  claim_id: PMC13084318.c26
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: relapse within 24 months of transplant
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: mantle cell lymphoma
+    id: MONDO:0018876
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: Within the first 24 months post-ASCT, 25 patients relapsed (POD24), of whom 14 died.
+  backed_by:
+  - e01
+  notes: Fourteen deaths among 25 early relapsers.
+  reported_stats:
+    numerator: 25
+    denominator: 166
+    deaths: 14
+  claim_id: PMC13084318.c27
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: relapse within 24 months
+  direction: decrease
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4
+    quote: The 1-year and 5-year overall survival rates were significantly lower for the POD24 group (51.6% and 41.3%) compared
+      to those without a POD24 event (83.3% and 83.3%, respectively (p-value <0.001; Figure 4).Fig.
+  backed_by:
+  - e01
+  notes: Survival measured from progression in early relapsers and from month 24 for comparators. Exclusions include deaths
+    without progression and short follow-up. Four versus 21 remain at risk at five years. Log-rank P for curve comparison.
+  reported_stats:
+    one_year_percent: 51.6
+    five_year_percent: 41.3
+    reference_one_year_percent: 83.3
+    reference_five_year_percent: 83.3
+    p_value:
+      value: 0.001
+      relation: below
+    early_at_risk: 25
+    reference_at_risk: 83
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: without early relapse
+  claim_id: PMC13084318.c28
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: death
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: mantle cell lymphoma
+    id: MONDO:0018876
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: Of the total, 51 (31%) patients died, with 24/51 in remission.
+  backed_by:
+  - e01
+  notes: 24 of 51 deaths occurred during remission.
+  reported_stats:
+    numerator: 51
+    denominator: 166
+    percent: 31
+    in_remission: 24
+  claim_id: PMC13084318.c29
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: non-relapse mortality
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: mantle cell lymphoma
+    id: MONDO:0018876
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: 'The cumulative incidence of non-relapse mortality at 3, 6, and 12 months was 3% (range: 1.1-6.5%), 4.9% (range:
+      2.3-9.9%), and 6.3% (range: 3.2-10.8), respectively.'
+  backed_by:
+  - e01
+  notes: Competing-risk estimates at three, six and 12 months. Reported bounds called ranges.
+  reported_stats:
+    month3_percent: 3
+    m3_low: 1.1
+    m3_high: 6.5
+    month6_percent: 4.9
+    m6_low: 2.3
+    m6_high: 9.9
+    month12_percent: 6.3
+    m12_low: 3.2
+    m12_high: 10.8
+  claim_id: PMC13084318.c30
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: blastoid morphology
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: non-relapse mortality
+  direction: increase
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: 'In multivariate analysis, blastoid morphology (HR: 3.28; p-value = 0.014) and age ≥55 years (HR: 2.63; p-value
+      = 0.013) were predictors of non-relapse mortality.'
+  backed_by:
+  - e01
+  notes: Multivariable hazard for non-relapse death. Model type, adjustment set and intervals unspecified.
+  reported_stats:
+    hazard_ratio: 3.28
+    p_value: 0.014
+  comparison:
+    type: survival
+    comparator:
+      label: nonblastoid morphology
+  claim_id: PMC13084318.c31
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: age at transplant at least 55 years
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: non-relapse mortality
+  direction: increase
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: 'In multivariate analysis, blastoid morphology (HR: 3.28; p-value = 0.014) and age ≥55 years (HR: 2.63; p-value
+      = 0.013) were predictors of non-relapse mortality.'
+  backed_by:
+  - e01
+  notes: Multivariable hazard for non-relapse death. Model type, adjustment set and intervals unspecified.
+  reported_stats:
+    hazard_ratio: 2.63
+    p_value: 0.013
+  comparison:
+    type: survival
+    comparator:
+      label: under 55 years
+  claim_id: PMC13084318.c32
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: non-relapse death etiologies
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: mantle cell lymphoma
+    id: MONDO:0018876
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: 'The causes of non-relapse mortality were: sepsis (n = 7), COVID-19 (n = 6), infectious pneumonia (n = 2), acute
+      pulmonary thromboembolism (n = 1), infectious meningoencephalitis (n = 1), candidiasis (n = 1), glioblastoma (n = 1),
+      and unknown (n = 5).'
+  backed_by:
+  - e01
+  notes: Infectious causes predominated. Five causes unknown.
+  reported_stats:
+    sepsis: 7
+    covid: 6
+    infectious_pneumonia: 2
+    pulmonary_embolism: 1
+    infectious_meningoencephalitis: 1
+    candidiasis: 1
+    glioblastoma: 1
+    unknown: 5
+  claim_id: PMC13084318.c33
+  context_id: ctx1
+- subject:
+    kind: disease
+    label: acute myeloid leukemia
+    id: MONDO:0018874
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: mantle cell lymphoma
+    id: MONDO:0018876
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: One case of acute myeloid leukemia and one case of myelodysplastic syndrome following ASCT were reported.
+  backed_by:
+  - e01
+  notes: Reported after transplantation. No causal attribution or precise timing established.
+  reported_stats:
+    cases: 1
+  claim_id: PMC13084318.c34
+  context_id: ctx1
+- subject:
+    kind: disease
+    label: myelodysplastic syndrome
+    id: MONDO:0018881
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: mantle cell lymphoma
+    id: MONDO:0018876
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: One case of acute myeloid leukemia and one case of myelodysplastic syndrome following ASCT were reported.
+  backed_by:
+  - e01
+  notes: Reported after transplantation. No causal attribution or precise timing established.
+  reported_stats:
+    cases: 1
+  claim_id: PMC13084318.c35
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: survival without relapse
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: mantle cell lymphoma
+    id: MONDO:0018876
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: More than five years after ASCT. Twenty-three patients are alive and relapse-free.
+  backed_by:
+  - e01
+  notes: Twenty-three reported alive and relapse-free. Preceding fragment mentions more than five years after transplant.
+    Its attachment is ambiguous even in the PDF. No rate inferred.
+  reported_stats:
+    n: 23
+  claim_id: PMC13084318.c36
+  context_id: ctx1
+discrepancies:
+- discrepancy_id: d01
+  kind: within_paper
+  claim_ids:
+  - PMC13084318.c15
+  statements:
+  - locator:
+      section: Results
+    quote: The 3-year OS for those transplanted in CR was 76% versus 55% for those transplanted in PR (p-value = 0.064).
+  - locator:
+      section: Discussion
+    quote: As in most studies that include rituximab and HiDAC in induction regimens, most of the current patients were transplanted
+      in CR which was associated with longer OS.

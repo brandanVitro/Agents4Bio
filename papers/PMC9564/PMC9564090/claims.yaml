@@ -1,0 +1,964 @@
+schema_version: '0.4'
+paper_id: PMC9564090
+claims:
+- subject:
+    kind: protein
+    label: CD20
+    id: ENSG00000156738
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: indolent primary cutaneous B-cell lymphoma
+    id: MONDO:0015819
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: CD20 expression had been detected in all patients with immunostaining before the initiation of therapy.
+  backed_by:
+  - e01
+  notes: Positive immunostaining before treatment.
+  reported_stats:
+    numerator: 21
+    denominator: 21
+  claim_id: PMC9564090.c01
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: localized cutaneous disease
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: indolent primary cutaneous B-cell lymphoma
+    id: MONDO:0015819
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Nineteen patients had only localized lymphoma (T1 and T2 in EORTC/ISCL classification 2008 [12]; 90%), whereas
+      two patients had multilocal involvement (T3, 10%). The diagnosis of indolent lymphoma (PCFBCL or PCMZL) was histologically
+      confirmed in all of the patients included in this study. CD20 expression had been detected in all patients with immunostaining
+      before the initiation of therapy. The manifesting locations of the tumors were the head/neck area in 71%, trunk in 24%,
+      and arms in 5%.
+  backed_by:
+  - e01
+  notes: T1 or T2. The limited subgroup used for survival excludes T2b and T2c. Most tumors affected head and neck.
+  reported_stats:
+    numerator: 19
+    denominator: 21
+    percent: 90
+    head_neck_percent: 71
+  claim_id: PMC9564090.c02
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: limited disease
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: intralesional rituximab
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Seventeen patients (81%) had limited disease (T1a or T2a), of which 11 (65%) were treated with ILR and six were
+      treated (35%) with IVR.
+  backed_by:
+  - e01
+  notes: Through T2a. All multilocal T3 patients in intravenous arm.
+  reported_stats:
+    il: 11
+    iv: 6
+    p_value: 0.149
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: intravenous rituximab
+  claim_id: PMC9564090.c03
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: previous treatment
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: intralesional rituximab
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: There was equal distribution of previously treated and treatment-naïve patients in the ILR and IVR cohorts (p =
+      0.397).
+  backed_by:
+  - e01
+  notes: Nine of twelve vs five of nine. Text P=.397. Table gives .350 for prior therapy and .830 for the complementary category.
+  reported_stats:
+    il: 9
+    iv: 5
+    p_value: 0.397
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: intravenous rituximab
+  claim_id: PMC9564090.c04
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: best clinical response
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: intralesional rituximab
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Complete clinical remission (CR) was obtained in 11 of 12 patients receiving ILR (90%), while one patient still
+      had residual disease (partial response, PR) when treatment was stopped after two cycles. A median of one cycle (three
+      injections) was needed to achieve CR status (range of 1-3 cycles) (Figure 1).
+  backed_by:
+  - e01
+  notes: Complete vs partial response. Table counts and denominators used. Text gives 90% intralesional, table 92%. Abstract
+    reports seven of eight intravenous despite n=9 in Results. Underpowered for equivalence.
+  reported_stats:
+    il_cr: 11
+    il_pr: 1
+    iv_cr: 7
+    iv_pr: 2
+    p_value: 0.83
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: intravenous rituximab
+  claim_id: PMC9564090.c05
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: treatment courses to response
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: indolent primary cutaneous B-cell lymphoma
+    id: MONDO:0015819
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1 and Table 1
+    quote: Patients were treated with a median of one cycle (one cycle = three injections; range 1-3 cycles) of ILR and six
+      cycles of IVR (range of 6-11). Seven patients (33%) were treatment-naïve, while five (24%) had already received ILR
+      and one had received (5%) IVR in the past. Complete clinical remission (CR) was obtained in 11 of 12 patients receiving
+      ILR (90%), while one patient still had residual disease (partial response, PR) when treatment was stopped after two
+      cycles. A median of one cycle (three injections) was needed to achieve CR status (range of 1-3 cycles) (Figure 1).
+  backed_by:
+  - e01
+  notes: Local cycles versus systemic infusions are distinct units. Figure 1 illustrates regression after one cycle at three
+    weeks. Its stated age 63 exceeds Table 1 ILR range, so cohort membership is uncertain.
+  reported_stats:
+    il_median: 1
+    il_min: 1
+    il_max: 3
+    iv_median: 6
+    iv_min: 6
+    iv_max: 11
+  claim_id: PMC9564090.c06
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: disease recurrence
+    id: EFO:0004952
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: intralesional rituximab
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Six patients (50%) showed a relapse of disease, all in the same anatomic location as the primary lesion. The median
+      time to relapse in ILR patients was 14.9 months (range 6.7-56.8 months).
+  backed_by:
+  - e01
+  notes: All recurrences biopsy confirmed.
+  reported_stats:
+    il: 6
+    il_n: 12
+    iv: 7
+    iv_n: 9
+    p_value: 0.195
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: intravenous rituximab
+  claim_id: PMC9564090.c07
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: time to relapse
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: intralesional rituximab
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: However, 78% of IVR patients had a relapse after a median of 23.1 months (range 5.8-94.9 months).
+  backed_by:
+  - e01
+  notes: Months among relapsing patients, distinct from log-rank analysis.
+  reported_stats:
+    il_median: 14.9
+    il_min: 6.7
+    il_max: 56.8
+    iv_median: 23.1
+    iv_min: 5.8
+    iv_max: 94.9
+    p_value: 0.568
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: intravenous rituximab
+  claim_id: PMC9564090.c08
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: relapse at initial site
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: indolent primary cutaneous B-cell lymphoma
+    id: MONDO:0015819
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Six patients (50%) showed a relapse of disease, all in the same anatomic location as the primary lesion.
+  backed_by:
+  - e01
+  notes: All six intralesional, five of seven intravenous relapses per table, inconsistent with the 92% pooled statement in
+    Discussion.
+  reported_stats:
+    il: 6
+    il_n: 6
+    iv: 5
+    iv_n: 7
+    read_from_figure: true
+  claim_id: PMC9564090.c09
+  context_id: ctx1
+- subject:
+    kind: protein
+    label: CD20
+    id: ENSG00000156738
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: indolent primary cutaneous B-cell lymphoma
+    id: MONDO:0015819
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: All of the relapses in both cohorts were confirmed by biopsy. Histologic findings resembled the initial diagnostic
+      lesion for each patient, with CD20 positivity confirmed in 11 of 13 cases and not done in the other two.
+  backed_by:
+  - e01
+  notes: Positive at recurrence in 11 cases. Two untested, histology similar to primary lesion.
+  reported_stats:
+    confirmed: 11
+    untested: 2
+    relapses: 13
+  claim_id: PMC9564090.c10
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: duration of follow-up
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: intralesional rituximab
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: There was no significant difference in the follow-up (F/U) times between the ILR and IVR group (p = 0.505), and
+      no significant difference was found in the disease-free intervals between ILR and IVR treated patients (Kaplan-Meier
+      estimate, Figure 2, p = 0.653).
+  backed_by:
+  - e01
+  notes: Table medians in months. Results report slightly different values for ongoing responders only, 49.9 and 62.4.
+  reported_stats:
+    il_median: 50
+    iv_median: 62.4
+    p_value: 0.505
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: intravenous rituximab
+  claim_id: PMC9564090.c11
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: disease free survival
+    id: EFO:0000409
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: intralesional rituximab
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2
+    quote: There was no significant difference in the follow-up (F/U) times between the ILR and IVR group (p = 0.505), and
+      no significant difference was found in the disease-free intervals between ILR and IVR treated patients (Kaplan-Meier
+      estimate, Figure 2, p = 0.653).
+  backed_by:
+  - e01
+  notes: All patients. Kaplan-Meier log-rank comparison. Some prior treatments. No equivalence margin.
+  reported_stats:
+    p_value: 0.653
+  comparison:
+    type: two_group
+    comparator:
+      label: intravenous rituximab
+  claim_id: PMC9564090.c12
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: disease recurrence
+    id: EFO:0004952
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: intralesional rituximab
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: Untreated patients showed no significant difference in the frequency of relapse (p = 0.656) or in the duration
+      of relapse-free times with either therapy (p = 0.3).
+  backed_by:
+  - e04
+  notes: Treatment-naive patients only, three intralesional and four intravenous.
+  reported_stats:
+    p_value: 0.656
+  comparison:
+    type: two_group
+    comparator:
+      label: intravenous rituximab
+  claim_id: PMC9564090.c13
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: disease free survival
+    id: EFO:0000409
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: intralesional rituximab
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: Untreated patients showed no significant difference in the frequency of relapse (p = 0.656) or in the duration
+      of relapse-free times with either therapy (p = 0.3).
+  backed_by:
+  - e04
+  notes: Treatment-naive patients only, three intralesional and four intravenous.
+  reported_stats:
+    p_value: 0.3
+  comparison:
+    type: two_group
+    comparator:
+      label: intravenous rituximab
+  claim_id: PMC9564090.c14
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: complete response in limited disease
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: indolent primary cutaneous B-cell lymphoma
+    id: MONDO:0015819
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: Seventeen patients (81%) had limited disease (T1a or T2a), of which 11 (65%) were treated with ILR and six were
+      treated (35%) with IVR. The majority (16/17, 94%) achieved CR, while one patient (6%) showed PR after two cycles of
+      ILR.
+  backed_by:
+  - e02
+  notes: One other partial response. Subgroup CR counts combined with extensive disease imply 19 complete responses, unlike
+    18 in Table 1.
+  reported_stats:
+    numerator: 16
+    denominator: 17
+    percent: 94
+  claim_id: PMC9564090.c15
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: disease recurrence
+    id: EFO:0004952
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: indolent primary cutaneous B-cell lymphoma
+    id: MONDO:0015819
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: Five patients (45%) with ILR experienced a relapse after a median of 18.3 months (range 9.6-56.8 months). Four
+      patients (67%) with IVR had a relapse after a median of 23.2 months (7.5-94.9 months).
+  backed_by:
+  - e02
+  notes: T1a or T2a only. Times are median months among those relapsing.
+  reported_stats:
+    il: 5
+    il_n: 11
+    il_median: 18.3
+    iv: 4
+    iv_n: 6
+    iv_median: 23.2
+  claim_id: PMC9564090.c16
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: disease free survival
+    id: EFO:0000409
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: intralesional rituximab
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3
+    quote: There was no significant difference in the duration of disease-free intervals between both treatments for limited
+      disease CBCL (p = 0.956, Figure 3).
+  backed_by:
+  - e02
+  notes: Limited disease. Results and chart show .956, caption .826 with broader T1 and T2 description.
+  reported_stats:
+    p_value: 0.956
+  comparison:
+    type: two_group
+    comparator:
+      label: intravenous rituximab
+  claim_id: PMC9564090.c17
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: disease recurrence
+    id: EFO:0004952
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: indolent primary cutaneous B-cell lymphoma
+    id: MONDO:0015819
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: There were four patients (4/21, 19%) with extensive disease (T2b, T2c, and T3b) in this study. One of these patients
+      (T2b) was treated with ILR, showed CR after three cycles, and had a relapse after 7 months. Three patients with extensive
+      disease (one with T2c and two with T3b) received IVR, where PR was achieved in one case (T2c) and CR in the other two
+      cases (T3b), and had a relapse after 5.8 (T2c), 23.1 (T3b), and 31.9 months (T3b), respectively.
+  backed_by:
+  - e01
+  notes: All extensive cases relapsed. The single intralesional case had CR and relapse at seven months. The three intravenous
+    cases had one partial and two complete responses.
+  reported_stats:
+    numerator: 4
+    denominator: 4
+    iv_months_t2c: 5.8
+    iv_first_t3b: 23.1
+    iv_second_t3b: 31.9
+  claim_id: PMC9564090.c18
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: route distribution
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: follicle center subtype
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: In the CBCL subgroup analysis, there were no statistically significant differences between PCMZL and PCFCL regarding
+      distribution within the therapy cohorts (p = 0.35), frequency of response to therapy (p = 0.293), or duration of relapse-free
+      intervals (p = 0.233).
+  backed_by:
+  - e01
+  notes: Small unadjusted subgroup analysis.
+  reported_stats:
+    p_value: 0.35
+  comparison:
+    type: two_group
+    comparator:
+      label: marginal zone subtype
+  claim_id: PMC9564090.c19
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: response frequency
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: follicle center subtype
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: In the CBCL subgroup analysis, there were no statistically significant differences between PCMZL and PCFCL regarding
+      distribution within the therapy cohorts (p = 0.35), frequency of response to therapy (p = 0.293), or duration of relapse-free
+      intervals (p = 0.233).
+  backed_by:
+  - e01
+  notes: Small unadjusted subgroup analysis.
+  reported_stats:
+    p_value: 0.293
+  comparison:
+    type: two_group
+    comparator:
+      label: marginal zone subtype
+  claim_id: PMC9564090.c20
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: disease free survival
+    id: EFO:0000409
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: follicle center subtype
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: In the CBCL subgroup analysis, there were no statistically significant differences between PCMZL and PCFCL regarding
+      distribution within the therapy cohorts (p = 0.35), frequency of response to therapy (p = 0.293), or duration of relapse-free
+      intervals (p = 0.233).
+  backed_by:
+  - e01
+  notes: Small unadjusted subgroup analysis.
+  reported_stats:
+    p_value: 0.233
+  comparison:
+    type: two_group
+    comparator:
+      label: marginal zone subtype
+  claim_id: PMC9564090.c21
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: disease recurrence
+    id: EFO:0004952
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: follicle center subtype
+  direction: increase
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: However, there was a significantly higher number of patients with PCFCL than PCMZL experiencing relapse (78.6%
+      (11/14) vs. 29% (2/7), p = 0.026).
+  backed_by:
+  - e01
+  notes: Biopsy-confirmed recurrence, distinct from time to event. No causal inference.
+  reported_stats:
+    pcfcl: 11
+    pcfcl_n: 14
+    pcmzl: 2
+    pcmzl_n: 7
+    p_value: 0.026
+  comparison:
+    type: two_group
+    comparator:
+      label: marginal zone subtype
+  claim_id: PMC9564090.c22
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: adverse reactions after intralesional treatment
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: indolent primary cutaneous B-cell lymphoma
+    id: MONDO:0015819
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Seven patients (58%) treated with ILR complained of adverse reactions within hours after the first injection during
+      the first cycle (Table 2). These consisted of headache, light fever, nausea, arthralgia, and fatigue, which were resolved
+      within 24 h in all patients and did not recur with further injections.
+  backed_by:
+  - e01
+  notes: Seven with reactions, reportedly transient within 24 hours without recurrence. Early-onset row gives six despite
+    text. Symptoms overlap.
+  reported_stats:
+    numerator: 7
+    denominator: 12
+    percent: 58
+    early_onset_table: 6
+    flu_like: 6
+    site_pain: 1
+    nausea: 2
+    read_from_figure: true
+  claim_id: PMC9564090.c23
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: adverse reactions after intravenous treatment
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: indolent primary cutaneous B-cell lymphoma
+    id: MONDO:0015819
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: In the IVR group, one patient (11%) developed a pulmonary infection which required i.v. antibiotics. Otherwise,
+      there were no adverse reactions documented for IVR.
+  backed_by:
+  - e01
+  notes: One pneumonia 1.4 months after sixth cycle requiring antibiotics. No early reactions documented. Premedication differed.
+  reported_stats:
+    numerator: 1
+    denominator: 9
+    early: 0
+    read_from_figure: true
+  claim_id: PMC9564090.c24
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: B-cell trajectory after intralesional treatment
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: indolent primary cutaneous B-cell lymphoma
+    id: MONDO:0015819
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: Fluorescence-activated-cell-sorter (FACS)-based immunoassay analyses from the peripheral blood were available for
+      six patients after therapy with ILR (n = 3) or IVR (n = 3). The ILR patients showed post therapeutic B-cell decrease
+      (0.3%) or full depletion (0%) in two out of three cases after one month, increasing to 2% and 4.1% after 7 and 10 months,
+      respectively. The third ILR patient had a normal B-cell count in his only analysis at 11 months.
+  backed_by:
+  - e03
+  notes: Two with low percentages at one month increased to 2% and 4.1% by months seven and ten. Third normal at only assessment,
+    month eleven.
+  reported_stats:
+    first_patient_month_one_percent: 0.3
+    second_patient_month_one_percent: 0
+    month_seven_percent: 2
+    month_ten_percent: 4.1
+  claim_id: PMC9564090.c25
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: peripheral B lymphocytopenia
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: indolent primary cutaneous B-cell lymphoma
+    id: MONDO:0015819
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Fluorescence-activated-cell-sorter (FACS)-based immunoassay analyses from the peripheral blood were available for
+      six patients after therapy with ILR (n = 3) or IVR (n = 3). The ILR patients showed post therapeutic B-cell decrease
+      (0.3%) or full depletion (0%) in two out of three cases after one month, increasing to 2% and 4.1% after 7 and 10 months,
+      respectively. The third ILR patient had a normal B-cell count in his only analysis at 11 months. In the IVR group, all
+      patients showed post-therapeutic B-cell depletion (0%, n = 2) or decreased B-cell count (5%, n = 1) even after a median
+      of 12 months (range 7-17 months) post treatment with IVR.
+  backed_by:
+  - e03
+  notes: At least seven months after treatment. Below 8% of lymphocytes. Opportunistic testing only.
+  reported_stats:
+    il: 2
+    il_n: 3
+    iv: 3
+    iv_n: 3
+    read_from_figure: true
+  claim_id: PMC9564090.c26
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: persistent complete peripheral B-cell depletion
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: indolent primary cutaneous B-cell lymphoma
+    id: MONDO:0015819
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: In the IVR group, all patients showed post-therapeutic B-cell depletion (0%, n = 2) or decreased B-cell count (5%,
+      n = 1) even after a median of 12 months (range 7-17 months) post treatment with IVR.
+  backed_by:
+  - e03
+  notes: Table uses <0.1%, Methods ≤0.1%. Both affected patients had zero detectable percentage. Intravenous follow-up median
+    12 months.
+  reported_stats:
+    il: 0
+    il_n: 3
+    iv: 2
+    iv_n: 3
+    read_from_figure: true
+  claim_id: PMC9564090.c27
+  context_id: ctx1
+discrepancies:
+- discrepancy_id: d01
+  kind: within_paper
+  claim_ids:
+  - PMC9564090.c04
+  statements:
+  - locator:
+      section: Results
+    quote: There was equal distribution of previously treated and treatment-naïve patients in the ILR and IVR cohorts (p =
+      0.397).
+  - locator:
+      section: Results
+    quote: Treatment naive (n, %) 3 (25) 4 (44) 0.830 Prior Therapy (n, %) 9 (75) 5 (56) 0.350
+- discrepancy_id: d02
+  kind: within_paper
+  claim_ids:
+  - PMC9564090.c05
+  statements:
+  - locator:
+      section: Abstract
+    quote: Complete response was achieved in 92% (11/12) of ILR after a median of one cycle (three injections) and 78% (7/8)
+      of IVR patients after a median of six cycles.
+  - locator:
+      section: Results
+    quote: CR was obtained in seven out of nine patients (78%) after a median of six infusions (range 6-11).
+- discrepancy_id: d03
+  kind: within_paper
+  claim_ids:
+  - PMC9564090.c05
+  statements:
+  - locator:
+      section: Results
+    quote: Complete clinical remission (CR) was obtained in 11 of 12 patients receiving ILR (90%), while one patient still
+      had residual disease (partial response, PR) when treatment was stopped after two cycles.
+  - locator:
+      section: Results
+    quote: Complete response (CR) 11 (92) 7 (78)
+- discrepancy_id: d04
+  kind: within_paper
+  claim_ids:
+  - PMC9564090.c06
+  statements:
+  - locator:
+      section: Figure 1
+    quote: Clinical regression of PCFCL on the scalp in a 63-year-old patient three weeks after his first cycle of ILR.
+  - locator:
+      section: Table 1
+    quote: Age (median, range) 47 (17-60) 57 (39-80) 0.075
+- discrepancy_id: d05
+  kind: within_paper
+  claim_ids:
+  - PMC9564090.c09
+  statements:
+  - locator:
+      section: Table 1
+    quote: Relapse same location (n, %) 6 (100) 5 (71)
+  - locator:
+      section: Discussion
+    quote: In 92% of our patients, relapse tumors occurred in the same location as the previous lesions.
+- discrepancy_id: d06
+  kind: within_paper
+  claim_ids:
+  - PMC9564090.c15
+  statements:
+  - locator:
+      section: Results
+    quote: The majority (16/17, 94%) achieved CR, while one patient (6%) showed PR after two cycles of ILR. Five patients
+      (45%) with ILR experienced a relapse after a median of 18.3 months (range 9.6-56.8 months). Four patients (67%) with
+      IVR had a relapse after a median of 23.2 months (7.5-94.9 months). There was no significant difference in the duration
+      of disease-free intervals between both treatments for limited disease CBCL (p = 0.956, Figure 3). There were four patients
+      (4/21, 19%) with extensive disease (T2b, T2c, and T3b) in this study. One of these patients (T2b) was treated with ILR,
+      showed CR after three cycles, and had a relapse after 7 months. Three patients with extensive disease (one with T2c
+      and two with T3b) received IVR, where PR was achieved in one case (T2c) and CR in the other two cases (T3b), and had
+      a relapse after 5.8 (T2c), 23.1 (T3b), and 31.9 months (T3b), respectively.
+  - locator:
+      section: Results
+    quote: Complete response (CR) 11 (92) 7 (78) Partial response (PR) 1 (8) 2 (22)
+- discrepancy_id: d07
+  kind: within_paper
+  claim_ids:
+  - PMC9564090.c17
+  statements:
+  - locator:
+      section: Results
+    quote: There was no significant difference in the duration of disease-free intervals between both treatments for limited
+      disease CBCL (p = 0.956, Figure 3).
+  - locator:
+      section: Figure 3
+    quote: Kaplan-Meier estimates of disease-free survival in low-grade CBCL (T1 and T2 disease) after treatment with either
+      ILR (blue) or IVR (red). There was no significant difference between tboth treatment cohorts (p = 0.826).
+- discrepancy_id: d08
+  kind: within_paper
+  claim_ids:
+  - PMC9564090.c23
+  statements:
+  - locator:
+      section: Results
+    quote: Seven patients (58%) treated with ILR complained of adverse reactions within hours after the first injection during
+      the first cycle (Table 2).
+  - locator:
+      section: Results
+    quote: Early onset AEs (after 1st application) 6 (50) 0 (0)
+- discrepancy_id: d09
+  kind: within_paper
+  claim_ids:
+  - PMC9564090.c27
+  statements:
+  - locator:
+      section: Methods
+    quote: B-cell depletion was defined as peripheral CD19+ B-cells ≤ 0.1% of the total lymphocytes.
+  - locator:
+      section: Table 2
+    quote: Complete B-cell depletion (<0.1%, after ≥7 mo) 0 (0) 2 (67)

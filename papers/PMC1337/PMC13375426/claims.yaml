@@ -1,0 +1,1515 @@
+schema_version: '0.4'
+paper_id: PMC13375426
+claims:
+- subject:
+    kind: measured_outcome
+    label: inclusion in analytic cohort
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: diffuse large B-cell lymphoma
+    id: MONDO:0018905
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: Among 372 patients diagnosed with DLBCL at Dharmais National Cancer Center Hospital between 2019 and 2024, 135
+      initiated first-line R-CHOP at our center. After excluding 30 patients because of insufficient baseline clinical or
+      laboratory data, death during chemotherapy before adequate response assessment, or loss to follow-up, 105 patients were
+      included in the final analytic cohort.
+  backed_by:
+  - e02
+  notes: Transfers and deaths before response assessment may bias outcome estimates.
+  reported_stats:
+    numerator: 105
+    denominator: 372
+    transferred: 220
+    died_before: 17
+    started_treatment: 135
+    incomplete_baseline: 15
+    died_during: 4
+    lost: 11
+    read_from_figure: true
+  claim_id: PMC13375426.c01
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: L lactate dehydrogenase measurement
+    id: EFO:0004808
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: diffuse large B-cell lymphoma
+    id: MONDO:0018905
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Elevated LDH was present in 68 patients (64.8%), while 37 patients (35.2%) had normal LDH.
+  backed_by:
+  - e01
+  notes: Serum LDH above local upper limit of 250 U/L.
+  reported_stats:
+    numerator: 68
+    denominator: 105
+    percent: 64.8
+    normal: 37
+  claim_id: PMC13375426.c02
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: age
+    id: EFO:0000246
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: LDH >250 U/L
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Overall, the mean age at diagnosis was 52.2 ± 13.4 years, 28.6% of patients were older than 60 years, and 54.3%
+      were male.
+  backed_by:
+  - e01
+  notes: Means in years. Overall mean 52.2, SD 13.4. Descriptive comparisons, high n=68 versus normal n=37.
+  reported_stats:
+    high_ldh: 52
+    normal_ldh: 52.5
+    p_value: 0.863
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: LDH ≤250 U/L
+  claim_id: PMC13375426.c03
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: multiple comorbidities
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: LDH >250 U/L
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Nearly one-third of patients (31.4%) had multiple comorbidities.
+  backed_by:
+  - e01
+  notes: Percent with >1 comorbidity. 33 overall. Descriptive comparisons, high n=68 versus normal n=37.
+  reported_stats:
+    high_ldh: 36.8
+    normal_ldh: 21.6
+    p_value: 0.11
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: LDH ≤250 U/L
+  claim_id: PMC13375426.c04
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: body mass index
+    id: EFO:0004340
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: LDH >250 U/L
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: The median BMI was 21.8 kg/m2 (IQR 19.3-26.0), with 21.0% being underweight.
+  backed_by:
+  - e01
+  notes: Medians in kg/m². 22 underweight. Descriptive comparisons, high n=68 versus normal n=37.
+  reported_stats:
+    high_ldh: 21.9
+    normal_ldh: 21.2
+    p_value: 0.415
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: LDH ≤250 U/L
+  claim_id: PMC13375426.c05
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: ECOG performance status
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: LDH >250 U/L
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: At presentation, 60.0% of patients had advanced disease (Ann Arbor stage III-IV), and 28.6% had unfavorable ECOG
+      performance status (2-3).
+  backed_by:
+  - e01
+  notes: ECOG 2 percentages shown. Global test across categories. 28.6% unfavorable overall. Descriptive comparisons, high
+    n=68 versus normal n=37.
+  reported_stats:
+    high_ldh: 30.9
+    normal_ldh: 16.2
+    p_value: 0.216
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: LDH ≤250 U/L
+  claim_id: PMC13375426.c06
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: Ann Arbor stage
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: LDH >250 U/L
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Patients with high LDH numerically had more stage IV disease than those with normal LDH (35.3% vs. 18.9%), although
+      the descriptive between-group comparison across Ann Arbor stages did not show a statistically significant difference.
+  backed_by:
+  - e01
+  notes: Stage IV percentages shown. Global stage test. Overall 60% stage III–IV. Descriptive comparisons, high n=68 versus
+    normal n=37.
+  reported_stats:
+    high_ldh: 35.3
+    normal_ldh: 18.9
+    p_value: 0.241
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: LDH ≤250 U/L
+  claim_id: PMC13375426.c07
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: hemoglobin measurement
+    id: EFO:0004509
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: LDH >250 U/L
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Overall, anemia was observed in 55.2% of patients, with a mean hemoglobin level of 12.0 ± 2.4 g/dL.
+  backed_by:
+  - e01
+  notes: Means in g/dL. Overall 12.0 ± 2.4. Descriptive tests by LDH category.
+  reported_stats:
+    high_ldh: 11.9
+    normal_ldh: 12.1
+    p_value: 0.737
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: LDH ≤250 U/L
+  claim_id: PMC13375426.c08
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: anemia
+    id: MP:0001577
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: LDH >250 U/L
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Overall, anemia was observed in 55.2% of patients, with a mean hemoglobin level of 12.0 ± 2.4 g/dL.
+  backed_by:
+  - e01
+  notes: Percent with anemia. 58 of 105 overall. Descriptive tests by LDH category.
+  reported_stats:
+    high_ldh: 58.8
+    normal_ldh: 48.6
+    p_value: 0.317
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: LDH ≤250 U/L
+  claim_id: PMC13375426.c09
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: neutrophil to lymphocyte ratio
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: LDH >250 U/L
+  direction: increase
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: In descriptive comparisons by LDH category, patients with high LDH had a higher median NLR than those with normal
+      LDH (4.1 vs. 2.9; P = 0.042), and a higher proportion had NLR > 3 (70.6% vs.
+  backed_by:
+  - e01
+  notes: Medians. Overall median 3.6, IQR 2.2–7. Descriptive tests by LDH category.
+  reported_stats:
+    high_ldh: 4.1
+    normal_ldh: 2.9
+    p_value: 0.042
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: LDH ≤250 U/L
+  claim_id: PMC13375426.c10
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: neutrophil to lymphocyte ratio above three
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: LDH >250 U/L
+  direction: increase
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: 2.9; P = 0.042), and a higher proportion had NLR > 3 (70.6% vs. 45.9%; P = 0.013).
+  backed_by:
+  - e01
+  notes: Percentages, 48 of 68 vs 17 of 37. Descriptive tests by LDH category.
+  reported_stats:
+    high_ldh: 70.6
+    normal_ldh: 45.9
+    p_value: 0.013
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: LDH ≤250 U/L
+  claim_id: PMC13375426.c11
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: lymphocyte to monocyte ratio <2.5
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: LDH >250 U/L
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Low LMR (< 2.5) was present in 55.2% of patients, and 73.3% had elevated PLR (> 150).
+  backed_by:
+  - e01
+  notes: Percentages. 58 of 105 overall. Descriptive tests by LDH category.
+  reported_stats:
+    high_ldh: 57.4
+    normal_ldh: 51.4
+    p_value: 0.555
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: LDH ≤250 U/L
+  claim_id: PMC13375426.c12
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: platelet to lymphocyte ratio >150
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: LDH >250 U/L
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Low LMR (< 2.5) was present in 55.2% of patients, and 73.3% had elevated PLR (> 150).
+  backed_by:
+  - e01
+  notes: Percentages. 77 of 105 overall. Descriptive tests by LDH category.
+  reported_stats:
+    high_ldh: 75
+    normal_ldh: 70.3
+    p_value: 0.601
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: LDH ≤250 U/L
+  claim_id: PMC13375426.c13
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: other baseline blood counts
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: LDH >250 U/L
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Other hematological and inflammatory variables were broadly comparable between LDH groups.
+  backed_by:
+  - e01
+  notes: Leukocyte, neutrophil, lymphocyte and platelet counts showed no significant differences.
+  reported_stats:
+    leukocyte_p: 0.125
+    neutrophil_p: 0.073
+    lymphocyte_p: 0.343
+    platelet_p: 0.822
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: LDH ≤250 U/L
+  claim_id: PMC13375426.c14
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: early treatment failure
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: diffuse large B-cell lymphoma
+    id: MONDO:0018905
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Following first-line chemoimmunotherapy, 54 patients (51.4%) met the composite endpoint of early treatment failure
+      (primary refractory disease or early relapse), while 51 patients (48.6%) maintained sustained remission across the 12-month
+      follow-up period.
+  backed_by:
+  - e01
+  notes: Composite of primary refractoriness or relapse within 12 months of complete response. No late-relapse or survival
+    endpoint.
+  reported_stats:
+    numerator: 54
+    denominator: 105
+    percent: 51.4
+  claim_id: PMC13375426.c15
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: primary refractory disease
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: diffuse large B-cell lymphoma
+    id: MONDO:0018905
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Within the early treatment failure group (54 patients), 45 patients (83.3%) were classified as primary refractory
+      disease, and nine (16.7%) experienced early relapse within ≤ 12 months after achieving CR at EOT. Among primary refractory
+      cases, best response consisted of partial response in 22 (48.8%), stable disease in six (13.4%), and progressive disease
+      in 17 (37.8%).
+  backed_by:
+  - e01
+  notes: Among failures. Includes partial response at treatment completion. Counts prioritized over slightly inconsistent
+    reported percentages.
+  reported_stats:
+    numerator: 45
+    denominator: 54
+    percent: 83.3
+    partial: 22
+    stable: 6
+    progressive: 17
+  claim_id: PMC13375426.c16
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: disease recurrence
+    id: EFO:0004952
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: diffuse large B-cell lymphoma
+    id: MONDO:0018905
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Within the early treatment failure group (54 patients), 45 patients (83.3%) were classified as primary refractory
+      disease, and nine (16.7%) experienced early relapse within ≤ 12 months after achieving CR at EOT.
+  backed_by:
+  - e01
+  notes: Within 12 months of complete response, as a share of all early failures.
+  reported_stats:
+    numerator: 9
+    denominator: 54
+    percent: 16.7
+  claim_id: PMC13375426.c17
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: sustained complete remission
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: diffuse large B-cell lymphoma
+    id: MONDO:0018905
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: The remaining 51 patients who stayed on remission achieved CR with no evidence of relapse during follow-up and
+      were classified as sustained remission at 12 months.
+  backed_by:
+  - e01
+  notes: No relapse by administrative censoring at 12 months.
+  reported_stats:
+    numerator: 51
+    denominator: 105
+    percent: 48.6
+  claim_id: PMC13375426.c18
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: early treatment failure
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: age >60 years
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Conversely, age > 60 years, sex, BMI category, comorbidity burden, and inflammatory indicators (NLR, LMR, PLR)
+      had no statistically significant association with the composite outcome.
+  backed_by:
+  - e01
+  notes: Univariable logistic odds versus sustained remission. Blood counts in thousands per µL. BMI in kg/m².
+  reported_stats:
+    odds_ratio: 0.923
+    ci:
+      low: 0.396
+      high: 2.153
+      level: 95
+    p_value: 0.853
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: age ≤60 years
+  claim_id: PMC13375426.c19
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: early treatment failure
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: female
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Conversely, age > 60 years, sex, BMI category, comorbidity burden, and inflammatory indicators (NLR, LMR, PLR)
+      had no statistically significant association with the composite outcome.
+  backed_by:
+  - e01
+  notes: Univariable logistic odds versus sustained remission. Blood counts in thousands per µL. BMI in kg/m².
+  reported_stats:
+    odds_ratio: 1.049
+    ci:
+      low: 0.487
+      high: 2.263
+      level: 95
+    p_value: 0.902
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: male
+  claim_id: PMC13375426.c20
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: early treatment failure
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: first-degree cancer history
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+  backed_by:
+  - e01
+  notes: Univariable logistic odds versus sustained remission. Blood counts in thousands per µL. BMI in kg/m².
+  reported_stats:
+    odds_ratio: 0.441
+    ci:
+      low: 0.104
+      high: 1.867
+      level: 95
+    p_value: 0.266
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: none
+  claim_id: PMC13375426.c21
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: early treatment failure
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: diabetes mellitus
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+  backed_by:
+  - e01
+  notes: Univariable logistic odds versus sustained remission. Blood counts in thousands per µL. BMI in kg/m².
+  reported_stats:
+    odds_ratio: 1.273
+    ci:
+      low: 0.516
+      high: 3.14
+      level: 95
+    p_value: 0.601
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: no diabetes
+  claim_id: PMC13375426.c22
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: early treatment failure
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: hypertension
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+  backed_by:
+  - e01
+  notes: Univariable logistic odds versus sustained remission. Blood counts in thousands per µL. BMI in kg/m².
+  reported_stats:
+    odds_ratio: 0.602
+    ci:
+      low: 0.268
+      high: 1.349
+      level: 95
+    p_value: 0.217
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: no hypertension
+  claim_id: PMC13375426.c23
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: early treatment failure
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: heart disease
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+  backed_by:
+  - e01
+  notes: Univariable logistic odds versus sustained remission. Blood counts in thousands per µL. BMI in kg/m².
+  reported_stats:
+    odds_ratio: 0.938
+    ci:
+      low: 0.282
+      high: 3.12
+      level: 95
+    p_value: 0.916
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: no heart disease
+  claim_id: PMC13375426.c24
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: early treatment failure
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: hepatitis B
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+  backed_by:
+  - e01
+  notes: Univariable logistic odds versus sustained remission. Blood counts in thousands per µL. BMI in kg/m².
+  reported_stats:
+    odds_ratio: 2.783
+    ci:
+      low: 0.695
+      high: 11.14
+      level: 95
+    p_value: 0.148
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: no hepatitis B
+  claim_id: PMC13375426.c25
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: early treatment failure
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: chronic kidney disease
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+  backed_by:
+  - e01
+  notes: Univariable logistic odds versus sustained remission. Blood counts in thousands per µL. BMI in kg/m².
+  reported_stats:
+    odds_ratio: 1.3
+    ci:
+      low: 0.512
+      high: 3.299
+      level: 95
+    p_value: 0.581
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: no chronic kidney disease
+  claim_id: PMC13375426.c26
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: early treatment failure
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: multiple comorbidities
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Conversely, age > 60 years, sex, BMI category, comorbidity burden, and inflammatory indicators (NLR, LMR, PLR)
+      had no statistically significant association with the composite outcome.
+  backed_by:
+  - e01
+  notes: Univariable logistic odds versus sustained remission. Blood counts in thousands per µL. BMI in kg/m².
+  reported_stats:
+    odds_ratio: 0.842
+    ci:
+      low: 0.369
+      high: 1.921
+      level: 95
+    p_value: 0.683
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: 0–1 comorbidity
+  claim_id: PMC13375426.c27
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: early treatment failure
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: BMI ≥18.5
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Conversely, age > 60 years, sex, BMI category, comorbidity burden, and inflammatory indicators (NLR, LMR, PLR)
+      had no statistically significant association with the composite outcome.
+  backed_by:
+  - e01
+  notes: Univariable logistic odds versus sustained remission. Blood counts in thousands per µL. BMI in kg/m².
+  reported_stats:
+    odds_ratio: 0.532
+    ci:
+      low: 0.202
+      high: 1.402
+      level: 95
+    p_value: 0.201
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: BMI <18.5
+  claim_id: PMC13375426.c28
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: early treatment failure
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: ECOG 2–4
+  direction: increase
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Unfavorable ECOG performance status (2-3 vs. 0-1) was associated with nearly a threefold increased odds of refractory
+      disease/early relapse (OR 2.970, 95% CI 1.202-7.335; P = 0.018).
+  backed_by:
+  - e01
+  notes: Univariable logistic odds versus sustained remission. Blood counts in thousands per µL. BMI in kg/m².
+  reported_stats:
+    odds_ratio: 2.97
+    ci:
+      low: 1.202
+      high: 7.335
+      level: 95
+    p_value: 0.018
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: ECOG 0–1
+  claim_id: PMC13375426.c29
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: early treatment failure
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: stage III–IV
+  direction: increase
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Advanced stage (III-IV vs. I-II) conferred a 2.47-fold higher odds (OR 2.470, 95% CI 1.108-5.506; P = 0.027).
+  backed_by:
+  - e01
+  notes: Univariable logistic odds versus sustained remission. Blood counts in thousands per µL. BMI in kg/m². Failure in
+    38 of 63 vs 16 of 42.
+  reported_stats:
+    odds_ratio: 2.47
+    ci:
+      low: 1.108
+      high: 5.506
+      level: 95
+    p_value: 0.027
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: stage I–II
+  claim_id: PMC13375426.c30
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: early treatment failure
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: anemia by sex-specific hemoglobin threshold
+  direction: increase
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Anemia was associated with a 2.24-fold increase in chances (OR 2.243, 95% CI 1.023-4.916; P = 0.044).
+  backed_by:
+  - e01
+  notes: Univariable logistic odds versus sustained remission. Blood counts in thousands per µL. BMI in kg/m².
+  reported_stats:
+    odds_ratio: 2.243
+    ci:
+      low: 1.023
+      high: 4.916
+      level: 95
+    p_value: 0.044
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: no anemia
+  claim_id: PMC13375426.c31
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: early treatment failure
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: neutrophils >7
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+  backed_by:
+  - e01
+  notes: Univariable logistic odds versus sustained remission. Blood counts in thousands per µL. BMI in kg/m².
+  reported_stats:
+    odds_ratio: 1.75
+    ci:
+      low: 0.787
+      high: 3.89
+      level: 95
+    p_value: 0.17
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: neutrophils ≤7
+  claim_id: PMC13375426.c32
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: early treatment failure
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: lymphocytes ≥1
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+  backed_by:
+  - e01
+  notes: Univariable logistic odds versus sustained remission. Blood counts in thousands per µL. BMI in kg/m².
+  reported_stats:
+    odds_ratio: 0.579
+    ci:
+      low: 0.234
+      high: 1.432
+      level: 95
+    p_value: 0.237
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: lymphocytes <1
+  claim_id: PMC13375426.c33
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: early treatment failure
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: NLR >3
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Conversely, age > 60 years, sex, BMI category, comorbidity burden, and inflammatory indicators (NLR, LMR, PLR)
+      had no statistically significant association with the composite outcome.
+  backed_by:
+  - e01
+  notes: Univariable logistic odds versus sustained remission. Blood counts in thousands per µL. BMI in kg/m².
+  reported_stats:
+    odds_ratio: 1.517
+    ci:
+      low: 0.687
+      high: 3.35
+      level: 95
+    p_value: 0.302
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: NLR ≤3
+  claim_id: PMC13375426.c34
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: early treatment failure
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: LMR ≥2.5
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Conversely, age > 60 years, sex, BMI category, comorbidity burden, and inflammatory indicators (NLR, LMR, PLR)
+      had no statistically significant association with the composite outcome.
+  backed_by:
+  - e01
+  notes: Univariable logistic odds versus sustained remission. Blood counts in thousands per µL. BMI in kg/m².
+  reported_stats:
+    odds_ratio: 0.612
+    ci:
+      low: 0.282
+      high: 1.328
+      level: 95
+    p_value: 0.214
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: LMR <2.5
+  claim_id: PMC13375426.c35
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: early treatment failure
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: PLR >150
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Conversely, age > 60 years, sex, BMI category, comorbidity burden, and inflammatory indicators (NLR, LMR, PLR)
+      had no statistically significant association with the composite outcome.
+  backed_by:
+  - e01
+  notes: Univariable logistic odds versus sustained remission. Blood counts in thousands per µL. BMI in kg/m².
+  reported_stats:
+    odds_ratio: 0.889
+    ci:
+      low: 0.374
+      high: 2.116
+      level: 95
+    p_value: 0.791
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: PLR ≤150
+  claim_id: PMC13375426.c36
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: early treatment failure
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: platelets >450
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+  backed_by:
+  - e01
+  notes: Univariable logistic odds versus sustained remission. Blood counts in thousands per µL. BMI in kg/m².
+  reported_stats:
+    odds_ratio: 1.075
+    ci:
+      low: 0.38
+      high: 3.042
+      level: 95
+    p_value: 0.892
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: platelets ≤450
+  claim_id: PMC13375426.c37
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: early treatment failure
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: LDH >250 U/L
+  direction: increase
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Elevated LDH showed the strongest univariate association, with a 2.80-fold increased risk (OR 2.803, 95% CI 1.220-6.439;
+      P = 0.015).
+  backed_by:
+  - e01
+  notes: Univariable logistic odds versus sustained remission. Blood counts in thousands per µL. BMI in kg/m². Failure in
+    41 of 68 vs 13 of 37.
+  reported_stats:
+    odds_ratio: 2.803
+    ci:
+      low: 1.22
+      high: 6.439
+      level: 95
+    p_value: 0.015
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: LDH ≤250 U/L
+  claim_id: PMC13375426.c38
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: early treatment failure
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: ECOG 2–4
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: The associations observed for ECOG performance status (adjusted OR 2.228; P = 0.105), advanced stage (adjusted
+      OR 1.843; P = 0.162), and anemia (adjusted OR 1.611; P = 0.276) were attenuated and no longer statistically significant
+      after adjustment.
+  backed_by:
+  - e01
+  notes: Prespecified logistic regression. Wide intervals. No adjustment for tumor biology or treatment interruptions.
+  reported_stats:
+    odds_ratio: 2.228
+    ci:
+      low: 0.846
+      high: 5.869
+      level: 95
+    p_value: 0.105
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: ECOG 0–1
+    adjusted_for:
+    - label: stage III–IV
+    - label: anemia by sex-specific hemoglobin threshold
+    - label: LDH >250 U/L
+    - label: age >60 years
+  claim_id: PMC13375426.c39
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: early treatment failure
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: stage III–IV
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: The associations observed for ECOG performance status (adjusted OR 2.228; P = 0.105), advanced stage (adjusted
+      OR 1.843; P = 0.162), and anemia (adjusted OR 1.611; P = 0.276) were attenuated and no longer statistically significant
+      after adjustment.
+  backed_by:
+  - e01
+  notes: Prespecified logistic regression. Wide intervals. No adjustment for tumor biology or treatment interruptions.
+  reported_stats:
+    odds_ratio: 1.843
+    ci:
+      low: 0.782
+      high: 4.341
+      level: 95
+    p_value: 0.162
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: stage I–II
+    adjusted_for:
+    - label: ECOG 2–4
+    - label: anemia by sex-specific hemoglobin threshold
+    - label: LDH >250 U/L
+    - label: age >60 years
+  claim_id: PMC13375426.c40
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: early treatment failure
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: anemia by sex-specific hemoglobin threshold
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: The associations observed for ECOG performance status (adjusted OR 2.228; P = 0.105), advanced stage (adjusted
+      OR 1.843; P = 0.162), and anemia (adjusted OR 1.611; P = 0.276) were attenuated and no longer statistically significant
+      after adjustment.
+  backed_by:
+  - e01
+  notes: Prespecified logistic regression. Wide intervals. No adjustment for tumor biology or treatment interruptions.
+  reported_stats:
+    odds_ratio: 1.611
+    ci:
+      low: 0.684
+      high: 3.797
+      level: 95
+    p_value: 0.276
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: no anemia
+    adjusted_for:
+    - label: ECOG 2–4
+    - label: stage III–IV
+    - label: LDH >250 U/L
+    - label: age >60 years
+  claim_id: PMC13375426.c41
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: early treatment failure
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: LDH >250 U/L
+  direction: increase
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: After adjustment for age, ECOG performance status, Ann Arbor stage, anemia, and LDH level, elevated LDH remained
+      independently associated with refractoriness or early relapse (adjusted OR 2.412, 95% CI 1.006-5.785; P = 0.048).
+  backed_by:
+  - e01
+  notes: Prespecified logistic regression. Wide intervals. No adjustment for tumor biology or treatment interruptions. Continuous-LDH
+    sensitivity analysis mentioned in Methods without an estimate.
+  reported_stats:
+    odds_ratio: 2.412
+    ci:
+      low: 1.006
+      high: 5.785
+      level: 95
+    p_value: 0.048
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: LDH ≤250 U/L
+    adjusted_for:
+    - label: ECOG 2–4
+    - label: stage III–IV
+    - label: anemia by sex-specific hemoglobin threshold
+    - label: age >60 years
+  claim_id: PMC13375426.c42
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: early treatment failure
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: age >60 years
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: Age older than 60 years was not associated with outcome (adjusted OR 0.888; P = 0.799).
+  backed_by:
+  - e01
+  notes: Prespecified logistic regression. Wide intervals. No adjustment for tumor biology or treatment interruptions.
+  reported_stats:
+    odds_ratio: 0.888
+    ci:
+      low: 0.357
+      high: 2.209
+      level: 95
+    p_value: 0.799
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: age ≤60 years
+    adjusted_for:
+    - label: ECOG 2–4
+    - label: stage III–IV
+    - label: anemia by sex-specific hemoglobin threshold
+    - label: LDH >250 U/L
+  claim_id: PMC13375426.c43
+  context_id: ctx1
+- claim_kind: method_performance
+  method:
+    kind: method
+    label: five-predictor logistic regression
+  task:
+    label: Distinguish early treatment failure from sustained remission
+  comparison_outcome: standalone
+  metrics:
+  - name: roc_auc
+    higher_is_better: true
+    method_value: 0.646
+    uncertainty:
+      ci:
+        low: 0.54
+        high: 0.752
+        level: 95
+    p_value: 0.01
+  significance: significant
+  evaluation_split: authors_own_data
+  is_authors_own_method: true
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2
+    quote: The model demonstrated limited-to-modest discriminatory performance (AUC 0.646, 95% CI 0.540-0.752; P = 0.010).
+      This indicates performance above chance, but not sufficient accuracy for use as a stand-alone individual-level prediction
+      model.
+  notes: Modest discrimination. Whether dynamic markers improve prediction remains open. No external validation.
+  claim_id: PMC13375426.c44
+  context_id: ctx1
+- claim_kind: method_performance
+  method:
+    kind: method
+    label: five-predictor logistic regression
+  task:
+    label: Distinguish early treatment failure from sustained remission
+  comparison_outcome: standalone
+  metrics:
+  - name: hosmer_lemeshow_chi_square
+    higher_is_better: false
+    method_value: 5.175
+    p_value: 0.739
+  significance: not_significant
+  evaluation_split: authors_own_data
+  is_authors_own_method: true
+  backed_by:
+  - e01
+  rests_on: text
+  locator:
+    section: Results
+    quote: Model calibration was assessed using the Hosmer-Lemeshow goodness-of-fit test (χ2 = 5.175, df = 8, P = 0.739) and
+      a calibration plot across deciles of predicted risk, which showed broadly similar observed and predicted event rates.
+  notes: Eight degrees of freedom. No significant lack of fit. Authors describe agreement across deciles, no separate calibration
+    plot available. VIFs approximately 1.0–1.1.
+  claim_id: PMC13375426.c45
+  context_id: ctx1

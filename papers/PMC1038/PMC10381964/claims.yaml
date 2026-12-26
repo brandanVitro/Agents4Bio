@@ -1,0 +1,846 @@
+schema_version: '0.4'
+paper_id: PMC10381964
+claims:
+- subject:
+    kind: measured_outcome
+    label: eligibility for outcome analysis
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: primary central nervous system lymphoma
+    id: MONDO:0002571
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Methods
+    figure_or_table: Figure 1
+    quote: Exclusion criteria were intra-therapy death, leading to non-completion of treatment and, therefore, unavailable
+      imaging at the treatment completion timepoint (n = 5), interval surgery during treatment (n = 4), missing images (n
+      = 8) and failure of registration of ADC map to post-contrast T1-weighted imaging (n = 1). Of the 56 patients who met
+      the inclusion criteria, 18 patients were excluded. A diagram of the patient selection process is shown in Figure 1.
+  backed_by:
+  - e02
+  notes: 56 consecutive patients. Selection excludes early deaths. Manual segmentation and scanner heterogeneity may limit
+    transferability.
+  reported_stats:
+    numerator: 38
+    denominator: 56
+    deaths: 5
+    interval_surgery: 4
+    missing_images: 8
+    failed_registration: 1
+    read_from_figure: true
+  claim_id: PMC10381964.c01
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: IPCG response after four cycles
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: primary central nervous system lymphoma
+    id: MONDO:0002571
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: Thirty-eight patients met criteria for inclusion in the study. By the IPCG standard assessment, 20 patients were
+      classified as "Group 0" (complete response), 12 patients as "Group 1" (partial response or stable disease) and 6 patients
+      as "Group 2" (non-responders).
+  backed_by:
+  - e01
+  notes: Group 0 includes unconfirmed complete responses. Methods and Figure 2 assign partial responses to group 1 and stable
+    or progressive disease to group 2. Results include stable disease in group 1. PR threshold >50% in Methods vs ≥50% in
+    Table 1. Counts kept by group.
+  reported_stats:
+    group_zero: 20
+    group_one: 12
+    group_two: 6
+  claim_id: PMC10381964.c02
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: baseline T1CE tumour volume
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: IPCG group 2
+  direction: increase
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3
+    quote: ANOVA testing showed that Group 2 had statistically significant larger tumour volumes at baseline compared to Group
+      0 (p < 0.020) and compared to Group 1 (p < 0.014).
+  backed_by:
+  - e01
+  notes: Final IPCG groups. ANOVA with least significant difference post hoc tests. Inequalities as printed. Larger in nonresponders.
+    Methods use cm³ and chart mm³.
+  reported_stats:
+    p_value:
+      value: 0.02
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: IPCG group 0
+  claim_id: PMC10381964.c03
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: baseline T1CE tumour volume
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: IPCG group 2
+  direction: increase
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3
+    quote: ANOVA testing showed that Group 2 had statistically significant larger tumour volumes at baseline compared to Group
+      0 (p < 0.020) and compared to Group 1 (p < 0.014).
+  backed_by:
+  - e01
+  notes: Final IPCG groups. ANOVA with least significant difference post hoc tests. Inequalities as printed. Larger in nonresponders.
+    Methods use cm³ and chart mm³.
+  reported_stats:
+    p_value:
+      value: 0.014
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: IPCG group 1
+  claim_id: PMC10381964.c04
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: baseline T1CE tumour volume
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: IPCG group 1
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: qualitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3
+    quote: There was no significant difference in baseline tumour volume between Group 0 and Group 1.
+  backed_by:
+  - e01
+  notes: 'Final IPCG groups. ANOVA with least significant difference post hoc tests. Inequalities as printed. '
+  comparison:
+    type: two_group
+    comparator:
+      label: IPCG group 0
+  claim_id: PMC10381964.c05
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: absolute reduction in enhancing volume after two cycles
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: IPCG group 2
+  direction: decrease
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: There was a borderline significant difference in change in absolute tumour volume from baseline to the completion
+      of two treatment cycles between Group 1 and Group 2, with a smaller reduction in T1CE volume in non-responders (p <
+      0.047).
+  backed_by:
+  - e01
+  notes: Final IPCG groups. ANOVA with least significant difference post hoc tests. Inequalities as printed. Borderline per
+    authors. Discussion instead cites .047 for percentage change.
+  reported_stats:
+    p_value:
+      value: 0.047
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: IPCG group 1
+  claim_id: PMC10381964.c06
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: percentage reduction in enhancing volume after two cycles
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: IPCG group 0
+  direction: increase
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: 'Percentage (%) change in T1CE volume differed between the groups: There was a greater % reduction in tumour volume
+      in Group 0 compared to Group 1 (p < 0.018) and to Group 2 (p < 0.011).'
+  backed_by:
+  - e01
+  notes: 'Final IPCG groups. ANOVA with least significant difference post hoc tests. Inequalities as printed. '
+  reported_stats:
+    p_value:
+      value: 0.018
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: IPCG group 1
+  claim_id: PMC10381964.c07
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: percentage reduction in enhancing volume after two cycles
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: IPCG group 0
+  direction: increase
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: 'Percentage (%) change in T1CE volume differed between the groups: There was a greater % reduction in tumour volume
+      in Group 0 compared to Group 1 (p < 0.018) and to Group 2 (p < 0.011).'
+  backed_by:
+  - e01
+  notes: 'Final IPCG groups. ANOVA with least significant difference post hoc tests. Inequalities as printed. '
+  reported_stats:
+    p_value:
+      value: 0.011
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: IPCG group 2
+  claim_id: PMC10381964.c08
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: percentage reduction in enhancing volume after two cycles
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: IPCG group 1
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: No significant difference in % change in T1CE tumour volume was found between groups 1 and 2 (p < 0.499).
+  backed_by:
+  - e01
+  notes: 'Final IPCG groups. ANOVA with least significant difference post hoc tests. Inequalities as printed. '
+  reported_stats:
+    p_value:
+      value: 0.499
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: IPCG group 2
+  claim_id: PMC10381964.c09
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: second percentile of baseline apparent diffusion coefficient
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: IPCG group 2
+  direction: decrease
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4
+    quote: There was a significant difference in second-percentile ADC at baseline between groups 0 and 2 (p < 0.013) and
+      between groups 1 and 2 (p < 0.031), with lower ADC values corresponding to less response (Figure 4).
+  backed_by:
+  - e01
+  notes: 'Final IPCG groups. ANOVA with least significant difference post hoc tests. Inequalities as printed. '
+  reported_stats:
+    p_value:
+      value: 0.013
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: IPCG group 0
+  claim_id: PMC10381964.c10
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: second percentile of baseline apparent diffusion coefficient
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: IPCG group 2
+  direction: decrease
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4
+    quote: There was a significant difference in second-percentile ADC at baseline between groups 0 and 2 (p < 0.013) and
+      between groups 1 and 2 (p < 0.031), with lower ADC values corresponding to less response (Figure 4).
+  backed_by:
+  - e01
+  notes: 'Final IPCG groups. ANOVA with least significant difference post hoc tests. Inequalities as printed. '
+  reported_stats:
+    p_value:
+      value: 0.031
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: IPCG group 1
+  claim_id: PMC10381964.c11
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: second percentile of baseline apparent diffusion coefficient
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: IPCG group 1
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4
+    quote: No significant difference in second-percentile ADC at baseline was evident between complete response (0) and partial
+      (1) response groups (p < 0.410).
+  backed_by:
+  - e01
+  notes: 'Final IPCG groups. ANOVA with least significant difference post hoc tests. Inequalities as printed. '
+  reported_stats:
+    p_value:
+      value: 0.41
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: IPCG group 0
+  claim_id: PMC10381964.c12
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: baseline mean apparent diffusion coefficient
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: IPCG group 2
+  direction: decrease
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5
+    quote: The most strongly significant difference was in ADCmean at baseline between complete response (0) and progressive
+      disease (2) groups (p < 0.005) (Figure 5).
+  backed_by:
+  - e01
+  notes: 'Final IPCG groups. ANOVA with least significant difference post hoc tests. Inequalities as printed. '
+  reported_stats:
+    p_value:
+      value: 0.005
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: IPCG group 0
+  claim_id: PMC10381964.c13
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: baseline mean apparent diffusion coefficient
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: IPCG group 2
+  direction: decrease
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5
+    quote: There was also a significant difference in ADCmean at baseline between partial response (1) and progressive disease
+      (2) groups (p < 0.038).
+  backed_by:
+  - e01
+  notes: 'Final IPCG groups. ANOVA with least significant difference post hoc tests. Inequalities as printed. '
+  reported_stats:
+    p_value:
+      value: 0.038
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: IPCG group 1
+  claim_id: PMC10381964.c14
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: baseline mean apparent diffusion coefficient
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: IPCG group 1
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5
+    quote: There was no significant difference in this parameter between complete response and partial response groups (p
+      < 0.410).
+  backed_by:
+  - e01
+  notes: 'Final IPCG groups. ANOVA with least significant difference post hoc tests. Inequalities as printed. '
+  reported_stats:
+    p_value:
+      value: 0.41
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: IPCG group 0
+  claim_id: PMC10381964.c15
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: 25th percentile of baseline apparent diffusion coefficient
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: IPCG group 2
+  direction: decrease
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: There was a significant difference in this parameter between the complete response (0) and progressive disease
+      (2) groups (p < 0.011) and also between partial response (1) and complete response groups (0) (p < 0.0032) with lower
+      ADC values corresponding to less response.
+  backed_by:
+  - e01
+  notes: 'Final IPCG groups. ANOVA with least significant difference post hoc tests. Inequalities as printed. '
+  reported_stats:
+    p_value:
+      value: 0.011
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: IPCG group 0
+  claim_id: PMC10381964.c16
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: 25th percentile of baseline apparent diffusion coefficient
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: IPCG group 1
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: There was no significant difference between complete response and partial response groups (p < 0.719).
+  backed_by:
+  - e01
+  notes: Final IPCG groups. ANOVA with least significant difference post hoc tests. Inequalities as printed. Same contrast
+    also called significant at P<.0032 in the preceding sentence. Unresolved. No alternate comparator inferred.
+  reported_stats:
+    p_value:
+      value: 0.719
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: IPCG group 0
+  claim_id: PMC10381964.c17
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: IPCG response
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: cycle four
+  direction: not_stated
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: Response by IPCG criteria after two cycles of MATRiX chemotherapy differed significantly from response after four
+      cycles (Wilcoxon p = 0.023), whereby 33% patients (n = 2) with progressive disease on MATRix therapy completion had
+      initially shown complete or partial response after two cycles.
+  backed_by:
+  - e01
+  notes: Paired Wilcoxon. Two of six classified as progressive at completion had shown early complete or partial response.
+    No full transition matrix.
+  reported_stats:
+    numerator: 2
+    denominator: 6
+    percent: 33
+    p_value: 0.023
+  comparison:
+    type: two_group
+    comparator:
+      label: cycle two
+  claim_id: PMC10381964.c18
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: baseline T1CE tumour volume
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: IPCG category after two cycles
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: Univariate multinomial logistic regression to test T1CE tumour volume at baseline as a biomarker of response showed
+      moderately good IPCG category prediction at the end of four cycles' treatment (p < 0.042) but did not predict response
+      after two cycles of treatment (p < 0.647). The area under the Receiver Operator Characteristics (ROC) curve (AUC) for
+      prediction at 4 weeks was 0.828.
+  backed_by:
+  - e01
+  notes: Univariable multinomial logistic regression. No external validation. Results call AUC timing four weeks. Discussion
+    assigns it to four cycles.
+  reported_stats:
+    p_value:
+      value: 0.647
+      relation: below
+  comparison:
+    type: continuous
+  claim_id: PMC10381964.c19
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: baseline T1CE tumour volume
+  predicate: associated_with
+  object:
+    kind: measured_outcome
+    label: IPCG category after four cycles
+  direction: not_stated
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: Univariate multinomial logistic regression to test T1CE tumour volume at baseline as a biomarker of response showed
+      moderately good IPCG category prediction at the end of four cycles' treatment (p < 0.042) but did not predict response
+      after two cycles of treatment (p < 0.647). The area under the Receiver Operator Characteristics (ROC) curve (AUC) for
+      prediction at 4 weeks was 0.828.
+  backed_by:
+  - e01
+  notes: Univariable multinomial logistic regression. No external validation. Results call AUC timing four weeks. Discussion
+    assigns it to four cycles.
+  reported_stats:
+    p_value:
+      value: 0.042
+      relation: below
+    auc: 0.828
+  comparison:
+    type: continuous
+  claim_id: PMC10381964.c20
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: percentage reduction in enhancing volume after two cycles
+  predicate: associated_with
+  object:
+    kind: measured_outcome
+    label: IPCG category after two cycles
+  direction: not_stated
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: Regression to test % change in T1CE tumour volume showed that this parameter is a predictor of outcome after two
+      cycles of treatment (p = 0.025) and after four cycles of treatment (p = 0.016). However, the AUC for this parameter
+      was lower (0.672) than using baseline T1 volume for predictions.
+  backed_by:
+  - e01
+  notes: Univariable multinomial logistic regression. No external validation. The change is measured at cycle two, concurrent
+    with early response. A single AUC is reported without a separate interim value. Discussion calls interim timing two weeks.
+  reported_stats:
+    p_value: 0.025
+  comparison:
+    type: continuous
+  claim_id: PMC10381964.c21
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: percentage reduction in enhancing volume after two cycles
+  predicate: associated_with
+  object:
+    kind: measured_outcome
+    label: IPCG category after four cycles
+  direction: not_stated
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: Regression to test % change in T1CE tumour volume showed that this parameter is a predictor of outcome after two
+      cycles of treatment (p = 0.025) and after four cycles of treatment (p = 0.016). However, the AUC for this parameter
+      was lower (0.672) than using baseline T1 volume for predictions.
+  backed_by:
+  - e01
+  notes: Univariable multinomial logistic regression. No external validation. The change is measured at cycle two, concurrent
+    with early response. A single AUC is reported without a separate interim value. Discussion calls interim timing two weeks.
+  reported_stats:
+    p_value: 0.016
+    auc: 0.672
+  comparison:
+    type: continuous
+  claim_id: PMC10381964.c22
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: baseline mean apparent diffusion coefficient
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: IPCG category after two cycles
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: ADCmean at baseline was the strongest predictor of IPCG response at the end of four cycles' treatment (p < 0.017,
+      AUC 0.854; Figure 6) amongst the parameters tested but, interestingly, this did not predict response after two cycles
+      of treatment (p < 0.414).
+  backed_by:
+  - e01
+  notes: Univariable multinomial logistic regression. No external validation. Highest reported AUC. The relationship of these
+    baseline MRI markers to overall survival is explicitly left for follow-up.
+  reported_stats:
+    p_value:
+      value: 0.414
+      relation: below
+  comparison:
+    type: continuous
+  claim_id: PMC10381964.c23
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: baseline mean apparent diffusion coefficient
+  predicate: associated_with
+  object:
+    kind: measured_outcome
+    label: IPCG category after four cycles
+  direction: not_stated
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6
+    quote: ADCmean at baseline was the strongest predictor of IPCG response at the end of four cycles' treatment (p < 0.017,
+      AUC 0.854; Figure 6) amongst the parameters tested but, interestingly, this did not predict response after two cycles
+      of treatment (p < 0.414).
+  backed_by:
+  - e01
+  notes: Univariable multinomial logistic regression. No external validation. Highest reported AUC. The relationship of these
+    baseline MRI markers to overall survival is explicitly left for follow-up.
+  reported_stats:
+    p_value:
+      value: 0.017
+      relation: below
+    auc: 0.854
+  comparison:
+    type: continuous
+  claim_id: PMC10381964.c24
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: accuracy of IPCG response prediction
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: combined imaging predictors
+  direction: 'null'
+  significance: not_reported
+  asserted_strength: associational
+  claim_type: qualitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: There was no accuracy improvement derived from combining the individual predictive parameters in a multivariate
+      logistic regression model for prediction of IPCG-categorised radiological response.
+  backed_by:
+  - e01
+  notes: No gain reported from multivariable logistic regression. No effect size or formal model contrast supplied.
+  comparison:
+    type: two_group
+    comparator:
+      label: individual imaging predictors
+  claim_id: PMC10381964.c25
+  context_id: ctx1
+discrepancies:
+- discrepancy_id: d01
+  kind: within_paper
+  claim_ids:
+  - PMC10381964.c02
+  statements:
+  - locator:
+      section: Methods
+    quote: The next group comprised all patients who showed a partial response (Group 1), defined as >50% reduction in the
+      size of enhancing lesion(s), but not meeting criteria for CR/CRu. Group 2 comprised patients who lacked response, either
+      in the form of stable disease (SD) or progressive disease (PD).
+  - locator:
+      section: Results
+    quote: By the IPCG standard assessment, 20 patients were classified as "Group 0" (complete response), 12 patients as "Group
+      1" (partial response or stable disease) and 6 patients as "Group 2" (non-responders).
+- discrepancy_id: d02
+  kind: within_paper
+  claim_ids:
+  - PMC10381964.c02
+  statements:
+  - locator:
+      section: Methods
+    quote: The next group comprised all patients who showed a partial response (Group 1), defined as >50% reduction in the
+      size of enhancing lesion(s), but not meeting criteria for CR/CRu.
+  - locator:
+      section: Table 1
+    quote: PR ≥50% decrease in contrast-enhancing lesion seen on MRI as compared with baseline imaging
+- discrepancy_id: d03
+  kind: within_paper
+  claim_ids:
+  - PMC10381964.c06
+  statements:
+  - locator:
+      section: Results
+    quote: There was a borderline significant difference in change in absolute tumour volume from baseline to the completion
+      of two treatment cycles between Group 1 and Group 2, with a smaller reduction in T1CE volume in non-responders (p <
+      0.047).
+  - locator:
+      section: Discussion
+    quote: The group differences appeared greater when assessing baseline tumour volumes than when calculating dynamic % changes
+      in tumour volumes between baseline and end of cycle 2 (weakly significant p < 0.047).
+- discrepancy_id: d04
+  kind: within_paper
+  claim_ids:
+  - PMC10381964.c17
+  statements:
+  - locator:
+      section: Results
+    quote: There was a significant difference in this parameter between the complete response (0) and progressive disease
+      (2) groups (p < 0.011) and also between partial response (1) and complete response groups (0) (p < 0.0032) with lower
+      ADC values corresponding to less response.
+  - locator:
+      section: Results
+    quote: There was no significant difference between complete response and partial response groups (p < 0.719).
+- discrepancy_id: d05
+  kind: within_paper
+  claim_ids:
+  - PMC10381964.c20
+  statements:
+  - locator:
+      section: Results
+    quote: The area under the Receiver Operator Characteristics (ROC) curve (AUC) for prediction at 4 weeks was 0.828.
+  - locator:
+      section: Discussion
+    quote: In this study, baseline T1CE total tumour volume predicted PCNSL response as assessed by IPCG criteria upon completion
+      of four MATRix cycles (p < 0.042, AUC 0.828).
+- discrepancy_id: d06
+  kind: within_paper
+  claim_ids:
+  - PMC10381964.c21
+  statements:
+  - locator:
+      section: Results
+    quote: Regression to test % change in T1CE tumour volume showed that this parameter is a predictor of outcome after two
+      cycles of treatment (p = 0.025) and after four cycles of treatment (p = 0.016).
+  - locator:
+      section: Discussion
+    quote: Percentage change in T1CE tumour volume predicted MATRix response at 2 weeks (p < 0.025) and following completion
+      of treatment (p < 0.016); however, this result was less exact (0.672) compared to baseline volume-derived outcome prediction.
