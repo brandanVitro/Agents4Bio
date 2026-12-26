@@ -1,0 +1,1275 @@
+schema_version: '0.4'
+paper_id: PMC8896382
+claims:
+- backed_by:
+  - e1
+  subject:
+    kind: phenotype
+    label: age
+    id: EFO:0000246
+  object:
+    kind: measured_outcome
+    label: missing follow-up
+  predicate: differs_between
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Age (years) mean ± SD 69.2 ± 11.4 75.7 ± 11.1 0.001
+  comparison:
+    type: two_group
+    comparator:
+      label: available follow-up
+  reported_stats:
+    missing_group: 75.7
+    observed_group: 69.2
+    p_value: 0.001
+  notes: Mean years
+  claim_id: PMC8896382.c01
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: postoperative chemotherapy or radiation
+  object:
+    kind: measured_outcome
+    label: missing follow-up
+  predicate: differs_between
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Post-operative chemotherapy and/or radiation 46 (31.1) 4 (9.1) 0.003
+  comparison:
+    type: two_group
+    comparator:
+      label: available follow-up
+  reported_stats:
+    missing_group: 9.1
+    observed_group: 31.1
+    p_value: 0.003
+  notes: Percent with recorded therapy
+  claim_id: PMC8896382.c02
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: year of surgery
+  object:
+    kind: measured_outcome
+    label: missing follow-up
+  predicate: differs_between
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Patients without follow-up had surgery in the earlier years of the study (p = 0.005), and were older 75.7 ± 11.1
+      years v.
+  comparison:
+    type: two_group
+    comparator:
+      label: available follow-up
+  reported_stats:
+    p_value: 0.005
+  notes: Authors describe earlier surgery. P is for year distribution.
+  claim_id: PMC8896382.c03
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: disease recurrence
+    id: EFO:0004952
+  object:
+    kind: disease
+    label: colorectal cancer
+    id: MONDO:0005575
+  predicate: occurs_in
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: CRC recurrence was diagnosed in 38 (25.7%) patients; 7 local, 26 metastasis, and 5 both.
+  reported_stats:
+    numerator: 38
+    denominator: 148
+    local_only: 7
+    metastasis_only: 26
+    both: 5
+    median_months: 19.7
+    iqr_low: 8.7
+    iqr_high: 28.2
+  notes: Time among recurrences. Overall median observation 30.5 months.
+  claim_id: PMC8896382.c04
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: death before recurrence
+  object:
+    kind: disease
+    label: colorectal cancer
+    id: MONDO:0005575
+  predicate: occurs_in
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Sixteen (10.8%) patients died with no indication of recurrence. Twelve deaths occurred prior to discharge from
+      hospital, and four under follow-up.
+  reported_stats:
+    numerator: 16
+    denominator: 148
+    before_discharge: 12
+    after_discharge: 4
+  notes: T2 uses days for early deaths (median 7.5) and months for later deaths (16.7).
+  claim_id: PMC8896382.c05
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: alive without recurrence at last observation
+  object:
+    kind: disease
+    label: colorectal cancer
+    id: MONDO:0005575
+  predicate: occurs_in
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Alive with no evidence of recurrence 94 44.8 (20.9, 56.6) 0.4-111
+  reported_stats:
+    numerator: 94
+    denominator: 148
+    median_followup_months: 44.8
+  notes: Discussion quotes 44.8 as study median, T2 limits this to event-free patients.
+  claim_id: PMC8896382.c06
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: phenotype
+    label: age
+    id: EFO:0000246
+  object:
+    kind: measured_outcome
+    label: early postoperative death
+  predicate: differs_between
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: A total of 12 patients died prior to hospital discharge or shortly after discharge. These patients tended to be
+      older, mean (standard deviation) age 77.9 (9.7) vs 68.5 (11.3), t-test p = 0.006, with tumours in the colon, 75% vs
+      50%, chi-square test p = 0.034.
+  comparison:
+    type: two_group
+    comparator:
+      label: remaining patients
+  reported_stats:
+    early: 77.9
+    other: 68.5
+    p_value: 0.006
+  notes: Mean years, t test.
+  claim_id: PMC8896382.c07
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: colon location
+  object:
+    kind: measured_outcome
+    label: early postoperative death
+  predicate: differs_between
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: A total of 12 patients died prior to hospital discharge or shortly after discharge. These patients tended to be
+      older, mean (standard deviation) age 77.9 (9.7) vs 68.5 (11.3), t-test p = 0.006, with tumours in the colon, 75% vs
+      50%, chi-square test p = 0.034.
+  comparison:
+    type: two_group
+    comparator:
+      label: remaining patients
+  reported_stats:
+    early: 75
+    other: 50
+    p_value: 0.034
+  notes: Percent, chi-square test. Results use broader language on timing than T2.
+  claim_id: PMC8896382.c08
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: disease recurrence
+    id: EFO:0004952
+  object:
+    kind: disease
+    label: colorectal cancer
+    id: MONDO:0005575
+  predicate: occurs_in
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2 and Table 3
+    quote: At 12, 24, 36 and 48 months after surgery CIF for death is 0.09, 0.1, 0.1, 0.1, compared to 0.09, 0.18, 0.25, 0.3
+      for recurrence.Fig.
+  reported_stats:
+    cif_12_months: 0.09
+    cif_24_months: 0.18
+    cif_36_months: 0.25
+    cif_48_months: 0.3
+  notes: First-event cumulative incidence.
+  claim_id: PMC8896382.c09
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: death before recurrence
+  object:
+    kind: disease
+    label: colorectal cancer
+    id: MONDO:0005575
+  predicate: occurs_in
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2
+    quote: At 12, 24, 36 and 48 months after surgery CIF for death is 0.09, 0.1, 0.1, 0.1, compared to 0.09, 0.18, 0.25, 0.3
+      for recurrence.Fig.
+  reported_stats:
+    cif_12_months: 0.09
+    cif_24_months: 0.1
+    cif_36_months: 0.1
+    cif_48_months: 0.1
+  notes: First-event cumulative incidence.
+  claim_id: PMC8896382.c10
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: disease recurrence
+    id: EFO:0004952
+  object:
+    kind: measured_outcome
+    label: T3
+  predicate: differs_between
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3, Table 4
+    quote: T stage (depth) T1/ T2 vs T3 0.038
+  comparison:
+    type: two_group
+    comparator:
+      label: T1/T2
+  reported_stats:
+    group_cif: 0.33
+    reference_cif: 0.14
+    p_value: 0.038
+  notes: 'Gray test of cumulative incidence curves. Estimates at 48 months. '
+  claim_id: PMC8896382.c11
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: disease recurrence
+    id: EFO:0004952
+  object:
+    kind: measured_outcome
+    label: T4
+  predicate: differs_between
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3, Table 4
+    quote: T1/ T2 vs T4 < 0.001
+  comparison:
+    type: two_group
+    comparator:
+      label: T1/T2
+  reported_stats:
+    group_cif: 0.71
+    reference_cif: 0.14
+    p_value:
+      value: 0.001
+      relation: below
+  notes: 'Gray test of cumulative incidence curves. Estimates at 48 months. '
+  claim_id: PMC8896382.c12
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: disease recurrence
+    id: EFO:0004952
+  object:
+    kind: measured_outcome
+    label: T4
+  predicate: differs_between
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3, Table 4
+    quote: T3 vs T4 < 0.001
+  comparison:
+    type: two_group
+    comparator:
+      label: T3
+  reported_stats:
+    group_cif: 0.71
+    reference_cif: 0.33
+    p_value:
+      value: 0.001
+      relation: below
+  notes: 'Gray test of cumulative incidence curves. Estimates at 48 months. '
+  claim_id: PMC8896382.c13
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: disease recurrence
+    id: EFO:0004952
+  object:
+    kind: measured_outcome
+    label: N1
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3
+    quote: N stage (nodes) N0 vs N1 0.119
+  comparison:
+    type: two_group
+    comparator:
+      label: N0
+  reported_stats:
+    group_cif: 0.27
+    reference_cif: 0.15
+    p_value: 0.119
+  notes: Gray test of cumulative incidence curves. Estimates at 48 months. Estimates T3, Gray tests T4. Abstract node labels
+    differ from F3.
+  claim_id: PMC8896382.c14
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: disease recurrence
+    id: EFO:0004952
+  object:
+    kind: measured_outcome
+    label: N2
+  predicate: differs_between
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3
+    quote: N0 vs N2 < 0.001
+  comparison:
+    type: two_group
+    comparator:
+      label: N0
+  reported_stats:
+    group_cif: 0.9
+    reference_cif: 0.15
+    p_value:
+      value: 0.001
+      relation: below
+  notes: Gray test of cumulative incidence curves. Estimates at 48 months. Estimates T3, Gray tests T4. Abstract node labels
+    differ from F3.
+  claim_id: PMC8896382.c15
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: disease recurrence
+    id: EFO:0004952
+  object:
+    kind: measured_outcome
+    label: N2
+  predicate: differs_between
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3
+    quote: N1 vs N2 < 0.001
+  comparison:
+    type: two_group
+    comparator:
+      label: N1
+  reported_stats:
+    group_cif: 0.9
+    reference_cif: 0.27
+    p_value:
+      value: 0.001
+      relation: below
+  notes: Gray test of cumulative incidence curves. Estimates at 48 months. Estimates T3, Gray tests T4. Abstract node labels
+    differ from F3.
+  claim_id: PMC8896382.c16
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: disease recurrence
+    id: EFO:0004952
+  object:
+    kind: measured_outcome
+    label: vascular invasion or suspicion
+  predicate: differs_between
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3, Table 4
+    quote: Vascular invasion Absent vs present/suspicious < 0.001
+  comparison:
+    type: two_group
+    comparator:
+      label: absent
+  reported_stats:
+    group_cif: 0.64
+    reference_cif: 0.16
+    p_value:
+      value: 0.001
+      relation: below
+  notes: 'Gray test of cumulative incidence curves. Estimates at 48 months. '
+  claim_id: PMC8896382.c17
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: disease recurrence
+    id: EFO:0004952
+  object:
+    kind: measured_outcome
+    label: perineural invasion
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3, Table 4
+    quote: Perineural invasion Absent vs present 0.076
+  comparison:
+    type: two_group
+    comparator:
+      label: absent
+  reported_stats:
+    group_cif: 0.44
+    reference_cif: 0.25
+    p_value: 0.076
+  notes: Gray test of cumulative incidence curves. Estimates at 48 months. Prose calls this significant at .001, the value
+    on the margins row.
+  claim_id: PMC8896382.c18
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: disease recurrence
+    id: EFO:0004952
+  object:
+    kind: measured_outcome
+    label: positive surgical margin
+  predicate: differs_between
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3, Table 4
+    quote: Positive margins Uninvolved vs positive margin 0.001
+  comparison:
+    type: two_group
+    comparator:
+      label: uninvolved
+  reported_stats:
+    group_cif: 0.69
+    reference_cif: 0.26
+    p_value: 0.001
+  notes: 'Gray test of cumulative incidence curves. Estimates at 48 months. '
+  claim_id: PMC8896382.c19
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: disease recurrence
+    id: EFO:0004952
+  object:
+    kind: measured_outcome
+    label: at least 12 nodes examined
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3, Table 4
+    quote: Nodes examined < 12 vs ≥ 12 0.852
+  comparison:
+    type: two_group
+    comparator:
+      label: under 12
+  reported_stats:
+    group_cif: 0.31
+    reference_cif: 0.24
+    p_value: 0.852
+  notes: 'Gray test of cumulative incidence curves. Estimates at 48 months. '
+  claim_id: PMC8896382.c20
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: disease recurrence
+    id: EFO:0004952
+  object:
+    kind: measured_outcome
+    label: postoperative chemotherapy or radiation
+  predicate: differs_between
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3, Table 4
+    quote: Post-operative adjuvant therapy None vs chemotherapy and/or radiation < 0.001
+  comparison:
+    type: two_group
+    comparator:
+      label: none
+  reported_stats:
+    group_cif: 0.6
+    reference_cif: 0.16
+    p_value:
+      value: 0.001
+      relation: below
+  notes: Gray test of cumulative incidence curves. Estimates at 48 months. Treatment selection could confound.
+  claim_id: PMC8896382.c21
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: phenotype
+    label: age
+    id: EFO:0000246
+  object:
+    kind: measured_outcome
+    label: disease recurrence
+    id: EFO:0004952
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: Age, per 10-yr increase from baseline 60 years 0.84 (0.63, 1.12) 0.23
+  comparison:
+    type: survival
+    comparator:
+      label: per decade centered at 60
+  reported_stats:
+    hazard_ratio: 0.84
+    p_value: 0.23
+    ci:
+      low: 0.63
+      high: 1.12
+      level: 95
+  notes: 'Univariable subdistribution hazard of first recurrence, death competing. '
+  claim_id: PMC8896382.c22
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: female sex
+  object:
+    kind: measured_outcome
+    label: disease recurrence
+    id: EFO:0004952
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: Female 1.45 (0.77, 2.71) 0.249
+  comparison:
+    type: survival
+    comparator:
+      label: male
+  reported_stats:
+    hazard_ratio: 1.45
+    p_value: 0.249
+    ci:
+      low: 0.77
+      high: 2.71
+      level: 95
+  notes: 'Univariable subdistribution hazard of first recurrence, death competing. '
+  claim_id: PMC8896382.c23
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: mucinous adenocarcinoma
+  object:
+    kind: measured_outcome
+    label: disease recurrence
+    id: EFO:0004952
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: adenocarcinoma) 2.03 (0.81, 5.12) 0.132
+  comparison:
+    type: survival
+    comparator:
+      label: adenocarcinoma NOS
+  reported_stats:
+    hazard_ratio: 2.03
+    p_value: 0.132
+    ci:
+      low: 0.81
+      high: 5.12
+      level: 95
+  notes: 'Univariable subdistribution hazard of first recurrence, death competing. '
+  claim_id: PMC8896382.c24
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: vascular invasion
+  object:
+    kind: measured_outcome
+    label: disease recurrence
+    id: EFO:0004952
+  predicate: positively_associated_with
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: Vascular invasion 4.27 (2.22, 8.21) < 0.001
+  comparison:
+    type: survival
+    comparator:
+      label: absent
+  reported_stats:
+    hazard_ratio: 4.27
+    p_value:
+      value: 0.001
+      relation: below
+    ci:
+      low: 2.22
+      high: 8.21
+      level: 95
+  notes: 'Univariable subdistribution hazard of first recurrence, death competing. '
+  claim_id: PMC8896382.c25
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: perineural invasion
+  object:
+    kind: measured_outcome
+    label: disease recurrence
+    id: EFO:0004952
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: Perineural invasion 1.82 (0.95, 3.49) 0.069
+  comparison:
+    type: survival
+    comparator:
+      label: absent
+  reported_stats:
+    hazard_ratio: 1.82
+    p_value: 0.069
+    ci:
+      low: 0.95
+      high: 3.49
+      level: 95
+  notes: 'Univariable subdistribution hazard of first recurrence, death competing. '
+  claim_id: PMC8896382.c26
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: positive margins
+  object:
+    kind: measured_outcome
+    label: disease recurrence
+    id: EFO:0004952
+  predicate: positively_associated_with
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: Positive margins 3.63 (1.68, 7.84) 0.001
+  comparison:
+    type: survival
+    comparator:
+      label: negative
+  reported_stats:
+    hazard_ratio: 3.63
+    p_value: 0.001
+    ci:
+      low: 1.68
+      high: 7.84
+      level: 95
+  notes: 'Univariable subdistribution hazard of first recurrence, death competing. '
+  claim_id: PMC8896382.c27
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: more than 12 nodes examined
+  object:
+    kind: measured_outcome
+    label: disease recurrence
+    id: EFO:0004952
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: Nodes examined (> 12) 1.07 (0.53, 2.17) 0.854
+  comparison:
+    type: survival
+    comparator:
+      label: remaining patients
+  reported_stats:
+    hazard_ratio: 1.07
+    p_value: 0.854
+    ci:
+      low: 0.53
+      high: 2.17
+      level: 95
+  notes: Univariable subdistribution hazard of first recurrence, death competing. Table 5 prints >12 while T3–4 use ≥12.
+  claim_id: PMC8896382.c28
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: adjuvant chemotherapy or radiation
+  object:
+    kind: measured_outcome
+    label: disease recurrence
+    id: EFO:0004952
+  predicate: positively_associated_with
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: Post-operative chemotherapy or radiation 3.85 (1.99, 7.46) < 0.001
+  comparison:
+    type: survival
+    comparator:
+      label: none
+  reported_stats:
+    hazard_ratio: 3.85
+    p_value:
+      value: 0.001
+      relation: below
+    ci:
+      low: 1.99
+      high: 7.46
+      level: 95
+  notes: Univariable subdistribution hazard of first recurrence, death competing. No causal treatment inference.
+  claim_id: PMC8896382.c29
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: rectum
+  object:
+    kind: measured_outcome
+    label: disease recurrence
+    id: EFO:0004952
+  predicate: positively_associated_with
+  direction: increase
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: Rectum (v. colon) 1.17 (0.52, 2.62) 0.138
+  comparison:
+    type: survival
+    comparator:
+      label: colon
+  reported_stats:
+    hazard_ratio: 1.17
+    ci:
+      low: 0.52
+      high: 2.62
+      level: 95
+  notes: Univariate Fine–Gray. Wald P 0.138 is for whole factor only. No individual P supplied. CI includes unity.
+  claim_id: PMC8896382.c30
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: sigmoid or rectosigmoid
+  object:
+    kind: measured_outcome
+    label: disease recurrence
+    id: EFO:0004952
+  predicate: positively_associated_with
+  direction: increase
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: Sigmoid/rectosigmoid (v. colon) 2.01(0.94, 5.56) -
+  comparison:
+    type: survival
+    comparator:
+      label: colon
+  reported_stats:
+    hazard_ratio: 2.01
+    ci:
+      low: 0.94
+      high: 5.56
+      level: 95
+  notes: Univariate Fine–Gray. Wald P 0.138 is for whole factor only. No individual P supplied. CI includes unity.
+  claim_id: PMC8896382.c31
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: moderate grade
+  object:
+    kind: measured_outcome
+    label: disease recurrence
+    id: EFO:0004952
+  predicate: positively_associated_with
+  direction: increase
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: Moderate grade (v. low grade) 1.31 (0.636, 2.7) 0.757
+  comparison:
+    type: survival
+    comparator:
+      label: low grade
+  reported_stats:
+    hazard_ratio: 1.31
+    ci:
+      low: 0.636
+      high: 2.7
+      level: 95
+  notes: Univariate Fine–Gray. Wald P 0.757 is for whole factor only. No individual P supplied. CI includes unity.
+  claim_id: PMC8896382.c32
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: high grade
+  object:
+    kind: measured_outcome
+    label: disease recurrence
+    id: EFO:0004952
+  predicate: positively_associated_with
+  direction: increase
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: High grade (v. low grade) 1.12 (0.81, 5.12) -
+  comparison:
+    type: survival
+    comparator:
+      label: low grade
+  reported_stats:
+    hazard_ratio: 1.12
+    ci:
+      low: 0.81
+      high: 5.12
+      level: 95
+  notes: Univariate Fine–Gray. Wald P 0.757 is for whole factor only. No individual P supplied. CI includes unity.
+  claim_id: PMC8896382.c33
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: T3
+  object:
+    kind: measured_outcome
+    label: disease recurrence
+    id: EFO:0004952
+  predicate: positively_associated_with
+  direction: increase
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: T3 stage v. T1/T2 stage 2.46 (1.04, 5.81) < 0.001
+  comparison:
+    type: survival
+    comparator:
+      label: T1/T2
+  reported_stats:
+    hazard_ratio: 2.46
+    ci:
+      low: 1.04
+      high: 5.81
+      level: 95
+  notes: Univariate Fine–Gray. Wald P <0.001 is for whole factor only. No individual P supplied. CI excludes unity.
+  claim_id: PMC8896382.c34
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: T4
+  object:
+    kind: measured_outcome
+    label: disease recurrence
+    id: EFO:0004952
+  predicate: positively_associated_with
+  direction: increase
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: T4 stage v. T1/T2 stage 11.93 (3.74, 37.99) -
+  comparison:
+    type: survival
+    comparator:
+      label: T1/T2
+  reported_stats:
+    hazard_ratio: 11.93
+    ci:
+      low: 3.74
+      high: 37.99
+      level: 95
+  notes: Univariate Fine–Gray. Wald P <0.001 is for whole factor only. No individual P supplied. CI excludes unity.
+  claim_id: PMC8896382.c35
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: N1
+  object:
+    kind: measured_outcome
+    label: disease recurrence
+    id: EFO:0004952
+  predicate: positively_associated_with
+  direction: increase
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: N1 stage v. N0 stage 2.02 (0.85, 4.8) < 0.001
+  comparison:
+    type: survival
+    comparator:
+      label: N0
+  reported_stats:
+    hazard_ratio: 2.02
+    ci:
+      low: 0.85
+      high: 4.8
+      level: 95
+  notes: Univariate Fine–Gray. Wald P <0.001 is for whole factor only. No individual P supplied. CI includes unity.
+  claim_id: PMC8896382.c36
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: N2
+  object:
+    kind: measured_outcome
+    label: disease recurrence
+    id: EFO:0004952
+  predicate: positively_associated_with
+  direction: increase
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: N2 stage v. N0 stage 10.58 (5.17, 21.65) -
+  comparison:
+    type: survival
+    comparator:
+      label: N0
+  reported_stats:
+    hazard_ratio: 10.58
+    ci:
+      low: 5.17
+      high: 21.65
+      level: 95
+  notes: Univariate Fine–Gray. Wald P <0.001 is for whole factor only. No individual P supplied. CI excludes unity.
+  claim_id: PMC8896382.c37
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: nodal stage
+  object:
+    kind: measured_outcome
+    label: disease recurrence
+    id: EFO:0004952
+  predicate: predicts
+  direction: present
+  significance: not_reported
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Abstract
+    quote: N-stage remained as the sole predictor in multivariable regression.
+  comparison:
+    type: survival
+    comparator:
+      label: N0
+  notes: Only N stage retained after forward selection. No separate adjusted estimates supplied. Historical cohort with selective
+    follow-up. Role of new markers including ctDNA remains open (329–330).
+  claim_id: PMC8896382.c38
+  context_id: ctx1
+discrepancies:
+- discrepancy_id: d1
+  kind: within_paper
+  statements:
+  - locator:
+      section: Discussion
+    quote: The median time to recurrence was found to be 19.7 months and the median follow-up time in our study was 44.8 months,
+      a time in which most recurrences occur.
+  - locator:
+      section: Results
+      figure_or_table: Table 2
+    read_from_figure: true
+    quote: The all-patient median is 30.5 months. The 94 alive without recurrence have a median of 44.8.
+  claim_ids:
+  - PMC8896382.c06
+- discrepancy_id: d2
+  kind: within_paper
+  statements:
+  - locator:
+      section: Abstract
+    quote: Cumulative incidence function (CIF) of recurrence at 48 months after surgery was 15%, 27% and 90% for N1/2, N3
+      and N4 respectively.
+  - locator:
+      section: Results
+      figure_or_table: Figure 3 and Table 3
+    read_from_figure: true
+    quote: The N0, N1 and N2 categories correspond to 15, 27 and 90 percent at 48 months.
+  claim_ids:
+  - PMC8896382.c14
+  - PMC8896382.c15
+  - PMC8896382.c16
+- discrepancy_id: d3
+  kind: within_paper
+  statements:
+  - locator:
+      section: Discussion
+    quote: 'Statistically significant differences were found between N2 vs N0 and N1, and between T stage groupings: T1/T2
+      vs T3, T1/T2 vs T4, and T3 vs T4, as well as the presence of vascular invasion, perineural invasion, and adjuvant therapy.'
+  - locator:
+      section: Results
+      figure_or_table: Table 4
+    read_from_figure: true
+    quote: Perineural invasion has Gray test P=.076 and positive margins have P=.001.
+  claim_ids:
+  - PMC8896382.c18
+  - PMC8896382.c19

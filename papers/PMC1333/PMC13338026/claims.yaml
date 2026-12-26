@@ -1,0 +1,790 @@
+schema_version: '0.4'
+paper_id: PMC13338026
+claims:
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: progression free survival
+    id: EFO:0004920
+  object:
+    kind: disease
+    label: colorectal cancer
+    id: MONDO:0005575
+  predicate: occurs_in
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: 'Prior to the exclusion of patients who underwent chemotherapy within 3 months preceding ctDNA measurement, the
+      median PFS of patients with liver and lung metastases was 14.1 months (95% CI: 11.0-17.6) and 19.6 months (95% CI: 15.3-not
+      reached), respectively.'
+  reported_stats:
+    median_months: 14.1
+    n: 276
+  notes: Before recent chemotherapy exclusions. From surgery to progression or death.
+  claim_id: PMC13338026.c01
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: high preoperative ctDNA
+  object:
+    kind: measured_outcome
+    label: progression free survival
+    id: EFO:0004920
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: All patients 0.68 (n = 276) 0.725 0.018 (n = 52) 0.045
+  comparison:
+    type: survival
+    comparator:
+      label: low preoperative ctDNA
+  reported_stats:
+    n: 276
+    cutoff: 0.725
+    three_month_exclusion_p: 0.011
+    six_month_exclusion_p: 0.052
+    p_value: 0.68
+  notes: Duration of ctDNA suppression after chemotherapy remains uncertain. Exploratory windows varied in n and cutoffs.
+    Exclusion windows 1–5 months gave P=.018, .016, .011, .013 and .043. Cutoff then 85.48 MTM/mL.
+  claim_id: PMC13338026.c02
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: progression free survival
+    id: EFO:0004920
+  object:
+    kind: disease
+    label: colorectal cancer
+    id: MONDO:0005575
+  predicate: occurs_in
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: 'Prior to the exclusion of patients who underwent chemotherapy within 3 months preceding ctDNA measurement, the
+      median PFS of patients with liver and lung metastases was 14.1 months (95% CI: 11.0-17.6) and 19.6 months (95% CI: 15.3-not
+      reached), respectively.'
+  reported_stats:
+    median_months: 19.6
+    n: 52
+  notes: Before recent chemotherapy exclusions. From surgery to progression or death.
+  claim_id: PMC13338026.c03
+  context_id: ctx2
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: high preoperative ctDNA
+  object:
+    kind: measured_outcome
+    label: progression free survival
+    id: EFO:0004920
+  predicate: associated_with
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: All patients 0.68 (n = 276) 0.725 0.018 (n = 52) 0.045
+  comparison:
+    type: survival
+    comparator:
+      label: low preoperative ctDNA
+  reported_stats:
+    n: 52
+    cutoff: 0.045
+    three_month_exclusion_p: 0.013
+    six_month_exclusion_p: 0.037
+    p_value: 0.018
+  notes: Duration of ctDNA suppression after chemotherapy remains uncertain. Exploratory windows varied in n and cutoffs.
+    P=.022 after one month exclusion and smallest P=.0058 after four months. Cutoff 0.045 MTM/mL.
+  claim_id: PMC13338026.c04
+  context_id: ctx2
+- backed_by:
+  - e3
+  subject:
+    kind: measured_outcome
+    label: high preoperative ctDNA
+  object:
+    kind: measured_outcome
+    label: progression free survival
+    id: EFO:0004920
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2 and Figure 2A
+    quote: In contrast, among patients with liver metastases, the ctDNA model was a superior predictor of PFS (P = 0.011,
+      HR = 1.6), outperforming the ctDNA/volume (P = 0.53, HR = 0.8) and volume models (P = 0.052, HR = 1.6).Table 2Comparison
+      of ctDNA/volume, ctDNA, and volume modelsPatient group predicted by each modelctDNA/volumectDNAVolumeLiver (n = 181)P
+      = 0.53, HR = 0.8P = 0.011, HR = 1.6P = 0.052, HR = 1.6Lung (n = 48)P < 0.0001, HR = 5.5P = 0.013, HR = 2.7P = 0.12,
+      HR = 0P-values were calculated using Generalized Wilcoxon test.
+  comparison:
+    type: survival
+    comparator:
+      label: low preoperative ctDNA
+  reported_stats:
+    hazard_ratio: 1.6
+    cutoff_mtm_ml: 85.48
+    auc: 0.56
+    high_median_months: 11.4
+    low_median_months: 24
+    high_12_month_percent: 48.3
+    low_12_month_percent: 64
+    p_value: 0.011
+    ci:
+      low: 1.1
+      high: 2.4
+      level: 95
+  notes: T2 and F2A give HR 1.6. Later prose gives 2.4. Figure risk table and S1 place 61 at high and 120 at low risk, reversed
+    in prose. Curves and prose support shorter high-risk PFS, but median labels in F2A are reversed. Same-cohort cutoff may
+    inflate performance.
+  claim_id: PMC13338026.c05
+  context_id: ctx1
+- backed_by:
+  - e4
+  subject:
+    kind: measured_outcome
+    label: high preoperative ctDNA to tumor volume ratio
+  object:
+    kind: measured_outcome
+    label: progression free survival
+    id: EFO:0004920
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2 and Figure 2B
+    quote: In patients with lung metastases, the ctDNA/volume model was a superior predictor of PFS (P = 0.000017, hazard
+      ratio [HR] = 5.5), outperforming the ctDNA (P = 0.013, HR = 2.7) and tumor volume models (P = 0.12, owing to the small
+      number of high-risk patients [n = 3] with no events, the HR estimate was unstable) (Table 2).
+  comparison:
+    type: survival
+    comparator:
+      label: low preoperative ratio
+  reported_stats:
+    hazard_ratio: 5.5
+    cutoff: 0.474
+    auc: 0.69
+    high_12_month_percent: 50
+    low_12_month_percent: 85.3
+    p_value: 1.7e-05
+    ci:
+      low: 2.3
+      high: 12.8
+      level: 95
+  notes: High median 12 months versus unreached. F2B and Table S2 show 14 high and 34 low, reversed in prose. Ratio cutoff
+    in MTM/mL², estimated in the same cohort.
+  claim_id: PMC13338026.c06
+  context_id: ctx2
+- backed_by:
+  - e3
+  subject:
+    kind: measured_outcome
+    label: high preoperative ctDNA to tumor volume ratio
+  object:
+    kind: measured_outcome
+    label: progression free survival
+    id: EFO:0004920
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Liver (n = 181) P = 0.53, HR = 0.8 P = 0.011, HR = 1.6 P = 0.052, HR = 1.6
+  comparison:
+    type: survival
+    comparator:
+      label: low ratio
+  reported_stats:
+    hazard_ratio: 0.8
+    p_value: 0.53
+  notes: Generalized Wilcoxon test. Tests compare risk groups within a model, not performance between models.
+  claim_id: PMC13338026.c07
+  context_id: ctx1
+- backed_by:
+  - e3
+  subject:
+    kind: measured_outcome
+    label: high metastatic volume
+  object:
+    kind: measured_outcome
+    label: progression free survival
+    id: EFO:0004920
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Liver (n = 181) P = 0.53, HR = 0.8 P = 0.011, HR = 1.6 P = 0.052, HR = 1.6
+  comparison:
+    type: survival
+    comparator:
+      label: low volume
+  reported_stats:
+    hazard_ratio: 1.6
+    p_value: 0.052
+  notes: Generalized Wilcoxon test. Tests compare risk groups within a model, not performance between models.
+  claim_id: PMC13338026.c08
+  context_id: ctx1
+- backed_by:
+  - e4
+  subject:
+    kind: measured_outcome
+    label: high preoperative ctDNA
+  object:
+    kind: measured_outcome
+    label: progression free survival
+    id: EFO:0004920
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Lung (n = 48) P < 0.0001, HR = 5.5 P = 0.013, HR = 2.7 P = 0.12, HR = 0
+  comparison:
+    type: survival
+    comparator:
+      label: low ctDNA
+  reported_stats:
+    hazard_ratio: 2.7
+    p_value: 0.013
+  notes: Generalized Wilcoxon test. Tests compare risk groups within a model, not performance between models.
+  claim_id: PMC13338026.c09
+  context_id: ctx2
+- backed_by:
+  - e4
+  subject:
+    kind: measured_outcome
+    label: high metastatic volume
+  object:
+    kind: measured_outcome
+    label: progression free survival
+    id: EFO:0004920
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Lung (n = 48) P < 0.0001, HR = 5.5 P = 0.013, HR = 2.7 P = 0.12, HR = 0
+  comparison:
+    type: survival
+    comparator:
+      label: low volume
+  reported_stats:
+    p_value: 0.12
+  notes: Generalized Wilcoxon test. Unstable HR printed as zero. No events among three high-risk patients.
+  claim_id: PMC13338026.c10
+  context_id: ctx2
+- backed_by:
+  - e3
+  subject:
+    kind: measured_outcome
+    label: liver metastasis volume
+  object:
+    kind: measured_outcome
+    label: high preoperative ctDNA
+  predicate: differs_between
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table S1
+    quote: Notably, among patients with liver metastases, the metastatic tumor volume was significantly lower in the low-risk
+      group than in the high-risk group (P = 0.00000083).
+  comparison:
+    type: two_group
+    comparator:
+      label: low ctDNA
+  reported_stats:
+    high_median: 16.4
+    low_median: 3.5
+    p_value: 8.3e-07
+  notes: Group medians from supplementary table. S1 figure caption refers to ratios for both sites despite liver ctDNA cutoff
+    in text.
+  claim_id: PMC13338026.c11
+  context_id: ctx1
+- backed_by:
+  - e4
+  subject:
+    kind: measured_outcome
+    label: lung metastasis volume
+  object:
+    kind: measured_outcome
+    label: high preoperative ctDNA to tumor volume ratio
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table S2
+    quote: Patient characteristics stratified by risk status are detailed in Supplementary Table S1 (liver metastases) and
+      Supplementary Table S2 (lung metastases).
+  comparison:
+    type: two_group
+    comparator:
+      label: low ratio
+  reported_stats:
+    high_median: 0.5
+    low_median: 0.7
+    p_value: 0.94
+  notes: Risk groups differ in sex distribution, 3/14 vs 21/34 female, P=.024.
+  claim_id: PMC13338026.c12
+  context_id: ctx2
+- backed_by:
+  - e3
+  subject:
+    kind: measured_outcome
+    label: high preoperative ctDNA
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure S2A
+    quote: 'The OS of patients with liver metastases classified as high-risk by the ctDNA model was significantly worse (not
+      reached, 95% CI: not reached-not reached) compared with that of those classified as low-risk (not reached, 95% CI: not
+      reached-not reached) (HR = 3.2, P = 0.010) (Supplementary Fig.'
+  comparison:
+    type: survival
+    comparator:
+      label: low risk within site
+  reported_stats:
+    hazard_ratio: 3.2
+    p_value: 0.01
+    ci:
+      low: 1.2
+      high: 8.4
+      level: 95
+  notes: Neither median reached. Deaths 10/61 vs 7/120. Limited follow-up.
+  claim_id: PMC13338026.c13
+  context_id: ctx1
+- backed_by:
+  - e3
+  subject:
+    kind: measured_outcome
+    label: 12-month recurrence incidence
+  object:
+    kind: measured_outcome
+    label: high preoperative ctDNA
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2C
+    quote: Considering death as a competing risk, patients in the high-risk groups for liver and lung metastases exhibited
+      higher cumulative incidences of recurrence at 12 months (36% and 43% in patients with liver and lung metastases, respectively)
+      than those in the low-risk group (31%, P = 0.48; and 15%, P = 0.00031 in patients with liver and lung metastases, respectively)
+      (Fig.
+  comparison:
+    type: two_group
+    comparator:
+      label: low risk within site
+  reported_stats:
+    high_percent: 36
+    low_percent: 31
+    p_value: 0.48
+  notes: Death treated as a competing risk.
+  claim_id: PMC13338026.c14
+  context_id: ctx1
+- backed_by:
+  - e4
+  subject:
+    kind: measured_outcome
+    label: high preoperative ctDNA to tumor volume ratio
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure S2B
+    quote: In contrast, among patients with lung metastases, no clear difference was observed in OS between the high- and
+      low-risk groups classified by the ctDNA/volume model, likely owing to the short follow-up period and the small number
+      of events (Supplementary Fig.
+  comparison:
+    type: survival
+    comparator:
+      label: low risk within site
+  reported_stats:
+    hazard_ratio: 2.1
+    p_value: 0.52
+    ci:
+      low: 0.2
+      high: 24.1
+      level: 95
+  notes: Neither median reached. Deaths 1/14 vs 2/34. Limited follow-up.
+  claim_id: PMC13338026.c15
+  context_id: ctx2
+- backed_by:
+  - e4
+  subject:
+    kind: measured_outcome
+    label: 12-month recurrence incidence
+  object:
+    kind: measured_outcome
+    label: high preoperative ctDNA to tumor volume ratio
+  predicate: differs_between
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2D
+    quote: Considering death as a competing risk, patients in the high-risk groups for liver and lung metastases exhibited
+      higher cumulative incidences of recurrence at 12 months (36% and 43% in patients with liver and lung metastases, respectively)
+      than those in the low-risk group (31%, P = 0.48; and 15%, P = 0.00031 in patients with liver and lung metastases, respectively)
+      (Fig.
+  comparison:
+    type: two_group
+    comparator:
+      label: low risk within site
+  reported_stats:
+    high_percent: 43
+    low_percent: 15
+    p_value: 0.00031
+  notes: Death treated as a competing risk.
+  claim_id: PMC13338026.c16
+  context_id: ctx2
+- backed_by:
+  - e5
+  subject:
+    kind: measured_outcome
+    label: four-week ctDNA positivity
+  object:
+    kind: measured_outcome
+    label: high preoperative ctDNA
+  predicate: differs_between
+  direction: increase
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3
+    quote: Among the remaining 175 patients, 54.2% (32/59) classified as high-risk group according to the ctDNA model were
+      ctDNA-positive, whereas 45.8% (27/59) were ctDNA-negative. In the low-risk group, 27.6% (32/116) were ctDNA-positive
+      and 72.4% (84/116) were ctDNA-negative.
+  comparison:
+    type: two_group
+    comparator:
+      label: low risk
+  reported_stats:
+    high_percent: 54.2
+    low_percent: 27.6
+  notes: Text gives 32/59 vs 32/116. Figure 3 instead starts with 59 positive and 32 and 84 negative. Its inset denominators
+    also differ. No reconciliation.
+  claim_id: PMC13338026.c17
+  context_id: ctx1
+- backed_by:
+  - e5
+  subject:
+    kind: measured_outcome
+    label: progression free survival
+    id: EFO:0004920
+  object:
+    kind: measured_outcome
+    label: postoperative ctDNA positivity
+  predicate: occurs_in
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3
+    quote: 'Most patients with liver metastases with postoperative ctDNA positivity experienced recurrence or death from CRC
+      (84.7%), with a median PFS of 3.9 months (95% CI: 3.1-5.5) (Fig. 3).'
+  reported_stats:
+    median_months: 3.9
+    event_percent: 84.7
+    ci:
+      low: 3.1
+      high: 5.5
+      level: 95
+  notes: Pooled over preoperative risk. Figure denominators conflict with prose.
+  claim_id: PMC13338026.c18
+  context_id: ctx1
+- backed_by:
+  - e5
+  subject:
+    kind: measured_outcome
+    label: disease recurrence
+    id: EFO:0004952
+  object:
+    kind: measured_outcome
+    label: high preoperative ctDNA
+  predicate: differs_between
+  direction: increase
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3
+    quote: 'In the postoperative ctDNA-negative groups, the median PFS was 24.8 months for the high-risk group, while the
+      low-risk group did not reach a median PFS (95% CI: 16.7 months-not reached for the high-risk group and not reached-not
+      reached for the low-risk group). The proportion of patients experiencing recurrences was higher in the high-risk ctDNA-negative
+      group than in the low-risk ctDNA-negative group (50.0% vs. 33.0%, respectively) (Fig.'
+  comparison:
+    type: two_group
+    comparator:
+      label: low risk
+  reported_stats:
+    high_percent: 50
+    low_percent: 33
+  notes: Only postoperative ctDNA-negative patients. Text recurrence percentages differ from the event inset. Median PFS 24.8
+    months vs unreached.
+  claim_id: PMC13338026.c19
+  context_id: ctx1
+- backed_by:
+  - e6
+  subject:
+    kind: measured_outcome
+    label: four-week ctDNA positivity
+  object:
+    kind: measured_outcome
+    label: high preoperative ctDNA to tumor volume ratio
+  predicate: differs_between
+  direction: increase
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure S3
+    quote: Among the remaining 46 patients, 11 high-risk patients (78.6%) and one low-risk patient (2.9%) had postoperative
+      ctDNA positivity, while three high-risk (21.4%) and 33 low-risk patients (97.1%) had postoperative ctDNA negativity.
+  comparison:
+    type: two_group
+    comparator:
+      label: low risk
+  reported_stats:
+    high_percent: 78.6
+    low_percent: 2.9
+  notes: Text gives 11 vs 1 positive and 3 vs 33 negative, summing to 48 despite stated n=46. S3 shows 10 positive and 3 and
+    33 negative. Percentages as printed.
+  claim_id: PMC13338026.c20
+  context_id: ctx2
+- backed_by:
+  - e6
+  subject:
+    kind: measured_outcome
+    label: progression free survival
+    id: EFO:0004920
+  object:
+    kind: measured_outcome
+    label: postoperative ctDNA positivity
+  predicate: occurs_in
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure S3
+    quote: 'The median PFS of patients with postoperative ctDNA positivity was 3 months (95% CI: 2.1-not reached) (Supplementary
+      Fig. S3).'
+  reported_stats:
+    median_months: 3
+    lower_ci: 2.1
+  notes: Upper 95% limit unreached. S3 shows 10/10 events.
+  claim_id: PMC13338026.c21
+  context_id: ctx2
+- backed_by:
+  - e6
+  subject:
+    kind: measured_outcome
+    label: progression free survival
+    id: EFO:0004920
+  object:
+    kind: measured_outcome
+    label: high preoperative ctDNA to tumor volume ratio
+  predicate: differs_between
+  direction: decrease
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure S3
+    quote: 'In the postoperative ctDNA-negative groups, the median PFS was 17 months (95% CI: 15.3 months-not reached) for
+      the high-risk group, while it was not reached (95% CI: 21.3 months-not reached) for the low-risk group (Supplementary
+      Fig. S3).'
+  comparison:
+    type: two_group
+    comparator:
+      label: low risk
+  reported_stats:
+    high_median_months: 17
+    high_12_month_percent: 100
+    low_12_month_percent: 87.9
+  notes: Postoperative ctDNA negative only. Low median not reached. Three vs 33 patients, no significance claimed.
+  claim_id: PMC13338026.c22
+  context_id: ctx2
+discrepancies:
+- discrepancy_id: d1
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+      figure_or_table: Table 2
+    quote: In contrast, among patients with liver metastases, the ctDNA model was a superior predictor of PFS (P = 0.011,
+      HR = 1.6), outperforming the ctDNA/volume (P = 0.53, HR = 0.8) and volume models (P = 0.052, HR = 1.6).Table 2Comparison
+      of ctDNA/volume, ctDNA, and volume modelsPatient group predicted by each modelctDNA/volumectDNAVolumeLiver (n = 181)P
+      = 0.53, HR = 0.8P = 0.011, HR = 1.6P = 0.052, HR = 1.6Lung (n = 48)P < 0.0001, HR = 5.5P = 0.013, HR = 2.7P = 0.12,
+      HR = 0P-values were calculated using Generalized Wilcoxon test.
+  - locator:
+      section: Results
+      figure_or_table: Figure 2A
+    quote: 'Among patients with liver metastases, those classified as high-risk by the ctDNA model exhibited a median PFS
+      of 11.4 months (95% confidence interval [CI]: 5.5-19.9), compared with 24 months (95% CI: 16.1-not reached) in the low-risk
+      group (HR = 2.4, P = 0.011) (Fig.'
+  claim_ids:
+  - PMC13338026.c05
+- discrepancy_id: d2
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: Based on these thresholds, 120 high-risk and 61 low-risk patients were identified among those with liver metastases,
+      including 34 high-risk and 14 low-risk patients among those with lung metastases.
+  - locator:
+      section: Results
+      figure_or_table: Figure 2A–D
+    quote: 2Progression-free survival and cumulative incidence according to risk group in colorectal cancer patients with
+      liver and lung metastases after resection.A, B Progression-free survival (PFS) in patients with colorectal cancer (CRC)
+      with liver A and lung B metastases after resection according to classified risk group. C, D Cumulative incidence in
+      patients with CRC with liver C and lung D metastases after resection according to classified risk group.
+  claim_ids:
+  - PMC13338026.c05
+  - PMC13338026.c06
+- discrepancy_id: d3
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: Among the remaining 175 patients, 54.2% (32/59) classified as high-risk group according to the ctDNA model were
+      ctDNA-positive, whereas 45.8% (27/59) were ctDNA-negative. In the low-risk group, 27.6% (32/116) were ctDNA-positive
+      and 72.4% (84/116) were ctDNA-negative.
+  - locator:
+      section: Results
+      figure_or_table: Figure 3
+    quote: 3Progression-free survival according to circulating tumor DNA status in colorectal cancer patients with liver metastases
+      after resection.Progression-free survival (PFS) of patients with colorectal cancer (CRC) with liver metastases after
+      resection according to circulating tumor DNA (ctDNA) status 4 weeks postoperatively according to classified risk group.
+  claim_ids:
+  - PMC13338026.c17
+- discrepancy_id: d4
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: Among patients with lung metastases, two without postoperative ctDNA data were excluded. Among the remaining 46
+      patients, 11 high-risk patients (78.6%) and one low-risk patient (2.9%) had postoperative ctDNA positivity, while three
+      high-risk (21.4%) and 33 low-risk patients (97.1%) had postoperative ctDNA negativity.
+  - locator:
+      section: Results
+      figure_or_table: Figure S3
+    quote: 'The median PFS of patients with postoperative ctDNA positivity was 3 months (95% CI: 2.1-not reached) (Supplementary
+      Fig. S3).'
+  claim_ids:
+  - PMC13338026.c20

@@ -1,0 +1,1220 @@
+schema_version: '0.4'
+paper_id: PMC10787671
+claims:
+- backed_by:
+  - e2
+  subject:
+    kind: exposure
+    label: healthy lifestyle and BMI score 4
+  object:
+    kind: disease
+    label: colorectal cancer
+    id: MONDO:0005575
+  predicate: occurs_in
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1 and Table 2
+    quote: Participants, n (%) 1098 233 (21.2) 354 (32.2) 357 (32.5) 154 (14.0)
+  reported_stats:
+    numerator: 154
+    denominator: 1098
+    score_0_1: 233
+    score_2: 354
+    score_3: 357
+  notes: Use table and Figure 2b counts over prose 157. More women, older age, more education and less diabetes than lowest
+    group. Stage, site and treatment similar. Smoking cessation boundary differs at one year between Methods and Table 2.
+  claim_id: PMC10787671.c01
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: disease recurrence
+    id: EFO:0004952
+  object:
+    kind: disease
+    label: colorectal cancer
+    id: MONDO:0005575
+  predicate: occurs_in
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2a
+    quote: We observed 221 events of cancer recurrence among 1040 participants during a median follow-up time of 4.3 years
+      (Fig.
+  reported_stats:
+    numerator: 221
+    denominator: 1040
+    median_followup_years: 4.3
+  notes: Includes new colorectal tumors. Excludes 58 participants. Figure 1 and text interchange counts 11 and 18 for short
+    follow-up and early recurrence.
+  claim_id: PMC10787671.c02
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: mortality
+    id: EFO:0004352
+  object:
+    kind: disease
+    label: colorectal cancer
+    id: MONDO:0005575
+  predicate: occurs_in
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2b
+    quote: There were 542 deaths among 1098 participants during a median follow-up time of 6.3 years (Fig. 2).
+  reported_stats:
+    numerator: 542
+    denominator: 1098
+    median_followup_years: 6.3
+  notes: Time since surgery.
+  claim_id: PMC10787671.c03
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: exposure
+    label: healthy lifestyle and BMI score 2
+  object:
+    kind: measured_outcome
+    label: recurrence-free survival
+  predicate: positively_associated_with
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 2 p 60 164 0.57 0.40-0.81 0.70 0.55-0.67 0.57 0.40-0.81 0.63 0.50-0.79
+  comparison:
+    type: survival
+    comparator:
+      label: score 0–1
+  reported_stats:
+    hazard_ratio: 0.57
+    events: 60
+    ci:
+      low: 0.4
+      high: 0.81
+      level: 95
+  notes: Recurrence hazards averaged over follow-up given nonproportionality. Counts from Table 3. Table 1 reports 63 and
+    69 for scores 2 and 3.
+  claim_id: PMC10787671.c04
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: exposure
+    label: healthy lifestyle and BMI score 2
+  object:
+    kind: measured_outcome
+    label: recurrence-free survival
+  predicate: positively_associated_with
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 2 p 60 164 0.57 0.40-0.81 0.70 0.55-0.67 0.57 0.40-0.81 0.63 0.50-0.79
+  comparison:
+    type: survival
+    comparator:
+      label: score 0–1
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: education
+  reported_stats:
+    hazard_ratio: 0.57
+    events: 60
+    ci:
+      low: 0.4
+      high: 0.81
+      level: 95
+  notes: Recurrence hazards averaged over follow-up given nonproportionality. Counts from Table 3. Table 1 reports 63 and
+    69 for scores 2 and 3.
+  claim_id: PMC10787671.c05
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: exposure
+    label: healthy lifestyle and BMI score 2
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: positively_associated_with
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: The crude and adjusted HRs of recurrence and death were significantly lower than the reference for all score categories
+      above the reference.
+  comparison:
+    type: survival
+    comparator:
+      label: score 0–1
+  reported_stats:
+    hazard_ratio: 0.7
+    events: 164
+  notes: All-cause mortality hazard. Printed interval 0.55–0.67 excludes its own point estimate. Omitted that interval.
+  claim_id: PMC10787671.c06
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: exposure
+    label: healthy lifestyle and BMI score 2
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: positively_associated_with
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 2 p 60 164 0.57 0.40-0.81 0.70 0.55-0.67 0.57 0.40-0.81 0.63 0.50-0.79
+  comparison:
+    type: survival
+    comparator:
+      label: score 0–1
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: education
+  reported_stats:
+    hazard_ratio: 0.63
+    events: 164
+    ci:
+      low: 0.5
+      high: 0.79
+      level: 95
+  notes: All-cause mortality hazard. Text HR .66 differs. Table values used.
+  claim_id: PMC10787671.c07
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: exposure
+    label: healthy lifestyle and BMI score 3
+  object:
+    kind: measured_outcome
+    label: recurrence-free survival
+  predicate: positively_associated_with
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 3 p 72 177 0.66 0.47-0.92 0.84 0.67-1.06 0.66 0.47-0.93 0.72 0.57-0.90
+  comparison:
+    type: survival
+    comparator:
+      label: score 0–1
+  reported_stats:
+    hazard_ratio: 0.66
+    events: 72
+    ci:
+      low: 0.47
+      high: 0.92
+      level: 95
+  notes: Recurrence hazards averaged over follow-up given nonproportionality. Counts from Table 3. Table 1 reports 63 and
+    69 for scores 2 and 3.
+  claim_id: PMC10787671.c08
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: exposure
+    label: healthy lifestyle and BMI score 3
+  object:
+    kind: measured_outcome
+    label: recurrence-free survival
+  predicate: positively_associated_with
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 3 p 72 177 0.66 0.47-0.92 0.84 0.67-1.06 0.66 0.47-0.93 0.72 0.57-0.90
+  comparison:
+    type: survival
+    comparator:
+      label: score 0–1
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: education
+  reported_stats:
+    hazard_ratio: 0.66
+    events: 72
+    ci:
+      low: 0.47
+      high: 0.93
+      level: 95
+  notes: Recurrence hazards averaged over follow-up given nonproportionality. Counts from Table 3. Table 1 reports 63 and
+    69 for scores 2 and 3. Text gives upper limit .92 rather than .93.
+  claim_id: PMC10787671.c09
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: exposure
+    label: healthy lifestyle and BMI score 3
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 3 p 72 177 0.66 0.47-0.92 0.84 0.67-1.06 0.66 0.47-0.93 0.72 0.57-0.90
+  comparison:
+    type: survival
+    comparator:
+      label: score 0–1
+  reported_stats:
+    hazard_ratio: 0.84
+    events: 177
+    ci:
+      low: 0.67
+      high: 1.06
+      level: 95
+  notes: All-cause mortality hazard. Interval includes one despite blanket narrative significance.
+  claim_id: PMC10787671.c10
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: exposure
+    label: healthy lifestyle and BMI score 3
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: positively_associated_with
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 3 p 72 177 0.66 0.47-0.92 0.84 0.67-1.06 0.66 0.47-0.93 0.72 0.57-0.90
+  comparison:
+    type: survival
+    comparator:
+      label: score 0–1
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: education
+  reported_stats:
+    hazard_ratio: 0.72
+    events: 177
+    ci:
+      low: 0.57
+      high: 0.9
+      level: 95
+  notes: All-cause mortality hazard.
+  claim_id: PMC10787671.c11
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: exposure
+    label: healthy lifestyle and BMI score 4
+  object:
+    kind: measured_outcome
+    label: recurrence-free survival
+  predicate: positively_associated_with
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 4 p 24 69 0.51 0.32-0.81 0.65 0.48-0.87 0.51 0.31-0.83 0.51 0.38-0.70
+  comparison:
+    type: survival
+    comparator:
+      label: score 0–1
+  reported_stats:
+    hazard_ratio: 0.51
+    events: 24
+    ci:
+      low: 0.32
+      high: 0.81
+      level: 95
+  notes: Recurrence hazards averaged over follow-up given nonproportionality.
+  claim_id: PMC10787671.c12
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: exposure
+    label: healthy lifestyle and BMI score 4
+  object:
+    kind: measured_outcome
+    label: recurrence-free survival
+  predicate: positively_associated_with
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 4 p 24 69 0.51 0.32-0.81 0.65 0.48-0.87 0.51 0.31-0.83 0.51 0.38-0.70
+  comparison:
+    type: survival
+    comparator:
+      label: score 0–1
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: education
+  reported_stats:
+    hazard_ratio: 0.51
+    events: 24
+    ci:
+      low: 0.31
+      high: 0.83
+      level: 95
+  notes: Recurrence hazards averaged over follow-up given nonproportionality.
+  claim_id: PMC10787671.c13
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: exposure
+    label: healthy lifestyle and BMI score 4
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: positively_associated_with
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 4 p 24 69 0.51 0.32-0.81 0.65 0.48-0.87 0.51 0.31-0.83 0.51 0.38-0.70
+  comparison:
+    type: survival
+    comparator:
+      label: score 0–1
+  reported_stats:
+    hazard_ratio: 0.65
+    events: 69
+    ci:
+      low: 0.48
+      high: 0.87
+      level: 95
+  notes: All-cause mortality hazard.
+  claim_id: PMC10787671.c14
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: exposure
+    label: healthy lifestyle and BMI score 4
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: positively_associated_with
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 4 p 24 69 0.51 0.32-0.81 0.65 0.48-0.87 0.51 0.31-0.83 0.51 0.38-0.70
+  comparison:
+    type: survival
+    comparator:
+      label: score 0–1
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: education
+  reported_stats:
+    hazard_ratio: 0.51
+    events: 69
+    ci:
+      low: 0.38
+      high: 0.7
+      level: 95
+  notes: All-cause mortality hazard. Text HR .52 differs. Table values used.
+  claim_id: PMC10787671.c15
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: healthy lifestyle score
+  object:
+    kind: measured_outcome
+    label: recurrence-free survival
+  predicate: associated_with
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2a
+    quote: In the K-M curves for recurrence (Fig. 2), the curve of the least healthy group was found to have a disproportional
+      course in relation to the others with events occurring sooner in this group, indicating changes in HR over time. The
+      proportional hazards assumption was not valid (Log-Rank test p-value = 0.001). The HRs for recurrence are thus to be
+      interpreted as average estimates for the whole time of observation.
+  comparison:
+    type: survival
+    comparator:
+      label: score 0–1
+  reported_stats:
+    p_value: 0.001
+  notes: Log-rank test. Earlier events at lower scores. Authors caution against assuming constant hazards.
+  claim_id: PMC10787671.c16
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: exposure
+    label: healthy lifestyle and BMI score 3
+  object:
+    kind: measured_outcome
+    label: recurrence-free survival
+  predicate: positively_associated_with
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table S1
+    quote: The strongest effect of the HL score on RFS was seen in the interval of ≥ 24 months - < 36 months (Table S1).
+  comparison:
+    type: survival
+    comparator:
+      label: score 0–1
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: education
+  reported_stats:
+    hazard_ratio: 0.45
+    ci:
+      low: 0.23
+      high: 0.91
+      level: 95
+  notes: Time-dependent analysis at 24 to under 36 months. Intervals for scores 2 and 4 include one. Later windows imprecise.
+  claim_id: PMC10787671.c17
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: healthy lifestyle score by stage interaction
+  object:
+    kind: measured_outcome
+    label: recurrence-free survival
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: 'We found no significant interaction effects between the HL score and cancer stage (p-value: 0.39), tumor location
+      (p-value 0.68), and oncological treatment (p-value:0.66) when using the Wald test in the RFS analysis, A complete cases-only
+      analysis was performed, excluding all cases with missing values in score components.'
+  comparison:
+    type: survival
+    comparator:
+      label: score 0–1
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: education
+  reported_stats:
+    p_value: 0.39
+  notes: Wald interaction test.
+  claim_id: PMC10787671.c18
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: healthy lifestyle score by site interaction
+  object:
+    kind: measured_outcome
+    label: recurrence-free survival
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: 'We found no significant interaction effects between the HL score and cancer stage (p-value: 0.39), tumor location
+      (p-value 0.68), and oncological treatment (p-value:0.66) when using the Wald test in the RFS analysis, A complete cases-only
+      analysis was performed, excluding all cases with missing values in score components.'
+  comparison:
+    type: survival
+    comparator:
+      label: score 0–1
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: education
+  reported_stats:
+    p_value: 0.68
+  notes: Wald interaction test.
+  claim_id: PMC10787671.c19
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: healthy lifestyle score by oncological treatment interaction
+  object:
+    kind: measured_outcome
+    label: recurrence-free survival
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: 'We found no significant interaction effects between the HL score and cancer stage (p-value: 0.39), tumor location
+      (p-value 0.68), and oncological treatment (p-value:0.66) when using the Wald test in the RFS analysis, A complete cases-only
+      analysis was performed, excluding all cases with missing values in score components.'
+  comparison:
+    type: survival
+    comparator:
+      label: score 0–1
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: education
+  reported_stats:
+    p_value: 0.66
+  notes: Wald interaction test.
+  claim_id: PMC10787671.c20
+  context_id: ctx1
+- backed_by:
+  - e3
+  subject:
+    kind: exposure
+    label: healthy lifestyle and BMI score 2
+  object:
+    kind: measured_outcome
+    label: recurrence-free survival
+  predicate: positively_associated_with
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table S2
+    quote: This only slightly affected estimated HRs and 95% CIs (Table S2).
+  comparison:
+    type: survival
+    comparator:
+      label: score 0–1
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: education
+  reported_stats:
+    hazard_ratio: 0.49
+    ci:
+      low: 0.33
+      high: 0.72
+      level: 95
+  notes: Complete cases only.
+  claim_id: PMC10787671.c21
+  context_id: ctx1
+- backed_by:
+  - e3
+  subject:
+    kind: exposure
+    label: healthy lifestyle and BMI score 3
+  object:
+    kind: measured_outcome
+    label: recurrence-free survival
+  predicate: positively_associated_with
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table S2
+    quote: This only slightly affected estimated HRs and 95% CIs (Table S2).
+  comparison:
+    type: survival
+    comparator:
+      label: score 0–1
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: education
+  reported_stats:
+    hazard_ratio: 0.6
+    ci:
+      low: 0.41
+      high: 0.88
+      level: 95
+  notes: Complete cases only.
+  claim_id: PMC10787671.c22
+  context_id: ctx1
+- backed_by:
+  - e3
+  subject:
+    kind: exposure
+    label: healthy lifestyle and BMI score 4
+  object:
+    kind: measured_outcome
+    label: recurrence-free survival
+  predicate: positively_associated_with
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table S2
+    quote: This only slightly affected estimated HRs and 95% CIs (Table S2).
+  comparison:
+    type: survival
+    comparator:
+      label: score 0–1
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: education
+  reported_stats:
+    hazard_ratio: 0.5
+    ci:
+      low: 0.31
+      high: 0.81
+      level: 95
+  notes: Complete cases only.
+  claim_id: PMC10787671.c23
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: neoadjuvant radiotherapy category
+  object:
+    kind: measured_outcome
+    label: recurrence-free survival
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: We analyzed the rectal cancer group separately, including a covariate for radiotherapy in the Cox model. Participants
+      had received a total dose of either 25 Gy (80% of those treated with neoadjuvant RT) or 50,4 Gy. We coded a categorical
+      variable with three levels (0 = no RT, 1 = 25 Gy, 2 = 50.4 Gy), and tested it in a Cox model for rectal cases only.
+      The p-value of the RT-covariate was non-significant.
+  comparison:
+    type: multi_level
+    comparator:
+      label: no radiotherapy
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: education
+    - label: lifestyle score
+  notes: Rectal cancer subset only, exact n and P unspecified.
+  claim_id: PMC10787671.c24
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: exposure
+    label: non-smoking
+  object:
+    kind: measured_outcome
+    label: recurrence-free survival
+  predicate: positively_associated_with
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table S3
+    quote: When including the individual score components as covariates in a multivariate Cox regression analysis, only smoking,
+      and exercise were significantly associated with a reduced HR of CRC recurrence and death (Table S3).
+  comparison:
+    type: survival
+    comparator:
+      label: smoker or recent quitter
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: education
+    - label: exercise at least 150 minutes per week
+    - label: modified Mediterranean diet adherence
+    - label: BMI 18.5 to 24.9
+  reported_stats:
+    hazard_ratio: 0.62
+    ci:
+      low: 0.43
+      high: 0.9
+      level: 95
+  notes: Mutually adjusted components. Table reports RFS only. BMI categories outside reference range pooled.
+  claim_id: PMC10787671.c25
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: exposure
+    label: non-smoking
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: positively_associated_with
+  direction: increase
+  significance: significant
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: When including the individual score components as covariates in a multivariate Cox regression analysis, only smoking,
+      and exercise were significantly associated with a reduced HR of CRC recurrence and death (Table S3).
+  comparison:
+    type: survival
+    comparator:
+      label: smoker or recent quitter
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: education
+    - label: exercise at least 150 minutes per week
+    - label: modified Mediterranean diet adherence
+    - label: BMI 18.5 to 24.9
+  notes: Narrative direction only. Table S3 lacks death estimates.
+  claim_id: PMC10787671.c26
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: exposure
+    label: exercise at least 150 minutes per week
+  object:
+    kind: measured_outcome
+    label: recurrence-free survival
+  predicate: positively_associated_with
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table S3
+    quote: When including the individual score components as covariates in a multivariate Cox regression analysis, only smoking,
+      and exercise were significantly associated with a reduced HR of CRC recurrence and death (Table S3).
+  comparison:
+    type: survival
+    comparator:
+      label: under 150 minutes per week
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: education
+    - label: non-smoking
+    - label: modified Mediterranean diet adherence
+    - label: BMI 18.5 to 24.9
+  reported_stats:
+    hazard_ratio: 0.71
+    ci:
+      low: 0.54
+      high: 0.94
+      level: 95
+  notes: Mutually adjusted components. Table reports RFS only. BMI categories outside reference range pooled.
+  claim_id: PMC10787671.c27
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: exposure
+    label: exercise at least 150 minutes per week
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: positively_associated_with
+  direction: increase
+  significance: significant
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: When including the individual score components as covariates in a multivariate Cox regression analysis, only smoking,
+      and exercise were significantly associated with a reduced HR of CRC recurrence and death (Table S3).
+  comparison:
+    type: survival
+    comparator:
+      label: under 150 minutes per week
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: education
+    - label: non-smoking
+    - label: modified Mediterranean diet adherence
+    - label: BMI 18.5 to 24.9
+  notes: Narrative direction only. Table S3 lacks death estimates.
+  claim_id: PMC10787671.c28
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: exposure
+    label: modified Mediterranean diet adherence
+  object:
+    kind: measured_outcome
+    label: recurrence-free survival
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table S3
+    quote: When including the individual score components as covariates in a multivariate Cox regression analysis, only smoking,
+      and exercise were significantly associated with a reduced HR of CRC recurrence and death (Table S3).
+  comparison:
+    type: survival
+    comparator:
+      label: score at or below median
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: education
+    - label: non-smoking
+    - label: exercise at least 150 minutes per week
+    - label: BMI 18.5 to 24.9
+  reported_stats:
+    hazard_ratio: 0.95
+    ci:
+      low: 0.72
+      high: 1.25
+      level: 95
+  notes: Mutually adjusted components. Table reports RFS only. BMI categories outside reference range pooled.
+  claim_id: PMC10787671.c29
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: exposure
+    label: BMI 18.5 to 24.9
+  object:
+    kind: measured_outcome
+    label: recurrence-free survival
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table S3
+    quote: When including the individual score components as covariates in a multivariate Cox regression analysis, only smoking,
+      and exercise were significantly associated with a reduced HR of CRC recurrence and death (Table S3).
+  comparison:
+    type: survival
+    comparator:
+      label: underweight or BMI at least 25
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: education
+    - label: non-smoking
+    - label: exercise at least 150 minutes per week
+    - label: modified Mediterranean diet adherence
+  reported_stats:
+    hazard_ratio: 0.97
+    ci:
+      low: 0.73
+      high: 1.29
+      level: 95
+  notes: Mutually adjusted components. Table reports RFS only. BMI categories outside reference range pooled.
+  claim_id: PMC10787671.c30
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: sex, age and education covariates
+  object:
+    kind: measured_outcome
+    label: recurrence-free survival
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: Sex, age, and level of education were all significantly associated with OS, but not RFS.
+  comparison:
+    type: continuous
+    adjusted_for:
+    - label: lifestyle score
+  notes: Grouped report without individual estimates or directions.
+  claim_id: PMC10787671.c31
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: sex, age and education covariates
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: associated_with
+  direction: not_stated
+  significance: significant
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: Sex, age, and level of education were all significantly associated with OS, but not RFS.
+  comparison:
+    type: continuous
+    adjusted_for:
+    - label: lifestyle score
+  notes: Grouped report without individual estimates or directions.
+  claim_id: PMC10787671.c32
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: body mass index
+    id: EFO:0004340
+  object:
+    kind: measured_outcome
+    label: disease recurrence
+    id: EFO:0004952
+  predicate: associated_with
+  direction: not_stated
+  claim_type: open_question
+  asserted_strength: associational
+  author_certainty: speculated
+  rests_on: text
+  locator:
+    section: Discussion
+    quote: We chose to dichotomize the BMI variable, placing the underweight participants in the same "unhealthy" category
+      as the overweight and obese. The impact of underweight, overweight, and obesity on CRC recurrence and survival may however
+      differ, which should be considered in future studies.
+  notes: Authors ask whether effects differ among underweight, overweight and obese individuals pooled in the study.
+  claim_id: PMC10787671.c33
+  context_id: ctx1
+discrepancies:
+- discrepancy_id: d1
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+      figure_or_table: Table 1
+    quote: Participants, n (%) 1098 233 (21.2) 354 (32.2) 357 (32.5) 154 (14.0)
+  - locator:
+      section: Results
+    quote: The group with the healthiest lifestyle (HL 4) consisted of 157 participants (14%).
+  claim_ids:
+  - PMC10787671.c01
+- discrepancy_id: d2
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+      figure_or_table: Table 1
+    quote: Relapse, n (%) 221 (20.3) 65 (27.9) 63 (17.8) 69 (19.3) 24 (15.6)
+  - locator:
+      section: Results
+      figure_or_table: Table 3
+    quote: 2 p 60 164 0.57 0.40-0.81 0.70 0.55-0.67 0.57 0.40-0.81 0.63 0.50-0.79
+  claim_ids:
+  - PMC10787671.c04
+  - PMC10787671.c05
+- discrepancy_id: d3
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+      figure_or_table: Table 1
+    quote: Relapse, n (%) 221 (20.3) 65 (27.9) 63 (17.8) 69 (19.3) 24 (15.6)
+  - locator:
+      section: Results
+      figure_or_table: Table 3
+    quote: 3 p 72 177 0.66 0.47-0.92 0.84 0.67-1.06 0.66 0.47-0.93 0.72 0.57-0.90
+  claim_ids:
+  - PMC10787671.c08
+  - PMC10787671.c09
+- discrepancy_id: d4
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: The adjusted HRs for death of HL 2 and 3 vs HL 1 were 0.66 (0.50-0.79) and 0.72 (0.57-0.90).
+  - locator:
+      section: Results
+      figure_or_table: Table 3
+    quote: 2 p 60 164 0.57 0.40-0.81 0.70 0.55-0.67 0.57 0.40-0.81 0.63 0.50-0.79
+  claim_ids:
+  - PMC10787671.c07
+- discrepancy_id: d5
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: The adjusted HRs for recurrence of participants with an HL 2 and HL 3 were 0.57 (95% CI 0.40-0.81) and 0.66 (0.47-0.92),
+      respectively (Table 3).
+  - locator:
+      section: Results
+      figure_or_table: Table 3
+    quote: 3 p 72 177 0.66 0.47-0.92 0.84 0.67-1.06 0.66 0.47-0.93 0.72 0.57-0.90
+  claim_ids:
+  - PMC10787671.c09
+- discrepancy_id: d6
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: The crude and adjusted HRs of recurrence and death were significantly lower than the reference for all score categories
+      above the reference.
+  - locator:
+      section: Results
+      figure_or_table: Table 3
+    quote: 3 p 72 177 0.66 0.47-0.92 0.84 0.67-1.06 0.66 0.47-0.93 0.72 0.57-0.90
+  claim_ids:
+  - PMC10787671.c10
+- discrepancy_id: d7
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: The crude HR for all-cause death for participants with HL 4 vs HL 1 was 0.65 (95% CI 0.48-0.87) and the adjusted
+      HR for all-cause death was 0.52 (95% CI 0.38-0.70) (Table 3).
+  - locator:
+      section: Results
+      figure_or_table: Table 3
+    quote: 4 p 24 69 0.51 0.32-0.81 0.65 0.48-0.87 0.51 0.31-0.83 0.51 0.38-0.70
+  claim_ids:
+  - PMC10787671.c15

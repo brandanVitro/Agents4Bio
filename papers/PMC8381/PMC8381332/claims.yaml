@@ -1,0 +1,1872 @@
+schema_version: '0.4'
+paper_id: PMC8381332
+claims:
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: disease recurrence
+    id: EFO:0004952
+  object:
+    kind: disease
+    label: colorectal cancer
+    id: MONDO:0005575
+  predicate: occurs_in
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: 'A total of 9,754 eligible patients were identified in the study. The median duration of follow-up was 53.5 ± 30.1
+      months. During the surveillance, 2,341 patients experienced recurrence. These patients were divided into three groups:
+      early recurrence (3 months−2 years, N = 1,187), intermediate recurrence (2-5 years, N = 849), and late recurrence (over
+      5 years, N = 274), after initial surgery. In this study, the overall recurrence rate after curative surgery was 24.0%
+      (2341/9754) in stage I-III CRC without neoadjuvant therapy.'
+  reported_stats:
+    numerator: 2341
+    denominator: 9754
+    percent: 24
+    median_followup_months: 53.5
+  notes: Recurrent cases only in timing analyses, exact regression sample sizes unclear.
+  claim_id: PMC8381332.c01
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: recurrence over five years after surgery
+  object:
+    kind: measured_outcome
+    label: disease recurrence
+    id: EFO:0004952
+  predicate: occurs_in
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: 'These patients were divided into three groups: early recurrence (3 months−2 years, N = 1,187), intermediate recurrence
+      (2-5 years, N = 849), and late recurrence (over 5 years, N = 274), after initial surgery. In this study, the overall
+      recurrence rate after curative surgery was 24.0% (2341/9754) in stage I-III CRC without neoadjuvant therapy. The early
+      recurrence rate was 50.7% (1187/2341) and the late recurrence rate was 11.7% (274/2341).'
+  reported_stats:
+    numerator: 274
+    denominator: 2341
+    percent: 11.7
+    early: 1187
+    intermediate: 849
+  notes: Early 3 months to 2 years, intermediate 2 to 5 years, late over 5. Counts sum to 2310. S1 and S2 show 141 late rectal
+    and 133 late colon cases. Late age counts also disagree across tables.
+  claim_id: PMC8381332.c02
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: time to recurrence
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: positively_associated_with
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1A
+    quote: 'As expected, a significantly increased 5-year overall survival (OS) rate was observed with prolonged recurrence
+      time (colon cancer: 24.4, 33.2, 100%, p < 0.001; rectal cancer: 23.8, 34.8, 100%, p < 0.001; overall cohort: 24.2, 34.3,
+      100%, p < 0.001).'
+  comparison:
+    type: multi_level
+    comparator:
+      label: early recurrence
+  reported_stats:
+    early_percent: 24.2
+    intermediate_percent: 34.3
+    late_percent: 100
+    p_value:
+      value: 0.001
+      relation: below
+  notes: Overall five-year OS from surgery. Late recurrence requires survival beyond five years. DFS separation follows the
+    group definitions and is not an independent effect.
+  claim_id: PMC8381332.c03
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: time to recurrence
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: positively_associated_with
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1B
+    quote: 'As expected, a significantly increased 5-year overall survival (OS) rate was observed with prolonged recurrence
+      time (colon cancer: 24.4, 33.2, 100%, p < 0.001; rectal cancer: 23.8, 34.8, 100%, p < 0.001; overall cohort: 24.2, 34.3,
+      100%, p < 0.001).'
+  comparison:
+    type: multi_level
+    comparator:
+      label: early recurrence
+  reported_stats:
+    early_percent: 24.4
+    intermediate_percent: 33.2
+    late_percent: 100
+    p_value:
+      value: 0.001
+      relation: below
+  notes: Colon five-year OS from surgery. Late recurrence requires survival beyond five years. DFS separation follows the
+    group definitions and is not an independent effect.
+  claim_id: PMC8381332.c04
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: time to recurrence
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: positively_associated_with
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1C
+    quote: 'As expected, a significantly increased 5-year overall survival (OS) rate was observed with prolonged recurrence
+      time (colon cancer: 24.4, 33.2, 100%, p < 0.001; rectal cancer: 23.8, 34.8, 100%, p < 0.001; overall cohort: 24.2, 34.3,
+      100%, p < 0.001).'
+  comparison:
+    type: multi_level
+    comparator:
+      label: early recurrence
+  reported_stats:
+    early_percent: 23.8
+    intermediate_percent: 34.8
+    late_percent: 100
+    p_value:
+      value: 0.001
+      relation: below
+  notes: Rectum five-year OS from surgery. Late recurrence requires survival beyond five years. DFS separation follows the
+    group definitions and is not an independent effect.
+  claim_id: PMC8381332.c05
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: later recurrence category
+  object:
+    kind: measured_outcome
+    label: age at most 60
+  predicate: differs_between
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: ≤ 60 0.664 (0.566-0.781) <0.001
+  comparison:
+    type: two_group
+    comparator:
+      label: over 60
+  reported_stats:
+    odds_ratio: 0.664
+    p_value:
+      value: 0.001
+      relation: below
+    ci:
+      low: 0.566
+      high: 0.781
+      level: 95
+  notes: Unadjusted timing among recurrent cases. Single reported odds ratio across recurrence periods.
+  claim_id: PMC8381332.c06
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: later recurrence category
+  object:
+    kind: measured_outcome
+    label: male sex
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Male 1.003 (0.855-1.178) 0.967
+  comparison:
+    type: two_group
+    comparator:
+      label: female
+  reported_stats:
+    odds_ratio: 1.003
+    p_value: 0.967
+    ci:
+      low: 0.855
+      high: 1.178
+      level: 95
+  notes: Unadjusted timing among recurrent cases. Single reported odds ratio across recurrence periods.
+  claim_id: PMC8381332.c07
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: later recurrence category
+  object:
+    kind: disease
+    label: malignant colon neoplasm
+    id: MONDO:0021063
+  predicate: differs_between
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Colon cancer 1.246 (1.065-1.458) 0.006
+  comparison:
+    type: two_group
+    comparator:
+      label: rectal cancer
+  reported_stats:
+    odds_ratio: 1.246
+    p_value: 0.006
+    ci:
+      low: 1.065
+      high: 1.458
+      level: 95
+  notes: Unadjusted timing among recurrent cases. Single common estimate as printed. Site direction appears inconsistent with
+    raw proportions.
+  claim_id: PMC8381332.c08
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: later recurrence category
+  object:
+    kind: measured_outcome
+    label: adenocarcinoma
+  predicate: differs_between
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Adenocarcinoma 3.015 (1.758-5.170) <0.001
+  comparison:
+    type: two_group
+    comparator:
+      label: signet ring cell
+  reported_stats:
+    odds_ratio: 3.015
+    p_value:
+      value: 0.001
+      relation: below
+    ci:
+      low: 1.758
+      high: 5.17
+      level: 95
+  notes: Unadjusted timing among recurrent cases. Single reported odds ratio across recurrence periods.
+  claim_id: PMC8381332.c09
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: later recurrence category
+  object:
+    kind: measured_outcome
+    label: mucinous carcinoma
+  predicate: differs_between
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Mucinous 3.297 (1.857-5.854) <0.001
+  comparison:
+    type: two_group
+    comparator:
+      label: signet ring cell
+  reported_stats:
+    odds_ratio: 3.297
+    p_value:
+      value: 0.001
+      relation: below
+    ci:
+      low: 1.857
+      high: 5.854
+      level: 95
+  notes: Unadjusted timing among recurrent cases. Single reported odds ratio across recurrence periods.
+  claim_id: PMC8381332.c10
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: later recurrence category
+  object:
+    kind: measured_outcome
+    label: poor differentiation
+  predicate: differs_between
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Poor 0.243 (0.113-0.521) <0.001
+  comparison:
+    type: two_group
+    comparator:
+      label: well differentiated
+  reported_stats:
+    odds_ratio: 0.243
+    p_value:
+      value: 0.001
+      relation: below
+    ci:
+      low: 0.113
+      high: 0.521
+      level: 95
+  notes: Unadjusted timing among recurrent cases. Single reported odds ratio across recurrence periods.
+  claim_id: PMC8381332.c11
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: later recurrence category
+  object:
+    kind: measured_outcome
+    label: moderate differentiation
+  predicate: differs_between
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Moderate 0.462 (0.218-0.981) 0.044
+  comparison:
+    type: two_group
+    comparator:
+      label: well differentiated
+  reported_stats:
+    odds_ratio: 0.462
+    p_value: 0.044
+    ci:
+      low: 0.218
+      high: 0.981
+      level: 95
+  notes: Unadjusted timing among recurrent cases. Single reported odds ratio across recurrence periods.
+  claim_id: PMC8381332.c12
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: late versus early recurrence
+  object:
+    kind: measured_outcome
+    label: T2
+  predicate: differs_between
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: T2 1.676 (1.175-2.390) 0.004
+  comparison:
+    type: two_group
+    comparator:
+      label: T4
+  reported_stats:
+    odds_ratio: 1.676
+    p_value: 0.004
+    ci:
+      low: 1.175
+      high: 2.39
+      level: 95
+  notes: Unadjusted timing among recurrent cases. Over five years versus under two. T1 nonsignificant for both timing contrasts.
+  claim_id: PMC8381332.c13
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: late versus early recurrence
+  object:
+    kind: measured_outcome
+    label: T3
+  predicate: differs_between
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: T3 0.026 (0.008-0.083) <0.001
+  comparison:
+    type: two_group
+    comparator:
+      label: T4
+  reported_stats:
+    odds_ratio: 0.026
+    p_value:
+      value: 0.001
+      relation: below
+    ci:
+      low: 0.008
+      high: 0.083
+      level: 95
+  notes: Unadjusted timing among recurrent cases. Over five years versus under two. T1 nonsignificant for both timing contrasts.
+  claim_id: PMC8381332.c14
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: later recurrence category
+  object:
+    kind: measured_outcome
+    label: N0
+  predicate: differs_between
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: N0 2.904 (2.365-3.566) <0.001
+  comparison:
+    type: two_group
+    comparator:
+      label: N2
+  reported_stats:
+    odds_ratio: 2.904
+    p_value:
+      value: 0.001
+      relation: below
+    ci:
+      low: 2.365
+      high: 3.566
+      level: 95
+  notes: Unadjusted timing among recurrent cases. Single reported odds ratio across recurrence periods.
+  claim_id: PMC8381332.c15
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: later recurrence category
+  object:
+    kind: measured_outcome
+    label: N1
+  predicate: differs_between
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: N1 1.923 (1.557-2.375) <0.001
+  comparison:
+    type: two_group
+    comparator:
+      label: N2
+  reported_stats:
+    odds_ratio: 1.923
+    p_value:
+      value: 0.001
+      relation: below
+    ci:
+      low: 1.557
+      high: 2.375
+      level: 95
+  notes: Unadjusted timing among recurrent cases. Single reported odds ratio across recurrence periods.
+  claim_id: PMC8381332.c16
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: later recurrence category
+  object:
+    kind: measured_outcome
+    label: stage I
+  predicate: differs_between
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: I 2.612 (2.038-3.349) <0.001
+  comparison:
+    type: two_group
+    comparator:
+      label: stage III
+  reported_stats:
+    odds_ratio: 2.612
+    p_value:
+      value: 0.001
+      relation: below
+    ci:
+      low: 2.038
+      high: 3.349
+      level: 95
+  notes: Unadjusted timing among recurrent cases. Single reported odds ratio across recurrence periods.
+  claim_id: PMC8381332.c17
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: later recurrence category
+  object:
+    kind: measured_outcome
+    label: stage II
+  predicate: differs_between
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: II 1.777 (1.483-2.130) <0.001
+  comparison:
+    type: two_group
+    comparator:
+      label: stage III
+  reported_stats:
+    odds_ratio: 1.777
+    p_value:
+      value: 0.001
+      relation: below
+    ci:
+      low: 1.483
+      high: 2.13
+      level: 95
+  notes: Unadjusted timing among recurrent cases. Single reported odds ratio across recurrence periods.
+  claim_id: PMC8381332.c18
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: later recurrence category
+  object:
+    kind: measured_outcome
+    label: no vascular invasion
+  predicate: differs_between
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Negative 2.321 (1.955-2.754) <0.001
+  comparison:
+    type: two_group
+    comparator:
+      label: invasion present
+  reported_stats:
+    odds_ratio: 2.321
+    p_value:
+      value: 0.001
+      relation: below
+    ci:
+      low: 1.955
+      high: 2.754
+      level: 95
+  notes: Unadjusted timing among recurrent cases. Single reported odds ratio across recurrence periods.
+  claim_id: PMC8381332.c19
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: early versus late recurrence
+  object:
+    kind: measured_outcome
+    label: age at most 60
+  predicate: differs_between
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: ≤ 60 1.804 (1.336-2.440) <0.001
+  comparison:
+    type: two_group
+    comparator:
+      label: over 60
+    adjusted_for:
+    - label: primary site
+    - label: histology
+    - label: differentiation
+    - label: T stage
+    - label: N stage
+    - label: TNM stage
+    - label: perineural invasion
+    - label: vascular invasion
+  reported_stats:
+    odds_ratio: 1.804
+    p_value:
+      value: 0.001
+      relation: below
+    ci:
+      low: 1.336
+      high: 2.44
+      level: 95
+  notes: 'Multinomial model conditional on recurrence. Over five years is the outcome reference. '
+  claim_id: PMC8381332.c20
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: intermediate versus late recurrence
+  object:
+    kind: measured_outcome
+    label: age at most 60
+  predicate: differs_between
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: ≤ 60 1.354 (1.001-1.832) 0.049
+  comparison:
+    type: two_group
+    comparator:
+      label: over 60
+    adjusted_for:
+    - label: primary site
+    - label: histology
+    - label: differentiation
+    - label: T stage
+    - label: N stage
+    - label: TNM stage
+    - label: perineural invasion
+    - label: vascular invasion
+  reported_stats:
+    odds_ratio: 1.354
+    p_value: 0.049
+    ci:
+      low: 1.001
+      high: 1.832
+      level: 95
+  notes: 'Multinomial model conditional on recurrence. Over five years is the outcome reference. '
+  claim_id: PMC8381332.c21
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: early versus late recurrence
+  object:
+    kind: disease
+    label: malignant colon neoplasm
+    id: MONDO:0021063
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Colon cancer 0.830 (0.621-1.108) 0.206
+  comparison:
+    type: two_group
+    comparator:
+      label: rectal cancer
+    adjusted_for:
+    - label: age
+    - label: histology
+    - label: differentiation
+    - label: T stage
+    - label: N stage
+    - label: TNM stage
+    - label: perineural invasion
+    - label: vascular invasion
+  reported_stats:
+    odds_ratio: 0.83
+    p_value: 0.206
+    ci:
+      low: 0.621
+      high: 1.108
+      level: 95
+  notes: 'Multinomial model conditional on recurrence. Over five years is the outcome reference. '
+  claim_id: PMC8381332.c22
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: intermediate versus late recurrence
+  object:
+    kind: disease
+    label: malignant colon neoplasm
+    id: MONDO:0021063
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Colon cancer 1.084 (0.813-1.445) 0.582
+  comparison:
+    type: two_group
+    comparator:
+      label: rectal cancer
+    adjusted_for:
+    - label: age
+    - label: histology
+    - label: differentiation
+    - label: T stage
+    - label: N stage
+    - label: TNM stage
+    - label: perineural invasion
+    - label: vascular invasion
+  reported_stats:
+    odds_ratio: 1.084
+    p_value: 0.582
+    ci:
+      low: 0.813
+      high: 1.445
+      level: 95
+  notes: 'Multinomial model conditional on recurrence. Over five years is the outcome reference. '
+  claim_id: PMC8381332.c23
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: early versus late recurrence
+  object:
+    kind: measured_outcome
+    label: adenocarcinoma
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Adenocarcinoma 0.323 (0.042-2.493) 0.279
+  comparison:
+    type: two_group
+    comparator:
+      label: signet ring cell
+    adjusted_for:
+    - label: age
+    - label: primary site
+    - label: differentiation
+    - label: T stage
+    - label: N stage
+    - label: TNM stage
+    - label: perineural invasion
+    - label: vascular invasion
+  reported_stats:
+    odds_ratio: 0.323
+    p_value: 0.279
+    ci:
+      low: 0.042
+      high: 2.493
+      level: 95
+  notes: 'Multinomial model conditional on recurrence. Over five years is the outcome reference. '
+  claim_id: PMC8381332.c24
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: intermediate versus late recurrence
+  object:
+    kind: measured_outcome
+    label: adenocarcinoma
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Adenocarcinoma 0.374 (0.047-2.979) 0.353
+  comparison:
+    type: two_group
+    comparator:
+      label: signet ring cell
+    adjusted_for:
+    - label: age
+    - label: primary site
+    - label: differentiation
+    - label: T stage
+    - label: N stage
+    - label: TNM stage
+    - label: perineural invasion
+    - label: vascular invasion
+  reported_stats:
+    odds_ratio: 0.374
+    p_value: 0.353
+    ci:
+      low: 0.047
+      high: 2.979
+      level: 95
+  notes: 'Multinomial model conditional on recurrence. Over five years is the outcome reference. '
+  claim_id: PMC8381332.c25
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: early versus late recurrence
+  object:
+    kind: measured_outcome
+    label: mucinous carcinoma
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Mucinous 0.221 (0.028-1.713) 0.148
+  comparison:
+    type: two_group
+    comparator:
+      label: signet ring cell
+    adjusted_for:
+    - label: age
+    - label: primary site
+    - label: differentiation
+    - label: T stage
+    - label: N stage
+    - label: TNM stage
+    - label: perineural invasion
+    - label: vascular invasion
+  reported_stats:
+    odds_ratio: 0.221
+    p_value: 0.148
+    ci:
+      low: 0.028
+      high: 1.713
+      level: 95
+  notes: 'Multinomial model conditional on recurrence. Over five years is the outcome reference. '
+  claim_id: PMC8381332.c26
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: intermediate versus late recurrence
+  object:
+    kind: measured_outcome
+    label: mucinous carcinoma
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Mucinous 0.347 (0.043-2.780) 0.319
+  comparison:
+    type: two_group
+    comparator:
+      label: signet ring cell
+    adjusted_for:
+    - label: age
+    - label: primary site
+    - label: differentiation
+    - label: T stage
+    - label: N stage
+    - label: TNM stage
+    - label: perineural invasion
+    - label: vascular invasion
+  reported_stats:
+    odds_ratio: 0.347
+    p_value: 0.319
+    ci:
+      low: 0.043
+      high: 2.78
+      level: 95
+  notes: 'Multinomial model conditional on recurrence. Over five years is the outcome reference. '
+  claim_id: PMC8381332.c27
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: early versus late recurrence
+  object:
+    kind: measured_outcome
+    label: poor differentiation
+  predicate: differs_between
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Poor 4.737 (1.228-18.271) 0.024
+  comparison:
+    type: two_group
+    comparator:
+      label: well differentiated
+    adjusted_for:
+    - label: age
+    - label: primary site
+    - label: histology
+    - label: T stage
+    - label: N stage
+    - label: TNM stage
+    - label: perineural invasion
+    - label: vascular invasion
+  reported_stats:
+    odds_ratio: 4.737
+    p_value: 0.024
+    ci:
+      low: 1.228
+      high: 18.271
+      level: 95
+  notes: 'Multinomial model conditional on recurrence. Over five years is the outcome reference. '
+  claim_id: PMC8381332.c28
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: intermediate versus late recurrence
+  object:
+    kind: measured_outcome
+    label: poor differentiation
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Poor 1.411 (0.436-4.563) 0.566
+  comparison:
+    type: two_group
+    comparator:
+      label: well differentiated
+    adjusted_for:
+    - label: age
+    - label: primary site
+    - label: histology
+    - label: T stage
+    - label: N stage
+    - label: TNM stage
+    - label: perineural invasion
+    - label: vascular invasion
+  reported_stats:
+    odds_ratio: 1.411
+    p_value: 0.566
+    ci:
+      low: 0.436
+      high: 4.563
+      level: 95
+  notes: 'Multinomial model conditional on recurrence. Over five years is the outcome reference. '
+  claim_id: PMC8381332.c29
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: early versus late recurrence
+  object:
+    kind: measured_outcome
+    label: moderate differentiation
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Moderate 2.773 (0.753-10.211) 0.125
+  comparison:
+    type: two_group
+    comparator:
+      label: well differentiated
+    adjusted_for:
+    - label: age
+    - label: primary site
+    - label: histology
+    - label: T stage
+    - label: N stage
+    - label: TNM stage
+    - label: perineural invasion
+    - label: vascular invasion
+  reported_stats:
+    odds_ratio: 2.773
+    p_value: 0.125
+    ci:
+      low: 0.753
+      high: 10.211
+      level: 95
+  notes: 'Multinomial model conditional on recurrence. Over five years is the outcome reference. '
+  claim_id: PMC8381332.c30
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: intermediate versus late recurrence
+  object:
+    kind: measured_outcome
+    label: moderate differentiation
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Moderate 1.129 (0.369-3.456) 0.831
+  comparison:
+    type: two_group
+    comparator:
+      label: well differentiated
+    adjusted_for:
+    - label: age
+    - label: primary site
+    - label: histology
+    - label: T stage
+    - label: N stage
+    - label: TNM stage
+    - label: perineural invasion
+    - label: vascular invasion
+  reported_stats:
+    odds_ratio: 1.129
+    p_value: 0.831
+    ci:
+      low: 0.369
+      high: 3.456
+      level: 95
+  notes: 'Multinomial model conditional on recurrence. Over five years is the outcome reference. '
+  claim_id: PMC8381332.c31
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: early versus late recurrence
+  object:
+    kind: measured_outcome
+    label: T1
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: T1 0.892 (0.337-2.356) 0.817
+  comparison:
+    type: two_group
+    comparator:
+      label: T4
+    adjusted_for:
+    - label: age
+    - label: primary site
+    - label: histology
+    - label: differentiation
+    - label: N stage
+    - label: TNM stage
+    - label: perineural invasion
+    - label: vascular invasion
+  reported_stats:
+    odds_ratio: 0.892
+    p_value: 0.817
+    ci:
+      low: 0.337
+      high: 2.356
+      level: 95
+  notes: Multinomial model conditional on recurrence. Over five years is the outcome reference. Only three late T3 cases.
+    T4 accounted for 73.7% of late cases.
+  claim_id: PMC8381332.c32
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: intermediate versus late recurrence
+  object:
+    kind: measured_outcome
+    label: T1
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: T1 0.777 (0.301-2.011) 0.604
+  comparison:
+    type: two_group
+    comparator:
+      label: T4
+    adjusted_for:
+    - label: age
+    - label: primary site
+    - label: histology
+    - label: differentiation
+    - label: N stage
+    - label: TNM stage
+    - label: perineural invasion
+    - label: vascular invasion
+  reported_stats:
+    odds_ratio: 0.777
+    p_value: 0.604
+    ci:
+      low: 0.301
+      high: 2.011
+      level: 95
+  notes: Multinomial model conditional on recurrence. Over five years is the outcome reference. Only three late T3 cases.
+    T4 accounted for 73.7% of late cases.
+  claim_id: PMC8381332.c33
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: early versus late recurrence
+  object:
+    kind: measured_outcome
+    label: T2
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: T2 0.692 (0.371-1.292) 0.248
+  comparison:
+    type: two_group
+    comparator:
+      label: T4
+    adjusted_for:
+    - label: age
+    - label: primary site
+    - label: histology
+    - label: differentiation
+    - label: N stage
+    - label: TNM stage
+    - label: perineural invasion
+    - label: vascular invasion
+  reported_stats:
+    odds_ratio: 0.692
+    p_value: 0.248
+    ci:
+      low: 0.371
+      high: 1.292
+      level: 95
+  notes: Multinomial model conditional on recurrence. Over five years is the outcome reference. Only three late T3 cases.
+    T4 accounted for 73.7% of late cases.
+  claim_id: PMC8381332.c34
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: intermediate versus late recurrence
+  object:
+    kind: measured_outcome
+    label: T2
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: T2 0.841 (0.454-1.557) 0.582
+  comparison:
+    type: two_group
+    comparator:
+      label: T4
+    adjusted_for:
+    - label: age
+    - label: primary site
+    - label: histology
+    - label: differentiation
+    - label: N stage
+    - label: TNM stage
+    - label: perineural invasion
+    - label: vascular invasion
+  reported_stats:
+    odds_ratio: 0.841
+    p_value: 0.582
+    ci:
+      low: 0.454
+      high: 1.557
+      level: 95
+  notes: Multinomial model conditional on recurrence. Over five years is the outcome reference. Only three late T3 cases.
+    T4 accounted for 73.7% of late cases.
+  claim_id: PMC8381332.c35
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: early versus late recurrence
+  object:
+    kind: measured_outcome
+    label: T3
+  predicate: differs_between
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: T3 38.721 (12.237-122.527) <0.001
+  comparison:
+    type: two_group
+    comparator:
+      label: T4
+    adjusted_for:
+    - label: age
+    - label: primary site
+    - label: histology
+    - label: differentiation
+    - label: N stage
+    - label: TNM stage
+    - label: perineural invasion
+    - label: vascular invasion
+  reported_stats:
+    odds_ratio: 38.721
+    p_value:
+      value: 0.001
+      relation: below
+    ci:
+      low: 12.237
+      high: 122.527
+      level: 95
+  notes: Multinomial model conditional on recurrence. Over five years is the outcome reference. Only three late T3 cases.
+    T4 accounted for 73.7% of late cases.
+  claim_id: PMC8381332.c36
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: intermediate versus late recurrence
+  object:
+    kind: measured_outcome
+    label: T3
+  predicate: differs_between
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: T3 17.864 (5.617-56.819) <0.001
+  comparison:
+    type: two_group
+    comparator:
+      label: T4
+    adjusted_for:
+    - label: age
+    - label: primary site
+    - label: histology
+    - label: differentiation
+    - label: N stage
+    - label: TNM stage
+    - label: perineural invasion
+    - label: vascular invasion
+  reported_stats:
+    odds_ratio: 17.864
+    p_value:
+      value: 0.001
+      relation: below
+    ci:
+      low: 5.617
+      high: 56.819
+      level: 95
+  notes: Multinomial model conditional on recurrence. Over five years is the outcome reference. Only three late T3 cases.
+    T4 accounted for 73.7% of late cases.
+  claim_id: PMC8381332.c37
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: early versus late recurrence
+  object:
+    kind: measured_outcome
+    label: N0
+  predicate: differs_between
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: N0 0.409 (0.250-0.667) <0.001
+  comparison:
+    type: two_group
+    comparator:
+      label: N2
+    adjusted_for:
+    - label: age
+    - label: primary site
+    - label: histology
+    - label: differentiation
+    - label: T stage
+    - label: TNM stage
+    - label: perineural invasion
+    - label: vascular invasion
+  reported_stats:
+    odds_ratio: 0.409
+    p_value:
+      value: 0.001
+      relation: below
+    ci:
+      low: 0.25
+      high: 0.667
+      level: 95
+  notes: 'Multinomial model conditional on recurrence. Over five years is the outcome reference. '
+  claim_id: PMC8381332.c38
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: intermediate versus late recurrence
+  object:
+    kind: measured_outcome
+    label: N0
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: N0 0.617 (0.376-1.014) 0.057
+  comparison:
+    type: two_group
+    comparator:
+      label: N2
+    adjusted_for:
+    - label: age
+    - label: primary site
+    - label: histology
+    - label: differentiation
+    - label: T stage
+    - label: TNM stage
+    - label: perineural invasion
+    - label: vascular invasion
+  reported_stats:
+    odds_ratio: 0.617
+    p_value: 0.057
+    ci:
+      low: 0.376
+      high: 1.014
+      level: 95
+  notes: 'Multinomial model conditional on recurrence. Over five years is the outcome reference. '
+  claim_id: PMC8381332.c39
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: early versus late recurrence
+  object:
+    kind: measured_outcome
+    label: N1
+  predicate: differs_between
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: N1 0.601 (0.380-0.951) 0.030
+  comparison:
+    type: two_group
+    comparator:
+      label: N2
+    adjusted_for:
+    - label: age
+    - label: primary site
+    - label: histology
+    - label: differentiation
+    - label: T stage
+    - label: TNM stage
+    - label: perineural invasion
+    - label: vascular invasion
+  reported_stats:
+    odds_ratio: 0.601
+    p_value: 0.03
+    ci:
+      low: 0.38
+      high: 0.951
+      level: 95
+  notes: 'Multinomial model conditional on recurrence. Over five years is the outcome reference. '
+  claim_id: PMC8381332.c40
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: intermediate versus late recurrence
+  object:
+    kind: measured_outcome
+    label: N1
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: N1 0.819 (0.513-1.308) 0.404
+  comparison:
+    type: two_group
+    comparator:
+      label: N2
+    adjusted_for:
+    - label: age
+    - label: primary site
+    - label: histology
+    - label: differentiation
+    - label: T stage
+    - label: TNM stage
+    - label: perineural invasion
+    - label: vascular invasion
+  reported_stats:
+    odds_ratio: 0.819
+    p_value: 0.404
+    ci:
+      low: 0.513
+      high: 1.308
+      level: 95
+  notes: 'Multinomial model conditional on recurrence. Over five years is the outcome reference. '
+  claim_id: PMC8381332.c41
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: early versus late recurrence
+  object:
+    kind: measured_outcome
+    label: stage I
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: I 1.765 (0.830-3.751) 0.140
+  comparison:
+    type: two_group
+    comparator:
+      label: stage III
+    adjusted_for:
+    - label: age
+    - label: primary site
+    - label: histology
+    - label: differentiation
+    - label: T stage
+    - label: N stage
+    - label: perineural invasion
+    - label: vascular invasion
+  reported_stats:
+    odds_ratio: 1.765
+    p_value: 0.14
+    ci:
+      low: 0.83
+      high: 3.751
+      level: 95
+  notes: Multinomial model conditional on recurrence. Over five years is the outcome reference. No stage II estimates shown.
+  claim_id: PMC8381332.c42
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: intermediate versus late recurrence
+  object:
+    kind: measured_outcome
+    label: stage I
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: I 1.674 (0.802-3.492) 0.170
+  comparison:
+    type: two_group
+    comparator:
+      label: stage III
+    adjusted_for:
+    - label: age
+    - label: primary site
+    - label: histology
+    - label: differentiation
+    - label: T stage
+    - label: N stage
+    - label: perineural invasion
+    - label: vascular invasion
+  reported_stats:
+    odds_ratio: 1.674
+    p_value: 0.17
+    ci:
+      low: 0.802
+      high: 3.492
+      level: 95
+  notes: Multinomial model conditional on recurrence. Over five years is the outcome reference. No stage II estimates shown.
+  claim_id: PMC8381332.c43
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: early versus late recurrence
+  object:
+    kind: measured_outcome
+    label: no perineural invasion
+  predicate: differs_between
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Negative 0.456 (0.304-0.683) <0.001
+  comparison:
+    type: two_group
+    comparator:
+      label: present
+    adjusted_for:
+    - label: age
+    - label: primary site
+    - label: histology
+    - label: differentiation
+    - label: T stage
+    - label: N stage
+    - label: TNM stage
+    - label: vascular invasion
+  reported_stats:
+    odds_ratio: 0.456
+    p_value:
+      value: 0.001
+      relation: below
+    ci:
+      low: 0.304
+      high: 0.683
+      level: 95
+  notes: Multinomial model conditional on recurrence. Over five years is the outcome reference. Unadjusted Table 2 perineural
+    period labels conflict with its stated reference. Adjusted coding retained.
+  claim_id: PMC8381332.c44
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: intermediate versus late recurrence
+  object:
+    kind: measured_outcome
+    label: no perineural invasion
+  predicate: differs_between
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Negative 0.561 (0.372-0.844) 0.006
+  comparison:
+    type: two_group
+    comparator:
+      label: present
+    adjusted_for:
+    - label: age
+    - label: primary site
+    - label: histology
+    - label: differentiation
+    - label: T stage
+    - label: N stage
+    - label: TNM stage
+    - label: vascular invasion
+  reported_stats:
+    odds_ratio: 0.561
+    p_value: 0.006
+    ci:
+      low: 0.372
+      high: 0.844
+      level: 95
+  notes: Multinomial model conditional on recurrence. Over five years is the outcome reference. Unadjusted Table 2 perineural
+    period labels conflict with its stated reference. Adjusted coding retained.
+  claim_id: PMC8381332.c45
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: early versus late recurrence
+  object:
+    kind: measured_outcome
+    label: no vascular invasion
+  predicate: differs_between
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Negative 0.536 (0.362-0.794) 0.002
+  comparison:
+    type: two_group
+    comparator:
+      label: present
+    adjusted_for:
+    - label: age
+    - label: primary site
+    - label: histology
+    - label: differentiation
+    - label: T stage
+    - label: N stage
+    - label: TNM stage
+    - label: perineural invasion
+  reported_stats:
+    odds_ratio: 0.536
+    p_value: 0.002
+    ci:
+      low: 0.362
+      high: 0.794
+      level: 95
+  notes: 'Multinomial model conditional on recurrence. Over five years is the outcome reference. '
+  claim_id: PMC8381332.c46
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: intermediate versus late recurrence
+  object:
+    kind: measured_outcome
+    label: no vascular invasion
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Negative 0.709 (0.476-1.056) 0.091
+  comparison:
+    type: two_group
+    comparator:
+      label: present
+    adjusted_for:
+    - label: age
+    - label: primary site
+    - label: histology
+    - label: differentiation
+    - label: T stage
+    - label: N stage
+    - label: TNM stage
+    - label: perineural invasion
+  reported_stats:
+    odds_ratio: 0.709
+    p_value: 0.091
+    ci:
+      low: 0.476
+      high: 1.056
+      level: 95
+  notes: 'Multinomial model conditional on recurrence. Over five years is the outcome reference. '
+  claim_id: PMC8381332.c47
+  context_id: ctx1
+discrepancies:
+- discrepancy_id: d1
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: During the surveillance, 2,341 patients experienced recurrence.
+  - locator:
+      section: Results
+      figure_or_table: Table 1
+    quote: <2 years (N = 1187) 2-5 years (N = 849) >5 years (N = 274)
+  claim_ids:
+  - PMC8381332.c02

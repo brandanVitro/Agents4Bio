@@ -1,0 +1,349 @@
+schema_version: '0.4'
+paper_id: PMC10517277
+claims:
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: disease recurrence
+    id: EFO:0004952
+  object:
+    kind: disease
+    label: colorectal cancer
+    id: MONDO:0005575
+  predicate: occurs_in
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: The overall five-year recurrence rate was 14 % (n = 18). 12 patients (13.5 %) in the group receiving i.v. iron
+      and 6 patients (16.7 %) in the control group experienced a CRC recurrence.
+  reported_stats:
+    numerator: 18
+    denominator: 125
+    treated_events: 12
+    treated_n: 89
+    untreated_events: 6
+    untreated_n: 36
+  notes: Crude five-year recurrence, 13.5% vs 16.7%. Groups had no reported significant baseline differences.
+  claim_id: PMC10517277.c01
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: five-year non-recurrence probability
+  object:
+    kind: exposure
+    label: preoperative intravenous ferric derisomaltose
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3
+    quote: As presented with Kaplan-Meier curves this translated to an estimated five-year rate of non-recurrence of 85 %
+      (0.74-0.91) in the i.v. iron treated group vs. 82 % (0.64-0.91) in the control group, non-significant difference (log-rank
+      test p = .69) (Fig.
+  comparison:
+    type: two_group
+    comparator:
+      label: no preoperative intravenous iron
+  reported_stats:
+    treated: 0.85
+    treated_low: 0.74
+    treated_high: 0.91
+    control: 0.82
+    control_low: 0.64
+    control_high: 0.91
+    p_value: 0.69
+  notes: Kaplan–Meier, log-rank rounded to 0.7 on plot. Early separation and uncertain proportionality motivated time split.
+  claim_id: PMC10517277.c02
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: mortality
+    id: EFO:0004352
+  object:
+    kind: exposure
+    label: preoperative intravenous ferric derisomaltose
+  predicate: differs_between
+  direction: increase
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: In i.v. iron treated patients, median follow-up time was 4.74 years (IQR 2.66-5) and 8 % (n = 7) were diagnosed
+      with non-CRC cancer and 13.5 % (n = 12) died during follow-up. In the non-i.v. iron treated patients, median follow-up
+      time was 5.00 years (IQR 3.74-5) and 8 % (n = 3) were diagnosed with non-CRC cancer and 2.8 % (n = 1) died during follow-up.
+  comparison:
+    type: two_group
+    comparator:
+      label: no preoperative intravenous iron
+  reported_stats:
+    treated_deaths: 12
+    treated_percent: 13.5
+    untreated_deaths: 1
+    untreated_percent: 2.8
+  notes: Descriptive only, potential selection bias. Median follow-up 4.74 vs 5 years. Other cancers censored 7 vs 3. No emigration.
+  claim_id: PMC10517277.c03
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: exposure
+    label: preoperative intravenous ferric derisomaltose
+  object:
+    kind: measured_outcome
+    label: disease recurrence
+    id: EFO:0004952
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: CRC recurrence, overall 0.82 (0.31-2.18) 0.88 (0.31-2.51)
+  comparison:
+    type: survival
+    comparator:
+      label: no preoperative intravenous iron
+  reported_stats:
+    hazard_ratio: 0.82
+    ci:
+      low: 0.31
+      high: 2.18
+      level: 95
+  notes: Five years from day 180. Death competes. Wide intervals do not exclude clinically relevant differences. Univariable
+    estimate.
+  claim_id: PMC10517277.c04
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: exposure
+    label: preoperative intravenous ferric derisomaltose
+  object:
+    kind: measured_outcome
+    label: disease recurrence
+    id: EFO:0004952
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: CRC recurrence, overall 0.82 (0.31-2.18) 0.88 (0.31-2.51)
+  comparison:
+    type: survival
+    comparator:
+      label: no preoperative intravenous iron
+    adjusted_for:
+    - label: UICC stage
+    - label: surgical radicality
+    - label: sex
+    - label: age
+    - label: ASA group
+    - label: mismatch repair status
+  reported_stats:
+    hazard_ratio: 0.88
+    ci:
+      low: 0.31
+      high: 2.51
+      level: 95
+  notes: Five years from day 180. Death competes. Wide intervals do not exclude clinically relevant differences. Complete-case
+    adjustment follows Table 2 footnote. Methods instead list perivascular invasion.
+  claim_id: PMC10517277.c05
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: exposure
+    label: preoperative intravenous ferric derisomaltose
+  object:
+    kind: measured_outcome
+    label: disease recurrence
+    id: EFO:0004952
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: CRC recurrence, first year of follow-upb 0.58 (0.16-2.04) 0.57 (0.14-2.22)
+  comparison:
+    type: survival
+    comparator:
+      label: no preoperative intravenous iron
+  reported_stats:
+    hazard_ratio: 0.58
+    ci:
+      low: 0.16
+      high: 2.04
+      level: 95
+  notes: First follow-up year from day 180. Death competes. Wide intervals do not exclude clinically relevant differences.
+    Univariable estimate.
+  claim_id: PMC10517277.c06
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: exposure
+    label: preoperative intravenous ferric derisomaltose
+  object:
+    kind: measured_outcome
+    label: disease recurrence
+    id: EFO:0004952
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: CRC recurrence, first year of follow-upb 0.58 (0.16-2.04) 0.57 (0.14-2.22)
+  comparison:
+    type: survival
+    comparator:
+      label: no preoperative intravenous iron
+    adjusted_for:
+    - label: UICC stage
+    - label: surgical radicality
+    - label: sex
+    - label: age
+    - label: ASA group
+    - label: mismatch repair status
+  reported_stats:
+    hazard_ratio: 0.57
+    ci:
+      low: 0.14
+      high: 2.22
+      level: 95
+  notes: First follow-up year from day 180. Death competes. Wide intervals do not exclude clinically relevant differences.
+    Complete-case adjustment follows Table 2 footnote. Methods instead list perivascular invasion.
+  claim_id: PMC10517277.c07
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: exposure
+    label: preoperative intravenous ferric derisomaltose
+  object:
+    kind: measured_outcome
+    label: disease recurrence
+    id: EFO:0004952
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: CRC recurrence, second-fifth year of follow-upb 1.33 (0.27-6.58) 1.52 (0.30-7.80)
+  comparison:
+    type: survival
+    comparator:
+      label: no preoperative intravenous iron
+  reported_stats:
+    hazard_ratio: 1.33
+    ci:
+      low: 0.27
+      high: 6.58
+      level: 95
+  notes: Follow-up years two to five from day 180. Death competes. Wide intervals do not exclude clinically relevant differences.
+    Univariable estimate.
+  claim_id: PMC10517277.c08
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: exposure
+    label: preoperative intravenous ferric derisomaltose
+  object:
+    kind: measured_outcome
+    label: disease recurrence
+    id: EFO:0004952
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: CRC recurrence, second-fifth year of follow-upb 1.33 (0.27-6.58) 1.52 (0.30-7.80)
+  comparison:
+    type: survival
+    comparator:
+      label: no preoperative intravenous iron
+    adjusted_for:
+    - label: UICC stage
+    - label: surgical radicality
+    - label: sex
+    - label: age
+    - label: ASA group
+    - label: mismatch repair status
+  reported_stats:
+    hazard_ratio: 1.52
+    ci:
+      low: 0.3
+      high: 7.8
+      level: 95
+  notes: Follow-up years two to five from day 180. Death competes. Wide intervals do not exclude clinically relevant differences.
+    Complete-case adjustment follows Table 2 footnote. Methods instead list perivascular invasion.
+  claim_id: PMC10517277.c09
+  context_id: ctx1
+discrepancies:
+- discrepancy_id: d1
+  kind: within_paper
+  statements:
+  - locator:
+      section: Methods
+    quote: The independent variables were those most likely to affect recurrence on their own, thus potentially confounding
+      our results and included age (continuous), gender (dichotomous), UICC tumor stage (dichotomized in UICC 1-2 and UICC
+      3-4), perivascular invasion (dichotomous), ASA-classification (dichotomized in ASA 1-2 and ASA > 2) and miss match repair
+      status (dichotomous).
+  - locator:
+      section: Results
+      figure_or_table: Table 2
+    quote: ironUnivariate hazard ratio (95 % ci)Multivariate hazard ratio (95 % ci)aCRC recurrence, overall0.82 (0.31-2.18)0.88
+      (0.31-2.51)CRC recurrence, first year of follow-upb0.58 (0.16-2.04)0.57 (0.14-2.22)CRC recurrence, second-fifth year
+      of follow-upb1.33 (0.27-6.58)1.52 (0.30-7.80)aAdjusted for UICC-stage, surgical radicality, gender, age, ASA group and
+      miss match repair status.bFollow-up is initiated at day 180 post-surgery.
+  claim_ids:
+  - PMC10517277.c05
+  - PMC10517277.c07
+  - PMC10517277.c09

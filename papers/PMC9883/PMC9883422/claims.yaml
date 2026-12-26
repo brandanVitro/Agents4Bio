@@ -1,0 +1,1646 @@
+schema_version: '0.4'
+paper_id: PMC9883422
+claims:
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: disease recurrence
+    id: EFO:0004952
+  object:
+    kind: disease
+    label: colorectal cancer
+    id: MONDO:0005575
+  predicate: occurs_in
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: 'Thirty‐three (23.2%) of the patients had a recurrence at a median 1.6 years (IQR: 0.8-2.4) after completion of
+      curative‐intent treatment. Twenty‐one (63.6%), ten (30.3%) and two (6.1%) of the recurrences occurred in patients treated
+      for CRC stage III, II and I, respectively. Twenty‐two (66.7%) recurrences occurred at distant sites - liver (n = 7,
+      31.8%), lung (n = 6, 27.3%), distant nodes (n = 5, 22.7%) and peritoneum (n = 4, 18.2%) - while the remaining 11 (33.3%)
+      were local.'
+  reported_stats:
+    numerator: 33
+    denominator: 142
+    median_years: 1.6
+    distant: 22
+    local: 11
+  notes: Median follow-up 4.2 years. Distant sites included liver 7, lung 6, distant nodes 5 and peritoneum 4.
+  claim_id: PMC9883422.c01
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: detectable plasma BCAT1 or IKZF1 methylation
+  object:
+    kind: disease
+    label: colorectal cancer
+    id: MONDO:0005575
+  predicate: occurs_in
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: Circulating DNA methylated in BCAT1/IKZF1 was detected in 19 (13.2%) patients following completion of initial treatment
+      with curative‐intent.
+  reported_stats:
+    numerator: 19
+    denominator: 142
+    above_reference_limit: 13
+  notes: Any signal versus threshold of at least 0.07% of circulating cell-free DNA. Abstract gives 13.4%, Results 13.2%.
+    Counts agree.
+  claim_id: PMC9883422.c02
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: phenotype
+    label: age
+    id: EFO:0000246
+  object:
+    kind: measured_outcome
+    label: disease recurrence
+    id: EFO:0004952
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Median age at diagnosis, years (IQR) 63.9 62.9 (56.2-82.0) 64.8 (56.2-69.8) 0.934
+  comparison:
+    type: two_group
+    comparator:
+      label: no recurrence
+  reported_stats:
+    recurrence_group: 62.9
+    other_group: 64.8
+    p_value: 0.934
+  notes: Available cases, unadjusted. Median years.
+  claim_id: PMC9883422.c03
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: male sex
+  object:
+    kind: measured_outcome
+    label: disease recurrence
+    id: EFO:0004952
+  predicate: differs_between
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Males, n (%) 86 (60.6) 25 (75.8) 61 (56.0) 0.041
+  comparison:
+    type: two_group
+    comparator:
+      label: no recurrence
+  reported_stats:
+    recurrence_group: 75.8
+    other_group: 56
+    p_value: 0.041
+  notes: Available cases, unadjusted. Percentages.
+  claim_id: PMC9883422.c04
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: disease
+    label: malignant colon neoplasm
+    id: MONDO:0021063
+  object:
+    kind: measured_outcome
+    label: disease recurrence
+    id: EFO:0004952
+  predicate: differs_between
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Colon 100 (70.4) 17 (51.5) 83 (76.1) <0.01
+  comparison:
+    type: two_group
+    comparator:
+      label: no recurrence
+  reported_stats:
+    recurrence_group: 51.5
+    other_group: 76.1
+    p_value:
+      value: 0.01
+      relation: below
+  notes: Available cases, unadjusted. Percentages.
+  claim_id: PMC9883422.c05
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: intra or extramural vascular invasion
+  object:
+    kind: measured_outcome
+    label: disease recurrence
+    id: EFO:0004952
+  predicate: differs_between
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: EMVI and/or IMVI 19/113 (16.8) 9/27 (33.3) 10/86 (11.6) <0.01
+  comparison:
+    type: two_group
+    comparator:
+      label: no recurrence
+  reported_stats:
+    recurrence_group: 33.3
+    other_group: 11.6
+    p_value:
+      value: 0.01
+      relation: below
+  notes: Available cases, unadjusted. Percentages.
+  claim_id: PMC9883422.c06
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: lymphovascular invasion
+  object:
+    kind: measured_outcome
+    label: disease recurrence
+    id: EFO:0004952
+  predicate: differs_between
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Lymphovascular invasion 39/129 (30.2) 16/29 (55.2) 23/100 (23.0) <0.01
+  comparison:
+    type: two_group
+    comparator:
+      label: no recurrence
+  reported_stats:
+    recurrence_group: 55.2
+    other_group: 23
+    p_value:
+      value: 0.01
+      relation: below
+  notes: Available cases, unadjusted. Percentages.
+  claim_id: PMC9883422.c07
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: perineural invasion
+  object:
+    kind: measured_outcome
+    label: disease recurrence
+    id: EFO:0004952
+  predicate: differs_between
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Perineural invasion 20/129 (15.5) 9/28 (32.1) 11/101 (10.9) <0.01
+  comparison:
+    type: two_group
+    comparator:
+      label: no recurrence
+  reported_stats:
+    recurrence_group: 32.1
+    other_group: 10.9
+    p_value:
+      value: 0.01
+      relation: below
+  notes: Available cases, unadjusted. Percentages.
+  claim_id: PMC9883422.c08
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: stage I
+  object:
+    kind: measured_outcome
+    label: disease recurrence
+    id: EFO:0004952
+  predicate: differs_between
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: I 33 (23.2) 2 (6.1) 31 (28.4) <0.01
+  comparison:
+    type: two_group
+    comparator:
+      label: no recurrence
+  reported_stats:
+    recurrence_group: 6.1
+    other_group: 28.4
+    p_value:
+      value: 0.01
+      relation: below
+  notes: Available cases, unadjusted. Percentages.
+  claim_id: PMC9883422.c09
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: stage II
+  object:
+    kind: measured_outcome
+    label: disease recurrence
+    id: EFO:0004952
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: II 54 (38.0) 10 (30.3) 44 (40.4) 0.298
+  comparison:
+    type: two_group
+    comparator:
+      label: no recurrence
+  reported_stats:
+    recurrence_group: 30.3
+    other_group: 40.4
+    p_value: 0.298
+  notes: Available cases, unadjusted. Percentages.
+  claim_id: PMC9883422.c10
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: stage III
+  object:
+    kind: measured_outcome
+    label: disease recurrence
+    id: EFO:0004952
+  predicate: differs_between
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: III 55 (38.7) 21 (63.6) 34 (31.2) <0.01
+  comparison:
+    type: two_group
+    comparator:
+      label: no recurrence
+  reported_stats:
+    recurrence_group: 63.6
+    other_group: 31.2
+    p_value:
+      value: 0.01
+      relation: below
+  notes: Available cases, unadjusted. Percentages.
+  claim_id: PMC9883422.c11
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: surgery alone
+  object:
+    kind: measured_outcome
+    label: disease recurrence
+    id: EFO:0004952
+  predicate: differs_between
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Surgery only 74 (52.1) 8 (24.2) 66 (60.6) <0.01
+  comparison:
+    type: two_group
+    comparator:
+      label: no recurrence
+  reported_stats:
+    recurrence_group: 24.2
+    other_group: 60.6
+    p_value:
+      value: 0.01
+      relation: below
+  notes: Available cases, unadjusted. Percentages.
+  claim_id: PMC9883422.c12
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: neoadjuvant therapy alone
+  object:
+    kind: measured_outcome
+    label: disease recurrence
+    id: EFO:0004952
+  predicate: differs_between
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Neo‐adjuvant therapy only 6 (4.2) 4 (12.1) 2 (1.8) 0.010
+  comparison:
+    type: two_group
+    comparator:
+      label: no recurrence
+  reported_stats:
+    recurrence_group: 12.1
+    other_group: 1.8
+    p_value: 0.01
+  notes: Available cases, unadjusted. Percentages. Other combined treatment comparisons nonsignificant.
+  claim_id: PMC9883422.c13
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: months from treatment to blood test
+  object:
+    kind: measured_outcome
+    label: disease recurrence
+    id: EFO:0004952
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: 'The time elapsed between treatment completion and BCAT1/IKZF1 methylation testing was not significantly different
+      between those who had recurrence and those who remained recurrence‐free (median 2.4 months (IQR: 1.7-5.0) versus 3.1
+      months (IQR: 1.8-4.9), p = 0.529).'
+  comparison:
+    type: two_group
+    comparator:
+      label: no recurrence
+  reported_stats:
+    cases: 2.4
+    controls: 3.1
+    p_value: 0.529
+  notes: Medians.
+  claim_id: PMC9883422.c14
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: phenotype
+    label: age
+    id: EFO:0000246
+  object:
+    kind: measured_outcome
+    label: detectable plasma BCAT1 or IKZF1 methylation
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Age at diagnosis, median years (IQR) - 65.2 (53.6-73.1) 62.7 (58.4-64.8) 0.557
+  comparison:
+    type: two_group
+    comparator:
+      label: no detectable BCAT1 or IKZF1 methylation
+  reported_stats:
+    detected: 62.7
+    undetected: 65.2
+    p_value: 0.557
+  notes: Available cases. Median years.
+  claim_id: PMC9883422.c15
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: male sex
+  object:
+    kind: measured_outcome
+    label: detectable plasma BCAT1 or IKZF1 methylation
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Males, n (%) 86 (60.6) 73 (59.4) 13 (68.4) 0.453
+  comparison:
+    type: two_group
+    comparator:
+      label: no detectable BCAT1 or IKZF1 methylation
+  reported_stats:
+    detected: 68.4
+    undetected: 59.4
+    p_value: 0.453
+  notes: Available cases. Percent.
+  claim_id: PMC9883422.c16
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: stage III
+  object:
+    kind: measured_outcome
+    label: detectable plasma BCAT1 or IKZF1 methylation
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: III 55 (38.7) 44 (35.7) 11 (57.9) 0.066
+  comparison:
+    type: two_group
+    comparator:
+      label: no detectable BCAT1 or IKZF1 methylation
+  reported_stats:
+    detected: 57.9
+    undetected: 35.7
+    p_value: 0.066
+  notes: Available cases. Percent. Stage I and II also nonsignificant.
+  claim_id: PMC9883422.c17
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: disease
+    label: malignant colon neoplasm
+    id: MONDO:0021063
+  object:
+    kind: measured_outcome
+    label: detectable plasma BCAT1 or IKZF1 methylation
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Colon 100 (70.4) 90 (73.2) 10 (52.6) 0.067
+  comparison:
+    type: two_group
+    comparator:
+      label: no detectable BCAT1 or IKZF1 methylation
+  reported_stats:
+    detected: 52.6
+    undetected: 73.2
+    p_value: 0.067
+  notes: Available cases. Percent.
+  claim_id: PMC9883422.c18
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: intra or extramural vascular invasion
+  object:
+    kind: measured_outcome
+    label: detectable plasma BCAT1 or IKZF1 methylation
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: EMVI and/or IMVI 19/113 (16.8) 14/96 (14.5) 5/17 (29.4) 0.131
+  comparison:
+    type: two_group
+    comparator:
+      label: no detectable BCAT1 or IKZF1 methylation
+  reported_stats:
+    detected: 29.4
+    undetected: 14.5
+    p_value: 0.131
+  notes: Available cases. Percent.
+  claim_id: PMC9883422.c19
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: lymphovascular invasion
+  object:
+    kind: measured_outcome
+    label: detectable plasma BCAT1 or IKZF1 methylation
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Lymphovascular invasion 39/129 (30.2) 31/113 (27.4) 8/16 (50.0) 0.066
+  comparison:
+    type: two_group
+    comparator:
+      label: no detectable BCAT1 or IKZF1 methylation
+  reported_stats:
+    detected: 50
+    undetected: 27.4
+    p_value: 0.066
+  notes: Available cases. Percent.
+  claim_id: PMC9883422.c20
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: perineural invasion
+  object:
+    kind: measured_outcome
+    label: detectable plasma BCAT1 or IKZF1 methylation
+  predicate: differs_between
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Perineural invasion 20/129 (15.5) 14/112 (12.5) 6/17 (35.3) 0.016
+  comparison:
+    type: two_group
+    comparator:
+      label: no detectable BCAT1 or IKZF1 methylation
+  reported_stats:
+    detected: 35.3
+    undetected: 12.5
+    p_value: 0.016
+  notes: Available cases. Percent.
+  claim_id: PMC9883422.c21
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: surgery only
+  object:
+    kind: measured_outcome
+    label: detectable plasma BCAT1 or IKZF1 methylation
+  predicate: differs_between
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Surgery only 74 (52.1) 69 (56.1) 5 (26.3) 0.016
+  comparison:
+    type: two_group
+    comparator:
+      label: no detectable BCAT1 or IKZF1 methylation
+  reported_stats:
+    detected: 26.3
+    undetected: 56.1
+    p_value: 0.016
+  notes: Available cases. Percent. Other treatment categories nonsignificant.
+  claim_id: PMC9883422.c22
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: months to blood test
+  object:
+    kind: measured_outcome
+    label: detectable plasma BCAT1 or IKZF1 methylation
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Time between completion of treatment and ‐methylation testing, median months (IQR) 3.1 (1.8-5.3) 2.0 (1.4-4.3)
+      0.154
+  comparison:
+    type: two_group
+    comparator:
+      label: no detectable BCAT1 or IKZF1 methylation
+  reported_stats:
+    detected: 2
+    undetected: 3.1
+    p_value: 0.154
+  notes: Available cases. Medians from completion.
+  claim_id: PMC9883422.c23
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: disease recurrence
+    id: EFO:0004952
+  object:
+    kind: measured_outcome
+    label: detectable plasma BCAT1 or IKZF1 methylation
+  predicate: differs_between
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Recurrence 33 (23.2) 24 (19.5) 9 (47.4) 0.007
+  comparison:
+    type: two_group
+    comparator:
+      label: no detectable BCAT1 or IKZF1 methylation
+  reported_stats:
+    detected: 47.4
+    undetected: 19.5
+    p_value: 0.007
+  notes: Available cases. Percent.
+  claim_id: PMC9883422.c24
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: CRC-related death
+  object:
+    kind: measured_outcome
+    label: detectable plasma BCAT1 or IKZF1 methylation
+  predicate: differs_between
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: CRC‐related death 13 (9.2) 8 (5.6) 5 (26.3) 0.005
+  comparison:
+    type: two_group
+    comparator:
+      label: no detectable BCAT1 or IKZF1 methylation
+  reported_stats:
+    detected: 5
+    undetected: 8
+    p_value: 0.005
+  notes: Available cases. Death counts among 19 vs 123. Printed 5.6% for 8 in the negative group does not match denominator.
+  claim_id: PMC9883422.c25
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: detectable plasma BCAT1 or IKZF1 methylation
+  object:
+    kind: measured_outcome
+    label: recurrence-free survival
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2
+    quote: 'Risk of recurrence was higher when methylation in BCAT1 and/or IKZF1 was detected (n = 19, HR 5.7 [95% CI: 1.9-17.3],
+      p = 0.002).'
+  comparison:
+    type: survival
+    comparator:
+      label: no detectable BCAT1 or IKZF1 methylation
+  reported_stats:
+    hazard_ratio: 5.7
+    p_value: 0.002
+    ci:
+      low: 1.9
+      high: 17.3
+      level: 95
+  notes: Log-rank analysis from treatment completion. Three-year estimates 56.5% vs 83.3%. Separate Cox estimate in Table
+    3.
+  claim_id: PMC9883422.c26
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: BCAT1 or IKZF1 methylation at least 0.07%
+  object:
+    kind: measured_outcome
+    label: recurrence-free survival
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2
+    quote: 'Considering risk according to levels of methylation of 0.07% or more (n = 13), the HR was 10.0 (95%CI: 2.6-39.3,
+      p < 0.001), Figure 2. This HR estimate was significantly higher compared to the HR estimate associated with any detectable
+      signal (p = 0.0001). The 3‐year recurrence‐free survival for patients with or without detectable circulating DNA methylated
+      in BCAT1/IKZF1 after completion of treatment was 56.5% and 83.3%, respectively, and 49.3% for those who had methylation
+      levels of 0.07% or more.'
+  comparison:
+    type: survival
+    comparator:
+      label: below 0.07%
+  reported_stats:
+    hazard_ratio: 10
+    p_value:
+      value: 0.001
+      relation: below
+    ci:
+      low: 2.6
+      high: 39.3
+      level: 95
+  notes: 13 vs 129. Three-year RFS 49.3% above threshold. Reported comparison of HR estimates P=.0001.
+  claim_id: PMC9883422.c27
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: disease
+    label: rectal cancer
+    id: MONDO:0006519
+  object:
+    kind: measured_outcome
+    label: recurrence-free survival
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Location (colon vs. rectum) 142 2.5 (1.3-5.0) 0.008 4.2 (1.7-10.6) 0.002
+  comparison:
+    type: survival
+    comparator:
+      label: colon
+  reported_stats:
+    hazard_ratio: 2.5
+    p_value: 0.008
+    ci:
+      low: 1.3
+      high: 5
+      level: 95
+  notes: Univariate Cox. Second category relative to first following text on site and detection.
+  claim_id: PMC9883422.c28
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: disease
+    label: rectal cancer
+    id: MONDO:0006519
+  object:
+    kind: measured_outcome
+    label: recurrence-free survival
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Location (colon vs. rectum) 142 2.5 (1.3-5.0) 0.008 4.2 (1.7-10.6) 0.002
+  comparison:
+    type: survival
+    comparator:
+      label: colon
+    adjusted_for:
+    - label: T stage
+    - label: N stage
+    - label: vascular invasion
+    - label: lymphovascular invasion
+    - label: perineural invasion
+    - label: surgery
+    - label: methylation detection
+  reported_stats:
+    hazard_ratio: 4.2
+    p_value: 0.002
+    ci:
+      low: 1.7
+      high: 10.6
+      level: 95
+  notes: Adjusted Cox, 24 events in reported n=108. Footnote omission count does not explain sample reduction. Second category
+    relative to first following text on site and detection.
+  claim_id: PMC9883422.c29
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: T3–4
+  object:
+    kind: measured_outcome
+    label: recurrence-free survival
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: T‐stage (T1‐2 vs. T3‐4) 142 3.8 (1.5-12.8) 0.013 2.8 (0.8-13.5) 0.152
+  comparison:
+    type: survival
+    comparator:
+      label: T1–2
+  reported_stats:
+    hazard_ratio: 3.8
+    p_value: 0.013
+    ci:
+      low: 1.5
+      high: 12.8
+      level: 95
+  notes: Univariate Cox. Second category relative to first following text on site and detection.
+  claim_id: PMC9883422.c30
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: T3–4
+  object:
+    kind: measured_outcome
+    label: recurrence-free survival
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: T‐stage (T1‐2 vs. T3‐4) 142 3.8 (1.5-12.8) 0.013 2.8 (0.8-13.5) 0.152
+  comparison:
+    type: survival
+    comparator:
+      label: T1–2
+    adjusted_for:
+    - label: site
+    - label: N stage
+    - label: vascular invasion
+    - label: lymphovascular invasion
+    - label: perineural invasion
+    - label: surgery
+    - label: methylation detection
+  reported_stats:
+    hazard_ratio: 2.8
+    p_value: 0.152
+    ci:
+      low: 0.8
+      high: 13.5
+      level: 95
+  notes: Adjusted Cox, 24 events in reported n=108. Footnote omission count does not explain sample reduction. Second category
+    relative to first following text on site and detection.
+  claim_id: PMC9883422.c31
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: N1–2
+  object:
+    kind: measured_outcome
+    label: recurrence-free survival
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: N‐stage (N0 vs. N1‐2) 142 3.5 (1.8-7.0) <0.001 1.4 (0.5-4.0) 0.547
+  comparison:
+    type: survival
+    comparator:
+      label: N0
+  reported_stats:
+    hazard_ratio: 3.5
+    p_value:
+      value: 0.001
+      relation: below
+    ci:
+      low: 1.8
+      high: 7
+      level: 95
+  notes: Univariate Cox. Second category relative to first following text on site and detection.
+  claim_id: PMC9883422.c32
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: N1–2
+  object:
+    kind: measured_outcome
+    label: recurrence-free survival
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: N‐stage (N0 vs. N1‐2) 142 3.5 (1.8-7.0) <0.001 1.4 (0.5-4.0) 0.547
+  comparison:
+    type: survival
+    comparator:
+      label: N0
+    adjusted_for:
+    - label: site
+    - label: T stage
+    - label: vascular invasion
+    - label: lymphovascular invasion
+    - label: perineural invasion
+    - label: surgery
+    - label: methylation detection
+  reported_stats:
+    hazard_ratio: 1.4
+    p_value: 0.547
+    ci:
+      low: 0.5
+      high: 4
+      level: 95
+  notes: Adjusted Cox, 24 events in reported n=108. Footnote omission count does not explain sample reduction. Second category
+    relative to first following text on site and detection.
+  claim_id: PMC9883422.c33
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: intra or extramural vascular invasion
+  object:
+    kind: measured_outcome
+    label: recurrence-free survival
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Intra‐ and/or extra‐mural vascular invasion (no/yes) 113 3.3 (1.4-7.1) 0.004 0.7 (0.2-2.3) 0.589
+  comparison:
+    type: survival
+    comparator:
+      label: absent
+  reported_stats:
+    hazard_ratio: 3.3
+    p_value: 0.004
+    ci:
+      low: 1.4
+      high: 7.1
+      level: 95
+  notes: Univariate Cox. Second category relative to first following text on site and detection.
+  claim_id: PMC9883422.c34
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: intra or extramural vascular invasion
+  object:
+    kind: measured_outcome
+    label: recurrence-free survival
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Intra‐ and/or extra‐mural vascular invasion (no/yes) 113 3.3 (1.4-7.1) 0.004 0.7 (0.2-2.3) 0.589
+  comparison:
+    type: survival
+    comparator:
+      label: absent
+    adjusted_for:
+    - label: site
+    - label: T stage
+    - label: N stage
+    - label: lymphovascular invasion
+    - label: perineural invasion
+    - label: surgery
+    - label: methylation detection
+  reported_stats:
+    hazard_ratio: 0.7
+    p_value: 0.589
+    ci:
+      low: 0.2
+      high: 2.3
+      level: 95
+  notes: Adjusted Cox, 24 events in reported n=108. Footnote omission count does not explain sample reduction. Second category
+    relative to first following text on site and detection.
+  claim_id: PMC9883422.c35
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: lymphovascular invasion
+  object:
+    kind: measured_outcome
+    label: recurrence-free survival
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Lymphovascular invasion (no/yes) 129 3.7 (1.8-7.8) <0.001 1.6 (0.6-4.6) 0.326
+  comparison:
+    type: survival
+    comparator:
+      label: absent
+  reported_stats:
+    hazard_ratio: 3.7
+    p_value:
+      value: 0.001
+      relation: below
+    ci:
+      low: 1.8
+      high: 7.8
+      level: 95
+  notes: Univariate Cox. Second category relative to first following text on site and detection.
+  claim_id: PMC9883422.c36
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: lymphovascular invasion
+  object:
+    kind: measured_outcome
+    label: recurrence-free survival
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Lymphovascular invasion (no/yes) 129 3.7 (1.8-7.8) <0.001 1.6 (0.6-4.6) 0.326
+  comparison:
+    type: survival
+    comparator:
+      label: absent
+    adjusted_for:
+    - label: site
+    - label: T stage
+    - label: N stage
+    - label: vascular invasion
+    - label: perineural invasion
+    - label: surgery
+    - label: methylation detection
+  reported_stats:
+    hazard_ratio: 1.6
+    p_value: 0.326
+    ci:
+      low: 0.6
+      high: 4.6
+      level: 95
+  notes: Adjusted Cox, 24 events in reported n=108. Footnote omission count does not explain sample reduction. Second category
+    relative to first following text on site and detection.
+  claim_id: PMC9883422.c37
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: perineural invasion
+  object:
+    kind: measured_outcome
+    label: recurrence-free survival
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Perineural invasion (no/yes) 129 3.5 (1.5-7.4) 0.002 2.6 (0.8-7.4) 0.087
+  comparison:
+    type: survival
+    comparator:
+      label: absent
+  reported_stats:
+    hazard_ratio: 3.5
+    p_value: 0.002
+    ci:
+      low: 1.5
+      high: 7.4
+      level: 95
+  notes: Univariate Cox. Second category relative to first following text on site and detection.
+  claim_id: PMC9883422.c38
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: perineural invasion
+  object:
+    kind: measured_outcome
+    label: recurrence-free survival
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Perineural invasion (no/yes) 129 3.5 (1.5-7.4) 0.002 2.6 (0.8-7.4) 0.087
+  comparison:
+    type: survival
+    comparator:
+      label: absent
+    adjusted_for:
+    - label: site
+    - label: T stage
+    - label: N stage
+    - label: vascular invasion
+    - label: lymphovascular invasion
+    - label: surgery
+    - label: methylation detection
+  reported_stats:
+    hazard_ratio: 2.6
+    p_value: 0.087
+    ci:
+      low: 0.8
+      high: 7.4
+      level: 95
+  notes: Adjusted Cox, 24 events in reported n=108. Footnote omission count does not explain sample reduction. Second category
+    relative to first following text on site and detection.
+  claim_id: PMC9883422.c39
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: treatment including surgery
+  object:
+    kind: measured_outcome
+    label: recurrence-free survival
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Treatment included surgery (no/yes) 142 2.5 (1.3-5.3) 0.010 0.7 (0.1-4.2) 0.786
+  comparison:
+    type: survival
+    comparator:
+      label: no surgery
+  reported_stats:
+    hazard_ratio: 2.5
+    p_value: 0.01
+    ci:
+      low: 1.3
+      high: 5.3
+      level: 95
+  notes: Univariate Cox. Second category relative to first following text on site and detection.
+  claim_id: PMC9883422.c40
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: treatment including surgery
+  object:
+    kind: measured_outcome
+    label: recurrence-free survival
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Treatment included surgery (no/yes) 142 2.5 (1.3-5.3) 0.010 0.7 (0.1-4.2) 0.786
+  comparison:
+    type: survival
+    comparator:
+      label: no surgery
+    adjusted_for:
+    - label: site
+    - label: T stage
+    - label: N stage
+    - label: vascular invasion
+    - label: lymphovascular invasion
+    - label: perineural invasion
+    - label: methylation detection
+  reported_stats:
+    hazard_ratio: 0.7
+    p_value: 0.786
+    ci:
+      low: 0.1
+      high: 4.2
+      level: 95
+  notes: Adjusted Cox, 24 events in reported n=108. Footnote omission count does not explain sample reduction. Second category
+    relative to first following text on site and detection.
+  claim_id: PMC9883422.c41
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: detectable plasma BCAT1 or IKZF1 methylation
+  object:
+    kind: measured_outcome
+    label: recurrence-free survival
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Methylated BCAT1/IKZF1 detected (no/yes) 142 3.1 (1.4-6.5) 0.004 2.6 (0.9-6.5) 0.049
+  comparison:
+    type: survival
+    comparator:
+      label: no detectable BCAT1 or IKZF1 methylation
+  reported_stats:
+    hazard_ratio: 3.1
+    p_value: 0.004
+    ci:
+      low: 1.4
+      high: 6.5
+      level: 95
+  notes: Univariate Cox. Second category relative to first following text on site and detection.
+  claim_id: PMC9883422.c42
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: detectable plasma BCAT1 or IKZF1 methylation
+  object:
+    kind: measured_outcome
+    label: recurrence-free survival
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Methylated BCAT1/IKZF1 detected (no/yes) 142 3.1 (1.4-6.5) 0.004 2.6 (0.9-6.5) 0.049
+  comparison:
+    type: survival
+    comparator:
+      label: no detectable BCAT1 or IKZF1 methylation
+    adjusted_for:
+    - label: site
+    - label: T stage
+    - label: N stage
+    - label: vascular invasion
+    - label: lymphovascular invasion
+    - label: perineural invasion
+    - label: surgery
+  reported_stats:
+    hazard_ratio: 2.6
+    p_value: 0.049
+    ci:
+      low: 0.9
+      high: 6.5
+      level: 95
+  notes: Adjusted Cox, 24 events in reported n=108. Footnote omission count does not explain sample reduction. P is significant
+    as reported despite CI including one. Sampling timing varied. Benefit of extra adjuvant therapy remains unknown.
+  claim_id: PMC9883422.c43
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: phenotype
+    label: age
+    id: EFO:0000246
+  object:
+    kind: measured_outcome
+    label: recurrence-free survival
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Age b 142 1.0 (1.0-1.1) 0.840 - -
+  comparison:
+    type: survival
+    comparator:
+      label: per year
+  reported_stats:
+    hazard_ratio: 1
+    p_value: 0.84
+    ci:
+      low: 1
+      high: 1.1
+      level: 95
+  notes: Univariate only. Differentiation available for 124.
+  claim_id: PMC9883422.c44
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: sex
+  object:
+    kind: measured_outcome
+    label: recurrence-free survival
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Female vs. male 142 2.2 (1.0-5.2) 0.053 - -
+  comparison:
+    type: survival
+    comparator:
+      label: female
+  reported_stats:
+    hazard_ratio: 2.2
+    p_value: 0.053
+    ci:
+      low: 1
+      high: 5.2
+      level: 95
+  notes: Univariate only. Differentiation available for 124.
+  claim_id: PMC9883422.c45
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: poor differentiation
+  object:
+    kind: measured_outcome
+    label: recurrence-free survival
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Differentiation (well or moderate vs. poor) 124 1.8 (0.7-4.2) 0.174 - -
+  comparison:
+    type: survival
+    comparator:
+      label: well or moderate
+  reported_stats:
+    hazard_ratio: 1.8
+    p_value: 0.174
+    ci:
+      low: 0.7
+      high: 4.2
+      level: 95
+  notes: Univariate only. Differentiation available for 124.
+  claim_id: PMC9883422.c46
+  context_id: ctx1
+- backed_by:
+  - e3
+  subject:
+    kind: measured_outcome
+    label: months from therapy completion to testing
+  object:
+    kind: measured_outcome
+    label: detectable plasma BCAT1 or IKZF1 methylation
+  predicate: differs_between
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Completed treatment and methylation testing 3.1 (1.9-5.4) 1.7 (1.2-2.3) 0.007
+  comparison:
+    type: two_group
+    comparator:
+      label: no detectable BCAT1 or IKZF1 methylation
+  reported_stats:
+    detected: 1.7
+    undetected: 3.1
+    p_value: 0.007
+  notes: Medians in 9 vs 24 recurrent cases. Other characteristics including treatment and invasion nonsignificant. Similar
+    threshold analysis reported without data.
+  claim_id: PMC9883422.c47
+  context_id: ctx1
+- backed_by:
+  - e3
+  subject:
+    kind: measured_outcome
+    label: months from testing to recurrence
+  object:
+    kind: measured_outcome
+    label: detectable plasma BCAT1 or IKZF1 methylation
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Methylation testing and CRC recurrence 19.7 (8.8-24.4) 4.7 (2.0-21.6) 0.065
+  comparison:
+    type: two_group
+    comparator:
+      label: no detectable BCAT1 or IKZF1 methylation
+  reported_stats:
+    detected: 4.7
+    undetected: 19.7
+    p_value: 0.065
+  notes: Medians in 9 vs 24 recurrent cases. Other characteristics including treatment and invasion nonsignificant. Similar
+    threshold analysis reported without data.
+  claim_id: PMC9883422.c48
+  context_id: ctx1
+discrepancies:
+- discrepancy_id: d1
+  kind: within_paper
+  statements:
+  - locator:
+      section: Abstract
+    quote: 'Methylated BCAT1/IKZF1 was detected in 19 of the 142 patients (13.4%) and was associated with a significant risk
+      of recurrence (hazard ratio [HR] 5.7, 95%CI: 1.9-17.3, p = 0.002).'
+  - locator:
+      section: Results
+      figure_or_table: Figure 1
+    quote: Circulating DNA methylated in BCAT1/IKZF1 was detected in 19 (13.2%) patients following completion of initial treatment
+      with curative‐intent.
+  claim_ids:
+  - PMC9883422.c02
