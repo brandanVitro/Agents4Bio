@@ -1,0 +1,851 @@
+schema_version: '0.4'
+paper_id: PMC13796102
+claims:
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: At baseline, mean body weight was 77.1 kg (SD 18.6) and mean BMI was 28.8 kg/m2 (SD 6.3). Mean BIA-derived Fat-Free
+      Mass Index was 16.6 kg/m2 (SD 2.0) and Fat Mass Index was 12.2 kg/m2 (SD 4.8); corresponding standardized values (SD
+      Scores) were +0.32 (SD 1.23) and +0.46 (SD 1.26), respectively, indicating values within the normal reference range.
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Baseline body composition indices
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Women receiving FEC-T
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    fat_free_mass_index_kg_m2: 16.6
+    fat_mass_index_kg_m2: 12.2
+    ffmi_sds: 0.32
+    fmi_sds: 0.46
+  notes: Both within reference range. Authors use kg per square meter in Results. During therapy hydration changes precluded
+    composition estimates.
+  claim_id: PMC13796102.c01
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    quote: 'Mean weight from baseline to after cycle six showed a net gain of 1.86 kg (SD 3.23), with marked inter-patient
+      heterogeneity: 21 patients gained weight (up to +6.5 kg) while the remainder lost weight (up to −7.0 kg).'
+  rests_on: text
+  subject:
+    kind: measured_outcome
+    label: Body weight change through cycle six
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Women receiving FEC-T
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    mean_kg: 1.86
+    sd_kg: 3.23
+    number_gaining: 21
+  notes: Individual changes ranged from loss of 7.0 to gain of 6.5 kg.
+  claim_id: PMC13796102.c02
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    quote: The mean Standardized Resistance at baseline was +0.35 (SD 1.03; 95% CI −0.02-0.72) which was not significantly
+      different from the reference population (one sample t-test, t(31) = 1.92, p = 0.06).
+  rests_on: text
+  subject:
+    kind: measured_outcome
+    label: Standardized resistance
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Before chemotherapy
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.06
+    mean_sds: 0.35
+    ci:
+      low: -0.02
+      high: 0.72
+      level: 95
+  notes: One-sample test on standardized scores. No concurrent control group.
+  comparison:
+    type: two_group
+    comparator:
+      label: Healthy device-specific reference mean
+  claim_id: PMC13796102.c03
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: Statistically significant changes in standardized values over time were observed for SR50 (ANOVA F 3.138, p < 0.01),
+      SX50 (ANOVA F 11.299, p < 0.001), SImpR (ANOVA F 13.246, p < 0.001) and SPhA (ANOVA F 11.815, p < 0.001).
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Standardized resistance
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Successive chemotherapy visits
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value:
+      value: 0.01
+      relation: below
+    anova_f: 3.138
+  notes: Repeated-measures omnibus test. 32 observations per visit except 31 at visit five and 30 at visit seven. Results
+    identify visit five as the first significant difference from baseline. Earlier changes in resistance, reactance and ratio
+    described as nonsignificant.
+  comparison:
+    type: time_course
+    time:
+      label: Before first cycle to three weeks after final cycle
+  claim_id: PMC13796102.c04
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    quote: Four women had Standardized Resistance values below the lower reference limit of −2 SDS at cycle six.
+  rests_on: text
+  subject:
+    kind: measured_outcome
+    label: Standardized resistance below reference limits at cycle six
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Women receiving FEC-T
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    number: 4
+  notes: Reference limits ±2 SD. Graphical abstract uses 32 but the final measurement has 30 observations.
+  claim_id: PMC13796102.c05
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    quote: The mean Standardized Reactance at baseline was −0.38 (SD 1.09; 95% CI −0.77-0.01) which was not significantly
+      different from the reference population (one sample t-test, t(31) = 1.97, p = 0.06).
+  rests_on: text
+  subject:
+    kind: measured_outcome
+    label: Standardized reactance
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Before chemotherapy
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.06
+    mean_sds: -0.38
+    ci:
+      low: -0.77
+      high: 0.01
+      level: 95
+  notes: One-sample test on standardized scores. No concurrent control group.
+  comparison:
+    type: two_group
+    comparator:
+      label: Healthy device-specific reference mean
+  claim_id: PMC13796102.c06
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: Statistically significant changes in standardized values over time were observed for SR50 (ANOVA F 3.138, p < 0.01),
+      SX50 (ANOVA F 11.299, p < 0.001), SImpR (ANOVA F 13.246, p < 0.001) and SPhA (ANOVA F 11.815, p < 0.001).
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Standardized reactance
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Successive chemotherapy visits
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    anova_f: 11.299
+  notes: Repeated-measures omnibus test. 32 observations per visit except 31 at visit five and 30 at visit seven. Results
+    identify visit five as the first significant difference from baseline. Earlier changes in resistance, reactance and ratio
+    described as nonsignificant.
+  comparison:
+    type: time_course
+    time:
+      label: Before first cycle to three weeks after final cycle
+  claim_id: PMC13796102.c07
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    quote: Eleven women had Standardized Reactance values below the lower reference limit of −2 SDS at cycle six.
+  rests_on: text
+  subject:
+    kind: measured_outcome
+    label: Standardized reactance below reference limits at cycle six
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Women receiving FEC-T
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    number: 11
+  notes: Reference limits ±2 SD. Graphical abstract uses 32 but the final measurement has 30 observations.
+  claim_id: PMC13796102.c08
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    quote: The mean Standardized Impedance Ratio was 0.28 (SD 1.11; 95% CI −0.17-0.68) which was not significantly different
+      from the reference population (one sample t-test, t(31) = 1.43, p = 0.17).
+  rests_on: text
+  subject:
+    kind: measured_outcome
+    label: Standardized impedance ratio
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Before chemotherapy
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.17
+    mean_sds: 0.28
+    ci:
+      low: -0.17
+      high: 0.68
+      level: 95
+  notes: One-sample test on standardized scores. No concurrent control group.
+  comparison:
+    type: two_group
+    comparator:
+      label: Healthy device-specific reference mean
+  claim_id: PMC13796102.c09
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: Statistically significant changes in standardized values over time were observed for SR50 (ANOVA F 3.138, p < 0.01),
+      SX50 (ANOVA F 11.299, p < 0.001), SImpR (ANOVA F 13.246, p < 0.001) and SPhA (ANOVA F 11.815, p < 0.001).
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Standardized impedance ratio
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Successive chemotherapy visits
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    anova_f: 13.246
+  notes: Repeated-measures omnibus test. 32 observations per visit except 31 at visit five and 30 at visit seven. Results
+    identify visit five as the first significant difference from baseline. Earlier changes in resistance, reactance and ratio
+    described as nonsignificant.
+  comparison:
+    type: time_course
+    time:
+      label: Before first cycle to three weeks after final cycle
+  claim_id: PMC13796102.c10
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    quote: Thirteen women had Standardized Impedance Ratio values above the upper reference limit of 2 SDS at cycle six.
+  rests_on: text
+  subject:
+    kind: measured_outcome
+    label: Standardized impedance ratio above reference limits at cycle six
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Women receiving FEC-T
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    number: 13
+  notes: Reference limits ±2 SD. Graphical abstract uses 32 but the final measurement has 30 observations.
+  claim_id: PMC13796102.c11
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    quote: The mean Standardized Phase Angle was −0.77 (SD 1.11; 95% CI −1.17 to −0.37), which was significantly lower than
+      the reference population (one-sample t-test, t(31) = − 3.92, p < 0.001).
+  rests_on: text
+  subject:
+    kind: measured_outcome
+    label: Standardized phase angle
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Before chemotherapy
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    mean_sds: -0.77
+    ci:
+      low: -1.17
+      high: -0.37
+      level: 95
+  notes: One-sample test on standardized scores. No concurrent control group.
+  comparison:
+    type: two_group
+    comparator:
+      label: Healthy device-specific reference mean
+  claim_id: PMC13796102.c12
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: Statistically significant changes in standardized values over time were observed for SR50 (ANOVA F 3.138, p < 0.01),
+      SX50 (ANOVA F 11.299, p < 0.001), SImpR (ANOVA F 13.246, p < 0.001) and SPhA (ANOVA F 11.815, p < 0.001).
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Standardized phase angle
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Successive chemotherapy visits
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    anova_f: 11.815
+  notes: Repeated-measures omnibus test. 32 observations per visit except 31 at visit five and 30 at visit seven. Results
+    identify visit five as the first significant difference from baseline. Earlier changes in resistance, reactance and ratio
+    described as nonsignificant.
+  comparison:
+    type: time_course
+    time:
+      label: Before first cycle to three weeks after final cycle
+  claim_id: PMC13796102.c13
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    quote: By cycle six, seventeen women had Standardized Phase Angle values below the lower reference limit of −2 SDS.
+  rests_on: text
+  subject:
+    kind: measured_outcome
+    label: Standardized phase angle below reference limits at cycle six
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Women receiving FEC-T
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    number: 17
+  notes: Reference limits ±2 SD. Graphical abstract uses 32 but the final measurement has 30 observations.
+  claim_id: PMC13796102.c14
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: Thereafter, Standardized Phase Angle followed the same pattern as Standardized Reactance, becoming significantly
+      different from baseline at timepoint 5 (after the fourth cycle) (P < 0.001). The mean decline from baseline to cycle
+      six was 1.41 SD Scores (SD 1.05; range −3.02 to +0.34), equivalent to a 10.3% reduction in raw Phase Angle (degrees).
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Standardized phase angle
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Cycle six
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    mean_change_sds: -1.41
+    sd_sds: 1.05
+    decline_percent: 10.3
+    stars: 1
+    read_from_figure: true
+  notes: Magnitude taken from text. A single star in Figure 1 denotes P below 0.05. Prediction of treatment toxicity and time
+    to recovery remain unresolved.
+  comparison:
+    type: two_group
+    comparator:
+      label: Pretreatment
+  claim_id: PMC13796102.c15
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    quote: Mean phase angle fell from 4.89° at baseline to 4.25° at cycle 5 and 4.28° at cycle 6, because Xc/H fell proportionally
+      more (21%) than R/H (9%).
+  rests_on: text
+  subject:
+    kind: measured_outcome
+    label: Phase angle trajectory in vector analysis
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Women receiving FEC-T
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    baseline_degrees: 4.89
+    cycle5_degrees: 4.25
+    cycle6_degrees: 4.28
+  notes: Height-normalized reactance fell 21% and resistance 9%. The authors interpret the shifts as compatible with fluid
+    gain and possible tissue loss.
+  claim_id: PMC13796102.c16
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Figure 3
+    quote: Scatter plot with six vectors and corresponding 95% confidence ellipses representing the mean changes in R/H and
+      Xc/H from time point 1. An ellipse that excludes zero is a significant change - P values given in figure.
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Height-normalized resistance and reactance vector
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Timepoint 2
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.055
+    read_from_figure: true
+    paired_n: 32
+    threshold_p: 0.0045
+  notes: Paired Hotelling test. Raw P in panel. Bonferroni threshold 0.0045. Timepoint 3 meets only the uncorrected threshold.
+  comparison:
+    type: two_group
+    comparator:
+      label: Pretreatment
+  claim_id: PMC13796102.c17
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Figure 3
+    quote: The impedance vector moved progressively downward and to the left from baseline to cycle 5 and then stabilized,
+      with a significant shift from baseline by cycle 2 (p = 0.011) and the largest steps between cycles 3 and 5. Mean phase
+      angle fell from 4.89° at baseline to 4.25° at cycle 5 and 4.28° at cycle 6, because Xc/H fell proportionally more (21%)
+      than R/H (9%). With Bonferroni correction for multiple comparisons (p < 0.0045), the changes from baseline at cycles
+      3 to 6 and the cycle 3 to 4 and 4 to 5 steps remain significant.
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Height-normalized resistance and reactance vector
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Timepoint 3
+  direction: decrease
+  significance: nominal
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.011
+    read_from_figure: true
+    paired_n: 32
+    threshold_p: 0.0045
+  notes: Paired Hotelling test. Raw P in panel. Bonferroni threshold 0.0045. Timepoint 3 meets only the uncorrected threshold.
+  comparison:
+    type: two_group
+    comparator:
+      label: Pretreatment
+  claim_id: PMC13796102.c18
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Figure 3
+    quote: The impedance vector moved progressively downward and to the left from baseline to cycle 5 and then stabilized,
+      with a significant shift from baseline by cycle 2 (p = 0.011) and the largest steps between cycles 3 and 5. Mean phase
+      angle fell from 4.89° at baseline to 4.25° at cycle 5 and 4.28° at cycle 6, because Xc/H fell proportionally more (21%)
+      than R/H (9%). With Bonferroni correction for multiple comparisons (p < 0.0045), the changes from baseline at cycles
+      3 to 6 and the cycle 3 to 4 and 4 to 5 steps remain significant.
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Height-normalized resistance and reactance vector
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Timepoint 4
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    read_from_figure: true
+    paired_n: 32
+    threshold_p: 0.0045
+  notes: Paired Hotelling test. Raw P in panel. Bonferroni threshold 0.0045. Timepoint 3 meets only the uncorrected threshold.
+  comparison:
+    type: two_group
+    comparator:
+      label: Pretreatment
+  claim_id: PMC13796102.c19
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Figure 3
+    quote: The impedance vector moved progressively downward and to the left from baseline to cycle 5 and then stabilized,
+      with a significant shift from baseline by cycle 2 (p = 0.011) and the largest steps between cycles 3 and 5. Mean phase
+      angle fell from 4.89° at baseline to 4.25° at cycle 5 and 4.28° at cycle 6, because Xc/H fell proportionally more (21%)
+      than R/H (9%). With Bonferroni correction for multiple comparisons (p < 0.0045), the changes from baseline at cycles
+      3 to 6 and the cycle 3 to 4 and 4 to 5 steps remain significant.
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Height-normalized resistance and reactance vector
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Timepoint 5
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    read_from_figure: true
+    paired_n: 31
+    threshold_p: 0.0045
+  notes: Paired Hotelling test. Raw P in panel. Bonferroni threshold 0.0045. Timepoint 3 meets only the uncorrected threshold.
+  comparison:
+    type: two_group
+    comparator:
+      label: Pretreatment
+  claim_id: PMC13796102.c20
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Figure 3
+    quote: The impedance vector moved progressively downward and to the left from baseline to cycle 5 and then stabilized,
+      with a significant shift from baseline by cycle 2 (p = 0.011) and the largest steps between cycles 3 and 5. Mean phase
+      angle fell from 4.89° at baseline to 4.25° at cycle 5 and 4.28° at cycle 6, because Xc/H fell proportionally more (21%)
+      than R/H (9%). With Bonferroni correction for multiple comparisons (p < 0.0045), the changes from baseline at cycles
+      3 to 6 and the cycle 3 to 4 and 4 to 5 steps remain significant.
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Height-normalized resistance and reactance vector
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Timepoint 6
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    read_from_figure: true
+    paired_n: 32
+    threshold_p: 0.0045
+  notes: Paired Hotelling test. Raw P in panel. Bonferroni threshold 0.0045. Timepoint 3 meets only the uncorrected threshold.
+  comparison:
+    type: two_group
+    comparator:
+      label: Pretreatment
+  claim_id: PMC13796102.c21
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Figure 3
+    quote: The impedance vector moved progressively downward and to the left from baseline to cycle 5 and then stabilized,
+      with a significant shift from baseline by cycle 2 (p = 0.011) and the largest steps between cycles 3 and 5. Mean phase
+      angle fell from 4.89° at baseline to 4.25° at cycle 5 and 4.28° at cycle 6, because Xc/H fell proportionally more (21%)
+      than R/H (9%). With Bonferroni correction for multiple comparisons (p < 0.0045), the changes from baseline at cycles
+      3 to 6 and the cycle 3 to 4 and 4 to 5 steps remain significant.
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Height-normalized resistance and reactance vector
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Timepoint 7
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    read_from_figure: true
+    paired_n: 30
+    threshold_p: 0.0045
+  notes: Paired Hotelling test. Raw P in panel. Bonferroni threshold 0.0045. Timepoint 3 meets only the uncorrected threshold.
+  comparison:
+    type: two_group
+    comparator:
+      label: Pretreatment
+  claim_id: PMC13796102.c22
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Figure 2
+    quote: The impedance vector moved progressively downward and to the left from baseline to cycle 5 and then stabilized,
+      with a significant shift from baseline by cycle 2 (p = 0.011) and the largest steps between cycles 3 and 5. Mean phase
+      angle fell from 4.89° at baseline to 4.25° at cycle 5 and 4.28° at cycle 6, because Xc/H fell proportionally more (21%)
+      than R/H (9%). With Bonferroni correction for multiple comparisons (p < 0.0045), the changes from baseline at cycles
+      3 to 6 and the cycle 3 to 4 and 4 to 5 steps remain significant.
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Height-normalized bioimpedance vector
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Successive treatment cycles
+  direction: decrease
+  significance: significant
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  notes: Downward and leftward movement to cycle five then stabilization. Steps from cycles three to four and four to five
+    retained significance after Bonferroni correction.
+  comparison:
+    type: time_course
+    time:
+      label: Baseline through six cycles
+  claim_id: PMC13796102.c23
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Discussion
+    quote: Secondly, only seven of the participants who completed all six cycles developed severe chemotoxicities (CTC Grade
+      III or above), so the study was insufficiently powered to examine whether impedance measures differ between those with
+      and without toxicities.
+  rests_on: text
+  subject:
+    kind: measured_outcome
+    label: Grade III or higher chemotherapy toxicity
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Six-cycle completers
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    number: 7
+  notes: Insufficient events to assess prediction.
+  claim_id: PMC13796102.c24
+  context_id: ctx1
+discrepancies:
+- discrepancy_id: PMC13796102.d01
+  kind: within_paper
+  statements:
+  - locator:
+      section: Methods
+    quote: Resistance values were recorded across 19 frequencies (1, 1.5, 2, 3, 5, 7.5, 10, 15, 20, 30, 50, 75, 100, 150,
+      200, 300, 500, 750, and 1,000 kHz) at 100 mA to the nearest 0.1 Ω; resistance and reactance at 50 kHz were used for
+      all analyses.
+  - locator:
+      section: Results
+      figure_or_table: Figure 1
+    quote: Standardized resistance at 50 Hz (SR50) and reactance at 50 Hz (SXC50) are shown in the left-hand panel, and standardized
+      impedance ratio (SImpR) and standardized phase angle (SPhA) in the right-hand panel.
+  claim_ids:
+  - PMC13796102.c04
+  - PMC13796102.c07
+- discrepancy_id: PMC13796102.d02
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: Thereafter, Standardized Impedance Ratio showed a modest, non-significant upward trend over timepoints 2-to 4 (the
+      first three cycles) before rising significantly below baseline at timepoint 5 (after the fourth cycle) (p < 0.001),
+      remaining increased thereafter.
+  - locator:
+      section: Discussion
+    quote: The measurements were made prospectively to capture changes in impedance measures with each successive cycle of
+      chemotherapy and revealed the progressive increase in the standardized values of Impedance Ratio, accompanied by a progressive
+      decrease in resistance, reactance, and Phase Angle with successive cycles of chemotherapy.
+  claim_ids:
+  - PMC13796102.c10
+- discrepancy_id: PMC13796102.d03
+  kind: within_paper
+  statements:
+  - locator:
+      section: Abstract
+    quote: With successive chemotherapy cycles, Standardized Phase Angle declined significantly after the third cycle (mean
+      decrease 1.41 SD, −10.3%; p < 0.001).
+  - locator:
+      section: Results
+    quote: Thereafter, Standardized Phase Angle followed the same pattern as Standardized Reactance, becoming significantly
+      different from baseline at timepoint 5 (after the fourth cycle) (P < 0.001).
+  claim_ids:
+  - PMC13796102.c13
+  - PMC13796102.c15
+- discrepancy_id: PMC13796102.d04
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: Thereafter, Standardized Resistance showed a modest, non-significant downward trend over timepoints 2 to 4 (the
+      first three cycles) before falling significantly below baseline at timepoint 5 (after the fourth cycle) (p < 0.05),
+      remaining mildly reduced thereafter.
+  - read_from_figure: true
+    quote: The resistance series has a star at timepoint six but none at five.
+    locator:
+      section: Results
+      figure_or_table: Figure 1
+  claim_ids:
+  - PMC13796102.c04
+- discrepancy_id: PMC13796102.d05
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: BIA measurements were unavailable at two time points for one patient, and one patient completed only five cycles
+      of treatment; the results therefore represent those patients who completed five or six chemotherapy cycles with complete
+      BIA data at each timepoint (n = 32 for timepoints 1, 2, 3, 4, 6; n = 31 at timepoint 5; n = 30 at timepoint 7).
+  - read_from_figure: true
+    quote: The graphical summary uses 32 as the denominator for all four cycle-six outlier counts.
+    locator:
+      section: Graphical abstract
+      figure_or_table: Graphical abstract
+  claim_ids:
+  - PMC13796102.c05
+  - PMC13796102.c08
+  - PMC13796102.c11
+  - PMC13796102.c14
+- discrepancy_id: PMC13796102.d06
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: The mean Standardized Phase Angle was −0.77 (SD 1.11; 95% CI −1.17 to −0.37), which was significantly lower than
+      the reference population (one-sample t-test, t(31) = − 3.92, p < 0.001).
+  - read_from_figure: true
+    quote: At baseline the left panel shows resistance above zero and reactance near zero. In the right panel the phase angle
+      marker lies near minus 0.4, unlike the reported minus 0.77.
+    locator:
+      section: Results
+      figure_or_table: Figure 1
+  claim_ids:
+  - PMC13796102.c03
+  - PMC13796102.c06
+  - PMC13796102.c12
+  - PMC13796102.c15

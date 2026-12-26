@@ -1,0 +1,47 @@
+schema_version: '0.4'
+paper_id: PMC13865077
+models: []
+contexts:
+- context_id: ctx1
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: breast
+    id: UBERON:0000310
+  cell_type: []
+  model_system: human_in_vivo
+  sex: mixed
+  age_or_stage: Age strata 20–30 through over 70
+  strain_or_population: Lautoka Hospital, Fiji, diagnoses during 2025 followed through June 2026
+  disease_state:
+    kind: disease
+    label: breast cancer
+    id: MONDO:0007254
+experiments:
+- experiment_id: e1
+  locator: Tables 1–5 and Figure 1
+  assay: UNRESOLVED:Clinical and pathology record review
+  design: retrospective_cohort
+  context_id: ctx1
+  reported_n: 86
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: e2
+  locator: Table 4, operated patients
+  assay: UNRESOLVED:Postoperative record review
+  design: retrospective_cohort
+  context_id: ctx1
+  reported_n: 50
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: e3
+  locator: Figures 2–3 and Table 6, source cohort with incomplete grading
+  assay: OBI:0200194
+  design: retrospective_cohort
+  context_id: ctx1
+  reported_n: 86
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited

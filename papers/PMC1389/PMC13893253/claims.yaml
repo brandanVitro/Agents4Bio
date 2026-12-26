@@ -1,0 +1,1568 @@
+schema_version: '0.4'
+paper_id: PMC13893253
+claims:
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: Of the 39 patients eligible, 7 enrolled in the TRE arm of the trial. Four additional participants, one in a diet
+      quality with TRE arm, and three in a control arm, were enrolled under an earlier version of the protocol. Following
+      modifications in response to recruitment challenges, these arms were discontinued, and the current manuscript reports
+      outcomes only for participants enrolled in the single-arm TRE protocol alongside historic controls. This reflects an
+      enrollment rate of 18% (CI 8%, 34%) which is higher than our a priori hypothesis of 15% enrollment and was not statistically
+      different from the a priori value for feasibility (p = 0.734) (Table 3).
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Enrollment proportion
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Eligible cohort
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.734
+    numerator: 7
+    denominator: 39
+    percent: 18
+    ci:
+      low: 0.08
+      high: 0.34
+      level: 95
+  notes: Exact binomial test. Four enrollees in earlier arms excluded. Recruitment volume insufficient to reach the single-site
+    target of 18.
+  comparison:
+    type: two_group
+    comparator:
+      label: 15% feasibility target
+  claim_id: PMC13893253.c01
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: The retention rate was 86% (6/7) of participants, exceeding our a priori hypothesis of 80% (p = 1.000) (Table 3).
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Completion proportion
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Enrolled cohort
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 1
+    numerator: 6
+    denominator: 7
+    percent: 86
+  notes: Printed CI has reversed bounds and is omitted. One withdrawal before treatment.
+  comparison:
+    type: two_group
+    comparator:
+      label: 80% retention target
+  claim_id: PMC13893253.c02
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Figure 2
+    quote: 'Participants following TRE demonstrated high self-reported adherence to the TRE window (6.23 days/week; SD: 0.91)
+      with an overall adherence rate of 89% (Figure 2), indicating acceptability of the TRE regimen.'
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Self-reported adherence
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Time-restricted eating
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    days_per_week: 6.23
+    sd: 0.91
+    percent: 89
+  notes: No prespecified adherence cutoff. Two qualitative interviews suggested satisfaction and some scheduling difficulty.
+  claim_id: PMC13893253.c03
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Preoccupation with food 6 24.83 (22.59, 27.08) 22.5 (18.37, 26.63) −2.33 (−5.12, 0.46) 0.084 −0.878
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Food preoccupation score
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Week 12 in intervention arm
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.084
+    mean_change: -2.33
+    ci:
+      low: -5.12
+      high: 0.46
+      level: 95
+  notes: Paired, exploratory and uncorrected. Concurrent chemotherapy precludes attribution to diet.
+  comparison:
+    type: two_group
+    comparator:
+      label: Baseline
+  claim_id: PMC13893253.c04
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Planning and preparation 6 17.5 (14.55, 20.45) 20.33 (16.91, 23.76) 2.83 (0.80, 4.87) 0.016* 1.460
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Diet planning and preparation score
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Week 12 in intervention arm
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.016
+    mean_change: 2.83
+    ci:
+      low: 0.8
+      high: 4.87
+      level: 95
+  notes: Paired, exploratory and uncorrected. Concurrent chemotherapy precludes attribution to diet.
+  comparison:
+    type: two_group
+    comparator:
+      label: Baseline
+  claim_id: PMC13893253.c05
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Total percentage 6 0.75 (0.66, 0.83) 0.75 (0.66, 0.84) 0.005 (−0.0384, 0.0484) 0.779 0.121
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Diet satisfaction proportion
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Week 12 in intervention arm
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.779
+    mean_change: 0.005
+    ci:
+      low: -0.0384
+      high: 0.0484
+      level: 95
+  notes: Paired, exploratory and uncorrected. Concurrent chemotherapy precludes attribution to diet. Both visits 75%, above
+    the 70% target.
+  comparison:
+    type: two_group
+    comparator:
+      label: Baseline
+  claim_id: PMC13893253.c06
+  context_id: ctx1
+- backed_by:
+  - e4
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: Body Weight, kg 18 75.24(68.16, 82.32) 72.88(65.49, 80.27) −2.36(−4.79, 0.07) 0.054 −1.021 80.89(67.32, 94.44)
+      80.07(67.51, 92.62) −0.82(−2.93, 1.30) 0.414 −0.245 0.326 −0.507
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: body weight
+    id: EFO:0004338
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Week 12 in intervention arm
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.054
+    mean_change: -2.36
+    ci:
+      low: -4.79
+      high: 0.07
+      level: 95
+  notes: Paired, exploratory and uncorrected. Concurrent chemotherapy precludes attribution to diet. Kilograms.
+  comparison:
+    type: two_group
+    comparator:
+      label: Baseline
+  claim_id: PMC13893253.c07
+  context_id: ctx1
+- backed_by:
+  - e4
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: BMI, kg/m2 18 27.48(25.08, 29.89) 26.63(23.68, 29.58) −0.85(−1.70, 0.00) 0.049* −1.053 29.27(24.26, 34.28) 28.94(24.30,
+      33.58) −0.33(−1.14, 0.48) 0.389 −0.259 0.377 −0.454
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: body mass index
+    id: EFO:0004340
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Week 12 in intervention arm
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.049
+    mean_change: -0.85
+    ci:
+      low: -1.7
+      high: 0
+      level: 95
+  notes: Paired, exploratory and uncorrected. Concurrent chemotherapy precludes attribution to diet. kg/m². Upper interval
+    rounded to zero, P as printed.
+  comparison:
+    type: two_group
+    comparator:
+      label: Baseline
+  claim_id: PMC13893253.c08
+  context_id: ctx1
+- backed_by:
+  - e4
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: Whole body lean mass, kg 6 44.08(40.52, 47.65) 43.37(40.52, 46.22) −0.71(−1.66, 0.24) 0.113 −0.784 - - - - - -
+      -
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: lean body mass
+    id: EFO:0004995
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Week 12 in intervention arm
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.113
+    mean_change: -0.71
+    ci:
+      low: -1.66
+      high: 0.24
+      level: 95
+  notes: Paired, exploratory and uncorrected. Concurrent chemotherapy precludes attribution to diet. Kilograms.
+  comparison:
+    type: two_group
+    comparator:
+      label: Baseline
+  claim_id: PMC13893253.c09
+  context_id: ctx1
+- backed_by:
+  - e4
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: Visceral fat mass, g 6 625.33(269.78, 980.88) 535.5(252.12, 818.88) −89.83(−256.68, 77.02) 0.225 −0.565 - - - -
+      - - -
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Visceral fat mass in grams
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Week 12 in intervention arm
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.225
+    mean_change: -89.83
+    ci:
+      low: -256.68
+      high: 77.02
+      level: 95
+  notes: Paired, exploratory and uncorrected. Concurrent chemotherapy precludes attribution to diet.
+  comparison:
+    type: two_group
+    comparator:
+      label: Baseline
+  claim_id: PMC13893253.c10
+  context_id: ctx1
+- backed_by:
+  - e5
+  locator:
+    section: Results
+    figure_or_table: Table 6
+    quote: Fasting Insulin, μIU/mL 6 8.63 (4.45, 12,81) 11.837 (5.36, 18.31) 3.2 (−1.02, 7.42) 0.109 0.795
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Fasting insulin in μIU/mL
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Week 12 in intervention arm
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.109
+    mean_change: 3.2
+    ci:
+      low: -1.02
+      high: 7.42
+      level: 95
+  notes: Paired, exploratory and uncorrected. Concurrent chemotherapy precludes attribution to diet.
+  comparison:
+    type: two_group
+    comparator:
+      label: Baseline
+  claim_id: PMC13893253.c11
+  context_id: ctx1
+- backed_by:
+  - e5
+  locator:
+    section: Results
+    figure_or_table: Table 6
+    quote: Hemoglobin A1c, % 6 5.38 (5.18, 5.59) 5.68 (5.27, 6.10) 0.3 (0.03, 0.57) 0.037* 1.150
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: HbA1c measurement
+    id: EFO:0004541
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Week 12 in intervention arm
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.037
+    mean_change: 0.3
+    ci:
+      low: 0.03
+      high: 0.57
+      level: 95
+  notes: Paired, exploratory and uncorrected. Concurrent chemotherapy precludes attribution to diet. Percentage points.
+  comparison:
+    type: two_group
+    comparator:
+      label: Baseline
+  claim_id: PMC13893253.c12
+  context_id: ctx1
+- backed_by:
+  - e5
+  locator:
+    section: Results
+    figure_or_table: Table 6
+    quote: HOMA-IR 6 38.34 (15.33, 61.35) 52.51 (19.76, 85.26) 14.17 (−5.95, 34.29) 0.130 0.739
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: HOMA-IR
+    id: EFO:0004501
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Week 12 in intervention arm
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.13
+    mean_change: 14.17
+    ci:
+      low: -5.95
+      high: 34.29
+      level: 95
+  notes: Paired, exploratory and uncorrected. Concurrent chemotherapy precludes attribution to diet.
+  comparison:
+    type: two_group
+    comparator:
+      label: Baseline
+  claim_id: PMC13893253.c13
+  context_id: ctx1
+- backed_by:
+  - e5
+  locator:
+    section: Results
+    figure_or_table: Table 6
+    quote: QUICKI 6 0.35 (0.32, 0.38) 0.34 (0.30, 0.37) −0.01 (−0.04, 0.01) 0.225 −0.566
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: QUICKI
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Week 12 in intervention arm
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.225
+    mean_change: -0.01
+    ci:
+      low: -0.04
+      high: 0.01
+      level: 95
+  notes: Paired, exploratory and uncorrected. Concurrent chemotherapy precludes attribution to diet.
+  comparison:
+    type: two_group
+    comparator:
+      label: Baseline
+  claim_id: PMC13893253.c14
+  context_id: ctx1
+- backed_by:
+  - e5
+  locator:
+    section: Results
+    figure_or_table: Table 6
+    quote: Fasting Triglycerides, mg/dL 6 87.33 (70.95, 103.72) 112.5 (78.91, 146.09) 25.17 (−17.63, 67.97) 0.191 0.617
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Fasting triglycerides in mg/dL
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Week 12 in intervention arm
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.191
+    mean_change: 25.17
+    ci:
+      low: -17.63
+      high: 67.97
+      level: 95
+  notes: Paired, exploratory and uncorrected. Concurrent chemotherapy precludes attribution to diet.
+  comparison:
+    type: two_group
+    comparator:
+      label: Baseline
+  claim_id: PMC13893253.c15
+  context_id: ctx1
+- backed_by:
+  - e5
+  locator:
+    section: Results
+    figure_or_table: Table 6
+    quote: Fasting Total Cholesterol, mg/dL 6 208.17 (181.89, 234.44) 196 (151.97, 240,03) −12.17 (−41.67, 17.34) 0.338 −0.433
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Fasting cholesterol in mg/dL
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Week 12 in intervention arm
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.338
+    mean_change: -12.17
+    ci:
+      low: -41.67
+      high: 17.34
+      level: 95
+  notes: Paired, exploratory and uncorrected. Concurrent chemotherapy precludes attribution to diet.
+  comparison:
+    type: two_group
+    comparator:
+      label: Baseline
+  claim_id: PMC13893253.c16
+  context_id: ctx1
+- backed_by:
+  - e5
+  locator:
+    section: Results
+    figure_or_table: Table 6
+    quote: Fasting LDL, mg/dL 6 122.17 (99.82, 144.51) 130 (93.58, 166.42) 7.83 (−10.8, 26.47) 0.329 0.441
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Fasting LDL in mg/dL
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Week 12 in intervention arm
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.329
+    mean_change: 7.83
+    ci:
+      low: -10.8
+      high: 26.47
+      level: 95
+  notes: Paired, exploratory and uncorrected. Concurrent chemotherapy precludes attribution to diet.
+  comparison:
+    type: two_group
+    comparator:
+      label: Baseline
+  claim_id: PMC13893253.c17
+  context_id: ctx1
+- backed_by:
+  - e5
+  locator:
+    section: Results
+    figure_or_table: Table 6
+    quote: Fasting HDL, mg/dL 6 67 (51.59, 82.41) 44 (34.83, 52.17) −23 (−32.55, −13.45) 0.002* −2.528
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: HDL cholesterol change measurement
+    id: EFO:0007805
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Week 12 in intervention arm
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.002
+    mean_change: -23
+    ci:
+      low: -32.55
+      high: -13.45
+      level: 95
+  notes: Paired, exploratory and uncorrected. Concurrent chemotherapy precludes attribution to diet. mg/dL.
+  comparison:
+    type: two_group
+    comparator:
+      label: Baseline
+  claim_id: PMC13893253.c18
+  context_id: ctx1
+- backed_by:
+  - e5
+  locator:
+    section: Results
+    figure_or_table: Table 6
+    quote: hsCRP, mg/dL 6 3.78 (0.42, 7.15) 4.42 (1.46, 7.37) 0.63 (−1.98, 3.24) 0.560 0.255
+  rests_on: both
+  subject:
+    kind: protein
+    label: CRP
+    id: ENSG00000132693
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Week 12 in intervention arm
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.56
+    mean_change: 0.63
+    ci:
+      low: -1.98
+      high: 3.24
+      level: 95
+  notes: Paired, exploratory and uncorrected. Concurrent chemotherapy precludes attribution to diet. High-sensitivity CRP
+    in mg/dL.
+  comparison:
+    type: two_group
+    comparator:
+      label: Baseline
+  claim_id: PMC13893253.c19
+  context_id: ctx1
+- backed_by:
+  - e5
+  locator:
+    section: Results
+    figure_or_table: Table 6
+    quote: TNF-alpha, pg/dL 6 1.76 (1.65, 1.87) 1.87 (1.61, 2.12) 0.12 (−0.20, 0.42) 0.401 0.374
+  rests_on: both
+  subject:
+    kind: protein
+    label: TNF
+    id: ENSG00000232810
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Week 12 in intervention arm
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.401
+    mean_change: 0.12
+    ci:
+      low: -0.2
+      high: 0.42
+      level: 95
+  notes: Paired, exploratory and uncorrected. Concurrent chemotherapy precludes attribution to diet. TNF-alpha in pg/dL as
+    printed.
+  comparison:
+    type: two_group
+    comparator:
+      label: Baseline
+  claim_id: PMC13893253.c20
+  context_id: ctx1
+- backed_by:
+  - e6
+  locator:
+    section: Results
+    figure_or_table: Table 6
+    quote: Total Calories 6 1356.33 (945.95, 1766.71) 1449.50 (826.33, 2072.67) 93.17 (−165.74, 352.07) 0.397 0.378
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Calorie intake
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Week 12 in intervention arm
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.397
+    mean_change: 93.17
+    ci:
+      low: -165.74
+      high: 352.07
+      level: 95
+  notes: Paired, exploratory and uncorrected. Concurrent chemotherapy precludes attribution to diet.
+  comparison:
+    type: two_group
+    comparator:
+      label: Baseline
+  claim_id: PMC13893253.c21
+  context_id: ctx1
+- backed_by:
+  - e7
+  locator:
+    section: Results
+    figure_or_table: Table 6
+    quote: Physical Activity 5 5842.41 (2590.2, 9094.61) 5464.04 (1999.68, 8928.39) −378.37 (−1239.62, 482.89) 0.290 −0.545
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Step count
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Week 12 in intervention arm
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.29
+    mean_change: -378.37
+    ci:
+      low: -1239.62
+      high: 482.89
+      level: 95
+  notes: Paired, exploratory and uncorrected. Concurrent chemotherapy precludes attribution to diet.
+  comparison:
+    type: two_group
+    comparator:
+      label: Baseline
+  claim_id: PMC13893253.c22
+  context_id: ctx1
+- backed_by:
+  - e6
+  locator:
+    section: Results
+    figure_or_table: Table 6
+    quote: Global health status 6 87.5(80.18, 94.82) 70.83(48.88, 92.78) −16.67(−38.09, 4.75) 0.102 −0.817
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: EORTC global health score
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Week 12 in intervention arm
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.102
+    mean_change: -16.67
+    ci:
+      low: -38.09
+      high: 4.75
+      level: 95
+  notes: Paired, exploratory and uncorrected. Concurrent chemotherapy precludes attribution to diet.
+  comparison:
+    type: two_group
+    comparator:
+      label: Baseline
+  claim_id: PMC13893253.c23
+  context_id: ctx1
+- backed_by:
+  - e6
+  locator:
+    section: Results
+    figure_or_table: Table 6
+    quote: Fatigue 6 12.96(−4.20, 30.13) 31.48(7.68, 55.28) 18.52(6.48, 30.56) 0.011* 1.614
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: EORTC fatigue score
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Week 12 in intervention arm
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.011
+    mean_change: 18.52
+    ci:
+      low: 6.48
+      high: 30.56
+      level: 95
+  notes: Paired, exploratory and uncorrected. Concurrent chemotherapy precludes attribution to diet.
+  comparison:
+    type: two_group
+    comparator:
+      label: Baseline
+  claim_id: PMC13893253.c24
+  context_id: ctx1
+- backed_by:
+  - e6
+  locator:
+    section: Results
+    figure_or_table: Table 6
+    quote: Diarrhoea 6 22.22(4.16, 40.29) 50(30.84, 69.16) 27.78(13.50, 42.06) 0.063 2.041
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: EORTC diarrhea score
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Week 12 in intervention arm
+  direction: increase
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.063
+    mean_change: 27.78
+    ci:
+      low: 13.5
+      high: 42.06
+      level: 95
+  notes: Paired, exploratory and uncorrected. Concurrent chemotherapy precludes attribution to diet. P above 0.05 despite
+    the interval excluding zero. Kept reported P.
+  comparison:
+    type: two_group
+    comparator:
+      label: Baseline
+  claim_id: PMC13893253.c25
+  context_id: ctx1
+- backed_by:
+  - e6
+  locator:
+    section: Results
+    figure_or_table: Table 6
+    quote: Systemic Therapy Side Effects 6 5.56(−0.29, 11.4) 42.07(22.48, 61.65) 36.51(14.92, 58.1) 0.007* 1.774
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: BR23 systemic therapy side effects score
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Week 12 in intervention arm
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.007
+    mean_change: 36.51
+    ci:
+      low: 14.92
+      high: 58.1
+      level: 95
+  notes: Paired, exploratory and uncorrected. Concurrent chemotherapy precludes attribution to diet.
+  comparison:
+    type: two_group
+    comparator:
+      label: Baseline
+  claim_id: PMC13893253.c26
+  context_id: ctx1
+- backed_by:
+  - e6
+  locator:
+    section: Results
+    figure_or_table: Table 6
+    quote: Breast Symptoms 6 16.67(4.44, 28.89) 5.56(−4.2, 15.31) −11.11(−23.88, 1.66) 0.076 −0.913
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: BR23 breast symptoms score
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Week 12 in intervention arm
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.076
+    mean_change: -11.11
+    ci:
+      low: -23.88
+      high: 1.66
+      level: 95
+  notes: Paired, exploratory and uncorrected. Concurrent chemotherapy precludes attribution to diet.
+  comparison:
+    type: two_group
+    comparator:
+      label: Baseline
+  claim_id: PMC13893253.c27
+  context_id: ctx1
+- backed_by:
+  - e6
+  locator:
+    section: Results
+    figure_or_table: Table 6
+    quote: Body Image 6 87.5(82.71, 92.29) 75(56.66, 93.34) −12.5(−27.89, 2.89) 0.091 −0.852
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: BR23 body image score
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Week 12 in intervention arm
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.091
+    mean_change: -12.5
+    ci:
+      low: -27.89
+      high: 2.89
+      level: 95
+  notes: Paired, exploratory and uncorrected. Concurrent chemotherapy precludes attribution to diet.
+  comparison:
+    type: two_group
+    comparator:
+      label: Baseline
+  claim_id: PMC13893253.c28
+  context_id: ctx1
+- backed_by:
+  - e6
+  locator:
+    section: Results
+    figure_or_table: Table 6
+    quote: Sexual Functioning FACIT-F 6 30.56(10.11, 51) 16.67(1.02, 32.31) −13.89(−31.09, 3.31) 0.250 −0.848
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: BR23 sexual functioning score
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Week 12 in intervention arm
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.25
+    mean_change: -13.89
+    ci:
+      low: -31.09
+      high: 3.31
+      level: 95
+  notes: Paired, exploratory and uncorrected. Concurrent chemotherapy precludes attribution to diet. Wilcoxon signed-rank
+    test.
+  comparison:
+    type: two_group
+    comparator:
+      label: Baseline
+  claim_id: PMC13893253.c29
+  context_id: ctx1
+- backed_by:
+  - e6
+  locator:
+    section: Results
+    figure_or_table: Table 6
+    quote: Emotional Well-being 6 18.17(16.24, 20.09) 20.67(17.96, 23.38) 2.50 (0.32, 4.68) 0.032* 1.206
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: FACIT-F emotional well-being score
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Week 12 in intervention arm
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.032
+    mean_change: 2.5
+    ci:
+      low: 0.32
+      high: 4.68
+      level: 95
+  notes: Paired, exploratory and uncorrected. Concurrent chemotherapy precludes attribution to diet.
+  comparison:
+    type: two_group
+    comparator:
+      label: Baseline
+  claim_id: PMC13893253.c30
+  context_id: ctx1
+- backed_by:
+  - e6
+  locator:
+    section: Results
+    figure_or_table: Table 6
+    quote: Fatigue Sub Scale 6 46.5(41.37, 51.63) 41.167(31.20, 51.13) −5.33(−11.62, 0.95) 0.081 −0.891
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: FACIT-F fatigue subscale
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Week 12 in intervention arm
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.081
+    mean_change: -5.33
+    ci:
+      low: -11.62
+      high: 0.95
+      level: 95
+  notes: Paired, exploratory and uncorrected. Concurrent chemotherapy precludes attribution to diet. Table effect size −0.891
+    differs from narrative.
+  comparison:
+    type: two_group
+    comparator:
+      label: Baseline
+  claim_id: PMC13893253.c31
+  context_id: ctx1
+- backed_by:
+  - e6
+  locator:
+    section: Results
+    figure_or_table: Table 6
+    quote: FACIT-F total score 6 132.5(118.95, 146.05) 127(102.53, 151.47) −5.5(−21.02, 10.02) 0.404 −0.371
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: FACIT-F total score
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Week 12 in intervention arm
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.404
+    mean_change: -5.5
+    ci:
+      low: -21.02
+      high: 10.02
+      level: 95
+  notes: Paired, exploratory and uncorrected. Concurrent chemotherapy precludes attribution to diet.
+  comparison:
+    type: two_group
+    comparator:
+      label: Baseline
+  claim_id: PMC13893253.c32
+  context_id: ctx1
+- backed_by:
+  - e4
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: Body fat mass, kg 6 28.03(23.18, 32.89) 26.73(21.02, 32.44) −1301.67(−3.23, 0.63) 0.143 −0.708 - - - - - - -
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: body fat mass
+    id: OBA:VT0010482
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Week 12 in intervention arm
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.143
+    mean_kg: 26.73
+    reference_mean_kg: 28.03
+  notes: Change field appears inconsistent with kg units, so only timepoint means retained.
+  comparison:
+    type: two_group
+    comparator:
+      label: Baseline
+  claim_id: PMC13893253.c33
+  context_id: ctx1
+- backed_by:
+  - e5
+  locator:
+    section: Results
+    figure_or_table: Table 6
+    quote: Fasting Glucose, mg/dL 18 96.17 (83.97, 108.36) 96.17 (83.80, 108.54) 0 (−6.67, 6.67) 1.000 0.000
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Fasting glucose
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Week 12 in intervention arm
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 1
+    mean_change_mg_dl: 0
+    ci:
+      low: -6.67
+      high: 6.67
+      level: 95
+  notes: Table labels n=18 despite six completers and no control biomarkers. Actual glucose denominator unclear.
+  comparison:
+    type: two_group
+    comparator:
+      label: Baseline
+  claim_id: PMC13893253.c34
+  context_id: ctx1
+- backed_by:
+  - e6
+  locator:
+    section: Results
+    figure_or_table: Table 6
+    quote: There was no statistically significant change between baseline and post-intervention for percent of calories from
+      protein, carbohydrates, fat, saturated fat, or dietary fiber (Table 6).
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Diet composition
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Week 12 in intervention arm
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    protein_p: 0.219
+    fiber_p: 0.836
+    carbohydrate_p: 0.112
+    fat_p: 0.244
+    saturated_fat_p: 0.518
+  notes: Grouped paired nulls. Some dietary CIs malformed and omitted.
+  comparison:
+    type: two_group
+    comparator:
+      label: Baseline
+  claim_id: PMC13893253.c35
+  context_id: ctx1
+- backed_by:
+  - e9
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: 'Among historic matched controls, the mean change in body weight was −0.82 kg (95% CI: −2.93, 1.30) and BMI was
+      −0.33 kg/m2 (95% CI: −1.14, 0.48). There was no statistically significant change in weight between baseline and post-intervention
+      (p = 0.4138) or BMI (p = 0.3888).'
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: body weight
+    id: EFO:0004338
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Week 12 in historical cohort
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.4138
+    mean_change: -0.82
+    ci:
+      low: -2.93
+      high: 1.3
+      level: 95
+  notes: Weight in kg and BMI in kg/m².
+  comparison:
+    type: two_group
+    comparator:
+      label: Baseline
+  claim_id: PMC13893253.c36
+  context_id: ctx1
+- backed_by:
+  - e8
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: Body Weight, kg 18 75.24(68.16, 82.32) 72.88(65.49, 80.27) −2.36(−4.79, 0.07) 0.054 −1.021 80.89(67.32, 94.44)
+      80.07(67.51, 92.62) −0.82(−2.93, 1.30) 0.414 −0.245 0.326 −0.507
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: body weight
+    id: EFO:0004338
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Time-restricted eating
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.326
+    mean_change: -2.36
+    control_mean_change: -0.82
+  notes: Six completers versus twelve historical controls. Propensity matching used age and BMI with exact race, ethnicity
+    and treatment type. Weight in kg and BMI in kg/m².
+  comparison:
+    type: two_group
+    comparator:
+      label: Matched historical care
+    time:
+      label: 12-week change
+  claim_id: PMC13893253.c37
+  context_id: ctx1
+- backed_by:
+  - e9
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: 'Among historic matched controls, the mean change in body weight was −0.82 kg (95% CI: −2.93, 1.30) and BMI was
+      −0.33 kg/m2 (95% CI: −1.14, 0.48). There was no statistically significant change in weight between baseline and post-intervention
+      (p = 0.4138) or BMI (p = 0.3888).'
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: body mass index
+    id: EFO:0004340
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Week 12 in historical cohort
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.3888
+    mean_change: -0.33
+    ci:
+      low: -1.14
+      high: 0.48
+      level: 95
+  notes: Weight in kg and BMI in kg/m².
+  comparison:
+    type: two_group
+    comparator:
+      label: Baseline
+  claim_id: PMC13893253.c38
+  context_id: ctx1
+- backed_by:
+  - e8
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: BMI, kg/m2 18 27.48(25.08, 29.89) 26.63(23.68, 29.58) −0.85(−1.70, 0.00) 0.049* −1.053 29.27(24.26, 34.28) 28.94(24.30,
+      33.58) −0.33(−1.14, 0.48) 0.389 −0.259 0.377 −0.454
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: body mass index
+    id: EFO:0004340
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Time-restricted eating
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.377
+    mean_change: -0.85
+    control_mean_change: -0.33
+  notes: Six completers versus twelve historical controls. Propensity matching used age and BMI with exact race, ethnicity
+    and treatment type. Weight in kg and BMI in kg/m².
+  comparison:
+    type: two_group
+    comparator:
+      label: Matched historical care
+    time:
+      label: 12-week change
+  claim_id: PMC13893253.c39
+  context_id: ctx1
+- backed_by:
+  - e8
+  locator:
+    section: Results
+    figure_or_table: Table 8
+    quote: 'The mean number of dose interruptions during the 12 weeks of chemotherapy was not significantly different between
+      TRE participants (0.8; 95% CI: −0.2, 1.9) and controls (0.7; 95% CI: −0.1, 1.4) (p = 0.229).'
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Dose interruptions
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Time-restricted eating
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.229
+    mean: 0.8
+    control_mean: 0.7
+  notes: Mean instances over twelve weeks. Historical comparison.
+  comparison:
+    type: two_group
+    comparator:
+      label: Matched historical care
+  claim_id: PMC13893253.c40
+  context_id: ctx1
+- backed_by:
+  - e8
+  locator:
+    section: Results
+    figure_or_table: Table 8
+    quote: 'Mean treatment delay instances were 0.5 (95% CI: −0.4, 1.4) among the TRE group and 0.3 (95% CI: −0.0, 0.5) among
+      the control group (p = 0.492).'
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Treatment delays
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Time-restricted eating
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.492
+    mean: 0.5
+    control_mean: 0.3
+  notes: Mean instances over twelve weeks. Historical comparison.
+  comparison:
+    type: two_group
+    comparator:
+      label: Matched historical care
+  claim_id: PMC13893253.c41
+  context_id: ctx1
+- backed_by:
+  - e8
+  locator:
+    section: Results
+    figure_or_table: Table 8
+    quote: 'Lastly, mean instances of treatment stoppages were 0.2 (95% CI: −0.3, 0.6) in the TRE group and 0.0 (95% CI: 0.00,
+      0.00) among the historical controls (p = 0.333).'
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Treatment stoppages
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Time-restricted eating
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.333
+    mean: 0.2
+    control_mean: 0
+  notes: Mean instances over twelve weeks. Historical comparison.
+  comparison:
+    type: two_group
+    comparator:
+      label: Matched historical care
+  claim_id: PMC13893253.c42
+  context_id: ctx1
+- backed_by:
+  - e8
+  locator:
+    section: Results
+    figure_or_table: Table 7
+    quote: The most commonly observed adverse events were grade 1 and 2 toxicities. In the TRE group, grade 1 fatigue and
+      grade 1 neuropathy were the most frequently reported symptoms, affecting 50% of participants. In contrast, grade 1 nausea
+      was the most common symptom reported among the matched controls (33%), followed by grade 1 neuropathy (25%) and grade
+      1 diarrhea (25%). There was only one instance of grade 2 alopecia (16%) among TRE participants, while there were 2 instances
+      of grade 2 alopecia (17%) and one instance of grade 2 nausea (8%) among matched controls. No participants in the TRE
+      group or the historical matched controls experienced grade 3-5 treatment-related toxicities. Overall, there were no
+      statistically significant differences between TRE and controls for any recorded adverse events.
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Recorded treatment adverse events
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Time-restricted eating
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    grade1_fatigue_p: 0.268
+    grade1_neuropathy_p: 0.344
+    grade1_nausea_p: 0.615
+    grade2_alopecia_p: 1
+  notes: No significant Fisher comparisons. Grade 1 fatigue and neuropathy each affected 50% in TRE. No grade 3–5 toxicities
+    in either group. Small numbers preclude equivalence.
+  comparison:
+    type: two_group
+    comparator:
+      label: Matched historical care
+  claim_id: PMC13893253.c43
+  context_id: ctx1
+- backed_by:
+  - e6
+  locator:
+    section: Results
+    quote: Finally, there were no reported adverse events in relation to the intervention itself.
+  rests_on: text
+  subject:
+    kind: measured_outcome
+    label: Intervention-related adverse event
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Time-restricted eating
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    numerator: 0
+    denominator: 6
+  notes: Distinct from chemotherapy toxicity.
+  claim_id: PMC13893253.c44
+  context_id: ctx1
+- backed_by:
+  - e6
+  locator:
+    section: Results
+    figure_or_table: Figure 3
+    quote: For symptom frequency, the highest post-intervention rating was 'frequent' pain, affecting 1 participant. Compared
+      to baseline, post-intervention headache, sadness, and anxiety frequency improved as no patients reported higher than
+      'rare' headaches. The frequency of aching joints improved with no participants reporting a rating higher than 'occasionally'.
+      The frequency of pain remained relatively stable with the highest rating at both baseline and post-intervention being
+      'frequently', affecting one participant. Compared to baseline, post-intervention symptom occurrences increased in the
+      inability to have an orgasm, affecting 3 patients.
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Patient-reported symptom frequency and occurrence
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Time-restricted eating
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    frequent_pain: 1
+    inability_to_reach_orgasm: 3
+  notes: Descriptive week 12 counts. Less frequent headache, sadness, anxiety and joint aches. Moderate pain and sadness each
+    reported once, no maximal interference.
+  claim_id: PMC13893253.c45
+  context_id: ctx1
+discrepancies:
+- discrepancy_id: PMC13893253.d01
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: A total of 907 patients were screened for eligibility over a 2.8-year period (Figure 1).
+  - read_from_figure: true
+    quote: The flow chart starts with 970 assessed for eligibility.
+    locator:
+      section: Results
+      figure_or_table: Figure 1
+  claim_ids:
+  - PMC13893253.c01
+- discrepancy_id: PMC13893253.d02
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: The retention rate was 86% (6/7) of participants, exceeding our a priori hypothesis of 80% (p = 1.000) (Table 3).
+  - locator:
+      section: Results
+      figure_or_table: Table 3
+    quote: Completed against enrolled 6, 7 0.86 (0.42, 0.10) 0.8 1.000
+  claim_ids:
+  - PMC13893253.c02
+- discrepancy_id: PMC13893253.d03
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: These biomarkers were not available among the historical controls.
+  - locator:
+      section: Results
+      figure_or_table: Table 6
+    quote: Fasting Glucose, mg/dL 18 96.17 (83.97, 108.36) 96.17 (83.80, 108.54) 0 (−6.67, 6.67) 1.000 0.000
+  claim_ids:
+  - PMC13893253.c34
+- discrepancy_id: PMC13893253.d04
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: 'Fatigue significantly increased +18.52 points (95% CI: 6.48, 30.56) post-intervention (p = 0.011) indicating greater
+      symptom severity with large effect sizes on both the EORTC-QLQ 30 and the FACIT-F survey (Cohen''s d = 1.614, 1.206,
+      respectively).'
+  - locator:
+      section: Results
+      figure_or_table: Table 6
+    quote: Fatigue Sub Scale 6 46.5(41.37, 51.63) 41.167(31.20, 51.13) −5.33(−11.62, 0.95) 0.081 −0.891
+  claim_ids:
+  - PMC13893253.c24
+  - PMC13893253.c31
+- discrepancy_id: PMC13893253.d05
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: There were statistically significant differences in marital status (p = 0.005), with the control group having more
+      single, never married individuals (50%) compared to the TRE group (14%).
+  - locator:
+      section: Results
+      figure_or_table: Table 2
+    quote: Single, never married 1 (14) 5 (42)
+  claim_ids: []

@@ -1,0 +1,808 @@
+schema_version: '0.4'
+paper_id: PMC13874039
+claims:
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: The latency period following RT exposure ranged from 2.4 to 27.6 years (median, 7.5 years).
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Interval from radiation completion to angiosarcoma diagnosis
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Radiation-associated angiosarcoma after breast cancer
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    median_years: 7.5
+    minimum_years: 2.4
+    maximum_years: 27.6
+  notes: Interquartile range 5.6 to 9.8 years. This case cohort cannot estimate incidence.
+  claim_id: PMC13874039.c01
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Most patients presented with violaceous or erythematous skin changes (90%, n = 121), with only 10 patients (7%)
+      presenting with a breast mass. Patients had symptoms for a median of 3 months (IQR 1.5, 6) before diagnosis of RAAS.
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Skin changes at presentation
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Radiation-associated angiosarcoma after breast cancer
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    numerator: 121
+    denominator: 135
+    percent: 90
+  notes: A mass was reported in ten patients. Median symptom duration was three months.
+  claim_id: PMC13874039.c02
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Eighteen patients (13%) had lymphedema in the ipsilateral arm at RAAS diagnosis.
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Ipsilateral lymphedema
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Radiation-associated angiosarcoma after breast cancer
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    numerator: 18
+    denominator: 135
+    percent: 13
+  claim_id: PMC13874039.c03
+  context_id: ctx1
+- backed_by:
+  - e4
+  locator:
+    section: Results
+    quote: Genetic testing was performed in 46 patients (34%) of whom 8 (17%) had a pathogenic germline mutation, including
+      6 patients with a BRCA mutation, 1 with a CHEK2 mutation, and 1 with a PMS2 mutation.
+  rests_on: text
+  subject:
+    kind: measured_outcome
+    label: Pathogenic germline mutation
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Tested subset
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    numerator: 8
+    denominator: 46
+    percent: 17
+  notes: Only one third underwent genetic testing.
+  claim_id: PMC13874039.c04
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: 'Radiation therapy as part of multimodal treatment for RAAS was performed in 5 (4%) patients. This radiation treatment
+      was recommended by and administered at outside institutions. Ninety‐eight patients (73%) received multimodal treatment:
+      chemotherapy + surgery (n = 93), chemotherapy + RT (n = 1), chemotherapy + surgery + RT (n = 3), or surgery + RT (n
+      = 1).'
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Multimodal treatment
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Radiation-associated angiosarcoma after breast cancer
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    numerator: 98
+    denominator: 135
+    percent: 73
+  notes: Chemotherapy plus surgery accounted for 93. Only five received repeat irradiation and its benefit versus toxicity
+    remains uncertain.
+  claim_id: PMC13874039.c05
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: For patients who underwent surgical resection, most underwent simple (total) mastectomy (n = 75, 60%), with 35
+      patients (28%) undergoing simple mastectomy (or completion mastectomy) with extended resection of the irradiated chest
+      wall skin.
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Extended irradiated skin resection
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Surgically treated angiosarcoma
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    numerator: 35
+    denominator: 125
+    percent: 28
+  notes: Simple mastectomy without extension accounted for 75 resections and wide excision for 15.
+  claim_id: PMC13874039.c06
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    quote: Patients who underwent extended resection were more likely to require reconstruction compared with those who did
+      not undergo extended resection (83% vs. 23%, p < 0.001).
+  rests_on: text
+  subject:
+    kind: measured_outcome
+    label: Reconstruction
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Extended resection
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    percent: 83
+    reference_percent: 23
+  comparison:
+    type: two_group
+    comparator:
+      label: No extension
+  claim_id: PMC13874039.c07
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Denominator includes surgical cohort (n = 125). Of those who underwent axillary surgery, axillary nodes were positive
+      in 4 of 12 (33%).
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Pathologic nodal metastasis
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Surgically treated angiosarcoma
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    numerator: 4
+    denominator: 125
+    percent: 3
+  notes: Four of the twelve patients undergoing axillary surgery had positive nodes.
+  claim_id: PMC13874039.c08
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Final surgical margins were positive in 12 patients (10%), including 3 with persistently positive margins after
+      re‐excision. The positive margin was peripheral skin in 11 patients and deep tissue in 1 patient.
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Positive final margin
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Surgically treated angiosarcoma
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    numerator: 12
+    denominator: 125
+    percent: 10
+  notes: Eleven involved skin. Four of five without additional treatment had local recurrence.
+  claim_id: PMC13874039.c09
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    quote: Of the 76 tumors with available histologic grade (either on biopsy or final surgical pathology), 66 (87%) were
+      deemed high grade.
+  rests_on: text
+  subject:
+    kind: measured_outcome
+    label: High histologic grade
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Tumors with available grade
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    numerator: 66
+    denominator: 76
+    percent: 87
+  claim_id: PMC13874039.c10
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Figure 2
+    quote: Most patients (79%, n = 106) received systemic chemotherapy (Figure 2), of whom 77 received neoadjuvant chemotherapy
+      only, 18 received adjuvant chemotherapy only, and 11 received both neoadjuvant and adjuvant chemotherapy. Of the patients
+      who received neoadjuvant chemotherapy only (n = 77), 10 did not proceed to surgery.
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Chemotherapy
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Radiation-associated angiosarcoma after breast cancer
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    numerator: 106
+    denominator: 135
+    percent: 79
+  notes: Of 88 treated preoperatively, ten did not undergo surgery including six with progression. Eighteen received adjuvant
+    therapy only.
+  claim_id: PMC13874039.c11
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Figure 2
+    quote: Among the 78 patients who received neoadjuvant chemotherapy followed by surgery, a major pathologic response (<
+      10% residual viable tumor cells) was seen on final surgical pathology in 44 patients (56%).
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Major pathologic response
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Neoadjuvant chemotherapy followed by surgery
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    numerator: 44
+    denominator: 78
+    percent: 56
+  notes: Less than 10% viable tumor. Eleven also received postoperative chemotherapy.
+  claim_id: PMC13874039.c12
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Figure 2
+    quote: Among the 78 patients who received neoadjuvant chemotherapy followed by surgery, a major pathologic response (<
+      10% residual viable tumor cells) was seen on final surgical pathology in 44 patients (56%). Pathologic complete response
+      (pCR) was seen in 21 of these patients (27%).
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: pathologic complete response measurement
+    id: EFO:0007771
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Neoadjuvant chemotherapy followed by surgery
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    numerator: 21
+    denominator: 78
+    percent: 27
+  claim_id: PMC13874039.c13
+  context_id: ctx1
+- backed_by:
+  - e5
+  locator:
+    section: Results
+    quote: The median follow‐up time for the entire cohort was 4.2 years (IQR 1.9, 6.4). Median OS for all patients was 7.1
+      years (IQR 2.9, NR), with a 1‐year OS of 92% and a 5‐year OS of 60%.
+  rests_on: text
+  subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Radiation-associated angiosarcoma after breast cancer
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    median_years: 7.1
+    one_year_percent: 92
+    five_year_percent: 60
+  notes: Median follow-up 4.2 years, 43 deaths.
+  claim_id: PMC13874039.c14
+  context_id: ctx1
+- backed_by:
+  - e6
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Among patients who underwent surgical resection (n = 125), 57 patients (46%) had recurrence at any site with a
+      median RFS of 2.8 years (IQR 0.8, NR) and a 5‐year RFS of 48%. Most recurrences were local (70%). Of the 17 patients
+      who experienced distant recurrence, disease was found at multiple sites (n = 6, 35%), distant skin (n = 5, 29%), and
+      distant organs including the lungs, bone, liver, or lymph nodes.
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Recurrence
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Surgically treated angiosarcoma
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    numerator: 57
+    denominator: 125
+    percent: 46
+    local_only: 40
+    distant_only: 12
+    both: 5
+  notes: Seventeen had any distant involvement. The 70% refers to local-only events among recurrences.
+  claim_id: PMC13874039.c15
+  context_id: ctx1
+- backed_by:
+  - e6
+  locator:
+    section: Results
+    quote: Among patients who underwent surgical resection (n = 125), 57 patients (46%) had recurrence at any site with a
+      median RFS of 2.8 years (IQR 0.8, NR) and a 5‐year RFS of 48%.
+  rests_on: text
+  subject:
+    kind: measured_outcome
+    label: Recurrence-free survival
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Surgically treated angiosarcoma
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    median_years: 2.8
+    five_year_percent: 48
+  notes: Diagnosis to local or distant recurrence, curative intent only.
+  claim_id: PMC13874039.c16
+  context_id: ctx1
+- backed_by:
+  - e5
+  locator:
+    section: Results
+    quote: Median OS was longer for patients who underwent surgical resection (7.5 vs. 2.1 years, p = 0.011) and shorter for
+      patients who received chemotherapy as part of their treatment regimen (6.2 vs. NR, p = 0.020).
+  rests_on: text
+  subject:
+    kind: exposure
+    label: Surgery
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.011
+    median_years: 7.5
+    reference_median_years: 2.1
+  notes: Unadjusted log-rank comparison from diagnosis. Nonsurgical patients included six with progression on chemotherapy.
+  comparison:
+    type: survival
+    comparator:
+      label: No surgery
+  claim_id: PMC13874039.c17
+  context_id: ctx1
+- backed_by:
+  - e5
+  locator:
+    section: Results
+    quote: Median OS was longer for patients who underwent surgical resection (7.5 vs. 2.1 years, p = 0.011) and shorter for
+      patients who received chemotherapy as part of their treatment regimen (6.2 vs. NR, p = 0.020).
+  rests_on: text
+  subject:
+    kind: exposure
+    label: Chemotherapy
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.02
+    median_years: 6.2
+  notes: Unadjusted log-rank comparison from diagnosis. Reference median not reached. Selection may confound the association.
+  comparison:
+    type: survival
+    comparator:
+      label: No chemotherapy
+  claim_id: PMC13874039.c18
+  context_id: ctx1
+- backed_by:
+  - e6
+  locator:
+    section: Results
+    quote: Patients initially treated with curative intent who subsequently experienced recurrence had worse OS compared to
+      those who did not (3.9 years vs. NR, p < 0.001).
+  rests_on: text
+  subject:
+    kind: exposure
+    label: Subsequent recurrence
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    median_years: 3.9
+  notes: Unadjusted log-rank comparison from diagnosis. Reference median not reached. Recurrence is a postdiagnosis event.
+  comparison:
+    type: survival
+    comparator:
+      label: No recurrence
+  claim_id: PMC13874039.c19
+  context_id: ctx1
+- backed_by:
+  - e6
+  locator:
+    section: Results
+    figure_or_table: Figure 3
+    quote: Median RFS was prolonged in patients who received chemotherapy (7 vs. 1.5 years; p = 0.021) and who demonstrated
+      complete or near‐complete pathologic response to neoadjuvant therapy (NR vs. 1.8 years, p = 0.026; Figures 3 and 4).
+  rests_on: both
+  subject:
+    kind: exposure
+    label: Chemotherapy
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: Recurrence-free survival
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.021
+    median_years: 7
+    reference_median_years: 1.5
+  notes: Unadjusted log-rank comparison from diagnosis. 96 versus 29. Measuring from diagnosis introduces possible lead-time
+    bias.
+  comparison:
+    type: survival
+    comparator:
+      label: No chemotherapy
+  claim_id: PMC13874039.c20
+  context_id: ctx1
+- backed_by:
+  - e6
+  locator:
+    section: Results
+    figure_or_table: Figure 4
+    quote: Median RFS was prolonged in patients who received chemotherapy (7 vs. 1.5 years; p = 0.021) and who demonstrated
+      complete or near‐complete pathologic response to neoadjuvant therapy (NR vs. 1.8 years, p = 0.026; Figures 3 and 4).
+  rests_on: both
+  subject:
+    kind: exposure
+    label: Complete or near-complete pathologic response
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: Recurrence-free survival
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.026
+    reference_median_years: 1.8
+  notes: Unadjusted log-rank comparison from diagnosis. Median not reached. The plot compares 44 with 81 across all resections,
+    unlike the 78 neoadjuvant recipients assessed for response.
+  comparison:
+    type: survival
+    comparator:
+      label: Other surgical patients labeled >10% viable tumor
+  claim_id: PMC13874039.c21
+  context_id: ctx1
+- backed_by:
+  - e6
+  locator:
+    section: Results
+    figure_or_table: Figure 5
+    quote: Prolonged median RFS was also seen for those who underwent extended resection of irradiated skin compared with
+      those who did not (NR vs. 1.8 years; p = 0.019; Figure 5).
+  rests_on: both
+  subject:
+    kind: exposure
+    label: Extended skin resection
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: Recurrence-free survival
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.019
+    reference_median_years: 1.8
+  notes: Unadjusted log-rank comparison from diagnosis. Median not reached. Groups of 35 and 90 differed in surgical practice.
+  comparison:
+    type: survival
+    comparator:
+      label: Standard resection
+  claim_id: PMC13874039.c22
+  context_id: ctx1
+- backed_by:
+  - e6
+  locator:
+    section: Results
+    quote: Patients who underwent surgical resection within our institution had longer RFS than patients receiving surgical
+      resection at an outside institution (NR vs. 1.4 years; p < 0.001).
+  rests_on: text
+  subject:
+    kind: exposure
+    label: Resection at study center
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: Recurrence-free survival
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    reference_median_years: 1.4
+  notes: Unadjusted log-rank comparison from diagnosis. Median not reached. Extended resection was more common at the study
+    center.
+  comparison:
+    type: survival
+    comparator:
+      label: Resection elsewhere
+  claim_id: PMC13874039.c23
+  context_id: ctx1
+- backed_by:
+  - e6
+  locator:
+    section: Results
+    quote: Patients who underwent margin‐negative resection also had a longer RFS compared with those who underwent margin‐positive
+      resection (5.2 vs. 1.2 years; p = 0.023).
+  rests_on: text
+  subject:
+    kind: exposure
+    label: Negative margin
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: Recurrence-free survival
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.023
+    median_years: 5.2
+    reference_median_years: 1.2
+  notes: Unadjusted log-rank comparison from diagnosis. Ink on tumor defined margin positivity.
+  comparison:
+    type: survival
+    comparator:
+      label: Positive margin
+  claim_id: PMC13874039.c24
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    quote: However, these patients were more likely to undergo extended resection (64% vs. 12%; p < 0.001).
+  rests_on: text
+  subject:
+    kind: measured_outcome
+    label: Extended skin resection
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Study center
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    percent: 64
+    reference_percent: 12
+  notes: Reported percentages do not reconcile readily with 35 extended resections overall.
+  comparison:
+    type: two_group
+    comparator:
+      label: Elsewhere
+  claim_id: PMC13874039.c25
+  context_id: ctx1
+- backed_by:
+  - e5
+  locator:
+    section: Discussion
+    quote: There was no difference in RFS or OS by chemotherapy timing (neoadjuvant, adjuvant, or both), but these groups
+      were small.
+  rests_on: text
+  subject:
+    kind: exposure
+    label: Timing of chemotherapy
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_reported
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  notes: Small subgroups. No test statistic or exact subgroup denominator reported.
+  comparison:
+    type: survival
+    comparator:
+      label: Neoadjuvant, adjuvant or both
+  claim_id: PMC13874039.c26
+  context_id: ctx1
+- backed_by:
+  - e6
+  locator:
+    section: Discussion
+    quote: There was no difference in RFS or OS by chemotherapy timing (neoadjuvant, adjuvant, or both), but these groups
+      were small.
+  rests_on: text
+  subject:
+    kind: exposure
+    label: Timing of chemotherapy
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Recurrence-free survival
+  direction: 'null'
+  significance: not_reported
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  notes: Small subgroups. No test statistic or exact subgroup denominator reported.
+  comparison:
+    type: survival
+    comparator:
+      label: Neoadjuvant, adjuvant or both
+  claim_id: PMC13874039.c27
+  context_id: ctx1
+discrepancies:
+- discrepancy_id: PMC13874039.d01
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: For patients who underwent surgical resection, most underwent simple (total) mastectomy (n = 75, 60%), with 35
+      patients (28%) undergoing simple mastectomy (or completion mastectomy) with extended resection of the irradiated chest
+      wall skin.
+  - locator:
+      section: Results
+    quote: Patients who underwent surgical resection within our institution had longer RFS than patients receiving surgical
+      resection at an outside institution (NR vs. 1.4 years; p < 0.001). However, these patients were more likely to undergo
+      extended resection (64% vs. 12%; p < 0.001).
+  claim_ids:
+  - PMC13874039.c06
+  - PMC13874039.c25
+- discrepancy_id: PMC13874039.d02
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: Among the 78 patients who received neoadjuvant chemotherapy followed by surgery, a major pathologic response (<
+      10% residual viable tumor cells) was seen on final surgical pathology in 44 patients (56%).
+  - read_from_figure: true
+    quote: The response-stratified recurrence curves start with 44 and 81 surgical patients. The comparator is labeled above
+      10% viable tumor.
+    locator:
+      section: Results
+      figure_or_table: Figure 4
+  claim_ids:
+  - PMC13874039.c12
+  - PMC13874039.c21

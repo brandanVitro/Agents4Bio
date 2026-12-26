@@ -1,0 +1,152 @@
+schema_version: '0.4'
+paper_id: PMC13852169
+models: []
+contexts:
+- context_id: ctx1
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: breast
+    id: UBERON:0000310
+  cell_type: []
+  model_system: human_in_vivo
+  sex: female
+  age_or_stage: Operable primary tumors
+  strain_or_population: Cancer Institute Hospital, 2009–2011. Surgery first or neoadjuvant chemotherapy (NAC). Median
+    follow-up 6 years, censoring at 10 years.
+  disease_state:
+    kind: disease
+    label: breast cancer
+    id: MONDO:0007254
+- context_id: ctx2
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: adipose tissue
+    id: UBERON:0001013
+  cell_type:
+  - kind: cell_type
+    label: endothelial cell of lymphatic vessel
+    id: CL:0002138
+  model_system: human_primary_ex_vivo
+  sex: female
+  age_or_stage: Adults
+  strain_or_population: Treatment-naïve axillary adipose lymphatic endothelial cells from two parous and two nulliparous
+    breast cancer donors
+  disease_state:
+    kind: disease
+    label: breast cancer
+    id: MONDO:0007254
+- context_id: ctx3
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: breast
+    id: UBERON:0000310
+  cell_type: []
+  model_system: human_in_vivo
+  sex: female
+  age_or_stage: ≤49 years
+  strain_or_population: TCGA breast cancer with lymphatic invasion status. No postpartum annotation.
+  disease_state:
+    kind: disease
+    label: breast cancer
+    id: MONDO:0007254
+experiments:
+- experiment_id: e1
+  locator: Table 1 and Figure 2, surgery first
+  assay: OBI:0200194
+  design: retrospective_cohort
+  context_id: ctx1
+  reported_n: 1016
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: e2
+  locator: Tables 2–3 and Figure 2, NAC
+  assay: OBI:0200194
+  design: retrospective_cohort
+  context_id: ctx1
+  reported_n: 451
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: e3
+  locator: Results, pooled analyses
+  assay: OBI:0200194
+  design: retrospective_cohort
+  context_id: ctx1
+  reported_n: 1467
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: e4
+  locator: Supplementary Table 1A, NAC
+  assay: OBI:0200194
+  design: retrospective_cohort
+  context_id: ctx1
+  reported_n: 446
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: e5
+  locator: Supplementary Table 1B, parous NAC
+  assay: OBI:0200194
+  design: retrospective_cohort
+  context_id: ctx1
+  reported_n: 302
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: e6
+  locator: Table 1 and Figure 2C, surgery first
+  assay: UNRESOLVED:Clinicopathological comparison and ordinal trend test
+  design: retrospective_cohort
+  context_id: ctx1
+  reported_n: 1016
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: e7
+  locator: Table 2 and Figure 2C, NAC
+  assay: UNRESOLVED:Clinicopathological comparison and ordinal trend test
+  design: retrospective_cohort
+  context_id: ctx1
+  reported_n: 451
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: e8
+  locator: Figure 3
+  assay: OBI:0003090
+  design: cross_sectional
+  context_id: ctx2
+  reported_n: 4
+  reported_unit: donor
+  data_availability:
+    kind: deposited_accession
+    accession_or_file: E-MTAB-15930
+  datasets:
+  - dataset_id: E-MTAB-15930
+    repository: ArrayExpress
+    use: deposited
+    described_as: Processed RNA-seq data
+    source_kind: repository
+    locatable: true
+- experiment_id: e9
+  locator: Figure 4
+  assay: UNRESOLVED:Survival and expression reanalysis
+  design: in_silico_reanalysis
+  context_id: ctx3
+  reported_n: 161
+  reported_unit: patient
+  data_availability:
+    kind: supplementary_table
+    accession_or_file: Supplementary Table 2
+  datasets:
+  - dataset_id: TCGAbrca_pan_can_atlas_2018
+    repository: cBioPortal
+    use: reused
+    described_as: TCGA breast cancer RNA-seq data
+    source_kind: repository
+    locatable: true
