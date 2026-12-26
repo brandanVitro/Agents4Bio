@@ -1,0 +1,84 @@
+schema_version: review-0.1
+paper_id: PMC11134088
+claims_sha256: 6a8ae75511677214e1702be4b4d0037427a291ccf18dff284d3d5ba4de12d533
+claims_content_sha256: e684a69a2b60485c73e2197dd8be9e3bc1cafddf82f5b24ea300bc6eb227cb5b
+experiments_sha256: 433a11c38cb8df4eaf4ab98fffaf144d4bca4add5bfe262cdefa968a426c9b7b
+provenance:
+  reviewer: brandanVitro
+  reviewer_id: 207126911
+  model: gpt-6.3-astra
+  reviewed_at: '2026-12-26'
+verdicts:
+- claim_id: PMC11134088.c83
+  verdict: agrees
+  where: Results 3.4 and Figure 5B
+  quote: 'In silico analyses were carried out to demonstrate the interactions between the miRNAs miR-210, miR-195,
+    miR-21, and miR-16 and biological pathways, using DIANA software - mirPath v.3. The results were presented through
+    heat maps (Figure 5). Several cancer-related pathways have been identified, such as: p53 gene signaling pathways,
+    glycosaminoglycan biosynthesis, TGF-β signaling pathway, signaling pathways that regulate pluripotency of stem
+    cells, FoxO signaling pathway, cell death, response to stress, RNA metabolic processes and assembly of cellular
+    components that may involve morphogenesis, intracellular transport, and catabolic processes.'
+  note: Predicted annotation only, including the nucleobase-containing compound catabolic process.
+- claim_id: PMC11134088.c75
+  verdict: agrees
+  where: Results 3.4 and Figure 5A
+  quote: 'Several cancer-related pathways have been identified, such as: p53 gene signaling pathways, glycosaminoglycan
+    biosynthesis, TGF-β signaling pathway, signaling pathways that regulate pluripotency of stem cells, FoxO signaling
+    pathway, cell death, response to stress, RNA metabolic processes and assembly of cellular components that may
+    involve morphogenesis, intracellular transport, and catabolic processes.'
+  note: Panel A labels glycosaminoglycan biosynthesis. This is computational.
+- claim_id: PMC11134088.c63
+  verdict: agrees
+  where: Table 3 miR-195, miR-21 and miR-16
+  quote: miR-195 + miR-21+ miR-16 0.867 (0.734-0.949)** 67.7 93.3
+  note: All three metrics and interval match. The double star is defined below the table.
+- claim_id: PMC11134088.c61
+  verdict: agrees
+  where: Table 3 miR-195, miR-210 and miR-21
+  quote: miR-195 + miR-210 + miR-21 0.894 (0.764-0.967)** 82.8 86.7
+  note: The table double star gives the tighter p bound. Figure 4B reports the same AUC.
+- claim_id: PMC11134088.c79
+  verdict: agrees
+  where: Results 3.4 and Figure 5B
+  quote: 'Several cancer-related pathways have been identified, such as: p53 gene signaling pathways, glycosaminoglycan
+    biosynthesis, TGF-β signaling pathway, signaling pathways that regulate pluripotency of stem cells, FoxO signaling
+    pathway, cell death, response to stress, RNA metabolic processes and assembly of cellular components that may
+    involve morphogenesis, intracellular transport, and catabolic processes.'
+  note: The GO heat map labels cell death as an annotation only.
+- claim_id: PMC11134088.c06
+  verdict: agrees
+  where: Results 3.1 invasion
+  quote: Vasculoneural invasion was not found in most cases (85.7%). Only seven patients (14.3%) had vascular and/or
+    perineural invasion present.
+  note: Seven of the 49 cases, reported as 14.3 percent.
+- claim_id: PMC11134088.c125
+  verdict: agrees
+  where: Figure 6 predicted targets
+  quote: Simultaneous analysis of predicted target genes for miRNAs. Blue squares represent miR-210, miR-195, miR-21,
+    and miR-16. Pink circles represent target genes.
+  note: PTGS2 appears next to COMT at bottom right.
+- claim_id: PMC11134088.c111
+  verdict: agrees
+  where: Figure 6 predicted targets
+  quote: Simultaneous analysis of predicted target genes for miRNAs. Blue squares represent miR-210, miR-195, miR-21,
+    and miR-16. Pink circles represent target genes.
+  note: KMT2D appears under ADAM10.
+- claim_id: PMC11134088.c64ec
+  verdict: conflicts
+  where: Figure 3 miR-34a row, miR-16 column
+  quote: 'Correlogram representing the expression correlation matrix of the seven microRNAs. The color of the cells
+    varies according to the magnitude of correlation, ranging from dark red for positive correlations to dark blue
+    for negative correlations. Abbreviation: * Correlation is significant at 0.01 level.'
+  note: The starred Spearman coefficient is positive 0.504. A decrease direction conflicts with this sign.
+- claim_id: PMC11134088.c104
+  verdict: agrees
+  where: Figure 6 predicted targets
+  quote: Simultaneous analysis of predicted target genes for miRNAs. Blue squares represent miR-210, miR-195, miR-21,
+    and miR-16. Pink circles represent target genes.
+  note: ARHGDIA appears at the far left.
+- claim_id: PMC11134088.c105
+  verdict: agrees
+  where: Figure 6 predicted targets
+  quote: Simultaneous analysis of predicted target genes for miRNAs. Blue squares represent miR-210, miR-195, miR-21,
+    and miR-16. Pink circles represent target genes.
+  note: IL6 is labeled near ARHGDIA, distinct from IL6ST near the center.

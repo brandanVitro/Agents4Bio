@@ -1,0 +1,83 @@
+schema_version: review-0.1
+paper_id: PMC11740461
+claims_sha256: 3e16e056edd4052cb59bb6283ff8c1dc7ef89e54db47fb872bf0970e09ff7a8f
+claims_content_sha256: 65d7dbc6cd970e2c4382fad43a40c79fdec7f799f168be82ec4ca8adaa93a74c
+experiments_sha256: eebd30912193a2a3e3126fb515e66a286e3bab2ac43c280a33c5b4edcb4efd14
+provenance:
+  reviewer: brandanVitro
+  reviewer_id: 207126911
+  model: gpt-6.3-astra
+  reviewed_at: '2026-12-26'
+verdicts:
+- claim_id: PMC11740461.c09
+  verdict: agrees
+  where: Table 3, Tao, model 0
+  quote: Tao et al.[12]; 16 CpGs 1.41 (1.13,1.75) 0.002 1.40 (1.12,1.75) 0.003 1.22 (0.98,1.53) 0.08 1.22 (0.96,1.55)
+    0.10
+- claim_id: PMC11740461.c24
+  verdict: agrees
+  where: Table 2, model 3 across both studies
+  quote: '[9] cg01268824 ZNF154 + 1.18 (0.93,1.51) 0.18 1.17 (0.91,1.49) 0.22 1.08 (0.83,1.41) 0.55 1.06 (0.79,1.42)
+    0.69 No cg22674699 HOXD9 + 1.46 (1.11,1.91) 0.01 1.45 (1.10,1.91) 0.01 1.24 (0.93,1.65) 0.14 1.24 (0.91,1.67)
+    0.17 Yes cg12374721 C17orf93 + 1.58 (1.21,2.07) 0.001 1.58 (1.21,2.06) 0.001 1.63 (1.23,2.15) 0.001 1.67 (1.24,2.25)
+    0.001 Yes cg18081940 TDRD10 + 1.41 (1.08,1.85) 0.01 1.40 (1.07,1.84) 0.02 1.24 (0.93,1.64) 0.14 1.24 (0.91,1.69)
+    0.17 Yes cg04475027 TMEM132C + 1.26 (0.97,1.63) 0.08 1.25 (0.96,1.62) 0.10 1.06 (0.82,1.38) 0.66 1.04 (0.79,1.37)
+    0.77 No'
+  note: Checked all 15 listed entries against the final HR and P columns. The cited rows illustrate the first block.
+    Replication designations can refer to an earlier model.
+- claim_id: PMC11740461.c19
+  verdict: agrees
+  where: Table 2 and Results, SH3PXD2A
+  quote: cg09926728 SH3PXD2A − 0.86 (0.71, 1.03) 0.11 0.86 (0.72,1.04) 0.13 0.80 (0.64,0.98) 0.04 0.80 (0.64,1.00)
+    0.05 Yes
+  note: The authors count replication despite displayed P rounding to 0.05 and the upper limit to 1.00. No multiplicity
+    correction.
+- claim_id: PMC11740461.c32
+  verdict: agrees
+  where: Results and supplementary Table S2, model 0
+  quote: In the unadjusted model, the 16-CpG and 28-CpG scores showed a fairly strong association with cause-specific
+    survival (HR = 1.41, P = 0.002 and HR = 1.62, P = 5.5 × 10-5), Table 3, and weaker associations with overall
+    survival (HR = 1.26, P = 0.02 and HR = 1.34, P = 1 × 10-4), Table S2.
+  note: Matches the rounded prose. The supplement gives P = 0.00012.
+- claim_id: PMC11740461.c16
+  verdict: agrees
+  where: Table 3, model 2
+  quote: '[11]; 7 CpGs 1.12 (0.88,1.42) 0.37 1.22 (0.88,1.42) 0.35 0.97 (0.75,1.26) 0.83 1.00 (0.76,1.31) 0.97 Tao
+    et al.[12]; 16 CpGs 1.41 (1.13,1.75) 0.002 1.40 (1.12,1.75) 0.003 1.22 (0.98,1.53) 0.08 1.22 (0.96,1.55) 0.10'
+- claim_id: PMC11740461.c02
+  verdict: agrees
+  where: Results, mortality
+  quote: 'Of 425 women included in the analysis, 168 died (follow-up time; median (interquartile range (IQR)): 15.5
+    (12-19.4) years, follow-up until 2019), including 66 of breast cancer (follow-up time, median (IQR): 12.1 (9.2-15.8)
+    years, follow-up until 2015).'
+- claim_id: PMC11740461.c14
+  verdict: agrees
+  where: Table 3, model 1
+  quote: '[11]; 7 CpGs 1.12 (0.88,1.42) 0.37 1.22 (0.88,1.42) 0.35 0.97 (0.75,1.26) 0.83 1.00 (0.76,1.31) 0.97'
+- claim_id: PMC11740461.c11
+  verdict: agrees
+  where: Table 3, model 0
+  quote: '[11]; 7 CpGs 1.12 (0.88,1.42) 0.37 1.22 (0.88,1.42) 0.35 0.97 (0.75,1.26) 0.83 1.00 (0.76,1.31) 0.97'
+- claim_id: PMC11740461.c33
+  verdict: conflicts
+  where: Table 2, model 3
+  quote: cg12374721 C17orf93 + 1.58 (1.21,2.07) 0.001 1.58 (1.21,2.06) 0.001 1.63 (1.23,2.15) 0.001 1.67 (1.24,2.25)
+    0.001 Yes
+  note: The HR of 1.67 indicates higher death hazard and decreased breast cancer specific survival. The direction
+    field says increase despite the negative association predicate.
+- claim_id: PMC11740461.c30
+  verdict: agrees
+  where: Results and supplementary Table S2, 28-CpG score
+  quote: These associations were slightly attenuated after adjustment for clinical variables with the 16-CpG (HR
+    = 1.17, P = 0.03) and 28-CpG signatures (HR = 1.23, P = 0.007) though retained association with overall survival,
+    Table S2, and cause-specific survival (HR = 1.40, P = 0.003 and HR = 1.16, P = 8.8 × 10-5), Table 3.Table 3Associations
+    of three tumour DNA methylation-based signatures with breast cancer-specific survival using MCCS data (N cases
+    = 425, N breast cancer deaths = 66)Methylation-based predictors of survivalBreast cancer-specific survival;
+    N = 425; N deaths = 66Model 0aModel 1aModel 2aModel 3aHR, 95%CIPHR, 95%CIPHR, 95%CIPHR, 95%CIPDu et al.
+  note: The numbers match the prose. The supplement resolves the model as model 1, adjusted for age and country
+    of birth. The fully adjusted association is weaker.
+- claim_id: PMC11740461.c23
+  verdict: agrees
+  where: Table 2, TSPAN15, model 3
+  quote: cg24328142 TSPAN15 − 0.76 (0.62,0.95) 0.01 0.750.61,0.93) 0.01 0.78 (0.63,0.97) 0.02 0.77 (0.62,0.95) 0.02
+    Yes
