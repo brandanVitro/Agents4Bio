@@ -1,0 +1,1009 @@
+schema_version: '0.4'
+paper_id: PMC13857764
+claims:
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: serum ferritin
+    id: EFO:0004459
+  object:
+    kind: disease
+    label: colorectal cancer
+    id: MONDO:0005575
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: The median ferritin concentration was 69 ng/mL (IQR 26-167) in patients and 145 ng/mL (IQR 22-356) in controls
+      (p = 0.216).
+  comparison:
+    type: two_group
+    comparator:
+      label: surgical controls with benign lesions
+  reported_stats:
+    median_case_ng_ml: 69
+    median_control_ng_ml: 145
+    p_value: 0.216
+  notes: Unadjusted rank test. The proportions below 30 and 100 ng/mL also did not differ significantly (P=0.946 and 0.094).
+  claim_id: PMC13857764.c01
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: serum ferritin
+    id: EFO:0004459
+  object:
+    kind: disease
+    label: colorectal cancer
+    id: MONDO:0005575
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 'Model 1: unadjusted 88 0.66 (0.34-1.29) −34 0.219'
+  comparison:
+    type: two_group
+    comparator:
+      label: surgical controls with benign lesions
+  reported_stats:
+    geometric_mean_ratio: 0.66
+    p_value: 0.219
+    ci:
+      low: 0.34
+      high: 1.29
+      level: 95
+  notes: Unadjusted log-scale regression.
+  claim_id: PMC13857764.c02
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: serum ferritin
+    id: EFO:0004459
+  object:
+    kind: disease
+    label: colorectal cancer
+    id: MONDO:0005575
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: After adjustment for age and sex, ferritin in patients was on average 41% lower, but the difference was not statistically
+      significant (GMR 0.59; 95% CI 0.32-1.11; p = 0.100; Table 3).
+  comparison:
+    type: two_group
+    comparator:
+      label: surgical controls with benign lesions
+    adjusted_for:
+    - label: age
+    - label: sex
+  reported_stats:
+    geometric_mean_ratio: 0.59
+    p_value: 0.1
+    ci:
+      low: 0.32
+      high: 1.11
+      level: 95
+  notes: Primary comparison. Inflammatory conditions among controls could influence ferritin.
+  claim_id: PMC13857764.c03
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: serum ferritin
+    id: EFO:0004459
+  object:
+    kind: disease
+    label: colorectal cancer
+    id: MONDO:0005575
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 'Model 3: adjusted for age, sex and BMI 88 0.59 (0.31-1.10) −41 0.098'
+  comparison:
+    type: two_group
+    comparator:
+      label: surgical controls with benign lesions
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: BMI
+  reported_stats:
+    geometric_mean_ratio: 0.59
+    p_value: 0.098
+    ci:
+      low: 0.31
+      high: 1.1
+      level: 95
+  notes: Additional BMI adjustment.
+  claim_id: PMC13857764.c04
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: serum ferritin
+    id: EFO:0004459
+  object:
+    kind: disease
+    label: colorectal cancer
+    id: MONDO:0005575
+  predicate: differs_between
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: In the exploratory sex-stratified analysis, the geometric mean ferritin in men was 102 ng/mL (95% CI 61-169) in
+      patients and 282 ng/mL (95% CI 183-434) in controls (age-adjusted GMR 0.43; 95% CI 0.20-0.90; p = 0.027).
+  comparison:
+    type: two_group
+    comparator:
+      label: surgical controls with benign lesions
+    adjusted_for:
+    - label: age
+  reported_stats:
+    geometric_mean_ratio: 0.43
+    p_value: 0.027
+    ci:
+      low: 0.2
+      high: 0.9
+      level: 95
+  notes: Men only, 29 cases vs 15 controls, exploratory. Eight male controls exceeded the reference range.
+  claim_id: PMC13857764.c05
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: serum ferritin
+    id: EFO:0004459
+  object:
+    kind: disease
+    label: colorectal cancer
+    id: MONDO:0005575
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: In women it was 47 ng/mL (95% CI 26-84) and 39 ng/mL (95% CI 17-89), respectively (GMR 0.92; 95% CI 0.37-2.29;
+      p = 0.861; Figure 1).
+  comparison:
+    type: two_group
+    comparator:
+      label: surgical controls with benign lesions
+    adjusted_for:
+    - label: age
+  reported_stats:
+    geometric_mean_ratio: 0.92
+    p_value: 0.861
+    ci:
+      low: 0.37
+      high: 2.29
+      level: 95
+  notes: Women only, 29 cases vs 15 controls. Nine controls had ferritin below 30 ng/mL.
+  claim_id: PMC13857764.c06
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: serum ferritin
+    id: EFO:0004459
+  object:
+    kind: disease
+    label: colorectal cancer
+    id: MONDO:0005575
+  predicate: differs_between
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table S3
+    quote: When the analysis was limited to participants aged ≥55 years, ferritin was significantly lower in patients than
+      in controls (GMR 0.47; 95% CI 0.25-0.88; p = 0.019).
+  comparison:
+    type: two_group
+    comparator:
+      label: surgical controls with benign lesions
+    adjusted_for:
+    - label: age
+    - label: sex
+  reported_stats:
+    geometric_mean_ratio: 0.47
+    p_value: 0.019
+    ci:
+      low: 0.25
+      high: 0.88
+      level: 95
+  notes: Restricted to age 55 or older.
+  claim_id: PMC13857764.c07
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: serum ferritin
+    id: EFO:0004459
+  object:
+    kind: disease
+    label: colorectal cancer
+    id: MONDO:0005575
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: In this subgroup, the estimate in women remained non-significant (GMR 0.69; 95% CI 0.24-1.99; p = 0.477; Supplementary
+      Table S3).
+  comparison:
+    type: two_group
+    comparator:
+      label: surgical controls with benign lesions
+    adjusted_for:
+    - label: age
+  reported_stats:
+    geometric_mean_ratio: 0.69
+    p_value: 0.477
+    ci:
+      low: 0.24
+      high: 1.99
+      level: 95
+  notes: Women 55 or older, n=32.
+  claim_id: PMC13857764.c08
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: serum ferritin
+    id: EFO:0004459
+  object:
+    kind: disease
+    label: colorectal cancer
+    id: MONDO:0005575
+  predicate: differs_between
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Men aged ≥55 years, adjusted for age 42 0.42 (0.19-0.94) −58 0.036
+  comparison:
+    type: two_group
+    comparator:
+      label: surgical controls with benign lesions
+    adjusted_for:
+    - label: age
+  reported_stats:
+    geometric_mean_ratio: 0.42
+    p_value: 0.036
+    ci:
+      low: 0.19
+      high: 0.94
+      level: 95
+  notes: Men 55 or older, n=42.
+  claim_id: PMC13857764.c09
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: serum ferritin
+    id: EFO:0004459
+  object:
+    kind: disease
+    label: colorectal cancer
+    id: MONDO:0005575
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table S3
+    quote: The GMR for patients vs. controls ranged from 0.47 to 0.64 overall and from 0.38 to 0.48 in men (p from 0.011 to
+      0.055); after exclusion of the control with pneumoconiosis, the estimate in men was of borderline significance (GMR
+      0.48; 95% CI 0.23-1.02; p = 0.055).
+  comparison:
+    type: two_group
+    comparator:
+      label: surgical controls with benign lesions
+    adjusted_for:
+    - label: age
+  reported_stats:
+    geometric_mean_ratio: 0.48
+    p_value: 0.055
+    ci:
+      low: 0.23
+      high: 1.02
+      level: 95
+  notes: Men after excluding one control with pneumoconiosis. Estimates across male sensitivity models ranged from 0.38 to
+    0.48.
+  claim_id: PMC13857764.c10
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: CRC by sex interaction
+  object:
+    kind: measured_outcome
+    label: serum ferritin
+    id: EFO:0004459
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: The difference between patients and controls therefore appeared to depend on sex, although the formal test for
+      interaction was of borderline significance (p = 0.054).
+  comparison:
+    type: continuous
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: study group
+  reported_stats:
+    p_value: 0.054
+  notes: The interaction test did not establish sex dependence.
+  claim_id: PMC13857764.c11
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: hemoglobin measurement
+    id: EFO:0004509
+  object:
+    kind: disease
+    label: colorectal cancer
+    id: MONDO:0005575
+  predicate: differs_between
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Haemoglobin, g/dL, mean ± SD 13.7 ± 1.1 12.1 ± 1.9 12.7 ± 1.8 <0.001 Welch t
+  comparison:
+    type: two_group
+    comparator:
+      label: surgical controls with benign lesions
+  reported_stats:
+    mean_case_g_dl: 12.1
+    mean_control_g_dl: 13.7
+    p_value:
+      value: 0.001
+      relation: below
+  claim_id: PMC13857764.c12
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: hemoglobin measurement
+    id: EFO:0004509
+  object:
+    kind: disease
+    label: colorectal cancer
+    id: MONDO:0005575
+  predicate: differs_between
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: 'Hb was lower in patients than in controls (adjusted mean difference in g/dL: −1.6; 95% CI −2.3 to −0.8; p < 0.001),
+      to a similar extent in women and men.'
+  comparison:
+    type: two_group
+    comparator:
+      label: surgical controls with benign lesions
+    adjusted_for:
+    - label: age
+    - label: sex
+  reported_stats:
+    difference_g_dl: -1.6
+    p_value:
+      value: 0.001
+      relation: below
+    ci:
+      low: -2.3
+      high: -0.8
+      level: 95
+  claim_id: PMC13857764.c13
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: disease
+    label: anemia
+    id: MONDO:0002280
+  object:
+    kind: disease
+    label: colorectal cancer
+    id: MONDO:0005575
+  predicate: differs_between
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Anaemia was present in 30/58 (52%) of patients and 1/30 (3%) of controls; it was moderate or severe in 15/58 (26%)
+      of patients.
+  comparison:
+    type: two_group
+    comparator:
+      label: surgical controls with benign lesions
+  reported_stats:
+    cases: 30
+    total_cases: 58
+    controls: 1
+    total_controls: 30
+    p_value:
+      value: 0.001
+      relation: below
+  notes: Moderate or severe in 15 of 58 cases.
+  claim_id: PMC13857764.c14
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: serum ferritin
+    id: EFO:0004459
+  object:
+    kind: measured_outcome
+    label: AJCC stage
+  predicate: positively_associated_with
+  direction: increase
+  significance: nominal
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2
+    quote: Concentrations were similar in stages I-III and higher in stage IV (n = 9; geometric means 46, 42, 64 and 156 ng/mL;
+      unadjusted Jonckheere-Terpstra test p = 0.047; age- and sex-adjusted linear trend p = 0.061; Figure 2).
+  comparison:
+    type: multi_level
+  reported_stats:
+    q_value: 0.405
+    stage_I_ng_ml: 46
+    stage_II_ng_ml: 42
+    stage_III_ng_ml: 64
+    stage_IV_ng_ml: 156
+    p_value: 0.047
+  notes: Unadjusted ordered trend in 51 with staging. Geometric means. No feature survived correction across 11 tests.
+  claim_id: PMC13857764.c15
+  context_id: ctx2
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: serum ferritin
+    id: EFO:0004459
+  object:
+    kind: measured_outcome
+    label: AJCC stage
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Concentrations were similar in stages I-III and higher in stage IV (n = 9; geometric means 46, 42, 64 and 156 ng/mL;
+      unadjusted Jonckheere-Terpstra test p = 0.047; age- and sex-adjusted linear trend p = 0.061; Figure 2).
+  comparison:
+    type: multi_level
+    adjusted_for:
+    - label: age
+    - label: sex
+  reported_stats:
+    geometric_mean_ratio: 1.48
+    p_value: 0.061
+    ci:
+      low: 0.98
+      high: 2.22
+      level: 95
+  notes: Per stage group from Table S3. Adjusted linear trend differs from the unadjusted rank test.
+  claim_id: PMC13857764.c16
+  context_id: ctx2
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: serum ferritin
+    id: EFO:0004459
+  object:
+    kind: phenotype
+    label: distant metastases
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: 'Accordingly, patients with distant metastases (n = 9) had higher ferritin than those without: the geometric mean
+      was 156 ng/mL (95% CI 45-537) vs. 53 ng/mL (95% CI 34-81) (adjusted GMR 3.72; 95% CI 1.28-10.75; p = 0.017); unadjusted
+      Mann-Whitney test p = 0.074.'
+  comparison:
+    type: two_group
+    comparator:
+      label: M0
+  reported_stats:
+    q_value: 0.405
+    geometric_mean_m1_ng_ml: 156
+    geometric_mean_m0_ng_ml: 53
+    p_value: 0.074
+  notes: Nine M1 versus 44 M0 patients.
+  claim_id: PMC13857764.c17
+  context_id: ctx2
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: serum ferritin
+    id: EFO:0004459
+  object:
+    kind: phenotype
+    label: distant metastases
+  predicate: differs_between
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: 'Accordingly, patients with distant metastases (n = 9) had higher ferritin than those without: the geometric mean
+      was 156 ng/mL (95% CI 45-537) vs. 53 ng/mL (95% CI 34-81) (adjusted GMR 3.72; 95% CI 1.28-10.75; p = 0.017); unadjusted
+      Mann-Whitney test p = 0.074.'
+  comparison:
+    type: two_group
+    comparator:
+      label: M0
+    adjusted_for:
+    - label: age
+    - label: sex
+  reported_stats:
+    geometric_mean_ratio: 3.72
+    p_value: 0.017
+    ci:
+      low: 1.28
+      high: 10.75
+      level: 95
+  notes: Exploratory regression in a small subgroup. FDR was applied to rank tests. Excluding all rectal cancers attenuated
+    the ratio to 2.62 (P=0.070).
+  claim_id: PMC13857764.c18
+  context_id: ctx2
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: serum ferritin
+    id: EFO:0004459
+  object:
+    kind: phenotype
+    label: pT3–4 tumors
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: It did not differ significantly between pT1-2 and pT3-4 tumours (median 45 ng/mL (IQR 22-64) vs. 88 ng/mL (IQR
+      27-207); p = 0.145).
+  comparison:
+    type: two_group
+    comparator:
+      label: pT1–2 tumors
+  reported_stats:
+    q_value: 0.531
+    median_advanced_ng_ml: 88
+    median_early_ng_ml: 45
+    p_value: 0.145
+  notes: 52 with pT available.
+  claim_id: PMC13857764.c19
+  context_id: ctx2
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: serum ferritin
+    id: EFO:0004459
+  object:
+    kind: phenotype
+    label: pathological nodal category
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Ferritin was not associated with the pN category (p = 0.318), grade (p = 0.501), lymphatic, venous, or perineural
+      invasion, tumour budding, mucinous component, or sidedness (p values 0.271-0.940).
+  comparison:
+    type: multi_level
+  reported_stats:
+    q_value: 0.583
+    p_value: 0.318
+  notes: No significant rank differences for grade, lymphatic, venous or perineural invasion, budding or mucinous component
+    either (Table 4).
+  claim_id: PMC13857764.c20
+  context_id: ctx2
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: serum ferritin
+    id: EFO:0004459
+  object:
+    kind: phenotype
+    label: stage I–II CRC
+  predicate: differs_between
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: Compared with controls, ferritin was lower in patients with stage I-II disease (GMR 0.38; 95% CI 0.18-0.82; p =
+      0.014), but not in those with stage III-IV disease (GMR 0.78; 95% CI 0.37-1.64; p = 0.509).
+  comparison:
+    type: two_group
+    comparator:
+      label: surgical controls with benign lesions
+    adjusted_for:
+    - label: age
+    - label: sex
+  reported_stats:
+    geometric_mean_ratio: 0.38
+    p_value: 0.014
+    ci:
+      low: 0.18
+      high: 0.82
+      level: 95
+  notes: Stage-specific comparison restricted to cases with known stage and no reported preoperative treatment.
+  claim_id: PMC13857764.c21
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: serum ferritin
+    id: EFO:0004459
+  object:
+    kind: phenotype
+    label: stage III–IV CRC
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: Compared with controls, ferritin was lower in patients with stage I-II disease (GMR 0.38; 95% CI 0.18-0.82; p =
+      0.014), but not in those with stage III-IV disease (GMR 0.78; 95% CI 0.37-1.64; p = 0.509).
+  comparison:
+    type: two_group
+    comparator:
+      label: surgical controls with benign lesions
+    adjusted_for:
+    - label: age
+    - label: sex
+  reported_stats:
+    geometric_mean_ratio: 0.78
+    p_value: 0.509
+    ci:
+      low: 0.37
+      high: 1.64
+      level: 95
+  notes: Stage-specific comparison restricted to cases with known stage and no reported preoperative treatment.
+  claim_id: PMC13857764.c22
+  context_id: ctx1
+- backed_by:
+  - e3
+  subject:
+    kind: measured_outcome
+    label: hemoglobin measurement
+    id: EFO:0004509
+  object:
+    kind: phenotype
+    label: proximal colorectal tumor
+  predicate: differs_between
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3A
+    quote: 'Hb was lower in patients with proximal tumours than with distal tumours (11.3 ± 2.1 vs. 12.4 ± 1.8 g/dL; adjusted
+      difference in g/dL: −1.2; 95% CI −2.3 to −0.1; p = 0.032; Figure 3, Supplementary Table S1).'
+  comparison:
+    type: two_group
+    comparator:
+      label: distal colorectal tumor
+    adjusted_for:
+    - label: age
+    - label: sex
+  reported_stats:
+    difference_g_dl: -1.2
+    p_value: 0.032
+    ci:
+      low: -2.3
+      high: -0.1
+      level: 95
+  notes: 16 proximal versus 42 distal. Panel shows the four sites separately. Table S1 reports unadjusted P=0.036 and q=0.395.
+    Adjusted estimates ranged from −1.7 to −1.2 g/dL in sensitivity models.
+  claim_id: PMC13857764.c23
+  context_id: ctx2
+- backed_by:
+  - e3
+  subject:
+    kind: measured_outcome
+    label: serum ferritin
+    id: EFO:0004459
+  object:
+    kind: phenotype
+    label: proximal colorectal tumor
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3B and Table 4
+    quote: Ferritin did not differ by sidedness (GMR 1.06; 95% CI 0.43-2.58; p = 0.898).
+  comparison:
+    type: two_group
+    comparator:
+      label: distal colorectal tumor
+    adjusted_for:
+    - label: age
+    - label: sex
+  reported_stats:
+    geometric_mean_ratio: 1.06
+    p_value: 0.898
+    ci:
+      low: 0.43
+      high: 2.58
+      level: 95
+  notes: Table 4 gives the pooled analysis. The figure displays separate sites.
+  claim_id: PMC13857764.c24
+  context_id: ctx2
+- backed_by:
+  - e3
+  subject:
+    kind: disease
+    label: anemia
+    id: MONDO:0002280
+  object:
+    kind: phenotype
+    label: proximal colorectal tumor
+  predicate: differs_between
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: Anaemia was found in 12/16 (75%) of patients with proximal tumours and 18/42 (43%) of those with distal tumours
+      (OR 3.66; 95% CI 1.10-14.15; p = 0.034, adjusted for age and sex).
+  comparison:
+    type: two_group
+    comparator:
+      label: distal colorectal tumor
+    adjusted_for:
+    - label: age
+    - label: sex
+  reported_stats:
+    odds_ratio: 3.66
+    p_value: 0.034
+    ci:
+      low: 1.1
+      high: 14.15
+      level: 95
+  notes: Firth regression. Observed anemia in 12/16 proximal and 18/42 distal cases. The pT-adjusted denominator was not specified
+    separately.
+  claim_id: PMC13857764.c25
+  context_id: ctx2
+- backed_by:
+  - e3
+  subject:
+    kind: disease
+    label: anemia
+    id: MONDO:0002280
+  object:
+    kind: phenotype
+    label: proximal colorectal tumor
+  predicate: differs_between
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: Anaemia was found in 12/16 (75%) of patients with proximal tumours and 18/42 (43%) of those with distal tumours
+      (OR 3.66; 95% CI 1.10-14.15; p = 0.034, adjusted for age and sex). The association persisted after additional adjustment
+      for pT category (OR 5.79; 95% CI 1.49-28.74; p = 0.010).
+  comparison:
+    type: two_group
+    comparator:
+      label: distal colorectal tumor
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: pT category
+  reported_stats:
+    odds_ratio: 5.79
+    p_value: 0.01
+    ci:
+      low: 1.49
+      high: 28.74
+      level: 95
+  notes: Firth regression. Observed anemia in 12/16 proximal and 18/42 distal cases. The pT-adjusted denominator was not specified
+    separately.
+  claim_id: PMC13857764.c26
+  context_id: ctx2
+- backed_by:
+  - e3
+  subject:
+    kind: phenotype
+    label: ferritin at least 30 ng/mL
+  object:
+    kind: phenotype
+    label: anemic CRC patients
+  predicate: occurs_in
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table S2
+    quote: Among 30 anaemic patients, ferritin was <30 ng/mL in 11/30 (37%), 30-100 ng/mL in 8/30 (27%) and >100 ng/mL in
+      11/30 (37%) (Supplementary Table S2, Supplementary Figure S2). Thus, 19/30 (63%) anaemic patients had ferritin ≥ 30
+      ng/mL, and 19/30 (63%) had ferritin ≤100 ng/mL, the threshold suggested for patients with cancer [12].
+  reported_stats:
+    numerator: 19
+    denominator: 30
+    percent: 63
+  notes: Eight in the 30–100 and eleven in the >100 ng/mL category. These patterns cannot distinguish inflammation from iron
+    deficiency.
+  claim_id: PMC13857764.c27
+  context_id: ctx2
+- backed_by:
+  - e3
+  subject:
+    kind: measured_outcome
+    label: serum ferritin
+    id: EFO:0004459
+  object:
+    kind: phenotype
+    label: reported bleeding
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_reported
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: Bleeding, reported by 29/58 (50%) of patients, was not associated with lower ferritin.
+  comparison:
+    type: two_group
+    comparator:
+      label: no reported bleeding
+  notes: Bleeding in 29/58 cases. No lower ferritin reported, with no effect estimate or test given.
+  claim_id: PMC13857764.c28
+  context_id: ctx2

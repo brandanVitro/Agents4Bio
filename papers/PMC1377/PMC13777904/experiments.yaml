@@ -1,0 +1,49 @@
+schema_version: '0.4'
+paper_id: PMC13777904
+models: []
+contexts:
+- context_id: ctx1
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  model_system: human_in_vivo
+  sex: mixed
+  age_or_stage: adult
+  strain_or_population: US ACS NSQIP colectomy or proctectomy for stage I–IV CRC, 2022–2023
+  disease_state:
+    kind: disease
+    label: colorectal cancer
+    id: MONDO:0005575
+experiments:
+- experiment_id: e1
+  locator: Table 1
+  assay: UNRESOLVED:30-day postoperative deep vein thrombosis or pulmonary embolism ascertainment
+  design: retrospective_cohort
+  context_id: ctx1
+  reported_n: 18830
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  datasets:
+  - use: reused
+    described_as: American College of Surgeons National Surgical Quality Improvement Program (ACS NSQIP) database
+      from 2022 to 2023
+    source_kind: consortium
+    locatable: false
+- experiment_id: e2
+  locator: Table 2
+  assay: UNRESOLVED:multivariable logistic regression of 30-day venous thromboembolism
+  design: retrospective_cohort
+  context_id: ctx1
+  reported_n: 18828
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  datasets:
+  - use: reused
+    described_as: American College of Surgeons National Surgical Quality Improvement Program (ACS NSQIP) database
+      from 2022 to 2023
+    source_kind: consortium
+    locatable: false

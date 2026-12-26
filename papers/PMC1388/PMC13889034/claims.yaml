@@ -1,0 +1,1001 @@
+schema_version: '0.4'
+paper_id: PMC13889034
+claims:
+- backed_by:
+  - e1
+  subject:
+    kind: phenotype
+    label: preoperative anemia with CRP above 5 mg/L
+  object:
+    kind: disease
+    label: colorectal cancer
+    id: MONDO:0005575
+  predicate: occurs_in
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Both preoperative Hb and CRP were available in 47 patients, of whom 12 (25.5%) had the inflammatory-anemic phenotype.
+  reported_stats:
+    numerator: 12
+    denominator: 47
+    percent: 25.5
+  notes: Hemoglobin below 13 g/dL in men or 12 g/dL in women, with CRP above 5 mg/L. Missing CRP excluded 16 of 63 matched
+    records.
+  claim_id: PMC13889034.c01
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: phenotype
+    label: age
+    id: EFO:0000246
+  object:
+    kind: phenotype
+    label: preoperative anemia with CRP above 5 mg/L
+  predicate: differs_between
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Age, years 76.0 (66.75-79.75) 68.0 (56.0-72.5) U=297.5 0.034
+  comparison:
+    type: two_group
+    comparator:
+      label: without concurrent preoperative anemia and CRP elevation
+  reported_stats:
+    median_positive: 76
+    median_negative: 68
+    unit: years
+    p_value: 0.034
+  notes: Older age in the positive group. Positive and negative groups comprised 12 and 35 patients.
+  claim_id: PMC13889034.c02
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: minimum postoperative hemoglobin
+    id: EFO:0004509
+  object:
+    kind: phenotype
+    label: preoperative anemia with CRP above 5 mg/L
+  predicate: differs_between
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Minimum postoperative Hb, g/dL 9.4 (8.55-10.05) 10.8 (9.6-12.05) U=106.5 0.012
+  comparison:
+    type: two_group
+    comparator:
+      label: without concurrent preoperative anemia and CRP elevation
+  reported_stats:
+    median_positive: 9.4
+    median_negative: 10.8
+    unit: g/dL
+    p_value: 0.012
+  notes: Sampling days varied. Positive and negative groups comprised 12 and 35 patients.
+  claim_id: PMC13889034.c03
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: maximum postoperative CRP
+    id: EFO:0004458
+  object:
+    kind: phenotype
+    label: preoperative anemia with CRP above 5 mg/L
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Maximum postoperative CRP, mg/L 156.7 (106.88-175.98) 118.2 (71.45-168.25) U=267.0 0.168
+  comparison:
+    type: two_group
+    comparator:
+      label: without concurrent preoperative anemia and CRP elevation
+  reported_stats:
+    median_positive: 156.7
+    median_negative: 118.2
+    unit: mg/L
+    p_value: 0.168
+  notes: Sampling days varied. Positive and negative groups comprised 12 and 35 patients.
+  claim_id: PMC13889034.c04
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: recorded T4, node-positive or metastatic disease at surgery
+  object:
+    kind: phenotype
+    label: preoperative anemia with CRP above 5 mg/L
+  predicate: differs_between
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Composite T4/N+/M1 9/12 (75.0%) 11/35 (31.4%) 5.78 (1.51-27.01), p=0.010 5.97 (1.45-30.73) 6.216 0.013
+  comparison:
+    type: two_group
+    comparator:
+      label: without concurrent preoperative anemia and CRP elevation
+  reported_stats:
+    odds_ratio: 5.78
+    p_value: 0.01
+    ci:
+      low: 1.51
+      high: 27.01
+      level: 95
+  notes: Firth logistic regression with profile intervals. 9/12 versus 11/35. Recorded staging could not separate pTNM and
+    ypTNM.
+  claim_id: PMC13889034.c05
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: recorded T4, node-positive or metastatic disease at surgery
+  object:
+    kind: phenotype
+    label: preoperative anemia with CRP above 5 mg/L
+  predicate: differs_between
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Composite T4/N+/M1 9/12 (75.0%) 11/35 (31.4%) 5.78 (1.51-27.01), p=0.010 5.97 (1.45-30.73) 6.216 0.013
+  comparison:
+    type: two_group
+    comparator:
+      label: without concurrent preoperative anemia and CRP elevation
+    adjusted_for:
+    - label: age
+    - label: sex
+  reported_stats:
+    odds_ratio: 5.97
+    p_value: 0.013
+    ci:
+      low: 1.45
+      high: 30.73
+      level: 95
+  notes: Firth logistic regression with profile intervals. 9/12 versus 11/35. Recorded staging could not separate pTNM and
+    ypTNM.
+  claim_id: PMC13889034.c06
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: recorded T4 disease
+  object:
+    kind: phenotype
+    label: preoperative anemia with CRP above 5 mg/L
+  predicate: differs_between
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Recorded T4 6/12 (50.0%) 3/35 (8.6%) 9.29 (2.08-49.05), p=0.003 7.32 (1.56-41.50) 6.395 0.011
+  comparison:
+    type: two_group
+    comparator:
+      label: without concurrent preoperative anemia and CRP elevation
+  reported_stats:
+    odds_ratio: 9.29
+    p_value: 0.003
+    ci:
+      low: 2.08
+      high: 49.05
+      level: 95
+  notes: Firth logistic regression with profile intervals. 6/12 versus 3/35. Exploratory component without multiplicity correction.
+  claim_id: PMC13889034.c07
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: recorded T4 disease
+  object:
+    kind: phenotype
+    label: preoperative anemia with CRP above 5 mg/L
+  predicate: differs_between
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Recorded T4 6/12 (50.0%) 3/35 (8.6%) 9.29 (2.08-49.05), p=0.003 7.32 (1.56-41.50) 6.395 0.011
+  comparison:
+    type: two_group
+    comparator:
+      label: without concurrent preoperative anemia and CRP elevation
+    adjusted_for:
+    - label: age
+    - label: sex
+  reported_stats:
+    odds_ratio: 7.32
+    p_value: 0.011
+    ci:
+      low: 1.56
+      high: 41.5
+      level: 95
+  notes: Firth logistic regression with profile intervals. 6/12 versus 3/35. Exploratory component without multiplicity correction.
+  claim_id: PMC13889034.c08
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: recorded node positivity
+  object:
+    kind: phenotype
+    label: preoperative anemia with CRP above 5 mg/L
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Recorded N+ 6/12 (50.0%) 8/35 (22.9%) 3.24 (0.85-12.68), p=0.084 2.74 (0.68-11.53) 2.029 0.154
+  comparison:
+    type: two_group
+    comparator:
+      label: without concurrent preoperative anemia and CRP elevation
+  reported_stats:
+    odds_ratio: 3.24
+    p_value: 0.084
+    ci:
+      low: 0.85
+      high: 12.68
+      level: 95
+  notes: Firth logistic regression with profile intervals. 6/12 versus 8/35. Potential understaging and low power. Exploratory
+    component without multiplicity correction.
+  claim_id: PMC13889034.c09
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: recorded node positivity
+  object:
+    kind: phenotype
+    label: preoperative anemia with CRP above 5 mg/L
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Recorded N+ 6/12 (50.0%) 8/35 (22.9%) 3.24 (0.85-12.68), p=0.084 2.74 (0.68-11.53) 2.029 0.154
+  comparison:
+    type: two_group
+    comparator:
+      label: without concurrent preoperative anemia and CRP elevation
+    adjusted_for:
+    - label: age
+    - label: sex
+  reported_stats:
+    odds_ratio: 2.74
+    p_value: 0.154
+    ci:
+      low: 0.68
+      high: 11.53
+      level: 95
+  notes: Firth logistic regression with profile intervals. 6/12 versus 8/35. Potential understaging and low power. Exploratory
+    component without multiplicity correction.
+  claim_id: PMC13889034.c10
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: recorded distant metastasis
+  object:
+    kind: phenotype
+    label: preoperative anemia with CRP above 5 mg/L
+  predicate: differs_between
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Recorded M1/M1hep 3/12 (25.0%) 1/35 (2.9%) 8.47 (1.22-95.63), p=0.031 10.42 (1.27-171.68) 4.796 0.029
+  comparison:
+    type: two_group
+    comparator:
+      label: without concurrent preoperative anemia and CRP elevation
+  reported_stats:
+    odds_ratio: 8.47
+    p_value: 0.031
+    ci:
+      low: 1.22
+      high: 95.63
+      level: 95
+  notes: Firth logistic regression with profile intervals. Only four events, 3/12 versus 1/35. Very uncertain size. Exploratory
+    component without multiplicity correction.
+  claim_id: PMC13889034.c11
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: recorded distant metastasis
+  object:
+    kind: phenotype
+    label: preoperative anemia with CRP above 5 mg/L
+  predicate: differs_between
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Recorded M1/M1hep 3/12 (25.0%) 1/35 (2.9%) 8.47 (1.22-95.63), p=0.031 10.42 (1.27-171.68) 4.796 0.029
+  comparison:
+    type: two_group
+    comparator:
+      label: without concurrent preoperative anemia and CRP elevation
+    adjusted_for:
+    - label: age
+    - label: sex
+  reported_stats:
+    odds_ratio: 10.42
+    p_value: 0.029
+    ci:
+      low: 1.27
+      high: 171.68
+      level: 95
+  notes: Firth logistic regression with profile intervals. Only four events, 3/12 versus 1/35. Very uncertain size. Exploratory
+    component without multiplicity correction.
+  claim_id: PMC13889034.c12
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: phenotype
+    label: preoperative anemia with CRP above 5 mg/L
+  object:
+    kind: measured_outcome
+    label: recorded T4, node-positive or metastatic disease at surgery
+  predicate: predicts
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Primary combined phenotype 9/20 (45.0%) (25.8-65.8) 24/27 (88.9%) (71.9-96.1) 9/12 (75.0%) (46.8-91.1) 24/35 (68.6%)
+      (52.0-81.4)
+  comparison:
+    type: two_group
+    comparator:
+      label: absence of the composite endpoint
+  reported_stats:
+    sensitivity_percent: 45
+    specificity_percent: 88.9
+    ppv_percent: 75
+    npv_percent: 68.6
+  notes: Missed 11 of 20 affected patients. Wilson 95% intervals were 25.8–65.8% for sensitivity and 71.9–96.1% for specificity.
+    Insufficient for ruling out disease. In-sample classification of concurrent findings, without external validation.
+  claim_id: PMC13889034.c13
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: disease
+    label: anemia
+    id: MONDO:0002280
+  object:
+    kind: measured_outcome
+    label: recorded T4, node-positive or metastatic disease at surgery
+  predicate: predicts
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Sex-specific anemia alone 15/20 (75.0%) (53.1-88.8) 16/27 (59.3%) (40.7-75.5) 15/26 (57.7%) (38.9-74.5) 16/21 (76.2%)
+      (54.9-89.4)
+  comparison:
+    type: two_group
+    comparator:
+      label: absence of the composite endpoint
+  reported_stats:
+    sensitivity_percent: 75
+    specificity_percent: 59.3
+    ppv_percent: 57.7
+    npv_percent: 76.2
+  notes: Sex-specific criteria alone. In-sample classification of concurrent findings, without external validation.
+  claim_id: PMC13889034.c14
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: phenotype
+    label: preoperative CRP above 5 mg/L
+  object:
+    kind: measured_outcome
+    label: recorded T4, node-positive or metastatic disease at surgery
+  predicate: predicts
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: CRP >5 mg/L alone 11/20 (55.0%) (34.2-74.2) 20/27 (74.1%) (55.3-86.8) 11/18 (61.1%) (38.6-79.7) 20/29 (69.0%) (50.8-82.7)
+  comparison:
+    type: two_group
+    comparator:
+      label: absence of the composite endpoint
+  reported_stats:
+    sensitivity_percent: 55
+    specificity_percent: 74.1
+    ppv_percent: 61.1
+    npv_percent: 69
+  notes: CRP alone. In-sample classification of concurrent findings, without external validation.
+  claim_id: PMC13889034.c15
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: phenotype
+    label: preoperative Hb <13 g/dL and CRP >5 mg/L in either sex
+  object:
+    kind: measured_outcome
+    label: recorded T4, node-positive or metastatic disease at surgery
+  predicate: predicts
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Hb <13 g/dL in both sexes + CRP >5 mg/L 11/20 (55.0%) (34.2-74.2) 23/27 (85.2%) (67.5-94.1) 11/15 (73.3%) (48.0-89.1)
+      23/32 (71.9%) (54.6-84.4)
+  comparison:
+    type: two_group
+    comparator:
+      label: absence of the composite endpoint
+  reported_stats:
+    sensitivity_percent: 55
+    specificity_percent: 85.2
+    ppv_percent: 73.3
+    npv_percent: 71.9
+  notes: Alternative hemoglobin cutoff. In-sample classification of concurrent findings, without external validation.
+  claim_id: PMC13889034.c16
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: total hospital stay
+  object:
+    kind: phenotype
+    label: preoperative anemia with CRP above 5 mg/L
+  predicate: differs_between
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: Total hospital stay, days 12.5 (10.75-15.5) 10.0 (9.5-12.5) - U=291.5 0.045
+  comparison:
+    type: two_group
+    comparator:
+      label: without concurrent preoperative anemia and CRP elevation
+  reported_stats:
+    median_days_positive: 12.5
+    median_days_negative: 10
+    p_value: 0.045
+  notes: Unadjusted. Total stay includes time before surgery, so delayed recovery cannot be inferred.
+  claim_id: PMC13889034.c17
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: postoperative hospital stay
+  object:
+    kind: phenotype
+    label: preoperative anemia with CRP above 5 mg/L
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: Postoperative hospital days 7.0 (7.0-12.0) 8.0 (7.0-8.5) - U=215.0 0.909
+  comparison:
+    type: two_group
+    comparator:
+      label: without concurrent preoperative anemia and CRP elevation
+  reported_stats:
+    median_days_positive: 7
+    median_days_negative: 8
+    p_value: 0.909
+  notes: Unadjusted. Total stay includes time before surgery, so delayed recovery cannot be inferred.
+  claim_id: PMC13889034.c18
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: hospital stay of at least 13 days
+  object:
+    kind: phenotype
+    label: preoperative anemia with CRP above 5 mg/L
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: The unadjusted prolonged-LOS OR was 2.79 (95% CI 0.74-10.72).
+  comparison:
+    type: two_group
+    comparator:
+      label: without concurrent preoperative anemia and CRP elevation
+  reported_stats:
+    odds_ratio: 2.79
+    ci:
+      low: 0.74
+      high: 10.72
+      level: 95
+  notes: Cohort-specific upper quartile cutoff. The interval includes one.
+  claim_id: PMC13889034.c19
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: hospital stay of at least 13 days
+  object:
+    kind: phenotype
+    label: preoperative anemia with CRP above 5 mg/L
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: Total LOS ≥13 days 6/12 (50.0%) 9/35 (25.7%) 3.57 (0.85-16.48) χ²=3.043 0.081
+  comparison:
+    type: two_group
+    comparator:
+      label: without concurrent preoperative anemia and CRP elevation
+    adjusted_for:
+    - label: age
+    - label: sex
+  reported_stats:
+    odds_ratio: 3.57
+    p_value: 0.081
+    ci:
+      low: 0.85
+      high: 16.48
+      level: 95
+  notes: Cohort-specific upper quartile cutoff. The interval includes one.
+  claim_id: PMC13889034.c20
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: maximum postoperative CRP
+    id: EFO:0004458
+  object:
+    kind: measured_outcome
+    label: total hospital stay
+  predicate: positively_associated_with
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 6
+    quote: Maximum postoperative CRP Total LOS 63 0.416 <0.001
+  comparison:
+    type: continuous
+  reported_stats:
+    spearman_r: 0.416
+    p_value:
+      value: 0.001
+      relation: below
+  notes: All 63 patients. Longer stays could increase opportunities for testing.
+  claim_id: PMC13889034.c21
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: maximum postoperative CRP
+    id: EFO:0004458
+  object:
+    kind: measured_outcome
+    label: postoperative hospital stay
+  predicate: positively_associated_with
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 6
+    quote: Maximum postoperative CRP Postoperative hospital days 63 0.34 0.006
+  comparison:
+    type: continuous
+  reported_stats:
+    spearman_r: 0.34
+    p_value: 0.006
+  notes: All 63 patients. Longer stays could increase opportunities for testing.
+  claim_id: PMC13889034.c22
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: minimum postoperative hemoglobin
+    id: EFO:0004509
+  object:
+    kind: measured_outcome
+    label: total hospital stay
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 6
+    quote: Minimum postoperative Hb Total LOS 63 -0.308 0.014
+  comparison:
+    type: continuous
+  reported_stats:
+    spearman_r: -0.308
+    p_value: 0.014
+  notes: All 63 patients. Longer stays could increase opportunities for testing.
+  claim_id: PMC13889034.c23
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: recorded T4, node-positive or metastatic disease at surgery
+  object:
+    kind: disease
+    label: anemia
+    id: MONDO:0002280
+  predicate: differs_between
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 7
+    quote: Sex-specific anemia alone 26/47 (55.3%) 15/26 (57.7%) 5/21 (23.8%) 3.73 (1.15-13.41) 4.819 0.028
+  comparison:
+    type: two_group
+    comparator:
+      label: no sex-specific anemia
+    adjusted_for:
+    - label: age
+    - label: sex
+  reported_stats:
+    odds_ratio: 3.73
+    p_value: 0.028
+    ci:
+      low: 1.15
+      high: 13.41
+      level: 95
+  notes: Post hoc component or threshold analysis with the same 47 complete cases.
+  claim_id: PMC13889034.c24
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: recorded T4, node-positive or metastatic disease at surgery
+  object:
+    kind: phenotype
+    label: preoperative CRP above 5 mg/L
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 7
+    quote: CRP >5 mg/L alone 18/47 (38.3%) 11/18 (61.1%) 9/29 (31.0%) 3.43 (0.99-13.08) 3.787 0.052
+  comparison:
+    type: two_group
+    comparator:
+      label: CRP at most 5 mg/L
+    adjusted_for:
+    - label: age
+    - label: sex
+  reported_stats:
+    odds_ratio: 3.43
+    p_value: 0.052
+    ci:
+      low: 0.99
+      high: 13.08
+      level: 95
+  notes: Post hoc component or threshold analysis with the same 47 complete cases.
+  claim_id: PMC13889034.c25
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: recorded T4, node-positive or metastatic disease at surgery
+  object:
+    kind: phenotype
+    label: preoperative Hb <13 g/dL and CRP >5 mg/L in either sex
+  predicate: differs_between
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 7
+    quote: Hb <13 g/dL in both sexes + CRP >5 mg/L 15/47 (31.9%) 11/15 (73.3%) 9/32 (28.1%) 6.92 (1.81-32.37) 8.282 0.004
+  comparison:
+    type: two_group
+    comparator:
+      label: alternative definition negative
+    adjusted_for:
+    - label: age
+    - label: sex
+  reported_stats:
+    odds_ratio: 6.92
+    p_value: 0.004
+    ci:
+      low: 1.81
+      high: 32.37
+      level: 95
+  notes: Post hoc component or threshold analysis with the same 47 complete cases.
+  claim_id: PMC13889034.c26
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: hemoglobin decrement of 1 g/dL
+  object:
+    kind: measured_outcome
+    label: recorded T4, node-positive or metastatic disease at surgery
+  predicate: positively_associated_with
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 8
+    quote: Hb, per 1 g/dL decrease Separate marker model 2.19 (1.39-4.16) 14.385 <0.001
+  comparison:
+    type: continuous
+    adjusted_for:
+    - label: age
+    - label: sex
+  reported_stats:
+    odds_ratio: 2.19
+    p_value:
+      value: 0.001
+      relation: below
+    ci:
+      low: 1.39
+      high: 4.16
+      level: 95
+  notes: Post hoc Firth model of preoperative markers. No interaction or incremental clinical value was established.
+  claim_id: PMC13889034.c27
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: CRP doubling
+  object:
+    kind: measured_outcome
+    label: recorded T4, node-positive or metastatic disease at surgery
+  predicate: positively_associated_with
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 8
+    quote: CRP, per doubling Separate marker model 1.98 (1.26-3.60) 9.493 0.002
+  comparison:
+    type: continuous
+    adjusted_for:
+    - label: age
+    - label: sex
+  reported_stats:
+    odds_ratio: 1.98
+    p_value: 0.002
+    ci:
+      low: 1.26
+      high: 3.6
+      level: 95
+  notes: Post hoc Firth model of preoperative markers. No interaction or incremental clinical value was established.
+  claim_id: PMC13889034.c28
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: hemoglobin decrement of 1 g/dL
+  object:
+    kind: measured_outcome
+    label: recorded T4, node-positive or metastatic disease at surgery
+  predicate: positively_associated_with
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 8
+    quote: Hb, per 1 g/dL decrease Joint Hb + CRP model 1.90 (1.19-3.65) 8.05 0.005
+  comparison:
+    type: continuous
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: log2 CRP
+  reported_stats:
+    odds_ratio: 1.9
+    p_value: 0.005
+    ci:
+      low: 1.19
+      high: 3.65
+      level: 95
+  notes: Post hoc Firth model of preoperative markers. No interaction or incremental clinical value was established.
+  claim_id: PMC13889034.c29
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: CRP doubling
+  object:
+    kind: measured_outcome
+    label: recorded T4, node-positive or metastatic disease at surgery
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 8
+    quote: CRP, per doubling Joint Hb + CRP model 1.58 (0.96-2.84) 3.254 0.071
+  comparison:
+    type: continuous
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: hemoglobin
+  reported_stats:
+    odds_ratio: 1.58
+    p_value: 0.071
+    ci:
+      low: 0.96
+      high: 2.84
+      level: 95
+  notes: Post hoc Firth model of preoperative markers. No interaction or incremental clinical value was established.
+  claim_id: PMC13889034.c30
+  context_id: ctx1

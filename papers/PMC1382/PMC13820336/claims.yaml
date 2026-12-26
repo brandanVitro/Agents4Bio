@@ -1,0 +1,993 @@
+schema_version: '0.4'
+paper_id: PMC13820336
+claims:
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: colorectal cancer screening non-adherence
+  object:
+    kind: exposure
+    label: no past-year dental visit
+  predicate: differs_between
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2 and Table 1
+    quote: Among those with and without a past-year dental visit, 25.4% and 43.8%, respectively, reported no colorectal cancer
+      screening (an absolute difference of 18.4%) (Table 1 and Fig. 2).
+  comparison:
+    type: two_group
+    comparator:
+      label: dental visit within 12 months
+  reported_stats:
+    no_visit_percent: 43.8
+    visit_percent: 25.4
+    difference_percentage_points: 18.4
+    p_value:
+      value: 0.001
+      relation: below
+  notes: Weighted non-adherence prevalence was 31.1% overall, and 31.4% reported no dental visit. Table 1 gives the association
+    test and column percentages. Figure 2 conditions on dental visit status.
+  claim_id: PMC13820336.c01
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: colorectal cancer screening non-adherence
+  object:
+    kind: exposure
+    label: no past-year dental visit
+  predicate: differs_between
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3
+    quote: 'The multivariable Poisson regression model revealed that Sample adults with no past-year dental visit had a 39%
+      increased prevalence of colorectal cancer screening non-adherence (Adjusted Prevalence Ratio (aPR): 1.39, Confidence
+      Interval (CI): 1.36, 1.43, p < 0.001).) (Fig.'
+  comparison:
+    type: two_group
+    comparator:
+      label: dental visit within 12 months
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: education
+    - label: race and ethnicity
+    - label: marital status
+    - label: income
+    - label: insurance
+    - label: usual primary care provider
+    - label: dentist density
+    - label: urbanicity
+    - label: self-rated health
+    - label: smoking
+    - label: year
+  reported_stats:
+    prevalence_ratio: 1.39
+    p_value:
+      value: 0.001
+      relation: below
+    ci:
+      low: 1.36
+      high: 1.43
+      level: 95
+  notes: Weighted Poisson regression. Temporal order is unknown and tests could be diagnostic. The imputation sensitivity
+    analysis was similar under a missing-at-random assumption. Supplement A1 contains the overall model and A2 the strata,
+    despite numbering in the main text.
+  claim_id: PMC13820336.c02
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: colorectal cancer screening non-adherence
+  object:
+    kind: exposure
+    label: no usual primary care provider
+  predicate: differs_between
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3
+    quote: 'Covariates generally aligned with expected directions: lacking a PCP was associated with poorer screening completion
+      (aPR = 1.60), while older age (55-64 vs.'
+  comparison:
+    type: two_group
+    comparator:
+      label: usual provider
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: education
+    - label: race and ethnicity
+    - label: marital status
+    - label: income
+    - label: insurance
+    - label: dentist density
+    - label: urbanicity
+    - label: self-rated health
+    - label: smoking
+    - label: year
+    - label: past-year dental visit
+  reported_stats:
+    prevalence_ratio: 1.6
+    p_value:
+      value: 0.001
+      relation: below
+    ci:
+      low: 1.56
+      high: 1.65
+      level: 95
+  notes: Adjusted covariate contrast. Exact values from supplement A1.
+  claim_id: PMC13820336.c03
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: colorectal cancer screening non-adherence
+  object:
+    kind: exposure
+    label: age 55–64 years
+  predicate: differs_between
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3
+    quote: 'Covariates generally aligned with expected directions: lacking a PCP was associated with poorer screening completion
+      (aPR = 1.60), while older age (55-64 vs. 45-54) was protective (aPR = 0.50)Forest plot of adjusted prevalence ratios
+      with 95 percent confidence intervals; the outcome was colorectal cancer non-adherence.'
+  comparison:
+    type: two_group
+    comparator:
+      label: 45–54 years
+    adjusted_for:
+    - label: sex
+    - label: education
+    - label: race and ethnicity
+    - label: marital status
+    - label: income
+    - label: insurance
+    - label: usual primary care provider
+    - label: dentist density
+    - label: urbanicity
+    - label: self-rated health
+    - label: smoking
+    - label: year
+    - label: past-year dental visit
+  reported_stats:
+    prevalence_ratio: 0.5
+    p_value:
+      value: 0.001
+      relation: below
+    ci:
+      low: 0.49
+      high: 0.51
+      level: 95
+  notes: Adjusted covariate contrast. Exact values from supplement A1.
+  claim_id: PMC13820336.c04
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: colorectal cancer screening non-adherence
+  object:
+    kind: exposure
+    label: no health insurance
+  predicate: differs_between
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3
+    quote: Ratios are also above 1 for men, people with less than a high school education, uninsured people, rural residents,
+      smokers, unmarried people, and Hispanic people compared with non-Hispanic White people.
+  comparison:
+    type: two_group
+    comparator:
+      label: insured
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: education
+    - label: race and ethnicity
+    - label: marital status
+    - label: income
+    - label: usual primary care provider
+    - label: dentist density
+    - label: urbanicity
+    - label: self-rated health
+    - label: smoking
+    - label: year
+    - label: past-year dental visit
+  reported_stats:
+    prevalence_ratio: 1.19
+    p_value:
+      value: 0.001
+      relation: below
+    ci:
+      low: 1.15
+      high: 1.23
+      level: 95
+  notes: Adjusted covariate contrast. Exact values from supplement A1.
+  claim_id: PMC13820336.c05
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: colorectal cancer screening non-adherence
+  object:
+    kind: exposure
+    label: high dentist density
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3
+    quote: The ratio for a high versus low dentist-to-population ratio is about 1, with a confidence interval crossing 1.
+  comparison:
+    type: two_group
+    comparator:
+      label: low dentist density
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: education
+    - label: race and ethnicity
+    - label: marital status
+    - label: income
+    - label: insurance
+    - label: usual primary care provider
+    - label: urbanicity
+    - label: self-rated health
+    - label: smoking
+    - label: year
+    - label: past-year dental visit
+  reported_stats:
+    prevalence_ratio: 1
+    p_value: 0.74
+    ci:
+      low: 0.97
+      high: 1.03
+      level: 95
+  notes: Adjusted covariate contrast. Exact values from supplement A1.
+  claim_id: PMC13820336.c06
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: colorectal cancer screening non-adherence
+  object:
+    kind: exposure
+    label: 2024 survey
+  predicate: differs_between
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3
+    quote: Ratios are below 1 for ages 55 to 64, income of $25,000 to under $50,000, poor self-rated health, and year 2024.
+  comparison:
+    type: two_group
+    comparator:
+      label: 2022 survey
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: education
+    - label: race and ethnicity
+    - label: marital status
+    - label: income
+    - label: insurance
+    - label: usual primary care provider
+    - label: dentist density
+    - label: urbanicity
+    - label: self-rated health
+    - label: smoking
+    - label: past-year dental visit
+  reported_stats:
+    prevalence_ratio: 0.88
+    p_value:
+      value: 0.001
+      relation: below
+    ci:
+      low: 0.86
+      high: 0.9
+      level: 95
+  notes: Adjusted covariate contrast. Exact values from supplement A1.
+  claim_id: PMC13820336.c07
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: dental attendance interaction with age
+  object:
+    kind: measured_outcome
+    label: colorectal cancer screening non-adherence
+  predicate: associated_with
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4
+    quote: The association between no past-year dental visits and colorectal cancer screening non-adherence was significantly
+      modified by age group (q < 0.001), education level (q < 0.001), marital status (q = 0.002), income level (q < 0.001),
+      race/ethnicity (q < 0.001), usual primary care provider (q < 0.001), health insurance status (q < 0.001), smoking status
+      (q < 0.001), urban/rural character (q = 0.007), year (q < 0.001), and self-reported health status (q < 0.001).
+  comparison:
+    type: multi_level
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: education
+    - label: race and ethnicity
+    - label: marital status
+    - label: income
+    - label: insurance
+    - label: usual primary care provider
+    - label: dentist density
+    - label: urbanicity
+    - label: self-rated health
+    - label: smoking
+    - label: year
+    - label: past-year dental visit
+  reported_stats:
+    q_value:
+      value: 0.001
+      relation: below
+    stratum_prevalence_ratios:
+    - 1.25
+    - 1.58
+    - 1.71
+    number_of_strata: 3
+  notes: BH-adjusted interaction. A2 gives adjusted ratios for no visit versus a visit within each stratum. Ages 45–54, 55–64
+    and 65–75 years.
+  claim_id: PMC13820336.c08
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: dental attendance interaction with education
+  object:
+    kind: measured_outcome
+    label: colorectal cancer screening non-adherence
+  predicate: associated_with
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4
+    quote: The association between no past-year dental visits and colorectal cancer screening non-adherence was significantly
+      modified by age group (q < 0.001), education level (q < 0.001), marital status (q = 0.002), income level (q < 0.001),
+      race/ethnicity (q < 0.001), usual primary care provider (q < 0.001), health insurance status (q < 0.001), smoking status
+      (q < 0.001), urban/rural character (q = 0.007), year (q < 0.001), and self-reported health status (q < 0.001).
+  comparison:
+    type: multi_level
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: education
+    - label: race and ethnicity
+    - label: marital status
+    - label: income
+    - label: insurance
+    - label: usual primary care provider
+    - label: dentist density
+    - label: urbanicity
+    - label: self-rated health
+    - label: smoking
+    - label: year
+    - label: past-year dental visit
+  reported_stats:
+    q_value:
+      value: 0.001
+      relation: below
+    stratum_prevalence_ratios:
+    - 1.34
+    - 1.46
+    number_of_strata: 2
+  notes: BH-adjusted interaction. A2 gives adjusted ratios for no visit versus a visit within each stratum. Below high school
+    (1.29–1.39) and at least high school (1.41–1.50).
+  claim_id: PMC13820336.c09
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: dental attendance interaction with marital status
+  object:
+    kind: measured_outcome
+    label: colorectal cancer screening non-adherence
+  predicate: associated_with
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4
+    quote: The association between no past-year dental visits and colorectal cancer screening non-adherence was significantly
+      modified by age group (q < 0.001), education level (q < 0.001), marital status (q = 0.002), income level (q < 0.001),
+      race/ethnicity (q < 0.001), usual primary care provider (q < 0.001), health insurance status (q < 0.001), smoking status
+      (q < 0.001), urban/rural character (q = 0.007), year (q < 0.001), and self-reported health status (q < 0.001).
+  comparison:
+    type: multi_level
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: education
+    - label: race and ethnicity
+    - label: marital status
+    - label: income
+    - label: insurance
+    - label: usual primary care provider
+    - label: dentist density
+    - label: urbanicity
+    - label: self-rated health
+    - label: smoking
+    - label: year
+    - label: past-year dental visit
+  reported_stats:
+    q_value: 0.002
+    stratum_prevalence_ratios:
+    - 1.42
+    - 1.39
+    number_of_strata: 2
+  notes: BH-adjusted interaction. A2 gives adjusted ratios for no visit versus a visit within each stratum. Married and unmarried.
+  claim_id: PMC13820336.c10
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: dental attendance interaction with income
+  object:
+    kind: measured_outcome
+    label: colorectal cancer screening non-adherence
+  predicate: associated_with
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4
+    quote: The association between no past-year dental visits and colorectal cancer screening non-adherence was significantly
+      modified by age group (q < 0.001), education level (q < 0.001), marital status (q = 0.002), income level (q < 0.001),
+      race/ethnicity (q < 0.001), usual primary care provider (q < 0.001), health insurance status (q < 0.001), smoking status
+      (q < 0.001), urban/rural character (q = 0.007), year (q < 0.001), and self-reported health status (q < 0.001).
+  comparison:
+    type: multi_level
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: education
+    - label: race and ethnicity
+    - label: marital status
+    - label: income
+    - label: insurance
+    - label: usual primary care provider
+    - label: dentist density
+    - label: urbanicity
+    - label: self-rated health
+    - label: smoking
+    - label: year
+    - label: past-year dental visit
+  reported_stats:
+    q_value:
+      value: 0.001
+      relation: below
+    stratum_prevalence_ratios:
+    - 1.32
+    - 1.34
+    - 1.45
+    number_of_strata: 3
+  notes: BH-adjusted interaction. A2 gives adjusted ratios for no visit versus a visit within each stratum. Below $25,000,
+    middle and above $50,000. Extreme strata intervals were 1.25–1.39 and 1.41–1.50.
+  claim_id: PMC13820336.c11
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: dental attendance interaction with race and ethnicity
+  object:
+    kind: measured_outcome
+    label: colorectal cancer screening non-adherence
+  predicate: associated_with
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4
+    quote: The association between no past-year dental visits and colorectal cancer screening non-adherence was significantly
+      modified by age group (q < 0.001), education level (q < 0.001), marital status (q = 0.002), income level (q < 0.001),
+      race/ethnicity (q < 0.001), usual primary care provider (q < 0.001), health insurance status (q < 0.001), smoking status
+      (q < 0.001), urban/rural character (q = 0.007), year (q < 0.001), and self-reported health status (q < 0.001).
+  comparison:
+    type: multi_level
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: education
+    - label: race and ethnicity
+    - label: marital status
+    - label: income
+    - label: insurance
+    - label: usual primary care provider
+    - label: dentist density
+    - label: urbanicity
+    - label: self-rated health
+    - label: smoking
+    - label: year
+    - label: past-year dental visit
+  reported_stats:
+    q_value:
+      value: 0.001
+      relation: below
+    stratum_prevalence_ratios:
+    - 1.47
+    - 1.49
+    - 1.25
+    - 1.21
+    - 1.26
+    number_of_strata: 5
+  notes: BH-adjusted interaction. A2 gives adjusted ratios for no visit versus a visit within each stratum. Non-Hispanic White,
+    Black, other, multiracial and Hispanic groups in table order.
+  claim_id: PMC13820336.c12
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: dental attendance interaction with usual primary care provider
+  object:
+    kind: measured_outcome
+    label: colorectal cancer screening non-adherence
+  predicate: associated_with
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4
+    quote: The association between no past-year dental visits and colorectal cancer screening non-adherence was significantly
+      modified by age group (q < 0.001), education level (q < 0.001), marital status (q = 0.002), income level (q < 0.001),
+      race/ethnicity (q < 0.001), usual primary care provider (q < 0.001), health insurance status (q < 0.001), smoking status
+      (q < 0.001), urban/rural character (q = 0.007), year (q < 0.001), and self-reported health status (q < 0.001).
+  comparison:
+    type: multi_level
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: education
+    - label: race and ethnicity
+    - label: marital status
+    - label: income
+    - label: insurance
+    - label: usual primary care provider
+    - label: dentist density
+    - label: urbanicity
+    - label: self-rated health
+    - label: smoking
+    - label: year
+    - label: past-year dental visit
+  reported_stats:
+    q_value:
+      value: 0.001
+      relation: below
+    stratum_prevalence_ratios:
+    - 1.43
+    - 1.28
+    number_of_strata: 2
+  notes: BH-adjusted interaction. A2 gives adjusted ratios for no visit versus a visit within each stratum. With and without
+    a usual provider.
+  claim_id: PMC13820336.c13
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: dental attendance interaction with insurance
+  object:
+    kind: measured_outcome
+    label: colorectal cancer screening non-adherence
+  predicate: associated_with
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4
+    quote: The association between no past-year dental visits and colorectal cancer screening non-adherence was significantly
+      modified by age group (q < 0.001), education level (q < 0.001), marital status (q = 0.002), income level (q < 0.001),
+      race/ethnicity (q < 0.001), usual primary care provider (q < 0.001), health insurance status (q < 0.001), smoking status
+      (q < 0.001), urban/rural character (q = 0.007), year (q < 0.001), and self-reported health status (q < 0.001).
+  comparison:
+    type: multi_level
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: education
+    - label: race and ethnicity
+    - label: marital status
+    - label: income
+    - label: insurance
+    - label: usual primary care provider
+    - label: dentist density
+    - label: urbanicity
+    - label: self-rated health
+    - label: smoking
+    - label: year
+    - label: past-year dental visit
+  reported_stats:
+    q_value:
+      value: 0.001
+      relation: below
+    stratum_prevalence_ratios:
+    - 1.43
+    - 1.17
+    number_of_strata: 2
+  notes: BH-adjusted interaction. A2 gives adjusted ratios for no visit versus a visit within each stratum. Insured and uninsured.
+  claim_id: PMC13820336.c14
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: dental attendance interaction with smoking
+  object:
+    kind: measured_outcome
+    label: colorectal cancer screening non-adherence
+  predicate: associated_with
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4
+    quote: The association between no past-year dental visits and colorectal cancer screening non-adherence was significantly
+      modified by age group (q < 0.001), education level (q < 0.001), marital status (q = 0.002), income level (q < 0.001),
+      race/ethnicity (q < 0.001), usual primary care provider (q < 0.001), health insurance status (q < 0.001), smoking status
+      (q < 0.001), urban/rural character (q = 0.007), year (q < 0.001), and self-reported health status (q < 0.001).
+  comparison:
+    type: multi_level
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: education
+    - label: race and ethnicity
+    - label: marital status
+    - label: income
+    - label: insurance
+    - label: usual primary care provider
+    - label: dentist density
+    - label: urbanicity
+    - label: self-rated health
+    - label: smoking
+    - label: year
+    - label: past-year dental visit
+  reported_stats:
+    q_value:
+      value: 0.001
+      relation: below
+    stratum_prevalence_ratios:
+    - 1.26
+    - 1.42
+    number_of_strata: 2
+  notes: BH-adjusted interaction. A2 gives adjusted ratios for no visit versus a visit within each stratum. Smokers and nonsmokers.
+  claim_id: PMC13820336.c15
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: dental attendance interaction with residence
+  object:
+    kind: measured_outcome
+    label: colorectal cancer screening non-adherence
+  predicate: associated_with
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4
+    quote: The association between no past-year dental visits and colorectal cancer screening non-adherence was significantly
+      modified by age group (q < 0.001), education level (q < 0.001), marital status (q = 0.002), income level (q < 0.001),
+      race/ethnicity (q < 0.001), usual primary care provider (q < 0.001), health insurance status (q < 0.001), smoking status
+      (q < 0.001), urban/rural character (q = 0.007), year (q < 0.001), and self-reported health status (q < 0.001).
+  comparison:
+    type: multi_level
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: education
+    - label: race and ethnicity
+    - label: marital status
+    - label: income
+    - label: insurance
+    - label: usual primary care provider
+    - label: dentist density
+    - label: urbanicity
+    - label: self-rated health
+    - label: smoking
+    - label: year
+    - label: past-year dental visit
+  reported_stats:
+    q_value: 0.007
+    stratum_prevalence_ratios:
+    - 1.41
+    - 1.35
+    number_of_strata: 2
+  notes: BH-adjusted interaction. A2 gives adjusted ratios for no visit versus a visit within each stratum. Urban and rural.
+  claim_id: PMC13820336.c16
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: dental attendance interaction with survey year
+  object:
+    kind: measured_outcome
+    label: colorectal cancer screening non-adherence
+  predicate: associated_with
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4
+    quote: The association between no past-year dental visits and colorectal cancer screening non-adherence was significantly
+      modified by age group (q < 0.001), education level (q < 0.001), marital status (q = 0.002), income level (q < 0.001),
+      race/ethnicity (q < 0.001), usual primary care provider (q < 0.001), health insurance status (q < 0.001), smoking status
+      (q < 0.001), urban/rural character (q = 0.007), year (q < 0.001), and self-reported health status (q < 0.001).
+  comparison:
+    type: multi_level
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: education
+    - label: race and ethnicity
+    - label: marital status
+    - label: income
+    - label: insurance
+    - label: usual primary care provider
+    - label: dentist density
+    - label: urbanicity
+    - label: self-rated health
+    - label: smoking
+    - label: year
+    - label: past-year dental visit
+  reported_stats:
+    q_value:
+      value: 0.001
+      relation: below
+    stratum_prevalence_ratios:
+    - 1.37
+    - 1.45
+    number_of_strata: 2
+  notes: BH-adjusted interaction. A2 gives adjusted ratios for no visit versus a visit within each stratum. 2022 and 2024.
+    Tennessee was absent in 2024.
+  claim_id: PMC13820336.c17
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: dental attendance interaction with self-rated health
+  object:
+    kind: measured_outcome
+    label: colorectal cancer screening non-adherence
+  predicate: associated_with
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4
+    quote: The association between no past-year dental visits and colorectal cancer screening non-adherence was significantly
+      modified by age group (q < 0.001), education level (q < 0.001), marital status (q = 0.002), income level (q < 0.001),
+      race/ethnicity (q < 0.001), usual primary care provider (q < 0.001), health insurance status (q < 0.001), smoking status
+      (q < 0.001), urban/rural character (q = 0.007), year (q < 0.001), and self-reported health status (q < 0.001).
+  comparison:
+    type: multi_level
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: education
+    - label: race and ethnicity
+    - label: marital status
+    - label: income
+    - label: insurance
+    - label: usual primary care provider
+    - label: dentist density
+    - label: urbanicity
+    - label: self-rated health
+    - label: smoking
+    - label: year
+    - label: past-year dental visit
+  reported_stats:
+    q_value:
+      value: 0.001
+      relation: below
+    stratum_prevalence_ratios:
+    - 1.36
+    - 1.5
+    - 1.43
+    - 1.32
+    - 1.22
+    number_of_strata: 5
+  notes: BH-adjusted interaction. A2 gives adjusted ratios for no visit versus a visit within each stratum. Excellent, very
+    good, good, fair and poor.
+  claim_id: PMC13820336.c18
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: dental attendance interaction with dentist density
+  object:
+    kind: measured_outcome
+    label: colorectal cancer screening non-adherence
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: Dentist-to-population ratio (q = 0.92) and sex (q = 0.71) were excluded from the stratified analyses.
+  comparison:
+    type: multi_level
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: education
+    - label: race and ethnicity
+    - label: marital status
+    - label: income
+    - label: insurance
+    - label: usual primary care provider
+    - label: dentist density
+    - label: urbanicity
+    - label: self-rated health
+    - label: smoking
+    - label: year
+    - label: past-year dental visit
+  reported_stats:
+    q_value: 0.92
+  notes: No stratification after FDR correction.
+  claim_id: PMC13820336.c19
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: dental attendance interaction with sex
+  object:
+    kind: measured_outcome
+    label: colorectal cancer screening non-adherence
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: Dentist-to-population ratio (q = 0.92) and sex (q = 0.71) were excluded from the stratified analyses.
+  comparison:
+    type: multi_level
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: education
+    - label: race and ethnicity
+    - label: marital status
+    - label: income
+    - label: insurance
+    - label: usual primary care provider
+    - label: dentist density
+    - label: urbanicity
+    - label: self-rated health
+    - label: smoking
+    - label: year
+    - label: past-year dental visit
+  reported_stats:
+    q_value: 0.71
+  notes: No stratification after FDR correction.
+  claim_id: PMC13820336.c20
+  context_id: ctx1
+discrepancies:
+- discrepancy_id: d1
+  kind: within_paper
+  statements:
+  - locator:
+      section: Methods
+    quote: This study used data from the 2022 and 2024 BRFSS surveys, comprising 445,132 and 457,670 participants, respectively
+      [26].
+  - locator:
+      section: Data availability
+    quote: No datasets were generated or analysed during the current study.
+  claim_ids:
+  - PMC13820336.c01
+  - PMC13820336.c02

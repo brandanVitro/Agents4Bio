@@ -1,0 +1,700 @@
+schema_version: '0.4'
+paper_id: PMC13777904
+claims:
+- backed_by:
+  - e1
+  subject:
+    kind: disease
+    label: venous thromboembolism
+    id: MONDO:0005399
+  object:
+    kind: disease
+    label: colorectal cancer
+    id: MONDO:0005575
+  predicate: occurs_in
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: When stratified by stage, 4,418 (23%) had stage I cancer, 6,509 (35%) had stage II, and 6,402 (34%) had stage III
+      and 1,501 (8%) had stage IV; while 302 (2%) experienced postoperative VTE.
+  reported_stats:
+    numerator: 302
+    denominator: 18830
+  notes: Deep vein thrombosis or pulmonary embolism within 30 days of resection. Later events were outside surveillance.
+  claim_id: PMC13777904.c01
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: disease
+    label: venous thromboembolism
+    id: MONDO:0005399
+  object:
+    kind: measured_outcome
+    label: AJCC stage
+  predicate: positively_associated_with
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: 'On bivariate analysis, patients with stage II, III and IV cancers had higher VTE rates than patients with stage
+      I with the highest proportion occurring in patients with resected stage IV disease (stage I: 0.9%, stage II: 1.7%, stage
+      III: 1.8%, stage IV 2.5%; p < 0.001).'
+  comparison:
+    type: multi_level
+  reported_stats:
+    I_percent: 0.9
+    II_percent: 1.7
+    III_percent: 1.8
+    IV_percent: 2.47
+    p_value:
+      value: 0.001
+      relation: below
+  notes: Overall test across stages, with 40/4418, 110/6509, 115/6402 and 37/1501 events. The discussion statement of an absolute
+    difference below one percentage point does not apply to the extreme stages.
+  claim_id: PMC13777904.c02
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: disease
+    label: venous thromboembolism
+    id: MONDO:0005399
+  object:
+    kind: phenotype
+    label: stage II colorectal cancer
+  predicate: differs_between
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: II 1.57 1.08, 2.27 0.017
+  comparison:
+    type: two_group
+    comparator:
+      label: stage I CRC
+    adjusted_for:
+    - label: cancer site
+    - label: age
+    - label: sex
+    - label: hypertension
+    - label: diabetes
+    - label: current smoking
+    - label: BMI
+    - label: ASA class
+    - label: operative time
+    - label: approach
+  reported_stats:
+    odds_ratio: 1.57
+    p_value: 0.017
+    ci:
+      low: 1.08
+      high: 2.27
+      level: 95
+  notes: Adjusted 30-day odds after resection. Prophylaxis use was unavailable.
+  claim_id: PMC13777904.c03
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: disease
+    label: venous thromboembolism
+    id: MONDO:0005399
+  object:
+    kind: phenotype
+    label: stage III colorectal cancer
+  predicate: differs_between
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: III 1.77 1.22, 2.55 0.002
+  comparison:
+    type: two_group
+    comparator:
+      label: stage I CRC
+    adjusted_for:
+    - label: cancer site
+    - label: age
+    - label: sex
+    - label: hypertension
+    - label: diabetes
+    - label: current smoking
+    - label: BMI
+    - label: ASA class
+    - label: operative time
+    - label: approach
+  reported_stats:
+    odds_ratio: 1.77
+    p_value: 0.002
+    ci:
+      low: 1.22
+      high: 2.55
+      level: 95
+  notes: Adjusted 30-day odds after resection. Prophylaxis use was unavailable.
+  claim_id: PMC13777904.c04
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: disease
+    label: venous thromboembolism
+    id: MONDO:0005399
+  object:
+    kind: phenotype
+    label: stage IV colorectal cancer
+  predicate: differs_between
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: IV 1.73 1.07, 2.79 0.025
+  comparison:
+    type: two_group
+    comparator:
+      label: stage I CRC
+    adjusted_for:
+    - label: cancer site
+    - label: age
+    - label: sex
+    - label: hypertension
+    - label: diabetes
+    - label: current smoking
+    - label: BMI
+    - label: ASA class
+    - label: operative time
+    - label: approach
+  reported_stats:
+    odds_ratio: 1.73
+    p_value: 0.025
+    ci:
+      low: 1.07
+      high: 2.79
+      level: 95
+  notes: Adjusted 30-day odds after resection. Prophylaxis use was unavailable.
+  claim_id: PMC13777904.c05
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: disease
+    label: venous thromboembolism
+    id: MONDO:0005399
+  object:
+    kind: disease
+    label: rectal cancer
+    id: MONDO:0006519
+  predicate: differs_between
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Cancer 0.009 - Colon Ref - Rectal 0.56 0.37, 0.87
+  comparison:
+    type: two_group
+    comparator:
+      label: colon cancer
+    adjusted_for:
+    - label: AJCC stage
+    - label: age
+    - label: sex
+    - label: hypertension
+    - label: diabetes
+    - label: current smoking
+    - label: BMI
+    - label: ASA class
+    - label: operative time
+    - label: approach
+  reported_stats:
+    odds_ratio: 0.56
+    p_value: 0.009
+    ci:
+      low: 0.37
+      high: 0.87
+      level: 95
+  notes: 30-day postoperative VTE. Potential residual confounding by neoadjuvant treatment.
+  claim_id: PMC13777904.c06
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: phenotype
+    label: age
+    id: EFO:0000246
+  object:
+    kind: disease
+    label: venous thromboembolism
+    id: MONDO:0005399
+  predicate: positively_associated_with
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Age (years) 1.01 1.00, 1.02 0.013
+  comparison:
+    type: continuous
+    adjusted_for:
+    - label: AJCC stage
+    - label: cancer site
+    - label: sex
+    - label: hypertension
+    - label: diabetes
+    - label: current smoking
+    - label: BMI
+    - label: ASA class
+    - label: operative time
+    - label: approach
+  reported_stats:
+    odds_ratio: 1.01
+    p_value: 0.013
+    ci:
+      low: 1
+      high: 1.02
+      level: 95
+  notes: 30-day postoperative VTE. Per year. Table 2 prints 0.013 whereas prose gives <0.013. Rounded lower limit 1.00.
+  claim_id: PMC13777904.c07
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: disease
+    label: venous thromboembolism
+    id: MONDO:0005399
+  object:
+    kind: phenotype
+    label: male sex
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Sex 0.370 - Female Ref - Male 0.90 0.71, 1.13
+  comparison:
+    type: two_group
+    comparator:
+      label: female
+    adjusted_for:
+    - label: AJCC stage
+    - label: cancer site
+    - label: age
+    - label: hypertension
+    - label: diabetes
+    - label: current smoking
+    - label: BMI
+    - label: ASA class
+    - label: operative time
+    - label: approach
+  reported_stats:
+    odds_ratio: 0.9
+    p_value: 0.37
+    ci:
+      low: 0.71
+      high: 1.13
+      level: 95
+  notes: 30-day postoperative VTE. Two nonbinary participants excluded from the model for perfect prediction.
+  claim_id: PMC13777904.c08
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: disease
+    label: venous thromboembolism
+    id: MONDO:0005399
+  object:
+    kind: phenotype
+    label: treated hypertension
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Hypertension 0.94 0.72, 1.21 0.641
+  comparison:
+    type: two_group
+    comparator:
+      label: without treated hypertension
+    adjusted_for:
+    - label: AJCC stage
+    - label: cancer site
+    - label: age
+    - label: sex
+    - label: diabetes
+    - label: current smoking
+    - label: BMI
+    - label: ASA class
+    - label: operative time
+    - label: approach
+  reported_stats:
+    odds_ratio: 0.94
+    p_value: 0.641
+    ci:
+      low: 0.72
+      high: 1.21
+      level: 95
+  notes: '30-day postoperative VTE. '
+  claim_id: PMC13777904.c09
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: disease
+    label: venous thromboembolism
+    id: MONDO:0005399
+  object:
+    kind: disease
+    label: diabetes mellitus
+    id: MONDO:0005015
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Diabetes 0.74 0.54, 1.01 0.055
+  comparison:
+    type: two_group
+    comparator:
+      label: no diabetes
+    adjusted_for:
+    - label: AJCC stage
+    - label: cancer site
+    - label: age
+    - label: sex
+    - label: hypertension
+    - label: current smoking
+    - label: BMI
+    - label: ASA class
+    - label: operative time
+    - label: approach
+  reported_stats:
+    odds_ratio: 0.74
+    p_value: 0.055
+    ci:
+      low: 0.54
+      high: 1.01
+      level: 95
+  notes: '30-day postoperative VTE. '
+  claim_id: PMC13777904.c10
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: disease
+    label: venous thromboembolism
+    id: MONDO:0005399
+  object:
+    kind: exposure
+    label: current smoking
+  predicate: differs_between
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Smoker 0.62 0.41, 0.96 0.031
+  comparison:
+    type: two_group
+    comparator:
+      label: not a current smoker
+    adjusted_for:
+    - label: AJCC stage
+    - label: cancer site
+    - label: age
+    - label: sex
+    - label: hypertension
+    - label: diabetes
+    - label: BMI
+    - label: ASA class
+    - label: operative time
+    - label: approach
+  reported_stats:
+    odds_ratio: 0.62
+    p_value: 0.031
+    ci:
+      low: 0.41
+      high: 0.96
+      level: 95
+  notes: 30-day postoperative VTE. Observational association only.
+  claim_id: PMC13777904.c11
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: body mass index
+    id: EFO:0004340
+  object:
+    kind: disease
+    label: venous thromboembolism
+    id: MONDO:0005399
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: BMI (kg/m2) 1.00 0.98, 1.02 0.983
+  comparison:
+    type: continuous
+    adjusted_for:
+    - label: AJCC stage
+    - label: cancer site
+    - label: age
+    - label: sex
+    - label: hypertension
+    - label: diabetes
+    - label: current smoking
+    - label: ASA class
+    - label: operative time
+    - label: approach
+  reported_stats:
+    odds_ratio: 1
+    p_value: 0.983
+    ci:
+      low: 0.98
+      high: 1.02
+      level: 95
+  notes: 30-day postoperative VTE. Per kg/m².
+  claim_id: PMC13777904.c12
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: disease
+    label: venous thromboembolism
+    id: MONDO:0005399
+  object:
+    kind: phenotype
+    label: ASA class 3 to 5
+  predicate: differs_between
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: ASA 0.005 - 1,2 Ref - 3,4,5 1.53 1.14, 2.07
+  comparison:
+    type: two_group
+    comparator:
+      label: ASA class 1 or 2
+    adjusted_for:
+    - label: AJCC stage
+    - label: cancer site
+    - label: age
+    - label: sex
+    - label: hypertension
+    - label: diabetes
+    - label: current smoking
+    - label: BMI
+    - label: operative time
+    - label: approach
+  reported_stats:
+    odds_ratio: 1.53
+    p_value: 0.005
+    ci:
+      low: 1.14
+      high: 2.07
+      level: 95
+  notes: '30-day postoperative VTE. '
+  claim_id: PMC13777904.c13
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: operative duration
+  object:
+    kind: disease
+    label: venous thromboembolism
+    id: MONDO:0005399
+  predicate: positively_associated_with
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Operation time (hours) 1.15 1.08, 1.23 < 0.001
+  comparison:
+    type: continuous
+    adjusted_for:
+    - label: AJCC stage
+    - label: cancer site
+    - label: age
+    - label: sex
+    - label: hypertension
+    - label: diabetes
+    - label: current smoking
+    - label: BMI
+    - label: ASA class
+    - label: approach
+  reported_stats:
+    odds_ratio: 1.15
+    p_value:
+      value: 0.001
+      relation: below
+    ci:
+      low: 1.08
+      high: 1.23
+      level: 95
+  notes: 30-day postoperative VTE. Per additional operative hour.
+  claim_id: PMC13777904.c14
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: disease
+    label: venous thromboembolism
+    id: MONDO:0005399
+  object:
+    kind: exposure
+    label: minimally invasive resection
+  predicate: differs_between
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Procedure < 0.001 - Open Ref - Minimally invasive 0.43 0.34, 0.55
+  comparison:
+    type: two_group
+    comparator:
+      label: open resection
+    adjusted_for:
+    - label: AJCC stage
+    - label: cancer site
+    - label: age
+    - label: sex
+    - label: hypertension
+    - label: diabetes
+    - label: current smoking
+    - label: BMI
+    - label: ASA class
+    - label: operative time
+  reported_stats:
+    odds_ratio: 0.43
+    p_value:
+      value: 0.001
+      relation: below
+    ci:
+      low: 0.34
+      high: 0.55
+      level: 95
+  notes: 30-day postoperative VTE. Operative approach was not randomized.
+  claim_id: PMC13777904.c15
+  context_id: ctx1
+discrepancies:
+- discrepancy_id: d1
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+      figure_or_table: Table 1
+    quote: VTE 40 (0.9%) 110 (1.7%) 115 (1.8%) 37 (2.47%) < 0.001
+  - locator:
+      section: Discussion
+    quote: While the findings of this study demonstrate a statistically significant difference of VTE rates between cohorts,
+      the absolute risk difference is < 1%.
+  claim_ids:
+  - PMC13777904.c02
+- discrepancy_id: d2
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: 'Additionally, older age (OR per year: 1.01, 95% CI: 1.00, 1.02; p < 0.013), higher ASA class (OR 1.53, 95% CI:
+      1.14, 2.07: p = 0.005), and longer operative time (OR per hour 1.15, 95% CI: 1.08, 1.23; p < 0.001 were independently
+      associated with increased odds of post-operative VTE, while a minimally invasive operative approach was associated with
+      decreased odds of post-operative VTE (OR 0.43, 95% CI: 0.34-0.55; p < 0.001).'
+  - locator:
+      section: Results
+      figure_or_table: Table 2
+    quote: Age (years) 1.01 1.00, 1.02 0.013
+  claim_ids:
+  - PMC13777904.c07
+- discrepancy_id: d3
+  kind: within_paper
+  statements:
+  - locator:
+      section: Data Source and Study Population
+    quote: This study used data from the American College of Surgeons National Surgical Quality Improvement Program (ACS NSQIP)
+      database from 2022 to 2023, combining the general participant use file (PUF) with the targeted colectomy and proctectomy
+      PUFs.
+  - locator:
+      section: Data Availability
+    quote: No datasets were generated or analysed during the current study.
+  claim_ids:
+  - PMC13777904.c01
+  - PMC13777904.c02
+  - PMC13777904.c03
+  - PMC13777904.c04
+  - PMC13777904.c05

@@ -1,0 +1,1413 @@
+schema_version: '0.4'
+paper_id: PMC13805009
+claims:
+- backed_by:
+  - e7
+  subject:
+    kind: phenotype
+    label: grade 3–4 adverse events
+  object:
+    kind: disease
+    label: colorectal cancer
+    id: MONDO:0005575
+  predicate: occurs_in
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Dose reduction was required in 43 patients (50.6%), and grade 3-4 adverse events were recorded in 20 patients (23.8%).
+  reported_stats:
+    numerator: 20
+    denominator: 84
+    percent: 23.8
+  notes: On regorafenib. One patient lacked this assessment.
+  claim_id: PMC13805009.c01
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: pancreas volume
+    id: OBA:2050006
+  object:
+    kind: exposure
+    label: first response assessment on regorafenib
+  predicate: differs_between
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Abstract
+    figure_or_table: Figure 2A
+    quote: 'Results: Median pancreatic volume decreased from 54.22 to 50.00 mL (median paired change −5.8%, 95% CI −9.1 to
+      −4.2; p < 0.001), and atrophy developed in 31 patients (36.5%).'
+  comparison:
+    type: two_group
+    comparator:
+      label: pretreatment CT
+  reported_stats:
+    median_change_percent: -5.8
+    baseline_median_ml: 54.22
+    followup_median_ml: 50
+    paired_median_change_ml: -3
+    p_value:
+      value: 0.001
+      relation: below
+    ci:
+      low: -9.1
+      high: -4.2
+      level: 95
+  notes: Paired Wilcoxon test. Unblinded reader, no untreated control or reproducibility assessment. Early failures were excluded.
+  claim_id: PMC13805009.c02
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: phenotype
+    label: pancreas atrophy
+    id: MP:0013295
+  object:
+    kind: disease
+    label: colorectal cancer
+    id: MONDO:0005575
+  predicate: occurs_in
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2B and Table 2
+    quote: Clinically significant pancreatic atrophy (volume reduction ≥10%) developed in 31 of 85 patients (36.5%). Stratified
+      by degree of volume loss, ≥20% reduction occurred in 15 patients (17.6%), ≥30% in 9 patients (10.6%), and ≥50% in 1
+      patient (1.2%). No patient exhibited a ≥10% volume increase during treatment (Table 2).
+  reported_stats:
+    numerator: 31
+    denominator: 85
+    percent: 36.5
+    loss_at_least_20_percent_n: 15
+    loss_at_least_30_percent_n: 9
+    loss_at_least_50_percent_n: 1
+  notes: At least 10% loss at the first response scan. Of 85, 73 lost volume and 12 gained less than 10%.
+  claim_id: PMC13805009.c03
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: pancreas volume
+    id: OBA:2050006
+  object:
+    kind: phenotype
+    label: pancreas atrophy
+    id: MP:0013295
+  predicate: differs_between
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Patients with pancreatic atrophy had a higher baseline pancreatic volume than patients without atrophy (median
+      61.25 mL [IQR 49.20-70.80] vs. 51.74 mL [IQR 46.30-59.70]; p = 0.033) and longer treatment duration (median 149 days
+      [IQR 109.5-266.0] vs.
+  comparison:
+    type: two_group
+    comparator:
+      label: less than 10% pancreatic volume loss
+  reported_stats:
+    atrophy_median: 61.25
+    other_median: 51.74
+    unit: mL
+    p_value: 0.033
+  notes: Baseline volume or treatment exposure in 31 with atrophy and 54 without. Longer exposure may permit more volume loss.
+  claim_id: PMC13805009.c04
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: regorafenib treatment duration
+  object:
+    kind: phenotype
+    label: pancreas atrophy
+    id: MP:0013295
+  predicate: differs_between
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 51.74 mL [IQR 46.30-59.70]; p = 0.033) and longer treatment duration (median 149 days [IQR 109.5-266.0] vs. 92
+      days [IQR 71.5-139.3]; p = 0.001) (Table 3).
+  comparison:
+    type: two_group
+    comparator:
+      label: less than 10% pancreatic volume loss
+  reported_stats:
+    atrophy_median: 149
+    other_median: 92
+    unit: days
+    p_value: 0.001
+  notes: Baseline volume or treatment exposure in 31 with atrophy and 54 without. Longer exposure may permit more volume loss.
+  claim_id: PMC13805009.c05
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: follow-up to baseline pancreas volume ratio
+  object:
+    kind: measured_outcome
+    label: regorafenib treatment duration
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: The follow-up/baseline atrophic ratio was inversely correlated with treatment duration (Spearman r = −0.348, p
+      = 0.001).
+  comparison:
+    type: continuous
+  reported_stats:
+    spearman_r: -0.348
+    p_value: 0.001
+  claim_id: PMC13805009.c06
+  context_id: ctx1
+- backed_by:
+  - e7
+  subject:
+    kind: phenotype
+    label: grade 3–4 adverse events
+  object:
+    kind: phenotype
+    label: pancreas atrophy
+    id: MP:0013295
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Grade 3-4 adverse events, n (%) 9 (30.0%) 11 (20.4%) 0.321
+  comparison:
+    type: two_group
+    comparator:
+      label: less than 10% pancreatic volume loss
+  reported_stats:
+    p_value: 0.321
+  notes: Observed comparison by treatment-emergent atrophy status.
+  claim_id: PMC13805009.c07
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: phenotype
+    label: dose reduction
+  object:
+    kind: phenotype
+    label: pancreas atrophy
+    id: MP:0013295
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Dose reduction, n (%) 13 (41.9%) 30 (55.6%) 0.227
+  comparison:
+    type: two_group
+    comparator:
+      label: less than 10% pancreatic volume loss
+  reported_stats:
+    p_value: 0.227
+  notes: Observed comparison by treatment-emergent atrophy status.
+  claim_id: PMC13805009.c08
+  context_id: ctx1
+- backed_by:
+  - e3
+  subject:
+    kind: phenotype
+    label: pancreas atrophy
+    id: MP:0013295
+  object:
+    kind: measured_outcome
+    label: progression free survival
+    id: EFO:0004920
+  predicate: positively_associated_with
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 'In the conventional exploratory Kaplan-Meier analysis from regorafenib initiation, median PFS was 5.26 months
+      in the atrophy group and 3.29 months in the non-atrophy group (95% CI 3.91-9.17 vs. 2.99-4.04; 71 events: 24 and 47,
+      respectively; log-rank p = 0.003).'
+  comparison:
+    type: survival
+    comparator:
+      label: less than 10% pancreatic volume loss
+  reported_stats:
+    median_months_atrophy: 5.26
+    median_months_other: 3.29
+    p_value: 0.003
+  notes: Unadjusted log-rank. From initiation, 71 events. Subject to guarantee-time bias because atrophy was ascertained later.
+  claim_id: PMC13805009.c09
+  context_id: ctx1
+- backed_by:
+  - e4
+  subject:
+    kind: phenotype
+    label: pancreas atrophy
+    id: MP:0013295
+  object:
+    kind: measured_outcome
+    label: progression free survival
+    id: EFO:0004920
+  predicate: positively_associated_with
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3
+    quote: 'In the 12-week landmark analysis, 65 patients remained eligible (29 with atrophy and 36 without atrophy). Median
+      subsequent PFS was 2.50 (95% CI 1.15-6.41) vs. 1.28 months (95% CI 0.53-2.37), respectively (57 events: 23 and 34; log-rank
+      p = 0.046) (Figure 3).'
+  comparison:
+    type: survival
+    comparator:
+      label: less than 10% pancreatic volume loss
+  reported_stats:
+    median_months_atrophy: 2.5
+    median_months_other: 1.28
+    p_value: 0.046
+  notes: Unadjusted log-rank. After week 12 among 29 vs 36 progression-free patients on therapy. 57 progression discontinuations.
+    Other discontinuations censored.
+  claim_id: PMC13805009.c10
+  context_id: ctx1
+- backed_by:
+  - e5
+  subject:
+    kind: phenotype
+    label: pancreas atrophy
+    id: MP:0013295
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4
+    quote: Among the 82 patients with available OS follow-up, median OS was 11.30 months (95% CI 7.00-15.44) in the atrophy
+      group (n = 30; 28 deaths) and 6.74 months (95% CI 4.93-9.10) in the non-atrophy group (n = 52; 51 deaths; log-rank p
+      = 0.271) (Figure 4).
+  comparison:
+    type: survival
+    comparator:
+      label: less than 10% pancreatic volume loss
+  reported_stats:
+    median_months_atrophy: 11.3
+    median_months_other: 6.74
+    p_value: 0.271
+  notes: Unadjusted log-rank. From initiation, 28/30 vs 51/52 deaths.
+  claim_id: PMC13805009.c11
+  context_id: ctx1
+- backed_by:
+  - e6
+  subject:
+    kind: phenotype
+    label: pancreas atrophy
+    id: MP:0013295
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: In the 12-week landmark OS analysis (n = 75 patients alive at 12 weeks; 29 with and 46 without atrophy; 72 deaths),
+      median OS from the landmark was 8.74 months (95% CI 4.24-12.68) in the atrophy group and 4.37 months (95% CI 3.06-6.57)
+      in the non-atrophy group (log-rank p = 0.446), and pancreatic atrophy was not associated with OS after adjustment (HR
+      1.05, 95% CI 0.62-1.76; p = 0.862).
+  comparison:
+    type: survival
+    comparator:
+      label: less than 10% pancreatic volume loss
+  reported_stats:
+    median_months_atrophy: 8.74
+    median_months_other: 4.37
+    p_value: 0.446
+  notes: Unadjusted log-rank. After week 12 among 29 vs 46 survivors.
+  claim_id: PMC13805009.c12
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: disease control
+  object:
+    kind: phenotype
+    label: pancreas atrophy
+    id: MP:0013295
+  predicate: differs_between
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5
+    quote: Among 81 response-evaluable patients, disease control (CR+PR+SD) was observed in 17/29 patients with pancreatic
+      atrophy (58.6%) and 9/52 patients without atrophy (17.3%; Fisher's exact p < 0.001) (Figure 5).
+  comparison:
+    type: two_group
+    comparator:
+      label: less than 10% pancreatic volume loss
+  reported_stats:
+    atrophy_controlled: 17
+    atrophy_evaluable: 29
+    other_controlled: 9
+    other_evaluable: 52
+    p_value:
+      value: 0.001
+      relation: below
+  notes: Concurrent findings, temporal order unclear. The reported landmark subgroup contains more controlled non-atrophy
+    cases than the full analysis.
+  claim_id: PMC13805009.c13
+  context_id: ctx1
+- backed_by:
+  - e4
+  subject:
+    kind: measured_outcome
+    label: disease control
+  object:
+    kind: phenotype
+    label: pancreas atrophy
+    id: MP:0013295
+  predicate: differs_between
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: Restricting the analysis to the 12-week landmark population, in which all patients had at least 12 weeks of treatment
+      exposure, disease control remained more frequent in patients with atrophy (17/25, 68.0% vs. 10/36, 27.8%; Fisher's exact
+      p = 0.004), suggesting that the association is not fully explained by differences in treatment duration, although reverse
+      causation cannot be excluded.
+  comparison:
+    type: two_group
+    comparator:
+      label: less than 10% pancreatic volume loss
+  reported_stats:
+    atrophy_controlled: 17
+    atrophy_evaluable: 25
+    other_controlled: 10
+    other_evaluable: 36
+    p_value: 0.004
+  notes: Reported landmark counts among those evaluable. The 10 non-atrophy events cannot be reconciled with 9 in the full
+    analysis. No correction assumed.
+  claim_id: PMC13805009.c14
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: disease control
+  object:
+    kind: phenotype
+    label: pancreatic volume loss of at least 20%
+  predicate: differs_between
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: In sensitivity analyses, the ≥20% volume-reduction threshold remained associated with disease control (p = 0.001),
+      whereas the ≥30% subgroup was small and did not show a statistically significant disease-control association.
+  comparison:
+    type: two_group
+    comparator:
+      label: less than 20% loss
+  reported_stats:
+    p_value: 0.001
+  notes: Exploratory cutoff. Few patients reached 30% loss.
+  claim_id: PMC13805009.c15
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: disease control
+  object:
+    kind: phenotype
+    label: pancreatic volume loss of at least 30%
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: In sensitivity analyses, the ≥20% volume-reduction threshold remained associated with disease control (p = 0.001),
+      whereas the ≥30% subgroup was small and did not show a statistically significant disease-control association.
+  comparison:
+    type: two_group
+    comparator:
+      label: less than 30% loss
+  notes: Exploratory cutoff. Few patients reached 30% loss.
+  claim_id: PMC13805009.c16
+  context_id: ctx1
+- backed_by:
+  - e4
+  subject:
+    kind: phenotype
+    label: pancreas atrophy
+    id: MP:0013295
+  object:
+    kind: measured_outcome
+    label: progression free survival
+    id: EFO:0004920
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Pancreatic atrophy ≥10% 0.680 0.387-1.196 0.181
+  comparison:
+    type: survival
+    comparator:
+      label: less than 10% pancreatic volume loss
+    adjusted_for:
+    - label: baseline pancreas volume
+    - label: age
+    - label: KRAS mutation
+    - label: dose reduction
+  reported_stats:
+    hazard_ratio: 0.68
+    p_value: 0.181
+    ci:
+      low: 0.387
+      high: 1.196
+      level: 95
+  notes: Landmark Cox at 12 weeks. Proportionality concerns for volume and dose reduction.
+  claim_id: PMC13805009.c17
+  context_id: ctx1
+- backed_by:
+  - e4
+  subject:
+    kind: measured_outcome
+    label: pancreas volume
+    id: OBA:2050006
+  object:
+    kind: measured_outcome
+    label: progression free survival
+    id: EFO:0004920
+  predicate: positively_associated_with
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Baseline pancreatic volume (per mL) 0.975 0.953-0.997 0.024 *
+  comparison:
+    type: survival
+    comparator:
+      label: per additional baseline mL
+    adjusted_for:
+    - label: pancreatic atrophy
+    - label: age
+    - label: KRAS mutation
+    - label: dose reduction
+  reported_stats:
+    hazard_ratio: 0.975
+    p_value: 0.024
+    ci:
+      low: 0.953
+      high: 0.997
+      level: 95
+  notes: Landmark Cox at 12 weeks. Proportionality concerns for volume and dose reduction.
+  claim_id: PMC13805009.c18
+  context_id: ctx1
+- backed_by:
+  - e4
+  subject:
+    kind: phenotype
+    label: age
+    id: EFO:0000246
+  object:
+    kind: measured_outcome
+    label: progression free survival
+    id: EFO:0004920
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Age (per year) 0.979 0.955-1.004 0.095
+  comparison:
+    type: survival
+    comparator:
+      label: per year
+    adjusted_for:
+    - label: pancreatic atrophy
+    - label: baseline pancreas volume
+    - label: KRAS mutation
+    - label: dose reduction
+  reported_stats:
+    hazard_ratio: 0.979
+    p_value: 0.095
+    ci:
+      low: 0.955
+      high: 1.004
+      level: 95
+  notes: Landmark Cox at 12 weeks. Proportionality concerns for volume and dose reduction.
+  claim_id: PMC13805009.c19
+  context_id: ctx1
+- backed_by:
+  - e4
+  subject:
+    kind: variant
+    label: KRAS mutation
+  object:
+    kind: measured_outcome
+    label: progression free survival
+    id: EFO:0004920
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: KRAS mutant 0.798 0.460-1.384 0.422
+  comparison:
+    type: survival
+    comparator:
+      label: wild type
+    adjusted_for:
+    - label: pancreatic atrophy
+    - label: baseline pancreas volume
+    - label: age
+    - label: dose reduction
+  reported_stats:
+    hazard_ratio: 0.798
+    p_value: 0.422
+    ci:
+      low: 0.46
+      high: 1.384
+      level: 95
+  notes: Landmark Cox at 12 weeks. Proportionality concerns for volume and dose reduction.
+  claim_id: PMC13805009.c20
+  context_id: ctx1
+- backed_by:
+  - e4
+  subject:
+    kind: phenotype
+    label: dose reduction
+  object:
+    kind: measured_outcome
+    label: progression free survival
+    id: EFO:0004920
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Dose reduction 1.439 0.776-2.672 0.248
+  comparison:
+    type: survival
+    comparator:
+      label: no dose reduction
+    adjusted_for:
+    - label: pancreatic atrophy
+    - label: baseline pancreas volume
+    - label: age
+    - label: KRAS mutation
+  reported_stats:
+    hazard_ratio: 1.439
+    p_value: 0.248
+    ci:
+      low: 0.776
+      high: 2.672
+      level: 95
+  notes: Landmark Cox at 12 weeks. Proportionality concerns for volume and dose reduction.
+  claim_id: PMC13805009.c21
+  context_id: ctx1
+- backed_by:
+  - e5
+  subject:
+    kind: phenotype
+    label: pancreas atrophy
+    id: MP:0013295
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: Pancreatic atrophy ≥10% 0.993 0.602-1.636 0.977
+  comparison:
+    type: survival
+    comparator:
+      label: less than 10% pancreatic volume loss
+    adjusted_for:
+    - label: baseline pancreas volume
+    - label: age
+    - label: KRAS mutation
+    - label: dose reduction
+  reported_stats:
+    hazard_ratio: 0.993
+    p_value: 0.977
+    ci:
+      low: 0.602
+      high: 1.636
+      level: 95
+  notes: Conventional Cox. Atrophy was post-baseline and its hazards showed borderline non-proportionality.
+  claim_id: PMC13805009.c22
+  context_id: ctx1
+- backed_by:
+  - e5
+  subject:
+    kind: measured_outcome
+    label: pancreas volume
+    id: OBA:2050006
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: positively_associated_with
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: Baseline pancreatic volume (per mL) 0.974 0.957-0.992 0.004 **
+  comparison:
+    type: survival
+    comparator:
+      label: per additional baseline mL
+    adjusted_for:
+    - label: pancreatic atrophy
+    - label: age
+    - label: KRAS mutation
+    - label: dose reduction
+  reported_stats:
+    hazard_ratio: 0.974
+    p_value: 0.004
+    ci:
+      low: 0.957
+      high: 0.992
+      level: 95
+  notes: Conventional Cox. Atrophy was post-baseline and its hazards showed borderline non-proportionality.
+  claim_id: PMC13805009.c23
+  context_id: ctx1
+- backed_by:
+  - e5
+  subject:
+    kind: phenotype
+    label: age
+    id: EFO:0000246
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: Age (per year) 0.983 0.961-1.005 0.120
+  comparison:
+    type: survival
+    comparator:
+      label: per year
+    adjusted_for:
+    - label: pancreatic atrophy
+    - label: baseline pancreas volume
+    - label: KRAS mutation
+    - label: dose reduction
+  reported_stats:
+    hazard_ratio: 0.983
+    p_value: 0.12
+    ci:
+      low: 0.961
+      high: 1.005
+      level: 95
+  notes: Conventional Cox. Atrophy was post-baseline and its hazards showed borderline non-proportionality.
+  claim_id: PMC13805009.c24
+  context_id: ctx1
+- backed_by:
+  - e5
+  subject:
+    kind: variant
+    label: KRAS mutation
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: KRAS mutant 0.777 0.489-1.236 0.287
+  comparison:
+    type: survival
+    comparator:
+      label: wild type
+    adjusted_for:
+    - label: pancreatic atrophy
+    - label: baseline pancreas volume
+    - label: age
+    - label: dose reduction
+  reported_stats:
+    hazard_ratio: 0.777
+    p_value: 0.287
+    ci:
+      low: 0.489
+      high: 1.236
+      level: 95
+  notes: Conventional Cox. Atrophy was post-baseline and its hazards showed borderline non-proportionality.
+  claim_id: PMC13805009.c25
+  context_id: ctx1
+- backed_by:
+  - e5
+  subject:
+    kind: phenotype
+    label: dose reduction
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: Dose reduction 0.893 0.558-1.429 0.638
+  comparison:
+    type: survival
+    comparator:
+      label: no dose reduction
+    adjusted_for:
+    - label: pancreatic atrophy
+    - label: baseline pancreas volume
+    - label: age
+    - label: KRAS mutation
+  reported_stats:
+    hazard_ratio: 0.893
+    p_value: 0.638
+    ci:
+      low: 0.558
+      high: 1.429
+      level: 95
+  notes: Conventional Cox. Atrophy was post-baseline and its hazards showed borderline non-proportionality.
+  claim_id: PMC13805009.c26
+  context_id: ctx1
+- backed_by:
+  - e4
+  subject:
+    kind: phenotype
+    label: pancreas atrophy
+    id: MP:0013295
+  object:
+    kind: measured_outcome
+    label: progression free survival
+    id: EFO:0004920
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 6
+    quote: Landmark PFS, without dose reduction 65/57 0.65 (0.37-1.13) 0.125
+  comparison:
+    type: survival
+    comparator:
+      label: less than 10% pancreatic volume loss
+    adjusted_for:
+    - label: baseline pancreas volume
+    - label: age
+    - label: KRAS mutation
+  reported_stats:
+    hazard_ratio: 0.65
+    n: 65
+    events: 57
+    p_value: 0.125
+    ci:
+      low: 0.37
+      high: 1.13
+      level: 95
+  notes: Landmark, excluding dose reduction. Actual imaging dates were unavailable. Estimates are imprecise.
+  claim_id: PMC13805009.c27
+  context_id: ctx1
+- backed_by:
+  - e4
+  subject:
+    kind: phenotype
+    label: pancreas atrophy
+    id: MP:0013295
+  object:
+    kind: measured_outcome
+    label: progression free survival
+    id: EFO:0004920
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 6
+    quote: Landmark PFS, + line of therapy and sex 65/57 0.63 (0.35-1.12) 0.119
+  comparison:
+    type: survival
+    comparator:
+      label: less than 10% pancreatic volume loss
+    adjusted_for:
+    - label: baseline pancreas volume
+    - label: age
+    - label: KRAS mutation
+    - label: dose reduction
+    - label: treatment line
+    - label: sex
+  reported_stats:
+    hazard_ratio: 0.63
+    n: 65
+    events: 57
+    p_value: 0.119
+    ci:
+      low: 0.35
+      high: 1.12
+      level: 95
+  notes: Landmark with additional adjustment. Actual imaging dates were unavailable. Estimates are imprecise.
+  claim_id: PMC13805009.c28
+  context_id: ctx1
+- backed_by:
+  - e4
+  subject:
+    kind: phenotype
+    label: pancreas atrophy
+    id: MP:0013295
+  object:
+    kind: measured_outcome
+    label: progression free survival
+    id: EFO:0004920
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 6
+    quote: Landmark PFS, + baseline albumin 35/32 0.72 (0.34-1.53) 0.397
+  comparison:
+    type: survival
+    comparator:
+      label: less than 10% pancreatic volume loss
+    adjusted_for:
+    - label: baseline pancreas volume
+    - label: age
+    - label: KRAS mutation
+    - label: dose reduction
+    - label: albumin
+  reported_stats:
+    hazard_ratio: 0.72
+    n: 35
+    events: 32
+    p_value: 0.397
+    ci:
+      low: 0.34
+      high: 1.53
+      level: 95
+  notes: Landmark albumin subset. Actual imaging dates were unavailable. Estimates are imprecise.
+  claim_id: PMC13805009.c29
+  context_id: ctx1
+- backed_by:
+  - e5
+  subject:
+    kind: phenotype
+    label: pancreas atrophy
+    id: MP:0013295
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 6
+    quote: OS, without dose reduction 82/79 1.01 (0.62-1.66) 0.967
+  comparison:
+    type: survival
+    comparator:
+      label: less than 10% pancreatic volume loss
+    adjusted_for:
+    - label: baseline pancreas volume
+    - label: age
+    - label: KRAS mutation
+  reported_stats:
+    hazard_ratio: 1.01
+    n: 82
+    events: 79
+    p_value: 0.967
+    ci:
+      low: 0.62
+      high: 1.66
+      level: 95
+  notes: Excluding dose reduction. Actual imaging dates were unavailable. Estimates are imprecise.
+  claim_id: PMC13805009.c30
+  context_id: ctx1
+- backed_by:
+  - e5
+  subject:
+    kind: phenotype
+    label: pancreas atrophy
+    id: MP:0013295
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 6
+    quote: OS, + line of therapy and sex 82/79 1.00 (0.61-1.64) >0.999
+  comparison:
+    type: survival
+    comparator:
+      label: less than 10% pancreatic volume loss
+    adjusted_for:
+    - label: baseline pancreas volume
+    - label: age
+    - label: KRAS mutation
+    - label: dose reduction
+    - label: treatment line
+    - label: sex
+  reported_stats:
+    hazard_ratio: 1
+    n: 82
+    events: 79
+    p_value:
+      value: 0.999
+      relation: above
+    ci:
+      low: 0.61
+      high: 1.64
+      level: 95
+  notes: Additional adjustment. Actual imaging dates were unavailable. Estimates are imprecise.
+  claim_id: PMC13805009.c31
+  context_id: ctx1
+- backed_by:
+  - e5
+  subject:
+    kind: phenotype
+    label: pancreas atrophy
+    id: MP:0013295
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 6
+    quote: OS, + baseline albumin 49/46 0.82 (0.42-1.59) 0.550
+  comparison:
+    type: survival
+    comparator:
+      label: less than 10% pancreatic volume loss
+    adjusted_for:
+    - label: baseline pancreas volume
+    - label: age
+    - label: KRAS mutation
+    - label: dose reduction
+    - label: albumin
+  reported_stats:
+    hazard_ratio: 0.82
+    n: 49
+    events: 46
+    p_value: 0.55
+    ci:
+      low: 0.42
+      high: 1.59
+      level: 95
+  notes: Albumin subset. Actual imaging dates were unavailable. Estimates are imprecise.
+  claim_id: PMC13805009.c32
+  context_id: ctx1
+- backed_by:
+  - e6
+  subject:
+    kind: phenotype
+    label: pancreas atrophy
+    id: MP:0013295
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 6
+    quote: 12-week landmark OS 75/72 1.05 (0.62-1.76) 0.862
+  comparison:
+    type: survival
+    comparator:
+      label: less than 10% pancreatic volume loss
+    adjusted_for:
+    - label: baseline pancreas volume
+    - label: age
+    - label: KRAS mutation
+    - label: dose reduction
+  reported_stats:
+    hazard_ratio: 1.05
+    n: 75
+    events: 72
+    p_value: 0.862
+    ci:
+      low: 0.62
+      high: 1.76
+      level: 95
+  notes: 12-week landmark. Actual imaging dates were unavailable. Estimates are imprecise.
+  claim_id: PMC13805009.c33
+  context_id: ctx1
+- backed_by:
+  - e5
+  subject:
+    kind: phenotype
+    label: pancreas atrophy
+    id: MP:0013295
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 6
+    quote: Time-dependent atrophy, switch at 12 weeks 82/79 1.16 (0.69-1.94) 0.574
+  comparison:
+    type: survival
+    comparator:
+      label: less than 10% pancreatic volume loss
+    adjusted_for:
+    - label: baseline pancreas volume
+    - label: age
+    - label: KRAS mutation
+    - label: dose reduction
+  reported_stats:
+    hazard_ratio: 1.16
+    n: 82
+    events: 79
+    p_value: 0.574
+    ci:
+      low: 0.69
+      high: 1.94
+      level: 95
+  notes: Time-dependent switch at 12 weeks or earlier discontinuation. Actual imaging dates were unavailable. Estimates are
+    imprecise.
+  claim_id: PMC13805009.c34
+  context_id: ctx1
+- backed_by:
+  - e5
+  subject:
+    kind: phenotype
+    label: pancreas atrophy
+    id: MP:0013295
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 6
+    quote: Time-dependent atrophy, switch at 8 weeks 82/79 1.06 (0.64-1.75) 0.834
+  comparison:
+    type: survival
+    comparator:
+      label: less than 10% pancreatic volume loss
+    adjusted_for:
+    - label: baseline pancreas volume
+    - label: age
+    - label: KRAS mutation
+    - label: dose reduction
+  reported_stats:
+    hazard_ratio: 1.06
+    n: 82
+    events: 79
+    p_value: 0.834
+    ci:
+      low: 0.64
+      high: 1.75
+      level: 95
+  notes: Time-dependent switch at 8 weeks or earlier discontinuation. Actual imaging dates were unavailable. Estimates are
+    imprecise.
+  claim_id: PMC13805009.c35
+  context_id: ctx1
+- backed_by:
+  - e4
+  subject:
+    kind: exposure
+    label: fourth or later treatment line
+  object:
+    kind: measured_outcome
+    label: progression free survival
+    id: EFO:0004920
+  predicate: positively_associated_with
+  direction: increase
+  significance: not_reported
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: In these extended models, later-line regorafenib use (≥4th line) was associated with longer landmark PFS and OS,
+      most likely reflecting selection of fitter patients who reached later treatment lines.
+  comparison:
+    type: survival
+    comparator:
+      label: earlier treatment lines
+    adjusted_for:
+    - label: baseline pancreas volume
+    - label: age
+    - label: KRAS mutation
+    - label: dose reduction
+    - label: pancreatic atrophy
+    - label: sex
+  notes: Extended model. Authors suggest selection of fitter patients. Numerical estimates for line were not provided.
+  claim_id: PMC13805009.c36
+  context_id: ctx1
+- backed_by:
+  - e5
+  subject:
+    kind: exposure
+    label: fourth or later treatment line
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: positively_associated_with
+  direction: increase
+  significance: not_reported
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: In these extended models, later-line regorafenib use (≥4th line) was associated with longer landmark PFS and OS,
+      most likely reflecting selection of fitter patients who reached later treatment lines.
+  comparison:
+    type: survival
+    comparator:
+      label: earlier treatment lines
+    adjusted_for:
+    - label: baseline pancreas volume
+    - label: age
+    - label: KRAS mutation
+    - label: dose reduction
+    - label: pancreatic atrophy
+    - label: sex
+  notes: Extended model. Authors suggest selection of fitter patients. Numerical estimates for line were not provided.
+  claim_id: PMC13805009.c37
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: disease
+    label: exocrine pancreatic insufficiency
+    id: MONDO:0001684
+  object:
+    kind: phenotype
+    label: diarrhea
+    id: MP:0005036
+  predicate: increases
+  direction: not_stated
+  claim_type: open_question
+  asserted_strength: causal
+  author_certainty: speculated
+  rests_on: text
+  locator:
+    section: Discussion
+    quote: 'However, this link remains speculative in our study: pancreatic exocrine function (e.g., fecal elastase-1) was
+      not measured, and any-grade diarrhea was documented in only 2 of 50 patients with available toxicity data, neither of
+      whom had pancreatic atrophy. Our data therefore neither support nor refute a contribution of exocrine insufficiency
+      to regorafenib-related diarrhea.'
+  notes: The authors leave open whether exocrine pancreatic insufficiency contributes to diarrhea during regorafenib treatment.
+    Exocrine function was not measured.
+  claim_id: PMC13805009.c38
+  context_id: ctx1
+discrepancies:
+- discrepancy_id: d1
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+      figure_or_table: Figure 5
+    quote: Among 81 response-evaluable patients, disease control (CR+PR+SD) was observed in 17/29 patients with pancreatic
+      atrophy (58.6%) and 9/52 patients without atrophy (17.3%; Fisher's exact p < 0.001) (Figure 5).
+  - locator:
+      section: Results
+    quote: Restricting the analysis to the 12-week landmark population, in which all patients had at least 12 weeks of treatment
+      exposure, disease control remained more frequent in patients with atrophy (17/25, 68.0% vs. 10/36, 27.8%; Fisher's exact
+      p = 0.004), suggesting that the association is not fully explained by differences in treatment duration, although reverse
+      causation cannot be excluded.
+  claim_ids:
+  - PMC13805009.c13
+  - PMC13805009.c14

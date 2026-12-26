@@ -1,0 +1,745 @@
+schema_version: '0.4'
+paper_id: PMC13760816
+claims:
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: intention to participate in colorectal cancer screening
+  object:
+    kind: measured_outcome
+    label: survey respondents
+  predicate: occurs_in
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Intention to participate in CRC screening (n = 644) Yes, stool test 149 (23.1) Yes, colonoscopy 249 (38.7) Yes,
+      but not yet decided on a procedure 98 (15.2) No 148 (23.0)
+  reported_stats:
+    n: 644
+    stool_test: 149
+    colonoscopy: 249
+    undecided_procedure: 98
+    no_screening: 148
+  notes: Table categories sum to 644, while Results states 624 valid responses. Low response and exclusions may limit representativeness.
+  claim_id: PMC13760816.c01
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: predicted sigmoidoscopy choice
+  object:
+    kind: exposure
+    label: screening extended with sigmoidoscopy
+  predicate: occurs_in
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: In extended screening, 22.5% (95%CI 16.2-28.9%) of women and 13.4% (95%CI 9.6-17.2%) of men would choose to undergo
+      sigmoidoscopy if it was offered alternatively to stool test and colonoscopy.
+  reported_stats:
+    percent: 22.5
+    ci:
+      low: 16.2
+      high: 28.9
+      level: 95
+  notes: Per-protocol effectiveness scenario. Stated preferences only. Authors leave feasibility and real-world uptake open.
+  claim_id: PMC13760816.c02
+  context_id: ctx2
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: predicted total colorectal screening uptake
+  object:
+    kind: exposure
+    label: screening extended with sigmoidoscopy
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: The extended screening could yield a slightly higher, but not significant total participation in CRC screening
+      in both women (+ 5.8%; 95%CI -0.4-12.0%) and men (+ 3.1; 95%CI -3.4-9.6%).
+  comparison:
+    type: two_group
+    comparator:
+      label: standard stool testing or colonoscopy with a modelled no-screening option
+  reported_stats:
+    gain_percentage_points: 5.8
+    standard_percent: 74.4
+    extended_percent: 80.2
+    ci:
+      low: -0.4
+      high: 12.0
+      level: 95
+  notes: Gain and interval from main text. Additional file 1 Table 2 gives the same gain with interval −1.0 to 12.6 points.
+    Neither excludes zero.
+  claim_id: PMC13760816.c03
+  context_id: ctx2
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: predicted choice of colonoscopy
+  object:
+    kind: exposure
+    label: screening extended with sigmoidoscopy
+  predicate: differs_between
+  direction: decrease
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: With sigmoidoscopy added, predicted colonoscopy uptake falls from 42.5 to 32.9 percent for women and from 49.0
+      to 42.4 percent for men; stool test uptake falls from 31.9 to 24.0 percent for women and from 27.6 to 23.9 percent for
+      men.
+  comparison:
+    type: two_group
+    comparator:
+      label: standard stool testing or colonoscopy with a modelled no-screening option
+  reported_stats:
+    standard_percent: 42.5
+    extended_percent: 32.9
+  notes: Per-protocol scenario. No opt-out task, nonparticipation modelled.
+  claim_id: PMC13760816.c04
+  context_id: ctx2
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: predicted choice of stool test
+  object:
+    kind: exposure
+    label: screening extended with sigmoidoscopy
+  predicate: differs_between
+  direction: decrease
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: With sigmoidoscopy added, predicted colonoscopy uptake falls from 42.5 to 32.9 percent for women and from 49.0
+      to 42.4 percent for men; stool test uptake falls from 31.9 to 24.0 percent for women and from 27.6 to 23.9 percent for
+      men.
+  comparison:
+    type: two_group
+    comparator:
+      label: standard stool testing or colonoscopy with a modelled no-screening option
+  reported_stats:
+    standard_percent: 31.9
+    extended_percent: 24
+  notes: Per-protocol scenario. No opt-out task, nonparticipation modelled. Supplementary Tables 2–3 show 24.7% extended versus
+    24.0% on Figure 1.
+  claim_id: PMC13760816.c05
+  context_id: ctx2
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: predicted choice of no screening
+  object:
+    kind: exposure
+    label: screening extended with sigmoidoscopy
+  predicate: differs_between
+  direction: decrease
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: The predicted proportion receiving no screening also falls, from 25.6 to 19.8 percent for women and from 23.4 to
+      20.3 percent for men.
+  comparison:
+    type: two_group
+    comparator:
+      label: standard stool testing or colonoscopy with a modelled no-screening option
+  reported_stats:
+    standard_percent: 25.6
+    extended_percent: 19.8
+  notes: Per-protocol scenario. No opt-out task, nonparticipation modelled.
+  claim_id: PMC13760816.c06
+  context_id: ctx2
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: predicted total colorectal screening uptake
+  object:
+    kind: exposure
+    label: screening extended with sigmoidoscopy
+  predicate: differs_between
+  direction: increase
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Additional file 1 Table 2 and Figure 1
+    quote: In sensitivity analyses using effectiveness level values based on observational studies and ITS analyses from RCTs
+      (see Additional File 1, Table 2; Figs. 1 and 2), the predicted uptake of sigmoidoscopy was slightly lower for both women
+      and men compared with the main analysis. Estimates for colonoscopy, stool test, 'no screening', as well as total participation
+      in CRC screening showed great variation.
+  comparison:
+    type: two_group
+    comparator:
+      label: standard stool testing or colonoscopy with a modelled no-screening option
+  reported_stats:
+    gain_percentage_points: 1.7
+    standard_percent: 90
+    extended_percent: 91.7
+    sigmoidoscopy_percent: 17.4
+    ci:
+      low: -2.7
+      high: 6.1
+      level: 95
+  notes: Observational effectiveness inputs. No separate inferential test reported. Interval spans zero.
+  claim_id: PMC13760816.c07
+  context_id: ctx2
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: predicted total colorectal screening uptake
+  object:
+    kind: exposure
+    label: screening extended with sigmoidoscopy
+  predicate: differs_between
+  direction: increase
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Additional file 1 Table 2 and Figure 2
+    quote: In sensitivity analyses using effectiveness level values based on observational studies and ITS analyses from RCTs
+      (see Additional File 1, Table 2; Figs. 1 and 2), the predicted uptake of sigmoidoscopy was slightly lower for both women
+      and men compared with the main analysis. Estimates for colonoscopy, stool test, 'no screening', as well as total participation
+      in CRC screening showed great variation.
+  comparison:
+    type: two_group
+    comparator:
+      label: standard stool testing or colonoscopy with a modelled no-screening option
+  reported_stats:
+    gain_percentage_points: 8.3
+    standard_percent: 57
+    extended_percent: 65.3
+    sigmoidoscopy_percent: 19.3
+    ci:
+      low: 1
+      high: 15.6
+      level: 95
+  notes: Intention-to-screen trial effectiveness inputs. No separate inferential test reported. Interval excludes zero.
+  claim_id: PMC13760816.c08
+  context_id: ctx2
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: modelled colorectal cancer incidence
+  object:
+    kind: exposure
+    label: screening extended with sigmoidoscopy
+  predicate: differs_between
+  direction: decrease
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2
+    quote: 2Estimated effects on CRC incidence and mortality of preference-based total uptakes of standard screening (stool
+      test/colonoscopy) and screening extended by sigmoidoscopy (+ sigmoidoscopy) among women and menEstimated colorectal
+      cancer incidence and mortality are similar across screening options. With stool testing or colonoscopy, incidence per
+      1,000 is 8.5 for women and 8.3 for men; mortality is 2.0 for both. With sigmoidoscopy added, incidence is 8.2 and mortality
+      is 1.9 per 1,000 for both women and men. Error bars (95% confidence intervals) overlap across the screening options.
+  comparison:
+    type: two_group
+    comparator:
+      label: standard stool testing or colonoscopy with a modelled no-screening option
+  reported_stats:
+    standard_per_1000: 8.5
+    extended_per_1000: 8.2
+    observational_standard: 4.68
+    observational_extended: 4.76
+    its_standard: 9.51
+    its_extended: 9.27
+  notes: Minimal predicted change with overlapping intervals. Sensitivities from Additional file 1 Tables 3–4 per 1000. Observational
+    inputs reverse direction. Used arm totals because the difference column sign conflicts with the formula. No events observed
+    in this survey.
+  claim_id: PMC13760816.c09
+  context_id: ctx2
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: modelled colorectal cancer mortality
+  object:
+    kind: exposure
+    label: screening extended with sigmoidoscopy
+  predicate: differs_between
+  direction: decrease
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2
+    quote: 2Estimated effects on CRC incidence and mortality of preference-based total uptakes of standard screening (stool
+      test/colonoscopy) and screening extended by sigmoidoscopy (+ sigmoidoscopy) among women and menEstimated colorectal
+      cancer incidence and mortality are similar across screening options. With stool testing or colonoscopy, incidence per
+      1,000 is 8.5 for women and 8.3 for men; mortality is 2.0 for both. With sigmoidoscopy added, incidence is 8.2 and mortality
+      is 1.9 per 1,000 for both women and men. Error bars (95% confidence intervals) overlap across the screening options.
+  comparison:
+    type: two_group
+    comparator:
+      label: standard stool testing or colonoscopy with a modelled no-screening option
+  reported_stats:
+    standard_per_1000: 2
+    extended_per_1000: 1.9
+    observational_standard: 1.25
+    observational_extended: 1.3
+    its_standard: 2.61
+    its_extended: 2.52
+  notes: Minimal predicted change with overlapping intervals. Sensitivities from Additional file 1 Tables 3–4 per 1000. Observational
+    inputs reverse direction. Used arm totals because the difference column sign conflicts with the formula. No events observed
+    in this survey.
+  claim_id: PMC13760816.c10
+  context_id: ctx2
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: screening participation estimate
+  object:
+    kind: measured_outcome
+    label: preference prediction
+  predicate: differs_between
+  direction: decrease
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3
+    quote: 3Comparison of preference-based and intended screening uptake at population level among women and men (Effectiveness
+      level values were based on per-protocol (PP) analyses of randomised controlled trials (RCT))Predicted and intended screening
+      uptake are similar among women, at 74.4 percent and 74.9 percent, respectively.
+  comparison:
+    type: two_group
+    comparator:
+      label: stated intention
+  reported_stats:
+    predicted_percent: 74.4
+    intended_percent: 74.9
+  notes: Population-level comparison without a reported P value. Closer agreement in women.
+  claim_id: PMC13760816.c11
+  context_id: ctx2
+- backed_by:
+  - e3
+  subject:
+    kind: measured_outcome
+    label: predicted sigmoidoscopy choice
+  object:
+    kind: exposure
+    label: screening extended with sigmoidoscopy
+  predicate: occurs_in
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: In extended screening, 22.5% (95%CI 16.2-28.9%) of women and 13.4% (95%CI 9.6-17.2%) of men would choose to undergo
+      sigmoidoscopy if it was offered alternatively to stool test and colonoscopy.
+  reported_stats:
+    percent: 13.4
+    ci:
+      low: 9.6
+      high: 17.2
+      level: 95
+  notes: Per-protocol effectiveness scenario. Stated preferences only. Authors leave feasibility and real-world uptake open.
+  claim_id: PMC13760816.c12
+  context_id: ctx3
+- backed_by:
+  - e3
+  subject:
+    kind: measured_outcome
+    label: predicted total colorectal screening uptake
+  object:
+    kind: exposure
+    label: screening extended with sigmoidoscopy
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: The extended screening could yield a slightly higher, but not significant total participation in CRC screening
+      in both women (+ 5.8%; 95%CI -0.4-12.0%) and men (+ 3.1; 95%CI -3.4-9.6%).
+  comparison:
+    type: two_group
+    comparator:
+      label: standard stool testing or colonoscopy with a modelled no-screening option
+  reported_stats:
+    gain_percentage_points: 3.1
+    standard_percent: 76.6
+    extended_percent: 79.7
+    ci:
+      low: -3.4
+      high: 9.6
+      level: 95
+  notes: Gain and interval from main text. Additional file 1 Table 2 gives the same gain with interval −2.8 to 9.0 points.
+    Neither excludes zero.
+  claim_id: PMC13760816.c13
+  context_id: ctx3
+- backed_by:
+  - e3
+  subject:
+    kind: measured_outcome
+    label: predicted choice of colonoscopy
+  object:
+    kind: exposure
+    label: screening extended with sigmoidoscopy
+  predicate: differs_between
+  direction: decrease
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: With sigmoidoscopy added, predicted colonoscopy uptake falls from 42.5 to 32.9 percent for women and from 49.0
+      to 42.4 percent for men; stool test uptake falls from 31.9 to 24.0 percent for women and from 27.6 to 23.9 percent for
+      men.
+  comparison:
+    type: two_group
+    comparator:
+      label: standard stool testing or colonoscopy with a modelled no-screening option
+  reported_stats:
+    standard_percent: 49
+    extended_percent: 42.4
+  notes: Per-protocol scenario. No opt-out task, nonparticipation modelled.
+  claim_id: PMC13760816.c14
+  context_id: ctx3
+- backed_by:
+  - e3
+  subject:
+    kind: measured_outcome
+    label: predicted choice of stool test
+  object:
+    kind: exposure
+    label: screening extended with sigmoidoscopy
+  predicate: differs_between
+  direction: decrease
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: With sigmoidoscopy added, predicted colonoscopy uptake falls from 42.5 to 32.9 percent for women and from 49.0
+      to 42.4 percent for men; stool test uptake falls from 31.9 to 24.0 percent for women and from 27.6 to 23.9 percent for
+      men.
+  comparison:
+    type: two_group
+    comparator:
+      label: standard stool testing or colonoscopy with a modelled no-screening option
+  reported_stats:
+    standard_percent: 27.6
+    extended_percent: 23.9
+  notes: Per-protocol scenario. No opt-out task, nonparticipation modelled.
+  claim_id: PMC13760816.c15
+  context_id: ctx3
+- backed_by:
+  - e3
+  subject:
+    kind: measured_outcome
+    label: predicted choice of no screening
+  object:
+    kind: exposure
+    label: screening extended with sigmoidoscopy
+  predicate: differs_between
+  direction: decrease
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: The predicted proportion receiving no screening also falls, from 25.6 to 19.8 percent for women and from 23.4 to
+      20.3 percent for men.
+  comparison:
+    type: two_group
+    comparator:
+      label: standard stool testing or colonoscopy with a modelled no-screening option
+  reported_stats:
+    standard_percent: 23.4
+    extended_percent: 20.3
+  notes: Per-protocol scenario. No opt-out task, nonparticipation modelled.
+  claim_id: PMC13760816.c16
+  context_id: ctx3
+- backed_by:
+  - e3
+  subject:
+    kind: measured_outcome
+    label: predicted total colorectal screening uptake
+  object:
+    kind: exposure
+    label: screening extended with sigmoidoscopy
+  predicate: differs_between
+  direction: increase
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Additional file 1 Table 2 and Figure 1
+    quote: In sensitivity analyses using effectiveness level values based on observational studies and ITS analyses from RCTs
+      (see Additional File 1, Table 2; Figs. 1 and 2), the predicted uptake of sigmoidoscopy was slightly lower for both women
+      and men compared with the main analysis. Estimates for colonoscopy, stool test, 'no screening', as well as total participation
+      in CRC screening showed great variation.
+  comparison:
+    type: two_group
+    comparator:
+      label: standard stool testing or colonoscopy with a modelled no-screening option
+  reported_stats:
+    gain_percentage_points: 1
+    standard_percent: 89.4
+    extended_percent: 90.4
+    sigmoidoscopy_percent: 10.2
+    ci:
+      low: -4
+      high: 6
+      level: 95
+  notes: Observational effectiveness inputs. No separate inferential test reported. Interval spans zero.
+  claim_id: PMC13760816.c17
+  context_id: ctx3
+- backed_by:
+  - e3
+  subject:
+    kind: measured_outcome
+    label: predicted total colorectal screening uptake
+  object:
+    kind: exposure
+    label: screening extended with sigmoidoscopy
+  predicate: differs_between
+  direction: increase
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Additional file 1 Table 2 and Figure 2
+    quote: In sensitivity analyses using effectiveness level values based on observational studies and ITS analyses from RCTs
+      (see Additional File 1, Table 2; Figs. 1 and 2), the predicted uptake of sigmoidoscopy was slightly lower for both women
+      and men compared with the main analysis. Estimates for colonoscopy, stool test, 'no screening', as well as total participation
+      in CRC screening showed great variation.
+  comparison:
+    type: two_group
+    comparator:
+      label: standard stool testing or colonoscopy with a modelled no-screening option
+  reported_stats:
+    gain_percentage_points: 4.8
+    standard_percent: 61.2
+    extended_percent: 66
+    sigmoidoscopy_percent: 12.4
+    ci:
+      low: -2.5
+      high: 12.1
+      level: 95
+  notes: Intention-to-screen trial effectiveness inputs. No separate inferential test reported. Interval spans zero.
+  claim_id: PMC13760816.c18
+  context_id: ctx3
+- backed_by:
+  - e3
+  subject:
+    kind: measured_outcome
+    label: modelled colorectal cancer incidence
+  object:
+    kind: exposure
+    label: screening extended with sigmoidoscopy
+  predicate: differs_between
+  direction: decrease
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2
+    quote: 2Estimated effects on CRC incidence and mortality of preference-based total uptakes of standard screening (stool
+      test/colonoscopy) and screening extended by sigmoidoscopy (+ sigmoidoscopy) among women and menEstimated colorectal
+      cancer incidence and mortality are similar across screening options. With stool testing or colonoscopy, incidence per
+      1,000 is 8.5 for women and 8.3 for men; mortality is 2.0 for both. With sigmoidoscopy added, incidence is 8.2 and mortality
+      is 1.9 per 1,000 for both women and men. Error bars (95% confidence intervals) overlap across the screening options.
+  comparison:
+    type: two_group
+    comparator:
+      label: standard stool testing or colonoscopy with a modelled no-screening option
+  reported_stats:
+    standard_per_1000: 8.3
+    extended_per_1000: 8.2
+    observational_standard: 4.69
+    observational_extended: 4.74
+    its_standard: 9.38
+    its_extended: 9.24
+  notes: Minimal predicted change with overlapping intervals. Sensitivities from Additional file 1 Tables 3–4 per 1000. Observational
+    inputs reverse direction. Used arm totals because the difference column sign conflicts with the formula. No events observed
+    in this survey.
+  claim_id: PMC13760816.c19
+  context_id: ctx3
+- backed_by:
+  - e3
+  subject:
+    kind: measured_outcome
+    label: modelled colorectal cancer mortality
+  object:
+    kind: exposure
+    label: screening extended with sigmoidoscopy
+  predicate: differs_between
+  direction: decrease
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2
+    quote: 2Estimated effects on CRC incidence and mortality of preference-based total uptakes of standard screening (stool
+      test/colonoscopy) and screening extended by sigmoidoscopy (+ sigmoidoscopy) among women and menEstimated colorectal
+      cancer incidence and mortality are similar across screening options. With stool testing or colonoscopy, incidence per
+      1,000 is 8.5 for women and 8.3 for men; mortality is 2.0 for both. With sigmoidoscopy added, incidence is 8.2 and mortality
+      is 1.9 per 1,000 for both women and men. Error bars (95% confidence intervals) overlap across the screening options.
+  comparison:
+    type: two_group
+    comparator:
+      label: standard stool testing or colonoscopy with a modelled no-screening option
+  reported_stats:
+    standard_per_1000: 2
+    extended_per_1000: 1.9
+    observational_standard: 1.26
+    observational_extended: 1.28
+    its_standard: 2.61
+    its_extended: 2.55
+  notes: Minimal predicted change with overlapping intervals. Sensitivities from Additional file 1 Tables 3–4 per 1000. Observational
+    inputs reverse direction. Used arm totals because the difference column sign conflicts with the formula. No events observed
+    in this survey.
+  claim_id: PMC13760816.c20
+  context_id: ctx3
+- backed_by:
+  - e3
+  subject:
+    kind: measured_outcome
+    label: screening participation estimate
+  object:
+    kind: measured_outcome
+    label: preference prediction
+  predicate: differs_between
+  direction: decrease
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3
+    quote: Among men, intended uptake is higher than predicted uptake, at 82.2 percent versus 76.8 percent.
+  comparison:
+    type: two_group
+    comparator:
+      label: stated intention
+  reported_stats:
+    predicted_percent: 76.8
+    intended_percent: 82.2
+  notes: Population-level comparison without a reported P value. Figure 1 instead gives 76.6% predicted among men. Analysis
+    denominators unclear.
+  claim_id: PMC13760816.c21
+  context_id: ctx3
+discrepancies:
+- discrepancy_id: d1
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: Of these, n = 624 provided valid responses to the questions on intended uptake.
+  - locator:
+      section: Results
+      figure_or_table: Table 2
+    quote: Intention to participate in CRC screening (n = 644)
+  claim_ids:
+  - PMC13760816.c01
+- discrepancy_id: d2
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+      figure_or_table: Figure 1
+    quote: 1Predicted uptake (%) for colorectal cancer screening tests in standard screening (stool test/colonoscopy) and
+      screening extended by sigmoidoscopy (+ sigmoidoscopy) among women and menAdding sigmoidoscopy increases predicted total
+      uptake from 74.4 to 80.2 percent among women and from 76.6 to 79.7 percent among men.
+  - locator:
+      section: Results
+      figure_or_table: Figure 3
+    quote: Among men, intended uptake is higher than predicted uptake, at 82.2 percent versus 76.8 percent.
+  claim_ids:
+  - PMC13760816.c13
+  - PMC13760816.c21
