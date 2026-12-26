@@ -1,0 +1,77 @@
+schema_version: review-0.1
+paper_id: PMC9531163
+claims_sha256: 9d8145cd313fce74a451093f50542f2c47254189d3db093ba887ad570826d94c
+claims_content_sha256: e08bd7ce822c4ec728b9ef665b4928a3a78df5032f2a6b06996896fa49097749
+experiments_sha256: 3987e1932ef73585b8312d4c8bfe66da7307eebe3b80b4309e990284c2ac9b64
+provenance:
+  reviewer: brandanVitro
+  reviewer_id: 207126911
+  model: gpt-6.3-astra
+  reviewed_at: '2026-12-26'
+verdicts:
+- claim_id: PMC9531163.c47
+  verdict: agrees
+  where: Table 2, PASTAA rank 21
+  quote: 21 FOX_Q2 Foxd3, Foxf1 2.474 4.88e-02
+- claim_id: PMC9531163.c9e35
+  verdict: conflicts
+  where: Results, Figure 5G TCGA-COADREAD
+  quote: Furthermore, we explored the expression of PD-1 and CTLA4 in the low-risk group and high-risk group. It
+    was demonstrated that patients in the high-risk group had a higher expression level of PD-1 and a lower expression
+    level of CTLA-4 in TCGA-COADREAD cohort (Figure 5G).
+  note: The high-risk group has lower CTLA4 expression. The higher direction belongs to the other cohort in panel
+    H.
+- claim_id: PMC9531163.c77
+  verdict: different_form
+  where: Results, Supplementary Figure S1C, MMD
+  quote: In addition, we found that the expression of these genes decreased with tumor progression (Supplementary
+    Figure S1C), but it was not statistically significant.
+  note: The nonsignificant result is supported (P=.67), but the panel compares discrete stages I–IV rather than
+    a continuous progression measure.
+- claim_id: PMC9531163.c05
+  verdict: agrees
+  where: Results, Figure 2A and Supplementary Table S1
+  quote: The DEGs associated with ferroptosis were obtained by intermixing these DEGs with identified ferroptosis-related
+    genes from FerrDb database. The Venn diagram displayed that there are 93 genes intersecting between five datasets
+    (Figure 2A).
+  note: The reported overlap is 93. Table 1 and panel 2A use GSE62321 despite a conflicting accession in Methods.
+- claim_id: PMC9531163.c73
+  verdict: agrees
+  where: Results, Supplementary Figure S1B, MAPK9
+  quote: As shown in Supplementary Figure S1B, the expression levels of ATG7 and MAPK9 were higher in CRC tissues
+    than in normal tissues.
+  note: Higher tumor expression is explicitly stated. The MAPK9 and ATG7 plots look duplicated, so independent numerical
+    confirmation is limited.
+- claim_id: PMC9531163.c84
+  verdict: different_form
+  where: Results, Figure 5A ImmuneScore
+  quote: Next, we calculated the stromal score, immune score, and ESTIMATE score for 644 patients in the TCGA-COADREAD
+    through the ESTIMATE algorithm. The results showed that except the immune score of MMD, the other groups could
+    be statistically divided into low group and high group (Figures 5A-C).
+  note: A significant difference is shown between high and low ATG7 groups. The panel does not test a continuous
+    slope.
+- claim_id: PMC9531163.c66
+  verdict: agrees
+  where: Table 3, MMD
+  quote: MMD monocyte to macrophage differentiation associated Driver 7,153
+- claim_id: PMC9531163.c72
+  verdict: agrees
+  where: Results, Supplementary Figure S1B, ATG7
+  quote: As shown in Supplementary Figure S1B, the expression levels of ATG7 and MAPK9 were higher in CRC tissues
+    than in normal tissues.
+- claim_id: PMC9531163.c102
+  verdict: different_form
+  where: Results, Figure 5C ImmuneScore
+  quote: Next, we calculated the stromal score, immune score, and ESTIMATE score for 644 patients in the TCGA-COADREAD
+    through the ESTIMATE algorithm. The results showed that except the immune score of MMD, the other groups could
+    be statistically divided into low group and high group (Figures 5A-C).
+  note: The ns comparison is between high and low expression groups. No continuous regression is shown.
+- claim_id: PMC9531163.c33
+  verdict: agrees
+  where: Table 2, PASTAA rank 7
+  quote: 7 MMEF2_Q6 N/A 3.487 6.76e-03
+- claim_id: PMC9531163.c106
+  verdict: agrees
+  where: Results, Kaplan–Meier comparison by stromal score
+  quote: Furthermore, Kaplan-Meier plots were performed based on the three scores, but there were no statistical
+    significance between the low stromal/immune/ESTIMATE groups and high stromal/immune/ESTIMATE groups.
