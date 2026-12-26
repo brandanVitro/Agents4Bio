@@ -1,0 +1,1287 @@
+schema_version: '0.4'
+paper_id: PMC13829033
+claims:
+- subject:
+    kind: measured_outcome
+    label: death during follow-up
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: pancreatic ductal adenocarcinoma
+    id: MONDO:0005184
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: text
+  locator:
+    section: Materials and methods
+    quote: During a median follow-up time of 8.0 months (mean, 10.3, range, 2.7-31.3), 38 patients were still alive, 99 patients
+      died, and 9 patients were lost to follow-up.
+  notes: Observed outcomes including nine lost to follow-up.
+  reported_stats:
+    numerator: 99
+    denominator: 146
+    alive: 38
+    lost: 9
+    median_followup_months: 8.0
+  claim_id: PMC13829033.c01
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: internal testing cohort
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: The average OS of the training cohort and testing cohort were (9.99 ± 6.68) months and (11.00 ± 7.15) months, respectively.
+      There were no significant differences in all characteristics (mainly including clinical parameters and radiological
+      features, etc) between the 2 groups (all P > .05).
+  notes: Random split 44 versus 102. Baseline clinical and radiological characteristics also reported comparable.
+  reported_stats:
+    read_from_figure: true
+    mean_months: 11.0
+    sd: 7.15
+    training_mean_months: 9.99
+    training_sd: 6.68
+    p_value: 0.41
+  comparison:
+    type: two_group
+    comparator:
+      label: training cohort
+  claim_id: PMC13829033.c02
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: mortality proportion
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: internal testing cohort
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Number of deaths (%) 67 (65.7%) 32 (72.7%) .403
+  notes: Testing n=44, training n=102.
+  reported_stats:
+    read_from_figure: true
+    test_deaths: 32
+    training_deaths: 67
+    p_value: 0.403
+  comparison:
+    type: two_group
+    comparator:
+      label: training cohort
+  claim_id: PMC13829033.c03
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: interobserver reproducibility of CT feature extraction
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: pancreatic ductal adenocarcinoma
+    id: MONDO:0005184
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: text
+  locator:
+    section: Results
+    quote: The interobserver agreement for feature extraction was good, with all intraclass correlation coefficient values
+      exceeding 0.75.
+  notes: All reported ICCs above 0.75. Two radiologists blinded to survival status.
+  reported_stats:
+    icc_lower_bound: 0.75
+  claim_id: PMC13829033.c04
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: radiomics risk score
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: death
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: Compared with survival group patients, the risk score value of death group patients significantly increased (P
+      < .001; Fig. 1).
+  notes: Wilcoxon p from panel. Text p<0.001. Split for this plot not specified, status 0 versus 1.
+  reported_stats:
+    read_from_figure: true
+    p_value: 1.9e-15
+  comparison:
+    type: two_group
+    comparator:
+      label: survival
+  claim_id: PMC13829033.c05
+  context_id: c1
+- claim_kind: method_performance
+  method:
+    kind: method
+    label: CT radiomics Cox model
+  task:
+    label: Time-specific survival prediction after chemotherapy
+  metrics:
+  - name: 6 month C-index
+    method_value: 0.98
+    higher_is_better: true
+    uncertainty:
+      ci:
+        low: 0.971
+        high: 1
+        level: 95
+  - name: 12 month C-index
+    method_value: 0.99
+    higher_is_better: true
+    uncertainty:
+      ci:
+        low: 0.98
+        high: 1
+        level: 95
+  - name: 24 month C-index
+    method_value: 0.91
+    higher_is_better: true
+    uncertainty:
+      ci:
+        low: 0.843
+        high: 0.986
+        level: 95
+  evaluation_split: authors_own_data
+  comparison_outcome: standalone
+  significance: not_reported
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2A
+    quote: The time-dependent ROC curve showed that the C-index values at event-time of 6, 12, and 24 months were 0.98 (95%
+      CI, 0.971-1.000), 0.99 (95% CI, 0.980-1.000), and 0.91 (95% CI, 0.843-0.986) in the training cohort, respectively, while
+      they were 0.97 (95% CI, 0.910-1.000), 0.94 (95% CI, 0.868-0.952), and 0.87 (95% CI, 0.797-0.901) in the validation cohort,
+      respectively (Fig. 2A and B).
+  backed_by:
+  - e2
+  notes: Time-dependent ROC, metric terminology as in text. Selected 15 features from 855 with training-set LASSO. No external
+    validation.
+  claim_id: PMC13829033.c06
+  context_id: c1
+- claim_kind: method_performance
+  method:
+    kind: method
+    label: CT radiomics Cox model
+  task:
+    label: Time-specific survival prediction after chemotherapy
+  metrics:
+  - name: 6 month C-index
+    method_value: 0.97
+    higher_is_better: true
+    uncertainty:
+      ci:
+        low: 0.91
+        high: 1
+        level: 95
+  - name: 12 month C-index
+    method_value: 0.94
+    higher_is_better: true
+    uncertainty:
+      ci:
+        low: 0.868
+        high: 0.952
+        level: 95
+  - name: 24 month C-index
+    method_value: 0.87
+    higher_is_better: true
+    uncertainty:
+      ci:
+        low: 0.797
+        high: 0.901
+        level: 95
+  evaluation_split: held_out_internal
+  comparison_outcome: standalone
+  significance: not_reported
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2B
+    quote: The time-dependent ROC curve showed that the C-index values at event-time of 6, 12, and 24 months were 0.98 (95%
+      CI, 0.971-1.000), 0.99 (95% CI, 0.980-1.000), and 0.91 (95% CI, 0.843-0.986) in the training cohort, respectively, while
+      they were 0.97 (95% CI, 0.910-1.000), 0.94 (95% CI, 0.868-0.952), and 0.87 (95% CI, 0.797-0.901) in the validation cohort,
+      respectively (Fig. 2A and B).
+  backed_by:
+  - e3
+  notes: Time-dependent ROC, metric terminology as in text. Selected 15 features from 855 with training-set LASSO. No external
+    validation.
+  claim_id: PMC13829033.c07
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: radiomics risk score
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Radiomics model risk score 15.788 (8.123-30.688) <.001* 30.184 (12.830-71.009) <.001*
+  notes: Training, univariate. Risk score unit unspecified.
+  reported_stats:
+    hazard_ratio: 15.788
+    ci:
+      low: 8.123
+      high: 30.688
+      level: 95
+    p_value:
+      value: 0.001
+      relation: below
+    read_from_figure: true
+  comparison:
+    type: survival
+  claim_id: PMC13829033.c08
+  context_id: c1
+- subject:
+    kind: disease
+    label: diabetes mellitus
+    id: MONDO:0005015
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Diabetes 1.553 (0.271-2.047) .068 1.389 (1.157-2.967) .042*
+  notes: Training, univariate. Reference coding not explicit. HR refers to reported model contrast.
+  reported_stats:
+    hazard_ratio: 1.553
+    ci:
+      low: 0.271
+      high: 2.047
+      level: 95
+    p_value: 0.068
+    read_from_figure: true
+  comparison:
+    type: survival
+  claim_id: PMC13829033.c09
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: CA19-9 category
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: CA19-9 2.959 (1.074-8.147) .036* - -
+  notes: Training, univariate. Reference coding not explicit. HR refers to reported model contrast.
+  reported_stats:
+    hazard_ratio: 2.959
+    ci:
+      low: 1.074
+      high: 8.147
+      level: 95
+    p_value: 0.036
+    read_from_figure: true
+  comparison:
+    type: survival
+  claim_id: PMC13829033.c10
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: clinical TNM stage
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: cTNM stage 1.675 (1.006-2.788) .047* - -
+  notes: Training, univariate. Reference coding not explicit. HR refers to reported model contrast.
+  reported_stats:
+    hazard_ratio: 1.675
+    ci:
+      low: 1.006
+      high: 2.788
+      level: 95
+    p_value: 0.047
+    read_from_figure: true
+  comparison:
+    type: survival
+  claim_id: PMC13829033.c11
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: chemotherapy regimen
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Chemotherapy regimen 1.227 (0.743-1.556) .762 - -
+  notes: Training, univariate. Reference coding not explicit. HR refers to reported model contrast.
+  reported_stats:
+    hazard_ratio: 1.227
+    ci:
+      low: 0.743
+      high: 1.556
+      level: 95
+    p_value: 0.762
+    read_from_figure: true
+  comparison:
+    type: survival
+  claim_id: PMC13829033.c12
+  context_id: c1
+- subject:
+    kind: exposure
+    label: celiac artery invasion
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Celiac artery invasion 1.073 (0.656-1.754) .779 - -
+  notes: Training, univariate. Reference coding not explicit. HR refers to reported model contrast.
+  reported_stats:
+    hazard_ratio: 1.073
+    ci:
+      low: 0.656
+      high: 1.754
+      level: 95
+    p_value: 0.779
+    read_from_figure: true
+  comparison:
+    type: survival
+  claim_id: PMC13829033.c13
+  context_id: c1
+- subject:
+    kind: exposure
+    label: common hepatic artery invasion
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Common hepatic artery invasion 1.056 (0.651-1.713) .824 5.046 (1.385-18.388) .014*
+  notes: Training, univariate. Reference coding not explicit. HR refers to reported model contrast.
+  reported_stats:
+    hazard_ratio: 1.056
+    ci:
+      low: 0.651
+      high: 1.713
+      level: 95
+    p_value: 0.824
+    read_from_figure: true
+  comparison:
+    type: survival
+  claim_id: PMC13829033.c14
+  context_id: c1
+- subject:
+    kind: exposure
+    label: splenic artery invasion
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Splenic artery invasion 1.669 (1.024-2.720) .040* - -
+  notes: Training, univariate. Reference coding not explicit. HR refers to reported model contrast.
+  reported_stats:
+    hazard_ratio: 1.669
+    ci:
+      low: 1.024
+      high: 2.72
+      level: 95
+    p_value: 0.04
+    read_from_figure: true
+  comparison:
+    type: survival
+  claim_id: PMC13829033.c15
+  context_id: c1
+- subject:
+    kind: exposure
+    label: superior mesenteric artery invasion
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Superior mesenteric artery invasion 1.105 (0.675-1.809) .690 - -
+  notes: Training, univariate. Reference coding not explicit. HR refers to reported model contrast.
+  reported_stats:
+    hazard_ratio: 1.105
+    ci:
+      low: 0.675
+      high: 1.809
+      level: 95
+    p_value: 0.69
+    read_from_figure: true
+  comparison:
+    type: survival
+  claim_id: PMC13829033.c16
+  context_id: c1
+- subject:
+    kind: exposure
+    label: portal vein invasion
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Portal vein invasion 1.175 (0.723-1.909) .515 - -
+  notes: Training, univariate. Reference coding not explicit. HR refers to reported model contrast.
+  reported_stats:
+    hazard_ratio: 1.175
+    ci:
+      low: 0.723
+      high: 1.909
+      level: 95
+    p_value: 0.515
+    read_from_figure: true
+  comparison:
+    type: survival
+  claim_id: PMC13829033.c17
+  context_id: c1
+- subject:
+    kind: exposure
+    label: superior mesenteric vein invasion
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Superior mesenteric vein invasion 0.817 (0.536-1.414) .576 - -
+  notes: Training, univariate. Reference coding not explicit. HR refers to reported model contrast.
+  reported_stats:
+    hazard_ratio: 0.817
+    ci:
+      low: 0.536
+      high: 1.414
+      level: 95
+    p_value: 0.576
+    read_from_figure: true
+  comparison:
+    type: survival
+  claim_id: PMC13829033.c18
+  context_id: c1
+- subject:
+    kind: exposure
+    label: splenic vein invasion
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Splenic vein invasion 1.299 (0.796-2.118) .295 7.163 (1.044-9.606) .007*
+  notes: Training, univariate. Reference coding not explicit. HR refers to reported model contrast.
+  reported_stats:
+    hazard_ratio: 1.299
+    ci:
+      low: 0.796
+      high: 2.118
+      level: 95
+    p_value: 0.295
+    read_from_figure: true
+  comparison:
+    type: survival
+  claim_id: PMC13829033.c19
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: radiomics risk score
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Radiomics model risk score 15.788 (8.123-30.688) <.001* 30.184 (12.830-71.009) <.001*
+  notes: Training multivariable model. As printed, some intervals appear asymmetric on the log scale. Direction also discussed
+    by authors.
+  reported_stats:
+    hazard_ratio: 30.184
+    ci:
+      low: 12.83
+      high: 71.009
+      level: 95
+    p_value:
+      value: 0.001
+      relation: below
+    read_from_figure: true
+  comparison:
+    type: survival
+    adjusted_for:
+    - kind: disease
+      label: diabetes mellitus
+      id: MONDO:0005015
+    - kind: exposure
+      label: common hepatic artery invasion
+    - kind: exposure
+      label: splenic vein invasion
+  claim_id: PMC13829033.c20
+  context_id: c1
+- subject:
+    kind: disease
+    label: diabetes mellitus
+    id: MONDO:0005015
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Diabetes 1.553 (0.271-2.047) .068 1.389 (1.157-2.967) .042*
+  notes: Training multivariable model. As printed, some intervals appear asymmetric on the log scale. Direction also discussed
+    by authors.
+  reported_stats:
+    hazard_ratio: 1.389
+    ci:
+      low: 1.157
+      high: 2.967
+      level: 95
+    p_value: 0.042
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: without diabetes
+    adjusted_for:
+    - label: radiomics risk score
+    - kind: exposure
+      label: common hepatic artery invasion
+    - kind: exposure
+      label: splenic vein invasion
+  claim_id: PMC13829033.c21
+  context_id: c1
+- subject:
+    kind: exposure
+    label: common hepatic artery invasion
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Common hepatic artery invasion 1.056 (0.651-1.713) .824 5.046 (1.385-18.388) .014*
+  notes: Training multivariable model. As printed, some intervals appear asymmetric on the log scale. Direction also discussed
+    by authors.
+  reported_stats:
+    hazard_ratio: 5.046
+    ci:
+      low: 1.385
+      high: 18.388
+      level: 95
+    p_value: 0.014
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: no common hepatic artery invasion
+    adjusted_for:
+    - label: radiomics risk score
+    - kind: disease
+      label: diabetes mellitus
+      id: MONDO:0005015
+    - kind: exposure
+      label: splenic vein invasion
+  claim_id: PMC13829033.c22
+  context_id: c1
+- subject:
+    kind: exposure
+    label: splenic vein invasion
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Splenic vein invasion 1.299 (0.796-2.118) .295 7.163 (1.044-9.606) .007*
+  notes: Training multivariable model. As printed, some intervals appear asymmetric on the log scale. Direction also discussed
+    by authors.
+  reported_stats:
+    hazard_ratio: 7.163
+    ci:
+      low: 1.044
+      high: 9.606
+      level: 95
+    p_value: 0.007
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: no splenic vein invasion
+    adjusted_for:
+    - label: radiomics risk score
+    - kind: disease
+      label: diabetes mellitus
+      id: MONDO:0005015
+    - kind: exposure
+      label: common hepatic artery invasion
+  claim_id: PMC13829033.c23
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: CT radiomics Cox model high risk
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3A
+    quote: Kaplan-Meier OS plots in the training and testing cohorts between different models are shown in Figure 3A to F.
+      The OS of the high-risk group was significantly lower than that of the low-risk group.
+  notes: Log-rank test. Training median cutoff applied in training set.
+  reported_stats:
+    read_from_figure: true
+    high_n: 51
+    low_n: 51
+    p_value:
+      value: 0.001
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: CT radiomics Cox model low risk
+  claim_id: PMC13829033.c24
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: CT radiomics Cox model high risk
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3B
+    quote: Kaplan-Meier OS plots in the training and testing cohorts between different models are shown in Figure 3A to F.
+      The OS of the high-risk group was significantly lower than that of the low-risk group.
+  notes: Log-rank test. Training median cutoff applied in internal test set.
+  reported_stats:
+    read_from_figure: true
+    high_n: 22
+    low_n: 22
+    p_value:
+      value: 0.001
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: CT radiomics Cox model low risk
+  claim_id: PMC13829033.c25
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: clinical-radiological model high risk
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3C
+    quote: Kaplan-Meier OS plots in the training and testing cohorts between different models are shown in Figure 3A to F.
+      The OS of the high-risk group was significantly lower than that of the low-risk group.
+  notes: Log-rank test. Training median cutoff applied in training set.
+  reported_stats:
+    read_from_figure: true
+    high_n: 50
+    low_n: 52
+    p_value:
+      value: 0.001
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: clinical-radiological model low risk
+  claim_id: PMC13829033.c26
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: clinical-radiological model high risk
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3D
+    quote: Kaplan-Meier OS plots in the training and testing cohorts between different models are shown in Figure 3A to F.
+      The OS of the high-risk group was significantly lower than that of the low-risk group.
+  notes: Log-rank test. Training median cutoff applied in internal test set.
+  reported_stats:
+    read_from_figure: true
+    high_n: 21
+    low_n: 23
+    p_value:
+      value: 0.001
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: clinical-radiological model low risk
+  claim_id: PMC13829033.c27
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: combined Cox model high risk
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3E
+    quote: Kaplan-Meier OS plots in the training and testing cohorts between different models are shown in Figure 3A to F.
+      The OS of the high-risk group was significantly lower than that of the low-risk group.
+  notes: Log-rank test. Training median cutoff applied in training set.
+  reported_stats:
+    read_from_figure: true
+    high_n: 51
+    low_n: 51
+    p_value:
+      value: 0.001
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: combined Cox model low risk
+  claim_id: PMC13829033.c28
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: combined Cox model high risk
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3F
+    quote: Kaplan-Meier OS plots in the training and testing cohorts between different models are shown in Figure 3A to F.
+      The OS of the high-risk group was significantly lower than that of the low-risk group.
+  notes: Log-rank test. Training median cutoff applied in internal test set.
+  reported_stats:
+    read_from_figure: true
+    high_n: 22
+    low_n: 22
+    p_value:
+      value: 0.001
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: combined Cox model low risk
+  claim_id: PMC13829033.c29
+  context_id: c1
+- claim_kind: method_performance
+  method:
+    kind: method
+    label: CT radiomics Cox model
+  task:
+    label: Discriminate survival after chemotherapy
+  metrics:
+  - name: C-index
+    method_value: 0.981
+    higher_is_better: true
+    comparator_value: 0.549
+    uncertainty:
+      ci:
+        low: 0.962
+        high: 1.0
+        level: 95
+    p_value:
+      value: 0.001
+      relation: below
+  evaluation_split: authors_own_data
+  comparison_outcome: outperforms
+  significance: significant
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: 1 vs 2 1 vs 3 2 vs 3 Training cohort 1. Radiomics model 0.981 (0.962-1.000) <.001 .047 <.001 2. Clinical-radiological
+      model 0.549 (0.431-0.667) 3. Combined model 0.990 (0.977-1.000)
+  backed_by:
+  - e2
+  notes: DeLong as reported. Comparator 95% CI 0.431–0.667. Training p-values follow table columns, prose interchanges combined-model
+    contrasts.
+  comparator:
+    kind: method
+    label: clinical-radiological model
+  claim_id: PMC13829033.c30
+  context_id: c1
+- claim_kind: method_performance
+  method:
+    kind: method
+    label: combined Cox model
+  task:
+    label: Discriminate survival after chemotherapy
+  metrics:
+  - name: C-index
+    method_value: 0.99
+    higher_is_better: true
+    comparator_value: 0.981
+    uncertainty:
+      ci:
+        low: 0.977
+        high: 1.0
+        level: 95
+    p_value: 0.047
+  evaluation_split: authors_own_data
+  comparison_outcome: outperforms
+  significance: significant
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: 1 vs 2 1 vs 3 2 vs 3 Training cohort 1. Radiomics model 0.981 (0.962-1.000) <.001 .047 <.001 2. Clinical-radiological
+      model 0.549 (0.431-0.667) 3. Combined model 0.990 (0.977-1.000)
+  backed_by:
+  - e2
+  notes: DeLong as reported. Comparator 95% CI 0.962–1.0. Training p-values follow table columns, prose interchanges combined-model
+    contrasts.
+  comparator:
+    kind: method
+    label: CT radiomics Cox model
+  claim_id: PMC13829033.c31
+  context_id: c1
+- claim_kind: method_performance
+  method:
+    kind: method
+    label: combined Cox model
+  task:
+    label: Discriminate survival after chemotherapy
+  metrics:
+  - name: C-index
+    method_value: 0.99
+    higher_is_better: true
+    comparator_value: 0.549
+    uncertainty:
+      ci:
+        low: 0.977
+        high: 1.0
+        level: 95
+    p_value:
+      value: 0.001
+      relation: below
+  evaluation_split: authors_own_data
+  comparison_outcome: outperforms
+  significance: significant
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: 1 vs 2 1 vs 3 2 vs 3 Training cohort 1. Radiomics model 0.981 (0.962-1.000) <.001 .047 <.001 2. Clinical-radiological
+      model 0.549 (0.431-0.667) 3. Combined model 0.990 (0.977-1.000)
+  backed_by:
+  - e2
+  notes: DeLong as reported. Comparator 95% CI 0.431–0.667. Training p-values follow table columns, prose interchanges combined-model
+    contrasts.
+  comparator:
+    kind: method
+    label: clinical-radiological model
+  claim_id: PMC13829033.c32
+  context_id: c1
+- claim_kind: method_performance
+  method:
+    kind: method
+    label: CT radiomics Cox model
+  task:
+    label: Discriminate survival after chemotherapy
+  metrics:
+  - name: C-index
+    method_value: 0.901
+    higher_is_better: true
+    comparator_value: 0.556
+    uncertainty:
+      ci:
+        low: 0.812
+        high: 0.99
+        level: 95
+    p_value: 0.004
+  evaluation_split: held_out_internal
+  comparison_outcome: outperforms
+  significance: significant
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Testing cohort 1. Radiomics model 0.901 (0.812-0.990) .004 .311 <.001 2. Clinical-radiological model 0.556 (0.382-0.730)
+      3. Combined model 0.949 (0.889-1.000)
+  backed_by:
+  - e3
+  notes: DeLong as reported. Comparator 95% CI 0.382–0.73. Internal random split only.
+  comparator:
+    kind: method
+    label: clinical-radiological model
+  claim_id: PMC13829033.c33
+  context_id: c1
+- claim_kind: method_performance
+  method:
+    kind: method
+    label: combined Cox model
+  task:
+    label: Discriminate survival after chemotherapy
+  metrics:
+  - name: C-index
+    method_value: 0.949
+    higher_is_better: true
+    comparator_value: 0.901
+    uncertainty:
+      ci:
+        low: 0.889
+        high: 1.0
+        level: 95
+    p_value: 0.311
+  evaluation_split: held_out_internal
+  comparison_outcome: outperforms
+  significance: not_significant
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Testing cohort 1. Radiomics model 0.901 (0.812-0.990) .004 .311 <.001 2. Clinical-radiological model 0.556 (0.382-0.730)
+      3. Combined model 0.949 (0.889-1.000)
+  backed_by:
+  - e3
+  notes: DeLong as reported. Comparator 95% CI 0.812–0.99. Numerical superiority only, nonsignificant.
+  comparator:
+    kind: method
+    label: CT radiomics Cox model
+  claim_id: PMC13829033.c34
+  context_id: c1
+- claim_kind: method_performance
+  method:
+    kind: method
+    label: combined Cox model
+  task:
+    label: Discriminate survival after chemotherapy
+  metrics:
+  - name: C-index
+    method_value: 0.949
+    higher_is_better: true
+    comparator_value: 0.556
+    uncertainty:
+      ci:
+        low: 0.889
+        high: 1.0
+        level: 95
+    p_value:
+      value: 0.001
+      relation: below
+  evaluation_split: held_out_internal
+  comparison_outcome: outperforms
+  significance: significant
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Testing cohort 1. Radiomics model 0.901 (0.812-0.990) .004 .311 <.001 2. Clinical-radiological model 0.556 (0.382-0.730)
+      3. Combined model 0.949 (0.889-1.000)
+  backed_by:
+  - e3
+  notes: DeLong as reported. Comparator 95% CI 0.382–0.73. Internal random split only.
+  comparator:
+    kind: method
+    label: clinical-radiological model
+  claim_id: PMC13829033.c35
+  context_id: c1
+- claim_kind: method_performance
+  method:
+    kind: method
+    label: combined Cox model
+  task:
+    label: Survival prediction after chemotherapy
+  metrics:
+  - name: sensitivity
+    method_value: 0.844
+    higher_is_better: true
+  - name: specificity
+    method_value: 0.932
+    higher_is_better: true
+  evaluation_split: held_out_internal
+  comparison_outcome: standalone
+  significance: not_reported
+  rests_on: text
+  locator:
+    section: Results
+    quote: In the testing cohort, the combined model yielded an excellent C-index (0.949; 95% CI, 0.889-1.000), a sensitivity
+      of 0.844, and a specificity of 0.932.
+  backed_by:
+  - e3
+  notes: Operating point and horizon not specified. Single centre, risk of overfitting. Stage-specific results unavailable.
+  claim_id: PMC13829033.c36
+  context_id: c1
+discrepancies:
+- discrepancy_id: d1
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: In the training cohort, the C-index of the combined model (0.990; 95% CI, 0.977-1.000) was significantly higher
+      than that of the radiomics model (0.981; 95% CI, 0.962-1.000; P < .001) and clinical-radiological model (0.549; 95%
+      CI, 0.431-0.667; P = .047).
+  - locator:
+      section: Results
+      figure_or_table: Table 4
+    quote: 1 vs 2 1 vs 3 2 vs 3 Training cohort 1. Radiomics model 0.981 (0.962-1.000) <.001 .047 <.001
+  claim_ids:
+  - PMC13829033.c31
+  - PMC13829033.c32

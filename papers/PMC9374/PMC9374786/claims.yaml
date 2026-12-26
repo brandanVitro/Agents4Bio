@@ -1,0 +1,1513 @@
+schema_version: '0.4'
+paper_id: PMC9374786
+claims:
+- subject:
+    kind: protein
+    label: CRP
+    id: ENSG00000132693
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: postoperative survival
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: text
+  locator:
+    section: Results
+    quote: Cox univariate analysis gave us significant (p < 0.05) results for (logarithmic) CRP (HR 1.66; 95% CI 1.22-2.27;
+      FDR = 0.025), CA19-9 (HR 1.31; 95% CI 1.11-1.54; FDR = 0.025), and (binary) GRO-α (HR 1.81; 95% CI 1.29-2.54; FDR =
+      0.025).
+  notes: Univariate Cox. Benjamini–Hochberg FDR reported. Log marker scale.
+  reported_stats:
+    hazard_ratio: 1.66
+    ci:
+      low: 1.22
+      high: 2.27
+      level: 95
+    p_value:
+      value: 0.05
+      relation: below
+    p_adjust: 0.025
+  comparison:
+    type: survival
+  claim_id: PMC9374786.c01
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: CA19-9 concentration
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: postoperative survival
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: text
+  locator:
+    section: Results
+    quote: Cox univariate analysis gave us significant (p < 0.05) results for (logarithmic) CRP (HR 1.66; 95% CI 1.22-2.27;
+      FDR = 0.025), CA19-9 (HR 1.31; 95% CI 1.11-1.54; FDR = 0.025), and (binary) GRO-α (HR 1.81; 95% CI 1.29-2.54; FDR =
+      0.025).
+  notes: Univariate Cox. Benjamini–Hochberg FDR reported. Log marker scale.
+  reported_stats:
+    hazard_ratio: 1.31
+    ci:
+      low: 1.11
+      high: 1.54
+      level: 95
+    p_value:
+      value: 0.05
+      relation: below
+    p_adjust: 0.025
+  comparison:
+    type: survival
+  claim_id: PMC9374786.c02
+  context_id: c1
+- subject:
+    kind: protein
+    label: GRO-α (CXCL1)
+    id: ENSG00000163739
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: postoperative survival
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: text
+  locator:
+    section: Results
+    quote: Cox univariate analysis gave us significant (p < 0.05) results for (logarithmic) CRP (HR 1.66; 95% CI 1.22-2.27;
+      FDR = 0.025), CA19-9 (HR 1.31; 95% CI 1.11-1.54; FDR = 0.025), and (binary) GRO-α (HR 1.81; 95% CI 1.29-2.54; FDR =
+      0.025).
+  notes: Univariate Cox. Benjamini–Hochberg FDR reported. Binary GRO-α.
+  reported_stats:
+    hazard_ratio: 1.81
+    ci:
+      low: 1.29
+      high: 2.54
+      level: 95
+    p_value:
+      value: 0.05
+      relation: below
+    p_adjust: 0.025
+  comparison:
+    type: survival
+    comparator:
+      label: lower GRO-α category
+  claim_id: PMC9374786.c03
+  context_id: c1
+- subject:
+    kind: phenotype
+    label: age
+    id: EFO:0000246
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: postoperative survival
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: ≥ 65 1.16 0.76 1.75 0.494
+  notes: Adjusted unpenalized Cox. Age ≥65 years.
+  reported_stats:
+    hazard_ratio: 1.16
+    ci:
+      low: 0.76
+      high: 1.75
+      level: 95
+    p_value: 0.494
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: age <65 years
+    adjusted_for:
+    - label: sex
+    - label: stage and node ratio
+    - label: adjuvant treatment
+    - kind: measured_outcome
+      label: CA19-9 concentration
+  claim_id: PMC9374786.c04
+  context_id: c1
+- subject:
+    kind: exposure
+    label: female sex
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: postoperative survival
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Female 1.15 0.81 1.63 0.434
+  notes: Adjusted unpenalized Cox. AJCC 8th edition staging.
+  reported_stats:
+    hazard_ratio: 1.15
+    ci:
+      low: 0.81
+      high: 1.63
+      level: 95
+    p_value: 0.434
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: male sex
+    adjusted_for:
+    - kind: phenotype
+      label: age
+      id: EFO:0000246
+    - label: stage and node ratio
+    - label: adjuvant treatment
+    - kind: measured_outcome
+      label: CA19-9 concentration
+  claim_id: PMC9374786.c05
+  context_id: c1
+- subject:
+    kind: exposure
+    label: stage IIB–III, node ratio <20%
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: postoperative survival
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: IIB, III < 20% 1.74 1.13 2.68 0.012
+  notes: Adjusted unpenalized Cox. AJCC 8th edition staging.
+  reported_stats:
+    hazard_ratio: 1.74
+    ci:
+      low: 1.13
+      high: 2.68
+      level: 95
+    p_value: 0.012
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: stage IA–IIA
+    adjusted_for:
+    - kind: phenotype
+      label: age
+      id: EFO:0000246
+    - label: sex
+    - label: adjuvant treatment
+    - kind: measured_outcome
+      label: CA19-9 concentration
+  claim_id: PMC9374786.c06
+  context_id: c1
+- subject:
+    kind: exposure
+    label: stage IIB–III, node ratio ≥20%
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: postoperative survival
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: IIB, III ≥ 20% 3.30 2.02 5.37 0.000
+  notes: Adjusted unpenalized Cox. AJCC 8th edition staging. P printed 0.000, treated as below 0.001.
+  reported_stats:
+    hazard_ratio: 3.3
+    ci:
+      low: 2.02
+      high: 5.37
+      level: 95
+    p_value:
+      value: 0.001
+      relation: below
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: stage IA–IIA
+    adjusted_for:
+    - kind: phenotype
+      label: age
+      id: EFO:0000246
+    - label: sex
+    - label: adjuvant treatment
+    - kind: measured_outcome
+      label: CA19-9 concentration
+  claim_id: PMC9374786.c07
+  context_id: c1
+- subject:
+    kind: exposure
+    label: adjuvant treatment
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: postoperative survival
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Yes 0.62 0.43 0.89 0.009
+  notes: Adjusted unpenalized Cox. AJCC 8th edition staging.
+  reported_stats:
+    hazard_ratio: 0.62
+    ci:
+      low: 0.43
+      high: 0.89
+      level: 95
+    p_value: 0.009
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: no adjuvant treatment
+    adjusted_for:
+    - kind: phenotype
+      label: age
+      id: EFO:0000246
+    - label: sex
+    - label: stage and node ratio
+    - kind: measured_outcome
+      label: CA19-9 concentration
+  claim_id: PMC9374786.c08
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: CA19-9 concentration
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: postoperative survival
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: logCA19-9 1.25 1.04 1.50 0.016
+  notes: Adjusted unpenalized Cox. Log marker scale.
+  reported_stats:
+    hazard_ratio: 1.25
+    ci:
+      low: 1.04
+      high: 1.5
+      level: 95
+    p_value: 0.016
+    read_from_figure: true
+  comparison:
+    type: survival
+    adjusted_for:
+    - kind: phenotype
+      label: age
+      id: EFO:0000246
+    - label: sex
+    - label: stage and node ratio
+    - label: adjuvant treatment
+  claim_id: PMC9374786.c09
+  context_id: c1
+- subject:
+    kind: phenotype
+    label: age
+    id: EFO:0000246
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: postoperative survival
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: ≥ 65 1.001 0.626 1.598 0.998
+  notes: Adjusted unpenalized Cox. Age ≥65 years.
+  reported_stats:
+    hazard_ratio: 1.001
+    ci:
+      low: 0.626
+      high: 1.598
+      level: 95
+    p_value: 0.998
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: age <65 years
+    adjusted_for:
+    - label: sex
+    - label: stage and node ratio
+    - label: adjuvant treatment
+    - kind: measured_outcome
+      label: CA19-9 concentration
+    - kind: protein
+      label: CTACK (CCL27)
+      id: ENSG00000213927
+    - kind: protein
+      label: IL-8 (CXCL8)
+      id: ENSG00000169429
+    - kind: protein
+      label: MIF
+      id: ENSG00000240972
+    - kind: protein
+      label: CRP
+      id: ENSG00000132693
+    - kind: protein
+      label: IL-1β (IL1B)
+      id: ENSG00000125538
+    - kind: protein
+      label: GRO-α (CXCL1)
+      id: ENSG00000163739
+    - kind: protein
+      label: M-CSF (CSF1)
+      id: ENSG00000184371
+    - kind: protein
+      label: SCF (KITLG)
+      id: ENSG00000049130
+  claim_id: PMC9374786.c10
+  context_id: c1
+- subject:
+    kind: exposure
+    label: female sex
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: postoperative survival
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Female 1.245 0.853 1.818 0.256
+  notes: Adjusted unpenalized Cox. AJCC 8th edition staging.
+  reported_stats:
+    hazard_ratio: 1.245
+    ci:
+      low: 0.853
+      high: 1.818
+      level: 95
+    p_value: 0.256
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: male sex
+    adjusted_for:
+    - kind: phenotype
+      label: age
+      id: EFO:0000246
+    - label: stage and node ratio
+    - label: adjuvant treatment
+    - kind: measured_outcome
+      label: CA19-9 concentration
+    - kind: protein
+      label: CTACK (CCL27)
+      id: ENSG00000213927
+    - kind: protein
+      label: IL-8 (CXCL8)
+      id: ENSG00000169429
+    - kind: protein
+      label: MIF
+      id: ENSG00000240972
+    - kind: protein
+      label: CRP
+      id: ENSG00000132693
+    - kind: protein
+      label: IL-1β (IL1B)
+      id: ENSG00000125538
+    - kind: protein
+      label: GRO-α (CXCL1)
+      id: ENSG00000163739
+    - kind: protein
+      label: M-CSF (CSF1)
+      id: ENSG00000184371
+    - kind: protein
+      label: SCF (KITLG)
+      id: ENSG00000049130
+  claim_id: PMC9374786.c11
+  context_id: c1
+- subject:
+    kind: exposure
+    label: stage IIB–III, node ratio <20%
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: postoperative survival
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: IIB, III < 20% 1.461 0.917 2.325 0.110
+  notes: Adjusted unpenalized Cox. AJCC 8th edition staging.
+  reported_stats:
+    hazard_ratio: 1.461
+    ci:
+      low: 0.917
+      high: 2.325
+      level: 95
+    p_value: 0.11
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: stage IA–IIA
+    adjusted_for:
+    - kind: phenotype
+      label: age
+      id: EFO:0000246
+    - label: sex
+    - label: adjuvant treatment
+    - kind: measured_outcome
+      label: CA19-9 concentration
+    - kind: protein
+      label: CTACK (CCL27)
+      id: ENSG00000213927
+    - kind: protein
+      label: IL-8 (CXCL8)
+      id: ENSG00000169429
+    - kind: protein
+      label: MIF
+      id: ENSG00000240972
+    - kind: protein
+      label: CRP
+      id: ENSG00000132693
+    - kind: protein
+      label: IL-1β (IL1B)
+      id: ENSG00000125538
+    - kind: protein
+      label: GRO-α (CXCL1)
+      id: ENSG00000163739
+    - kind: protein
+      label: M-CSF (CSF1)
+      id: ENSG00000184371
+    - kind: protein
+      label: SCF (KITLG)
+      id: ENSG00000049130
+  claim_id: PMC9374786.c12
+  context_id: c1
+- subject:
+    kind: exposure
+    label: stage IIB–III, node ratio ≥20%
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: postoperative survival
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: IIB, III ≥ 20% 3.143 (1.7; 99.1%) 1.869 5.286 0.000
+  notes: Adjusted unpenalized Cox. AJCC 8th edition staging. Lasso HR and bootstrap inclusion percentage given separately.
+    P printed 0.000, treated as below 0.001.
+  reported_stats:
+    hazard_ratio: 3.143
+    ci:
+      low: 1.869
+      high: 5.286
+      level: 95
+    p_value:
+      value: 0.001
+      relation: below
+    read_from_figure: true
+    lasso_hr: 1.7
+    selection_percent: 99.1
+  comparison:
+    type: survival
+    comparator:
+      label: stage IA–IIA
+    adjusted_for:
+    - kind: phenotype
+      label: age
+      id: EFO:0000246
+    - label: sex
+    - label: adjuvant treatment
+    - kind: measured_outcome
+      label: CA19-9 concentration
+    - kind: protein
+      label: CTACK (CCL27)
+      id: ENSG00000213927
+    - kind: protein
+      label: IL-8 (CXCL8)
+      id: ENSG00000169429
+    - kind: protein
+      label: MIF
+      id: ENSG00000240972
+    - kind: protein
+      label: CRP
+      id: ENSG00000132693
+    - kind: protein
+      label: IL-1β (IL1B)
+      id: ENSG00000125538
+    - kind: protein
+      label: GRO-α (CXCL1)
+      id: ENSG00000163739
+    - kind: protein
+      label: M-CSF (CSF1)
+      id: ENSG00000184371
+    - kind: protein
+      label: SCF (KITLG)
+      id: ENSG00000049130
+  claim_id: PMC9374786.c13
+  context_id: c1
+- subject:
+    kind: exposure
+    label: adjuvant treatment
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: postoperative survival
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Yes 0.697 (1.0; 77.5%) 0.470 1.035 0.074
+  notes: Adjusted unpenalized Cox. AJCC 8th edition staging. Lasso HR and bootstrap inclusion percentage given separately.
+  reported_stats:
+    hazard_ratio: 0.697
+    ci:
+      low: 0.47
+      high: 1.035
+      level: 95
+    p_value: 0.074
+    read_from_figure: true
+    lasso_hr: 1.0
+    selection_percent: 77.5
+  comparison:
+    type: survival
+    comparator:
+      label: no adjuvant treatment
+    adjusted_for:
+    - kind: phenotype
+      label: age
+      id: EFO:0000246
+    - label: sex
+    - label: stage and node ratio
+    - kind: measured_outcome
+      label: CA19-9 concentration
+    - kind: protein
+      label: CTACK (CCL27)
+      id: ENSG00000213927
+    - kind: protein
+      label: IL-8 (CXCL8)
+      id: ENSG00000169429
+    - kind: protein
+      label: MIF
+      id: ENSG00000240972
+    - kind: protein
+      label: CRP
+      id: ENSG00000132693
+    - kind: protein
+      label: IL-1β (IL1B)
+      id: ENSG00000125538
+    - kind: protein
+      label: GRO-α (CXCL1)
+      id: ENSG00000163739
+    - kind: protein
+      label: M-CSF (CSF1)
+      id: ENSG00000184371
+    - kind: protein
+      label: SCF (KITLG)
+      id: ENSG00000049130
+  claim_id: PMC9374786.c14
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: CA19-9 concentration
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: postoperative survival
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: CA19-9 1.334 (1.2; 95.6%) 1.080 1.647 0.007
+  notes: Adjusted unpenalized Cox. Log marker scale. Lasso HR and bootstrap inclusion percentage given separately.
+  reported_stats:
+    hazard_ratio: 1.334
+    ci:
+      low: 1.08
+      high: 1.647
+      level: 95
+    p_value: 0.007
+    read_from_figure: true
+    lasso_hr: 1.2
+    selection_percent: 95.6
+  comparison:
+    type: survival
+    adjusted_for:
+    - kind: phenotype
+      label: age
+      id: EFO:0000246
+    - label: sex
+    - label: stage and node ratio
+    - label: adjuvant treatment
+    - kind: protein
+      label: CTACK (CCL27)
+      id: ENSG00000213927
+    - kind: protein
+      label: IL-8 (CXCL8)
+      id: ENSG00000169429
+    - kind: protein
+      label: MIF
+      id: ENSG00000240972
+    - kind: protein
+      label: CRP
+      id: ENSG00000132693
+    - kind: protein
+      label: IL-1β (IL1B)
+      id: ENSG00000125538
+    - kind: protein
+      label: GRO-α (CXCL1)
+      id: ENSG00000163739
+    - kind: protein
+      label: M-CSF (CSF1)
+      id: ENSG00000184371
+    - kind: protein
+      label: SCF (KITLG)
+      id: ENSG00000049130
+  claim_id: PMC9374786.c15
+  context_id: c1
+- subject:
+    kind: protein
+    label: CTACK (CCL27)
+    id: ENSG00000213927
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: postoperative survival
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: CTACK 1.661 (1.3; 71.6%) 0.660 4.180 0.281
+  notes: Adjusted unpenalized Cox. Log marker scale. Lasso HR and bootstrap inclusion percentage given separately.
+  reported_stats:
+    hazard_ratio: 1.661
+    ci:
+      low: 0.66
+      high: 4.18
+      level: 95
+    p_value: 0.281
+    read_from_figure: true
+    lasso_hr: 1.3
+    selection_percent: 71.6
+  comparison:
+    type: survival
+    adjusted_for:
+    - kind: phenotype
+      label: age
+      id: EFO:0000246
+    - label: sex
+    - label: stage and node ratio
+    - label: adjuvant treatment
+    - kind: measured_outcome
+      label: CA19-9 concentration
+    - kind: protein
+      label: IL-8 (CXCL8)
+      id: ENSG00000169429
+    - kind: protein
+      label: MIF
+      id: ENSG00000240972
+    - kind: protein
+      label: CRP
+      id: ENSG00000132693
+    - kind: protein
+      label: IL-1β (IL1B)
+      id: ENSG00000125538
+    - kind: protein
+      label: GRO-α (CXCL1)
+      id: ENSG00000163739
+    - kind: protein
+      label: M-CSF (CSF1)
+      id: ENSG00000184371
+    - kind: protein
+      label: SCF (KITLG)
+      id: ENSG00000049130
+  claim_id: PMC9374786.c16
+  context_id: c1
+- subject:
+    kind: protein
+    label: IL-8 (CXCL8)
+    id: ENSG00000169429
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: postoperative survival
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: IL-8 1.435 (1.1; 65%) 0.568 3.625 0.445
+  notes: Adjusted unpenalized Cox. Log marker scale. Lasso HR and bootstrap inclusion percentage given separately. Table labels
+    IL-8, text lists IL-3. Retain printed estimate only under table label. Discussion conflicts about IL-8 significance.
+  reported_stats:
+    hazard_ratio: 1.435
+    ci:
+      low: 0.568
+      high: 3.625
+      level: 95
+    p_value: 0.445
+    read_from_figure: true
+    lasso_hr: 1.1
+    selection_percent: 65
+  comparison:
+    type: survival
+    adjusted_for:
+    - kind: phenotype
+      label: age
+      id: EFO:0000246
+    - label: sex
+    - label: stage and node ratio
+    - label: adjuvant treatment
+    - kind: measured_outcome
+      label: CA19-9 concentration
+    - kind: protein
+      label: CTACK (CCL27)
+      id: ENSG00000213927
+    - kind: protein
+      label: MIF
+      id: ENSG00000240972
+    - kind: protein
+      label: CRP
+      id: ENSG00000132693
+    - kind: protein
+      label: IL-1β (IL1B)
+      id: ENSG00000125538
+    - kind: protein
+      label: GRO-α (CXCL1)
+      id: ENSG00000163739
+    - kind: protein
+      label: M-CSF (CSF1)
+      id: ENSG00000184371
+    - kind: protein
+      label: SCF (KITLG)
+      id: ENSG00000049130
+  claim_id: PMC9374786.c17
+  context_id: c1
+- subject:
+    kind: protein
+    label: MIF
+    id: ENSG00000240972
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: postoperative survival
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: MIF 1.743 (1.2; 77.1%) 1.001 3.036 0.050
+  notes: Adjusted unpenalized Cox. Log marker scale. Lasso HR and bootstrap inclusion percentage given separately. Borderline
+    rounded p=0.050. CI excludes one and Discussion reports significance.
+  reported_stats:
+    hazard_ratio: 1.743
+    ci:
+      low: 1.001
+      high: 3.036
+      level: 95
+    p_value: 0.05
+    read_from_figure: true
+    lasso_hr: 1.2
+    selection_percent: 77.1
+  comparison:
+    type: survival
+    adjusted_for:
+    - kind: phenotype
+      label: age
+      id: EFO:0000246
+    - label: sex
+    - label: stage and node ratio
+    - label: adjuvant treatment
+    - kind: measured_outcome
+      label: CA19-9 concentration
+    - kind: protein
+      label: CTACK (CCL27)
+      id: ENSG00000213927
+    - kind: protein
+      label: IL-8 (CXCL8)
+      id: ENSG00000169429
+    - kind: protein
+      label: CRP
+      id: ENSG00000132693
+    - kind: protein
+      label: IL-1β (IL1B)
+      id: ENSG00000125538
+    - kind: protein
+      label: GRO-α (CXCL1)
+      id: ENSG00000163739
+    - kind: protein
+      label: M-CSF (CSF1)
+      id: ENSG00000184371
+    - kind: protein
+      label: SCF (KITLG)
+      id: ENSG00000049130
+  claim_id: PMC9374786.c18
+  context_id: c1
+- subject:
+    kind: protein
+    label: CRP
+    id: ENSG00000132693
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: postoperative survival
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: CRP 1.468 (1.3; 91.5%) 1.025 2.103 0.036
+  notes: Adjusted unpenalized Cox. Log marker scale. Lasso HR and bootstrap inclusion percentage given separately.
+  reported_stats:
+    hazard_ratio: 1.468
+    ci:
+      low: 1.025
+      high: 2.103
+      level: 95
+    p_value: 0.036
+    read_from_figure: true
+    lasso_hr: 1.3
+    selection_percent: 91.5
+  comparison:
+    type: survival
+    adjusted_for:
+    - kind: phenotype
+      label: age
+      id: EFO:0000246
+    - label: sex
+    - label: stage and node ratio
+    - label: adjuvant treatment
+    - kind: measured_outcome
+      label: CA19-9 concentration
+    - kind: protein
+      label: CTACK (CCL27)
+      id: ENSG00000213927
+    - kind: protein
+      label: IL-8 (CXCL8)
+      id: ENSG00000169429
+    - kind: protein
+      label: MIF
+      id: ENSG00000240972
+    - kind: protein
+      label: IL-1β (IL1B)
+      id: ENSG00000125538
+    - kind: protein
+      label: GRO-α (CXCL1)
+      id: ENSG00000163739
+    - kind: protein
+      label: M-CSF (CSF1)
+      id: ENSG00000184371
+    - kind: protein
+      label: SCF (KITLG)
+      id: ENSG00000049130
+  claim_id: PMC9374786.c19
+  context_id: c1
+- subject:
+    kind: protein
+    label: IL-1β (IL1B)
+    id: ENSG00000125538
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: postoperative survival
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: IL-1β 0.161 (0.7; 69.7%) 0.048 0.538 0.003
+  notes: Adjusted unpenalized Cox. Log marker scale. Lasso HR and bootstrap inclusion percentage given separately.
+  reported_stats:
+    hazard_ratio: 0.161
+    ci:
+      low: 0.048
+      high: 0.538
+      level: 95
+    p_value: 0.003
+    read_from_figure: true
+    lasso_hr: 0.7
+    selection_percent: 69.7
+  comparison:
+    type: survival
+    adjusted_for:
+    - kind: phenotype
+      label: age
+      id: EFO:0000246
+    - label: sex
+    - label: stage and node ratio
+    - label: adjuvant treatment
+    - kind: measured_outcome
+      label: CA19-9 concentration
+    - kind: protein
+      label: CTACK (CCL27)
+      id: ENSG00000213927
+    - kind: protein
+      label: IL-8 (CXCL8)
+      id: ENSG00000169429
+    - kind: protein
+      label: MIF
+      id: ENSG00000240972
+    - kind: protein
+      label: CRP
+      id: ENSG00000132693
+    - kind: protein
+      label: GRO-α (CXCL1)
+      id: ENSG00000163739
+    - kind: protein
+      label: M-CSF (CSF1)
+      id: ENSG00000184371
+    - kind: protein
+      label: SCF (KITLG)
+      id: ENSG00000049130
+  claim_id: PMC9374786.c20
+  context_id: c1
+- subject:
+    kind: protein
+    label: GRO-α (CXCL1)
+    id: ENSG00000163739
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: postoperative survival
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: GRO-α**1 1.480 (1.2; 72.2%) 0.955 2.292 0.079
+  notes: Adjusted unpenalized Cox. Binary cutoff log(125.9). Lasso HR and bootstrap inclusion percentage given separately.
+  reported_stats:
+    hazard_ratio: 1.48
+    ci:
+      low: 0.955
+      high: 2.292
+      level: 95
+    p_value: 0.079
+    read_from_figure: true
+    lasso_hr: 1.2
+    selection_percent: 72.2
+  comparison:
+    type: survival
+    comparator:
+      label: lower GRO-α category
+    adjusted_for:
+    - kind: phenotype
+      label: age
+      id: EFO:0000246
+    - label: sex
+    - label: stage and node ratio
+    - label: adjuvant treatment
+    - kind: measured_outcome
+      label: CA19-9 concentration
+    - kind: protein
+      label: CTACK (CCL27)
+      id: ENSG00000213927
+    - kind: protein
+      label: IL-8 (CXCL8)
+      id: ENSG00000169429
+    - kind: protein
+      label: MIF
+      id: ENSG00000240972
+    - kind: protein
+      label: CRP
+      id: ENSG00000132693
+    - kind: protein
+      label: IL-1β (IL1B)
+      id: ENSG00000125538
+    - kind: protein
+      label: M-CSF (CSF1)
+      id: ENSG00000184371
+    - kind: protein
+      label: SCF (KITLG)
+      id: ENSG00000049130
+  claim_id: PMC9374786.c21
+  context_id: c1
+- subject:
+    kind: protein
+    label: M-CSF (CSF1)
+    id: ENSG00000184371
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: postoperative survival
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: M-CSF**2 1.470 (1.1; 56.4%) 0.992 2.178 0.055
+  notes: Adjusted unpenalized Cox. Binary cutoff log(12.5). Lasso HR and bootstrap inclusion percentage given separately.
+  reported_stats:
+    hazard_ratio: 1.47
+    ci:
+      low: 0.992
+      high: 2.178
+      level: 95
+    p_value: 0.055
+    read_from_figure: true
+    lasso_hr: 1.1
+    selection_percent: 56.4
+  comparison:
+    type: survival
+    comparator:
+      label: lower M-CSF category
+    adjusted_for:
+    - kind: phenotype
+      label: age
+      id: EFO:0000246
+    - label: sex
+    - label: stage and node ratio
+    - label: adjuvant treatment
+    - kind: measured_outcome
+      label: CA19-9 concentration
+    - kind: protein
+      label: CTACK (CCL27)
+      id: ENSG00000213927
+    - kind: protein
+      label: IL-8 (CXCL8)
+      id: ENSG00000169429
+    - kind: protein
+      label: MIF
+      id: ENSG00000240972
+    - kind: protein
+      label: CRP
+      id: ENSG00000132693
+    - kind: protein
+      label: IL-1β (IL1B)
+      id: ENSG00000125538
+    - kind: protein
+      label: GRO-α (CXCL1)
+      id: ENSG00000163739
+    - kind: protein
+      label: SCF (KITLG)
+      id: ENSG00000049130
+  claim_id: PMC9374786.c22
+  context_id: c1
+- subject:
+    kind: protein
+    label: SCF (KITLG)
+    id: ENSG00000049130
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: postoperative survival
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: SCF**3 1.324 (1.1; 65%) 0.871 2.012 0.189
+  notes: Adjusted unpenalized Cox. Binary cutoff log(100). Lasso HR and bootstrap inclusion percentage given separately.
+  reported_stats:
+    hazard_ratio: 1.324
+    ci:
+      low: 0.871
+      high: 2.012
+      level: 95
+    p_value: 0.189
+    read_from_figure: true
+    lasso_hr: 1.1
+    selection_percent: 65
+  comparison:
+    type: survival
+    comparator:
+      label: lower SCF category
+    adjusted_for:
+    - kind: phenotype
+      label: age
+      id: EFO:0000246
+    - label: sex
+    - label: stage and node ratio
+    - label: adjuvant treatment
+    - kind: measured_outcome
+      label: CA19-9 concentration
+    - kind: protein
+      label: CTACK (CCL27)
+      id: ENSG00000213927
+    - kind: protein
+      label: IL-8 (CXCL8)
+      id: ENSG00000169429
+    - kind: protein
+      label: MIF
+      id: ENSG00000240972
+    - kind: protein
+      label: CRP
+      id: ENSG00000132693
+    - kind: protein
+      label: IL-1β (IL1B)
+      id: ENSG00000125538
+    - kind: protein
+      label: GRO-α (CXCL1)
+      id: ENSG00000163739
+    - kind: protein
+      label: M-CSF (CSF1)
+      id: ENSG00000184371
+  claim_id: PMC9374786.c23
+  context_id: c1
+- claim_kind: method_performance
+  method:
+    kind: method
+    label: Inflammatory marker extended Cox model
+  task:
+    label: Predict survival 1–10 years after surgery
+  metrics:
+  - name: integrated AUC
+    method_value: 0.837
+    higher_is_better: true
+    comparator_value: 0.759
+    uncertainty:
+      ci:
+        low: 0.796
+        high: 0.902
+        level: 95
+  evaluation_split: authors_own_data
+  comparison_outcome: outperforms
+  significance: not_significant
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2
+    quote: For our prognostic model, the iAUC, describing the average AUC from one to ten years, was 0.837 (95% CI 0.796 -0.902),
+      and for the reference model 0.759 (95% CI 0.691-0.836; nonsignificant difference) (Fig. 2). We also calculated how the
+      reference model would service if combined with hs-CRP; this would result in an iAUC of 0.788 (95% CI 0.728-0.856).Fig.
+      2Time-dependent area under the curve for the prognostic model and reference model The integrated area under the curve
+      (iAUC, presenting the time-averaged AUC from one to 10 years) for our prognostic model was 0.837 (95% CI 0.796-0.902)
+      and for the reference model with the iAUC 0.759 (95% CI 0.691-0.836; no significant difference).
+  backed_by:
+  - e2
+  notes: Numerical rank only. Reference 95% CI 0.691–0.836. No significant improvement or external validation. Pathological
+    stage requires surgery. Model specification differs between Table 2 and narrative.
+  comparator:
+    kind: method
+    label: clinical and CA19-9 Cox model
+  claim_id: PMC9374786.c24
+  context_id: c1
+- claim_kind: method_performance
+  method:
+    kind: method
+    label: Clinical and CA19-9 Cox model plus hs-CRP
+  task:
+    label: Predict survival 1–10 years after surgery
+  metrics:
+  - name: integrated AUC
+    method_value: 0.788
+    higher_is_better: true
+    uncertainty:
+      ci:
+        low: 0.728
+        high: 0.856
+        level: 95
+  evaluation_split: authors_own_data
+  comparison_outcome: standalone
+  significance: not_reported
+  rests_on: text
+  locator:
+    section: Results
+    quote: We also calculated how the reference model would service if combined with hs-CRP; this would result in an iAUC
+      of 0.788 (95% CI 0.728-0.856).Fig.
+  backed_by:
+  - e2
+  notes: Incremental model without cytokine panel. No external test.
+  claim_id: PMC9374786.c25
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: postoperative survival
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: extended model predicted high survival
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3A
+    quote: In our prognostic study model with cytokines and CRP, the 60th percentile survival time was 4.5 (95% CI 3.7-NA)
+      years for the predicted high-survival group and 1.3 (95% CI 1.0-1.7) years for the predicted low-survival group (log
+      rank p < 0.001).
+  notes: 60th percentile, 95% intervals. Log-rank comparison after within-cohort Youden split at 7.5 years. Only 162 represented.
+    Upper limit unavailable.
+  reported_stats:
+    high_n: 34
+    low_n: 128
+    high_years: 4.5
+    high_ci_low: 3.7
+    low_years: 1.3
+    low_ci_low: 1.0
+    low_ci_high: 1.7
+    p_value:
+      value: 0.001
+      relation: below
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: extended model predicted low survival
+  claim_id: PMC9374786.c26
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: postoperative survival
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: reference model predicted high survival
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3B
+    quote: The corresponding 60th percentile for survival times was 2.8 (95% CI 2.1-4.4) years (predicted high-survival group)
+      and 1.3 (95% CI 1.0-1.7) years (predicted low-survival group) (log rank p < 0.001), as shown in Fig.
+  notes: 60th percentile, 95% intervals. Log-rank comparison after within-cohort Youden split at 7.5 years. Only 162 represented.
+  reported_stats:
+    high_n: 44
+    low_n: 118
+    high_years: 2.8
+    high_ci_low: 2.1
+    high_ci_high: 4.4
+    low_years: 1.3
+    low_ci_low: 1.0
+    low_ci_high: 1.7
+    p_value:
+      value: 0.001
+      relation: below
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: reference model predicted low survival
+  claim_id: PMC9374786.c27
+  context_id: c1
+- subject:
+    kind: other
+    label: IL-6, IL-10, IL-18 and TNF-α
+    description: Additional cytokines with no significant association reported in Discussion
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: postoperative survival
+  direction: 'null'
+  significance: not_significant
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: text
+  locator:
+    section: Discussion
+    quote: We found serum MIF, IL-6, IL-8, IL-10, and IL-18 each to have a hazard ratio above 1.00, although only MIF and
+      IL-8 had statistically significant results in either univariate or multivariate analysis. Another study looked at the
+      prognostic effects of the cytokines IL-1β, IL-6, IL-8, IL-10, and TNF-α in PDAC; it showed circulating IL-8 and TNF-α
+      to associate with poor prognosis [15]. Our results concerning the two cytokines were similar, although statistically
+      nonsignificant.
+  notes: Discussion reports adverse trends without significance. No separate estimates, unspecified adjustment. Origin of
+    cytokine elevation remains unresolved (systemic inflammation versus tumour processes).
+  comparison:
+    type: survival
+  claim_id: PMC9374786.c28
+  context_id: c1
+discrepancies:
+- discrepancy_id: d1
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: 'The lasso method provided the seven potential serum variables for the prognostic study model (Table 2): CTACK,
+      MIF, IL-1β, IL-3, GRO-α, M-CSF, and SCF.'
+  - locator:
+      section: Results
+      figure_or_table: Table 2
+    quote: IL-8 1.435 (1.1; 65%) 0.568 3.625 0.445
+  claim_ids:
+  - PMC9374786.c17
+  - PMC9374786.c24
+- discrepancy_id: d2
+  kind: within_paper
+  statements:
+  - locator:
+      section: Discussion
+    quote: We found serum MIF, IL-6, IL-8, IL-10, and IL-18 each to have a hazard ratio above 1.00, although only MIF and
+      IL-8 had statistically significant results in either univariate or multivariate analysis.
+  - locator:
+      section: Discussion
+    quote: Another study looked at the prognostic effects of the cytokines IL-1β, IL-6, IL-8, IL-10, and TNF-α in PDAC; it
+      showed circulating IL-8 and TNF-α to associate with poor prognosis [15]. Our results concerning the two cytokines were
+      similar, although statistically nonsignificant.
+  claim_ids:
+  - PMC9374786.c17
+- discrepancy_id: d3
+  kind: within_paper
+  statements:
+  - locator:
+      section: Materials and methods
+    quote: We built a reference prognostic model comprising age, gender, adjuvant therapy status, and serum CA19-9.
+  - locator:
+      section: Results
+      figure_or_table: Table 1
+    quote: Stage* LNR IA-IIA 1.00 0.000 IIB, III < 20% 1.74 1.13 2.68 0.012 IIB, III ≥ 20% 3.30 2.02 5.37 0.000
+  claim_ids:
+  - PMC9374786.c04
+  - PMC9374786.c05
+  - PMC9374786.c06
+  - PMC9374786.c07
+  - PMC9374786.c08
+  - PMC9374786.c09

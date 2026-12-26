@@ -1,0 +1,680 @@
+schema_version: '0.4'
+paper_id: PMC13761440
+claims:
+- subject:
+    kind: measured_outcome
+    label: surgical resection following SBRT
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: SBRT for resectable, borderline or locally advanced disease
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: text
+  locator:
+    section: Results
+    quote: Among patients with initially resectable, borderline resectable, or locally advanced disease, 41 patients (10.2%)
+      subsequently underwent surgical resection after SBRT, reflecting the role of SBRT within multimodality treatment strategies.
+  notes: Restricted to these three initial categories. No causal inference on conversion.
+  reported_stats:
+    numerator: 41
+    percent: 10.2
+  claim_id: PMC13761440.c01
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: planning target margin
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: MR-guided pancreatic SBRT
+  direction: decrease
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Conventional image-guided SBRT represented the predominant treatment modality, accounting for approximately 80%
+      of cases, whereas MR-guided radiotherapy was used in about 20% of patients. Planning target volume margins ranged from
+      3 to 5 mm in MR-guided treatments and from 5 to 7 mm in conventional SBRT. Daily image guidance was performed using
+      cone-beam CT for conventional treatments and real-time cine MRI for MR-guided treatments, with online adaptive replanning
+      available exclusively on MR-guided platforms.
+  notes: Ranges according to prose. Online adaptive replanning available only with MR. Most common prescription had BED10
+    85.5 Gy.
+  reported_stats:
+    read_from_figure: true
+    conventional: 378
+    mr_guided: 95
+    mr_min_mm: 3
+    mr_max_mm: 5
+    conventional_min_mm: 5
+    conventional_max_mm: 7
+  comparison:
+    type: two_group
+    comparator:
+      label: conventional pancreatic SBRT
+  claim_id: PMC13761440.c02
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: duodenal V33 <0.5 cc
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: MR-guided pancreatic SBRT
+  direction: increase
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Duodenal V33 <0.5 cc MRgRT 91.0% Conventional SBRT 74.0%
+  notes: Where assessed. Technical difference, long-term clinical benefit remains open per Discussion. No counts or test given.
+  reported_stats:
+    read_from_figure: true
+    mr_pct: 91
+    conventional_pct: 74
+  comparison:
+    type: two_group
+    comparator:
+      label: conventional pancreatic SBRT
+  claim_id: PMC13761440.c03
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: acute grade ≥3 toxicity
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: pancreatic SBRT
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: Distribution of acute toxicity (≤6 months) according to CTCAE v5.0 among 473 patients treated with pancreatic stereotactic
+      body radiotherapy (SBRT). Among the 455 evaluable patients, grade 0-1 toxicity was observed in 401 patients (88.1%),
+      grade 2 toxicity in 37 patients (8.1%), and grade ≥ 3 toxicity in 17 patients (3.7%). Eighteen patients were not evaluable
+      for acute toxicity assessment.
+  notes: Within six months, CTCAE v5. Pain, nausea or vomiting and diarrhea among frequent symptoms. Counts and labels used
+    because chart sectors are disproportionate.
+  reported_stats:
+    numerator: 17
+    denominator: 455
+    percent: 3.7
+    grade01: 401
+    grade2: 37
+    missing: 18
+  claim_id: PMC13761440.c04
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: late grade ≥3 toxicity
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: pancreatic SBRT
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2
+    quote: Distribution of late toxicity (>6 months) according to CTCAE v5.0 among 473 patients treated with pancreatic stereotactic
+      body radiotherapy (SBRT). Among the 405 evaluable patients, grade 0-1 toxicity was reported in 375 patients (92.6%),
+      grade 2 toxicity in 18 patients (4.4%), and grade ≥ 3 toxicity in 12 patients (3.0%). No major gastrointestinal complications,
+      including ulceration, perforation, or bleeding, were observed during follow-up. Sixty-eight patients were not evaluable
+      for late-toxicity assessment.
+  notes: After six months, CTCAE v5. Mostly low-grade GI or biliary events among affected patients. Used counts and labels.
+  reported_stats:
+    numerator: 12
+    denominator: 405
+    percent: 3
+    grade01: 375
+    grade2: 18
+    missing: 68
+  claim_id: PMC13761440.c05
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: major GI complications
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: pancreatic SBRT
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: No major gastrointestinal complications, including ulceration, perforation, or bleeding, were observed during follow-up.
+  notes: No ulceration, perforation or bleeding reported during follow-up. Incomplete assessments limit interpretation.
+  reported_stats:
+    events: 0
+  claim_id: PMC13761440.c06
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: RECIST disease control
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: pancreatic SBRT
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Post-treatment radiological assessment according to RECIST version 1.1 [25] was available for 422 evaluable patients.
+      Complete response was observed in 21/422 patients (5.0%), partial response in 117/422 patients (27.7%), stable disease
+      in 187/422 patients (44.3%), and progressive disease in 97/422 patients (23.0%), resulting in an overall disease control
+      rate (CR + PR + SD) of 325/422 patients (77.0%).
+  notes: Local imaging with variable timing and no central review. Fibrosis may complicate interpretation. Complete responses
+    included here, absent from subgroup charts.
+  reported_stats:
+    numerator: 325
+    denominator: 422
+    percent: 77
+    complete: 21
+    partial: 117
+    stable: 187
+    progression: 97
+  claim_id: PMC13761440.c07
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: CA19-9 decline ≥50%
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: pancreatic SBRT
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Biochemical response CA 19-9 reduction ≥50% ** 60.0% of evaluable patients
+  notes: Available follow-up only. The 430 baseline assays do not define this denominator.
+  reported_stats:
+    read_from_figure: true
+    percent: 60
+  claim_id: PMC13761440.c08
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: radiological partial response
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: PTV BED10 ≥80 Gy
+  direction: increase
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3
+    quote: Patients receiving ablative-dose SBRT (BED10 ≥ 80 Gy) showed higher partial response rates (38% vs. 19%) and lower
+      rates of progressive disease (12% vs. 23%) compared with those receiving BED10 < 80 Gy.
+  notes: Descriptive RECIST rates without subgroup denominators. Three displayed categories sum to 100% in each group and
+    omit complete responses. Do not pool with Table 3.
+  reported_stats:
+    read_from_figure: true
+    index_pct: 38
+    reference_pct: 19
+  comparison:
+    type: two_group
+    comparator:
+      label: PTV BED10 <80 Gy
+  claim_id: PMC13761440.c09
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: radiological progressive disease
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: PTV BED10 ≥80 Gy
+  direction: decrease
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3
+    quote: Patients receiving ablative-dose SBRT (BED10 ≥ 80 Gy) showed higher partial response rates (38% vs. 19%) and lower
+      rates of progressive disease (12% vs. 23%) compared with those receiving BED10 < 80 Gy.
+  notes: Descriptive RECIST rates without subgroup denominators. Three displayed categories sum to 100% in each group and
+    omit complete responses. Do not pool with Table 3.
+  reported_stats:
+    read_from_figure: true
+    index_pct: 12
+    reference_pct: 23
+  comparison:
+    type: two_group
+    comparator:
+      label: PTV BED10 <80 Gy
+  claim_id: PMC13761440.c10
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: radiological partial response
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: MR-guided pancreatic SBRT
+  direction: increase
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4
+    quote: MR-guided radiotherapy was associated with a higher proportion of partial responses (35% vs. 26%) and a lower proportion
+      of progressive disease (11% vs. 19%) compared with conventional SBRT.
+  notes: Descriptive RECIST rates without subgroup denominators. Three displayed categories sum to 100% in each group and
+    omit complete responses. Do not pool with Table 3.
+  reported_stats:
+    read_from_figure: true
+    index_pct: 35
+    reference_pct: 26
+  comparison:
+    type: two_group
+    comparator:
+      label: conventional pancreatic SBRT
+  claim_id: PMC13761440.c11
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: radiological progressive disease
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: MR-guided pancreatic SBRT
+  direction: decrease
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4
+    quote: MR-guided radiotherapy was associated with a higher proportion of partial responses (35% vs. 26%) and a lower proportion
+      of progressive disease (11% vs. 19%) compared with conventional SBRT.
+  notes: Descriptive RECIST rates without subgroup denominators. Three displayed categories sum to 100% in each group and
+    omit complete responses. Do not pool with Table 3.
+  reported_stats:
+    read_from_figure: true
+    index_pct: 11
+    reference_pct: 19
+  comparison:
+    type: two_group
+    comparator:
+      label: conventional pancreatic SBRT
+  claim_id: PMC13761440.c12
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: pancreatic adenocarcinoma
+    id: MONDO:0006047
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: After a median follow-up of 13.2 months, median overall survival (OS) was 18.4 months, with 12-month and 24-month
+      OS rates of 62% and 28%, respectively.
+  notes: From SBRT completion. PFS includes progression or death. Mixed indications and unmeasured subsequent systemic therapy
+    limit interpretation.
+  reported_stats:
+    median_months: 18.4
+    month12_pct: 62
+    month24_pct: 28
+    median_followup_months: 13.2
+  claim_id: PMC13761440.c13
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: progression free survival
+    id: EFO:0004920
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: pancreatic adenocarcinoma
+    id: MONDO:0006047
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Median progression-free survival (PFS) was 10.2 months, with corresponding 12-month and 24-month PFS rates of 41%
+      and 19%, respectively.
+  notes: From SBRT completion. PFS includes progression or death. Mixed indications and unmeasured subsequent systemic therapy
+    limit interpretation.
+  reported_stats:
+    median_months: 10.2
+    month12_pct: 41
+    month24_pct: 19
+    median_followup_months: 13.2
+  claim_id: PMC13761440.c14
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: 12-month local control
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: pancreatic SBRT
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: The 12-month local control rate was 82%.
+  notes: Kaplan–Meier, censored at last imaging in the absence of local failure.
+  reported_stats:
+    percent: 82
+  claim_id: PMC13761440.c15
+  context_id: c1
+- subject:
+    kind: exposure
+    label: PTV BED10 ≥80 Gy
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: local control
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5
+    quote: Ablative dose delivery (BED10 ≥ 80 Gy) was associated with improved local control compared with BED10 < 80 Gy.
+      Local control rates at 12 and 24 months were 89% and 71% for BED10 ≥ 80 Gy versus 74% and 52% for BED10 < 80 Gy, respectively
+      (log-rank p = 0.03).
+  notes: Unadjusted log-rank. Anatomy, selection and technology may confound. No corresponding increase in severe toxicity
+    reported, subgroup rates and test unavailable.
+  reported_stats:
+    month12_high_pct: 89
+    month12_low_pct: 74
+    month24_high_pct: 71
+    month24_low_pct: 52
+    p_value: 0.03
+  comparison:
+    type: survival
+    comparator:
+      label: PTV BED10 <80 Gy
+  claim_id: PMC13761440.c16
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: grade ≥3 toxicity
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: PTV BED10 ≥80 Gy
+  direction: 'null'
+  significance: not_reported
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5
+    quote: No increase in grade ≥ 3 toxicity was observed with ablative dose delivery.
+  notes: Reported absence of an apparent increase only. No formal comparison or rates provided.
+  comparison:
+    type: two_group
+    comparator:
+      label: PTV BED10 <80 Gy
+  claim_id: PMC13761440.c17
+  context_id: c1
+- subject:
+    kind: exposure
+    label: MR-guided pancreatic SBRT
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: text
+  locator:
+    section: Results
+    quote: No significant differences were observed in overall survival (OS) or progression-free survival (PFS) between treatment
+      techniques.
+  notes: No statistically significant difference reported. No arm-specific survival estimates or P values.
+  comparison:
+    type: survival
+    comparator:
+      label: conventional pancreatic SBRT
+  claim_id: PMC13761440.c18
+  context_id: c1
+- subject:
+    kind: exposure
+    label: MR-guided pancreatic SBRT
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: progression free survival
+    id: EFO:0004920
+  direction: 'null'
+  significance: not_significant
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: text
+  locator:
+    section: Results
+    quote: No significant differences were observed in overall survival (OS) or progression-free survival (PFS) between treatment
+      techniques.
+  notes: No statistically significant difference reported. No arm-specific survival estimates or P values.
+  comparison:
+    type: survival
+    comparator:
+      label: conventional pancreatic SBRT
+  claim_id: PMC13761440.c19
+  context_id: c1
+- subject:
+    kind: exposure
+    label: MR-guided pancreatic SBRT
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: local control
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6
+    quote: Local control at 12 and 24 months was 86% and 68%, respectively, in the MR-guided radiotherapy group, compared
+      with 80% and 57% in the conventional SBRT group. The observed difference was not statistically significant (log-rank
+      p = 0.09).
+  notes: Unadjusted log-rank. Clinical superiority remains unproven. Sidebar also displays GI grade ≥2 toxicity of 7% vs 14%
+    without a specific P value, time window or denominators.
+  reported_stats:
+    month12_mr_pct: 86
+    month12_conv_pct: 80
+    month24_mr_pct: 68
+    month24_conv_pct: 57
+    p_value: 0.09
+  comparison:
+    type: survival
+    comparator:
+      label: conventional pancreatic SBRT
+  claim_id: PMC13761440.c20
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: radiological stable disease
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: MR-guided pancreatic SBRT
+  direction: 'null'
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4
+    quote: Radiological response according to RECIST version 1.1 in patients treated with MR-guided and conventional stereotactic
+      body radiotherapy.
+  notes: Panel describes comparable proportions. No test or subgroup denominators given.
+  reported_stats:
+    read_from_figure: true
+    mr_pct: 54
+    conventional_pct: 55
+  comparison:
+    type: two_group
+    comparator:
+      label: conventional pancreatic SBRT
+  claim_id: PMC13761440.c21
+  context_id: c1
+discrepancies:
+- discrepancy_id: d1
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+      figure_or_table: Table 3
+    quote: Complete response was observed in 21/422 patients (5.0%), partial response in 117/422 patients (27.7%), stable
+      disease in 187/422 patients (44.3%), and progressive disease in 97/422 patients (23.0%), resulting in an overall disease
+      control rate (CR + PR + SD) of 325/422 patients (77.0%).
+  - locator:
+      section: Results
+      figure_or_table: Figure 3
+    quote: Partial, stable and progressive percentages exhaust both groups without a complete response category. Stable disease
+      50% and 58% both exceed the aggregate 44.3%.
+    read_from_figure: true
+  claim_ids:
+  - PMC13761440.c07
+  - PMC13761440.c09
+  - PMC13761440.c10
+- discrepancy_id: d2
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+      figure_or_table: Table 3
+    quote: Complete response was observed in 21/422 patients (5.0%), partial response in 117/422 patients (27.7%), stable
+      disease in 187/422 patients (44.3%), and progressive disease in 97/422 patients (23.0%), resulting in an overall disease
+      control rate (CR + PR + SD) of 325/422 patients (77.0%).
+  - locator:
+      section: Results
+      figure_or_table: Figure 4
+    quote: Partial, stable and progressive percentages exhaust both groups without a complete response category. Stable disease
+      54% and 55% both exceed the aggregate 44.3%.
+    read_from_figure: true
+  claim_ids:
+  - PMC13761440.c07
+  - PMC13761440.c11
+  - PMC13761440.c12

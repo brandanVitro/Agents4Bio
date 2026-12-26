@@ -1,0 +1,923 @@
+schema_version: '0.4'
+paper_id: PMC13818672
+claims:
+- subject:
+    kind: measured_outcome
+    label: liver metastasis
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: pancreatic neuroendocrine carcinoma
+    id: MONDO:0005893
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Sites of metastasis Liver 13 100 Lungs 2 15 Brain 2 15 Ovary 1 8 Spine 1 8
+  notes: All metastatic. Ten presented metastatic and three initially stage II. Sites may overlap.
+  reported_stats:
+    numerator: 13
+    denominator: 13
+    lung: 2
+    brain: 2
+    ovary: 1
+    spine: 1
+  claim_id: PMC13818672.c01
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: Ki-67 proliferation index
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: pancreatic neuroendocrine carcinoma
+    id: MONDO:0005893
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: text
+  locator:
+    section: Results
+    quote: The median Ki-67 index was 60% (range 30%-90%).
+  notes: Pathology review, mixed and pure histologies.
+  reported_stats:
+    median_percent: 60
+    min_percent: 30
+    max_percent: 90
+  claim_id: PMC13818672.c02
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: mixed histology
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: first-line platinum-etoposide plus durvalumab or atezolizumab
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Mixed histology Yes 0 (0%) 3 (60%) No 8 (100%) 2 (40%)
+  notes: All three mixed tumours in combination group. Multiple metastatic sites in 4/5 vs 3/8 and ECOG 0 in 3/5 vs 3/8, no
+    statistical comparison.
+  reported_stats:
+    numerator: 3
+    denominator: 5
+    chemo_mixed: 0
+    chemo_n: 8
+  claim_id: PMC13818672.c03
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: pancreatic neuroendocrine carcinoma
+    id: MONDO:0005893
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1A
+    quote: The median follow-up time was 50 months. The median OS for the entire cohort was 23.0 months (95% CI 11.0, NR)
+      as seen in Figure 1A.
+  notes: From metastatic treatment initiation. Upper 95% limit not reached.
+  reported_stats:
+    median_months: 23
+    ci_lower: 11
+    median_followup_months: 50
+  claim_id: PMC13818672.c04
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: first-line platinum-etoposide plus durvalumab or atezolizumab
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1B
+    quote: The 5 patients who received first-line chemoimmunotherapy had significantly longer overall survival compared with
+      the 8 patients treated with first-line chemotherapy alone (median OS 31.0 months [95% CI 27.0, NR] vs 16.0 months [95%
+      CI 8.5, NR; P = .031]; Figure 1B).
+  notes: Unadjusted log rank from metastatic treatment start. Upper 95% limits not reached. Small nonrandomized single-centre
+    series with mixed histology imbalance, no causal attribution.
+  reported_stats:
+    n: 5
+    ref_n: 8
+    median_months: 31.0
+    ref_months: 16.0
+    ci_lower: 27.0
+    ref_ci_lower: 8.5
+    p_value: 0.031
+  comparison:
+    type: two_group
+    comparator:
+      label: first-line platinum-etoposide alone
+  claim_id: PMC13818672.c05
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: progression free survival
+    id: EFO:0004920
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: first-line platinum-etoposide plus durvalumab or atezolizumab
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1C
+    quote: First-line chemoimmunotherapy was also significantly associated with longer PFS (median PFS 17.0 months [95% CI
+      12.0, NR] vs 2.8 months [95% CI 1.40, NR; P = .002]; Figure 1C).
+  notes: Unadjusted log rank from metastatic treatment start. Upper 95% limits not reached. Small nonrandomized single-centre
+    series with mixed histology imbalance, no causal attribution.
+  reported_stats:
+    n: 5
+    ref_n: 8
+    median_months: 17.0
+    ref_months: 2.8
+    ci_lower: 12.0
+    ref_ci_lower: 1.4
+    p_value: 0.002
+  comparison:
+    type: two_group
+    comparator:
+      label: first-line platinum-etoposide alone
+  claim_id: PMC13818672.c06
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: complete or partial response
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: first-line platinum-etoposide plus durvalumab or atezolizumab
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: text
+  locator:
+    section: Results
+    quote: Radiographically, among 5 patients treated with first-line chemoimmunotherapy a CR was seen in 2 patients (40%),
+      and a partial response (PR) was seen in 3 patients (60%). One CR lasted for 8.5 months, and the other is still ongoing
+      at the time of manuscript writing, which is 49.6 months since the start of first-line chemoimmunotherapy.
+  notes: Retrospective RECIST assessment. Duration of one complete response and time since treatment began for the ongoing
+    response.
+  reported_stats:
+    numerator: 5
+    denominator: 5
+    complete: 2
+    partial: 3
+    complete_months: 8.5
+    ongoing_months: 49.6
+  claim_id: PMC13818672.c07
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: partial response
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: second-line or later immunotherapy regimen
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: text
+  locator:
+    section: Results
+    quote: In contrast, of 5 patients who received an immunotherapy regimen in the second line or later (N = 4 ipilimumab/nivolumab
+      and N = 1 pembrolizumab/irinotecan), only one patient experienced a PR and 4 had progressive disease (PD) as best response.
+  notes: Four dual-checkpoint and one pembrolizumab plus irinotecan regimen. No complete responses.
+  reported_stats:
+    numerator: 1
+    denominator: 5
+    progressive: 4
+  claim_id: PMC13818672.c08
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: progression free survival
+    id: EFO:0004920
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: second-line or later immunotherapy regimen
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2A
+    quote: The median PFS for the 5 patients who received immunotherapy-containing regimens in the second line or later was
+      3.0 months (95% CI 1.40, NR).
+  notes: Upper 95% limit not reached. Panel shows durations, caption uses treatment duration and axis title PFS. No controlled
+    comparison across lines.
+  reported_stats:
+    median_months: 3.0
+    ci_lower: 1.4
+    n: 5
+  claim_id: PMC13818672.c09
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: response in mixed histology
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: first-line platinum-etoposide plus durvalumab or atezolizumab
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2A–B
+    quote: All 3 patients with mixed-histology tumors were among the first-line chemoimmunotherapy group. Patient 6 had a
+      PANNEC-PDAC tumor and experienced a PR and 21.5-month PFS on platinum, etoposide, and atezolizumab. Patient 10 with
+      mixed PANNEC-Acinar Cell Carcinoma disease showed a PR and 16.3-month PFS with platinum, etoposide, and durvalumab.
+      Patient 5 with PANNEC-Acinar Cell Carcinoma histology also received platinum, etoposide, and durvalumab with a CR and
+      a 49.6-month PFS, which is ongoing. The outcomes for these 3 patients are specifically delineated in Figure 2A.
+  notes: Two mixed acinar and one mixed ductal. Ongoing duration from text, arrow extends past plotted bar. Regimen label
+    differs for one case. Whether histology modifies response remains unresolved.
+  reported_stats:
+    numerator: 3
+    denominator: 3
+    partial: 2
+    complete: 1
+    pfs_months_1: 21.5
+    pfs_months_2: 16.3
+    ongoing_pfs_months: 49.6
+  claim_id: PMC13818672.c10
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: immune-related adverse events
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: first-line platinum-etoposide plus durvalumab or atezolizumab
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: text
+  locator:
+    section: Results
+    quote: Of the 5 patients receiving chemoimmunotherapy in the first-line setting, 4 developed immune-related adverse events.
+      One patient developed hypothyroidism and rash, one patient developed hypothyroidism and immune thrombocytopenia (suspected
+      to be immunotherapy related), and one patient developed hypothyroidism alone. The fourth patient was diagnosed with
+      insulin-dependent diabetes mellitus suspected to be due to immunotherapy.
+  notes: Events overlap. Immune attribution suspected for thrombocytopenia and insulin-dependent diabetes.
+  reported_stats:
+    numerator: 4
+    denominator: 5
+    hypothyroidism: 3
+    rash: 1
+    thrombocytopenia: 1
+    diabetes: 1
+  claim_id: PMC13818672.c11
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: immunotherapy discontinuation for toxicity
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: first-line platinum-etoposide plus durvalumab or atezolizumab
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: text
+  locator:
+    section: Results
+    quote: Of the 5 patients receiving chemoimmunotherapy in the first-line setting, 4 developed immune-related adverse events.
+      One patient developed hypothyroidism and rash, one patient developed hypothyroidism and immune thrombocytopenia (suspected
+      to be immunotherapy related), and one patient developed hypothyroidism alone. The fourth patient was diagnosed with
+      insulin-dependent diabetes mellitus suspected to be due to immunotherapy. Notably, none of these patients discontinued
+      immunotherapy due to adverse events.
+  notes: No discontinuation for adverse events reported.
+  reported_stats:
+    numerator: 0
+    denominator: 5
+  claim_id: PMC13818672.c12
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: germline variants
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: pancreatic neuroendocrine carcinoma
+    id: MONDO:0005893
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: text
+  locator:
+    section: Results
+    quote: All 13 patients had both germline and somatic genomic sequencing. Three patients had germline variants including
+      one patient with a BRCA2 mutation, one with BRCA2 and ATM mutations, and one with a MUTYH mutation; the rest of the
+      patients had no germline pathogenic gene alterations detected.
+  notes: Text reports two BRCA2 carriers including one with ATM. Oncoplot marks only one BRCA2 column. No genotype-specific
+    response inference.
+  reported_stats:
+    numerator: 3
+    denominator: 13
+    brca2_only: 1
+    brca2_atm: 1
+    mutyh: 1
+  claim_id: PMC13818672.c13
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: somatic alteration
+    measures:
+      kind: gene
+      label: TP53
+      id: ENSG00000141510
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: pancreatic neuroendocrine carcinoma
+    id: MONDO:0005893
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3
+    quote: Somatic alterations were consistent with previous reports.34 TP53 was the most frequently mutated gene (N = 9,
+      69%), followed by RB1 (N = 8, 62%) and KRAS (N = 5, 38%).
+  notes: Most common.
+  reported_stats:
+    numerator: 9
+    denominator: 13
+    reported_percent: 69
+  claim_id: PMC13818672.c14
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: somatic alteration
+    measures:
+      kind: gene
+      label: RB1
+      id: ENSG00000139687
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: pancreatic neuroendocrine carcinoma
+    id: MONDO:0005893
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3
+    quote: Somatic alterations were consistent with previous reports.34 TP53 was the most frequently mutated gene (N = 9,
+      69%), followed by RB1 (N = 8, 62%) and KRAS (N = 5, 38%).
+  notes: Includes varied alteration types.
+  reported_stats:
+    numerator: 8
+    denominator: 13
+    reported_percent: 62
+  claim_id: PMC13818672.c15
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: somatic alteration
+    measures:
+      kind: gene
+      label: KRAS
+      id: ENSG00000133703
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: pancreatic neuroendocrine carcinoma
+    id: MONDO:0005893
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3
+    quote: Somatic alterations were consistent with previous reports.34 TP53 was the most frequently mutated gene (N = 9,
+      69%), followed by RB1 (N = 8, 62%) and KRAS (N = 5, 38%).
+  notes: Tumour alterations.
+  reported_stats:
+    numerator: 5
+    denominator: 13
+    reported_percent: 38
+  claim_id: PMC13818672.c16
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: somatic alteration
+    measures:
+      kind: gene
+      label: BRAF
+      id: ENSG00000157764
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: pancreatic neuroendocrine carcinoma
+    id: MONDO:0005893
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3
+    quote: Two patients had a BRAF mutation (N = 1 BRAF V600E and N = 1 ATXN7L-BRAF fusion) and MYC was amplified for 2 patients
+      (14%) (Figure 3).
+  notes: One V600E and one fusion.
+  reported_stats:
+    numerator: 2
+    denominator: 13
+    reported_percent: 15
+  claim_id: PMC13818672.c17
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: amplification
+    measures:
+      kind: gene
+      label: MYC
+      id: ENSG00000136997
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: pancreatic neuroendocrine carcinoma
+    id: MONDO:0005893
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3
+    quote: Two patients had a BRAF mutation (N = 1 BRAF V600E and N = 1 ATXN7L-BRAF fusion) and MYC was amplified for 2 patients
+      (14%) (Figure 3).
+  notes: Text gives two amplifications (14%), internally inconsistent with denominator and plot.
+  reported_stats:
+    numerator: 2
+    denominator: 13
+    reported_percent: 14
+  claim_id: PMC13818672.c18
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: tumour mutation burden
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: pancreatic neuroendocrine carcinoma
+    id: MONDO:0005893
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: text
+  locator:
+    section: Results
+    quote: The median tumor mutation burden (TMB) was 3.7 mutations per megabase (mt/Mb).
+  notes: Median from text.
+  reported_stats:
+    median_mutations_per_mb: 3.7
+  claim_id: PMC13818672.c19
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: MSISensor microsatellite stability
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: pancreatic neuroendocrine carcinoma
+    id: MONDO:0005893
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: text
+  locator:
+    section: Results
+    quote: MSISensor classified 10 tumors as microsatellite stable (MSS), 2 as microsatellite indeterminate (MSI Indeterminate),
+      and the status of one was unknown (Figure 3).
+  notes: Algorithm-specific results from text. Oncoplot includes mixed calls.
+  reported_stats:
+    numerator: 10
+    denominator: 13
+    indeterminate: 2
+    unknown: 1
+  claim_id: PMC13818672.c20
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: MiMSI microsatellite stability
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: pancreatic neuroendocrine carcinoma
+    id: MONDO:0005893
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: text
+  locator:
+    section: Results
+    quote: MiMSI was also used and classified all 13 cases as MSS.
+  notes: Distinct classification algorithm.
+  reported_stats:
+    numerator: 13
+    denominator: 13
+  claim_id: PMC13818672.c21
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: whole-genome doubling
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: pancreatic neuroendocrine carcinoma
+    id: MONDO:0005893
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: text
+  locator:
+    section: Results
+    quote: WGD analysis was conducted for 11 of 13 patients with sufficient tissue and WGD was present in 5 cases.
+  notes: Two with insufficient tissue.
+  reported_stats:
+    numerator: 5
+    denominator: 11
+    cohort_n: 13
+  claim_id: PMC13818672.c22
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: DNA repair gene variants
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: whole-genome doubling
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: text
+  locator:
+    section: Results
+    quote: WGD analysis was conducted for 11 of 13 patients with sufficient tissue and WGD was present in 5 cases. Among tumors
+      with WGD, alterations in DNA damage repair (DDR)-associated genes were observed including BRCA2 (N = 2 germline including
+      one co-mutation with ATM), PALB2 (N = 1 somatic), and CHEK2 (N = 1 somatic).
+  notes: Count also reported in Discussion. Includes germline and somatic findings.
+  reported_stats:
+    numerator: 4
+    denominator: 5
+    brca2: 2
+    palb2: 1
+    chek2: 1
+  claim_id: PMC13818672.c23
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: fraction of genome altered
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: pancreatic neuroendocrine carcinoma
+    id: MONDO:0005893
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: text
+  locator:
+    section: Results
+    quote: The median fraction of genome altered (FGA) across the cohort was 0.504 (range, 0.015-0.992). Among tumors with
+      FGA above the cohort median, DDR variants were observed in 4 cases, including BRCA2 (N = 1 biallelic, N = 1 unknown),
+      PALB2 (N = 1 monoallelic), and MUTYH (N = 1 monoallelic).
+  notes: Above-median tumours with DNA repair variants included two BRCA2, one PALB2 and one MUTYH. No enrichment test.
+  reported_stats:
+    median: 0.504
+    minimum: 0.015
+    maximum: 0.992
+    repair_variants_above_median: 4
+  claim_id: PMC13818672.c24
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: high tumour-infiltrating lymphocytes
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: pancreatic neuroendocrine carcinoma
+    id: MONDO:0005893
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: text
+  locator:
+    section: Results
+    quote: TILs were assessed exploratorily in available biopsy tissue. Tissue from 3 patients was TIL-high (all from pancreatic
+      tissue) and the tissue from ten patients was TIL-low (N = 8 from liver tissue, N = 2 from pancreatic tissue).
+  notes: At least 40% by histology. All high samples pancreatic.
+  reported_stats:
+    numerator: 3
+    denominator: 13
+    low_liver: 8
+    low_pancreas: 2
+  claim_id: PMC13818672.c25
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: low lymphocyte infiltration
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: complete responders to first-line chemoimmunotherapy
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: text
+  locator:
+    section: Results
+    quote: Of the 3 TIL-high patients, 2 received chemoimmunotherapy in the first-line setting, one patient experienced a
+      PFS of 3.6 months and the other a PFS of 16.3 months. Both CRs to chemoimmunotherapy occurred in patients who were TIL-low,
+      although notably their biopsies were from metastatic foci in the liver. Given the small sample size and differences
+      in biopsy site, these findings should be interpreted descriptively.
+  notes: Complete responders had liver biopsies. PFS in months for two treated TIL-high cases. Sampling site confounds interpretation.
+  reported_stats:
+    numerator: 2
+    denominator: 2
+    til_high_treated: 2
+    til_high_pfs_1: 3.6
+    til_high_pfs_2: 16.3
+  claim_id: PMC13818672.c26
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: heterogeneous immune infiltrates
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: metastatic specimens profiled by multiplex staining
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4
+    quote: Multiplex IF analyses were exploratory from available baseline tissues (N = 4) to illustrate the heterogeneity
+      of immune contextures (Figure 4). Patient 2 showed a complete radiographic response for 8.5 months to the first-line
+      chemoimmunotherapy, with a PFS of 11.0 months. TMB, MSIsensor score, and PD-L1 tumor expression were low, and lack of
+      CD8+ T cells and abundant CD68+ macrophages in addition to low TILs were observed. Patient 6 had a durable partial response
+      to first-line chemoimmunotherapy (PFS 21.5 months), despite low relative infiltration of CD68+ macrophages but some
+      cytotoxic CD8+ T cells were observed despite low TMB, MSIsensor, and PD-L1. Patient 6 was noted to be TIL-low. Patient
+      9 showed a limited partial response to second-line nivolumab plus ipilimumab (PFS 7.8 months) despite a theoretically
+      favorable tumor microenvironment. This patient had relatively higher TMB from the cohort, along with a higher PD-L1
+      without having a mismatch repair deficient tumor. Patient 4 experienced immediate progressive disease upon third-line
+      nivolumab plus ipilimumab despite higher TMB, cytotoxic T cell infiltration and PD-L1 expression, CD68+ macrophages
+      were abundant and tumor had a KRAS mutation. The tissue for this patient was TIL-low from metastatic liver tissue.
+  notes: Variable CD8 and CD68 infiltration and PD-L1 staining. No clear response pattern or formal association test. Panel
+    numbering does not reliably match the text, so no case matching inferred.
+  reported_stats:
+    n: 4
+    early_line: 2
+    later_line: 2
+  claim_id: PMC13818672.c27
+  context_id: c1
+- subject:
+    kind: other
+    label: tumour and immune features
+    description: Mutation burden, genome doubling, lymphocyte infiltration and other immune infiltrates
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: immunotherapy outcome
+  direction: 'null'
+  significance: not_tested
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: suggested
+  backed_by:
+  - e3
+  - e4
+  rests_on: text
+  locator:
+    section: Discussion
+    quote: Given the presence of TILs has been shown to influence prognosis and predict response to immunotherapy, we stained
+      biopsy tissues for TILs and performed an exploratory analysis of the immune cell infiltrates in our available biopsy
+      tissue using immunofluorescence.20,21 Unfortunately, we are unable to draw definitive correlations with treatment response,
+      due to a small number of samples and the confounding variables such as lines of treatment for immunotherapy and biopsy
+      sites. While exploratory, no apparent correlation between TMB, WGD, TILs, or immune cell infiltrates with immunotherapy
+      outcome was observed.
+  notes: No apparent pattern by descriptive review only. Small samples and varying treatment lines and biopsy sites preclude
+    formal inference.
+  comparison:
+    type: multi_level
+    comparator:
+      label: observed immunotherapy outcomes
+  claim_id: PMC13818672.c28
+  context_id: c1
+discrepancies:
+- discrepancy_id: d1
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: Patient 6 had a PANNEC-PDAC tumor and experienced a PR and 21.5-month PFS on platinum, etoposide, and atezolizumab.
+  - locator:
+      section: Results
+      figure_or_table: Figure 2B
+    quote: The mixed ductal case with a bar near 21.5 months is labelled with durvalumab rather than atezolizumab.
+    read_from_figure: true
+  claim_ids:
+  - PMC13818672.c10
+- discrepancy_id: d2
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: Three patients had germline variants including one patient with a BRCA2 mutation, one with BRCA2 and ATM mutations,
+      and one with a MUTYH mutation; the rest of the patients had no germline pathogenic gene alterations detected.
+  - locator:
+      section: Results
+      figure_or_table: Figure 3
+    quote: BRCA2 row has one marked column and 8% label.
+    read_from_figure: true
+  claim_ids:
+  - PMC13818672.c13
+- discrepancy_id: d3
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: Two patients had a BRAF mutation (N = 1 BRAF V600E and N = 1 ATXN7L-BRAF fusion) and MYC was amplified for 2 patients
+      (14%) (Figure 3).
+  - locator:
+      section: Results
+      figure_or_table: Figure 3
+    quote: MYC shows three amplification marks and a 23% label.
+    read_from_figure: true
+  claim_ids:
+  - PMC13818672.c18
+- discrepancy_id: d4
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: MSISensor classified 10 tumors as microsatellite stable (MSS), 2 as microsatellite indeterminate (MSI Indeterminate),
+      and the status of one was unknown (Figure 3).
+  - locator:
+      section: Results
+      figure_or_table: Figure 3
+    quote: MSI strip shows mixed and indeterminate categories in addition to stable and missing. Algorithm is not specified
+      in the strip.
+    read_from_figure: true
+  claim_ids:
+  - PMC13818672.c20
+- discrepancy_id: d5
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: PFS for each individual patient (numbered one through 13) in the first-line setting is illustrated in Figure 2.
+      To maintain consistency, the same patient numbers (one through thirteen) also apply to Figure 4 and are referenced in
+      the text when referring to a specific patient.
+  - locator:
+      section: Results
+      figure_or_table: Figure 4
+    quote: Columns numbered 1–4 although the caption identifies a different set of four cases.
+    read_from_figure: true
+  claim_ids:
+  - PMC13818672.c27

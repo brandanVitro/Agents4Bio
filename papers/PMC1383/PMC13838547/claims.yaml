@@ -1,0 +1,1209 @@
+schema_version: '0.4'
+paper_id: PMC13838547
+claims:
+- subject:
+    kind: measured_outcome
+    label: early discontinuation before PRO-1 eligibility
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: pancreatic adenocarcinoma
+    id: MONDO:0006047
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: Twenty-one individuals (11 dronabinol and 10 placebo) discontinued study treatment during the early titration phase
+      before completing sufficient post-baseline quality-of-life assessments and were therefore not included in the PRO-1
+      population.
+  notes: Baseline and at least one later assessment were required. 83 entered PRO-1, 70 met the two follow-up requirement
+    for PRO-2, leaving potential post-randomization selection.
+  reported_stats:
+    numerator: 21
+    denominator: 104
+    dronabinol: 11
+    placebo: 10
+  claim_id: PMC13838547.c01
+  context_id: c1
+- subject:
+    action: treatment
+    entity:
+      kind: chemical
+      label: Dronabinol
+      id: CHEBI:66964
+    detail: Individually titrated oral adjunct to first-line chemotherapy
+  predicate: no_effect_on
+  object:
+    kind: measured_outcome
+    label: QLQ-C30 summary sAUC
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: suggested
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: In the PRO-2 population, mean sAUC values were 69.1 (SD 15.5) in the dronabinol group and 73.6 (SD 13.5) in the
+      placebo group. The least-squares mean difference was −4.5 (95% CI −11.4 to 2.4; p = 0.196), indicating no evidence of
+      improvement in symptom burden with adjunctive dronabinol.
+  conditions:
+  - role: with
+    entity:
+      action: treatment
+      entity:
+        kind: exposure
+        label: first-line FOLFIRINOX or gemcitabine with nab-paclitaxel
+  notes: Primary PRO-2. Higher scores are better. 70 evaluable vs 74 anticipated for a 20-point difference. Smaller effects
+    remain possible. Dronabinol minus placebo.
+  reported_stats:
+    read_from_figure: true
+    ls_mean_difference: -4.5
+    ci:
+      low: -11.4
+      high: 2.4
+      level: 95
+    p_value: 0.1963
+    drug_mean: 69.1
+    drug_sd: 15.5
+    placebo_mean: 73.6
+    placebo_sd: 13.5
+  comparison:
+    type: two_group
+    comparator:
+      label: matching placebo plus first-line chemotherapy
+    adjusted_for:
+    - label: first-line chemotherapy regimen
+    time:
+      label: V1–V9
+  claim_id: PMC13838547.c02
+  context_id: c1
+- subject:
+    action: treatment
+    entity:
+      kind: chemical
+      label: Dronabinol
+      id: CHEBI:66964
+    detail: Individually titrated oral adjunct to first-line chemotherapy
+  predicate: no_effect_on
+  object:
+    kind: measured_outcome
+    label: QLQ-C30 summary statistic AUC
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: suggested
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: The results for the summary statistic AUC were similar.
+  conditions:
+  - role: with
+    entity:
+      action: treatment
+      entity:
+        kind: exposure
+        label: first-line FOLFIRINOX or gemcitabine with nab-paclitaxel
+  notes: PRO-2 sensitivity, repeated measures with time and time by group interaction. Dronabinol minus placebo.
+  reported_stats:
+    read_from_figure: true
+    ls_mean_difference: -3.6
+    ci:
+      low: -10.5
+      high: 3.3
+      level: 95
+    p_value: 0.3066
+  comparison:
+    type: two_group
+    comparator:
+      label: matching placebo plus first-line chemotherapy
+    adjusted_for:
+    - label: first-line chemotherapy regimen
+    time:
+      label: V1–V9
+  claim_id: PMC13838547.c03
+  context_id: c1
+- subject:
+    action: treatment
+    entity:
+      kind: chemical
+      label: Dronabinol
+      id: CHEBI:66964
+    detail: Individually titrated oral adjunct to first-line chemotherapy
+  predicate: no_effect_on
+  object:
+    kind: measured_outcome
+    label: QLQ-C30 summary sAUC
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: suggested
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Consistent results were also observed in the PRO-1 population, with mean sAUC values of 66.2 (SD 15.8) and 72.7
+      (SD 13.4) in the dronabinol and placebo groups, respectively, without a significant difference.
+  conditions:
+  - role: with
+    entity:
+      action: treatment
+      entity:
+        kind: exposure
+        label: first-line FOLFIRINOX or gemcitabine with nab-paclitaxel
+  notes: PRO-1 supportive analysis. Exact table P exceeds .05 despite rounded upper CI. Dronabinol minus placebo.
+  reported_stats:
+    read_from_figure: true
+    ls_mean_difference: -6.3
+    ci:
+      low: -12.7
+      high: 0
+      level: 95
+    p_value: 0.0503
+    drug_mean: 66.2
+    drug_sd: 15.8
+    placebo_mean: 72.7
+    placebo_sd: 13.4
+  comparison:
+    type: two_group
+    comparator:
+      label: matching placebo plus first-line chemotherapy
+    adjusted_for:
+    - label: first-line chemotherapy regimen
+    time:
+      label: V1–V9
+  claim_id: PMC13838547.c04
+  context_id: c1
+- subject:
+    action: treatment
+    entity:
+      kind: chemical
+      label: Dronabinol
+      id: CHEBI:66964
+    detail: Individually titrated oral adjunct to first-line chemotherapy
+  predicate: no_effect_on
+  object:
+    kind: measured_outcome
+    label: QLQ-C30 summary statistic AUC
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: suggested
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: LSMD 95% (CI) - summary statistic AUC −5.0 (−11.3 to 1.4) 0.1265
+  conditions:
+  - role: with
+    entity:
+      action: treatment
+      entity:
+        kind: exposure
+        label: first-line FOLFIRINOX or gemcitabine with nab-paclitaxel
+  notes: PRO-1 sensitivity, repeated measures with time and time by group interaction. Dronabinol minus placebo.
+  reported_stats:
+    read_from_figure: true
+    ls_mean_difference: -5
+    ci:
+      low: -11.3
+      high: 1.4
+      level: 95
+    p_value: 0.1265
+  comparison:
+    type: two_group
+    comparator:
+      label: matching placebo plus first-line chemotherapy
+    adjusted_for:
+    - label: first-line chemotherapy regimen
+    time:
+      label: V1–V9
+  claim_id: PMC13838547.c05
+  context_id: c1
+- subject:
+    action: treatment
+    entity:
+      kind: chemical
+      label: Dronabinol
+      id: CHEBI:66964
+    detail: Individually titrated oral adjunct to first-line chemotherapy
+  predicate: no_effect_on
+  object:
+    kind: measured_outcome
+    label: QLQ-C30 summary sAUC
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: suggested
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: 'Similar results to those of the main analysis were also observed for the sAUC values of the EORTC QLQ-C30 summary
+      score during the maintenance period (visits 3-9), with a least squares mean difference of −3 (95% CI: −10.2 to 4.2,
+      p = 0.403).'
+  conditions:
+  - role: with
+    entity:
+      action: treatment
+      entity:
+        kind: exposure
+        label: first-line FOLFIRINOX or gemcitabine with nab-paclitaxel
+  notes: Exploratory maintenance analysis with differential availability. P as printed in Table 2. Dronabinol minus placebo.
+  reported_stats:
+    read_from_figure: true
+    ls_mean_difference: -3
+    ci:
+      low: -10.2
+      high: 4.2
+      level: 95
+    p_value: 0.4035
+    drug_n: 24
+    drug_mean: 71
+    drug_sd: 12.6
+    placebo_n: 38
+    placebo_mean: 74.2
+    placebo_sd: 14.2
+  comparison:
+    type: two_group
+    comparator:
+      label: matching placebo plus first-line chemotherapy
+    adjusted_for:
+    - label: first-line chemotherapy regimen
+    time:
+      label: V3–V9
+  claim_id: PMC13838547.c06
+  context_id: c1
+- subject:
+    action: treatment
+    entity:
+      kind: chemical
+      label: Dronabinol
+      id: CHEBI:66964
+    detail: Individually titrated oral adjunct to first-line chemotherapy
+  predicate: no_effect_on
+  object:
+    kind: measured_outcome
+    label: rank-based QLQ-C30 sensitivity
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: suggested
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: In further sensitivity analysis, no significant difference was observed in the ITT population with a median difference
+      of −8.3 (95% CI −27.3 to 1.3, p = 0.151).
+  conditions:
+  - role: with
+    entity:
+      action: treatment
+      entity:
+        kind: exposure
+        label: first-line FOLFIRINOX or gemcitabine with nab-paclitaxel
+  notes: All 109 randomized. Stratified rank test and median difference with early dropouts assigned poor outcomes. Protocol
+    section 8.3 uses different ITT terminology.
+  reported_stats:
+    read_from_figure: true
+    median_difference: -8.3
+    ci:
+      low: -27.3
+      high: 1.3
+      level: 95
+    p_value: 0.1514
+  comparison:
+    type: two_group
+    comparator:
+      label: matching placebo plus first-line chemotherapy
+    adjusted_for:
+    - label: first-line chemotherapy regimen
+    time:
+      label: V1–V9
+  claim_id: PMC13838547.c07
+  context_id: c1
+- subject:
+    action: treatment
+    entity:
+      kind: chemical
+      label: Dronabinol
+      id: CHEBI:66964
+    detail: Individually titrated oral adjunct to first-line chemotherapy
+  predicate: no_effect_on
+  object:
+    kind: measured_outcome
+    label: chemotherapy regimen interaction for sAUC
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: suggested
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure S2
+    quote: 'The prespecified subgroup analysis according to chemotherapy regimen showed no significant treatment-by-subgroup
+      interaction (Supplementary Figure S2).Table 2Primary and secondary sAUC outcomes of EORTC QLQ-C30 summary score.DronabinolPlacebop-valueNMeanSDNMeanSDPrimary
+      endpoint (V1-V9) PRO-2sAUC (V1-V9)3269.115.53873.613.5LSMD 95% (CI)−4.5 (−11.4 to 2.4)0.1963LSMD 95% (CI) - summary
+      statistic AUC−3.6 (−10.5 to 3.3)0.3066 PRO-1sAUC (V1-V9)4066.215.84372.713.4LSMD 95% (CI)−6.3 (−12.7 to 0.0)0.0503LSMD
+      95% (CI) - summary statistic AUC−5.0 (−11.3 to 1.4)0.1265 ITTRank test54550.1514Lehmann-Hodges median differences 95%
+      (CI)−8.3 (−27.3 to 1.3)Secondary sAUC endpoint (V3 - V9) PRO-2sAUC (V3-V9)247112.63874.214.2LSMD 95% (CI)−3.0 (−10.2
+      to 4.2)0.4035sAUC = standardized area under the curve; LSMD = least squares mean difference (dronabinol minus placebo);
+      CI = confidence interval; PRO-2 population: prespecified primary efficacy population with ≥3 assessments; PRO-1 population:
+      patients with baseline and ≥1 post-baseline assessment; ITT = intention-to-treat population.'
+  conditions:
+  - role: with
+    entity:
+      action: treatment
+      entity:
+        kind: exposure
+        label: first-line FOLFIRINOX or gemcitabine with nab-paclitaxel
+  notes: PRO-2 subgroup sizes 7/8 and 25/30. Interaction nonsignificant per text. No stratum-specific significance inferred.
+  reported_stats:
+    read_from_figure: true
+    folfirinox_drug_mean: 59.4
+    folfirinox_placebo_mean: 76.0
+    gem_nab_drug_mean: 71.8
+    gem_nab_placebo_mean: 73.0
+  comparison:
+    type: two_group
+    comparator:
+      label: matching placebo plus first-line chemotherapy
+  claim_id: PMC13838547.c08
+  context_id: c1
+- subject:
+    action: treatment
+    entity:
+      kind: chemical
+      label: Dronabinol
+      id: CHEBI:66964
+    detail: Individually titrated oral adjunct to first-line chemotherapy
+  predicate: decreases
+  object:
+    kind: measured_outcome
+    label: pain measurement
+    id: EFO:0010639
+  direction: decrease
+  significance: not_significant
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: suggested
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure S3
+    quote: A slight but non-significant numerical improvement in pain control was observed in the dronabinol group.
+  conditions:
+  - role: with
+    entity:
+      action: treatment
+      entity:
+        kind: exposure
+        label: first-line FOLFIRINOX or gemcitabine with nab-paclitaxel
+  notes: Numerical improvement only. Individual symptom analyses exploratory, no multiplicity correction.
+  comparison:
+    type: two_group
+    comparator:
+      label: matching placebo plus first-line chemotherapy
+  claim_id: PMC13838547.c09
+  context_id: c1
+- subject:
+    action: treatment
+    entity:
+      kind: chemical
+      label: Dronabinol
+      id: CHEBI:66964
+    detail: Individually titrated oral adjunct to first-line chemotherapy
+  predicate: no_effect_on
+  object:
+    kind: other
+    label: other QLQ-C30 symptom scales
+    description: Fatigue, appetite loss, nausea and vomiting, dyspnea, insomnia, constipation and diarrhea
+  direction: 'null'
+  significance: not_reported
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: suggested
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure S3
+    quote: Exploratory analyses of individual symptom scales, including pain, fatigue, appetite loss, nausea/vomiting, dyspnea,
+      insomnia, constipation, and diarrhea, showed no sustained or clinically relevant differences between treatment arms
+      (Supplementary Figures S3 and S4).
+  conditions:
+  - role: with
+    entity:
+      action: treatment
+      entity:
+        kind: exposure
+        label: first-line FOLFIRINOX or gemcitabine with nab-paclitaxel
+  notes: No sustained clinically relevant differences. Secondary analyses exploratory with no per-scale P values.
+  comparison:
+    type: two_group
+    comparator:
+      label: matching placebo plus first-line chemotherapy
+  claim_id: PMC13838547.c10
+  context_id: c1
+- subject:
+    action: treatment
+    entity:
+      kind: chemical
+      label: Dronabinol
+      id: CHEBI:66964
+    detail: Individually titrated oral adjunct to first-line chemotherapy
+  predicate: no_effect_on
+  object:
+    kind: other
+    label: QLQ-C30 functional scales and global health
+    description: Physical, role, social, cognitive and emotional function and global health status
+  direction: 'null'
+  significance: not_reported
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: suggested
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure S4
+    quote: Functional scales and global health status remained comparable between groups throughout follow-up.
+  conditions:
+  - role: with
+    entity:
+      action: treatment
+      entity:
+        kind: exposure
+        label: first-line FOLFIRINOX or gemcitabine with nab-paclitaxel
+  notes: Comparable trajectories. Supplement S6 pools arms. Available observations decline over time.
+  comparison:
+    type: two_group
+    comparator:
+      label: matching placebo plus first-line chemotherapy
+  claim_id: PMC13838547.c11
+  context_id: c1
+- subject:
+    action: treatment
+    entity:
+      kind: chemical
+      label: Dronabinol
+      id: CHEBI:66964
+    detail: Individually titrated oral adjunct to first-line chemotherapy
+  predicate: no_effect_on
+  object:
+    kind: other
+    label: secondary clinical endpoints
+    description: Critical weight loss, BIA body composition, hand-grip strength and chemotherapy dose intensity
+  direction: 'null'
+  significance: not_significant
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: suggested
+  backed_by:
+  - e5
+  rests_on: text
+  locator:
+    section: Results
+    quote: No significant differences between treatment groups were observed for secondary clinical and laboratory endpoints.
+      The incidence of critical weight loss, BIA-derived body composition parameters, hand-grip strength, and chemotherapy
+      dose intensity were comparable between groups.
+  conditions:
+  - role: with
+    entity:
+      action: treatment
+      entity:
+        kind: exposure
+        label: first-line FOLFIRINOX or gemcitabine with nab-paclitaxel
+  notes: No significant differences. No missing value imputation for secondary analyses.
+  comparison:
+    type: two_group
+    comparator:
+      label: matching placebo plus first-line chemotherapy
+  claim_id: PMC13838547.c12
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: modified Glasgow Prognostic Score zero
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: dronabinol recipients at treatment end
+  direction: increase
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: text
+  locator:
+    section: Results
+    quote: A non-significant improvement in mGPS was observed in the dronabinol group, with 16 of 32 patients (50%) achieving
+      mGPS 0 at baseline and 16 of 20 patients (80%) at the end of the treatment.
+  notes: Author-described nonsignificant improvement. Counts are cross-sectional, not paired transitions. No placebo counts
+    reported. Discussion describes comparable mGPS between arms.
+  reported_stats:
+    drug_baseline_zero: 16
+    drug_baseline_n: 32
+    drug_end_zero: 16
+    drug_end_n: 20
+  comparison:
+    type: two_group
+    comparator:
+      label: dronabinol recipients at baseline
+  claim_id: PMC13838547.c13
+  context_id: c1
+- subject:
+    action: treatment
+    entity:
+      kind: chemical
+      label: Dronabinol
+      id: CHEBI:66964
+    detail: Individually titrated oral adjunct to first-line chemotherapy
+  predicate: no_effect_on
+  object:
+    kind: other
+    label: laboratory measures
+    description: Hematologic, hepatic and renal measures, including hemoglobin, platelets, leukocytes, liver enzymes, bilirubin
+      and creatinine
+  direction: 'null'
+  significance: not_tested
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: suggested
+  backed_by:
+  - e5
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table S7
+    quote: Hematologic, hepatic, and renal markers did not differ meaningfully between treatment groups during the treatment
+      period (Supplementary Table S7).
+  conditions:
+  - role: with
+    entity:
+      action: treatment
+      entity:
+        kind: exposure
+        label: first-line FOLFIRINOX or gemcitabine with nab-paclitaxel
+  notes: Reported as no meaningful difference. S7 reports descriptive means at screening and end of treatment with variable
+    denominators.
+  comparison:
+    type: two_group
+    comparator:
+      label: matching placebo plus first-line chemotherapy
+  claim_id: PMC13838547.c14
+  context_id: c1
+- subject:
+    action: treatment
+    entity:
+      kind: chemical
+      label: Dronabinol
+      id: CHEBI:66964
+    detail: Individually titrated oral adjunct to first-line chemotherapy
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2
+    quote: In the ITT population, median OS was 307 days (95% CI 167-467) in the dronabinol group and 260 days (219-337) in
+      the placebo group (log-rank p = 0.531; Supplementary Figure S5).
+  conditions:
+  - role: with
+    entity:
+      action: treatment
+      entity:
+        kind: exposure
+        label: first-line FOLFIRINOX or gemcitabine with nab-paclitaxel
+  notes: ITT from randomization, 95% intervals. Stratified log-rank. Curves cross.
+  reported_stats:
+    drug_median_days: 307
+    drug_ci_low: 167
+    drug_ci_high: 467
+    placebo_median_days: 260
+    placebo_ci_low: 219
+    placebo_ci_high: 337
+    p_value: 0.531
+  comparison:
+    type: survival
+    comparator:
+      label: matching placebo plus first-line chemotherapy
+    adjusted_for:
+    - label: first-line chemotherapy regimen
+  claim_id: PMC13838547.c15
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: pancreatic adenocarcinoma
+    id: MONDO:0006047
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure S5A
+    quote: Median OS in the overall study population was 266 days (95% CI 234-351).Fig.
+  notes: Pooled ITT median in days, plot axis in weeks.
+  reported_stats:
+    n: 109
+    median_days: 266
+    ci:
+      low: 234
+      high: 351
+      level: 95
+  claim_id: PMC13838547.c16
+  context_id: c1
+- subject:
+    kind: exposure
+    label: FOLFIRINOX stratum
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure S5B
+    quote: In the ITT population, median OS was 307 days (95% CI 167-467) in the dronabinol group and 260 days (219-337) in
+      the placebo group (log-rank p = 0.531; Supplementary Figure S5).
+  notes: Log-rank across chemotherapy strata. Randomization concerned the adjunct, not selection of the chemotherapy regimen.
+  reported_stats:
+    read_from_figure: true
+    folfirinox_n: 26
+    gem_nab_n: 83
+    p_value: 0.918
+  comparison:
+    type: survival
+    comparator:
+      label: gemcitabine with nab-paclitaxel stratum
+  claim_id: PMC13838547.c17
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: observed treatment exposure at maintenance
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: dronabinol recipients
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: During the titration phase, mean daily doses, expressed as drops/day, increased in both groups, reaching corresponding
+      doses of 27.4 drops/day in the dronabinol group and 29.9 drops/day in the placebo group at visit 3. During subsequent
+      visits, mean doses remained stable, with no relevant differences between treatment groups. Individual titration duration
+      until visit 3 varied between patients, reflecting individualized dose escalation according to tolerability with a median
+      duration of 27 days (IQR 22-29). Overall, 71 patients reached maintenance dosing levels by visit 3.
+  notes: Daily means among remaining recipients. Placebo volumes were 29.9 drops per day at both visits. Median titration
+    duration 27 days overall.
+  reported_stats:
+    read_from_figure: true
+    visit3_mean_drops: 27.4
+    visit3_sd: 12.1
+    visit3_n: 32
+    visit9_mean_drops: 25
+    visit9_sd: 10.2
+    visit9_n: 20
+  claim_id: PMC13838547.c18
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: dose modification during titration
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: pancreatic adenocarcinoma
+    id: MONDO:0006047
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table S5
+    quote: Dose modifications occurred in 20 of 32 patients (62.5%) receiving dronabinol and 16 of 38 patients (42.1%) receiving
+      placebo, primarily during the titration phase.
+  notes: Among PRO-2, maintenance modifications occurred in 19 vs 16. Phases may overlap.
+  reported_stats:
+    numerator: 36
+    denominator: 70
+    drug: 20
+    drug_n: 32
+    placebo: 16
+    placebo_n: 38
+  claim_id: PMC13838547.c19
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: full study treatment completion
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: pancreatic adenocarcinoma
+    id: MONDO:0006047
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: Fifty patients completed the protocol-defined treatment period, including the tapering phase (dronabinol n = 20;
+      placebo n = 30).
+  notes: Includes tapering. Stopped early in 31/51 and 23/53 treated patients respectively, also confirmed by S11.
+  reported_stats:
+    numerator: 50
+    denominator: 104
+    drug: 20
+    drug_n: 51
+    placebo: 30
+    placebo_n: 53
+  claim_id: PMC13838547.c20
+  context_id: c1
+- subject:
+    action: treatment
+    entity:
+      kind: chemical
+      label: Dronabinol
+      id: CHEBI:66964
+    detail: Individually titrated oral adjunct to first-line chemotherapy
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: time to dropout
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3
+    quote: In exploratory analyses, time to dropout differed significantly between treatment groups when assessed by elapsed
+      time from randomization (log-rank p = 0.039; Fig. 3), indicating earlier treatment discontinuation in the dronabinol
+      group, whereas discontinuations in the placebo group occurred throughout the treatment period.Fig.
+  conditions:
+  - role: with
+    entity:
+      action: treatment
+      entity:
+        kind: exposure
+        label: first-line FOLFIRINOX or gemcitabine with nab-paclitaxel
+  notes: Exploratory log-rank from randomization to discontinuation or death, 54 and 55 initially. Despite axis wording, plotted
+    values fall from one, consistent with remaining on study. Selective attrition possible.
+  reported_stats:
+    p_value: 0.039
+  comparison:
+    type: survival
+    comparator:
+      label: matching placebo plus first-line chemotherapy
+  claim_id: PMC13838547.c21
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: reasons for discontinuation during titration
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: pancreatic adenocarcinoma
+    id: MONDO:0006047
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table S11
+    quote: During the titration phase, patient decision was the most frequent reason for premature treatment discontinuation
+      (dronabinol n = 14; placebo n = 10), while adverse reactions to the investigational medicinal product accounted for
+      one discontinuation in the dronabinol group and three in the placebo group.
+  notes: Patient decision most frequent. Discussion emphasizes disease progression or deterioration, which cannot be inferred
+    as the reason behind a decision.
+  reported_stats:
+    drug_patient_decision: 14
+    placebo_patient_decision: 10
+    drug_adverse_reaction: 1
+    placebo_adverse_reaction: 3
+  claim_id: PMC13838547.c22
+  context_id: c1
+- subject:
+    action: treatment
+    entity:
+      kind: chemical
+      label: Dronabinol
+      id: CHEBI:66964
+    detail: Individually titrated oral adjunct to first-line chemotherapy
+  predicate: no_effect_on
+  object:
+    kind: measured_outcome
+    label: adverse event incidence and severity
+  direction: 'null'
+  significance: not_tested
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: suggested
+  backed_by:
+  - e4
+  rests_on: text
+  locator:
+    section: Results
+    quote: The incidence and severity of adverse events were comparable between treatment groups and consistent with the expected
+      safety profiles of dronabinol and standard chemotherapy. No unexpected adverse events or treatment-related safety signals
+      were identified.
+  conditions:
+  - role: with
+    entity:
+      action: treatment
+      entity:
+        kind: exposure
+        label: first-line FOLFIRINOX or gemcitabine with nab-paclitaxel
+  notes: Authors report comparable safety profiles and no unexpected signals. Descriptive assessment.
+  comparison:
+    type: two_group
+    comparator:
+      label: matching placebo plus first-line chemotherapy
+  claim_id: PMC13838547.c23
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: cannabis-associated adverse events
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: placebo recipients
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: text
+  locator:
+    section: Results
+    quote: Notably, cannabis-associated adverse events were reported in three patients in the placebo group.
+  notes: Off-protocol exposure unconfirmed.
+  reported_stats:
+    patients: 3
+  claim_id: PMC13838547.c24
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: gastrointestinal disorders
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: pancreatic adenocarcinoma
+    id: MONDO:0006047
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: The most frequently reported adverse events were gastrointestinal disorders (81 of 104, 77.9%), general disorders
+      and administration site conditions (69 of 104, 66.3%), and nervous system disorders (59 of 104, 56.7%).
+  notes: Patients with at least one event, arm sizes 51 and 53. Categories overlap.
+  reported_stats:
+    read_from_figure: true
+    numerator: 81
+    denominator: 104
+    percent: 77.9
+    drug: 40
+    placebo: 41
+  claim_id: PMC13838547.c25
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: general disorders and administration site conditions
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: pancreatic adenocarcinoma
+    id: MONDO:0006047
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: The most frequently reported adverse events were gastrointestinal disorders (81 of 104, 77.9%), general disorders
+      and administration site conditions (69 of 104, 66.3%), and nervous system disorders (59 of 104, 56.7%).
+  notes: Patients with at least one event, arm sizes 51 and 53. Categories overlap.
+  reported_stats:
+    read_from_figure: true
+    numerator: 69
+    denominator: 104
+    percent: 66.3
+    drug: 33
+    placebo: 36
+  claim_id: PMC13838547.c26
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: nervous system disorders
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: pancreatic adenocarcinoma
+    id: MONDO:0006047
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: The most frequently reported adverse events were gastrointestinal disorders (81 of 104, 77.9%), general disorders
+      and administration site conditions (69 of 104, 66.3%), and nervous system disorders (59 of 104, 56.7%).
+  notes: Patients with at least one event, arm sizes 51 and 53. Categories overlap.
+  reported_stats:
+    read_from_figure: true
+    numerator: 59
+    denominator: 104
+    percent: 56.7
+    drug: 28
+    placebo: 31
+  claim_id: PMC13838547.c27
+  context_id: c1
+- subject:
+    action: treatment
+    entity:
+      kind: chemical
+      label: Dronabinol
+      id: CHEBI:66964
+    detail: Individually titrated oral adjunct to first-line chemotherapy
+  predicate: decreases
+  object:
+    kind: measured_outcome
+    label: psychiatric adverse events
+  direction: decrease
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: suggested
+  backed_by:
+  - e4
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: A higher number of psychiatric disorders was observed in the placebo group compared with the dronabinol group.
+  conditions:
+  - role: with
+    entity:
+      action: treatment
+      entity:
+        kind: exposure
+        label: first-line FOLFIRINOX or gemcitabine with nab-paclitaxel
+  notes: Fewer observed patients with events, no statistical comparison given.
+  reported_stats:
+    read_from_figure: true
+    drug: 10
+    placebo: 16
+    drug_n: 51
+    placebo_n: 53
+  comparison:
+    type: two_group
+    comparator:
+      label: matching placebo plus first-line chemotherapy
+  claim_id: PMC13838547.c28
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: serious adverse reactions considered treatment-related
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: dronabinol recipients
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: text
+  locator:
+    section: Results
+    quote: Three serious adverse reactions considered related to study treatment were reported in the dronabinol group (two
+      events of nausea and one event of vomiting).
+  notes: Event counts. Number of distinct patients unspecified.
+  reported_stats:
+    events: 3
+    nausea: 2
+    vomiting: 1
+  claim_id: PMC13838547.c29
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: treatment-related deaths
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: pancreatic adenocarcinoma
+    id: MONDO:0006047
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: text
+  locator:
+    section: Results
+    quote: No treatment-related deaths occurred.Table 4Adverse events by system organ class.MedDRA system organ class (SOC)Number
+      of different patientsDronabinolPlaceboGastrointestinal disorders4041General disorders and administration site conditions3336Nervous
+      system disorders2831Blood and lymphatic system disorders2121Investigations1922Metabolism and nutrition disorders2020Infections
+      and infestations1418Respiratory, thoracic and mediastinal disorders1417Musculoskeletal and connective tissue disorders1515Skin
+      and subcutaneous tissue disorders1415Psychiatric disorders1016Vascular disorders1111Ear and labyrinth disorders1010Number
+      of patients with at least one adverse event in the listed system organ classes (SOC); only SOCs occurring in more than
+      20 patients are shown.
+  notes: No deaths attributed to study treatment in the safety population.
+  reported_stats:
+    events: 0
+  claim_id: PMC13838547.c30
+  context_id: c1
+discrepancies:
+- discrepancy_id: d1
+  kind: within_paper
+  statements:
+  - locator:
+      section: Methods
+    quote: The intention to treat (ITT) population included all randomized patients.
+  - locator:
+      section: Results
+      figure_or_table: Supplementary Material page 100, section 8.3
+    quote: Protocol ITT requires at least one dose, with the three-assessment criterion called modified ITT.
+    read_from_figure: true
+  claim_ids:
+  - PMC13838547.c07
+- discrepancy_id: d2
+  kind: within_paper
+  statements:
+  - locator:
+      section: Discussion
+    quote: High rates of treatment discontinuation, predominantly due to disease progression and clinical deterioration, limited
+      the availability of longitudinal patient-reported outcome data.27, 28 The primary efficacy analysis included 70 patients
+      in the PRO-2 population, compared with 74 evaluable patients anticipated in the sample-size calculation, which may have
+      further limited the ability to detect smaller treatment effects.
+  - locator:
+      section: Results
+    quote: During the titration phase, patient decision was the most frequent reason for premature treatment discontinuation
+      (dronabinol n = 14; placebo n = 10), while adverse reactions to the investigational medicinal product accounted for
+      one discontinuation in the dronabinol group and three in the placebo group.
+  claim_ids:
+  - PMC13838547.c22
+- discrepancy_id: d3
+  kind: within_paper
+  statements:
+  - locator:
+      section: Methods
+    quote: All patients received the treatment to which they were randomized.
+  - locator:
+      section: Results
+    quote: Following randomization, four patients no longer met the inclusion criteria and one patient died from pancreatic
+      cancer before initiation of study treatment; consequently, 104 patients initiated study treatment and were included
+      in the safety population.
+  claim_ids:
+  - PMC13838547.c01
+  - PMC13838547.c20

@@ -1,0 +1,2177 @@
+schema_version: '0.4'
+paper_id: PMC13823709
+claims:
+- subject:
+    kind: measured_outcome
+    label: adjuvant chemotherapy receipt
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: pancreatic ductal adenocarcinoma
+    id: MONDO:0005184
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: A total of 245 patients with PDAC who underwent curative-intent resection were included (Table 1). The median age
+      was approximately 64 years, and 145 patients (59.2%) were men. Postoperative adjuvant chemotherapy was administered
+      to 173 patients (70.6%), whereas 72 (29.4%) received no adjuvant chemotherapy.
+  notes: At least one postoperative cycle before recurrence. Excludes patients lost to follow-up. Regimens included G (46),
+    GS (90) and 37 others. Start dates were missing for 80 of 173.
+  reported_stats:
+    numerator: 173
+    denominator: 245
+    percent: 70.6
+  claim_id: PMC13823709.c01
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: age ≥65 years
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: postoperative chemotherapy before recurrence
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Age (years) 0.022 <65 123(50.2) 28(38.9) 95(54.9) ≥65 122(49.8) 44(61.1) 78(45.1)
+  notes: Unadjusted differences relevant to treatment selection.
+  reported_stats:
+    read_from_figure: true
+    treated: 78
+    untreated: 44
+    treated_n: 173
+    untreated_n: 72
+    p_value: 0.022
+  comparison:
+    type: two_group
+    comparator:
+      label: no adjuvant chemotherapy
+  claim_id: PMC13823709.c02
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: nutritional risk score ≥3
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: postoperative chemotherapy before recurrence
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: NRS 2002 <0.001 NRS<3 104(42.4) 18(25.0) 86(49.7) NRS≥3 141(57.6) 54(75.0) 87(50.3)
+  notes: Unadjusted differences relevant to treatment selection.
+  reported_stats:
+    read_from_figure: true
+    treated: 87
+    untreated: 54
+    treated_n: 173
+    untreated_n: 72
+    p_value:
+      value: 0.001
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: no adjuvant chemotherapy
+  claim_id: PMC13823709.c03
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: albumin ≤35 g/L
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: postoperative chemotherapy before recurrence
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Albumin (ALB) 0.008 ALB ≤ 35g/L 49(20.0) 22(30.6) 27(15.6)
+  notes: Unadjusted differences relevant to treatment selection.
+  reported_stats:
+    read_from_figure: true
+    treated: 27
+    untreated: 22
+    treated_n: 173
+    untreated_n: 72
+    p_value: 0.008
+  comparison:
+    type: two_group
+    comparator:
+      label: no adjuvant chemotherapy
+  claim_id: PMC13823709.c04
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: Clavien-Dindo ≥2 complications
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: postoperative chemotherapy before recurrence
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: CD(Clavien-Dindo) grading of postoperative complications 0.004 CD grading<2 198(80.8) 50(69.4) 148(85.5) CD grading≥2
+      47(19.2) 22(30.6) 25(14.5)
+  notes: Unadjusted differences relevant to treatment selection.
+  reported_stats:
+    read_from_figure: true
+    treated: 25
+    untreated: 22
+    treated_n: 173
+    untreated_n: 72
+    p_value: 0.004
+  comparison:
+    type: two_group
+    comparator:
+      label: no adjuvant chemotherapy
+  claim_id: PMC13823709.c05
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: R1 margin
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: postoperative chemotherapy before recurrence
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Resection margin 0.140 R0 239(98.4) 68(95.8) 171(99.4) R1 4(1.6) 3(4.2) 1(0.6)
+  notes: Two missing margins.
+  reported_stats:
+    read_from_figure: true
+    treated: 1
+    untreated: 3
+    treated_n: 172
+    untreated_n: 71
+    p_value: 0.14
+  comparison:
+    type: two_group
+    comparator:
+      label: no adjuvant chemotherapy
+  claim_id: PMC13823709.c06
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: adjuvant chemotherapy receipt
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: age ≥65 years
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Age 0.023 0.181 <65 1.0 1.0 ≥65 0.522(0.298-0.915) 0.657(0.356-1.215)
+  notes: Odds of receiving treatment. Covariates follow the populated multivariable rows where applicable.
+  reported_stats:
+    odds_ratio: 0.522
+    ci:
+      low: 0.298
+      high: 0.915
+      level: 95
+    p_value: 0.023
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: age <65 years
+  claim_id: PMC13823709.c07
+  context_id: c1
+- subject:
+    kind: exposure
+    label: age ≥65 years
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: adjuvant chemotherapy receipt
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Age 0.023 0.181 <65 1.0 1.0 ≥65 0.522(0.298-0.915) 0.657(0.356-1.215)
+  notes: Odds of receiving treatment. Covariates follow the populated multivariable rows where applicable.
+  reported_stats:
+    odds_ratio: 0.657
+    ci:
+      low: 0.356
+      high: 1.215
+      level: 95
+    p_value: 0.181
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: age <65 years
+    adjusted_for:
+    - label: NRS 2002 ≥3
+    - label: albumin >35 g/L
+    - label: Clavien-Dindo grade ≥2
+  claim_id: PMC13823709.c08
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: adjuvant chemotherapy receipt
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: NRS 2002 ≥3
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: NRS 2002 <0.001 0.009 NRS<3 1.0 1.0 NRS≥3 0.337(0.183-0.621) 0.418(0.217-0.806)
+  notes: Odds of receiving treatment. Covariates follow the populated multivariable rows where applicable.
+  reported_stats:
+    odds_ratio: 0.337
+    ci:
+      low: 0.183
+      high: 0.621
+      level: 95
+    p_value:
+      value: 0.001
+      relation: below
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: NRS 2002 <3
+  claim_id: PMC13823709.c09
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: adjuvant chemotherapy receipt
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: NRS 2002 ≥3
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: NRS 2002 <0.001 0.009 NRS<3 1.0 1.0 NRS≥3 0.337(0.183-0.621) 0.418(0.217-0.806)
+  notes: Odds of receiving treatment. Covariates follow the populated multivariable rows where applicable.
+  reported_stats:
+    odds_ratio: 0.418
+    ci:
+      low: 0.217
+      high: 0.806
+      level: 95
+    p_value: 0.009
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: NRS 2002 <3
+    adjusted_for:
+    - label: age ≥65 years
+    - label: albumin >35 g/L
+    - label: Clavien-Dindo grade ≥2
+  claim_id: PMC13823709.c10
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: adjuvant chemotherapy receipt
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: albumin >35 g/L
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Albumin (ALB) 0.009 0.030 ALB ≤ 35g/L 1.0 1.0 ALB>35g/L 2.379(1.244-4.549) 2.119(1.075-4.179)
+  notes: Odds of receiving treatment. Covariates follow the populated multivariable rows where applicable.
+  reported_stats:
+    odds_ratio: 2.379
+    ci:
+      low: 1.244
+      high: 4.549
+      level: 95
+    p_value: 0.009
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: albumin ≤35 g/L
+  claim_id: PMC13823709.c11
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: adjuvant chemotherapy receipt
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: albumin >35 g/L
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Albumin (ALB) 0.009 0.030 ALB ≤ 35g/L 1.0 1.0 ALB>35g/L 2.379(1.244-4.549) 2.119(1.075-4.179)
+  notes: Odds of receiving treatment. Covariates follow the populated multivariable rows where applicable.
+  reported_stats:
+    odds_ratio: 2.119
+    ci:
+      low: 1.075
+      high: 4.179
+      level: 95
+    p_value: 0.03
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: albumin ≤35 g/L
+    adjusted_for:
+    - label: age ≥65 years
+    - label: NRS 2002 ≥3
+    - label: Clavien-Dindo grade ≥2
+  claim_id: PMC13823709.c12
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: adjuvant chemotherapy receipt
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Clavien-Dindo grade ≥2
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: CD(Clavien-Dindo) grading of postoperative complications 0.004 0.005 CD grading<2 1.0 1.0 CD grading≥2 0.384(0.199-0.740)
+      0.373(0.187-0.742)
+  notes: Odds of receiving treatment. Covariates follow the populated multivariable rows where applicable.
+  reported_stats:
+    odds_ratio: 0.384
+    ci:
+      low: 0.199
+      high: 0.74
+      level: 95
+    p_value: 0.004
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: Clavien-Dindo grade <2
+  claim_id: PMC13823709.c13
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: adjuvant chemotherapy receipt
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Clavien-Dindo grade ≥2
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: CD(Clavien-Dindo) grading of postoperative complications 0.004 0.005 CD grading<2 1.0 1.0 CD grading≥2 0.384(0.199-0.740)
+      0.373(0.187-0.742)
+  notes: Odds of receiving treatment. Covariates follow the populated multivariable rows where applicable.
+  reported_stats:
+    odds_ratio: 0.373
+    ci:
+      low: 0.187
+      high: 0.742
+      level: 95
+    p_value: 0.005
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: Clavien-Dindo grade <2
+    adjusted_for:
+    - label: age ≥65 years
+    - label: NRS 2002 ≥3
+    - label: albumin >35 g/L
+  claim_id: PMC13823709.c14
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: time to last follow-up
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: pancreatic ductal adenocarcinoma
+    id: MONDO:0005184
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: text
+  locator:
+    section: Results
+    quote: Median follow-up, estimated using the reverse Kaplan-Meier method, was 45.80 months (25th-75th percentile, 17.28-60.29);
+      group-specific follow-up estimates are reported in Supplementary Table S5.
+  notes: Reverse Kaplan–Meier, Supplement S5. Three deaths without survival times excluded.
+  reported_stats:
+    median_months: 45.8
+    q1: 17.28
+    q3: 60.29
+  claim_id: PMC13823709.c15
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: pancreatic ductal adenocarcinoma
+    id: MONDO:0005184
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Abstract
+    figure_or_table: Supplementary Table S1
+    quote: Date-derived survival analyses included 242 evaluable patients. Median OS was 30.00 months (95% CI, 19.88-36.07)
+      and median DFS was 15.93 months (95% CI, 12.52-24.57).
+  notes: From day after surgery. DFS includes imaging recurrence or death. Rates and events from supplement.
+  reported_stats:
+    read_from_figure: true
+    n: 242
+    events: 128
+    median_months: 30
+    ci:
+      low: 19.88
+      high: 36.07
+      level: 95
+    year1_pct: 77.3
+    year3_pct: 43.3
+    year5_pct: 29.4
+  claim_id: PMC13823709.c16
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: disease free survival
+    id: EFO:0000409
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: pancreatic ductal adenocarcinoma
+    id: MONDO:0005184
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Abstract
+    figure_or_table: Supplementary Table S2
+    quote: Date-derived survival analyses included 242 evaluable patients. Median OS was 30.00 months (95% CI, 19.88-36.07)
+      and median DFS was 15.93 months (95% CI, 12.52-24.57).
+  notes: From day after surgery. DFS includes imaging recurrence or death. Rates and events from supplement.
+  reported_stats:
+    read_from_figure: true
+    n: 242
+    events: 150
+    median_months: 15.93
+    ci:
+      low: 12.52
+      high: 24.57
+      level: 95
+    year1_pct: 58.5
+    year3_pct: 32.5
+    year5_pct: 25.3
+  claim_id: PMC13823709.c17
+  context_id: c1
+- subject:
+    kind: exposure
+    label: positive lymph nodes
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Lymph node metastasis 0.043 Negative 1.0 Positive 1.444(1.011-2.063)
+  notes: Univariate mortality hazard.
+  reported_stats:
+    hazard_ratio: 1.444
+    ci:
+      low: 1.011
+      high: 2.063
+      level: 95
+    p_value: 0.043
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: negative lymph nodes
+  claim_id: PMC13823709.c18
+  context_id: c1
+- subject:
+    kind: exposure
+    label: NRS 2002 ≥3
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: NRS 2002 0.003 0.044 NRS<3 1.0 1.0 NRS≥3 1.741(1.203-2.519) 1.489 (1.011-2.193)
+  notes: Univariate mortality hazard.
+  reported_stats:
+    hazard_ratio: 1.741
+    ci:
+      low: 1.203
+      high: 2.519
+      level: 95
+    p_value: 0.003
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: NRS 2002 <3
+  claim_id: PMC13823709.c19
+  context_id: c1
+- subject:
+    kind: exposure
+    label: Clavien-Dindo grade ≥2
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: CD (Clavien-Dindo) grading of postoperative complications 0.008 0.011 CD grading<2 1.0 1.0 CD grading≥2 1.748(1.160-2.636)
+      1.765 (1.138-2.736)
+  notes: Univariate mortality hazard.
+  reported_stats:
+    hazard_ratio: 1.748
+    ci:
+      low: 1.16
+      high: 2.636
+      level: 95
+    p_value: 0.008
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: Clavien-Dindo grade <2
+  claim_id: PMC13823709.c20
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: tumour size
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Tumor size 0.001 <0.001 ≤2cm 1.0 1.0 2-4cm 2.748(1.591-4.748) 2.756 (1.573-4.830) <0.001 >4cm 2.664(1.473-4.818)
+      2.095 (1.087-4.040) 0.027
+  notes: Univariate omnibus test. HR and 95% bounds for 2–4 and >4 cm.
+  reported_stats:
+    read_from_figure: true
+    first_hr: 2.748
+    first_low: 1.591
+    first_high: 4.748
+    second_hr: 2.664
+    second_low: 1.473
+    second_high: 4.818
+    p_value: 0.001
+  comparison:
+    type: survival
+    comparator:
+      label: ≤2 cm
+  claim_id: PMC13823709.c21
+  context_id: c1
+- subject:
+    kind: exposure
+    label: NRS 2002 ≥3
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: NRS 2002 0.003 0.044 NRS<3 1.0 1.0 NRS≥3 1.741(1.203-2.519) 1.489 (1.011-2.193)
+  notes: Multivariable mortality. Adjustment inferred from populated Table 3 rows, which differ from the treatment sensitivity
+    model in S4.
+  reported_stats:
+    hazard_ratio: 1.489
+    ci:
+      low: 1.011
+      high: 2.193
+      level: 95
+    p_value: 0.044
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: NRS 2002 <3
+    adjusted_for:
+    - label: CA19-9
+    - label: Clavien-Dindo grade ≥2
+    - label: tumour size
+    - label: TNM stage
+    - label: chemotherapy
+  claim_id: PMC13823709.c22
+  context_id: c1
+- subject:
+    kind: exposure
+    label: CA19-9 ≥160.80
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: CA199 0.320 0.596 <160.80 1.0 1.0 ≥160.80 1.195(0.841-1.699) 1.103 (0.768-1.585)
+  notes: Multivariable mortality. Adjustment inferred from populated Table 3 rows, which differ from the treatment sensitivity
+    model in S4.
+  reported_stats:
+    hazard_ratio: 1.103
+    ci:
+      low: 0.768
+      high: 1.585
+      level: 95
+    p_value: 0.596
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: <160.80
+    adjusted_for:
+    - label: NRS 2002 ≥3
+    - label: Clavien-Dindo grade ≥2
+    - label: tumour size
+    - label: TNM stage
+    - label: chemotherapy
+  claim_id: PMC13823709.c23
+  context_id: c1
+- subject:
+    kind: exposure
+    label: Clavien-Dindo grade ≥2
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: CD (Clavien-Dindo) grading of postoperative complications 0.008 0.011 CD grading<2 1.0 1.0 CD grading≥2 1.748(1.160-2.636)
+      1.765 (1.138-2.736)
+  notes: Multivariable mortality. Adjustment inferred from populated Table 3 rows, which differ from the treatment sensitivity
+    model in S4.
+  reported_stats:
+    hazard_ratio: 1.765
+    ci:
+      low: 1.138
+      high: 2.736
+      level: 95
+    p_value: 0.011
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: Clavien-Dindo grade <2
+    adjusted_for:
+    - label: NRS 2002 ≥3
+    - label: CA19-9
+    - label: tumour size
+    - label: TNM stage
+    - label: chemotherapy
+  claim_id: PMC13823709.c24
+  context_id: c1
+- subject:
+    kind: exposure
+    label: tumour size 2–4 cm
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Tumor size 0.001 <0.001 ≤2cm 1.0 1.0 2-4cm 2.748(1.591-4.748) 2.756 (1.573-4.830) <0.001
+  notes: Multivariable mortality. Adjustment inferred from populated Table 3 rows, which differ from the treatment sensitivity
+    model in S4.
+  reported_stats:
+    hazard_ratio: 2.756
+    ci:
+      low: 1.573
+      high: 4.83
+      level: 95
+    p_value:
+      value: 0.001
+      relation: below
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: ≤2 cm
+    adjusted_for:
+    - label: NRS 2002 ≥3
+    - label: CA19-9
+    - label: Clavien-Dindo grade ≥2
+    - label: TNM stage
+    - label: chemotherapy
+  claim_id: PMC13823709.c25
+  context_id: c1
+- subject:
+    kind: exposure
+    label: tumour size >4 cm
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Tumor size 0.001 <0.001 ≤2cm 1.0 1.0 2-4cm 2.748(1.591-4.748) 2.756 (1.573-4.830) <0.001 >4cm 2.664(1.473-4.818)
+      2.095 (1.087-4.040) 0.027
+  notes: Multivariable mortality. Adjustment inferred from populated Table 3 rows, which differ from the treatment sensitivity
+    model in S4.
+  reported_stats:
+    hazard_ratio: 2.095
+    ci:
+      low: 1.087
+      high: 4.04
+      level: 95
+    p_value: 0.027
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: ≤2 cm
+    adjusted_for:
+    - label: NRS 2002 ≥3
+    - label: CA19-9
+    - label: Clavien-Dindo grade ≥2
+    - label: TNM stage
+    - label: chemotherapy
+  claim_id: PMC13823709.c26
+  context_id: c1
+- subject:
+    kind: exposure
+    label: TNM II
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: TNM stage 0.157 0.286 I 1.0 1.000 II 1.308(0.903-1.893) 1.381 (0.886-2.151) 0.154
+  notes: Multivariable mortality. Adjustment inferred from populated Table 3 rows, which differ from the treatment sensitivity
+    model in S4.
+  reported_stats:
+    hazard_ratio: 1.381
+    ci:
+      low: 0.886
+      high: 2.151
+      level: 95
+    p_value: 0.154
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: TNM I
+    adjusted_for:
+    - label: NRS 2002 ≥3
+    - label: CA19-9
+    - label: Clavien-Dindo grade ≥2
+    - label: tumour size
+    - label: chemotherapy
+  claim_id: PMC13823709.c27
+  context_id: c1
+- subject:
+    kind: exposure
+    label: TNM III
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: TNM stage 0.157 0.286 I 1.0 1.000 II 1.308(0.903-1.893) 1.381 (0.886-2.151) 0.154 III 1.679(0.930-3.031) 1.502
+      (0.788-2.861) 0.216
+  notes: Multivariable mortality. Adjustment inferred from populated Table 3 rows, which differ from the treatment sensitivity
+    model in S4.
+  reported_stats:
+    hazard_ratio: 1.502
+    ci:
+      low: 0.788
+      high: 2.861
+      level: 95
+    p_value: 0.216
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: TNM I
+    adjusted_for:
+    - label: NRS 2002 ≥3
+    - label: CA19-9
+    - label: Clavien-Dindo grade ≥2
+    - label: tumour size
+    - label: chemotherapy
+  claim_id: PMC13823709.c28
+  context_id: c1
+- subject:
+    kind: exposure
+    label: postoperative chemotherapy before recurrence
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1A
+    quote: The unadjusted HR for chemotherapy versus no chemotherapy was 0.62 (95% CI, 0.43-0.90; log-rank P = 0.011) for
+      OS and 0.74 (95% CI, 0.52-1.04; log-rank P = 0.081) for DFS (Figures 1A, B; Supplementary Table S3).
+  notes: 172 vs 70. Unadjusted log-rank P, subject to immortal time bias. S1–S3 medians in months OS 35.71 vs 18.04 and DFS
+    18.17 vs 10.48. Table 3 univariate OS HR 0.626 with P=.012.
+  reported_stats:
+    hazard_ratio: 0.62
+    ci:
+      low: 0.43
+      high: 0.9
+      level: 95
+    p_value: 0.011
+  comparison:
+    type: survival
+    comparator:
+      label: no adjuvant chemotherapy
+  claim_id: PMC13823709.c29
+  context_id: c1
+- subject:
+    kind: exposure
+    label: postoperative chemotherapy before recurrence
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: disease free survival
+    id: EFO:0000409
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1B
+    quote: The unadjusted HR for chemotherapy versus no chemotherapy was 0.62 (95% CI, 0.43-0.90; log-rank P = 0.011) for
+      OS and 0.74 (95% CI, 0.52-1.04; log-rank P = 0.081) for DFS (Figures 1A, B; Supplementary Table S3).
+  notes: 172 vs 70. Unadjusted log-rank P, subject to immortal time bias. S1–S3 medians in months OS 35.71 vs 18.04 and DFS
+    18.17 vs 10.48. Table 3 univariate OS HR 0.626 with P=.012.
+  reported_stats:
+    hazard_ratio: 0.74
+    ci:
+      low: 0.52
+      high: 1.04
+      level: 95
+    p_value: 0.081
+  comparison:
+    type: survival
+    comparator:
+      label: no adjuvant chemotherapy
+  claim_id: PMC13823709.c30
+  context_id: c1
+- subject:
+    kind: exposure
+    label: postoperative chemotherapy before recurrence
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table S4
+    quote: Adjusted HRs were 0.84 (95% CI, 0.56-1.26; P = 0.392) for OS and 0.82 (95% CI, 0.57-1.20; P = 0.316) for DFS (Supplementary
+      Table S4).
+  notes: 241 complete cases, fixed exposure subject to selection and immortal time bias. Main Results and S4 used. Table 3
+    gives P=.020 for OS despite the same CI spanning unity.
+  reported_stats:
+    hazard_ratio: 0.84
+    ci:
+      low: 0.56
+      high: 1.26
+      level: 95
+    p_value: 0.392
+  comparison:
+    type: survival
+    comparator:
+      label: no adjuvant chemotherapy
+    adjusted_for:
+    - label: age per decade
+    - label: NRS ≥3
+    - label: albumin ≤35 g/L
+    - label: Clavien-Dindo ≥2
+    - label: TNM stage
+    - label: calendar year per five years
+  claim_id: PMC13823709.c31
+  context_id: c1
+- subject:
+    kind: exposure
+    label: postoperative chemotherapy before recurrence
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: disease free survival
+    id: EFO:0000409
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table S4
+    quote: Adjusted HRs were 0.84 (95% CI, 0.56-1.26; P = 0.392) for OS and 0.82 (95% CI, 0.57-1.20; P = 0.316) for DFS (Supplementary
+      Table S4).
+  notes: 241 complete cases, fixed exposure subject to selection and immortal time bias. Main Results and S4 used. Table 3
+    gives P=.020 for OS despite the same CI spanning unity.
+  reported_stats:
+    hazard_ratio: 0.82
+    ci:
+      low: 0.57
+      high: 1.2
+      level: 95
+    p_value: 0.316
+  comparison:
+    type: survival
+    comparator:
+      label: no adjuvant chemotherapy
+    adjusted_for:
+    - label: age per decade
+    - label: NRS ≥3
+    - label: albumin ≤35 g/L
+    - label: Clavien-Dindo ≥2
+    - label: TNM stage
+    - label: calendar year per five years
+  claim_id: PMC13823709.c32
+  context_id: c1
+- subject:
+    kind: exposure
+    label: time-dependent chemotherapy initiation
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: text
+  locator:
+    section: Results
+    quote: Chemotherapy initiation dates were unavailable for 80 of the 173 chemotherapy recipients. The time-dependent sensitivity
+      analysis was therefore restricted to patients with available initiation dates and complete model covariates. Adjusted
+      HRs were 0.85 (95% CI, 0.52-1.36; P = 0.493; n = 161) for OS and 0.83 (95% CI, 0.53-1.31; P = 0.416; n = 156).
+  notes: Restricted sensitivity model n=161, adjusted per Methods. Initiation dates unavailable for 80 recipients.
+  reported_stats:
+    hazard_ratio: 0.85
+    ci:
+      low: 0.52
+      high: 1.36
+      level: 95
+    p_value: 0.493
+  comparison:
+    type: survival
+    comparator:
+      label: before or without treatment initiation
+    adjusted_for:
+    - label: age per decade
+    - label: NRS ≥3
+    - label: albumin ≤35 g/L
+    - label: Clavien-Dindo ≥2
+    - label: TNM stage
+    - label: calendar year per five years
+  claim_id: PMC13823709.c33
+  context_id: c1
+- subject:
+    kind: exposure
+    label: time-dependent chemotherapy initiation
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: second time-dependent survival endpoint (unlabeled)
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: text
+  locator:
+    section: Results
+    quote: Chemotherapy initiation dates were unavailable for 80 of the 173 chemotherapy recipients. The time-dependent sensitivity
+      analysis was therefore restricted to patients with available initiation dates and complete model covariates. Adjusted
+      HRs were 0.85 (95% CI, 0.52-1.36; P = 0.493; n = 161) for OS and 0.83 (95% CI, 0.53-1.31; P = 0.416; n = 156).
+  notes: Second estimate, n=156, possibly DFS given the paired OS then DFS order in Methods and Results. The second endpoint
+    is unlabeled in this sentence. Adjustment per Methods.
+  reported_stats:
+    hazard_ratio: 0.83
+    ci:
+      low: 0.53
+      high: 1.31
+      level: 95
+    p_value: 0.416
+  comparison:
+    type: survival
+    comparator:
+      label: before or without treatment initiation
+    adjusted_for:
+    - label: age per decade
+    - label: NRS ≥3
+    - label: albumin ≤35 g/L
+    - label: Clavien-Dindo ≥2
+    - label: TNM stage
+    - label: calendar year per five years
+  claim_id: PMC13823709.c34
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: albumin ≤35 g/L
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: gemcitabine plus S-1
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Albumin (ALB) 0.020 ALB ≤ 35g/L 10(21.7) 7(7.8) ALB>35g/L 36(78.3) 83(92.2)
+  notes: Baseline imbalance.
+  reported_stats:
+    read_from_figure: true
+    gs: 7
+    g: 10
+    gs_n: 90
+    g_n: 46
+    p_value: 0.02
+  comparison:
+    type: two_group
+    comparator:
+      label: gemcitabine alone
+  claim_id: PMC13823709.c35
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: completion by regimen cycle threshold
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: gemcitabine plus S-1
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Completed chemotherapy or not <0.001 No 12(26.1) 55(61.1) Yes 34(73.9) 35(38.9)
+  notes: Eight GS or six G cycles. Supplement S3 has different G split.
+  reported_stats:
+    read_from_figure: true
+    gs: 35
+    g: 34
+    gs_n: 90
+    g_n: 46
+    p_value:
+      value: 0.001
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: gemcitabine alone
+  claim_id: PMC13823709.c36
+  context_id: c1
+- subject:
+    kind: other
+    label: remaining baseline measures
+    description: Sex, age, diabetes, BMI, NRS, CCI, CA19-9, complications, location, size, T, nodes and TNM
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: gemcitabine plus S-1
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Gender 0.729 Female 18(39.1) 38(42.2) Male 28(60.9) 52(57.8) Age 0.731 <65 29(63.0) 54(60.0) ≥65 17(37.0) 36(40.0)
+      With diabetes 0.052 No 25(54.3) 64(71.1) Yes 21(45.7) 26(28.9) BMI 23.72 ± 3.40 23.68 ± 2.76 0.946 NRS 2002 0.088 NRS<3
+      20(43.5) 53(58.9) NRS≥3 26(56.5) 37(41.1) CCI (Charlson Comorbidity Index) 0.218 CCI<2 38(82.6) 81(90.0) CCI≥2 8(17.4)
+      9(10.0) Albumin (ALB) 0.020 ALB ≤ 35g/L 10(21.7) 7(7.8) ALB>35g/L 36(78.3) 83(92.2) CA199 0.143 <160.80 28(62.2) 44(48.9)
+      ≥160.80 17(37.8) 46(51.1) CD(Clavien-Dindo) grading of postoperative complications 0.626 CD grading<2 39(84.4) 79(87.8)
+      CD grading≥2 7(15.2) 11(12.2) Tumor location 0.264 Pancreatic head and neck 34(73.9) 58(64.4) Body and tail of the pancreas
+      12(26.1) 32(35.6) Tumor size 0.269 ≤2cm 13(28.3) 15(16.7) 2-4cm 24(52.2) 52(57.8) >4cm 9(19.6) 23(25.6) T stage 0.436
+      T1&T2 37(80.4) 67(74.4) T3&T4 9(19.6) 23(25.6) Lymph node metastasis 0.474 Negative 28(60.9) 49(54.4) Positive 18(39.1)
+      41(45.6) TNM stage 0.761 I 23(50.3) 39(43.3) II 19(41.3) 42(46.7) III 4(8.7) 9(10.0)
+  notes: One G marker missing. Albumin and completion handled separately.
+  reported_stats:
+    read_from_figure: true
+    sex_p: 0.729
+    age_p: 0.731
+    diabetes_p: 0.052
+    bmi_p: 0.946
+    nrs_p: 0.088
+    cci_p: 0.218
+    marker_p: 0.143
+    cd_p: 0.626
+    location_p: 0.264
+    size_p: 0.269
+    t_p: 0.436
+    nodes_p: 0.474
+    tnm_p: 0.761
+  comparison:
+    type: two_group
+    comparator:
+      label: gemcitabine alone
+  claim_id: PMC13823709.c37
+  context_id: c1
+- subject:
+    kind: exposure
+    label: gemcitabine plus S-1
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1C
+    quote: For GS versus G, unadjusted HRs were 0.88 (95% CI, 0.54-1.45; log-rank P = 0.629) for OS and 1.02 (95% CI, 0.65-1.60;
+      log-rank P = 0.942) for DFS (Figures 1C, D; Supplementary Table S3).
+  notes: 90 vs 46, unadjusted log-rank. S1–S2 median months OS 39.16 vs 30.00, DFS 22.77 vs 21.13. S5 follow-up 38.05 vs 55.69
+    months.
+  reported_stats:
+    hazard_ratio: 0.88
+    ci:
+      low: 0.54
+      high: 1.45
+      level: 95
+    p_value: 0.629
+  comparison:
+    type: survival
+    comparator:
+      label: gemcitabine alone
+  claim_id: PMC13823709.c38
+  context_id: c1
+- subject:
+    kind: exposure
+    label: gemcitabine plus S-1
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: disease free survival
+    id: EFO:0000409
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1D
+    quote: For GS versus G, unadjusted HRs were 0.88 (95% CI, 0.54-1.45; log-rank P = 0.629) for OS and 1.02 (95% CI, 0.65-1.60;
+      log-rank P = 0.942) for DFS (Figures 1C, D; Supplementary Table S3).
+  notes: 90 vs 46, unadjusted log-rank. S1–S2 median months OS 39.16 vs 30.00, DFS 22.77 vs 21.13. S5 follow-up 38.05 vs 55.69
+    months.
+  reported_stats:
+    hazard_ratio: 1.02
+    ci:
+      low: 0.65
+      high: 1.6
+      level: 95
+    p_value: 0.942
+  comparison:
+    type: survival
+    comparator:
+      label: gemcitabine alone
+  claim_id: PMC13823709.c39
+  context_id: c1
+- subject:
+    kind: exposure
+    label: gemcitabine plus S-1
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table S4
+    quote: Adjusted HRs were 1.28 (95% CI, 0.72-2.28; P = 0.405) and 1.36 (95% CI, 0.78-2.37; P = 0.281), respectively (Supplementary
+      Table S4).
+  notes: 136 adjusted, residual confounding possible. Only 66 deaths, limited power and untested proportionality preclude
+    equivalence.
+  reported_stats:
+    hazard_ratio: 1.28
+    ci:
+      low: 0.72
+      high: 2.28
+      level: 95
+    p_value: 0.405
+  comparison:
+    type: survival
+    comparator:
+      label: gemcitabine alone
+    adjusted_for:
+    - label: age per decade
+    - label: NRS ≥3
+    - label: albumin ≤35 g/L
+    - label: Clavien-Dindo ≥2
+    - label: TNM stage
+    - label: calendar year per five years
+  claim_id: PMC13823709.c40
+  context_id: c1
+- subject:
+    kind: exposure
+    label: gemcitabine plus S-1
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: disease free survival
+    id: EFO:0000409
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table S4
+    quote: Adjusted HRs were 1.28 (95% CI, 0.72-2.28; P = 0.405) and 1.36 (95% CI, 0.78-2.37; P = 0.281), respectively (Supplementary
+      Table S4).
+  notes: 136 adjusted, residual confounding possible. Only 66 deaths, limited power and untested proportionality preclude
+    equivalence.
+  reported_stats:
+    hazard_ratio: 1.36
+    ci:
+      low: 0.78
+      high: 2.37
+      level: 95
+    p_value: 0.281
+  comparison:
+    type: survival
+    comparator:
+      label: gemcitabine alone
+    adjusted_for:
+    - label: age per decade
+    - label: NRS ≥3
+    - label: albumin ≤35 g/L
+    - label: Clavien-Dindo ≥2
+    - label: TNM stage
+    - label: calendar year per five years
+  claim_id: PMC13823709.c41
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: OS restricted mean survival time at 36 months
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: gemcitabine plus S-1
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: text
+  locator:
+    section: Results
+    quote: At 36 months, the unadjusted RMST difference (GS minus G) was 2.82 months (95% CI, −1.42 to 6.84) for OS and 0.44
+      months (95% CI, −4.29 to 5.64) for DFS. No statistically significant difference was observed.
+  notes: Unadjusted GS minus G, bootstrap interval.
+  reported_stats:
+    difference_months: 2.82
+    ci:
+      low: -1.42
+      high: 6.84
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: gemcitabine alone
+  claim_id: PMC13823709.c42
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: DFS restricted mean survival time at 36 months
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: gemcitabine plus S-1
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: text
+  locator:
+    section: Results
+    quote: At 36 months, the unadjusted RMST difference (GS minus G) was 2.82 months (95% CI, −1.42 to 6.84) for OS and 0.44
+      months (95% CI, −4.29 to 5.64) for DFS. No statistically significant difference was observed.
+  notes: Unadjusted GS minus G, bootstrap interval.
+  reported_stats:
+    difference_months: 0.44
+    ci:
+      low: -4.29
+      high: 5.64
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: gemcitabine alone
+  claim_id: PMC13823709.c43
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: histologic grade 3
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: gemcitabine alone completion
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: Histological grade 0.012 G1+G2 6(50.0) 30(88.2) G3 6(50.0) 4(11.8)
+  notes: 6 or more vs 1–5 cycles. Counts among 34 vs 12.
+  reported_stats:
+    read_from_figure: true
+    complete: 4
+    incomplete: 6
+    p_value: 0.012
+  comparison:
+    type: two_group
+    comparator:
+      label: incomplete gemcitabine alone
+  claim_id: PMC13823709.c44
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: body mass index
+    id: EFO:0004340
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: gemcitabine plus S-1 completion
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 6
+    quote: BMI 23.21 ± 2.73 24.42 ± 2.66 0.041
+  notes: 8 or more vs 1–7 cycles. Means among 35 vs 55.
+  reported_stats:
+    read_from_figure: true
+    complete: 24.42
+    incomplete: 23.21
+    p_value: 0.041
+  comparison:
+    type: two_group
+    comparator:
+      label: incomplete gemcitabine plus S-1
+  claim_id: PMC13823709.c45
+  context_id: c1
+- subject:
+    kind: other
+    label: other completion group characteristics
+    description: sex, age, diabetes, BMI, NRS, CCI, albumin, CA199, ClavienDindo, location, size, T, nodes, TNM
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: gemcitabine alone completion
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: Gender 1.000 Female 5(41.7) 13(38.2) Male 7(58.3) 21(61.8) Age 0.489 <65 9(75.0) 20(58.8) ≥65 3(25.0) 14(41.2)
+      With diabetes 0.747 No 7(58.3) 18(52.9) Yes 5(41.7) 16(47.1) BMI 23.99 ± 4.28 23.62 ± 3.10 0.751 NRS 2002 0.133 NRS<3
+      3(25.0) 17(50.0) NRS≥3 9(75.0) 17(50.0) CCI (Charlson Comorbidity Index) 1.000 CCI<2 10(83.3) 28(82.4) CCI≥2 2(16.7)
+      6(17.6) Albumin (ALB) 1.000 ALB ≤ 35g/L 2(16.7) 8(23.5) ALB>35g/L 10(83.3) 26(76.5) CA199 0.488 <160.80 9(75.0) 19(57.6)
+      ≥160.80 3(25.0) 14(42.4) CD (Clavien-Dindo) grading of postoperative complications 0.064 CD grading<2 8(66.7) 31(91.2)
+      CD grading≥2 4(33.3) 3(8.8) Tumor location 0.703 Pancreatic head and neck 8(66.7) 26(76.5) Body and tail of the pancreas
+      4(33.3) 8(23.5) Tumor size 0.506 ≤2cm 2(16.7) 11(32.4) 2-4cm 8(66.7) 16(47.1) >4cm 2(16.7) 7(20.6) T stage 1.000 T1&T2
+      10(83.3) 27(79.4) T3&T4 2(16.7) 7(20.6) Lymph node metastasis 0.170 Negative 5(41.7) 23(67.6) Positive 7(58.3) 11(32.4)
+      TNM stage 0.087 I 4(33.3) 19(55.9) II 8(66.7) 11(32.4) III 0 4(11.8)
+  notes: Unadjusted. One CA19-9 missing in completers.
+  reported_stats:
+    read_from_figure: true
+    sex_p: 1.0
+    age_p: 0.489
+    diabetes_p: 0.747
+    BMI_p: 0.751
+    NRS_p: 0.133
+    CCI_p: 1.0
+    albumin_p: 1.0
+    CA199_p: 0.488
+    ClavienDindo_p: 0.064
+    location_p: 0.703
+    size_p: 0.506
+    T_p: 1.0
+    nodes_p: 0.17
+    TNM_p: 0.087
+  comparison:
+    type: two_group
+    comparator:
+      label: incomplete gemcitabine alone
+  claim_id: PMC13823709.c46
+  context_id: c1
+- subject:
+    kind: other
+    label: other completion group characteristics
+    description: sex, age, diabetes, NRS, CCI, albumin, CA199, ClavienDindo, location, size, T, nodes, TNM, grade
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: gemcitabine plus S-1 completion
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 6
+    quote: Gender 0.436 Female 25(45.5) 13(37.1) Male 30(54.5) 22(62.9) Age 1.000 <65 33(60.0) 21(60.0) ≥65 22(40.0) 14(40.0)
+      With diabetes 0.596 No 38(69.1) 26(74.3) Yes 17(30.9) 9(25.7) BMI 23.21 ± 2.73 24.42 ± 2.66 0.041 NRS 2002 0.864 NRS<3
+      32(58.2) 21(60.6) NRS≥3 23(41.8) 14(40.0) CCI (Charlson Comorbidity Index) 0.731 CCI<2 50(90.9) 31(88.6) CCI≥2 5(9.1)
+      4(11.4) Albumin (ALB) 0.701 ALB ≤ 35g/L 5(9.1) 2(5.7) ALB>35g/L 50(90.9) 33(94.3) CA199 0.701 <160.80 26(47.3) 18(51.4)
+      ≥160.80 29(52.7) 17(48.6) CD (Clavien-Dindo) grading of postoperative complications 0.745 CD grading<2 49(89.1) 30(85.7)
+      CD grading≥2 6(10.9) 5(14.3) Tumor location 0.841 Pancreatic head and neck 35(63.6) 23(65.7) Body and tail of the pancreas
+      20(36.4) 12(34.3) Tumor size 0.230 ≤2cm 10(18.2) 5(14.3) 2-4cm 28(50.9) 24(68.6) >4cm 17(30.9) 6(17.1) T stage 0.144
+      T1&T2 38(69.1) 29(82.9) T3&T4 17(30.9) 6(17.1) Lymph node metastasis 0.981 Negative 30(54.5) 19(54.3) Positive 25(45.5)
+      16(45.7) TNM stage 0.076 I 22(40.0) 17(48.6) II 30(54.5) 12(34.3) III 3(5.5) 6(17.1) Histological grade 0.406 G1+G2
+      39(72.2) 28(80.0) G3 15(27.8) 7(20.0)
+  notes: Unadjusted. One histologic grade missing in noncompleters.
+  reported_stats:
+    read_from_figure: true
+    sex_p: 0.436
+    age_p: 1.0
+    diabetes_p: 0.596
+    NRS_p: 0.864
+    CCI_p: 0.731
+    albumin_p: 0.701
+    CA199_p: 0.701
+    ClavienDindo_p: 0.745
+    location_p: 0.841
+    size_p: 0.23
+    T_p: 0.144
+    nodes_p: 0.981
+    TNM_p: 0.076
+    grade_p: 0.406
+  comparison:
+    type: two_group
+    comparator:
+      label: incomplete gemcitabine plus S-1
+  claim_id: PMC13823709.c47
+  context_id: c1
+- subject:
+    kind: exposure
+    label: gemcitabine alone ≥6 cycles
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2A
+    quote: For completed versus incomplete G, unadjusted HRs were 0.30 (95% CI, 0.14-0.64; log-rank P = 0.001) for OS and
+      0.27 (95% CI, 0.13-0.56; log-rank P < 0.001) for DFS.
+  notes: Main split 34 vs 12. S3 uses 35 vs 11 and HR 0.24 for OS and 0.18 for DFS. Exploratory unadjusted log-rank comparisons
+    with immortal time bias and no multiplicity correction.
+  reported_stats:
+    hazard_ratio: 0.3
+    ci:
+      low: 0.14
+      high: 0.64
+      level: 95
+    p_value: 0.001
+  comparison:
+    type: survival
+    comparator:
+      label: gemcitabine alone 1–5 cycles
+  claim_id: PMC13823709.c48
+  context_id: c1
+- subject:
+    kind: exposure
+    label: gemcitabine alone ≥6 cycles
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: disease free survival
+    id: EFO:0000409
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2B
+    quote: For completed versus incomplete G, unadjusted HRs were 0.30 (95% CI, 0.14-0.64; log-rank P = 0.001) for OS and
+      0.27 (95% CI, 0.13-0.56; log-rank P < 0.001) for DFS.
+  notes: Main split 34 vs 12. S3 uses 35 vs 11 and HR 0.24 for OS and 0.18 for DFS. Exploratory unadjusted log-rank comparisons
+    with immortal time bias and no multiplicity correction.
+  reported_stats:
+    hazard_ratio: 0.27
+    ci:
+      low: 0.13
+      high: 0.56
+      level: 95
+    p_value:
+      value: 0.001
+      relation: below
+  comparison:
+    type: survival
+    comparator:
+      label: gemcitabine alone 1–5 cycles
+  claim_id: PMC13823709.c49
+  context_id: c1
+- subject:
+    kind: exposure
+    label: gemcitabine plus S-1 ≥8 cycles
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2C
+    quote: Corresponding HRs for GS were 0.45 (95% CI, 0.22-0.91; log-rank P = 0.023) and 0.62 (95% CI, 0.34-1.12; log-rank
+      P = 0.110).
+  notes: Main split 35 vs 55, including 12 receiving <5 cycles. S1 lists only 34 GS completers for OS. Exploratory unadjusted
+    log-rank comparisons with immortal time bias and no multiplicity correction.
+  reported_stats:
+    hazard_ratio: 0.45
+    ci:
+      low: 0.22
+      high: 0.91
+      level: 95
+    p_value: 0.023
+  comparison:
+    type: survival
+    comparator:
+      label: gemcitabine plus S-1 1–7 cycles
+  claim_id: PMC13823709.c50
+  context_id: c1
+- subject:
+    kind: exposure
+    label: gemcitabine plus S-1 ≥8 cycles
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: disease free survival
+    id: EFO:0000409
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2D
+    quote: Corresponding HRs for GS were 0.45 (95% CI, 0.22-0.91; log-rank P = 0.023) and 0.62 (95% CI, 0.34-1.12; log-rank
+      P = 0.110).
+  notes: Main split 35 vs 55, including 12 receiving <5 cycles. S1 lists only 34 GS completers for OS. Exploratory unadjusted
+    log-rank comparisons with immortal time bias and no multiplicity correction.
+  reported_stats:
+    hazard_ratio: 0.62
+    ci:
+      low: 0.34
+      high: 1.12
+      level: 95
+    p_value: 0.11
+  comparison:
+    type: survival
+    comparator:
+      label: gemcitabine plus S-1 1–7 cycles
+  claim_id: PMC13823709.c51
+  context_id: c1
+- subject:
+    kind: exposure
+    label: gemcitabine plus S-1 ≥8 cycles
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2E
+    quote: Among the 69 threshold-defined G/GS completers, Figures 2E, F compare 35 GS with 34 G patients. Unadjusted HRs
+      for GS versus G were 0.81 (95% CI, 0.39-1.70; log-rank P = 0.586) for OS and 1.05 (95% CI, 0.55-2.00; log-rank P = 0.892)
+      for DFS.
+  notes: 35 vs 34 completers in main paper. S3 uses 35 vs 35, HR 0.85 and 1.09. Exploratory unadjusted log-rank comparisons
+    with immortal time bias and no multiplicity correction.
+  reported_stats:
+    hazard_ratio: 0.81
+    ci:
+      low: 0.39
+      high: 1.7
+      level: 95
+    p_value: 0.586
+  comparison:
+    type: survival
+    comparator:
+      label: gemcitabine alone ≥6 cycles
+  claim_id: PMC13823709.c52
+  context_id: c1
+- subject:
+    kind: exposure
+    label: gemcitabine plus S-1 ≥8 cycles
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: disease free survival
+    id: EFO:0000409
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2F
+    quote: Among the 69 threshold-defined G/GS completers, Figures 2E, F compare 35 GS with 34 G patients. Unadjusted HRs
+      for GS versus G were 0.81 (95% CI, 0.39-1.70; log-rank P = 0.586) for OS and 1.05 (95% CI, 0.55-2.00; log-rank P = 0.892)
+      for DFS.
+  notes: 35 vs 34 completers in main paper. S3 uses 35 vs 35, HR 0.85 and 1.09. Exploratory unadjusted log-rank comparisons
+    with immortal time bias and no multiplicity correction.
+  reported_stats:
+    hazard_ratio: 1.05
+    ci:
+      low: 0.55
+      high: 2
+      level: 95
+    p_value: 0.892
+  comparison:
+    type: survival
+    comparator:
+      label: gemcitabine alone ≥6 cycles
+  claim_id: PMC13823709.c53
+  context_id: c1
+- subject:
+    kind: other
+    label: univariate receipt null predictors
+    description: male (reference female) 0.822 [0.467, 1.445] P=0.496. diabetes (reference no diabetes) 1.558 [0.847, 2.866]
+      P=0.154. body mass index (reference per unit) 1.015 [0.928, 1.11] P=0.747. CCI ≥2 (reference CCI <2) 0.839 [0.405, 1.737]
+      P=0.637. CA19-9 ≥160.80 (reference CA19-9 <160.80) 0.874 [0.503, 1.517] P=0.632. body or tail tumour (reference head
+      or neck tumour) 1.336 [0.716, 2.494] P=0.363. T3–4 (reference T1–2) 0.944 [0.499, 1.786] P=0.859. positive lymph nodes
+      (reference negative lymph nodes) 1.261 [0.719, 2.213] P=0.419. histologic grade 3 (reference grade 1–2) 1.218 [0.634,
+      2.339] P=0.553. tumour size category (reference ≤2 cm) 2–4 and >4 cm 1.456 [0.713, 2.973], 1.244 [0.548, 2.827] P=0.58.
+      TNM stage (reference stage I) II and III 1.385 [0.769, 2.494], 1.005 [0.396, 2.551] P=0.526
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: adjuvant chemotherapy receipt
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Gender 0.496 Female 1.0 Male 0.822(0.467-1.445) Age 0.023 0.181 <65 1.0 1.0 ≥65 0.522(0.298-0.915) 0.657(0.356-1.215)
+      With diabetes 0.154 No 1.0 Yes 1.558(0.847-2.866) BMI 1.015(0.928-1.110) 0.747 NRS 2002 <0.001 0.009 NRS<3 1.0 1.0 NRS≥3
+      0.337(0.183-0.621) 0.418(0.217-0.806) CCI (Charlson Comorbidity Index) 0.637 CCI<2 1.0 CCI≥2 0.839(0.405-1.737) Albumin
+      (ALB) 0.009 0.030 ALB ≤ 35g/L 1.0 1.0 ALB>35g/L 2.379(1.244-4.549) 2.119(1.075-4.179) CA199 0.632 <160.80 1.0 ≥160.80
+      0.874(0.503-1.517) CD(Clavien-Dindo) grading of postoperative complications 0.004 0.005 CD grading<2 1.0 1.0 CD grading≥2
+      0.384(0.199-0.740) 0.373(0.187-0.742) Tumor location 0.363 Pancreatic head and neck 1.0 Body and tail of the pancreas
+      1.336(0.716-2.494) Tumor size 0.580 ≤2cm 1.0 2-4cm 1.456(0.713-2.973) >4cm 1.244(0.548-2.827) T stage 0.859 T1&T2 1.0
+      T3&T4 0.944(0.499-1.786) Lymph node metastasis 0.419 Negative 1.0 Positive 1.261(0.719-2.213) TNM stage 0.526 I 1.0
+      II 1.385(0.769-2.494) III 1.005(0.396-2.551) Histological grade 0.553 G1+G2 1.0 G3 1.218(0.634-2.339)
+  notes: Odds ratios with 95% intervals. P values follow the listed order. Multi-level P is global. Only null rows included.
+  reported_stats:
+    read_from_figure: true
+    row_1_p: 0.496
+    row_2_p: 0.154
+    row_3_p: 0.747
+    row_4_p: 0.637
+    row_5_p: 0.632
+    row_6_p: 0.363
+    row_7_p: 0.859
+    row_8_p: 0.419
+    row_9_p: 0.553
+    row_10_p: 0.58
+    row_11_p: 0.526
+  comparison:
+    type: two_group
+    comparator:
+      label: individual references in description
+  claim_id: PMC13823709.c54
+  context_id: c1
+- subject:
+    kind: other
+    label: univariate survival null predictors
+    description: male (reference female) 0.881 [0.617, 1.257] P=0.485. diabetes (reference no diabetes) 1.042 [0.715, 1.52]
+      P=0.829. body mass index (reference per unit increase) 1.012 [0.957, 1.07] P=0.681. CCI ≥2 (reference CCI <2) 1.381
+      [0.856, 2.229] P=0.186. CA19-9 ≥160.80 (reference CA19-9 <160.80) 1.195 [0.841, 1.699] P=0.32. body or tail tumour (reference
+      head or neck tumour) 1.017 [0.689, 1.502] P=0.932. T3–4 (reference T1–2) 1.265 [0.86, 1.863] P=0.233. histologic grade
+      3 (reference grade 1–2) 1.385 [0.911, 2.106] P=0.128. age ≥65 years (reference age <65 years) 1.33 [0.939, 1.884] P=0.109.
+      albumin >35 g/L (reference albumin ≤35 g/L) 0.861 [0.559, 1.327] P=0.498. TNM stage (reference stage I) II and III 1.308
+      [0.903, 1.893], 1.679 [0.93, 3.031] P=0.157
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Gender 0.485 Female 1.0 Male 0.881(0.617-1.257) Age 0.109 <65 1.0 ≥65 1.330(0.939-1.884) With diabetes 0.829 No
+      1.0 Yes 1.042(0.715-1.520) BMI 1.012(0.957-1.070) 0.681 NRS 2002 0.003 0.044 NRS<3 1.0 1.0 NRS≥3 1.741(1.203-2.519)
+      1.489 (1.011-2.193) CCI (Charlson Comorbidity Index) 0.186 CCI<2 1.0 CCI≥2 1.381(0.856-2.229) Albumin (ALB) 0.498 ALB
+      ≤ 35g/L 1.0 ALB>35g/L 0.861(0.559-1.327) CA199 0.320 0.596 <160.80 1.0 1.0 ≥160.80 1.195(0.841-1.699) 1.103 (0.768-1.585)
+      CD (Clavien-Dindo) grading of postoperative complications 0.008 0.011 CD grading<2 1.0 1.0 CD grading≥2 1.748(1.160-2.636)
+      1.765 (1.138-2.736) Tumor location 0.932 Pancreatic head and neck 1.0 Body and tail of the pancreas 1.017(0.689-1.502)
+      Tumor size 0.001 <0.001 ≤2cm 1.0 1.0 2-4cm 2.748(1.591-4.748) 2.756 (1.573-4.830) <0.001 >4cm 2.664(1.473-4.818) 2.095
+      (1.087-4.040) 0.027 T stage 0.233 T1&T2 1.0 T3&T4 1.265(0.860-1.863) Lymph node metastasis 0.043 Negative 1.0 Positive
+      1.444(1.011-2.063) TNM stage 0.157 0.286 I 1.0 1.000 II 1.308(0.903-1.893) 1.381 (0.886-2.151) 0.154 III 1.679(0.930-3.031)
+      1.502 (0.788-2.861) 0.216 Histological grade 0.128 G1+G2 1.0 G3 1.385(0.911-2.106)
+  notes: Hazard ratios with 95% intervals. P values follow the listed order. Multi-level P is global. Only null rows included.
+  reported_stats:
+    read_from_figure: true
+    row_1_p: 0.485
+    row_2_p: 0.829
+    row_3_p: 0.681
+    row_4_p: 0.186
+    row_5_p: 0.32
+    row_6_p: 0.932
+    row_7_p: 0.233
+    row_8_p: 0.128
+    row_9_p: 0.109
+    row_10_p: 0.498
+    row_11_p: 0.157
+  comparison:
+    type: survival
+    comparator:
+      label: individual references in description
+  claim_id: PMC13823709.c55
+  context_id: c1
+discrepancies:
+- discrepancy_id: d1
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: Adjusted HRs were 0.84 (95% CI, 0.56-1.26; P = 0.392) for OS and 0.82 (95% CI, 0.57-1.20; P = 0.316) for DFS (Supplementary
+      Table S4).
+  - locator:
+      section: Results
+      figure_or_table: Table 3
+    quote: Chemotherapy or not 0.012 0.020 No 1.0 1.0 Yes 0.626(0.433-0.903) 0.84 (0.56-1.26)
+  claim_ids:
+  - PMC13823709.c31
+- discrepancy_id: d2
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+      figure_or_table: Figure 2A–B
+    quote: 'By cycle thresholds, G groups comprised 34 completers and 12 noncompleters; GS groups comprised 35 and 55. Twelve
+      incomplete GS patients received fewer than five cycles: one received one cycle, seven received two, two received three,
+      and two received four. For completed versus incomplete G, unadjusted HRs were 0.30 (95% CI, 0.14-0.64; log-rank P =
+      0.001) for OS and 0.27 (95% CI, 0.13-0.56; log-rank P < 0.001) for DFS.'
+  - locator:
+      section: Results
+      figure_or_table: Supplementary Table S3
+    quote: G split 35 completed and 11 incomplete, OS HR 0.24 (0.11–0.53) and DFS HR 0.18 (0.08–0.42).
+    read_from_figure: true
+  claim_ids:
+  - PMC13823709.c48
+  - PMC13823709.c49
+- discrepancy_id: d3
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+      figure_or_table: Figure 2C
+    quote: (C, D) compare completed GS (n = 35) with incomplete GS (n = 55).
+  - locator:
+      section: Results
+      figure_or_table: Supplementary Table S1
+    quote: GS completed OS row has 34 patients and 12 events.
+    read_from_figure: true
+  claim_ids:
+  - PMC13823709.c50
+- discrepancy_id: d4
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+      figure_or_table: Figure 2E–F
+    quote: Among the 69 threshold-defined G/GS completers, Figures 2E, F compare 35 GS with 34 G patients. Unadjusted HRs
+      for GS versus G were 0.81 (95% CI, 0.39-1.70; log-rank P = 0.586) for OS and 1.05 (95% CI, 0.55-2.00; log-rank P = 0.892)
+      for DFS.
+  - locator:
+      section: Results
+      figure_or_table: Supplementary Table S3
+    quote: GS compared with G among completers uses 35 per group with HR 0.85 for OS and 1.09 for DFS.
+    read_from_figure: true
+  claim_ids:
+  - PMC13823709.c52
+  - PMC13823709.c53

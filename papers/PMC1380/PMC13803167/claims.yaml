@@ -1,0 +1,5051 @@
+schema_version: '0.4'
+paper_id: PMC13803167
+claims:
+- subject:
+    kind: exposure
+    label: serum zinc <60 μg/dL
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: pancreatic ductal adenocarcinoma
+    id: MONDO:0005184
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Total 10% (13/134) - 22% (9/41) - 28% (25/90) - 45% (15/33) -
+  notes: Baseline.
+  reported_stats:
+    numerator: 13
+    denominator: 134
+  claim_id: PMC13803167.c01
+  context_id: c1
+- subject:
+    kind: exposure
+    label: serum zinc <60 μg/dL
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: biliary tract cancer
+    id: MONDO:0003060
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Total 10% (13/134) - 22% (9/41) - 28% (25/90) - 45% (15/33) -
+  notes: Baseline.
+  reported_stats:
+    numerator: 9
+    denominator: 41
+  claim_id: PMC13803167.c02
+  context_id: c2
+- subject:
+    kind: exposure
+    label: serum zinc <60 μg/dL
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: pancreatic ductal adenocarcinoma
+    id: MONDO:0005184
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Total 10% (13/134) - 22% (9/41) - 28% (25/90) - 45% (15/33) -
+  notes: At three months after radiological diagnosis among measured survivors without prior supplementation. Informative
+    missingness possible.
+  reported_stats:
+    numerator: 25
+    denominator: 90
+  claim_id: PMC13803167.c03
+  context_id: c1
+- subject:
+    kind: exposure
+    label: serum zinc <60 μg/dL
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: biliary tract cancer
+    id: MONDO:0003060
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Total 10% (13/134) - 22% (9/41) - 28% (25/90) - 45% (15/33) -
+  notes: At three months after radiological diagnosis among measured survivors without prior supplementation. Informative
+    missingness possible.
+  reported_stats:
+    numerator: 15
+    denominator: 33
+  claim_id: PMC13803167.c04
+  context_id: c2
+- subject:
+    kind: measured_outcome
+    label: serum zinc concentration
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: three months after diagnosis
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure S1A
+    quote: Among patients with paired zinc measurements, serum zinc concentrations decreased from baseline to 3 months in
+      APC (n = 90; median, 79.5 to 69.0 µg/dL; median within-patient change, −12.5 µg/dL; p < 0.001) and BTC (n = 33; median,
+      68.0 to 61.0 µg/dL; median change, −7.0 µg/dL; p = 0.021; Supplementary Figure S1).
+  notes: Paired Wilcoxon, μg/dL. Timing relative to diagnosis, treatment start varied.
+  reported_stats:
+    baseline_median: 79.5
+    landmark_median: 69.0
+    median_paired_change: -12.5
+    p_value:
+      value: 0.001
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: baseline
+  claim_id: PMC13803167.c05
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: serum zinc concentration
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: three months after diagnosis
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure S1B
+    quote: Among patients with paired zinc measurements, serum zinc concentrations decreased from baseline to 3 months in
+      APC (n = 90; median, 79.5 to 69.0 µg/dL; median within-patient change, −12.5 µg/dL; p < 0.001) and BTC (n = 33; median,
+      68.0 to 61.0 µg/dL; median change, −7.0 µg/dL; p = 0.021; Supplementary Figure S1).
+  notes: Paired Wilcoxon, μg/dL. Timing relative to diagnosis, treatment start varied.
+  reported_stats:
+    baseline_median: 68.0
+    landmark_median: 61.0
+    median_paired_change: -7.0
+    p_value: 0.021
+  comparison:
+    type: two_group
+    comparator:
+      label: baseline
+  claim_id: PMC13803167.c06
+  context_id: c2
+- subject:
+    kind: measured_outcome
+    label: zinc deficiency prevalence
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: performance status ≥2
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: 0 6% (2/34) 0.037 25% (4/16) >0.999 14% (3/22) 0.015 29% (2/7) 0.005 1 7% (6/82) 21% (5/24) 25% (13/52) 32% (6/19)
+      ≥2 28% (5/18) 0% (0/1) 56% (9/16) 100% (7/7)
+  notes: Omnibus comparison. Exploratory without multiplicity adjustment.
+  reported_stats:
+    read_from_figure: true
+    ps0_percent: 6
+    ps1_percent: 7
+    ps2plus_percent: 28
+    p_value: 0.037
+  comparison:
+    type: multi_level
+    comparator:
+      label: status 0 and 1
+  claim_id: PMC13803167.c07
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: zinc deficiency prevalence
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: performance status ≥2
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: 0 6% (2/34) 0.037 25% (4/16) >0.999 14% (3/22) 0.015 29% (2/7) 0.005 1 7% (6/82) 21% (5/24) 25% (13/52) 32% (6/19)
+      ≥2 28% (5/18) 0% (0/1) 56% (9/16) 100% (7/7)
+  notes: Omnibus comparison. Only one BTC patient with status ≥2.
+  reported_stats:
+    read_from_figure: true
+    ps0_percent: 25
+    ps1_percent: 21
+    ps2plus_percent: 0
+    p_value:
+      value: 0.999
+      relation: above
+  comparison:
+    type: multi_level
+    comparator:
+      label: status 0 and 1
+  claim_id: PMC13803167.c08
+  context_id: c2
+- subject:
+    kind: measured_outcome
+    label: zinc deficiency prevalence
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: performance status ≥2
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: 0 6% (2/34) 0.037 25% (4/16) >0.999 14% (3/22) 0.015 29% (2/7) 0.005 1 7% (6/82) 21% (5/24) 25% (13/52) 32% (6/19)
+      ≥2 28% (5/18) 0% (0/1) 56% (9/16) 100% (7/7)
+  notes: Omnibus comparison. Exploratory without multiplicity adjustment.
+  reported_stats:
+    read_from_figure: true
+    ps0_percent: 14
+    ps1_percent: 25
+    ps2plus_percent: 56
+    p_value: 0.015
+  comparison:
+    type: multi_level
+    comparator:
+      label: status 0 and 1
+  claim_id: PMC13803167.c09
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: zinc deficiency prevalence
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: performance status ≥2
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: 0 6% (2/34) 0.037 25% (4/16) >0.999 14% (3/22) 0.015 29% (2/7) 0.005 1 7% (6/82) 21% (5/24) 25% (13/52) 32% (6/19)
+      ≥2 28% (5/18) 0% (0/1) 56% (9/16) 100% (7/7)
+  notes: Omnibus comparison. Exploratory without multiplicity adjustment.
+  reported_stats:
+    read_from_figure: true
+    ps0_percent: 29
+    ps1_percent: 32
+    ps2plus_percent: 100
+    p_value: 0.005
+  comparison:
+    type: multi_level
+    comparator:
+      label: status 0 and 1
+  claim_id: PMC13803167.c10
+  context_id: c2
+- subject:
+    kind: measured_outcome
+    label: zinc deficiency prevalence
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: pancreatic head primary
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Head 20% (10/51) 0.005 - 24% (10/41) 0.638 - Body/tail 4% (3/83) - 31% (15/49) -
+  notes: Unadjusted at baseline.
+  reported_stats:
+    read_from_figure: true
+    percent: 20
+    ref_percent: 4
+    p_value: 0.005
+  comparison:
+    type: two_group
+    comparator:
+      label: body or tail
+  claim_id: PMC13803167.c11
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: zinc deficiency prevalence
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: pancreatic head primary
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Head 20% (10/51) 0.005 - 24% (10/41) 0.638 - Body/tail 4% (3/83) - 31% (15/49) -
+  notes: Unadjusted at three months.
+  reported_stats:
+    read_from_figure: true
+    percent: 24
+    ref_percent: 31
+    p_value: 0.638
+  comparison:
+    type: two_group
+    comparator:
+      label: body or tail
+  claim_id: PMC13803167.c12
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: zinc deficiency prevalence
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: gallbladder primary
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Gallbladder - 33% (3/9) 0.384 - 57% (4/7) 0.674 Non-gallbladder - 19% (6/32) - 42% (11/26)
+  notes: Unadjusted at baseline.
+  reported_stats:
+    read_from_figure: true
+    percent: 33
+    ref_percent: 19
+    p_value: 0.384
+  comparison:
+    type: two_group
+    comparator:
+      label: other biliary primary
+  claim_id: PMC13803167.c13
+  context_id: c2
+- subject:
+    kind: measured_outcome
+    label: zinc deficiency prevalence
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: gallbladder primary
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Gallbladder - 33% (3/9) 0.384 - 57% (4/7) 0.674 Non-gallbladder - 19% (6/32) - 42% (11/26)
+  notes: Unadjusted at three months.
+  reported_stats:
+    read_from_figure: true
+    percent: 57
+    ref_percent: 42
+    p_value: 0.674
+  comparison:
+    type: two_group
+    comparator:
+      label: other biliary primary
+  claim_id: PMC13803167.c14
+  context_id: c2
+- subject:
+    kind: measured_outcome
+    label: zinc deficiency prevalence
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: osteopenia
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Absent 9% (4/47) >0.999 5% (1/19) 0.024 23% (8/35) 0.475 47% (7/15) > 0.999 Present 10% (9/87) 36% (8/22) 31% (17/55)
+      44% (8/18)
+  notes: Unadjusted at baseline.
+  reported_stats:
+    read_from_figure: true
+    percent: 10
+    ref_percent: 9
+    p_value:
+      value: 0.999
+      relation: above
+  comparison:
+    type: two_group
+    comparator:
+      label: no osteopenia
+  claim_id: PMC13803167.c15
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: zinc deficiency prevalence
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: osteopenia
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Absent 9% (4/47) >0.999 5% (1/19) 0.024 23% (8/35) 0.475 47% (7/15) > 0.999 Present 10% (9/87) 36% (8/22) 31% (17/55)
+      44% (8/18)
+  notes: Unadjusted at baseline.
+  reported_stats:
+    read_from_figure: true
+    percent: 36
+    ref_percent: 5
+    p_value: 0.024
+  comparison:
+    type: two_group
+    comparator:
+      label: no osteopenia
+  claim_id: PMC13803167.c16
+  context_id: c2
+- subject:
+    kind: measured_outcome
+    label: zinc deficiency prevalence
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: osteopenia
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Absent 9% (4/47) >0.999 5% (1/19) 0.024 23% (8/35) 0.475 47% (7/15) > 0.999 Present 10% (9/87) 36% (8/22) 31% (17/55)
+      44% (8/18)
+  notes: Unadjusted at three months.
+  reported_stats:
+    read_from_figure: true
+    percent: 31
+    ref_percent: 23
+    p_value: 0.475
+  comparison:
+    type: two_group
+    comparator:
+      label: no osteopenia
+  claim_id: PMC13803167.c17
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: zinc deficiency prevalence
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: osteopenia
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Absent 9% (4/47) >0.999 5% (1/19) 0.024 23% (8/35) 0.475 47% (7/15) > 0.999 Present 10% (9/87) 36% (8/22) 31% (17/55)
+      44% (8/18)
+  notes: Unadjusted at three months.
+  reported_stats:
+    read_from_figure: true
+    percent: 44
+    ref_percent: 47
+    p_value:
+      value: 0.999
+      relation: above
+  comparison:
+    type: two_group
+    comparator:
+      label: no osteopenia
+  claim_id: PMC13803167.c18
+  context_id: c2
+- subject:
+    kind: measured_outcome
+    label: zinc deficiency prevalence
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: sarcopenia
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Absent 8% (4/52) 0.766 14% (3/21) 0.277 13% (4/30) 0.045 33% (4/12) 0.469 Present 11% (9/82) 30% (6/20) 35% (21/60)
+      52% (11/21)
+  notes: Unadjusted at baseline.
+  reported_stats:
+    read_from_figure: true
+    percent: 11
+    ref_percent: 8
+    p_value: 0.766
+  comparison:
+    type: two_group
+    comparator:
+      label: no sarcopenia
+  claim_id: PMC13803167.c19
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: zinc deficiency prevalence
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: sarcopenia
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Absent 8% (4/52) 0.766 14% (3/21) 0.277 13% (4/30) 0.045 33% (4/12) 0.469 Present 11% (9/82) 30% (6/20) 35% (21/60)
+      52% (11/21)
+  notes: Unadjusted at baseline.
+  reported_stats:
+    read_from_figure: true
+    percent: 30
+    ref_percent: 14
+    p_value: 0.277
+  comparison:
+    type: two_group
+    comparator:
+      label: no sarcopenia
+  claim_id: PMC13803167.c20
+  context_id: c2
+- subject:
+    kind: measured_outcome
+    label: zinc deficiency prevalence
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: sarcopenia
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Absent 8% (4/52) 0.766 14% (3/21) 0.277 13% (4/30) 0.045 33% (4/12) 0.469 Present 11% (9/82) 30% (6/20) 35% (21/60)
+      52% (11/21)
+  notes: Unadjusted at three months.
+  reported_stats:
+    read_from_figure: true
+    percent: 35
+    ref_percent: 13
+    p_value: 0.045
+  comparison:
+    type: two_group
+    comparator:
+      label: no sarcopenia
+  claim_id: PMC13803167.c21
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: zinc deficiency prevalence
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: sarcopenia
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Absent 8% (4/52) 0.766 14% (3/21) 0.277 13% (4/30) 0.045 33% (4/12) 0.469 Present 11% (9/82) 30% (6/20) 35% (21/60)
+      52% (11/21)
+  notes: Unadjusted at three months.
+  reported_stats:
+    read_from_figure: true
+    percent: 52
+    ref_percent: 33
+    p_value: 0.469
+  comparison:
+    type: two_group
+    comparator:
+      label: no sarcopenia
+  claim_id: PMC13803167.c22
+  context_id: c2
+- subject:
+    kind: measured_outcome
+    label: zinc deficiency prevalence
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: albumin <3.5 g/dL
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Absent 9% (9/106) 0.470 10% (3/29) 0.011 17% (9/53) 0.009 29% (6/21) 0.014 Present 14% (4/28) 50% (6/12) 43% (16/37)
+      75% (9/12)
+  notes: Unadjusted at baseline.
+  reported_stats:
+    read_from_figure: true
+    percent: 14
+    ref_percent: 9
+    p_value: 0.47
+  comparison:
+    type: two_group
+    comparator:
+      label: albumin ≥3.5 g/dL
+  claim_id: PMC13803167.c23
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: zinc deficiency prevalence
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: albumin <3.5 g/dL
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Absent 9% (9/106) 0.470 10% (3/29) 0.011 17% (9/53) 0.009 29% (6/21) 0.014 Present 14% (4/28) 50% (6/12) 43% (16/37)
+      75% (9/12)
+  notes: Unadjusted at baseline.
+  reported_stats:
+    read_from_figure: true
+    percent: 50
+    ref_percent: 10
+    p_value: 0.011
+  comparison:
+    type: two_group
+    comparator:
+      label: albumin ≥3.5 g/dL
+  claim_id: PMC13803167.c24
+  context_id: c2
+- subject:
+    kind: measured_outcome
+    label: zinc deficiency prevalence
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: albumin <3.5 g/dL
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Absent 9% (9/106) 0.470 10% (3/29) 0.011 17% (9/53) 0.009 29% (6/21) 0.014 Present 14% (4/28) 50% (6/12) 43% (16/37)
+      75% (9/12)
+  notes: Unadjusted at three months.
+  reported_stats:
+    read_from_figure: true
+    percent: 43
+    ref_percent: 17
+    p_value: 0.009
+  comparison:
+    type: two_group
+    comparator:
+      label: albumin ≥3.5 g/dL
+  claim_id: PMC13803167.c25
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: zinc deficiency prevalence
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: albumin <3.5 g/dL
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Absent 9% (9/106) 0.470 10% (3/29) 0.011 17% (9/53) 0.009 29% (6/21) 0.014 Present 14% (4/28) 50% (6/12) 43% (16/37)
+      75% (9/12)
+  notes: Unadjusted at three months.
+  reported_stats:
+    read_from_figure: true
+    percent: 75
+    ref_percent: 29
+    p_value: 0.014
+  comparison:
+    type: two_group
+    comparator:
+      label: albumin ≥3.5 g/dL
+  claim_id: PMC13803167.c26
+  context_id: c2
+- subject:
+    kind: measured_outcome
+    label: zinc deficiency prevalence
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: CRP >1.0 mg/dL
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Absent 8% (7/88) 0.368 16% (3/19) 0.466 16% (9/56) 0.003 29% (5/17) 0.084 Present 13% (6/46) 27% (6/22) 47% (16/34)
+      63% (10/16)
+  notes: Unadjusted at baseline.
+  reported_stats:
+    read_from_figure: true
+    percent: 13
+    ref_percent: 8
+    p_value: 0.368
+  comparison:
+    type: two_group
+    comparator:
+      label: CRP ≤1.0 mg/dL
+  claim_id: PMC13803167.c27
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: zinc deficiency prevalence
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: CRP >1.0 mg/dL
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Absent 8% (7/88) 0.368 16% (3/19) 0.466 16% (9/56) 0.003 29% (5/17) 0.084 Present 13% (6/46) 27% (6/22) 47% (16/34)
+      63% (10/16)
+  notes: Unadjusted at baseline.
+  reported_stats:
+    read_from_figure: true
+    percent: 27
+    ref_percent: 16
+    p_value: 0.466
+  comparison:
+    type: two_group
+    comparator:
+      label: CRP ≤1.0 mg/dL
+  claim_id: PMC13803167.c28
+  context_id: c2
+- subject:
+    kind: measured_outcome
+    label: zinc deficiency prevalence
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: CRP >1.0 mg/dL
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Absent 8% (7/88) 0.368 16% (3/19) 0.466 16% (9/56) 0.003 29% (5/17) 0.084 Present 13% (6/46) 27% (6/22) 47% (16/34)
+      63% (10/16)
+  notes: Unadjusted at three months.
+  reported_stats:
+    read_from_figure: true
+    percent: 47
+    ref_percent: 16
+    p_value: 0.003
+  comparison:
+    type: two_group
+    comparator:
+      label: CRP ≤1.0 mg/dL
+  claim_id: PMC13803167.c29
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: zinc deficiency prevalence
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: CRP >1.0 mg/dL
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Absent 8% (7/88) 0.368 16% (3/19) 0.466 16% (9/56) 0.003 29% (5/17) 0.084 Present 13% (6/46) 27% (6/22) 47% (16/34)
+      63% (10/16)
+  notes: Unadjusted at three months.
+  reported_stats:
+    read_from_figure: true
+    percent: 63
+    ref_percent: 29
+    p_value: 0.084
+  comparison:
+    type: two_group
+    comparator:
+      label: CRP ≤1.0 mg/dL
+  claim_id: PMC13803167.c30
+  context_id: c2
+- subject:
+    kind: measured_outcome
+    label: zinc deficiency prevalence
+  predicate: not_associated_with
+  object:
+    kind: other
+    label: demographic, disease extent and weight strata
+    description: Sex, age groups, metastatic status and weight loss
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Sex Female 9% (6/67) >0.999 25% (4/16) 0.717 31% (15/49) 0.638 40% (4/10) 0.722 Male 10% (7/67) 20% (5/25) 24%
+      (10/41) 48% (11/23) Age ≤60 3% (1/33) 0.290 13% (1/8) 0.540 24% (7/29) 0.724 43% (3/7) 0.906 61-70 10% (4/41) 14% (2/14)
+      24% (6/25) 42% (5/12) ≥71 13% (8/60) 32% (6/19) 33% (12/36) 50% (7/14) Performance status 0 6% (2/34) 0.037 25% (4/16)
+      >0.999 14% (3/22) 0.015 29% (2/7) 0.005 1 7% (6/82) 21% (5/24) 25% (13/52) 32% (6/19) ≥2 28% (5/18) 0% (0/1) 56% (9/16)
+      100% (7/7) Disease extent Locally advanced 13% (3/24) 0.702 19% (3/16) >0.999 12% (2/17) 0.137 64% (7/11) 0.163 Metastatic
+      9% (10/110) 24% (6/25) 32% (23/73) 36% (8/22) Primary tumor Pancreatic cancer Head 20% (10/51) 0.005 - 24% (10/41) 0.638
+      - Body/tail 4% (3/83) - 31% (15/49) - Biliary tract cancer Gallbladder - 33% (3/9) 0.384 - 57% (4/7) 0.674 Non-gallbladder
+      - 19% (6/32) - 42% (11/26) Body weight loss Absent 3% (1/34) 0.183 13% (3/23) 0.147 27% (18/67) 0.790 38% (9/24) 0.239
+      Present 12% (12/100) 33% (6/18) 30% (7/23) 67% (6/9)
+  notes: Separate null comparisons, age ≤60, 61–70 or ≥71, female vs male, metastatic vs locally advanced, weight loss vs
+    none. Sex p>0.999.
+  reported_stats:
+    read_from_figure: true
+    age_p: 0.29
+    extent_p: 0.702
+    weight_loss_p: 0.183
+  comparison:
+    type: multi_level
+    comparator:
+      label: within-factor categories
+  claim_id: PMC13803167.c31
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: zinc deficiency prevalence
+  predicate: not_associated_with
+  object:
+    kind: other
+    label: demographic, disease extent and weight strata
+    description: Sex, age groups, metastatic status and weight loss
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Sex Female 9% (6/67) >0.999 25% (4/16) 0.717 31% (15/49) 0.638 40% (4/10) 0.722 Male 10% (7/67) 20% (5/25) 24%
+      (10/41) 48% (11/23) Age ≤60 3% (1/33) 0.290 13% (1/8) 0.540 24% (7/29) 0.724 43% (3/7) 0.906 61-70 10% (4/41) 14% (2/14)
+      24% (6/25) 42% (5/12) ≥71 13% (8/60) 32% (6/19) 33% (12/36) 50% (7/14) Performance status 0 6% (2/34) 0.037 25% (4/16)
+      >0.999 14% (3/22) 0.015 29% (2/7) 0.005 1 7% (6/82) 21% (5/24) 25% (13/52) 32% (6/19) ≥2 28% (5/18) 0% (0/1) 56% (9/16)
+      100% (7/7) Disease extent Locally advanced 13% (3/24) 0.702 19% (3/16) >0.999 12% (2/17) 0.137 64% (7/11) 0.163 Metastatic
+      9% (10/110) 24% (6/25) 32% (23/73) 36% (8/22) Primary tumor Pancreatic cancer Head 20% (10/51) 0.005 - 24% (10/41) 0.638
+      - Body/tail 4% (3/83) - 31% (15/49) - Biliary tract cancer Gallbladder - 33% (3/9) 0.384 - 57% (4/7) 0.674 Non-gallbladder
+      - 19% (6/32) - 42% (11/26) Body weight loss Absent 3% (1/34) 0.183 13% (3/23) 0.147 27% (18/67) 0.790 38% (9/24) 0.239
+      Present 12% (12/100) 33% (6/18) 30% (7/23) 67% (6/9)
+  notes: Separate null comparisons, age ≤60, 61–70 or ≥71, female vs male, metastatic vs locally advanced, weight loss vs
+    none. Extent p>0.999.
+  reported_stats:
+    read_from_figure: true
+    age_p: 0.54
+    sex_p: 0.717
+    weight_loss_p: 0.147
+  comparison:
+    type: multi_level
+    comparator:
+      label: within-factor categories
+  claim_id: PMC13803167.c32
+  context_id: c2
+- subject:
+    kind: measured_outcome
+    label: zinc deficiency prevalence
+  predicate: not_associated_with
+  object:
+    kind: other
+    label: demographic, disease extent and weight strata
+    description: Sex, age groups, metastatic status and weight loss
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Sex Female 9% (6/67) >0.999 25% (4/16) 0.717 31% (15/49) 0.638 40% (4/10) 0.722 Male 10% (7/67) 20% (5/25) 24%
+      (10/41) 48% (11/23) Age ≤60 3% (1/33) 0.290 13% (1/8) 0.540 24% (7/29) 0.724 43% (3/7) 0.906 61-70 10% (4/41) 14% (2/14)
+      24% (6/25) 42% (5/12) ≥71 13% (8/60) 32% (6/19) 33% (12/36) 50% (7/14) Performance status 0 6% (2/34) 0.037 25% (4/16)
+      >0.999 14% (3/22) 0.015 29% (2/7) 0.005 1 7% (6/82) 21% (5/24) 25% (13/52) 32% (6/19) ≥2 28% (5/18) 0% (0/1) 56% (9/16)
+      100% (7/7) Disease extent Locally advanced 13% (3/24) 0.702 19% (3/16) >0.999 12% (2/17) 0.137 64% (7/11) 0.163 Metastatic
+      9% (10/110) 24% (6/25) 32% (23/73) 36% (8/22) Primary tumor Pancreatic cancer Head 20% (10/51) 0.005 - 24% (10/41) 0.638
+      - Body/tail 4% (3/83) - 31% (15/49) - Biliary tract cancer Gallbladder - 33% (3/9) 0.384 - 57% (4/7) 0.674 Non-gallbladder
+      - 19% (6/32) - 42% (11/26) Body weight loss Absent 3% (1/34) 0.183 13% (3/23) 0.147 27% (18/67) 0.790 38% (9/24) 0.239
+      Present 12% (12/100) 33% (6/18) 30% (7/23) 67% (6/9)
+  notes: Separate null comparisons, age ≤60, 61–70 or ≥71, female vs male, metastatic vs locally advanced, weight loss vs
+    none.
+  reported_stats:
+    read_from_figure: true
+    age_p: 0.724
+    sex_p: 0.638
+    extent_p: 0.137
+    weight_loss_p: 0.79
+  comparison:
+    type: multi_level
+    comparator:
+      label: within-factor categories
+  claim_id: PMC13803167.c33
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: zinc deficiency prevalence
+  predicate: not_associated_with
+  object:
+    kind: other
+    label: demographic, disease extent and weight strata
+    description: Sex, age groups, metastatic status and weight loss
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Sex Female 9% (6/67) >0.999 25% (4/16) 0.717 31% (15/49) 0.638 40% (4/10) 0.722 Male 10% (7/67) 20% (5/25) 24%
+      (10/41) 48% (11/23) Age ≤60 3% (1/33) 0.290 13% (1/8) 0.540 24% (7/29) 0.724 43% (3/7) 0.906 61-70 10% (4/41) 14% (2/14)
+      24% (6/25) 42% (5/12) ≥71 13% (8/60) 32% (6/19) 33% (12/36) 50% (7/14) Performance status 0 6% (2/34) 0.037 25% (4/16)
+      >0.999 14% (3/22) 0.015 29% (2/7) 0.005 1 7% (6/82) 21% (5/24) 25% (13/52) 32% (6/19) ≥2 28% (5/18) 0% (0/1) 56% (9/16)
+      100% (7/7) Disease extent Locally advanced 13% (3/24) 0.702 19% (3/16) >0.999 12% (2/17) 0.137 64% (7/11) 0.163 Metastatic
+      9% (10/110) 24% (6/25) 32% (23/73) 36% (8/22) Primary tumor Pancreatic cancer Head 20% (10/51) 0.005 - 24% (10/41) 0.638
+      - Body/tail 4% (3/83) - 31% (15/49) - Biliary tract cancer Gallbladder - 33% (3/9) 0.384 - 57% (4/7) 0.674 Non-gallbladder
+      - 19% (6/32) - 42% (11/26) Body weight loss Absent 3% (1/34) 0.183 13% (3/23) 0.147 27% (18/67) 0.790 38% (9/24) 0.239
+      Present 12% (12/100) 33% (6/18) 30% (7/23) 67% (6/9)
+  notes: Separate null comparisons, age ≤60, 61–70 or ≥71, female vs male, metastatic vs locally advanced, weight loss vs
+    none.
+  reported_stats:
+    read_from_figure: true
+    age_p: 0.906
+    sex_p: 0.722
+    extent_p: 0.163
+    weight_loss_p: 0.239
+  comparison:
+    type: multi_level
+    comparator:
+      label: within-factor categories
+  claim_id: PMC13803167.c34
+  context_id: c2
+- subject:
+    kind: measured_outcome
+    label: serum zinc concentration
+  predicate: positively_associated_with
+  object:
+    kind: protein
+    label: albumin (ALB)
+    id: ENSG00000163631
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure S2A
+    quote: At 3 months in APC, serum zinc concentrations correlated positively with albumin (Spearman's ρ = 0.530, p < 0.001;
+      Supplementary Figure S2A) and inversely with CRP (ρ = −0.457, p < 0.001; Supplementary Figure S2B).
+  notes: At three months. Redistribution in inflammation and depletion cannot be distinguished.
+  reported_stats:
+    spearman_rho: 0.53
+    p_value:
+      value: 0.001
+      relation: below
+  comparison:
+    type: continuous
+  claim_id: PMC13803167.c35
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: serum zinc concentration
+  predicate: negatively_associated_with
+  object:
+    kind: protein
+    label: CRP
+    id: ENSG00000132693
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure S2B
+    quote: At 3 months in APC, serum zinc concentrations correlated positively with albumin (Spearman's ρ = 0.530, p < 0.001;
+      Supplementary Figure S2A) and inversely with CRP (ρ = −0.457, p < 0.001; Supplementary Figure S2B).
+  notes: At three months. Redistribution in inflammation and depletion cannot be distinguished.
+  reported_stats:
+    spearman_rho: -0.457
+    p_value:
+      value: 0.001
+      relation: below
+  comparison:
+    type: continuous
+  claim_id: PMC13803167.c36
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: serum zinc concentration
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: modified FOLFIRINOX
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure S2C
+    quote: Serum zinc concentrations did not differ significantly between modified FOLFIRINOX and gemcitabine-based regimens
+      as first-line chemotherapy (Mann-Whitney U test, p = 0.446; Fisher's exact test for zinc deficiency, p = 0.804; Supplementary
+      Figure S2C).
+  notes: Mann–Whitney. First-line regimen may differ from current treatment at three months.
+  reported_stats:
+    read_from_figure: true
+    n: 31
+    ref_n: 58
+    p_value: 0.446
+  comparison:
+    type: two_group
+    comparator:
+      label: gemcitabine based
+  claim_id: PMC13803167.c37
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: zinc deficiency prevalence
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: modified FOLFIRINOX
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure S2C
+    quote: Serum zinc concentrations did not differ significantly between modified FOLFIRINOX and gemcitabine-based regimens
+      as first-line chemotherapy (Mann-Whitney U test, p = 0.446; Fisher's exact test for zinc deficiency, p = 0.804; Supplementary
+      Figure S2C).
+  notes: Fisher. First-line regimen may differ from current treatment at three months.
+  reported_stats:
+    read_from_figure: true
+    n: 31
+    ref_n: 58
+    p_value: 0.804
+    deficient: 9
+    ref_deficient: 15
+  comparison:
+    type: two_group
+    comparator:
+      label: gemcitabine based
+  claim_id: PMC13803167.c38
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: serum zinc concentration
+  predicate: positively_associated_with
+  object:
+    kind: protein
+    label: albumin (ALB)
+    id: ENSG00000163631
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure S2D
+    quote: In BTC, serum zinc concentrations correlated positively with albumin (ρ = 0.661, p < 0.001; Supplementary Figure
+      S2D) and inversely with CRP (ρ = −0.493, p = 0.0036; Supplementary Figure S2E).
+  notes: At three months. Redistribution in inflammation and depletion cannot be distinguished.
+  reported_stats:
+    spearman_rho: 0.661
+    p_value:
+      value: 0.001
+      relation: below
+  comparison:
+    type: continuous
+  claim_id: PMC13803167.c39
+  context_id: c2
+- subject:
+    kind: measured_outcome
+    label: serum zinc concentration
+  predicate: negatively_associated_with
+  object:
+    kind: protein
+    label: CRP
+    id: ENSG00000132693
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure S2E
+    quote: In BTC, serum zinc concentrations correlated positively with albumin (ρ = 0.661, p < 0.001; Supplementary Figure
+      S2D) and inversely with CRP (ρ = −0.493, p = 0.0036; Supplementary Figure S2E).
+  notes: At three months. Redistribution in inflammation and depletion cannot be distinguished.
+  reported_stats:
+    spearman_rho: -0.493
+    p_value: 0.0036
+  comparison:
+    type: continuous
+  claim_id: PMC13803167.c40
+  context_id: c2
+- subject:
+    kind: measured_outcome
+    label: serum zinc concentration
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: gemcitabine, cisplatin and S-1
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure S2F
+    quote: Serum zinc concentrations did not differ significantly according to first-line chemotherapy regimen between patients
+      receiving gemcitabine, cisplatin, and S-1 (triplet therapy) and those receiving gemcitabine plus cisplatin or gemcitabine
+      alone (doublet/singlet therapy) (Mann-Whitney U test, p = 0.304; Fisher's exact test for zinc deficiency, p = 0.491;
+      Supplementary Figure S2F).
+  notes: Mann–Whitney. First-line regimen may differ from current treatment at three months.
+  reported_stats:
+    read_from_figure: true
+    n: 16
+    ref_n: 17
+    p_value: 0.304
+  comparison:
+    type: two_group
+    comparator:
+      label: gemcitabine with or without cisplatin
+  claim_id: PMC13803167.c41
+  context_id: c2
+- subject:
+    kind: measured_outcome
+    label: zinc deficiency prevalence
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: gemcitabine, cisplatin and S-1
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure S2F
+    quote: Serum zinc concentrations did not differ significantly according to first-line chemotherapy regimen between patients
+      receiving gemcitabine, cisplatin, and S-1 (triplet therapy) and those receiving gemcitabine plus cisplatin or gemcitabine
+      alone (doublet/singlet therapy) (Mann-Whitney U test, p = 0.304; Fisher's exact test for zinc deficiency, p = 0.491;
+      Supplementary Figure S2F).
+  notes: Fisher. First-line regimen may differ from current treatment at three months.
+  reported_stats:
+    read_from_figure: true
+    n: 16
+    ref_n: 17
+    p_value: 0.491
+    deficient: 6
+    ref_deficient: 9
+  comparison:
+    type: two_group
+    comparator:
+      label: gemcitabine with or without cisplatin
+  claim_id: PMC13803167.c42
+  context_id: c2
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  object:
+    kind: disease
+    label: pancreatic ductal adenocarcinoma
+    id: MONDO:0005184
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1a
+    quote: The median OS from baseline was 11.0 months (95% CI, 8.5-12.2) in patients with APC and 11.2 months (95% CI, 6.7-16.5)
+      in those with BTC, with no difference between the two cancer types (p = 0.851; Figure 1a).
+  notes: Log rank, 95% intervals. From diagnosis.
+  reported_stats:
+    median_months: 11.0
+    ref_months: 11.2
+    ci:
+      low: 8.5
+      high: 12.2
+      level: 95
+    ref_lower: 6.7
+    ref_upper: 16.5
+    p_value: 0.851
+  comparison:
+    type: two_group
+    comparator:
+      kind: disease
+      label: biliary tract cancer
+      id: MONDO:0003060
+  claim_id: PMC13803167.c43
+  context_id: c3
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  object:
+    kind: disease
+    label: pancreatic ductal adenocarcinoma
+    id: MONDO:0005184
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2a
+    quote: Among patients who survived to the 3-month landmark, the median subsequent OS was 10.5 months (95% CI, 8.5-13.4)
+      in APC and 10.4 months (95% CI, 3.9-13.7) in BTC, with no significant difference between the two cancer types (p = 0.511;
+      Figure 2a).
+  notes: Log rank, 95% intervals. From three-month landmark.
+  reported_stats:
+    median_months: 10.5
+    ref_months: 10.4
+    ci:
+      low: 8.5
+      high: 13.4
+      level: 95
+    ref_lower: 3.9
+    ref_upper: 13.7
+    p_value: 0.511
+  comparison:
+    type: two_group
+    comparator:
+      kind: disease
+      label: biliary tract cancer
+      id: MONDO:0003060
+  claim_id: PMC13803167.c44
+  context_id: c3
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: male sex
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Female 67 11.8 m (8.3 to 14.3) 0.200 16 9.2 m (2.0 to 15.1) 0.916 Male 67 10.5 m (7.0 to 12.1) 25 13.2 m (6.7 to
+      17.4)
+  notes: Unadjusted log-rank from diagnosis.
+  reported_stats:
+    read_from_figure: true
+    n: 67
+    median_months: 10.5
+    ref_n: 67
+    ref_months: 11.8
+    p_value: 0.2
+  comparison:
+    type: two_group
+    comparator:
+      label: female sex
+  claim_id: PMC13803167.c45
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: male sex
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Female 67 11.8 m (8.3 to 14.3) 0.200 16 9.2 m (2.0 to 15.1) 0.916 Male 67 10.5 m (7.0 to 12.1) 25 13.2 m (6.7 to
+      17.4)
+  notes: Unadjusted log-rank from diagnosis.
+  reported_stats:
+    read_from_figure: true
+    n: 25
+    median_months: 13.2
+    ref_n: 16
+    ref_months: 9.2
+    p_value: 0.916
+  comparison:
+    type: two_group
+    comparator:
+      label: female sex
+  claim_id: PMC13803167.c46
+  context_id: c2
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: male sex
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Female 49 11.1 m (8.1 to 15.4) 0.590 10 11.3 m (3.3 to 22.2) 0.206 Male 41 10.3 m (7.8 to 15.6) 23 10.2 m (3.7
+      to 13.7)
+  notes: Unadjusted log-rank from three-month landmark.
+  reported_stats:
+    read_from_figure: true
+    n: 41
+    median_months: 10.3
+    ref_n: 49
+    ref_months: 11.1
+    p_value: 0.59
+  comparison:
+    type: two_group
+    comparator:
+      label: female sex
+  claim_id: PMC13803167.c47
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: male sex
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Female 49 11.1 m (8.1 to 15.4) 0.590 10 11.3 m (3.3 to 22.2) 0.206 Male 41 10.3 m (7.8 to 15.6) 23 10.2 m (3.7
+      to 13.7)
+  notes: Unadjusted log-rank from three-month landmark.
+  reported_stats:
+    read_from_figure: true
+    n: 23
+    median_months: 10.2
+    ref_n: 10
+    ref_months: 11.3
+    p_value: 0.206
+  comparison:
+    type: two_group
+    comparator:
+      label: female sex
+  claim_id: PMC13803167.c48
+  context_id: c2
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: age 61–70
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: ≤60 33 12.1 m (10.3 to 18.5) Ref 8 14.8 m (5.7 to 23.3) Ref 61-70 41 12.1 m (8.4 to 16.4) 0.256 14 10.5 m (6.3
+      to 16.5) 0.697
+  notes: Unadjusted log-rank from diagnosis.
+  reported_stats:
+    read_from_figure: true
+    n: 41
+    median_months: 12.1
+    ref_n: 33
+    ref_months: 12.1
+    p_value: 0.256
+  comparison:
+    type: two_group
+    comparator:
+      label: age ≤60
+  claim_id: PMC13803167.c49
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: age 61–70
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: ≤60 33 12.1 m (10.3 to 18.5) Ref 8 14.8 m (5.7 to 23.3) Ref 61-70 41 12.1 m (8.4 to 16.4) 0.256 14 10.5 m (6.3
+      to 16.5) 0.697
+  notes: Unadjusted log-rank from diagnosis.
+  reported_stats:
+    read_from_figure: true
+    n: 14
+    median_months: 10.5
+    ref_n: 8
+    ref_months: 14.8
+    p_value: 0.697
+  comparison:
+    type: two_group
+    comparator:
+      label: age ≤60
+  claim_id: PMC13803167.c50
+  context_id: c2
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: age 61–70
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: ≤60 29 9.1 m (6.6 to 15.5) Ref 7 13.1 m (2.7 to 20.3) Ref 61-70 25 15.6 m (10.2 to 19.8) 0.575 12 8.0 m (3.3 to
+      17.0) 0.713
+  notes: Unadjusted log-rank from three-month landmark.
+  reported_stats:
+    read_from_figure: true
+    n: 25
+    median_months: 15.6
+    ref_n: 29
+    ref_months: 9.1
+    p_value: 0.575
+  comparison:
+    type: two_group
+    comparator:
+      label: age ≤60
+  claim_id: PMC13803167.c51
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: age 61–70
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: ≤60 29 9.1 m (6.6 to 15.5) Ref 7 13.1 m (2.7 to 20.3) Ref 61-70 25 15.6 m (10.2 to 19.8) 0.575 12 8.0 m (3.3 to
+      17.0) 0.713
+  notes: Unadjusted log-rank from three-month landmark.
+  reported_stats:
+    read_from_figure: true
+    n: 12
+    median_months: 8.0
+    ref_n: 7
+    ref_months: 13.1
+    p_value: 0.713
+  comparison:
+    type: two_group
+    comparator:
+      label: age ≤60
+  claim_id: PMC13803167.c52
+  context_id: c2
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: age ≥71
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: ≤60 33 12.1 m (10.3 to 18.5) Ref 8 14.8 m (5.7 to 23.3) Ref 61-70 41 12.1 m (8.4 to 16.4) 0.256 14 10.5 m (6.3
+      to 16.5) 0.697 ≥71 60 7.0 m (4.8 to 11.0) 0.022 19 11.5 m (6.1 to 19.0) 0.930
+  notes: Unadjusted log-rank from diagnosis.
+  reported_stats:
+    read_from_figure: true
+    n: 60
+    median_months: 7.0
+    ref_n: 33
+    ref_months: 12.1
+    p_value: 0.022
+  comparison:
+    type: two_group
+    comparator:
+      label: age ≤60
+  claim_id: PMC13803167.c53
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: age ≥71
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: ≤60 33 12.1 m (10.3 to 18.5) Ref 8 14.8 m (5.7 to 23.3) Ref 61-70 41 12.1 m (8.4 to 16.4) 0.256 14 10.5 m (6.3
+      to 16.5) 0.697 ≥71 60 7.0 m (4.8 to 11.0) 0.022 19 11.5 m (6.1 to 19.0) 0.930
+  notes: Unadjusted log-rank from diagnosis.
+  reported_stats:
+    read_from_figure: true
+    n: 19
+    median_months: 11.5
+    ref_n: 8
+    ref_months: 14.8
+    p_value: 0.93
+  comparison:
+    type: two_group
+    comparator:
+      label: age ≤60
+  claim_id: PMC13803167.c54
+  context_id: c2
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: age ≥71
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: ≤60 29 9.1 m (6.6 to 15.5) Ref 7 13.1 m (2.7 to 20.3) Ref 61-70 25 15.6 m (10.2 to 19.8) 0.575 12 8.0 m (3.3 to
+      17.0) 0.713 ≥71 36 9.1 m (5.5 to 13.8) 0.575 14 12.9 m (3.5 to 18.0) 0.757
+  notes: Unadjusted log-rank from three-month landmark.
+  reported_stats:
+    read_from_figure: true
+    n: 36
+    median_months: 9.1
+    ref_n: 29
+    ref_months: 9.1
+    p_value: 0.575
+  comparison:
+    type: two_group
+    comparator:
+      label: age ≤60
+  claim_id: PMC13803167.c55
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: age ≥71
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: ≤60 29 9.1 m (6.6 to 15.5) Ref 7 13.1 m (2.7 to 20.3) Ref 61-70 25 15.6 m (10.2 to 19.8) 0.575 12 8.0 m (3.3 to
+      17.0) 0.713 ≥71 36 9.1 m (5.5 to 13.8) 0.575 14 12.9 m (3.5 to 18.0) 0.757
+  notes: Unadjusted log-rank from three-month landmark.
+  reported_stats:
+    read_from_figure: true
+    n: 14
+    median_months: 12.9
+    ref_n: 7
+    ref_months: 13.1
+    p_value: 0.757
+  comparison:
+    type: two_group
+    comparator:
+      label: age ≤60
+  claim_id: PMC13803167.c56
+  context_id: c2
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: performance status 1
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: 0 34 14.3 m (11.4 to 18.6) Ref 16 12.4 m (6.3 to 17.4) Ref 1 82 10.3 m (8.2 to 12.1) 0.064 24 11.0 m (6.5 to 16.6)
+      0.908
+  notes: Unadjusted log-rank from diagnosis.
+  reported_stats:
+    read_from_figure: true
+    n: 82
+    median_months: 10.3
+    ref_n: 34
+    ref_months: 14.3
+    p_value: 0.064
+  comparison:
+    type: two_group
+    comparator:
+      label: performance status 0
+  claim_id: PMC13803167.c57
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: performance status 1
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: 0 34 14.3 m (11.4 to 18.6) Ref 16 12.4 m (6.3 to 17.4) Ref 1 82 10.3 m (8.2 to 12.1) 0.064 24 11.0 m (6.5 to 16.6)
+      0.908
+  notes: Unadjusted log-rank from diagnosis.
+  reported_stats:
+    read_from_figure: true
+    n: 24
+    median_months: 11.0
+    ref_n: 16
+    ref_months: 12.4
+    p_value: 0.908
+  comparison:
+    type: two_group
+    comparator:
+      label: performance status 0
+  claim_id: PMC13803167.c58
+  context_id: c2
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: performance status 1
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 0 22 18.5 m (11.3 to 22.8) Ref 7 8.5 m (6.3 to 16.1) Ref 1 52 10.3 m (8.0 to 13.8) 0.016 19 13.6 m (10.2 to 18.8)
+      0.482
+  notes: Unadjusted log-rank from three-month landmark.
+  reported_stats:
+    read_from_figure: true
+    n: 52
+    median_months: 10.3
+    ref_n: 22
+    ref_months: 18.5
+    p_value: 0.016
+  comparison:
+    type: two_group
+    comparator:
+      label: performance status 0
+  claim_id: PMC13803167.c59
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: performance status 1
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 0 22 18.5 m (11.3 to 22.8) Ref 7 8.5 m (6.3 to 16.1) Ref 1 52 10.3 m (8.0 to 13.8) 0.016 19 13.6 m (10.2 to 18.8)
+      0.482
+  notes: Unadjusted log-rank from three-month landmark.
+  reported_stats:
+    read_from_figure: true
+    n: 19
+    median_months: 13.6
+    ref_n: 7
+    ref_months: 8.5
+    p_value: 0.482
+  comparison:
+    type: two_group
+    comparator:
+      label: performance status 0
+  claim_id: PMC13803167.c60
+  context_id: c2
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: performance status ≥2
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: 0 34 14.3 m (11.4 to 18.6) Ref 16 12.4 m (6.3 to 17.4) Ref 1 82 10.3 m (8.2 to 12.1) 0.064 24 11.0 m (6.5 to 16.6)
+      0.908 ≥2 18 2.9 m (2.4 to 5.0) <0.001 1 1.8 m 0.012
+  notes: Unadjusted log-rank from diagnosis.
+  reported_stats:
+    read_from_figure: true
+    n: 18
+    median_months: 2.9
+    ref_n: 34
+    ref_months: 14.3
+    p_value:
+      value: 0.001
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: performance status 0
+  claim_id: PMC13803167.c61
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: performance status ≥2
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: 0 34 14.3 m (11.4 to 18.6) Ref 16 12.4 m (6.3 to 17.4) Ref 1 82 10.3 m (8.2 to 12.1) 0.064 24 11.0 m (6.5 to 16.6)
+      0.908 ≥2 18 2.9 m (2.4 to 5.0) <0.001 1 1.8 m 0.012
+  notes: Unadjusted log-rank from diagnosis.
+  reported_stats:
+    read_from_figure: true
+    n: 1
+    median_months: 1.8
+    ref_n: 16
+    ref_months: 12.4
+    p_value: 0.012
+  comparison:
+    type: two_group
+    comparator:
+      label: performance status 0
+  claim_id: PMC13803167.c62
+  context_id: c2
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: performance status ≥2
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 0 22 18.5 m (11.3 to 22.8) Ref 7 8.5 m (6.3 to 16.1) Ref 1 52 10.3 m (8.0 to 13.8) 0.016 19 13.6 m (10.2 to 18.8)
+      0.482 ≥2 16 3.3 m (2.0 to 6.3) 0.001 7 3.7 m (2.3 to 3.9) <0.001
+  notes: Unadjusted log-rank from three-month landmark.
+  reported_stats:
+    read_from_figure: true
+    n: 16
+    median_months: 3.3
+    ref_n: 22
+    ref_months: 18.5
+    p_value: 0.001
+  comparison:
+    type: two_group
+    comparator:
+      label: performance status 0
+  claim_id: PMC13803167.c63
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: performance status ≥2
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 0 22 18.5 m (11.3 to 22.8) Ref 7 8.5 m (6.3 to 16.1) Ref 1 52 10.3 m (8.0 to 13.8) 0.016 19 13.6 m (10.2 to 18.8)
+      0.482 ≥2 16 3.3 m (2.0 to 6.3) 0.001 7 3.7 m (2.3 to 3.9) <0.001
+  notes: Unadjusted log-rank from three-month landmark.
+  reported_stats:
+    read_from_figure: true
+    n: 7
+    median_months: 3.7
+    ref_n: 7
+    ref_months: 8.5
+    p_value:
+      value: 0.001
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: performance status 0
+  claim_id: PMC13803167.c64
+  context_id: c2
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: metastatic disease
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Locally advanced 24 15.2 m (9.3 to 24.1) 0.042 16 13.3 m (6.9 to 16.6) 0.691 Metastatic 110 9.9 m (7.3 to 11.4)
+      25 10.8 m (6.4 to 19.0)
+  notes: Unadjusted log-rank from diagnosis.
+  reported_stats:
+    read_from_figure: true
+    n: 110
+    median_months: 9.9
+    ref_n: 24
+    ref_months: 15.2
+    p_value: 0.042
+  comparison:
+    type: two_group
+    comparator:
+      label: locally advanced disease
+  claim_id: PMC13803167.c65
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: metastatic disease
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Locally advanced 24 15.2 m (9.3 to 24.1) 0.042 16 13.3 m (6.9 to 16.6) 0.691 Metastatic 110 9.9 m (7.3 to 11.4)
+      25 10.8 m (6.4 to 19.0)
+  notes: Unadjusted log-rank from diagnosis.
+  reported_stats:
+    read_from_figure: true
+    n: 25
+    median_months: 10.8
+    ref_n: 16
+    ref_months: 13.3
+    p_value: 0.691
+  comparison:
+    type: two_group
+    comparator:
+      label: locally advanced disease
+  claim_id: PMC13803167.c66
+  context_id: c2
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: metastatic disease
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Locally advanced 17 16.9 m (6.3 to 23.3) 0.253 11 13.1 m (3.9 to 17.0) 0.574 Metastatic 73 9.2 m (8.0 to 12.4)
+      22 9.2 m (3.5 to 16.1)
+  notes: Unadjusted log-rank from three-month landmark.
+  reported_stats:
+    read_from_figure: true
+    n: 73
+    median_months: 9.2
+    ref_n: 17
+    ref_months: 16.9
+    p_value: 0.253
+  comparison:
+    type: two_group
+    comparator:
+      label: locally advanced disease
+  claim_id: PMC13803167.c67
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: metastatic disease
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Locally advanced 17 16.9 m (6.3 to 23.3) 0.253 11 13.1 m (3.9 to 17.0) 0.574 Metastatic 73 9.2 m (8.0 to 12.4)
+      22 9.2 m (3.5 to 16.1)
+  notes: Unadjusted log-rank from three-month landmark.
+  reported_stats:
+    read_from_figure: true
+    n: 22
+    median_months: 9.2
+    ref_n: 11
+    ref_months: 13.1
+    p_value: 0.574
+  comparison:
+    type: two_group
+    comparator:
+      label: locally advanced disease
+  claim_id: PMC13803167.c68
+  context_id: c2
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: body or tail primary
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Head 51 14.6 m (11.4 to 20.7) <0.001 - Body/tail 83 8.4 m (6.0 to 10.5) -
+  notes: Unadjusted log-rank from diagnosis.
+  reported_stats:
+    read_from_figure: true
+    n: 83
+    median_months: 8.4
+    ref_n: 51
+    ref_months: 14.6
+    p_value:
+      value: 0.001
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: pancreatic head
+  claim_id: PMC13803167.c69
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: body or tail primary
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Head 41 12.4 m (9.2 to 18.4) 0.018 - Body/Tail 49 8.8 m (6.5 to 11.1) -
+  notes: Unadjusted log-rank from three-month landmark.
+  reported_stats:
+    read_from_figure: true
+    n: 49
+    median_months: 8.8
+    ref_n: 41
+    ref_months: 12.4
+    p_value: 0.018
+  comparison:
+    type: two_group
+    comparator:
+      label: pancreatic head
+  claim_id: PMC13803167.c70
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: gallbladder primary
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Gallbladder - 9 6.4 m (1.8 to 13.4) 0.073 Non-gallbladder - 32 14.2 m (6.9 to 17.4)
+  notes: Unadjusted log-rank from diagnosis.
+  reported_stats:
+    read_from_figure: true
+    n: 9
+    median_months: 6.4
+    ref_n: 32
+    ref_months: 14.2
+    p_value: 0.073
+  comparison:
+    type: two_group
+    comparator:
+      label: non-gallbladder primary
+  claim_id: PMC13803167.c71
+  context_id: c2
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: gallbladder primary
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Gallbladder - 7 3.5 m (2.3 to 10.4) 0.124 Non-gallbladder - 26 13.3 m (3.9 to 16.1)
+  notes: Unadjusted log-rank from three-month landmark.
+  reported_stats:
+    read_from_figure: true
+    n: 7
+    median_months: 3.5
+    ref_n: 26
+    ref_months: 13.3
+    p_value: 0.124
+  comparison:
+    type: two_group
+    comparator:
+      label: non-gallbladder primary
+  claim_id: PMC13803167.c72
+  context_id: c2
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: weight loss
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Absent 34 11.5 m (9.6 to 15.2) 0.447 23 10.2 m (6.5 to 16.6) 0.734 Present 100 9.2 m (7.0 to 12.1) 18 12.3 m (6.4
+      to 17.4)
+  notes: Unadjusted log-rank from diagnosis.
+  reported_stats:
+    read_from_figure: true
+    n: 100
+    median_months: 9.2
+    ref_n: 34
+    ref_months: 11.5
+    p_value: 0.447
+  comparison:
+    type: two_group
+    comparator:
+      label: no weight loss
+  claim_id: PMC13803167.c73
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: weight loss
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Absent 34 11.5 m (9.6 to 15.2) 0.447 23 10.2 m (6.5 to 16.6) 0.734 Present 100 9.2 m (7.0 to 12.1) 18 12.3 m (6.4
+      to 17.4)
+  notes: Unadjusted log-rank from diagnosis.
+  reported_stats:
+    read_from_figure: true
+    n: 18
+    median_months: 12.3
+    ref_n: 23
+    ref_months: 10.2
+    p_value: 0.734
+  comparison:
+    type: two_group
+    comparator:
+      label: no weight loss
+  claim_id: PMC13803167.c74
+  context_id: c2
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: weight loss
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Absent 67 10.3 m (8.0 to 13.8) 0.681 24 13.6 m (8.2 to 17.9) 0.001 Present 23 12.4 m (5.5 to 16.9) 9 3.7 m (3.4
+      to 12.1)
+  notes: Unadjusted log-rank from three-month landmark.
+  reported_stats:
+    read_from_figure: true
+    n: 23
+    median_months: 12.4
+    ref_n: 67
+    ref_months: 10.3
+    p_value: 0.681
+  comparison:
+    type: two_group
+    comparator:
+      label: no weight loss
+  claim_id: PMC13803167.c75
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: weight loss
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Absent 67 10.3 m (8.0 to 13.8) 0.681 24 13.6 m (8.2 to 17.9) 0.001 Present 23 12.4 m (5.5 to 16.9) 9 3.7 m (3.4
+      to 12.1)
+  notes: Unadjusted log-rank from three-month landmark.
+  reported_stats:
+    read_from_figure: true
+    n: 9
+    median_months: 3.7
+    ref_n: 24
+    ref_months: 13.6
+    p_value: 0.001
+  comparison:
+    type: two_group
+    comparator:
+      label: no weight loss
+  claim_id: PMC13803167.c76
+  context_id: c2
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: osteopenia
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Absent 47 13.4 m (10.3 to 18.5) 0.017 19 13.2 m (6.4 to 16.6) 0.570 Present 87 8.6 m (5.6 to 11.8) 22 10.5 m (6.4
+      to 19.0)
+  notes: Unadjusted log-rank from diagnosis.
+  reported_stats:
+    read_from_figure: true
+    n: 87
+    median_months: 8.6
+    ref_n: 47
+    ref_months: 13.4
+    p_value: 0.017
+  comparison:
+    type: two_group
+    comparator:
+      label: no osteopenia
+  claim_id: PMC13803167.c77
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: osteopenia
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Absent 47 13.4 m (10.3 to 18.5) 0.017 19 13.2 m (6.4 to 16.6) 0.570 Present 87 8.6 m (5.6 to 11.8) 22 10.5 m (6.4
+      to 19.0)
+  notes: Unadjusted log-rank from diagnosis.
+  reported_stats:
+    read_from_figure: true
+    n: 22
+    median_months: 10.5
+    ref_n: 19
+    ref_months: 13.2
+    p_value: 0.57
+  comparison:
+    type: two_group
+    comparator:
+      label: no osteopenia
+  claim_id: PMC13803167.c78
+  context_id: c2
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: osteopenia
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Absent 35 11.6 m (8.0 to 18.4) 0.211 15 10.2 m (3.2 to 13.6) 0.570 Present 55 9.2 m (6.6 to 13.8) 18 11.3 m (3.9
+      to 16.1)
+  notes: Unadjusted log-rank from three-month landmark.
+  reported_stats:
+    read_from_figure: true
+    n: 55
+    median_months: 9.2
+    ref_n: 35
+    ref_months: 11.6
+    p_value: 0.211
+  comparison:
+    type: two_group
+    comparator:
+      label: no osteopenia
+  claim_id: PMC13803167.c79
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: osteopenia
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Absent 35 11.6 m (8.0 to 18.4) 0.211 15 10.2 m (3.2 to 13.6) 0.570 Present 55 9.2 m (6.6 to 13.8) 18 11.3 m (3.9
+      to 16.1)
+  notes: Unadjusted log-rank from three-month landmark.
+  reported_stats:
+    read_from_figure: true
+    n: 18
+    median_months: 11.3
+    ref_n: 15
+    ref_months: 10.2
+    p_value: 0.57
+  comparison:
+    type: two_group
+    comparator:
+      label: no osteopenia
+  claim_id: PMC13803167.c80
+  context_id: c2
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: sarcopenia
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Absent 52 11.4 m (8.4 to 13.3) 0.667 21 16.1 m (6.9 to 19.1) 0.402 Present 82 9.4 m (7.0 to 13.4) 20 7.5 m (5.7
+      to 15.1)
+  notes: Unadjusted log-rank from diagnosis.
+  reported_stats:
+    read_from_figure: true
+    n: 82
+    median_months: 9.4
+    ref_n: 52
+    ref_months: 11.4
+    p_value: 0.667
+  comparison:
+    type: two_group
+    comparator:
+      label: no sarcopenia
+  claim_id: PMC13803167.c81
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: sarcopenia
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Absent 52 11.4 m (8.4 to 13.3) 0.667 21 16.1 m (6.9 to 19.1) 0.402 Present 82 9.4 m (7.0 to 13.4) 20 7.5 m (5.7
+      to 15.1)
+  notes: Unadjusted log-rank from diagnosis.
+  reported_stats:
+    read_from_figure: true
+    n: 20
+    median_months: 7.5
+    ref_n: 21
+    ref_months: 16.1
+    p_value: 0.402
+  comparison:
+    type: two_group
+    comparator:
+      label: no sarcopenia
+  claim_id: PMC13803167.c82
+  context_id: c2
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: sarcopenia
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Absent 30 11.1 m (8.4 to 15.6) 0.875 12 14.9 m (7.8 to 18.8) 0.290 Present 60 10.3 m (7.5 to 15.6) 21 6.3 m (3.4
+      to 12.1)
+  notes: Unadjusted log-rank from three-month landmark.
+  reported_stats:
+    read_from_figure: true
+    n: 60
+    median_months: 10.3
+    ref_n: 30
+    ref_months: 11.1
+    p_value: 0.875
+  comparison:
+    type: two_group
+    comparator:
+      label: no sarcopenia
+  claim_id: PMC13803167.c83
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: sarcopenia
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Absent 30 11.1 m (8.4 to 15.6) 0.875 12 14.9 m (7.8 to 18.8) 0.290 Present 60 10.3 m (7.5 to 15.6) 21 6.3 m (3.4
+      to 12.1)
+  notes: Unadjusted log-rank from three-month landmark.
+  reported_stats:
+    read_from_figure: true
+    n: 21
+    median_months: 6.3
+    ref_n: 12
+    ref_months: 14.9
+    p_value: 0.29
+  comparison:
+    type: two_group
+    comparator:
+      label: no sarcopenia
+  claim_id: PMC13803167.c84
+  context_id: c2
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: albumin <3.5 g/dL
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Absent 106 11.4 m (9.2 to 13.4) 0.269 29 13.4 m (8.1 to 19.1) 0.003 Present 28 8.0 m (3.3 to 11.0) 12 6.2 m (1.9
+      to 15.1)
+  notes: Unadjusted log-rank from diagnosis.
+  reported_stats:
+    read_from_figure: true
+    n: 28
+    median_months: 8.0
+    ref_n: 106
+    ref_months: 11.4
+    p_value: 0.269
+  comparison:
+    type: two_group
+    comparator:
+      label: albumin ≥3.5 g/dL
+  claim_id: PMC13803167.c85
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: albumin <3.5 g/dL
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Absent 106 11.4 m (9.2 to 13.4) 0.269 29 13.4 m (8.1 to 19.1) 0.003 Present 28 8.0 m (3.3 to 11.0) 12 6.2 m (1.9
+      to 15.1)
+  notes: Unadjusted log-rank from diagnosis.
+  reported_stats:
+    read_from_figure: true
+    n: 12
+    median_months: 6.2
+    ref_n: 29
+    ref_months: 13.4
+    p_value: 0.003
+  comparison:
+    type: two_group
+    comparator:
+      label: albumin ≥3.5 g/dL
+  claim_id: PMC13803167.c86
+  context_id: c2
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: albumin <3.5 g/dL
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Absent 53 12.4 m (10.2 to 18.3) 0.017 21 13.5 m (7.8 to 18.8) 0.007 Present 37 8.0 m (4.0 to 10.3) 12 3.8 m (2.7
+      to 13.7)
+  notes: Unadjusted log-rank from three-month landmark.
+  reported_stats:
+    read_from_figure: true
+    n: 37
+    median_months: 8.0
+    ref_n: 53
+    ref_months: 12.4
+    p_value: 0.017
+  comparison:
+    type: two_group
+    comparator:
+      label: albumin ≥3.5 g/dL
+  claim_id: PMC13803167.c87
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: albumin <3.5 g/dL
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Absent 53 12.4 m (10.2 to 18.3) 0.017 21 13.5 m (7.8 to 18.8) 0.007 Present 37 8.0 m (4.0 to 10.3) 12 3.8 m (2.7
+      to 13.7)
+  notes: Unadjusted log-rank from three-month landmark.
+  reported_stats:
+    read_from_figure: true
+    n: 12
+    median_months: 3.8
+    ref_n: 21
+    ref_months: 13.5
+    p_value: 0.007
+  comparison:
+    type: two_group
+    comparator:
+      label: albumin ≥3.5 g/dL
+  claim_id: PMC13803167.c88
+  context_id: c2
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: CRP >1.0 mg/dL
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Absent 88 11.4 m (8.5 to 14.2) 0.025 19 16.5 m (10.8 to 19.0) 0.029 Present 46 9.4 m (5.0 to 11.8) 22 6.7 m (5.3
+      to 13.2)
+  notes: Unadjusted log-rank from diagnosis.
+  reported_stats:
+    read_from_figure: true
+    n: 46
+    median_months: 9.4
+    ref_n: 88
+    ref_months: 11.4
+    p_value: 0.025
+  comparison:
+    type: two_group
+    comparator:
+      label: CRP ≤1.0 mg/dL
+  claim_id: PMC13803167.c89
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: CRP >1.0 mg/dL
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Absent 88 11.4 m (8.5 to 14.2) 0.025 19 16.5 m (10.8 to 19.0) 0.029 Present 46 9.4 m (5.0 to 11.8) 22 6.7 m (5.3
+      to 13.2)
+  notes: Unadjusted log-rank from diagnosis.
+  reported_stats:
+    read_from_figure: true
+    n: 22
+    median_months: 6.7
+    ref_n: 19
+    ref_months: 16.5
+    p_value: 0.029
+  comparison:
+    type: two_group
+    comparator:
+      label: CRP ≤1.0 mg/dL
+  claim_id: PMC13803167.c90
+  context_id: c2
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: CRP >1.0 mg/dL
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Absent 56 13.8 m (10.5 to 18.5) <0.001 17 13.5 m (7.8 to 18.8) 0.269 Present 34 8.0 m (4.1 to 9.1) 16 3.9 m (3.3
+      to 13.7)
+  notes: Unadjusted log-rank from three-month landmark.
+  reported_stats:
+    read_from_figure: true
+    n: 34
+    median_months: 8.0
+    ref_n: 56
+    ref_months: 13.8
+    p_value:
+      value: 0.001
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: CRP ≤1.0 mg/dL
+  claim_id: PMC13803167.c91
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: CRP >1.0 mg/dL
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Absent 56 13.8 m (10.5 to 18.5) <0.001 17 13.5 m (7.8 to 18.8) 0.269 Present 34 8.0 m (4.1 to 9.1) 16 3.9 m (3.3
+      to 13.7)
+  notes: Unadjusted log-rank from three-month landmark.
+  reported_stats:
+    read_from_figure: true
+    n: 16
+    median_months: 3.9
+    ref_n: 17
+    ref_months: 13.5
+    p_value: 0.269
+  comparison:
+    type: two_group
+    comparator:
+      label: CRP ≤1.0 mg/dL
+  claim_id: PMC13803167.c92
+  context_id: c2
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: serum zinc <60 μg/dL
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2, Figure 1b
+    quote: Absent 121 11.0 m (8.4 to 13.2) 0.166 32 12.4 m (6.9 to 16.6) 0.794 Present 13 8.5 m (1.9 to 13.3) 9 6.3 m (1.8
+      to NA)
+  notes: Unadjusted log-rank from diagnosis.
+  reported_stats:
+    read_from_figure: true
+    n: 13
+    median_months: 8.5
+    ref_n: 121
+    ref_months: 11.0
+    p_value: 0.166
+  comparison:
+    type: two_group
+    comparator:
+      label: serum zinc ≥60 μg/dL
+  claim_id: PMC13803167.c93
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: serum zinc <60 μg/dL
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2, Figure 1c
+    quote: Absent 121 11.0 m (8.4 to 13.2) 0.166 32 12.4 m (6.9 to 16.6) 0.794 Present 13 8.5 m (1.9 to 13.3) 9 6.3 m (1.8
+      to NA)
+  notes: Unadjusted log-rank from diagnosis.
+  reported_stats:
+    read_from_figure: true
+    n: 9
+    median_months: 6.3
+    ref_n: 32
+    ref_months: 12.4
+    p_value: 0.794
+  comparison:
+    type: two_group
+    comparator:
+      label: serum zinc ≥60 μg/dL
+  claim_id: PMC13803167.c94
+  context_id: c2
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: serum zinc <60 μg/dL
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3, Figure 2b
+    quote: Absent 65 13.8 m (10.4 to 17.7) <0.001 18 14.9 m (10.2 to 18.8) 0.006 Present 25 5.2 m (3.1 to 8.0) 15 3.7 m (3.1
+      to 8.5)
+  notes: Unadjusted log-rank from three-month landmark.
+  reported_stats:
+    read_from_figure: true
+    n: 25
+    median_months: 5.2
+    ref_n: 65
+    ref_months: 13.8
+    p_value:
+      value: 0.001
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: serum zinc ≥60 μg/dL
+  claim_id: PMC13803167.c95
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: serum zinc <60 μg/dL
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3, Figure 2c
+    quote: Absent 65 13.8 m (10.4 to 17.7) <0.001 18 14.9 m (10.2 to 18.8) 0.006 Present 25 5.2 m (3.1 to 8.0) 15 3.7 m (3.1
+      to 8.5)
+  notes: Unadjusted log-rank from three-month landmark.
+  reported_stats:
+    read_from_figure: true
+    n: 15
+    median_months: 3.7
+    ref_n: 18
+    ref_months: 14.9
+    p_value: 0.006
+  comparison:
+    type: two_group
+    comparator:
+      label: serum zinc ≥60 μg/dL
+  claim_id: PMC13803167.c96
+  context_id: c2
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: no documented disease control
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: PR/SD 64 12.2 m (10.3 to 17.7) <0.001 27 13.1 m (7.8 to 17.0) 0.004 PD/Not evaluated 26 6.6 m (3.3 to 8.4) 6 3.7
+      m (2.3 to 13.6)
+  notes: Unadjusted log-rank from three-month landmark.
+  reported_stats:
+    read_from_figure: true
+    n: 26
+    median_months: 6.6
+    ref_n: 64
+    ref_months: 12.2
+    p_value:
+      value: 0.001
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: partial response or stable disease
+  claim_id: PMC13803167.c97
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: no documented disease control
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: PR/SD 64 12.2 m (10.3 to 17.7) <0.001 27 13.1 m (7.8 to 17.0) 0.004 PD/Not evaluated 26 6.6 m (3.3 to 8.4) 6 3.7
+      m (2.3 to 13.6)
+  notes: Unadjusted log-rank from three-month landmark. Includes one unevaluable BTC patient.
+  reported_stats:
+    read_from_figure: true
+    n: 6
+    median_months: 3.7
+    ref_n: 27
+    ref_months: 13.1
+    p_value: 0.004
+  comparison:
+    type: two_group
+    comparator:
+      label: partial response or stable disease
+  claim_id: PMC13803167.c98
+  context_id: c2
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: new zinc deficiency at three months
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2d
+    quote: 'Among patients with normal baseline zinc levels, those who developed zinc deficiency by 3 months had shorter subsequent
+      OS than patients who maintained normal zinc levels: APC, 22 versus 62 patients (median OS, 4.7 months (95% CI, 2.4-7.5)
+      vs. 15.5 months (95% CI, 10.4-18.3); p < 0.001; Figure 2d); BTC, 12 versus 16 patients (3.7 months (95% CI, 2.7-8.5)
+      vs. 16.0 months (95% CI, 10.2-18.8); p < 0.001; Figure 2e).'
+  notes: Log rank from landmark among those initially normal. 95% intervals.
+  reported_stats:
+    n: 22
+    median_months: 4.7
+    ci:
+      low: 2.4
+      high: 7.5
+      level: 95
+    ref_n: 62
+    ref_months: 15.5
+    ref_lower: 10.4
+    ref_upper: 18.3
+    p_value:
+      value: 0.001
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: persistently normal zinc
+  claim_id: PMC13803167.c99
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: new zinc deficiency at three months
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: text
+  locator:
+    section: Results
+    quote: 'Among patients with normal baseline zinc levels, those who developed zinc deficiency by 3 months had shorter subsequent
+      OS than patients who maintained normal zinc levels: APC, 22 versus 62 patients (median OS, 4.7 months (95% CI, 2.4-7.5)
+      vs. 15.5 months (95% CI, 10.4-18.3); p < 0.001; Figure 2d); BTC, 12 versus 16 patients (3.7 months (95% CI, 2.7-8.5)
+      vs. 16.0 months (95% CI, 10.2-18.8); p < 0.001; Figure 2e).'
+  notes: Log rank from landmark among those initially normal. 95% intervals. Text only. Figure 2e appears to repeat the entire
+    BTC panel 2c.
+  reported_stats:
+    n: 12
+    median_months: 3.7
+    ci:
+      low: 2.7
+      high: 8.5
+      level: 95
+    ref_n: 16
+    ref_months: 16.0
+    ref_lower: 10.2
+    ref_upper: 18.8
+    p_value:
+      value: 0.001
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: persistently normal zinc
+  claim_id: PMC13803167.c100
+  context_id: c2
+- subject:
+    kind: exposure
+    label: performance status 1
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Performance status 1 (vs. 0) 1.36 (0.70 to 2.62) 0.361 1.41 (0.74 to 2.69) 0.300 1.29 (0.66 to 2.49) 0.456
+  notes: Three-month APC landmark model 1, 90 patients, 76 deaths. Proportionality concerns, summary HR only. Residual confounding
+    possible.
+  reported_stats:
+    hazard_ratio: 1.36
+    ci:
+      low: 0.7
+      high: 2.62
+      level: 95
+    p_value: 0.361
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: performance status 0
+    adjusted_for:
+    - label: primary site
+    - label: disease control
+    - label: log(1 + CRP in mg/dL)
+    - kind: exposure
+      label: serum zinc <60 μg/dL
+    - label: albumin <3.5 g/dL
+  claim_id: PMC13803167.c101
+  context_id: c1
+- subject:
+    kind: exposure
+    label: performance status ≥2
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Performance status ≥ 2 (vs. 0) 1.78 (0.71 to 4.45) 0.216 1.87 (0.76 to 4.62) 0.176 1.93 (0.74 to 5.00) 0.178
+  notes: Three-month APC landmark model 1, 90 patients, 76 deaths. Proportionality concerns, summary HR only. Residual confounding
+    possible.
+  reported_stats:
+    hazard_ratio: 1.78
+    ci:
+      low: 0.71
+      high: 4.45
+      level: 95
+    p_value: 0.216
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: performance status 0
+    adjusted_for:
+    - label: primary site
+    - label: disease control
+    - label: log(1 + CRP in mg/dL)
+    - kind: exposure
+      label: serum zinc <60 μg/dL
+    - label: albumin <3.5 g/dL
+  claim_id: PMC13803167.c102
+  context_id: c1
+- subject:
+    kind: exposure
+    label: body or tail primary
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Pancreatic body/tail (vs. head) 1.60 (0.93 to 2.76) 0.089 1.50 (0.92 to 2.44) 0.108 1.55 (0.89 to 2.69) 0.118
+  notes: Three-month APC landmark model 1, 90 patients, 76 deaths. Proportionality concerns, summary HR only. Residual confounding
+    possible.
+  reported_stats:
+    hazard_ratio: 1.6
+    ci:
+      low: 0.93
+      high: 2.76
+      level: 95
+    p_value: 0.089
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: pancreatic head
+    adjusted_for:
+    - label: performance status
+    - label: disease control
+    - label: log(1 + CRP in mg/dL)
+    - kind: exposure
+      label: serum zinc <60 μg/dL
+    - label: albumin <3.5 g/dL
+  claim_id: PMC13803167.c103
+  context_id: c1
+- subject:
+    kind: exposure
+    label: progression
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Progressive disease (vs. PR/SD) 1.75 (0.96 to 3.19) 0.067 1.77 (0.97 to 3.24) 0.062 2.14 (1.12 to 4.08) 0.021
+  notes: Three-month APC landmark model 1, 90 patients, 76 deaths. Proportionality concerns, summary HR only. Residual confounding
+    possible.
+  reported_stats:
+    hazard_ratio: 1.75
+    ci:
+      low: 0.96
+      high: 3.19
+      level: 95
+    p_value: 0.067
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: partial response or stable disease
+    adjusted_for:
+    - label: performance status
+    - label: primary site
+    - label: log(1 + CRP in mg/dL)
+    - kind: exposure
+      label: serum zinc <60 μg/dL
+    - label: albumin <3.5 g/dL
+  claim_id: PMC13803167.c104
+  context_id: c1
+- subject:
+    kind: exposure
+    label: log(1 + CRP in mg/dL)
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: log(1 + CRP [mg/dL]) 1.51 (1.05 to 2.17) 0.025 1.57 (1.12 to 2.20) 0.009 1.54 (1.06 to 2.22) 0.023
+  notes: Three-month APC landmark model 1, 90 patients, 76 deaths. Proportionality concerns, summary HR only. Residual confounding
+    possible.
+  reported_stats:
+    hazard_ratio: 1.51
+    ci:
+      low: 1.05
+      high: 2.17
+      level: 95
+    p_value: 0.025
+    read_from_figure: true
+  comparison:
+    type: survival
+    adjusted_for:
+    - label: performance status
+    - label: primary site
+    - label: disease control
+    - kind: exposure
+      label: serum zinc <60 μg/dL
+    - label: albumin <3.5 g/dL
+  claim_id: PMC13803167.c105
+  context_id: c1
+- subject:
+    kind: exposure
+    label: serum zinc <60 μg/dL
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Zinc deficiency (<60 μg/dL) 1.93 (1.12 to 3.32) 0.017 1.92 (1.12 to 3.31) 0.018 -
+  notes: Three-month APC landmark model 1, 90 patients, 76 deaths. Proportionality concerns, summary HR only. Residual confounding
+    possible.
+  reported_stats:
+    hazard_ratio: 1.93
+    ci:
+      low: 1.12
+      high: 3.32
+      level: 95
+    p_value: 0.017
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: serum zinc ≥60 μg/dL
+    adjusted_for:
+    - label: performance status
+    - label: primary site
+    - label: disease control
+    - label: log(1 + CRP in mg/dL)
+    - label: albumin <3.5 g/dL
+  claim_id: PMC13803167.c106
+  context_id: c1
+- subject:
+    kind: exposure
+    label: albumin <3.5 g/dL
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Hypoalbuminemia (<3.5 g/dL) 1.18 (0.68-2.04) 0.562 - -
+  notes: Three-month APC landmark model 1, 90 patients, 76 deaths. Proportionality concerns, summary HR only. Residual confounding
+    possible.
+  reported_stats:
+    hazard_ratio: 1.18
+    ci:
+      low: 0.68
+      high: 2.04
+      level: 95
+    p_value: 0.562
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: albumin ≥3.5 g/dL
+    adjusted_for:
+    - label: performance status
+    - label: primary site
+    - label: disease control
+    - label: log(1 + CRP in mg/dL)
+    - kind: exposure
+      label: serum zinc <60 μg/dL
+  claim_id: PMC13803167.c107
+  context_id: c1
+- subject:
+    kind: exposure
+    label: performance status 1
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Performance status 1 (vs. 0) 1.36 (0.70 to 2.62) 0.361 1.41 (0.74 to 2.69) 0.300 1.29 (0.66 to 2.49) 0.456
+  notes: Three-month APC landmark model 2, 90 patients, 76 deaths. Proportionality concerns, summary HR only. Residual confounding
+    possible.
+  reported_stats:
+    hazard_ratio: 1.41
+    ci:
+      low: 0.74
+      high: 2.69
+      level: 95
+    p_value: 0.3
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: performance status 0
+    adjusted_for:
+    - label: primary site
+    - label: disease control
+    - label: log(1 + CRP in mg/dL)
+    - kind: exposure
+      label: serum zinc <60 μg/dL
+  claim_id: PMC13803167.c108
+  context_id: c1
+- subject:
+    kind: exposure
+    label: performance status ≥2
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Performance status ≥ 2 (vs. 0) 1.78 (0.71 to 4.45) 0.216 1.87 (0.76 to 4.62) 0.176 1.93 (0.74 to 5.00) 0.178
+  notes: Three-month APC landmark model 2, 90 patients, 76 deaths. Proportionality concerns, summary HR only. Residual confounding
+    possible.
+  reported_stats:
+    hazard_ratio: 1.87
+    ci:
+      low: 0.76
+      high: 4.62
+      level: 95
+    p_value: 0.176
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: performance status 0
+    adjusted_for:
+    - label: primary site
+    - label: disease control
+    - label: log(1 + CRP in mg/dL)
+    - kind: exposure
+      label: serum zinc <60 μg/dL
+  claim_id: PMC13803167.c109
+  context_id: c1
+- subject:
+    kind: exposure
+    label: body or tail primary
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Pancreatic body/tail (vs. head) 1.60 (0.93 to 2.76) 0.089 1.50 (0.92 to 2.44) 0.108 1.55 (0.89 to 2.69) 0.118
+  notes: Three-month APC landmark model 2, 90 patients, 76 deaths. Proportionality concerns, summary HR only. Residual confounding
+    possible.
+  reported_stats:
+    hazard_ratio: 1.5
+    ci:
+      low: 0.92
+      high: 2.44
+      level: 95
+    p_value: 0.108
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: pancreatic head
+    adjusted_for:
+    - label: performance status
+    - label: disease control
+    - label: log(1 + CRP in mg/dL)
+    - kind: exposure
+      label: serum zinc <60 μg/dL
+  claim_id: PMC13803167.c110
+  context_id: c1
+- subject:
+    kind: exposure
+    label: progression
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Progressive disease (vs. PR/SD) 1.75 (0.96 to 3.19) 0.067 1.77 (0.97 to 3.24) 0.062 2.14 (1.12 to 4.08) 0.021
+  notes: Three-month APC landmark model 2, 90 patients, 76 deaths. Proportionality concerns, summary HR only. Residual confounding
+    possible.
+  reported_stats:
+    hazard_ratio: 1.77
+    ci:
+      low: 0.97
+      high: 3.24
+      level: 95
+    p_value: 0.062
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: partial response or stable disease
+    adjusted_for:
+    - label: performance status
+    - label: primary site
+    - label: log(1 + CRP in mg/dL)
+    - kind: exposure
+      label: serum zinc <60 μg/dL
+  claim_id: PMC13803167.c111
+  context_id: c1
+- subject:
+    kind: exposure
+    label: log(1 + CRP in mg/dL)
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: log(1 + CRP [mg/dL]) 1.51 (1.05 to 2.17) 0.025 1.57 (1.12 to 2.20) 0.009 1.54 (1.06 to 2.22) 0.023
+  notes: Three-month APC landmark model 2, 90 patients, 76 deaths. Proportionality concerns, summary HR only. Residual confounding
+    possible.
+  reported_stats:
+    hazard_ratio: 1.57
+    ci:
+      low: 1.12
+      high: 2.2
+      level: 95
+    p_value: 0.009
+    read_from_figure: true
+  comparison:
+    type: survival
+    adjusted_for:
+    - label: performance status
+    - label: primary site
+    - label: disease control
+    - kind: exposure
+      label: serum zinc <60 μg/dL
+  claim_id: PMC13803167.c112
+  context_id: c1
+- subject:
+    kind: exposure
+    label: serum zinc <60 μg/dL
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Zinc deficiency (<60 μg/dL) 1.93 (1.12 to 3.32) 0.017 1.92 (1.12 to 3.31) 0.018 -
+  notes: Three-month APC landmark model 2, 90 patients, 76 deaths. Proportionality concerns, summary HR only. Residual confounding
+    possible.
+  reported_stats:
+    hazard_ratio: 1.92
+    ci:
+      low: 1.12
+      high: 3.31
+      level: 95
+    p_value: 0.018
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: serum zinc ≥60 μg/dL
+    adjusted_for:
+    - label: performance status
+    - label: primary site
+    - label: disease control
+    - label: log(1 + CRP in mg/dL)
+  claim_id: PMC13803167.c113
+  context_id: c1
+- subject:
+    kind: exposure
+    label: performance status 1
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Performance status 1 (vs. 0) 1.36 (0.70 to 2.62) 0.361 1.41 (0.74 to 2.69) 0.300 1.29 (0.66 to 2.49) 0.456
+  notes: Three-month APC landmark model 3, 90 patients, 76 deaths. Proportionality concerns, summary HR only. Exploratory
+    categories do not establish synergy.
+  reported_stats:
+    hazard_ratio: 1.29
+    ci:
+      low: 0.66
+      high: 2.49
+      level: 95
+    p_value: 0.456
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: performance status 0
+    adjusted_for:
+    - label: primary site
+    - label: disease control
+    - label: log(1 + CRP in mg/dL)
+    - label: zinc and albumin categories
+  claim_id: PMC13803167.c114
+  context_id: c1
+- subject:
+    kind: exposure
+    label: performance status ≥2
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Performance status ≥ 2 (vs. 0) 1.78 (0.71 to 4.45) 0.216 1.87 (0.76 to 4.62) 0.176 1.93 (0.74 to 5.00) 0.178
+  notes: Three-month APC landmark model 3, 90 patients, 76 deaths. Proportionality concerns, summary HR only. Exploratory
+    categories do not establish synergy.
+  reported_stats:
+    hazard_ratio: 1.93
+    ci:
+      low: 0.74
+      high: 5
+      level: 95
+    p_value: 0.178
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: performance status 0
+    adjusted_for:
+    - label: primary site
+    - label: disease control
+    - label: log(1 + CRP in mg/dL)
+    - label: zinc and albumin categories
+  claim_id: PMC13803167.c115
+  context_id: c1
+- subject:
+    kind: exposure
+    label: body or tail primary
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Pancreatic body/tail (vs. head) 1.60 (0.93 to 2.76) 0.089 1.50 (0.92 to 2.44) 0.108 1.55 (0.89 to 2.69) 0.118
+  notes: Three-month APC landmark model 3, 90 patients, 76 deaths. Proportionality concerns, summary HR only. Exploratory
+    categories do not establish synergy.
+  reported_stats:
+    hazard_ratio: 1.55
+    ci:
+      low: 0.89
+      high: 2.69
+      level: 95
+    p_value: 0.118
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: pancreatic head
+    adjusted_for:
+    - label: performance status
+    - label: disease control
+    - label: log(1 + CRP in mg/dL)
+    - label: zinc and albumin categories
+  claim_id: PMC13803167.c116
+  context_id: c1
+- subject:
+    kind: exposure
+    label: progression
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Progressive disease (vs. PR/SD) 1.75 (0.96 to 3.19) 0.067 1.77 (0.97 to 3.24) 0.062 2.14 (1.12 to 4.08) 0.021
+  notes: Three-month APC landmark model 3, 90 patients, 76 deaths. Proportionality concerns, summary HR only. Exploratory
+    categories do not establish synergy.
+  reported_stats:
+    hazard_ratio: 2.14
+    ci:
+      low: 1.12
+      high: 4.08
+      level: 95
+    p_value: 0.021
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: partial response or stable disease
+    adjusted_for:
+    - label: performance status
+    - label: primary site
+    - label: log(1 + CRP in mg/dL)
+    - label: zinc and albumin categories
+  claim_id: PMC13803167.c117
+  context_id: c1
+- subject:
+    kind: exposure
+    label: log(1 + CRP in mg/dL)
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: log(1 + CRP [mg/dL]) 1.51 (1.05 to 2.17) 0.025 1.57 (1.12 to 2.20) 0.009 1.54 (1.06 to 2.22) 0.023
+  notes: Three-month APC landmark model 3, 90 patients, 76 deaths. Proportionality concerns, summary HR only. Exploratory
+    categories do not establish synergy.
+  reported_stats:
+    hazard_ratio: 1.54
+    ci:
+      low: 1.06
+      high: 2.22
+      level: 95
+    p_value: 0.023
+    read_from_figure: true
+  comparison:
+    type: survival
+    adjusted_for:
+    - label: performance status
+    - label: primary site
+    - label: disease control
+    - label: zinc and albumin categories
+  claim_id: PMC13803167.c118
+  context_id: c1
+- subject:
+    kind: exposure
+    label: hypoalbuminemia alone
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Hypoalbuminemia only - - 0.77 (0.38 to 1.57) 0.473
+  notes: Three-month APC landmark model 3, 90 patients, 76 deaths. Proportionality concerns, summary HR only. Exploratory
+    categories do not establish synergy.
+  reported_stats:
+    hazard_ratio: 0.77
+    ci:
+      low: 0.38
+      high: 1.57
+      level: 95
+    p_value: 0.473
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: neither
+    adjusted_for:
+    - label: performance status
+    - label: primary site
+    - label: disease control
+    - label: log(1 + CRP in mg/dL)
+  claim_id: PMC13803167.c119
+  context_id: c1
+- subject:
+    kind: exposure
+    label: zinc deficiency alone
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Zinc deficiency only - - 1.03 (0.43 to 2.46) 0.956
+  notes: Three-month APC landmark model 3, 90 patients, 76 deaths. Proportionality concerns, summary HR only. Exploratory
+    categories do not establish synergy.
+  reported_stats:
+    hazard_ratio: 1.03
+    ci:
+      low: 0.43
+      high: 2.46
+      level: 95
+    p_value: 0.956
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: neither
+    adjusted_for:
+    - label: performance status
+    - label: primary site
+    - label: disease control
+    - label: log(1 + CRP in mg/dL)
+  claim_id: PMC13803167.c120
+  context_id: c1
+- subject:
+    kind: exposure
+    label: zinc deficiency and hypoalbuminemia
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Both abnormalities - - 2.59 (1.22 to 5.52) 0.013
+  notes: Three-month APC landmark model 3, 90 patients, 76 deaths. Proportionality concerns, summary HR only. Exploratory
+    categories do not establish synergy.
+  reported_stats:
+    hazard_ratio: 2.59
+    ci:
+      low: 1.22
+      high: 5.52
+      level: 95
+    p_value: 0.013
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: neither
+    adjusted_for:
+    - label: performance status
+    - label: primary site
+    - label: disease control
+    - label: log(1 + CRP in mg/dL)
+  claim_id: PMC13803167.c121
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: serum zinc concentration
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: text
+  locator:
+    section: Results
+    quote: In a sensitivity analysis treating serum zinc as a continuous variable, the association with subsequent OS was
+      not statistically significant after multivariable adjustment (HR per 10 μg/dL decrease, 1.04; 95% CI, 0.83-1.31; p =
+      0.723).
+  notes: Linear sensitivity analysis per 10 μg/dL decrease at landmark. Threshold not validated.
+  reported_stats:
+    hazard_ratio: 1.04
+    ci:
+      low: 0.83
+      high: 1.31
+      level: 95
+    p_value: 0.723
+  comparison:
+    type: survival
+    adjusted_for:
+    - label: performance status
+    - label: primary site
+    - label: disease control
+    - label: log(1 + CRP in mg/dL)
+    - label: albumin <3.5 g/dL
+  claim_id: PMC13803167.c122
+  context_id: c1
+- subject:
+    kind: exposure
+    label: serum zinc <60 μg/dL
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: text
+  locator:
+    section: Results
+    quote: In an exploratory time-varying coefficient Cox analysis, the adjusted HR for zinc deficiency was 3.79 (95% CI,
+      1.56-9.17) during the first 6 months after the landmark and 1.26 (95% CI, 0.60-2.65) thereafter. Schoenfeld residual
+      testing suggested departures from proportional hazards for some covariates, including zinc deficiency.
+  notes: Exploratory time-varying coefficient, first six months after landmark. Significance by CI. Exact adjustment set not
+    restated.
+  reported_stats:
+    hazard_ratio: 3.79
+    ci:
+      low: 1.56
+      high: 9.17
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: serum zinc ≥60 μg/dL
+    adjusted_for:
+    - label: clinical covariates as adjusted in time-varying model
+  claim_id: PMC13803167.c123
+  context_id: c1
+- subject:
+    kind: exposure
+    label: serum zinc <60 μg/dL
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: text
+  locator:
+    section: Results
+    quote: In an exploratory time-varying coefficient Cox analysis, the adjusted HR for zinc deficiency was 3.79 (95% CI,
+      1.56-9.17) during the first 6 months after the landmark and 1.26 (95% CI, 0.60-2.65) thereafter. Schoenfeld residual
+      testing suggested departures from proportional hazards for some covariates, including zinc deficiency.
+  notes: Exploratory time-varying coefficient, later follow-up. Significance by CI. Exact adjustment set not restated.
+  reported_stats:
+    hazard_ratio: 1.26
+    ci:
+      low: 0.6
+      high: 2.65
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: serum zinc ≥60 μg/dL
+    adjusted_for:
+    - label: clinical covariates as adjusted in time-varying model
+  claim_id: PMC13803167.c124
+  context_id: c1
+- claim_kind: method_performance
+  method:
+    kind: method
+    label: Clinical Cox model with zinc deficiency
+  task:
+    label: APC survival after three months
+  metrics:
+  - name: Harrell C-index
+    method_value: 0.733
+    higher_is_better: true
+    comparator_value: 0.707
+  evaluation_split: authors_own_data
+  comparison_outcome: outperforms
+  significance: not_reported
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table S1
+    quote: In an exploratory analysis, the apparent Harrell's C-index increased from 0.707 to 0.733 after adding zinc deficiency
+      to a model including performance status, tumor location, disease control, hypoalbuminemia, and CRP (Supplementary Table
+      S1).
+  backed_by:
+  - e3
+  notes: Apparent gain 0.026 without optimism correction or validation. Incremental utility remains uncertain.
+  comparator:
+    kind: method
+    label: clinical model including albumin and CRP
+  claim_id: PMC13803167.c125
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: zinc deficiency and osteopenia
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3a
+    quote: In APC, compared with patients with neither abnormality, those with both zinc deficiency and osteopenia had shorter
+      subsequent OS (p = 0.011; Figure 3a), as did those with both zinc deficiency and sarcopenia (p = 0.005; Figure 3b).
+  notes: Exploratory unadjusted three-month landmark, no multiplicity correction or evidence of synergy. Text p=0.011.
+  reported_stats:
+    read_from_figure: true
+    n: 17
+    median_months: 5.2
+    ci:
+      low: 2.0
+      high: 9.1
+      level: 95
+    ref_n: 27
+    ref_months: 15.5
+    p_value:
+      value: 0.001
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: neither zinc deficiency nor osteopenia
+  claim_id: PMC13803167.c126
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: either zinc deficiency or osteopenia
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3a
+    quote: In APC, compared with patients with neither abnormality, those with both zinc deficiency and osteopenia had shorter
+      subsequent OS (p = 0.011; Figure 3a), as did those with both zinc deficiency and sarcopenia (p = 0.005; Figure 3b).
+  notes: Exploratory unadjusted three-month landmark, no multiplicity correction or evidence of synergy. Panel pools single
+    abnormalities.
+  reported_stats:
+    read_from_figure: true
+    n: 46
+    median_months: 10.2
+    ref_n: 27
+    ref_months: 15.5
+    p_value: 0.22
+  comparison:
+    type: two_group
+    comparator:
+      label: neither zinc deficiency nor osteopenia
+  claim_id: PMC13803167.c127
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: zinc deficiency and sarcopenia
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3b
+    quote: In APC, compared with patients with neither abnormality, those with both zinc deficiency and osteopenia had shorter
+      subsequent OS (p = 0.011; Figure 3a), as did those with both zinc deficiency and sarcopenia (p = 0.005; Figure 3b).
+  notes: Exploratory unadjusted three-month landmark, no multiplicity correction or evidence of synergy. Text p=0.005.
+  reported_stats:
+    read_from_figure: true
+    n: 21
+    median_months: 5.3
+    ci:
+      low: 3.1
+      high: 8.0
+      level: 95
+    ref_n: 26
+    ref_months: 11.3
+    p_value: 0.01
+  comparison:
+    type: two_group
+    comparator:
+      label: neither zinc deficiency nor sarcopenia
+  claim_id: PMC13803167.c128
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: either zinc deficiency or sarcopenia
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3b
+    quote: In APC, compared with patients with neither abnormality, those with both zinc deficiency and osteopenia had shorter
+      subsequent OS (p = 0.011; Figure 3a), as did those with both zinc deficiency and sarcopenia (p = 0.005; Figure 3b).
+  notes: Exploratory unadjusted three-month landmark, no multiplicity correction or evidence of synergy. Panel pools single
+    abnormalities.
+  reported_stats:
+    read_from_figure: true
+    n: 43
+    median_months: 15.5
+    ref_n: 26
+    ref_months: 11.3
+    p_value: 0.935
+  comparison:
+    type: two_group
+    comparator:
+      label: neither zinc deficiency nor sarcopenia
+  claim_id: PMC13803167.c129
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: zinc deficiency and hypoalbuminemia
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3c
+    quote: In the four-category zinc-albumin analysis, patients with both abnormalities had shorter subsequent OS than those
+      with neither abnormality (p < 0.001; Figure 3c).
+  notes: 'Exploratory unadjusted three-month landmark, no multiplicity correction or evidence of synergy. '
+  reported_stats:
+    read_from_figure: true
+    n: 16
+    median_months: 3.7
+    ci:
+      low: 2.0
+      high: 5.5
+      level: 95
+    ref_n: 44
+    ref_months: 14.6
+    p_value:
+      value: 0.001
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: neither zinc deficiency nor hypoalbuminemia
+  claim_id: PMC13803167.c130
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: hypoalbuminemia alone
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3c
+    quote: In the four-category zinc-albumin analysis, patients with both abnormalities had shorter subsequent OS than those
+      with neither abnormality (p < 0.001; Figure 3c).
+  notes: Exploratory unadjusted three-month landmark, no multiplicity correction or evidence of synergy. Small single-abnormality
+    group.
+  reported_stats:
+    read_from_figure: true
+    n: 21
+    median_months: 10.3
+    ref_n: 44
+    ref_months: 14.6
+    p_value: 0.275
+  comparison:
+    type: two_group
+    comparator:
+      label: neither zinc deficiency nor hypoalbuminemia
+  claim_id: PMC13803167.c131
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: zinc deficiency alone
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3c
+    quote: In the four-category zinc-albumin analysis, patients with both abnormalities had shorter subsequent OS than those
+      with neither abnormality (p < 0.001; Figure 3c).
+  notes: Exploratory unadjusted three-month landmark, no multiplicity correction or evidence of synergy. Small single-abnormality
+    group.
+  reported_stats:
+    read_from_figure: true
+    n: 9
+    median_months: 7.5
+    ref_n: 44
+    ref_months: 14.6
+    p_value: 0.19
+  comparison:
+    type: two_group
+    comparator:
+      label: neither zinc deficiency nor hypoalbuminemia
+  claim_id: PMC13803167.c132
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: zinc deficiency and osteopenia
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3d
+    quote: In BTC, neither the combination of zinc deficiency and osteopenia nor osteopenia alone was significantly associated
+      with subsequent OS relative to neither abnormality (both vs. neither, p = 0.427; Figure 3d).
+  notes: Exploratory unadjusted three-month landmark, no multiplicity correction or evidence of synergy. Text p=0.427 and
+    describes osteopenia alone. Plot labels either.
+  reported_stats:
+    read_from_figure: true
+    n: 8
+    median_months: 3.8
+    ci:
+      low: 3.1
+      high: 16.0
+      level: 95
+    ref_n: 8
+    ref_months: 15.3
+    p_value: 0.652
+  comparison:
+    type: two_group
+    comparator:
+      label: neither zinc deficiency nor osteopenia
+  claim_id: PMC13803167.c133
+  context_id: c2
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: either zinc deficiency or osteopenia
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3d
+    quote: In BTC, neither the combination of zinc deficiency and osteopenia nor osteopenia alone was significantly associated
+      with subsequent OS relative to neither abnormality (both vs. neither, p = 0.427; Figure 3d).
+  notes: Exploratory unadjusted three-month landmark, no multiplicity correction or evidence of synergy. Panel pools single
+    abnormalities.
+  reported_stats:
+    read_from_figure: true
+    n: 17
+    median_months: 8.5
+    ref_n: 8
+    ref_months: 15.3
+    p_value: 0.652
+  comparison:
+    type: two_group
+    comparator:
+      label: neither zinc deficiency nor osteopenia
+  claim_id: PMC13803167.c134
+  context_id: c2
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: zinc deficiency and sarcopenia
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3e
+    quote: The coexistence of zinc deficiency and sarcopenia was associated with shorter subsequent OS than the presence of
+      neither abnormality (p < 0.001; Figure 3e).
+  notes: 'Exploratory unadjusted three-month landmark, no multiplicity correction or evidence of synergy. '
+  reported_stats:
+    read_from_figure: true
+    n: 11
+    median_months: 3.5
+    ci:
+      low: 2.7
+      high: 3.9
+      level: 95
+    ref_n: 8
+    ref_months: 16.5
+    p_value:
+      value: 0.001
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: neither zinc deficiency nor sarcopenia
+  claim_id: PMC13803167.c135
+  context_id: c2
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: either zinc deficiency or sarcopenia
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3e
+    quote: The coexistence of zinc deficiency and sarcopenia was associated with shorter subsequent OS than the presence of
+      neither abnormality (p < 0.001; Figure 3e).
+  notes: Exploratory unadjusted three-month landmark, no multiplicity correction or evidence of synergy. Panel pools single
+    abnormalities.
+  reported_stats:
+    read_from_figure: true
+    n: 14
+    median_months: 12.0
+    ref_n: 8
+    ref_months: 16.5
+    p_value: 0.919
+  comparison:
+    type: two_group
+    comparator:
+      label: neither zinc deficiency nor sarcopenia
+  claim_id: PMC13803167.c136
+  context_id: c2
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: zinc deficiency and hypoalbuminemia
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3f
+    quote: The four-category zinc-albumin analysis comprised 15 patients with neither abnormality (12 deaths), 6 with zinc
+      deficiency alone (6 deaths), 3 with hypoalbuminemia alone (3 deaths), and 9 with both abnormalities (9 deaths); the
+      both-abnormalities group had shorter subsequent OS than the group with neither abnormality (p < 0.001; Figure 3f).
+  notes: 'Exploratory unadjusted three-month landmark, no multiplicity correction or evidence of synergy. '
+  reported_stats:
+    read_from_figure: true
+    n: 9
+    median_months: 3.4
+    ci:
+      low: 2.3
+      high: 12.1
+      level: 95
+    ref_n: 15
+    ref_months: 17.1
+    p_value:
+      value: 0.001
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: neither zinc deficiency nor hypoalbuminemia
+  claim_id: PMC13803167.c137
+  context_id: c2
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: hypoalbuminemia alone
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3f
+    quote: The four-category zinc-albumin analysis comprised 15 patients with neither abnormality (12 deaths), 6 with zinc
+      deficiency alone (6 deaths), 3 with hypoalbuminemia alone (3 deaths), and 9 with both abnormalities (9 deaths); the
+      both-abnormalities group had shorter subsequent OS than the group with neither abnormality (p < 0.001; Figure 3f).
+  notes: Exploratory unadjusted three-month landmark, no multiplicity correction or evidence of synergy. Small single-abnormality
+    group.
+  reported_stats:
+    read_from_figure: true
+    n: 3
+    median_months: 13.7
+    ref_n: 15
+    ref_months: 17.1
+    p_value: 0.344
+  comparison:
+    type: two_group
+    comparator:
+      label: neither zinc deficiency nor hypoalbuminemia
+  claim_id: PMC13803167.c138
+  context_id: c2
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: zinc deficiency alone
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3f
+    quote: The four-category zinc-albumin analysis comprised 15 patients with neither abnormality (12 deaths), 6 with zinc
+      deficiency alone (6 deaths), 3 with hypoalbuminemia alone (3 deaths), and 9 with both abnormalities (9 deaths); the
+      both-abnormalities group had shorter subsequent OS than the group with neither abnormality (p < 0.001; Figure 3f).
+  notes: Exploratory unadjusted three-month landmark, no multiplicity correction or evidence of synergy. Small single-abnormality
+    group.
+  reported_stats:
+    read_from_figure: true
+    n: 6
+    median_months: 6.2
+    ref_n: 15
+    ref_months: 17.1
+    p_value: 0.344
+  comparison:
+    type: two_group
+    comparator:
+      label: neither zinc deficiency nor hypoalbuminemia
+  claim_id: PMC13803167.c139
+  context_id: c2
+discrepancies:
+- discrepancy_id: d1
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: 15.5 months (95% CI, 10.4-18.3); p < 0.001; Figure 2d); BTC, 12 versus 16 patients (3.7 months (95% CI, 2.7-8.5)
+      vs. 16.0 months (95% CI, 10.2-18.8); p < 0.001; Figure 2e).
+  - locator:
+      section: Results
+      figure_or_table: Figure 2e
+    quote: BTC graph repeats panel c with 15 vs 18 patients, p=0.006 instead of the newly deficient subset.
+    read_from_figure: true
+  claim_ids:
+  - PMC13803167.c100
+- discrepancy_id: d2
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: In APC, compared with patients with neither abnormality, those with both zinc deficiency and osteopenia had shorter
+      subsequent OS (p = 0.011; Figure 3a), as did those with both zinc deficiency and sarcopenia (p = 0.005; Figure 3b).
+  - locator:
+      section: Results
+      figure_or_table: Figure 3a
+    quote: Both versus neither p<0.001.
+    read_from_figure: true
+  claim_ids:
+  - PMC13803167.c126
+- discrepancy_id: d3
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: In APC, compared with patients with neither abnormality, those with both zinc deficiency and osteopenia had shorter
+      subsequent OS (p = 0.011; Figure 3a), as did those with both zinc deficiency and sarcopenia (p = 0.005; Figure 3b).
+  - locator:
+      section: Results
+      figure_or_table: Figure 3b
+    quote: Both versus neither p=0.010.
+    read_from_figure: true
+  claim_ids:
+  - PMC13803167.c128
+- discrepancy_id: d4
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: In BTC, neither the combination of zinc deficiency and osteopenia nor osteopenia alone was significantly associated
+      with subsequent OS relative to neither abnormality (both vs. neither, p = 0.427; Figure 3d).
+  - locator:
+      section: Results
+      figure_or_table: Figure 3d
+    quote: Both versus neither p=0.652.
+    read_from_figure: true
+  claim_ids:
+  - PMC13803167.c133
