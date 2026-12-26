@@ -1,0 +1,1884 @@
+schema_version: '0.4'
+paper_id: PMC13876954
+claims:
+- subject:
+    kind: measured_outcome
+    label: high cardiopulmonary exercise test risk
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: segmentectomy
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: The final cohort included 103 CPET-defined physiologically vulnerable patients with clinical stage IA1-IA2 NSCLC;
+      47 underwent wedge resection and 56 segmentectomy (Figure 1). Key characteristics are shown in Table 1 and Table S1.
+      Patients undergoing wedge resection more frequently met CPET-defined high-risk criteria (53.2% vs 23.2%; P = .002),
+      whereas oncological high-risk status was similar between groups (38.3% vs 30.4%; P = .412).
+  notes: Baseline imbalance relevant to confounding by indication. The final groups agree with Figure 1, whose first exclusions
+    do not arithmetically reconcile if treated as disjoint.
+  reported_stats:
+    p_value: 0.002
+    segmentectomy_percent: 23.2
+    wedge_percent: 53.2
+  comparison:
+    type: two_group
+    comparator:
+      label: wedge resection
+  claim_id: PMC13876954.c01
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: high oncological risk
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: segmentectomy
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Patients undergoing wedge resection more frequently met CPET-defined high-risk criteria (53.2% vs 23.2%; P = .002),
+      whereas oncological high-risk status was similar between groups (38.3% vs 30.4%; P = .412).
+  notes: Composite of PET hypermetabolism, cT1b and solid predominance.
+  reported_stats:
+    p_value: 0.412
+    segmentectomy_percent: 30.4
+    wedge_percent: 38.3
+  comparison:
+    type: two_group
+    comparator:
+      label: wedge resection
+  claim_id: PMC13876954.c02
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: ASA score of at least three
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: segmentectomy
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: ASA score ≥3 11 (23.4) 25 (44.6) .037
+  notes: Binary ASA imbalance. The narrative under Table S1 points the other way despite the counts in both tables.
+  reported_stats:
+    p_value: 0.037
+    segmentectomy_percent: 44.6
+    wedge_percent: 23.4
+  comparison:
+    type: two_group
+    comparator:
+      label: wedge resection
+  claim_id: PMC13876954.c03
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: VE/VCO2 slope
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: segmentectomy
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: VE/VCO2 slope 39 [36-43] 36 [32-38] .006
+  notes: Preoperative risk imbalance. IQR 32–38 versus 36–43.
+  reported_stats:
+    p_value: 0.006
+    segmentectomy_median: 36
+    wedge_median: 39
+  comparison:
+    type: two_group
+    comparator:
+      label: wedge resection
+  claim_id: PMC13876954.c04
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: operative time
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: segmentectomy
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Operative time (min) 75 [58-102] 150 [128-170] - <.001
+  notes: Available cases, minutes. IQR 128–170 vs 58–102.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    segmentectomy_median: 150
+    wedge_median: 75
+  comparison:
+    type: two_group
+    comparator:
+      label: wedge resection
+  claim_id: PMC13876954.c05
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: length of hospital stay
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: segmentectomy
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Length of hospital stay (days) 4 [3-6] 4 [3-8] - .205
+  notes: Available cases, days. IQR 3–8 vs 3–6.
+  reported_stats:
+    p_value: 0.205
+    segmentectomy_median: 4
+    wedge_median: 4
+  comparison:
+    type: two_group
+    comparator:
+      label: wedge resection
+  claim_id: PMC13876954.c06
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: chest drainage duration
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: segmentectomy
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Chest drainage duration (days) 2 [2-3] 2 [2-4] - .143
+  notes: Available cases, days. IQR 2–4 vs 2–3.
+  reported_stats:
+    p_value: 0.143
+    segmentectomy_median: 2
+    wedge_median: 2
+  comparison:
+    type: two_group
+    comparator:
+      label: wedge resection
+  claim_id: PMC13876954.c07
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: overall complications
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: segmentectomy
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Overall complication 17 (36.2) 26 (46.4) 1.28 (0.80-2.06) .322
+  notes: Unweighted, 56 versus 47. Limited precision for complications and deaths.
+  reported_stats:
+    p_value: 0.322
+    relative_risk: 1.28
+    ci:
+      low: 0.8
+      high: 2.06
+      level: 95
+    segmentectomy_events: 26
+    wedge_events: 17
+  comparison:
+    type: two_group
+    comparator:
+      label: wedge resection
+  claim_id: PMC13876954.c08
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: major morbidity
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: segmentectomy
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Major morbidity 3 (6.4) 7 (12.5) 1.96 (0.54-7.16) .339
+  notes: Unweighted, 56 versus 47. Primary outcome, Clavien–Dindo grade III or higher. The wide interval does not establish
+    equivalence.
+  reported_stats:
+    p_value: 0.339
+    relative_risk: 1.96
+    ci:
+      low: 0.54
+      high: 7.16
+      level: 95
+    segmentectomy_events: 7
+    wedge_events: 3
+  comparison:
+    type: two_group
+    comparator:
+      label: wedge resection
+    time:
+      label: 90 days
+  claim_id: PMC13876954.c09
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: cardiopulmonary complications
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: segmentectomy
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Cardiopulmonary complication 9 (19.1) 13 (23.2) 1.21 (0.57-2.58) .639
+  notes: Unweighted, 56 versus 47. Limited precision for complications and deaths.
+  reported_stats:
+    p_value: 0.639
+    relative_risk: 1.21
+    ci:
+      low: 0.57
+      high: 2.58
+      level: 95
+    segmentectomy_events: 13
+    wedge_events: 9
+  comparison:
+    type: two_group
+    comparator:
+      label: wedge resection
+  claim_id: PMC13876954.c10
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: prolonged air leak
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: segmentectomy
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Prolonged air leak 6 (12.8) 8 (14.3) 1.12 (0.42-3.00) 1.000
+  notes: Unweighted, 56 versus 47. Limited precision for complications and deaths.
+  reported_stats:
+    p_value: 1
+    relative_risk: 1.12
+    ci:
+      low: 0.42
+      high: 3
+      level: 95
+    segmentectomy_events: 8
+    wedge_events: 6
+  comparison:
+    type: two_group
+    comparator:
+      label: wedge resection
+  claim_id: PMC13876954.c11
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: mortality
+    id: EFO:0004352
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: segmentectomy
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: 30-day mortality 2 (4.3) 3 (5.4) 1.26 (0.22-7.22) 1.000
+  notes: Unweighted, 56 versus 47. Limited precision for complications and deaths.
+  reported_stats:
+    p_value: 1
+    relative_risk: 1.26
+    ci:
+      low: 0.22
+      high: 7.22
+      level: 95
+    segmentectomy_events: 3
+    wedge_events: 2
+  comparison:
+    type: two_group
+    comparator:
+      label: wedge resection
+    time:
+      label: 30 days
+  claim_id: PMC13876954.c12
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: mortality
+    id: EFO:0004352
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: segmentectomy
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: 90-day mortality 2 (4.3) 4 (7.1) 1.68 (0.32-8.76) .686
+  notes: Unweighted, 56 versus 47. Limited precision for complications and deaths.
+  reported_stats:
+    p_value: 0.686
+    relative_risk: 1.68
+    ci:
+      low: 0.32
+      high: 8.76
+      level: 95
+    segmentectomy_events: 4
+    wedge_events: 2
+  comparison:
+    type: two_group
+    comparator:
+      label: wedge resection
+    time:
+      label: 90 days
+  claim_id: PMC13876954.c13
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: surgical margin distance
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: segmentectomy
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table S2
+    quote: Median surgical margin distance was 8.0 mm (IQR, 3.0-14.5) after wedge resection and 10.5 mm (4.0-18.5) after segmentectomy
+      (P = .138).
+  notes: Overall. S2 and text give the more precise medians, S1 displays 10 for segmentectomy.
+  reported_stats:
+    p_value: 0.138
+    segmentectomy_median_mm: 10.5
+    wedge_median_mm: 8
+  comparison:
+    type: two_group
+    comparator:
+      label: wedge resection
+  claim_id: PMC13876954.c14
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: surgical margin distance
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: segmentectomy
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table S2
+    quote: Among peripheral tumours, the corresponding distances were 10.0 mm (3.0-15.0) and 11.5 mm (4.0-20.0), respectively
+      (P = .331).
+  notes: Peripheral tumours only, 87 patients.
+  reported_stats:
+    p_value: 0.331
+    segmentectomy_median_mm: 11.5
+    wedge_median_mm: 10
+  comparison:
+    type: two_group
+    comparator:
+      label: wedge resection
+  claim_id: PMC13876954.c15
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: nodal stations assessed
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: segmentectomy
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table S1
+    quote: Segmentectomy was associated with assessment of more nodal stations (median 3 [IQR, 2-4] vs 2 [1-3]; P < .001)
+      and retrieval of more lymph nodes (median 3 [3-4] vs 2 [1-3]; P < .001).
+  notes: IQR 2–4 versus 1–3. Differential assessment could affect staging.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    segmentectomy_median: 3
+    wedge_median: 2
+  comparison:
+    type: two_group
+    comparator:
+      label: wedge resection
+  claim_id: PMC13876954.c16
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: lymph nodes retrieved
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: segmentectomy
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table S1
+    quote: Segmentectomy was associated with assessment of more nodal stations (median 3 [IQR, 2-4] vs 2 [1-3]; P < .001)
+      and retrieval of more lymph nodes (median 3 [3-4] vs 2 [1-3]; P < .001).
+  notes: IQR 3–4 versus 1–3. Differential assessment could affect staging.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    segmentectomy_median: 3
+    wedge_median: 2
+  comparison:
+    type: two_group
+    comparator:
+      label: wedge resection
+  claim_id: PMC13876954.c17
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: pathological nodal upstaging
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: segmentectomy
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table S1
+    quote: Pathological nodal upstaging occurred in 2 of 56 patients (3.6%) after segmentectomy and in none of 47 patients
+      after wedge resection (P = .499).
+  notes: Two of 56 vs zero of 47. Sparse events.
+  reported_stats:
+    p_value: 0.499
+    segmentectomy_events: 2
+    wedge_events: 0
+  comparison:
+    type: two_group
+    comparator:
+      label: wedge resection
+  claim_id: PMC13876954.c18
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: surgical margin distance
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: central tumours
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: text
+  locator:
+    section: Results
+    quote: In an exploratory margin-related analysis, median margins were shorter for central than peripheral tumours (5.0
+      mm [IQR, 3.8-10.0] vs 11.0 mm [4.0-18.0]; P = .048).
+  notes: Post hoc, descriptive. Margin assessment was retrospective.
+  reported_stats:
+    p_value: 0.048
+    central_median_mm: 5
+    peripheral_median_mm: 11
+  comparison:
+    type: two_group
+    comparator:
+      label: peripheral tumours
+  claim_id: PMC13876954.c19
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: surgical margin distance
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: locoregional recurrence
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: text
+  locator:
+    section: Results
+    quote: Median margins were 4.0 mm (2.5-9.0) among patients who developed LR and 10.0 mm (4.8-16.0) among those who did
+      not (P = 0.055).
+  notes: Exploratory comparison by subsequent recurrence.
+  reported_stats:
+    p_value: 0.055
+    recurrence_median_mm: 4
+    no_recurrence_median_mm: 10
+  comparison:
+    type: two_group
+    comparator:
+      label: no locoregional recurrence
+  claim_id: PMC13876954.c20
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: event-free survival
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: segmentectomy
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: EFS, log-rank test - - - .631 1-year, 3-year EFS 88.8%, 70.1% 89.1%, 74.7% - -
+  notes: Exploratory log-rank test over follow-up. Kaplan–Meier estimates at one and three years. Median cohort follow-up
+    40.2 months.
+  reported_stats:
+    p_value: 0.631
+    segmentectomy_year1_percent: 89.1
+    wedge_year1_percent: 88.8
+    segmentectomy_year3_percent: 74.7
+    wedge_year3_percent: 70.1
+  comparison:
+    type: two_group
+    comparator:
+      label: wedge resection
+  claim_id: PMC13876954.c21
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: segmentectomy
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: OS, log-rank test - - - .306 1-year, 3-year OS 91.2%, 80.2% 91.0%, 81.5% - -
+  notes: Exploratory log-rank test over follow-up. Kaplan–Meier estimates at one and three years. Median cohort follow-up
+    40.2 months.
+  reported_stats:
+    p_value: 0.306
+    segmentectomy_year1_percent: 91
+    wedge_year1_percent: 91.2
+    segmentectomy_year3_percent: 81.5
+    wedge_year3_percent: 80.2
+  comparison:
+    type: two_group
+    comparator:
+      label: wedge resection
+  claim_id: PMC13876954.c22
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: locoregional recurrence
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: segmentectomy
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: LR occurred in 7 patients (14.9%) after wedge resection and 4 patients (7.1%) after segmentectomy (relative risk
+      for segmentectomy vs wedge resection, 0.48; 95% CI, 0.15-1.54; P = .337).
+  notes: Crude 7.1% vs 14.9%. Any recurrence had identical totals and test in the preceding row. Eleven locoregional events
+    limit inference.
+  reported_stats:
+    p_value: 0.337
+    relative_risk: 0.48
+    ci:
+      low: 0.15
+      high: 1.54
+      level: 95
+    segmentectomy_events: 4
+    wedge_events: 7
+  comparison:
+    type: two_group
+    comparator:
+      label: wedge resection
+  claim_id: PMC13876954.c23
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: cumulative incidence of locoregional recurrence
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: segmentectomy
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2
+    quote: The cumulative-incidence comparison was also not statistically significant (Gray's test, P = .201; Figure 2).
+  notes: Gray test. The lower segmentectomy curve is exploratory given sparse recurrences.
+  reported_stats:
+    p_value: 0.201
+  comparison:
+    type: two_group
+    comparator:
+      label: wedge resection
+  claim_id: PMC13876954.c24
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: distant recurrence
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: segmentectomy
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Distant recurrence 4 (8.5) 0 0.09 (0.01-1.69)a .040
+  notes: Exploratory unadjusted P value. The 0.5 continuity-corrected RR interval includes unity. Only four events, with no
+    evidence of a general procedural advantage.
+  reported_stats:
+    p_value: 0.04
+    relative_risk: 0.09
+    ci:
+      low: 0.01
+      high: 1.69
+      level: 95
+    segmentectomy_events: 0
+    wedge_events: 4
+  comparison:
+    type: two_group
+    comparator:
+      label: wedge resection
+  claim_id: PMC13876954.c25
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: recurrence or death
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: segmentectomy
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: EFS event within 1 year 5 (10.6) 6 (10.7) 1.01 (0.33-3.09) 1.000
+  notes: Crude event counts within the specified window, distinct from Kaplan–Meier estimates.
+  reported_stats:
+    p_value: 1
+    relative_risk: 1.01
+    ci:
+      low: 0.33
+      high: 3.09
+      level: 95
+    segmentectomy_events: 6
+    wedge_events: 5
+  comparison:
+    type: two_group
+    comparator:
+      label: wedge resection
+    time:
+      label: within 1 year
+  claim_id: PMC13876954.c26
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: recurrence or death
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: segmentectomy
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: EFS event within 3 years 11 (23.4) 12 (21.4) 0.92 (0.45-1.88) .817
+  notes: Crude event counts within the specified window, distinct from Kaplan–Meier estimates.
+  reported_stats:
+    p_value: 0.817
+    relative_risk: 0.92
+    ci:
+      low: 0.45
+      high: 1.88
+      level: 95
+    segmentectomy_events: 12
+    wedge_events: 11
+  comparison:
+    type: two_group
+    comparator:
+      label: wedge resection
+    time:
+      label: within 3 years
+  claim_id: PMC13876954.c27
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: mortality
+    id: EFO:0004352
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: segmentectomy
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Death within 1 year 4 (8.5) 5 (8.9) 1.05 (0.30-3.69) 1.000
+  notes: Crude event counts within the specified window, distinct from Kaplan–Meier estimates.
+  reported_stats:
+    p_value: 1
+    relative_risk: 1.05
+    ci:
+      low: 0.3
+      high: 3.69
+      level: 95
+    segmentectomy_events: 5
+    wedge_events: 4
+  comparison:
+    type: two_group
+    comparator:
+      label: wedge resection
+    time:
+      label: within 1 year
+  claim_id: PMC13876954.c28
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: mortality
+    id: EFO:0004352
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: segmentectomy
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Death within 3 years 8 (17.0) 9 (16.1) 0.94 (0.40-2.25) 1.000
+  notes: Crude event counts within the specified window, distinct from Kaplan–Meier estimates.
+  reported_stats:
+    p_value: 1
+    relative_risk: 0.94
+    ci:
+      low: 0.4
+      high: 2.25
+      level: 95
+    segmentectomy_events: 9
+    wedge_events: 8
+  comparison:
+    type: two_group
+    comparator:
+      label: wedge resection
+    time:
+      label: within 3 years
+  claim_id: PMC13876954.c29
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: major morbidity
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: segmentectomy
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Major morbidity OR 2.01 (0.47-8.58) .344 10/103
+  notes: Adjusted observational comparison with residual selection bias possible.
+  reported_stats:
+    p_value: 0.344
+    odds_ratio: 2.01
+    ci:
+      low: 0.47
+      high: 8.58
+      level: 95
+    events: 10
+    patients: 103
+  comparison:
+    type: two_group
+    comparator:
+      label: wedge resection
+    adjusted_for:
+    - label: tumour location
+    - label: radiological tumour size category
+    time:
+      label: 90 days
+  claim_id: PMC13876954.c30
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: overall complications
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: segmentectomy
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Overall complication OR 1.55 (0.69-3.49) .285 43/103
+  notes: Adjusted observational comparison with residual selection bias possible.
+  reported_stats:
+    p_value: 0.285
+    odds_ratio: 1.55
+    ci:
+      low: 0.69
+      high: 3.49
+      level: 95
+    events: 43
+    patients: 103
+  comparison:
+    type: two_group
+    comparator:
+      label: wedge resection
+    adjusted_for:
+    - label: tumour location
+    - label: radiological tumour size category
+  claim_id: PMC13876954.c31
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: cardiopulmonary complications
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: segmentectomy
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Cardiopulmonary complication OR 1.18 (0.44-3.12) .746 22/103
+  notes: Adjusted observational comparison with residual selection bias possible.
+  reported_stats:
+    p_value: 0.746
+    odds_ratio: 1.18
+    ci:
+      low: 0.44
+      high: 3.12
+      level: 95
+    events: 22
+    patients: 103
+  comparison:
+    type: two_group
+    comparator:
+      label: wedge resection
+    adjusted_for:
+    - label: tumour location
+    - label: radiological tumour size category
+  claim_id: PMC13876954.c32
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: event-free survival
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: segmentectomy
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Event-free survival HR 1.22 (0.57-2.63) .608 28/102
+  notes: Adjusted observational comparison with residual selection bias possible.
+  reported_stats:
+    p_value: 0.608
+    hazard_ratio: 1.22
+    ci:
+      low: 0.57
+      high: 2.63
+      level: 95
+    events: 28
+    patients: 102
+  comparison:
+    type: survival
+    comparator:
+      label: wedge resection
+    adjusted_for:
+    - label: tumour location
+    - label: radiological tumour size category
+  claim_id: PMC13876954.c33
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: segmentectomy
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Overall survival HR 1.52 (0.67-3.44) .313 26/103
+  notes: Adjusted observational comparison with residual selection bias possible.
+  reported_stats:
+    p_value: 0.313
+    hazard_ratio: 1.52
+    ci:
+      low: 0.67
+      high: 3.44
+      level: 95
+    events: 26
+    patients: 103
+  comparison:
+    type: survival
+    comparator:
+      label: wedge resection
+    adjusted_for:
+    - label: tumour location
+    - label: radiological tumour size category
+  claim_id: PMC13876954.c34
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: locoregional recurrence
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: segmentectomy
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Locoregional recurrence HR 0.46 (0.13-1.58) .216 11/102
+  notes: Adjusted observational comparison with residual selection bias possible.
+  reported_stats:
+    p_value: 0.216
+    hazard_ratio: 0.46
+    ci:
+      low: 0.13
+      high: 1.58
+      level: 95
+    events: 11
+    patients: 102
+  comparison:
+    type: survival
+    comparator:
+      label: wedge resection
+    adjusted_for:
+    - label: tumour location
+    - label: radiological tumour size category
+  claim_id: PMC13876954.c35
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: locoregional recurrence
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: segmentectomy
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table S4
+    quote: LR occurred in 4 of 18 patients after wedge resection and in none of 17 patients after segmentectomy among oncologically
+      high-risk tumours (P = .104), whereas it occurred in 3 of 29 and 4 of 39 patients, respectively, among non-high-risk
+      tumours (P = 1.000).
+  notes: 17 vs 18, continuity correction for a zero cell. Sparse data preclude reliable interaction estimates.
+  conditions:
+  - role: only_in
+    entity:
+      kind: phenotype
+      label: high oncological risk
+  reported_stats:
+    p_value: 0.104
+    relative_risk: 0.12
+    ci:
+      low: 0.01
+      high: 2.03
+      level: 95
+    segmentectomy_events: 0
+    wedge_events: 4
+  comparison:
+    type: two_group
+    comparator:
+      label: wedge resection
+  claim_id: PMC13876954.c36
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: locoregional recurrence
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: segmentectomy
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table S4
+    quote: LR occurred in 4 of 18 patients after wedge resection and in none of 17 patients after segmentectomy among oncologically
+      high-risk tumours (P = .104), whereas it occurred in 3 of 29 and 4 of 39 patients, respectively, among non-high-risk
+      tumours (P = 1.000).
+  notes: 39 vs 29. Sparse data preclude reliable interaction estimates.
+  conditions:
+  - role: only_in
+    entity:
+      kind: phenotype
+      label: non-high oncological risk
+  reported_stats:
+    p_value: 1
+    relative_risk: 0.99
+    ci:
+      low: 0.24
+      high: 4.09
+      level: 95
+    segmentectomy_events: 4
+    wedge_events: 3
+  comparison:
+    type: two_group
+    comparator:
+      label: wedge resection
+  claim_id: PMC13876954.c37
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: major morbidity
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: segmentectomy
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table S3
+    quote: Exploratory subgroup analyses by CPET-defined risk are summarized in Table S3. Estimates for morbidity and recurrence
+      were imprecise in both risk strata, with wide CIs.
+  notes: Exploratory risk stratum. 43 vs 22. Wide intervals, no interaction inferred.
+  conditions:
+  - role: only_in
+    entity:
+      kind: phenotype
+      label: intermediate CPET risk
+  reported_stats:
+    p_value: 1
+    relative_risk: 1.53
+    ci:
+      low: 0.17
+      high: 13.91
+      level: 95
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: wedge resection
+    time:
+      label: 90 days
+  claim_id: PMC13876954.c38
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: major morbidity
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: segmentectomy
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table S3
+    quote: Exploratory subgroup analyses by CPET-defined risk are summarized in Table S3. Estimates for morbidity and recurrence
+      were imprecise in both risk strata, with wide CIs.
+  notes: Exploratory risk stratum. 13 vs 25. Wide intervals, no interaction inferred.
+  conditions:
+  - role: only_in
+    entity:
+      kind: phenotype
+      label: high CPET risk
+  reported_stats:
+    p_value: 0.154
+    relative_risk: 3.85
+    ci:
+      low: 0.81
+      high: 18.29
+      level: 95
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: wedge resection
+    time:
+      label: 90 days
+  claim_id: PMC13876954.c39
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: locoregional recurrence
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: segmentectomy
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table S3
+    quote: Exploratory subgroup analyses by CPET-defined risk are summarized in Table S3. Estimates for morbidity and recurrence
+      were imprecise in both risk strata, with wide CIs.
+  notes: Exploratory risk stratum. 43 vs 22. Wide intervals, no interaction inferred.
+  conditions:
+  - role: only_in
+    entity:
+      kind: phenotype
+      label: intermediate CPET risk
+  reported_stats:
+    p_value: 0.398
+    relative_risk: 0.51
+    ci:
+      low: 0.11
+      high: 2.33
+      level: 95
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: wedge resection
+  claim_id: PMC13876954.c40
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: locoregional recurrence
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: segmentectomy
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table S3
+    quote: Exploratory subgroup analyses by CPET-defined risk are summarized in Table S3. Estimates for morbidity and recurrence
+      were imprecise in both risk strata, with wide CIs.
+  notes: Exploratory risk stratum. 13 vs 25. Wide intervals, no interaction inferred.
+  conditions:
+  - role: only_in
+    entity:
+      kind: phenotype
+      label: high CPET risk
+  reported_stats:
+    p_value: 0.643
+    relative_risk: 0.48
+    ci:
+      low: 0.06
+      high: 3.87
+      level: 95
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: wedge resection
+  claim_id: PMC13876954.c41
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: major morbidity
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: segmentectomy
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: Major morbidity 9.9 10.5 OR 1.06 (0.29-3.95) .927
+  notes: Exploratory stabilized IPW with residual ASA and size imbalance. Effective sample size 77.
+  reported_stats:
+    p_value: 0.927
+    odds_ratio: 1.06
+    ci:
+      low: 0.29
+      high: 3.95
+      level: 95
+    segmentectomy_percent: 10.5
+    wedge_percent: 9.9
+  comparison:
+    type: two_group
+    comparator:
+      label: wedge resection
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: FEV1 percent predicted
+    - label: DLCO percent predicted
+    - label: ASA score ≥3
+    - label: ECOG performance status ≥2
+    - label: CPET high risk
+    - label: tumour location
+    - label: radiological size
+    - label: oncological high risk
+    time:
+      label: 90 days
+  claim_id: PMC13876954.c42
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: overall complications
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: segmentectomy
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: Overall complication 38.6 48.7 OR 1.51 (0.68-3.38) .315
+  notes: Exploratory stabilized IPW with residual ASA and size imbalance. Effective sample size 77.
+  reported_stats:
+    p_value: 0.315
+    odds_ratio: 1.51
+    ci:
+      low: 0.68
+      high: 3.38
+      level: 95
+    segmentectomy_percent: 48.7
+    wedge_percent: 38.6
+  comparison:
+    type: two_group
+    comparator:
+      label: wedge resection
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: FEV1 percent predicted
+    - label: DLCO percent predicted
+    - label: ASA score ≥3
+    - label: ECOG performance status ≥2
+    - label: CPET high risk
+    - label: tumour location
+    - label: radiological size
+    - label: oncological high risk
+  claim_id: PMC13876954.c43
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: cardiopulmonary complications
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: segmentectomy
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: Cardiopulmonary complication 16.5 25.4 OR 1.72 (0.63-4.69) .288
+  notes: Exploratory stabilized IPW with residual ASA and size imbalance. Effective sample size 77.
+  reported_stats:
+    p_value: 0.288
+    odds_ratio: 1.72
+    ci:
+      low: 0.63
+      high: 4.69
+      level: 95
+    segmentectomy_percent: 25.4
+    wedge_percent: 16.5
+  comparison:
+    type: two_group
+    comparator:
+      label: wedge resection
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: FEV1 percent predicted
+    - label: DLCO percent predicted
+    - label: ASA score ≥3
+    - label: ECOG performance status ≥2
+    - label: CPET high risk
+    - label: tumour location
+    - label: radiological size
+    - label: oncological high risk
+  claim_id: PMC13876954.c44
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: mortality
+    id: EFO:0004352
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: segmentectomy
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: Overall death 19.4 26.6 OR 1.51 (0.58-3.93) .401
+  notes: Exploratory stabilized IPW with residual ASA and size imbalance. Effective sample size 77.
+  reported_stats:
+    p_value: 0.401
+    odds_ratio: 1.51
+    ci:
+      low: 0.58
+      high: 3.93
+      level: 95
+    segmentectomy_percent: 26.6
+    wedge_percent: 19.4
+  comparison:
+    type: two_group
+    comparator:
+      label: wedge resection
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: FEV1 percent predicted
+    - label: DLCO percent predicted
+    - label: ASA score ≥3
+    - label: ECOG performance status ≥2
+    - label: CPET high risk
+    - label: tumour location
+    - label: radiological size
+    - label: oncological high risk
+  claim_id: PMC13876954.c45
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: recurrence or death
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: segmentectomy
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: Event-free survival event 20.0 28.3 OR 1.58 (0.61-4.05) .343
+  notes: Exploratory stabilized IPW with residual ASA and size imbalance. Effective sample size 77.
+  reported_stats:
+    p_value: 0.343
+    odds_ratio: 1.58
+    ci:
+      low: 0.61
+      high: 4.05
+      level: 95
+    segmentectomy_percent: 28.3
+    wedge_percent: 20
+  comparison:
+    type: two_group
+    comparator:
+      label: wedge resection
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: FEV1 percent predicted
+    - label: DLCO percent predicted
+    - label: ASA score ≥3
+    - label: ECOG performance status ≥2
+    - label: CPET high risk
+    - label: tumour location
+    - label: radiological size
+    - label: oncological high risk
+  claim_id: PMC13876954.c46
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: locoregional recurrence
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: segmentectomy
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: Locoregional recurrence event 14.0 8.0 OR 0.53 (0.15-1.94) .339
+  notes: Exploratory stabilized IPW with residual ASA and size imbalance. Effective sample size 77.
+  reported_stats:
+    p_value: 0.339
+    odds_ratio: 0.53
+    ci:
+      low: 0.15
+      high: 1.94
+      level: 95
+    segmentectomy_percent: 8
+    wedge_percent: 14
+  comparison:
+    type: two_group
+    comparator:
+      label: wedge resection
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: FEV1 percent predicted
+    - label: DLCO percent predicted
+    - label: ASA score ≥3
+    - label: ECOG performance status ≥2
+    - label: CPET high risk
+    - label: tumour location
+    - label: radiological size
+    - label: oncological high risk
+  claim_id: PMC13876954.c47
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: segmentectomy
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: Overall survival - - HR 1.30 (0.56-3.04) .544
+  notes: Exploratory stabilized IPW with residual ASA and size imbalance. Effective sample size 77.
+  reported_stats:
+    p_value: 0.544
+    hazard_ratio: 1.3
+    ci:
+      low: 0.56
+      high: 3.04
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: wedge resection
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: FEV1 percent predicted
+    - label: DLCO percent predicted
+    - label: ASA score ≥3
+    - label: ECOG performance status ≥2
+    - label: CPET high risk
+    - label: tumour location
+    - label: radiological size
+    - label: oncological high risk
+  claim_id: PMC13876954.c48
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: event-free survival
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: segmentectomy
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: Event-free survival - - HR 1.32 (0.57-3.02) .514
+  notes: Exploratory stabilized IPW with residual ASA and size imbalance. Effective sample size 77.
+  reported_stats:
+    p_value: 0.514
+    hazard_ratio: 1.32
+    ci:
+      low: 0.57
+      high: 3.02
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: wedge resection
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: FEV1 percent predicted
+    - label: DLCO percent predicted
+    - label: ASA score ≥3
+    - label: ECOG performance status ≥2
+    - label: CPET high risk
+    - label: tumour location
+    - label: radiological size
+    - label: oncological high risk
+  claim_id: PMC13876954.c49
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: locoregional recurrence
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: segmentectomy
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: Locoregional recurrence, time-to-event - - HR 0.54 (0.16-1.83) .322
+  notes: Exploratory stabilized IPW with residual ASA and size imbalance. Effective sample size 77.
+  reported_stats:
+    p_value: 0.322
+    hazard_ratio: 0.54
+    ci:
+      low: 0.16
+      high: 1.83
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: wedge resection
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: FEV1 percent predicted
+    - label: DLCO percent predicted
+    - label: ASA score ≥3
+    - label: ECOG performance status ≥2
+    - label: CPET high risk
+    - label: tumour location
+    - label: radiological size
+    - label: oncological high risk
+  claim_id: PMC13876954.c50
+  context_id: c1
+discrepancies:
+- discrepancy_id: PMC13876954.d01
+  kind: within_paper
+  statements:
+  - locator:
+      section: Methods
+    quote: CPET-defined physiologically vulnerable patients were those not classified as low risk by CPET, with VO2 peak <15
+      mL/kg/min and/or VE/VCO2 slope >35.11-14 Intermediate risk was VO2peak 12-15 mL/kg/min and/or VE/VCO2 slope 35-40 without
+      high-risk criteria, whereas high risk was VO2 peak <12 mL/kg/min and/or VE/VCO2 slope >40.
+  - locator:
+      section: Results
+      figure_or_table: Figure 1
+    read_from_figure: true
+    quote: The low-risk exclusion uses peak oxygen uptake at least 15 or VE/VCO2 slope at most 35, so the diagram and text
+      can overlap for discordant measurements.
+  claim_ids:
+  - PMC13876954.c01

@@ -1,0 +1,658 @@
+schema_version: '0.4'
+paper_id: PMC13775646
+claims:
+- subject:
+    kind: measured_outcome
+    label: CPET risk distribution
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: complete CPET referrals
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1B, Table 1
+    quote: Under the 2009 algorithm, 20.4% of patients were classified as low risk, 77.5% as intermediate risk and only 2.2%
+      as high risk. In contrast, the 2025 algorithm classified 41.7% as low risk, 33.2% as intermediate risk and 25.1% as
+      high risk.
+  notes: Low, intermediate and high groups changed from 20.4%, 77.5%, 2.2% to 41.7%, 33.2%, 25.1%. Figure 1B transitions in
+    new low/intermediate/high order from former low 82/18/3, intermediate 129/150/113 and high 0/0/11.
+  reported_stats:
+    n: 506
+    low_2009: 103
+    intermediate_2009: 392
+    high_2009: 11
+    low_2025: 211
+    intermediate_2025: 168
+    high_2025: 127
+  claim_id: PMC13775646.c01
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: new high-risk designation
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: 2025 high-risk group
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1B
+    quote: The expansion of the high-risk group is reflected in that 91% of those labelled high risk by the 2025 algorithm
+      would not have been high risk under the 2009 criteria (figure 1B).
+  notes: All 11 previously high-risk patients remained high risk.
+  reported_stats:
+    percent: 91
+    denominator: 127
+    formerly_low: 3
+    formerly_intermediate: 113
+  claim_id: PMC13775646.c02
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: classification by revised peak oxygen uptake alone
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: 2009 intermediate-risk patients
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Low 103 0 0 Intermediate 226 128 38 High 0 0 11
+  notes: Component rules alone. Figure 1A gives the 2025 low-risk oxygen threshold as at least 15 versus 20 mL/kg/min previously.
+    All original low and high groups stayed at their respective extremes for this component.
+  reported_stats:
+    low: 226
+    intermediate: 128
+    high: 38
+  claim_id: PMC13775646.c03
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: classification by ventilatory slope alone
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: 2009 intermediate-risk patients
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Low 82 18 3 Intermediate 214 87 91 High 2 1 8
+  notes: Separate component. Original low group split 82/18/3 and original high group 2/1/8.
+  reported_stats:
+    low: 214
+    intermediate: 87
+    high: 91
+  claim_id: PMC13775646.c04
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: ventilatory slope above 40
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: 2025 high-risk group
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table 1
+    quote: Among patients categorised as high risk by the 2025 algorithm (n=127), 80% were identified via VE/VCO₂-slope >40,
+      either as the sole determinant (61%) or in combination with VO₂peak <12 mL/kg/min (19%).
+  notes: The joint criterion includes peak uptake below 12 mL/kg/min. Results represent retrospective reclassification.
+  reported_stats:
+    denominator: 127
+    percent: 80
+    slope_only_percent: 61
+    both_criteria_percent: 19
+  claim_id: PMC13775646.c05
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: high-risk reclassification from slope despite peak uptake at least 15 mL/kg/min
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: complete CPET referrals
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table 1
+    quote: Notably, 50 individuals with VO₂peak ≥15 mL/kg/min values that would otherwise categorise patients at low-risk
+      were reclassified as high risk due to an elevated VE/VCO₂-slope, indicating that ventilatory inefficiency may capture
+      vulnerability not reflected by weight-indexed VO₂peak alone (online supplemental table 1).
+  notes: These would have been low risk by the revised uptake criterion alone.
+  reported_stats:
+    count: 50
+  claim_id: PMC13775646.c06
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: selection for lung cancer surgery
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: high-risk CPET classifications
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: text
+  locator:
+    section: Results
+    quote: Consistent with contemporaneous decision practice, none of the 11 patients classified as high risk under the 2009
+      algorithm proceeded to surgery. In contrast, 27 of the 127 patients (21%) who would have been labelled high risk under
+      the 2025 algorithm underwent lobectomy.
+  notes: None high by the 2009 scheme had surgery. Of those high under the post hoc scheme, 21% had lobectomy. This precludes
+    a direct comparison of high-risk outcomes.
+  reported_stats:
+    surgery_2009: 0
+    high_risk_2009: 11
+    lobectomy_2025: 27
+    high_risk_2025: 127
+  claim_id: PMC13775646.c07
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: major pulmonary complications or death within 30 days
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: patients undergoing lobectomy
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2, Supplementary Table 2
+    quote: Of the full cohort, 138 patients (27%) subsequently underwent lobectomy. Overall, 23 of 138 patients (17%) undergoing
+      lobectomy experienced one or more major pulmonary complications or died within 30 days.
+  notes: Unique patients. Only 27% of the 506 referrals underwent lobectomy.
+  reported_stats:
+    numerator: 23
+    denominator: 138
+    percent: 17
+  claim_id: PMC13775646.c08
+  context_id: c2
+- subject:
+    kind: measured_outcome
+    label: reported component events after lobectomy
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: patients undergoing lobectomy
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table 2
+    quote: The total number of complications was thus higher than the number of patients experiencing at least one complication
+      and included two deaths, re-operation (n=10), pneumonia (n=9), delayed extubation (n=4), empyema (n=3) and pulmonary
+      embolism (n=1).
+  notes: Multiple complications possible. Delayed extubation follows text and row total, while 2025 cells account for only
+    two.
+  reported_stats:
+    deaths: 2
+    reoperations: 10
+    pneumonia: 9
+    delayed_extubation: 4
+    empyema: 3
+    pulmonary_embolism: 1
+  claim_id: PMC13775646.c09
+  context_id: c2
+- subject:
+    kind: measured_outcome
+    label: major pulmonary complications or death within 30 days
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: 2009 low risk lobectomy subgroup
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2, Supplementary Table 2
+    quote: According to the 2009 classification, events occurred in 3/33 (9%) low-risk and 20/105 (19%) intermediate-risk
+      patients (figure 2).
+  notes: Descriptive rate in selected surgical patients. No pairwise test.
+  reported_stats:
+    numerator: 3
+    denominator: 33
+    percent: 9
+  claim_id: PMC13775646.c10
+  context_id: c2
+- subject:
+    kind: measured_outcome
+    label: major pulmonary complications or death within 30 days
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: 2009 intermediate risk lobectomy subgroup
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2, Supplementary Table 2
+    quote: According to the 2009 classification, events occurred in 3/33 (9%) low-risk and 20/105 (19%) intermediate-risk
+      patients (figure 2).
+  notes: Descriptive rate in selected surgical patients. No pairwise test.
+  reported_stats:
+    numerator: 20
+    denominator: 105
+    percent: 19
+  claim_id: PMC13775646.c11
+  context_id: c2
+- subject:
+    kind: measured_outcome
+    label: major pulmonary complications or death within 30 days
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: 2025 low risk lobectomy subgroup
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2, Supplementary Table 2
+    quote: According to the 2025 classification, events occurred in 8/61 (13%) low-risk, 6/50 (12%) intermediate-risk and
+      9/27 (33%) high-risk patients.
+  notes: Descriptive rate in selected surgical patients. No pairwise test.
+  reported_stats:
+    numerator: 8
+    denominator: 61
+    percent: 13
+  claim_id: PMC13775646.c12
+  context_id: c2
+- subject:
+    kind: measured_outcome
+    label: major pulmonary complications or death within 30 days
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: 2025 intermediate risk lobectomy subgroup
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2, Supplementary Table 2
+    quote: According to the 2025 classification, events occurred in 8/61 (13%) low-risk, 6/50 (12%) intermediate-risk and
+      9/27 (33%) high-risk patients.
+  notes: Descriptive rate in selected surgical patients. No pairwise test.
+  reported_stats:
+    numerator: 6
+    denominator: 50
+    percent: 12
+  claim_id: PMC13775646.c13
+  context_id: c2
+- subject:
+    kind: measured_outcome
+    label: major pulmonary complications or death within 30 days
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: 2025 high risk lobectomy subgroup
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2, Supplementary Table 2
+    quote: According to the 2025 classification, events occurred in 8/61 (13%) low-risk, 6/50 (12%) intermediate-risk and
+      9/27 (33%) high-risk patients.
+  notes: Descriptive rate in selected surgical patients. No pairwise test.
+  reported_stats:
+    numerator: 9
+    denominator: 27
+    percent: 33
+  claim_id: PMC13775646.c14
+  context_id: c2
+- subject:
+    kind: measured_outcome
+    label: major pulmonary complications or death within 30 days
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: lobectomy patients reclassified from intermediate risk in 2009
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 2
+    quote: '## Rate of major pulmonary complications (MPCs) or death within 30 days in risk groups based on 2009 guideline
+      (left), 2025 guideline (right) and in individuals changing or keeping risk group.'
+  notes: Rates 15%, 13% and 36%. Those staying low had 3/27 events. No separate rates printed for the four and two moved up
+    from low.
+  reported_stats:
+    to_low_events: 5
+    to_low_n: 34
+    remaining_events: 6
+    remaining_n: 46
+    to_high_events: 9
+    to_high_n: 25
+    read_from_figure: true
+  claim_id: PMC13775646.c15
+  context_id: c2
+- subject:
+    kind: measured_outcome
+    label: reported complication
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: sublobar resection subset
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: text
+  locator:
+    section: Results
+    quote: Of the full cohort, 50 patients underwent sublobar resection. Of these, only three subjects (6%) experienced a
+      complication, precluding any meaningful statistical analysis.
+  notes: Too few events for meaningful risk-specific performance assessment.
+  reported_stats:
+    numerator: 3
+    denominator: 50
+    percent: 6
+  claim_id: PMC13775646.c16
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: CPET risk redistribution
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: sublobar resection subset
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table 3
+    quote: The re-classification in risk category between the 2009 and 2025 guideline versions was similar to that for the
+      full cohort (online supplemental table 3).
+  notes: Used the 2025 column heading consistent with Results and footnote. Caption says 2005.
+  reported_stats:
+    low_to_low: 9
+    low_to_intermediate: 3
+    intermediate_to_low: 12
+    intermediate_unchanged: 15
+    intermediate_to_high: 11
+  claim_id: PMC13775646.c17
+  context_id: c1
+- claim_kind: method_performance
+  method:
+    kind: method
+    label: 2009 ERS/ESTS CPET classification
+  task:
+    label: Discrimination for major pulmonary complications or death within 30 days after lobectomy
+  comparison_outcome: standalone
+  metrics:
+  - name: AUC
+    higher_is_better: true
+    method_value: 0.57
+    uncertainty:
+      ci:
+        low: 0.44
+        high: 0.69
+        level: 95
+    p_value: 0.998
+  significance: not_significant
+  evaluation_split: authors_own_data
+  backed_by:
+  - e2
+  rests_on: text
+  locator:
+    section: Results
+    quote: 'Overall discrimination was modest for both CPET algorithms in the lobectomy subset: AUC 0.61 (0.48-0.75) for the
+      2025 guideline versus 0.57 (0.44-0.69) for the 2009 algorithm (p=0.998).'
+  notes: DeLong comparison of 2025 and 2009 AUCs p=0.998 as reported. No significant difference, equivalence not tested. Selection
+    and verification bias possible.
+  claim_id: PMC13775646.c18
+  context_id: c2
+- claim_kind: method_performance
+  method:
+    kind: method
+    label: 2009 ERS/ESTS CPET classification
+  task:
+    label: Intermediate or high risk as positive for major pulmonary complications or death within 30 days
+  comparison_outcome: standalone
+  metrics:
+  - name: sensitivity
+    higher_is_better: true
+    method_value: 0.87
+  - name: specificity
+    higher_is_better: true
+    method_value: 0.26
+  - name: PPV
+    higher_is_better: true
+    method_value: 0.19
+  - name: NPV
+    higher_is_better: true
+    method_value: 0.91
+  significance: not_tested
+  evaluation_split: authors_own_data
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3A
+    quote: For the low-risk threshold, NPV was 0.91 for the 2009 algorithm and 0.87 for the 2025 algorithm, with corresponding
+      sensitivities of 0.87 and 0.65.
+  notes: Low risk counted negative. Lobectomy subset only. No between-version test at this threshold.
+  claim_id: PMC13775646.c19
+  context_id: c2
+- claim_kind: method_performance
+  method:
+    kind: method
+    label: 2025 ERS/ESTS CPET classification
+  task:
+    label: Discrimination for major pulmonary complications or death within 30 days after lobectomy
+  comparison_outcome: standalone
+  metrics:
+  - name: AUC
+    higher_is_better: true
+    method_value: 0.61
+    uncertainty:
+      ci:
+        low: 0.48
+        high: 0.75
+        level: 95
+    p_value: 0.998
+  significance: not_significant
+  evaluation_split: authors_own_data
+  backed_by:
+  - e2
+  rests_on: text
+  locator:
+    section: Results
+    quote: 'Overall discrimination was modest for both CPET algorithms in the lobectomy subset: AUC 0.61 (0.48-0.75) for the
+      2025 guideline versus 0.57 (0.44-0.69) for the 2009 algorithm (p=0.998).'
+  notes: DeLong comparison of 2025 and 2009 AUCs p=0.998 as reported. No significant difference, equivalence not tested. Selection
+    and verification bias possible.
+  claim_id: PMC13775646.c20
+  context_id: c2
+- claim_kind: method_performance
+  method:
+    kind: method
+    label: 2025 ERS/ESTS CPET classification
+  task:
+    label: Intermediate or high risk as positive for major pulmonary complications or death within 30 days
+  comparison_outcome: standalone
+  metrics:
+  - name: sensitivity
+    higher_is_better: true
+    method_value: 0.65
+  - name: specificity
+    higher_is_better: true
+    method_value: 0.46
+  - name: PPV
+    higher_is_better: true
+    method_value: 0.19
+  - name: NPV
+    higher_is_better: true
+    method_value: 0.87
+  significance: not_tested
+  evaluation_split: authors_own_data
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3A
+    quote: For the low-risk threshold, NPV was 0.91 for the 2009 algorithm and 0.87 for the 2025 algorithm, with corresponding
+      sensitivities of 0.87 and 0.65.
+  notes: Low risk counted negative. Lobectomy subset only. No between-version test at this threshold.
+  claim_id: PMC13775646.c21
+  context_id: c2
+- claim_kind: method_performance
+  method:
+    kind: method
+    label: 2025 ERS/ESTS CPET classification
+  task:
+    label: High risk alone as positive for major pulmonary complications or death within 30 days
+  comparison_outcome: standalone
+  metrics:
+  - name: sensitivity
+    higher_is_better: true
+    method_value: 0.39
+  - name: specificity
+    higher_is_better: true
+    method_value: 0.84
+  - name: PPV
+    higher_is_better: true
+    method_value: 0.33
+  - name: NPV
+    higher_is_better: true
+    method_value: 0.87
+  significance: not_tested
+  evaluation_split: authors_own_data
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3B
+    quote: For the high-risk threshold, the 2025 algorithm had a sensitivity of 0.39, specificity of 0.84 and PPV of 0.33.
+      Performance of the 2009 high-risk threshold could not be estimated because no patients classified as high risk underwent
+      lobectomy (table 3).
+  notes: No corresponding estimate for the 2009 high threshold because none so classified had lobectomy. Whether expanding
+    this category improves decisions remains unresolved.
+  claim_id: PMC13775646.c22
+  context_id: c2
+discrepancies:
+- discrepancy_id: PMC13775646.d01
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: The total number of complications was thus higher than the number of patients experiencing at least one complication
+      and included two deaths, re-operation (n=10), pneumonia (n=9), delayed extubation (n=4), empyema (n=3) and pulmonary
+      embolism (n=1).
+  - locator:
+      section: Results
+      figure_or_table: Supplementary Table 2
+    read_from_figure: true
+    quote: Delayed extubation cells for 2025 low, intermediate and high list 1, 0 and 1.
+  claim_ids:
+  - PMC13775646.c09

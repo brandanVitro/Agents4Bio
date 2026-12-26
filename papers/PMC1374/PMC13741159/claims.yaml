@@ -1,0 +1,1570 @@
+schema_version: '0.4'
+paper_id: PMC13741159
+claims:
+- subject:
+    kind: measured_outcome
+    label: survival beyond 180 days
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: rural fee-for-service beneficiaries with advanced NSCLC
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Survival time from diagnosis, d Death <60 2550 (30.9) 60-90 1013 (12.3) >90-120 701 (8.5) >120-180 905 (11.0) Alive
+      >180 3090 (37.4)
+  notes: Only survivors contribute to visit analyses. Of these, 2046 had continuous Part D for treatment analyses. Supplemental
+    flowchart uses 182 days for the six-month cutoff.
+  reported_stats:
+    numerator: 3090
+    denominator: 8259
+    percent: 37.4
+    deaths_before_60_days: 2550
+  claim_id: PMC13741159.c01
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: molecular testing receipt
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: rural fee-for-service beneficiaries with advanced NSCLC
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: text
+  locator:
+    section: Results
+    quote: In the total cohort, 2963 (35.9%) received molecular testing.
+  notes: Crude proportion with a claim. Commercial testing may be missed.
+  reported_stats:
+    numerator: 2963
+    denominator: 8259
+    percent: 35.9
+  claim_id: PMC13741159.c02
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: cumulative incidence of molecular testing
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: rural fee-for-service beneficiaries with advanced NSCLC
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: Overall, the cumulative incidence of testing by 180 days after NSCLC diagnosis was 0.36 (95% CI, 0.35-0.37). The
+      cumulative incidence was 0.18 (95% CI, 0.17-0.19) at 30 days, 0.30 (95% CI, 0.29-0.31) at 60 days, and 0.34 (95% CI,
+      0.33-0.34) by 90 days.
+  notes: CI for 180 days after diagnosis. Earlier intervals in order 0.17–0.19, 0.29–0.31 and 0.33–0.34. Death competing.
+    Plot gives 30 and 180 days.
+  reported_stats:
+    at_30_days: 0.18
+    at_60_days: 0.3
+    at_90_days: 0.34
+    at_180_days: 0.36
+    ci:
+      low: 0.35
+      high: 0.37
+      level: 95
+  claim_id: PMC13741159.c03
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: 180-day cumulative incidence of molecular testing
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: lung adenocarcinoma
+    id: MONDO:0005061
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: Among patients with adenocarcinoma only, the cumulative incidence was 0.56 (95% CI, 0.55-0.58) by 180 days (eTable
+      6 in Supplement 1).
+  notes: Adenocarcinoma only. Also the reference stratum for histology.
+  reported_stats:
+    proportion: 0.56
+    ci:
+      low: 0.55
+      high: 0.58
+      level: 95
+  claim_id: PMC13741159.c04
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: molecular testing rate
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: diagnosis in 2017–2019
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: Figure 1 illustrates the time to testing according to patient subgroups, including differences by diagnosis year
+      (HR, 1.36 [95% CI, 1.26-1.46] for those diagnosed after 2016), histology (HR, 0.30 [95% CI, 0.27-0.34] for squamous),
+      and dual Medicaid enrollment (HR, 0.57 [95% CI, 0.52-0.63]).
+  notes: Cause-specific Cox subgroup estimate. Calendar periods. Significance from CI when no individual P.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    hazard_ratio: 1.36
+    ci:
+      low: 1.26
+      high: 1.46
+      level: 95
+    incidence_180d: 0.41
+    reference_incidence_180d: 0.32
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: diagnosis in 2014–2016
+  claim_id: PMC13741159.c05
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: molecular testing rate
+  predicate: differs_between
+  object:
+    kind: disease
+    label: squamous cell lung carcinoma
+    id: MONDO:0005097
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: Figure 1 illustrates the time to testing according to patient subgroups, including differences by diagnosis year
+      (HR, 1.36 [95% CI, 1.26-1.46] for those diagnosed after 2016), histology (HR, 0.30 [95% CI, 0.27-0.34] for squamous),
+      and dual Medicaid enrollment (HR, 0.57 [95% CI, 0.52-0.63]).
+  notes: Cause-specific Cox subgroup estimate. Histology P below .001 applies to the full factor. Significance from CI when
+    no individual P.
+  reported_stats:
+    hazard_ratio: 0.3
+    ci:
+      low: 0.27
+      high: 0.34
+      level: 95
+    incidence_180d: 0.24
+    reference_incidence_180d: 0.56
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: adenocarcinoma
+  claim_id: PMC13741159.c06
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: molecular testing rate
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: dual Medicaid eligibility
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: Figure 1 illustrates the time to testing according to patient subgroups, including differences by diagnosis year
+      (HR, 1.36 [95% CI, 1.26-1.46] for those diagnosed after 2016), histology (HR, 0.30 [95% CI, 0.27-0.34] for squamous),
+      and dual Medicaid enrollment (HR, 0.57 [95% CI, 0.52-0.63]).
+  notes: Cause-specific Cox subgroup estimate. Full or partial coverage. Significance from CI when no individual P.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    hazard_ratio: 0.57
+    ci:
+      low: 0.52
+      high: 0.63
+      level: 95
+    incidence_180d: 0.24
+    reference_incidence_180d: 0.39
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: no Medicaid coverage
+  claim_id: PMC13741159.c07
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: molecular testing rate
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Part D enrollment at diagnosis
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: Hazard ratios (HRs) for differences in time to testing among groups estimated from cause-specific Cox proportional
+      hazards regression models.
+  notes: Cause-specific Cox subgroup estimate. Enrollment differs from subsidy status. Significance from CI when no individual
+    P.
+  reported_stats:
+    p_value: 0.002
+    hazard_ratio: 1.14
+    ci:
+      low: 1.05
+      high: 1.23
+      level: 95
+    incidence_180d: 0.37
+    reference_incidence_180d: 0.34
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: not enrolled
+  claim_id: PMC13741159.c08
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: molecular testing rate
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Medicare entitlement for disability or end-stage kidney disease
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: Hazard ratios (HRs) for differences in time to testing among groups estimated from cause-specific Cox proportional
+      hazards regression models.
+  notes: Cause-specific Cox subgroup estimate. Original eligibility. Significance from CI when no individual P.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    hazard_ratio: 0.7
+    ci:
+      low: 0.63
+      high: 0.77
+      level: 95
+    incidence_180d: 0.28
+    reference_incidence_180d: 0.38
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: age and survivor insurance
+  claim_id: PMC13741159.c09
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: molecular testing rate
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: age at least 85
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: Hazard ratios (HRs) for differences in time to testing among groups estimated from cause-specific Cox proportional
+      hazards regression models.
+  notes: Cause-specific Cox subgroup estimate. Age P below .001 applies across all three strata. Age 75–84 HR 0.89 (0.82–0.96).
+    Significance from CI when no individual P.
+  reported_stats:
+    hazard_ratio: 0.61
+    ci:
+      low: 0.53
+      high: 0.69
+      level: 95
+    incidence_180d: 0.24
+    reference_incidence_180d: 0.4
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: age 66–74
+  claim_id: PMC13741159.c10
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: molecular testing rate
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: frailty score at least 0.15
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: Hazard ratios (HRs) for differences in time to testing among groups estimated from cause-specific Cox proportional
+      hazards regression models.
+  notes: Cause-specific Cox subgroup estimate. Dichotomized score. Significance from CI when no individual P.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    hazard_ratio: 0.74
+    ci:
+      low: 0.68
+      high: 0.79
+      level: 95
+    incidence_180d: 0.3
+    reference_incidence_180d: 0.42
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: score below 0.15
+  claim_id: PMC13741159.c11
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: molecular testing rate
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: hospitalization in the preceding year
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: Hazard ratios (HRs) for differences in time to testing among groups estimated from cause-specific Cox proportional
+      hazards regression models.
+  notes: Cause-specific Cox subgroup estimate. Prior claims. Significance from CI when no individual P.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    hazard_ratio: 0.77
+    ci:
+      low: 0.7
+      high: 0.85
+      level: 95
+    incidence_180d: 0.28
+    reference_incidence_180d: 0.38
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: no prior-year hospitalization
+  claim_id: PMC13741159.c12
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: molecular testing rate
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: female sex
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: Hazard ratios (HRs) for differences in time to testing among groups estimated from cause-specific Cox proportional
+      hazards regression models.
+  notes: Cause-specific Cox subgroup estimate. Registry sex. Significance from CI when no individual P.
+  reported_stats:
+    p_value: 0.008
+    hazard_ratio: 1.1
+    ci:
+      low: 1.03
+      high: 1.19
+      level: 95
+    incidence_180d: 0.38
+    reference_incidence_180d: 0.35
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: male sex
+  claim_id: PMC13741159.c13
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: molecular testing rate
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: registry race and ethnicity categories
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: Hazard ratios (HRs) for differences in time to testing among groups estimated from cause-specific Cox proportional
+      hazards regression models.
+  notes: Global comparison. Social categories. HRs versus Hispanic patients 1.03, 0.92 and 1.05 across the three non-Hispanic
+    strata.
+  reported_stats:
+    p_value: 0.54
+    read_from_figure: true
+  comparison:
+    type: multi_level
+  claim_id: PMC13741159.c14
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: molecular testing rate
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Charlson scores 0, 1 or at least 2
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: Hazard ratios (HRs) for differences in time to testing among groups estimated from cause-specific Cox proportional
+      hazards regression models.
+  notes: Global comparison. HRs 1.01 and 0.91 versus score zero.
+  reported_stats:
+    p_value: 0.13
+    read_from_figure: true
+  comparison:
+    type: multi_level
+  claim_id: PMC13741159.c15
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: molecular testing rate
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: SEER region
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: Hazard ratios (HRs) for differences in time to testing among groups estimated from cause-specific Cox proportional
+      hazards regression models.
+  notes: Global comparison. South, Midwest and West HRs 0.96, 1.25 and 1.27 versus Northeast.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    read_from_figure: true
+  comparison:
+    type: multi_level
+  claim_id: PMC13741159.c16
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: molecular testing rate
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: marital status
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: Hazard ratios (HRs) for differences in time to testing among groups estimated from cause-specific Cox proportional
+      hazards regression models.
+  notes: Global comparison. Single or previously partnered and unknown HRs 0.79 and 0.86 versus married or partnered.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    read_from_figure: true
+  comparison:
+    type: multi_level
+  claim_id: PMC13741159.c17
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: molecular testing rate
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Yost state quintile
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: Hazard ratios (HRs) for differences in time to testing among groups estimated from cause-specific Cox proportional
+      hazards regression models.
+  notes: Global comparison. HRs 1.18, 1.32 and 1.37 in quintiles 2, 3 and pooled 4–5 relative to 1.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    read_from_figure: true
+  comparison:
+    type: multi_level
+  claim_id: PMC13741159.c18
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: molecular testing rate
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: diagnosis in 2017–2019
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Supplement 1 eTable 6
+    quote: A sensitivity analysis among patients with adenocarcinoma showed results that were of similar direction and magnitude
+      compared with the full cohort, although some of these results were nonsignificant (eTable 6 in Supplement 1).
+  notes: Adenocarcinoma sensitivity analysis only. Individual descriptive P values from supplement.
+  reported_stats:
+    p_value: 0.22
+    hazard_ratio: 1.06
+    ci:
+      low: 0.97
+      high: 1.15
+      level: 95
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: diagnosis in 2014–2016
+  claim_id: PMC13741159.c19
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: molecular testing rate
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: dual Medicaid eligibility
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Supplement 1 eTable 6
+    quote: A sensitivity analysis among patients with adenocarcinoma showed results that were of similar direction and magnitude
+      compared with the full cohort, although some of these results were nonsignificant (eTable 6 in Supplement 1).
+  notes: Adenocarcinoma sensitivity analysis only. Individual descriptive P values from supplement.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    hazard_ratio: 0.64
+    ci:
+      low: 0.56
+      high: 0.73
+      level: 95
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: no Medicaid coverage
+  claim_id: PMC13741159.c20
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: molecular testing rate
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Medicare entitlement for disability or end-stage kidney disease
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Supplement 1 eTable 6
+    quote: A sensitivity analysis among patients with adenocarcinoma showed results that were of similar direction and magnitude
+      compared with the full cohort, although some of these results were nonsignificant (eTable 6 in Supplement 1).
+  notes: Adenocarcinoma sensitivity analysis only. Individual descriptive P values from supplement.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    hazard_ratio: 0.78
+    ci:
+      low: 0.68
+      high: 0.89
+      level: 95
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: age and survivor insurance
+  claim_id: PMC13741159.c21
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: molecular testing rate
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: frailty score at least 0.15
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Supplement 1 eTable 6
+    quote: A sensitivity analysis among patients with adenocarcinoma showed results that were of similar direction and magnitude
+      compared with the full cohort, although some of these results were nonsignificant (eTable 6 in Supplement 1).
+  notes: Adenocarcinoma sensitivity analysis only. Individual descriptive P values from supplement.
+  reported_stats:
+    p_value: 0.01
+    hazard_ratio: 0.9
+    ci:
+      low: 0.82
+      high: 0.98
+      level: 95
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: score below 0.15
+  claim_id: PMC13741159.c22
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: molecular testing rate
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: female sex
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Supplement 1 eTable 6
+    quote: A sensitivity analysis among patients with adenocarcinoma showed results that were of similar direction and magnitude
+      compared with the full cohort, although some of these results were nonsignificant (eTable 6 in Supplement 1).
+  notes: Adenocarcinoma sensitivity analysis only. Individual descriptive P values from supplement.
+  reported_stats:
+    p_value: 0.12
+    hazard_ratio: 1.07
+    ci:
+      low: 0.98
+      high: 1.16
+      level: 95
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: male sex
+  claim_id: PMC13741159.c23
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: molecular testing rate
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: hospitalization in the preceding year
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Supplement 1 eTable 6
+    quote: A sensitivity analysis among patients with adenocarcinoma showed results that were of similar direction and magnitude
+      compared with the full cohort, although some of these results were nonsignificant (eTable 6 in Supplement 1).
+  notes: Adenocarcinoma sensitivity analysis only. Individual descriptive P values from supplement.
+  reported_stats:
+    p_value: 0.06
+    hazard_ratio: 0.9
+    ci:
+      low: 0.8
+      high: 1
+      level: 95
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: no prior-year hospitalization
+  claim_id: PMC13741159.c24
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: molecular testing rate
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: age per five-year increase
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2
+    quote: Patients with squamous histology (HR, 0.35 [95% CI, 0.32-0.39]), dual Medicaid enrollment (HR, 0.71 [95% CI, 0.64-0.79]),
+      and increasing age (HR, 0.96 [95% CI, 0.93-0.99]) were less likely to be tested, while those with later diagnosis year
+      (HR, 1.05 [95% CI, 1.02-1.07]) and Part D coverage (HR, 1.13 [95% CI, 1.04-1.22]) were more likely to be tested.
+  notes: Multivariable cause-specific model after group LASSO selection. Inference based on reported 95% interval.
+  reported_stats:
+    hazard_ratio: 0.96
+    ci:
+      low: 0.93
+      high: 0.99
+      level: 95
+    read_from_figure: true
+  comparison:
+    type: survival
+    adjusted_for:
+    - label: diagnosis year
+    - label: Medicare entitlement
+    - label: Medicaid
+    - label: histology
+    - label: Part D
+  claim_id: PMC13741159.c25
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: molecular testing rate
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: diagnosis year per year later
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2
+    quote: Patients with squamous histology (HR, 0.35 [95% CI, 0.32-0.39]), dual Medicaid enrollment (HR, 0.71 [95% CI, 0.64-0.79]),
+      and increasing age (HR, 0.96 [95% CI, 0.93-0.99]) were less likely to be tested, while those with later diagnosis year
+      (HR, 1.05 [95% CI, 1.02-1.07]) and Part D coverage (HR, 1.13 [95% CI, 1.04-1.22]) were more likely to be tested.
+  notes: Multivariable cause-specific model after group LASSO selection. Inference based on reported 95% interval.
+  reported_stats:
+    hazard_ratio: 1.05
+    ci:
+      low: 1.02
+      high: 1.07
+      level: 95
+    read_from_figure: true
+  comparison:
+    type: survival
+    adjusted_for:
+    - label: age
+    - label: Medicare entitlement
+    - label: Medicaid
+    - label: histology
+    - label: Part D
+  claim_id: PMC13741159.c26
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: molecular testing rate
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Medicare entitlement for disability or end-stage kidney disease
+  direction: decrease
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 2
+    quote: Hazard ratios (HRs) for differences in time to testing among groups estimated from cause-specific Cox proportional
+      hazards regression models.
+  notes: Multivariable cause-specific model after group LASSO selection. Printed CI ends at unity, significance unresolved.
+  reported_stats:
+    hazard_ratio: 0.93
+    ci:
+      low: 0.85
+      high: 1
+      level: 95
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: age and survivor insurance
+    adjusted_for:
+    - label: age
+    - label: diagnosis year
+    - label: Medicaid
+    - label: histology
+    - label: Part D
+  claim_id: PMC13741159.c27
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: molecular testing rate
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: dual Medicaid eligibility
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2
+    quote: Patients with squamous histology (HR, 0.35 [95% CI, 0.32-0.39]), dual Medicaid enrollment (HR, 0.71 [95% CI, 0.64-0.79]),
+      and increasing age (HR, 0.96 [95% CI, 0.93-0.99]) were less likely to be tested, while those with later diagnosis year
+      (HR, 1.05 [95% CI, 1.02-1.07]) and Part D coverage (HR, 1.13 [95% CI, 1.04-1.22]) were more likely to be tested.
+  notes: Multivariable cause-specific model after group LASSO selection. Inference based on reported 95% interval.
+  reported_stats:
+    hazard_ratio: 0.71
+    ci:
+      low: 0.64
+      high: 0.79
+      level: 95
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: no Medicaid coverage
+    adjusted_for:
+    - label: age
+    - label: diagnosis year
+    - label: Medicare entitlement
+    - label: histology
+    - label: Part D
+  claim_id: PMC13741159.c28
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: molecular testing rate
+  predicate: differs_between
+  object:
+    kind: disease
+    label: squamous cell lung carcinoma
+    id: MONDO:0005097
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2
+    quote: Patients with squamous histology (HR, 0.35 [95% CI, 0.32-0.39]), dual Medicaid enrollment (HR, 0.71 [95% CI, 0.64-0.79]),
+      and increasing age (HR, 0.96 [95% CI, 0.93-0.99]) were less likely to be tested, while those with later diagnosis year
+      (HR, 1.05 [95% CI, 1.02-1.07]) and Part D coverage (HR, 1.13 [95% CI, 1.04-1.22]) were more likely to be tested.
+  notes: Multivariable cause-specific model after group LASSO selection. Inference based on reported 95% interval.
+  reported_stats:
+    hazard_ratio: 0.35
+    ci:
+      low: 0.32
+      high: 0.39
+      level: 95
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: adenocarcinoma
+    adjusted_for:
+    - label: age
+    - label: diagnosis year
+    - label: Medicare entitlement
+    - label: Medicaid
+    - label: Part D
+  claim_id: PMC13741159.c29
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: molecular testing rate
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: other or unspecified histology
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 2
+    quote: Hazard ratios (HRs) for differences in time to testing among groups estimated from cause-specific Cox proportional
+      hazards regression models.
+  notes: Multivariable cause-specific model after group LASSO selection. Inference based on reported 95% interval.
+  reported_stats:
+    hazard_ratio: 0.31
+    ci:
+      low: 0.28
+      high: 0.34
+      level: 95
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: adenocarcinoma
+    adjusted_for:
+    - label: age
+    - label: diagnosis year
+    - label: Medicare entitlement
+    - label: Medicaid
+    - label: Part D
+  claim_id: PMC13741159.c30
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: molecular testing rate
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Part D enrollment at diagnosis
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2
+    quote: Patients with squamous histology (HR, 0.35 [95% CI, 0.32-0.39]), dual Medicaid enrollment (HR, 0.71 [95% CI, 0.64-0.79]),
+      and increasing age (HR, 0.96 [95% CI, 0.93-0.99]) were less likely to be tested, while those with later diagnosis year
+      (HR, 1.05 [95% CI, 1.02-1.07]) and Part D coverage (HR, 1.13 [95% CI, 1.04-1.22]) were more likely to be tested.
+  notes: Multivariable cause-specific model after group LASSO selection. Inference based on reported 95% interval.
+  reported_stats:
+    hazard_ratio: 1.13
+    ci:
+      low: 1.04
+      high: 1.22
+      level: 95
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: not enrolled
+    adjusted_for:
+    - label: age
+    - label: diagnosis year
+    - label: Medicare entitlement
+    - label: Medicaid
+    - label: histology
+  claim_id: PMC13741159.c31
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: visits to both specialist categories
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: molecular testing
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Patients with testing were more likely to have seen both a proceduralist or a surgeon and an oncologist compared
+      with those without testing (1257 [77.7%] vs 867 [58.9%]; P < .001).
+  notes: Six-month survivors. Visit order relative to testing unknown.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    tested_visits: 1257
+    tested_n: 1618
+    untested_visits: 867
+    untested_n: 1472
+  comparison:
+    type: two_group
+    comparator:
+      label: no molecular testing
+  claim_id: PMC13741159.c32
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: molecular testing receipt
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: oncologist plus proceduralist or surgeon
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Oncologist and proceduralist or surgeon 867 (58.9) 1257 (77.7) 14.45 (9.05-24.38)
+  notes: Six-month survivors. Adjusted logistic association from CI. Visits could be unrelated to testing.
+  reported_stats:
+    odds_ratio: 14.45
+    ci:
+      low: 9.05
+      high: 24.38
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: neither specialist category
+    adjusted_for:
+    - label: age
+    - label: diagnosis year
+    - label: original Medicare entitlement
+    - label: Medicaid at diagnosis
+    - label: adenocarcinoma histology
+    time:
+      label: six months
+  claim_id: PMC13741159.c33
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: molecular testing receipt
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: oncologist only
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Oncologist only 191 (13.0) 254 (15.7) 11.14 (6.74-19.25)
+  notes: Six-month survivors. Adjusted logistic association from CI. Visits could be unrelated to testing.
+  reported_stats:
+    odds_ratio: 11.14
+    ci:
+      low: 6.74
+      high: 19.25
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: neither specialist category
+    adjusted_for:
+    - label: age
+    - label: diagnosis year
+    - label: original Medicare entitlement
+    - label: Medicaid at diagnosis
+    - label: adenocarcinoma histology
+    time:
+      label: six months
+  claim_id: PMC13741159.c34
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: molecular testing receipt
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: proceduralist or surgeon only
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Proceduralist or surgeon only 218 (14.8) 87 (5.4) 3.97 (2.33-7.02)
+  notes: Six-month survivors. Adjusted logistic association from CI. Visits could be unrelated to testing.
+  reported_stats:
+    odds_ratio: 3.97
+    ci:
+      low: 2.33
+      high: 7.02
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: neither specialist category
+    adjusted_for:
+    - label: age
+    - label: diagnosis year
+    - label: original Medicare entitlement
+    - label: Medicaid at diagnosis
+    - label: adenocarcinoma histology
+    time:
+      label: six months
+  claim_id: PMC13741159.c35
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: chemotherapy or immunotherapy receipt
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: molecular testing
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Adjusted for factors independently associated with testing, among those who survived 6 months and had Part D coverage,
+      those who were tested were more likely to receive systemic treatment, whether with chemotherapy and/or immunotherapy
+      (odds ratio, 2.06 [95% CI, 1.64-2.60]; P < .001) or with targeted therapy (odds ratio, 3.75 [95% CI, 2.21-6.77]; P <
+      .001), compared with those who were not tested (Table 3).
+  notes: Six-month survivors continuously enrolled in Part D. Methods and narrative orient the comparison as shown, while
+    the table footnote reverses the modeled outcome. Treatment eligibility may confound.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    odds_ratio: 2.06
+    ci:
+      low: 1.64
+      high: 2.6
+      level: 95
+    treated_tested: 878
+    treated_untested: 577
+  comparison:
+    type: two_group
+    comparator:
+      label: no molecular testing
+    adjusted_for:
+    - label: age
+    - label: diagnosis year
+    - label: original Medicare entitlement
+    - label: Medicaid at diagnosis
+    - label: adenocarcinoma histology
+    time:
+      label: six months
+  claim_id: PMC13741159.c36
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: targeted therapy receipt
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: molecular testing
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Adjusted for factors independently associated with testing, among those who survived 6 months and had Part D coverage,
+      those who were tested were more likely to receive systemic treatment, whether with chemotherapy and/or immunotherapy
+      (odds ratio, 2.06 [95% CI, 1.64-2.60]; P < .001) or with targeted therapy (odds ratio, 3.75 [95% CI, 2.21-6.77]; P <
+      .001), compared with those who were not tested (Table 3).
+  notes: Six-month survivors continuously enrolled in Part D. Methods and narrative orient the comparison as shown, while
+    the table footnote reverses the modeled outcome. Treatment eligibility may confound.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    odds_ratio: 3.75
+    ci:
+      low: 2.21
+      high: 6.77
+      level: 95
+    treated_tested: 120
+    treated_untested: 16
+  comparison:
+    type: two_group
+    comparator:
+      label: no molecular testing
+    adjusted_for:
+    - label: age
+    - label: diagnosis year
+    - label: original Medicare entitlement
+    - label: Medicaid at diagnosis
+    - label: adenocarcinoma histology
+    time:
+      label: six months
+  claim_id: PMC13741159.c37
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: also receiving chemotherapy or immunotherapy
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: targeted therapy recipients
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: text
+  locator:
+    section: Results
+    quote: Among the 136 patients who received targeted therapy, 58 (42.6%) also received chemotherapy and/or immunotherapy,
+      with 32 of the 58 patients (55.2%) receiving chemotherapy and/or immunotherapy before targeted therapy (median [range],
+      28 [2-157] days).
+  notes: Six-month survivors with continuous Part D.
+  reported_stats:
+    numerator: 58
+    denominator: 136
+    percent: 42.6
+  claim_id: PMC13741159.c38
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: chemotherapy or immunotherapy before targeted therapy
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: recipients of both treatment types
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: text
+  locator:
+    section: Results
+    quote: Among the 136 patients who received targeted therapy, 58 (42.6%) also received chemotherapy and/or immunotherapy,
+      with 32 of the 58 patients (55.2%) receiving chemotherapy and/or immunotherapy before targeted therapy (median [range],
+      28 [2-157] days).
+  notes: Sequence conditional on receiving both. Discussion broadens denominator and describes chemotherapy alone. Testing
+    delay was not measured.
+  reported_stats:
+    numerator: 32
+    denominator: 58
+    percent: 55.2
+    median_days: 28
+    min_days: 2
+    max_days: 157
+  claim_id: PMC13741159.c39
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: molecular testing rate
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: fully subsidized Part D
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: Hazard ratios (HRs) for differences in time to testing among groups estimated from cause-specific Cox proportional
+      hazards regression models.
+  notes: Cause-specific subgroup estimate. The plot groups 6452 people in the reference arm, spanning more than just the 6186
+    ineligible in Table 1.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    hazard_ratio: 0.57
+    ci:
+      low: 0.52
+      high: 0.64
+      level: 95
+    incidence_180d: 0.24
+    reference_incidence_180d: 0.39
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: not receiving or not eligible as grouped in Figure 1
+  claim_id: PMC13741159.c40
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: molecular testing rate
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: other or unspecified histology
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: Hazard ratios (HRs) for differences in time to testing among groups estimated from cause-specific Cox proportional
+      hazards regression models.
+  notes: Cause-specific subgroup estimate. Overall histology P below .001. Individual inference from CI.
+  reported_stats:
+    hazard_ratio: 0.23
+    ci:
+      low: 0.21
+      high: 0.26
+      level: 95
+    incidence_180d: 0.14
+    reference_incidence_180d: 0.56
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: adenocarcinoma
+  claim_id: PMC13741159.c41
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: molecular testing rate
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: fully subsidized Part D
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Supplement 1 eTable 6
+    quote: A sensitivity analysis among patients with adenocarcinoma showed results that were of similar direction and magnitude
+      compared with the full cohort, although some of these results were nonsignificant (eTable 6 in Supplement 1).
+  notes: Adenocarcinoma only. The supplement distinguishes full subsidy from enrollment.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    hazard_ratio: 0.65
+    ci:
+      low: 0.57
+      high: 0.73
+      level: 95
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: not eligible or not receiving full subsidy
+  claim_id: PMC13741159.c42
+  context_id: c1
+discrepancies:
+- discrepancy_id: PMC13741159.d01
+  kind: within_paper
+  statements:
+  - locator:
+      section: Methods
+    quote: The associations between the secondary outcomes (receipt of chemotherapy, immunotherapy, and oral-targeted therapy
+      use) with receipt of molecular testing were estimated with logistic regression models, adjusted for confounders, in
+      the subcohort of patients who survived 6 months and were continuously enrolled in Part D coverage.
+  - locator:
+      section: Results
+    quote: Logistic regression models for the receipt of molecular testing as a function of therapy type, adjusted for diagnosis
+      age, year of diagnosis, original reason for Medicare entitlement, enrollment in Medicaid in month of diagnosis, and
+      adenocarcinoma histology.
+  claim_ids:
+  - PMC13741159.c36
+  - PMC13741159.c37
+- discrepancy_id: PMC13741159.d02
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: Among the 136 patients who received targeted therapy, 58 (42.6%) also received chemotherapy and/or immunotherapy,
+      with 32 of the 58 patients (55.2%) receiving chemotherapy and/or immunotherapy before targeted therapy (median [range],
+      28 [2-157] days).
+  - locator:
+      section: Discussion
+    quote: While molecular testing results were unknown and may have influenced treatment decisions, molecular testing itself
+      was associated with higher rates of systemic treatment and may represent a marker of access to guideline-concordant
+      care.4 In addition, over half (55.2%) of the patients who received targeted therapy had received chemotherapy prior,
+      with a median interval of nearly 1 month, suggesting that testing delays may have contributed to suboptimal first-line
+      treatment selection.
+  claim_ids:
+  - PMC13741159.c39

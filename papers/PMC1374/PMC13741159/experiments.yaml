@@ -1,0 +1,59 @@
+schema_version: '0.4'
+paper_id: PMC13741159
+models: []
+contexts:
+- context_id: c1
+  taxon: NCBITaxon:9606
+  model_system: human_in_vivo
+  anatomy:
+  - kind: anatomy
+    label: lung
+    id: UBERON:0002048
+  cell_type: []
+  sex: mixed
+  age_or_stage: adult
+  strain_or_population: US rural counties (codes 4–9), SEER–Medicare, age 66–95 with first primary distant NSCLC
+    in 2014–2019. Fee-for-service Parts A and B. Molecular testing based on claims, excluding immunohistochemistry.
+  disease_state:
+    kind: disease
+    label: non-small cell lung carcinoma
+    id: MONDO:0005233
+experiments:
+- experiment_id: e1
+  locator: Table 1 and Figures 1–2. Time to molecular test claim from 30 days before diagnosis through six months,
+    death competing.
+  assay: OBI:0200194
+  design: retrospective_cohort
+  context_id: c1
+  reported_n: 8259
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: e2
+  locator: Supplement 1 eTable 6, adenocarcinoma subset.
+  assay: OBI:0200194
+  design: retrospective_cohort
+  context_id: c1
+  reported_n: 3754
+  reported_unit: patient
+  data_availability:
+    kind: supplementary_table
+    accession_or_file: jamanetwopen-e2642270-s001.pdf, eTable 6
+- experiment_id: e3
+  locator: Table 2, six-month survivors. Specialist visit claims over six months.
+  assay: UNRESOLVED:Medicare claims analysis
+  design: retrospective_cohort
+  context_id: c1
+  reported_n: 3090
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: e4
+  locator: Table 3, six-month survivors with continuous Part D coverage.
+  assay: UNRESOLVED:Medicare claims analysis
+  design: retrospective_cohort
+  context_id: c1
+  reported_n: 2046
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited

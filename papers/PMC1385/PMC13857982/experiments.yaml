@@ -1,0 +1,57 @@
+schema_version: '0.4'
+paper_id: PMC13857982
+models: []
+contexts:
+- context_id: c1
+  taxon: NCBITaxon:9606
+  model_system: human_in_vivo
+  anatomy:
+  - kind: anatomy
+    label: lung
+    id: UBERON:0002048
+  cell_type: []
+  sex: mixed
+  age_or_stage: adult
+  strain_or_population: Flatiron Health US advanced NSCLC cohort, 2011–2023. First-line treatment within 90 days
+    of advanced diagnosis, excluding first-line trials.
+  disease_state:
+    kind: disease
+    label: non-small cell lung carcinoma
+    id: MONDO:0005233
+experiments:
+- experiment_id: e1
+  locator: Table 1, Figures 1–2 and A1. Missing if no ECOG score within 90 days before therapy.
+  assay: UNRESOLVED:electronic health record abstraction
+  design: retrospective_cohort
+  context_id: c1
+  reported_n: 57650
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: e2
+  locator: Figure A1, Table 2 and Figure 3. Two-level model in 123 practices with at least five patients each.
+  assay: UNRESOLVED:hierarchical logistic regression
+  design: retrospective_cohort
+  context_id: c1
+  reported_n: at least 57,645
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: e3
+  locator: Figure A1, Table A1. Three-level sensitivity model with 43 states.
+  assay: UNRESOLVED:hierarchical logistic regression
+  design: retrospective_cohort
+  context_id: c1
+  reported_n: 44181
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: e4
+  locator: Figure 4. Kaplan–Meier survival from first-line treatment.
+  assay: OBI:0200194
+  design: retrospective_cohort
+  context_id: c1
+  reported_n: 57650
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited

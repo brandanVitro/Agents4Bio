@@ -1,0 +1,44 @@
+schema_version: '0.4'
+paper_id: PMC13650490
+models: []
+contexts:
+- context_id: c1
+  taxon: NCBITaxon:9606
+  model_system: in_silico
+  anatomy: []
+  cell_type: []
+  sex: mixed
+  age_or_stage: 50–80 years
+  strain_or_population: US population represented by 2016–2020 BRFSS and American Community Survey with simulated
+    pack-years. Primary analysis uses at least 20 pack-years and at most 10 years since quitting for former smokers.
+experiments:
+- experiment_id: e1
+  locator: Tables 2–3, Figures 1–2. Census tracts with 500 simulations of pack-year histories per population and
+    geographic unit.
+  assay: UNRESOLVED:population smoking history simulation
+  design: simulation
+  context_id: c1
+  reported_n: 84121
+  reported_unit: population
+  data_availability:
+    kind: deposited_accession
+    accession_or_file: 86b51a54-8ff9-4235-9bb4-5aa0b1ad408f
+  datasets:
+  - dataset_id: 86b51a54-8ff9-4235-9bb4-5aa0b1ad408f
+    repository: Data Repository for the University of Minnesota
+    use: deposited
+    described_as: census tract estimates
+    source_kind: repository
+    locatable: true
+  - use: reused
+    described_as: 2016-2020 BRFSS
+    source_kind: repository
+    locatable: false
+  - use: reused
+    described_as: 2016-2020 ACS
+    source_kind: repository
+    locatable: false
+  - use: reused
+    described_as: CISNET-LWG Smoking History Generator
+    source_kind: web_tool
+    locatable: false

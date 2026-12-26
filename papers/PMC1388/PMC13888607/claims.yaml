@@ -1,0 +1,610 @@
+schema_version: '0.4'
+paper_id: PMC13888607
+claims:
+- subject:
+    kind: measured_outcome
+    label: lung cancer diagnoses by prediction horizon
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: NLST baseline CT presentation subset
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1, Figure 1
+    quote: Overall 2,068 1 38 (36; 1; 1) 2,030 2 54 (36; 15; 3) 2,014 3 76 (36; 31; 9) 1,992 4 84 (36; 34; 14) 1,984 5 106
+      (36; 40; 30) 1,962 6 120 (36; 43; 41) 1,948
+  notes: Cumulative counts. Six-year split 36 prevalent, 43 pseudoincident and 41 incident. Kernel subsets overlap this sample.
+    Six initial exclusions described differently in the flowchart. Supplementary Table S1 lists 130 overall confirmations
+    without the six-year restriction.
+  reported_stats:
+    denominator: 2068
+    year_1: 38
+    year_2: 54
+    year_3: 76
+    year_4: 84
+    year_5: 106
+    year_6: 120
+  claim_id: PMC13888607.c01
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: malignant nodules visible across three screening rounds
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: NLST baseline CT presentation subset
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: text
+  locator:
+    section: Results
+    quote: The analysis of radiological presentation included 77 lung cancers visible on T0, T1, or T2 LDCT examinations.
+      Of these, 36 were prevalent cancers diagnosed after T0, whereas 18 and 23 were diagnosed after T1 and T2, respectively.
+  notes: Screening round and elapsed year windows differ. Results separately mention 66 further diagnoses within three years
+    after the last round. The narrative counts cannot be directly reconciled with the cumulative table.
+  reported_stats:
+    total: 77
+    baseline: 36
+    first_repeat: 18
+    second_repeat: 23
+  claim_id: PMC13888607.c02
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: retrospective visibility on a previous scan
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: cancers diagnosed after first or second repeat screening
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: text
+  locator:
+    section: Results
+    quote: Following expert review, 32 of the 41 cancers diagnosed after T1 or T2 (78%) were classified as pseudoincident
+      (15 visible on T0 and diagnosed at T1, 16 visible on T0 and diagnosed at T2, and one visible on T1 and diagnosed at
+      T2), while the remaining nine were classified as incident.
+  notes: Fifteen were visible at baseline and diagnosed at first repeat, 16 at baseline and diagnosed at second repeat and
+    one at first repeat and diagnosed at second repeat. Reader reproducibility not assessed.
+  reported_stats:
+    numerator: 32
+    denominator: 41
+    percent: 78
+    incident: 9
+  claim_id: PMC13888607.c03
+  context_id: c1
+- claim_kind: method_performance
+  method:
+    kind: method
+    label: Sybil
+    version: 1.0.2
+  task:
+    label: Reconstruction agreement for Siemens screening scans
+  comparison_outcome: standalone
+  metrics:
+  - name: Absolute bias at year 1
+    higher_is_better: false
+    method_value: 0
+  - name: Absolute bias at year 2
+    higher_is_better: false
+    method_value: 0.001
+  - name: Absolute bias at year 3
+    higher_is_better: false
+    method_value: 0.001
+  - name: Absolute bias at year 4
+    higher_is_better: false
+    method_value: 0.001
+  - name: Absolute bias at year 5
+    higher_is_better: false
+    method_value: 0.001
+  - name: Absolute bias at year 6
+    higher_is_better: false
+    method_value: 0.002
+  significance: not_tested
+  evaluation_split: held_out_internal
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2, Figure S1
+    quote: The mean difference between kernels was close to zero (ranging from 0.000 to 0.001 and from 0.001 to 0.002 in Siemens
+      Healthineers and GE Healthcare subsets, respectively). The 95% limits of agreement increased consistently with longer
+      prediction windows, from [-0.018, 0.019] to [-0.035, 0.038] for Siemens Healthineers and from [-0.018, 0.019] to [-0.037,
+      0.041] for GE Healthcare between 1 and 6 years.
+  notes: All displayed sharp minus soft biases are nonnegative. Annual 95% agreement limits in order −.018 to .019, −.025
+    to .027, −.026 to .027, −.027 to .030, −.030 to .032, −.035 to .038. Kendall tau for difference versus average .10, .07,
+    .07, .06, .07, .07 with respective P values .003, .034, .019, .040, .031, .018. Small associations even where statistically
+    detectable. These tests do not test agreement itself. Text gives a maximum of .001 but panel b shows .002.
+  is_authors_own_method: false
+  claim_id: PMC13888607.c04
+  context_id: c1
+- claim_kind: method_performance
+  method:
+    kind: method
+    label: Sybil
+    version: 1.0.2
+  task:
+    label: Reconstruction agreement for GE screening scans
+  comparison_outcome: standalone
+  metrics:
+  - name: Absolute bias at year 1
+    higher_is_better: false
+    method_value: 0.001
+  - name: Absolute bias at year 2
+    higher_is_better: false
+    method_value: 0.001
+  - name: Absolute bias at year 3
+    higher_is_better: false
+    method_value: 0.002
+  - name: Absolute bias at year 4
+    higher_is_better: false
+    method_value: 0.002
+  - name: Absolute bias at year 5
+    higher_is_better: false
+    method_value: 0.002
+  - name: Absolute bias at year 6
+    higher_is_better: false
+    method_value: 0.002
+  significance: not_tested
+  evaluation_split: held_out_internal
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2, Figure S1
+    quote: The mean difference between kernels was close to zero (ranging from 0.000 to 0.001 and from 0.001 to 0.002 in Siemens
+      Healthineers and GE Healthcare subsets, respectively). The 95% limits of agreement increased consistently with longer
+      prediction windows, from [-0.018, 0.019] to [-0.035, 0.038] for Siemens Healthineers and from [-0.018, 0.019] to [-0.037,
+      0.041] for GE Healthcare between 1 and 6 years.
+  notes: All displayed sharp minus soft biases are nonnegative. Annual 95% agreement limits in order −.018 to .019, −.024
+    to .026, −.029 to .033, −.030 to .033, −.030 to .033, −.037 to .041. Kendall tau for difference versus average .06, .07,
+    .08, .03, .04, .04 with respective P values .077, .044, .026, .343, .263, .236. Small associations even where statistically
+    detectable. These tests do not test agreement itself.
+  is_authors_own_method: false
+  claim_id: PMC13888607.c05
+  context_id: c1
+- claim_kind: method_performance
+  method:
+    kind: method
+    label: Sybil
+    version: 1.0.2
+  task:
+    label: Cumulative lung cancer discrimination from baseline screening CT
+  comparison_outcome: standalone
+  metrics:
+  - name: ROC AUC, year 1
+    higher_is_better: true
+    method_value: 0.928
+    uncertainty:
+      ci:
+        low: 0.874
+        high: 0.967
+        level: 95
+  - name: ROC AUC, year 2
+    higher_is_better: true
+    method_value: 0.877
+    uncertainty:
+      ci:
+        low: 0.82
+        high: 0.927
+        level: 95
+  - name: ROC AUC, year 3
+    higher_is_better: true
+    method_value: 0.813
+    uncertainty:
+      ci:
+        low: 0.756
+        high: 0.866
+        level: 95
+  - name: ROC AUC, year 4
+    higher_is_better: true
+    method_value: 0.784
+    uncertainty:
+      ci:
+        low: 0.727
+        high: 0.835
+        level: 95
+  - name: ROC AUC, year 5
+    higher_is_better: true
+    method_value: 0.753
+    uncertainty:
+      ci:
+        low: 0.7
+        high: 0.806
+        level: 95
+  - name: ROC AUC, year 6
+    higher_is_better: true
+    method_value: 0.724
+    uncertainty:
+      ci:
+        low: 0.672
+        high: 0.776
+        level: 95
+  significance: not_tested
+  evaluation_split: held_out_internal
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure S2
+    quote: In the analysis of radiological presentation of malignant nodules, Sybil's predictive performance varied according
+      to the prediction window, with AUC values decreasing as the window extended (Supplementary Fig. S2).
+  notes: Declining overall AUC. Positive cases resampled 1000 times, controls fixed. Confidence intervals reflect this design.
+  is_authors_own_method: false
+  claim_id: PMC13888607.c06
+  context_id: c1
+- claim_kind: method_performance
+  method:
+    kind: method
+    label: Sybil
+    version: 1.0.2
+  task:
+    label: 3-year lung cancer discrimination by radiological presentation
+  comparison_outcome: standalone
+  metrics:
+  - name: ROC AUC, prevalent
+    higher_is_better: true
+    method_value: 0.936
+    uncertainty:
+      ci:
+        low: 0.888
+        high: 0.974
+        level: 95
+  - name: ROC AUC, pseudoincident
+    higher_is_better: true
+    method_value: 0.758
+    uncertainty:
+      ci:
+        low: 0.665
+        high: 0.848
+        level: 95
+  - name: ROC AUC, incident
+    higher_is_better: true
+    method_value: 0.508
+    uncertainty:
+      ci:
+        low: 0.363
+        high: 0.651
+        level: 95
+  significance: not_tested
+  evaluation_split: held_out_internal
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3a, Figure S4
+    quote: At the 3-year window, Sybil achieved AUCs of 0.936 for prevalent malignant nodules, 0.758 for pseudoincident malignant
+      nodules, and 0.508 for incident malignant nodules.
+  notes: Cases in metric order and shared controls 36/31/9 versus 1992. Incident CI includes chance. Year 1 and 2 strata lacked
+    enough events. Empirical probability of a nonpositive AUC difference below 0.001 for both prevalent contrasts and 0.005
+    for pseudoincident minus incident. These are bootstrap proportions.
+  is_authors_own_method: false
+  claim_id: PMC13888607.c07
+  context_id: c1
+- claim_kind: method_performance
+  method:
+    kind: method
+    label: Sybil
+    version: 1.0.2
+  task:
+    label: 4-year lung cancer discrimination by radiological presentation
+  comparison_outcome: standalone
+  metrics:
+  - name: ROC AUC, prevalent
+    higher_is_better: true
+    method_value: 0.937
+    uncertainty:
+      ci:
+        low: 0.889
+        high: 0.974
+        level: 95
+  - name: ROC AUC, pseudoincident
+    higher_is_better: true
+    method_value: 0.736
+    uncertainty:
+      ci:
+        low: 0.639
+        high: 0.816
+        level: 95
+  - name: ROC AUC, incident
+    higher_is_better: true
+    method_value: 0.51
+    uncertainty:
+      ci:
+        low: 0.401
+        high: 0.618
+        level: 95
+  significance: not_tested
+  evaluation_split: held_out_internal
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3b, Figure S4
+    quote: a-d Analyses for the 3-, 4-, 5-, and 6-year prediction windows, respectively.
+  notes: Cases in metric order and shared controls 36/34/14 versus 1984. Incident CI includes chance. Year 1 and 2 strata
+    lacked enough events. Empirical probability of a nonpositive AUC difference below 0.001 for both prevalent contrasts and
+    below 0.001 for pseudoincident minus incident. These are bootstrap proportions.
+  is_authors_own_method: false
+  claim_id: PMC13888607.c08
+  context_id: c1
+- claim_kind: method_performance
+  method:
+    kind: method
+    label: Sybil
+    version: 1.0.2
+  task:
+    label: 5-year lung cancer discrimination by radiological presentation
+  comparison_outcome: standalone
+  metrics:
+  - name: ROC AUC, prevalent
+    higher_is_better: true
+    method_value: 0.937
+    uncertainty:
+      ci:
+        low: 0.89
+        high: 0.974
+        level: 95
+  - name: ROC AUC, pseudoincident
+    higher_is_better: true
+    method_value: 0.736
+    uncertainty:
+      ci:
+        low: 0.649
+        high: 0.81
+        level: 95
+  - name: ROC AUC, incident
+    higher_is_better: true
+    method_value: 0.558
+    uncertainty:
+      ci:
+        low: 0.467
+        high: 0.644
+        level: 95
+  significance: not_tested
+  evaluation_split: held_out_internal
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3c, Figure S4
+    quote: a-d Analyses for the 3-, 4-, 5-, and 6-year prediction windows, respectively.
+  notes: Cases in metric order and shared controls 36/40/30 versus 1962. Incident CI includes chance. Year 1 and 2 strata
+    lacked enough events. Empirical probability of a nonpositive AUC difference below 0.001 for both prevalent contrasts and
+    0.004 for pseudoincident minus incident. These are bootstrap proportions.
+  is_authors_own_method: false
+  claim_id: PMC13888607.c09
+  context_id: c1
+- claim_kind: method_performance
+  method:
+    kind: method
+    label: Sybil
+    version: 1.0.2
+  task:
+    label: 6-year lung cancer discrimination by radiological presentation
+  comparison_outcome: standalone
+  metrics:
+  - name: ROC AUC, prevalent
+    higher_is_better: true
+    method_value: 0.936
+    uncertainty:
+      ci:
+        low: 0.887
+        high: 0.974
+        level: 95
+  - name: ROC AUC, pseudoincident
+    higher_is_better: true
+    method_value: 0.746
+    uncertainty:
+      ci:
+        low: 0.661
+        high: 0.82
+        level: 95
+  - name: ROC AUC, incident
+    higher_is_better: true
+    method_value: 0.515
+    uncertainty:
+      ci:
+        low: 0.439
+        high: 0.588
+        level: 95
+  significance: not_tested
+  evaluation_split: held_out_internal
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3d, Figure S4
+    quote: This performance ranking was maintained across longer prediction windows, with AUCs at 6 years of 0.936, 0.746,
+      and 0.515 for prevalent, pseudoincident, and incident nodules, respectively.
+  notes: Cases in metric order and shared controls 36/43/41 versus 1948. Incident CI includes chance. Year 1 and 2 strata
+    lacked enough events. Empirical probability of a nonpositive AUC difference below 0.001 for both prevalent contrasts and
+    below 0.001 for pseudoincident minus incident. These are bootstrap proportions.
+  is_authors_own_method: false
+  claim_id: PMC13888607.c10
+  context_id: c1
+- claim_kind: method_performance
+  method:
+    kind: method
+    label: Sybil
+    version: 1.0.2
+  task:
+    label: Restricted discrimination for pseudoincident cancers versus controls
+  comparison_outcome: standalone
+  metrics:
+  - name: ROC AUC, year 3
+    higher_is_better: true
+    method_value: 0.717
+    uncertainty:
+      ci:
+        low: 0.58
+        high: 0.845
+        level: 95
+  - name: ROC AUC, year 4
+    higher_is_better: true
+    method_value: 0.686
+    uncertainty:
+      ci:
+        low: 0.548
+        high: 0.802
+        level: 95
+  - name: ROC AUC, year 5
+    higher_is_better: true
+    method_value: 0.697
+    uncertainty:
+      ci:
+        low: 0.586
+        high: 0.807
+        level: 95
+  - name: ROC AUC, year 6
+    higher_is_better: true
+    method_value: 0.72
+    uncertainty:
+      ci:
+        low: 0.61
+        high: 0.819
+        level: 95
+  significance: not_tested
+  evaluation_split: held_out_internal
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figures S3 and S5
+    quote: The same performance ranking was observed when the analysis was restricted to cancers diagnosed more than 3, 4,
+      5, or 6 years after baseline LDCT (Supplementary Fig. S3).
+  notes: Reported as diagnoses beyond the respective 3–6 year horizons. Definition at six years is unclear given primary censoring.
+    Restricted sample sizes unspecified. Pseudoincident AUC higher throughout. Empirical fractions of nonpositive differences
+    0.005, 0.003, 0.034 and below 0.001. No prevalent stratum shown.
+  is_authors_own_method: false
+  claim_id: PMC13888607.c11
+  context_id: c1
+- claim_kind: method_performance
+  method:
+    kind: method
+    label: Sybil
+    version: 1.0.2
+  task:
+    label: Restricted discrimination for incident cancers versus controls
+  comparison_outcome: standalone
+  metrics:
+  - name: ROC AUC, year 3
+    higher_is_better: true
+    method_value: 0.45
+    uncertainty:
+      ci:
+        low: 0.293
+        high: 0.593
+        level: 95
+  - name: ROC AUC, year 4
+    higher_is_better: true
+    method_value: 0.481
+    uncertainty:
+      ci:
+        low: 0.374
+        high: 0.593
+        level: 95
+  - name: ROC AUC, year 5
+    higher_is_better: true
+    method_value: 0.551
+    uncertainty:
+      ci:
+        low: 0.456
+        high: 0.642
+        level: 95
+  - name: ROC AUC, year 6
+    higher_is_better: true
+    method_value: 0.508
+    uncertainty:
+      ci:
+        low: 0.432
+        high: 0.579
+        level: 95
+  significance: not_tested
+  evaluation_split: held_out_internal
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figures S3 and S5
+    quote: The same performance ranking was observed when the analysis was restricted to cancers diagnosed more than 3, 4,
+      5, or 6 years after baseline LDCT (Supplementary Fig. S3).
+  notes: Reported as diagnoses beyond the respective 3–6 year horizons. Definition at six years is unclear given primary censoring.
+    Restricted sample sizes unspecified. Pseudoincident AUC higher throughout. Empirical fractions of nonpositive differences
+    0.005, 0.003, 0.034 and below 0.001. No prevalent stratum shown.
+  is_authors_own_method: false
+  claim_id: PMC13888607.c12
+  context_id: c1
+discrepancies:
+- discrepancy_id: PMC13888607.d01
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: Six subjects were excluded because no abnormality consistent with the reported LC could be identified in the pulmonary
+      lobe indicated in the NLST database on any available LDCT examination (Fig.
+  - locator:
+      section: Results
+      figure_or_table: Figure 1
+    read_from_figure: true
+    quote: Two annotation disagreements and four missing series are listed separately.
+  claim_ids:
+  - PMC13888607.c01
+- discrepancy_id: PMC13888607.d02
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: The mean difference between kernels was close to zero (ranging from 0.000 to 0.001 and from 0.001 to 0.002 in Siemens
+      Healthineers and GE Healthcare subsets, respectively).
+  - locator:
+      section: Results
+      figure_or_table: Figure 2b
+    read_from_figure: true
+    quote: Year six Siemens bias is labeled 0.002.
+  claim_ids:
+  - PMC13888607.c04
+- discrepancy_id: PMC13888607.d03
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: Across the 3- to 6-year prediction windows, bootstrap-based comparisons of AUCs between subgroups (prevalent versus
+      pseudoincident, prevalent versus incident, and pseudoincident versus incident) yielded empirical distributions of differences
+      that were consistently skewed above zero, with more than 99.5% of bootstrap samples indicating that AUCs were higher
+      in the first subgroup of each pair (Supplementary Fig.
+  - locator:
+      section: Results
+      figure_or_table: Figure S4
+    read_from_figure: true
+    quote: Year three pseudoincident minus incident has empirical probability 0.005 at or below zero, on the boundary of the
+      strict claim in text.
+  claim_ids:
+  - PMC13888607.c07

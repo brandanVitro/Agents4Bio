@@ -1,0 +1,67 @@
+schema_version: '0.4'
+paper_id: PMC13723043
+models: []
+contexts:
+- context_id: c1
+  taxon: NCBITaxon:9606
+  model_system: human_in_vivo
+  anatomy:
+  - kind: anatomy
+    label: lung
+    id: UBERON:0002048
+  cell_type: []
+  sex: mixed
+  age_or_stage: adult
+  strain_or_population: Adults in the Swedish NLCR linked to MolPAT, 2018–2022, histologically confirmed and sequenced.
+    Multiple oncogenic drivers excluded.
+  disease_state:
+    kind: disease
+    label: non-small cell lung carcinoma
+    id: MONDO:0005233
+experiments:
+- experiment_id: e1
+  locator: Figures 1 and Tables 1–2, routine molecular pathology including sequencing.
+  assay: OBI:0600047
+  design: retrospective_cohort
+  context_id: c1
+  reported_n: 8879
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: e2
+  locator: Table 1 and Table 4, Supplementary Tables 1–3. RET fusion-positive patients, first treatment available
+    in 56.
+  assay: UNRESOLVED:clinical record review
+  design: retrospective_cohort
+  context_id: c1
+  reported_n: 68
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: e3
+  locator: Figures 2–3 and Table 3, Kaplan–Meier by driver from diagnosis to five years.
+  assay: OBI:0200194
+  design: retrospective_cohort
+  context_id: c1
+  reported_n: 8879
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: e4
+  locator: Figures 2B, 3B and Table 3, covariate-standardized Cox predictions from diagnosis.
+  assay: OBI:0200194
+  design: retrospective_cohort
+  context_id: c1
+  reported_n: complete cases from 8,879
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: e5
+  locator: Results, therapeutic strategies. Exploratory time-dependent Cox model.
+  assay: OBI:0200194
+  design: retrospective_cohort
+  context_id: c1
+  reported_n: stage IV RET subset, 38 at diagnosis
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
