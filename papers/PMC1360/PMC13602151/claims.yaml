@@ -1,0 +1,1971 @@
+schema_version: '0.4'
+paper_id: PMC13602151
+claims:
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Overall, 28.0% of participants reported perceiving that some aspect of their survivorship care was duplicated across
+      primary care and oncology.
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Patient-reported duplicate orders
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Long-term survivors
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    reported_n: 271
+    percent: 28
+  notes: Any in prior two years. Services received not independently verified. T1 counts total 967 as in flow, versus 968
+    in Methods.
+  claim_id: PMC13602151.c01
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Overall, 29.9% of participants reported an important aspect of their survivorship care was missed.
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Patient-perceived missed care
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Long-term survivors
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    reported_n: 289
+    percent: 29.9
+  notes: Any in prior two years. Services received not independently verified. T1 counts total 967 as in flow, versus 968
+    in Methods.
+  claim_id: PMC13602151.c02
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Perceptions of duplicated survivorship care differed significantly by race/ethnicity and were greatest amongst
+      Black (31.2%) and Latina participants (43.6%), compared to white participants (23.7%) (p < 0.001).
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Patient-reported duplicate orders
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Race or ethnicity
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    white: 23.7
+    black: 31.2
+    latina: 43.6
+    asian: 26.5
+  notes: 'Weighted percentages and global comparison. '
+  comparison:
+    type: multi_level
+  claim_id: PMC13602151.c03
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Missed survivorship care significantly differed by race/ethnicity (p = 0.04) and was greatest amongst Latina (38.3%),
+      Black (32.9%), and Asian (30.8%) women followed by white women (26.4%).
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Patient-perceived missed care
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Race or ethnicity
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.09
+    white: 26.4
+    black: 32.9
+    latina: 38.3
+    asian: 30.8
+  notes: Weighted percentages and global comparison. Text gives p=.04 and calls difference significant. T1 shows .09.
+  comparison:
+    type: multi_level
+  claim_id: PMC13602151.c04
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    quote: A greater proportion of Spanish-speaking Latinas reported duplicated care compared to English-speaking Latinas
+      (47.7 vs. 34.4%, p < 0.001, data not shown).
+  rests_on: text
+  subject:
+    kind: measured_outcome
+    label: Patient-reported duplicate orders
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Spanish-speaking Latina survivors
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    spanish_pct: 47.7
+    english_pct: 34.4
+  notes: Subgroup counts unavailable.
+  comparison:
+    type: two_group
+    comparator:
+      label: English-speaking Latina survivors
+  claim_id: PMC13602151.c05
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    quote: A greater proportion of Spanish-speaking Latinas reported missed care compared to English-speaking Latinas (42.6%
+      vs. 36.4%, data not shown).
+  rests_on: text
+  subject:
+    kind: measured_outcome
+    label: Patient-perceived missed care
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Spanish-speaking Latina survivors
+  direction: increase
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    spanish_pct: 42.6
+    english_pct: 36.4
+  notes: Subgroup counts unavailable.
+  comparison:
+    type: two_group
+    comparator:
+      label: English-speaking Latina survivors
+  claim_id: PMC13602151.c06
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: The proportion of women reporting duplicated care increased with increasing number of comorbidities; 32.9% of those
+      who reported 2 or more comorbidities reported duplicated care, compared to 20.8% of those with no comorbidities (p <
+      0.01) (Table 1).
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Patient-reported duplicate orders
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Comorbidity count
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.003
+    none: 20.8
+    one: 23.9
+    two_or_more: 32.9
+  notes: Weighted percentages and global comparison. Higher at greater counts.
+  comparison:
+    type: multi_level
+  claim_id: PMC13602151.c07
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Number of comorbidities at follow-up 0 145 79.2 43 20.8 123 64.9 65 35.1 1 2+ 174377 76.167.1 52176 23.932.9 172383
+      76.969.3 54170 23.130.7 p-value 0.003 0.04
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Patient-perceived missed care
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Comorbidity count
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.04
+    none: 35.1
+    one: 23.1
+    two_or_more: 30.7
+  notes: 'Weighted percentages and global comparison. '
+  comparison:
+    type: multi_level
+  claim_id: PMC13602151.c08
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: More women who received chemotherapy reported experiencing missed care compared to those who did not receive chemotherapy
+      (35.0% vs. 28.0%) (p = 0.01) (Table 1).
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Patient-perceived missed care
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Chemotherapy
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.04
+    treated_pct: 35
+    untreated_pct: 28
+  notes: Text gives p=.01. Using T1 p=.04.
+  comparison:
+    type: two_group
+    comparator:
+      label: No chemotherapy
+  claim_id: PMC13602151.c09
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Chemotherapy No 501 73.6 172 66.1 488 72.0 185 28.0 Yes 195 26.4 99 33.9 190 65.0 104 35.0 p-value 0.03 0.04
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Patient-reported duplicate orders
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Chemotherapy
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.03
+  notes: Percentages appear column-based here. Direction not assigned.
+  comparison:
+    type: two_group
+    comparator:
+      label: No chemotherapy
+  claim_id: PMC13602151.c10
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Figure 2A
+    quote: Duplication was greatest amongst those who reported care was shared equally between primary care and oncology (34.5%),
+      followed by those who reported oncologist-led survivorship care (30.7%), and finally by those who reported PCP-led care
+      (16.7%) (weighted p-value < 0.001, Fig. 2A).
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Patient-reported duplicate orders
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Provider model
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    primary_care: 16.7
+    oncology: 30.7
+    shared: 34.5
+  notes: Weighted percentages and global comparison. Highest with shared care.
+  comparison:
+    type: multi_level
+  claim_id: PMC13602151.c11
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Figure 2B
+    quote: Participant-reported missed survivorship care did not statistically significantly differ across patient-reported
+      survivorship care delivery model (weighted p = 0.25, Fig. 2B).
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Patient-perceived missed care
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Provider model
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.11
+    weighted_text_p: 0.25
+  notes: Weighted percentages and global comparison. Panel p=.11, text and caption specify weighted p=.25. Both null.
+  comparison:
+    type: multi_level
+  claim_id: PMC13602151.c12
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Supplemental Table 1
+    quote: The proportion of participants who reported duplicated survivorship care was greater among those who also reported
+      they received tumor marker testing in the past 5 years (36.0%) vs. those who did not (22.4%) and those who received
+      imaging for recurrence in the past 5 years (36.2%) vs. those who did not (24.5) (both weighted p-values < 0.001, Supplemental
+      Table 1).
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Patient-reported duplicate orders
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: CA-125 or CEA in past five years
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    received_percent: 36
+    other_percent: 22.4
+  notes: 'Weighted comparison only. '
+  comparison:
+    type: two_group
+    comparator:
+      label: No such testing in past five years
+  claim_id: PMC13602151.c13
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Supplemental Table 1
+    quote: The proportion of participants who reported duplicated survivorship care was greater among those who also reported
+      they received tumor marker testing in the past 5 years (36.0%) vs. those who did not (22.4%) and those who received
+      imaging for recurrence in the past 5 years (36.2%) vs. those who did not (24.5) (both weighted p-values < 0.001, Supplemental
+      Table 1).
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Patient-reported duplicate orders
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Imaging for recurrence in past five years
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.001
+    received_percent: 36.2
+    other_percent: 24.5
+  notes: Weighted comparison only. Text reports p<.001 for both tests.
+  comparison:
+    type: two_group
+    comparator:
+      label: No such testing in past five years
+  claim_id: PMC13602151.c14
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Supplemental Table 1
+    quote: Participant-reported missed survivorship care did not significantly differ across patient-reported receipt of tumor
+      marker testing or imaging for recurrence (Supplemental Table 1).Fig.
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Patient-perceived missed care
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: CA-125 or CEA in past five years
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.44
+    received_percent: 28.6
+    other_percent: 31.1
+  notes: 'Weighted comparison only. '
+  comparison:
+    type: two_group
+    comparator:
+      label: No such testing in past five years
+  claim_id: PMC13602151.c15
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Supplemental Table 1
+    quote: Participant-reported missed survivorship care did not significantly differ across patient-reported receipt of tumor
+      marker testing or imaging for recurrence (Supplemental Table 1).Fig.
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Patient-perceived missed care
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Imaging for recurrence in past five years
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.6
+    received_percent: 30.4
+    other_percent: 28.6
+  notes: 'Weighted comparison only. '
+  comparison:
+    type: two_group
+    comparator:
+      label: No such testing in past five years
+  claim_id: PMC13602151.c16
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Age at diagnosis 0.98 (0.96-1.00) 0.98 (0.96-1.00)
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Patient-reported duplicate orders
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Age at diagnosis one year older
+  direction: decrease
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    odds_ratio: 0.98
+    ci:
+      low: 0.96
+      high: 1
+      level: 95
+  notes: Pooled weighted odds. Rounded upper limit 1.00.
+  comparison:
+    type: two_group
+    comparator:
+      label: One year younger
+    adjusted_for:
+    - label: Race or ethnicity
+    - label: Comorbidity count
+    - label: Care model
+    - label: Education
+    - label: Income
+    - label: Insurance
+    - label: Stage
+    - label: Surgery
+    - label: Radiation
+    - label: Chemotherapy
+    - label: Hormone therapy
+    - label: Study site
+  claim_id: PMC13602151.c17
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Age at diagnosis 0.98 (0.96-1.00) 0.98 (0.96-1.00)
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Patient-perceived missed care
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Age at diagnosis one year older
+  direction: decrease
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    odds_ratio: 0.98
+    ci:
+      low: 0.96
+      high: 1
+      level: 95
+  notes: Pooled weighted odds. Rounded upper limit 1.00.
+  comparison:
+    type: two_group
+    comparator:
+      label: One year younger
+    adjusted_for:
+    - label: Race or ethnicity
+    - label: Comorbidity count
+    - label: Care model
+    - label: Education
+    - label: Income
+    - label: Insurance
+    - label: Stage
+    - label: Surgery
+    - label: Radiation
+    - label: Chemotherapy
+    - label: Hormone therapy
+    - label: Study site
+    - label: COVID-19 impact
+  claim_id: PMC13602151.c18
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Black 1.50 (0.98-2.30) 1.16 (0.74-1.80)
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Patient-reported duplicate orders
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Black
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    odds_ratio: 1.5
+    ci:
+      low: 0.98
+      high: 2.3
+      level: 95
+  notes: Pooled weighted odds. Inference by CI.
+  comparison:
+    type: two_group
+    comparator:
+      label: White
+    adjusted_for:
+    - label: Age at diagnosis
+    - label: Comorbidity count
+    - label: Care model
+    - label: Education
+    - label: Income
+    - label: Insurance
+    - label: Stage
+    - label: Surgery
+    - label: Radiation
+    - label: Chemotherapy
+    - label: Hormone therapy
+    - label: Study site
+  claim_id: PMC13602151.c19
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Black 1.50 (0.98-2.30) 1.16 (0.74-1.80)
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Patient-perceived missed care
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Black
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    odds_ratio: 1.16
+    ci:
+      low: 0.74
+      high: 1.8
+      level: 95
+  notes: Pooled weighted odds. Inference by CI.
+  comparison:
+    type: two_group
+    comparator:
+      label: White
+    adjusted_for:
+    - label: Age at diagnosis
+    - label: Comorbidity count
+    - label: Care model
+    - label: Education
+    - label: Income
+    - label: Insurance
+    - label: Stage
+    - label: Surgery
+    - label: Radiation
+    - label: Chemotherapy
+    - label: Hormone therapy
+    - label: Study site
+    - label: COVID-19 impact
+  claim_id: PMC13602151.c20
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Latina 1.71 (1.04-2.80) 1.60 (0.97-2.63)
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Patient-reported duplicate orders
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Latina
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    odds_ratio: 1.71
+    ci:
+      low: 1.04
+      high: 2.8
+      level: 95
+  notes: Pooled weighted odds. Inference by CI.
+  comparison:
+    type: two_group
+    comparator:
+      label: White
+    adjusted_for:
+    - label: Age at diagnosis
+    - label: Comorbidity count
+    - label: Care model
+    - label: Education
+    - label: Income
+    - label: Insurance
+    - label: Stage
+    - label: Surgery
+    - label: Radiation
+    - label: Chemotherapy
+    - label: Hormone therapy
+    - label: Study site
+  claim_id: PMC13602151.c21
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Latina 1.71 (1.04-2.80) 1.60 (0.97-2.63)
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Patient-perceived missed care
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Latina
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    odds_ratio: 1.6
+    ci:
+      low: 0.97
+      high: 2.63
+      level: 95
+  notes: Pooled weighted odds. Inference by CI.
+  comparison:
+    type: two_group
+    comparator:
+      label: White
+    adjusted_for:
+    - label: Age at diagnosis
+    - label: Comorbidity count
+    - label: Care model
+    - label: Education
+    - label: Income
+    - label: Insurance
+    - label: Stage
+    - label: Surgery
+    - label: Radiation
+    - label: Chemotherapy
+    - label: Hormone therapy
+    - label: Study site
+    - label: COVID-19 impact
+  claim_id: PMC13602151.c22
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Asian/PI 0.93 (0.52-1.68) 1.33 (0.76-2.32)
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Patient-reported duplicate orders
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Asian or Pacific Islander
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    odds_ratio: 0.93
+    ci:
+      low: 0.52
+      high: 1.68
+      level: 95
+  notes: Pooled weighted odds. Inference by CI.
+  comparison:
+    type: two_group
+    comparator:
+      label: White
+    adjusted_for:
+    - label: Age at diagnosis
+    - label: Comorbidity count
+    - label: Care model
+    - label: Education
+    - label: Income
+    - label: Insurance
+    - label: Stage
+    - label: Surgery
+    - label: Radiation
+    - label: Chemotherapy
+    - label: Hormone therapy
+    - label: Study site
+  claim_id: PMC13602151.c23
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Asian/PI 0.93 (0.52-1.68) 1.33 (0.76-2.32)
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Patient-perceived missed care
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Asian or Pacific Islander
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    odds_ratio: 1.33
+    ci:
+      low: 0.76
+      high: 2.32
+      level: 95
+  notes: Pooled weighted odds. Inference by CI.
+  comparison:
+    type: two_group
+    comparator:
+      label: White
+    adjusted_for:
+    - label: Age at diagnosis
+    - label: Comorbidity count
+    - label: Care model
+    - label: Education
+    - label: Income
+    - label: Insurance
+    - label: Stage
+    - label: Surgery
+    - label: Radiation
+    - label: Chemotherapy
+    - label: Hormone therapy
+    - label: Study site
+    - label: COVID-19 impact
+  claim_id: PMC13602151.c24
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Unknown/missing*** 1.83 (0.69-4.85) 2.10 (0.76-5.81)
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Patient-reported duplicate orders
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Race unknown or missing
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    odds_ratio: 1.83
+    ci:
+      low: 0.69
+      high: 4.85
+      level: 95
+  notes: Pooled weighted odds. Inference by CI. Unknown race not imputed.
+  comparison:
+    type: two_group
+    comparator:
+      label: White
+    adjusted_for:
+    - label: Age at diagnosis
+    - label: Comorbidity count
+    - label: Care model
+    - label: Education
+    - label: Income
+    - label: Insurance
+    - label: Stage
+    - label: Surgery
+    - label: Radiation
+    - label: Chemotherapy
+    - label: Hormone therapy
+    - label: Study site
+  claim_id: PMC13602151.c25
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Unknown/missing*** 1.83 (0.69-4.85) 2.10 (0.76-5.81)
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Patient-perceived missed care
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Race unknown or missing
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    odds_ratio: 2.1
+    ci:
+      low: 0.76
+      high: 5.81
+      level: 95
+  notes: Pooled weighted odds. Inference by CI. Unknown race not imputed.
+  comparison:
+    type: two_group
+    comparator:
+      label: White
+    adjusted_for:
+    - label: Age at diagnosis
+    - label: Comorbidity count
+    - label: Care model
+    - label: Education
+    - label: Income
+    - label: Insurance
+    - label: Stage
+    - label: Surgery
+    - label: Radiation
+    - label: Chemotherapy
+    - label: Hormone therapy
+    - label: Study site
+    - label: COVID-19 impact
+  claim_id: PMC13602151.c26
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: 1 1.26 (0.76-2.09) 0.68 (0.42-1.10)
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Patient-reported duplicate orders
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: One comorbidity
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    odds_ratio: 1.26
+    ci:
+      low: 0.76
+      high: 2.09
+      level: 95
+  notes: Pooled weighted odds. Inference by CI.
+  comparison:
+    type: two_group
+    comparator:
+      label: None
+    adjusted_for:
+    - label: Age at diagnosis
+    - label: Race or ethnicity
+    - label: Care model
+    - label: Education
+    - label: Income
+    - label: Insurance
+    - label: Stage
+    - label: Surgery
+    - label: Radiation
+    - label: Chemotherapy
+    - label: Hormone therapy
+    - label: Study site
+  claim_id: PMC13602151.c27
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: 1 1.26 (0.76-2.09) 0.68 (0.42-1.10)
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Patient-perceived missed care
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: One comorbidity
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    odds_ratio: 0.68
+    ci:
+      low: 0.42
+      high: 1.1
+      level: 95
+  notes: Pooled weighted odds. Inference by CI.
+  comparison:
+    type: two_group
+    comparator:
+      label: None
+    adjusted_for:
+    - label: Age at diagnosis
+    - label: Race or ethnicity
+    - label: Care model
+    - label: Education
+    - label: Income
+    - label: Insurance
+    - label: Stage
+    - label: Surgery
+    - label: Radiation
+    - label: Chemotherapy
+    - label: Hormone therapy
+    - label: Study site
+    - label: COVID-19 impact
+  claim_id: PMC13602151.c28
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: 2+ 2.04 (1.27-3.26) 1.05 (0.69-1.59)
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Patient-reported duplicate orders
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: At least two comorbidities
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    odds_ratio: 2.04
+    ci:
+      low: 1.27
+      high: 3.26
+      level: 95
+  notes: Pooled weighted odds. Inference by CI.
+  comparison:
+    type: two_group
+    comparator:
+      label: None
+    adjusted_for:
+    - label: Age at diagnosis
+    - label: Race or ethnicity
+    - label: Care model
+    - label: Education
+    - label: Income
+    - label: Insurance
+    - label: Stage
+    - label: Surgery
+    - label: Radiation
+    - label: Chemotherapy
+    - label: Hormone therapy
+    - label: Study site
+  claim_id: PMC13602151.c29
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: 2+ 2.04 (1.27-3.26) 1.05 (0.69-1.59)
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Patient-perceived missed care
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: At least two comorbidities
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    odds_ratio: 1.05
+    ci:
+      low: 0.69
+      high: 1.59
+      level: 95
+  notes: Pooled weighted odds. Inference by CI.
+  comparison:
+    type: two_group
+    comparator:
+      label: None
+    adjusted_for:
+    - label: Age at diagnosis
+    - label: Race or ethnicity
+    - label: Care model
+    - label: Education
+    - label: Income
+    - label: Insurance
+    - label: Stage
+    - label: Surgery
+    - label: Radiation
+    - label: Chemotherapy
+    - label: Hormone therapy
+    - label: Study site
+    - label: COVID-19 impact
+  claim_id: PMC13602151.c30
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Oncologist-led 2.17 (1.40-3.35) 0.62 (0.42-0.93)
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Patient-reported duplicate orders
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Oncologist-led care
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    odds_ratio: 2.17
+    ci:
+      low: 1.4
+      high: 3.35
+      level: 95
+  notes: Pooled weighted odds. Inference by CI.
+  comparison:
+    type: two_group
+    comparator:
+      label: Primary care led
+    adjusted_for:
+    - label: Age at diagnosis
+    - label: Race or ethnicity
+    - label: Comorbidity count
+    - label: Education
+    - label: Income
+    - label: Insurance
+    - label: Stage
+    - label: Surgery
+    - label: Radiation
+    - label: Chemotherapy
+    - label: Hormone therapy
+    - label: Study site
+  claim_id: PMC13602151.c31
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Oncologist-led 2.17 (1.40-3.35) 0.62 (0.42-0.93)
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Patient-perceived missed care
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Oncologist-led care
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    odds_ratio: 0.62
+    ci:
+      low: 0.42
+      high: 0.93
+      level: 95
+  notes: Pooled weighted odds. Inference by CI.
+  comparison:
+    type: two_group
+    comparator:
+      label: Primary care led
+    adjusted_for:
+    - label: Age at diagnosis
+    - label: Race or ethnicity
+    - label: Comorbidity count
+    - label: Education
+    - label: Income
+    - label: Insurance
+    - label: Stage
+    - label: Surgery
+    - label: Radiation
+    - label: Chemotherapy
+    - label: Hormone therapy
+    - label: Study site
+    - label: COVID-19 impact
+  claim_id: PMC13602151.c32
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Shared 2.61 (1.58-4.29) 0.80 (0.50-1.28)
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Patient-reported duplicate orders
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Equally shared care
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    odds_ratio: 2.61
+    ci:
+      low: 1.58
+      high: 4.29
+      level: 95
+  notes: Pooled weighted odds. Inference by CI.
+  comparison:
+    type: two_group
+    comparator:
+      label: Primary care led
+    adjusted_for:
+    - label: Age at diagnosis
+    - label: Race or ethnicity
+    - label: Comorbidity count
+    - label: Education
+    - label: Income
+    - label: Insurance
+    - label: Stage
+    - label: Surgery
+    - label: Radiation
+    - label: Chemotherapy
+    - label: Hormone therapy
+    - label: Study site
+  claim_id: PMC13602151.c33
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Shared 2.61 (1.58-4.29) 0.80 (0.50-1.28)
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Patient-perceived missed care
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Equally shared care
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    odds_ratio: 0.8
+    ci:
+      low: 0.5
+      high: 1.28
+      level: 95
+  notes: Pooled weighted odds. Inference by CI.
+  comparison:
+    type: two_group
+    comparator:
+      label: Primary care led
+    adjusted_for:
+    - label: Age at diagnosis
+    - label: Race or ethnicity
+    - label: Comorbidity count
+    - label: Education
+    - label: Income
+    - label: Insurance
+    - label: Stage
+    - label: Surgery
+    - label: Radiation
+    - label: Chemotherapy
+    - label: Hormone therapy
+    - label: Study site
+    - label: COVID-19 impact
+  claim_id: PMC13602151.c34
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Age at diagnosis <40 18 73.2 7 26.8 16 67.4 9 32.6 40-49 92 69.1 40 30.9 81 61.8 51 38.2 50-59 176 67.1 81 32.9
+      160 62.3 97 37.7 60-69 270 73.9 89 26.1 265 73.3 94 26.7 70+ 140 74.5 54 25.5 156 80.0 38 20.0 p-value 0.38 0.001
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Patient-reported duplicate orders
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Age at diagnosis
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.38
+  notes: 'Weighted percentages and global comparison. '
+  comparison:
+    type: multi_level
+  claim_id: PMC13602151.c35
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Age at diagnosis <40 18 73.2 7 26.8 16 67.4 9 32.6 40-49 92 69.1 40 30.9 81 61.8 51 38.2 50-59 176 67.1 81 32.9
+      160 62.3 97 37.7 60-69 270 73.9 89 26.1 265 73.3 94 26.7 70+ 140 74.5 54 25.5 156 80.0 38 20.0 p-value 0.38 0.001
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Patient-perceived missed care
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Age at diagnosis
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.001
+    under_40: 32.6
+    age_40_49: 38.2
+    age_50_59: 37.7
+    age_60_69: 26.7
+    at_least_70: 20
+  notes: 'Weighted percentages and global comparison. '
+  comparison:
+    type: multi_level
+  claim_id: PMC13602151.c36
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Education <= Some high school 37 58.0 29 42.0 38 58.9 28 41.1 High school graduate 124 70.4 49 29.6 136 77.2 37
+      22.8 Some College 195 72.5 77 27.5 193 71.9 79 28.1 College graduate 203 74.3 67 25.7 188 69.8 82 30.2 Graduate degree
+      or higher 137 72.8 49 27.2 123 64.3 63 35.7 p-value 0.15 0.04
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Patient-reported duplicate orders
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Education
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.15
+  notes: 'Weighted percentages and global comparison. '
+  comparison:
+    type: multi_level
+  claim_id: PMC13602151.c37
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Education <= Some high school 37 58.0 29 42.0 38 58.9 28 41.1 High school graduate 124 70.4 49 29.6 136 77.2 37
+      22.8 Some College 195 72.5 77 27.5 193 71.9 79 28.1 College graduate 203 74.3 67 25.7 188 69.8 82 30.2 Graduate degree
+      or higher 137 72.8 49 27.2 123 64.3 63 35.7 p-value 0.15 0.04
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Patient-perceived missed care
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Education
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.04
+    some_high_school_or_less: 41.1
+    high_school: 22.8
+    some_college: 28.1
+    college: 30.2
+    graduate: 35.7
+  notes: 'Weighted percentages and global comparison. '
+  comparison:
+    type: multi_level
+  claim_id: PMC13602151.c38
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Income at follow-up <20K 67 62.9 41 37.1 71 64.5 37 35.5 20-40K 87 73.0 36 27.0 93 79.2 30 20.8 40-60K 115 73.4
+      42 26.6 116 75.1 41 24.9 60-90K 122 74.6 42 25.4 105 63.2 59 36.8 90K+ 212 72.9 69 27.1 199 70.5 82 29.5 Don't know/not
+      reported 93 70.2 41 29.8 94 69.0 40 31.0 p-value 0.39 0.05
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Patient-reported duplicate orders
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Income
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.39
+  notes: 'Weighted percentages and global comparison. '
+  comparison:
+    type: multi_level
+  claim_id: PMC13602151.c39
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Income at follow-up <20K 67 62.9 41 37.1 71 64.5 37 35.5 20-40K 87 73.0 36 27.0 93 79.2 30 20.8 40-60K 115 73.4
+      42 26.6 116 75.1 41 24.9 60-90K 122 74.6 42 25.4 105 63.2 59 36.8 90K+ 212 72.9 69 27.1 199 70.5 82 29.5 Don't know/not
+      reported 93 70.2 41 29.8 94 69.0 40 31.0 p-value 0.39 0.05
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Patient-perceived missed care
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Income
+  direction: not_stated
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.05
+  notes: Weighted percentages and global comparison. Rounded threshold.
+  comparison:
+    type: multi_level
+  claim_id: PMC13602151.c40
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Insurance at follow-up No insurance 11 71.4 4 28.6 11 68.2 4 31.8 Government (Medicare, 368 71.5 147 28.5 382 73.4
+      133 26.6 Medicaid, VA) 33.9 Private/other 317 71.7 120 28.3 285 66.1 152 p-value 0.99 0.12
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Patient-reported duplicate orders
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Insurance
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.99
+  notes: 'Weighted percentages and global comparison. '
+  comparison:
+    type: multi_level
+  claim_id: PMC13602151.c41
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Insurance at follow-up No insurance 11 71.4 4 28.6 11 68.2 4 31.8 Government (Medicare, 368 71.5 147 28.5 382 73.4
+      133 26.6 Medicaid, VA) 33.9 Private/other 317 71.7 120 28.3 285 66.1 152 p-value 0.99 0.12
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Patient-perceived missed care
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Insurance
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.12
+  notes: 'Weighted percentages and global comparison. '
+  comparison:
+    type: multi_level
+  claim_id: PMC13602151.c42
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Stage at diagnosis 0 132 74.0 46 26.0 121 68.7 57 31.3 I 397 70.9 154 29.1 399 71.6 152 28.4 II 167 70.2 71 29.8
+      158 68.2 80 31.8 p-value 0.65 0.62
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Patient-reported duplicate orders
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Stage
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.65
+  notes: 'Weighted percentages and global comparison. '
+  comparison:
+    type: multi_level
+  claim_id: PMC13602151.c43
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Stage at diagnosis 0 132 74.0 46 26.0 121 68.7 57 31.3 I 397 70.9 154 29.1 399 71.6 152 28.4 II 167 70.2 71 29.8
+      158 68.2 80 31.8 p-value 0.65 0.62
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Patient-perceived missed care
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Stage
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.62
+  notes: 'Weighted percentages and global comparison. '
+  comparison:
+    type: multi_level
+  claim_id: PMC13602151.c44
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Surgery Lumpectomy 450 72.8 164 27.2 441 71.3 173 28.7 Unilateral mastectomy 109 65.2 54 34.8 116 72.0 47 28.0
+      Bilateral mastectomy 137 72.9 53 27.1 121 64.6 69 35.4 p-value 0.18 0.21
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Patient-reported duplicate orders
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Surgery
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.18
+  notes: 'Weighted percentages and global comparison. '
+  comparison:
+    type: multi_level
+  claim_id: PMC13602151.c45
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Surgery Lumpectomy 450 72.8 164 27.2 441 71.3 173 28.7 Unilateral mastectomy 109 65.2 54 34.8 116 72.0 47 28.0
+      Bilateral mastectomy 137 72.9 53 27.1 121 64.6 69 35.4 p-value 0.18 0.21
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Patient-perceived missed care
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Surgery
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.21
+  notes: 'Weighted percentages and global comparison. '
+  comparison:
+    type: multi_level
+  claim_id: PMC13602151.c46
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Radiation No 260 72.4 99 27.6 247 69.3 112 30.7 Yes 436 71.1 172 28.9 431 70.6 177 29.4 p-value 0.70 0.69
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Patient-reported duplicate orders
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Radiation therapy
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.7
+  notes: 'Weighted percentages and global comparison. '
+  comparison:
+    type: multi_level
+  claim_id: PMC13602151.c47
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Radiation No 260 72.4 99 27.6 247 69.3 112 30.7 Yes 436 71.1 172 28.9 431 70.6 177 29.4 p-value 0.70 0.69
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Patient-perceived missed care
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Radiation therapy
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.69
+  notes: 'Weighted percentages and global comparison. '
+  comparison:
+    type: multi_level
+  claim_id: PMC13602151.c48
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Hormone therapy No 184 76.4 58 23.6 158 66.4 84 33.6 Yes 512 69.7 213 30.3 520 71.5 205 28.5 p-value 0.06 0.16
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Patient-reported duplicate orders
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Hormone therapy
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.06
+  notes: 'Weighted percentages and global comparison. '
+  comparison:
+    type: multi_level
+  claim_id: PMC13602151.c49
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Hormone therapy No 184 76.4 58 23.6 158 66.4 84 33.6 Yes 512 69.7 213 30.3 520 71.5 205 28.5 p-value 0.06 0.16
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Patient-perceived missed care
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Hormone therapy
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.16
+  notes: 'Weighted percentages and global comparison. '
+  comparison:
+    type: multi_level
+  claim_id: PMC13602151.c50
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Geographic location Georgia 405 75.7 131 24.3 388 71.8 148 28.2 Los Angeles 291 66.4 140 33.6 290 68.0 141 32.0
+      p-value 0.003 0.23
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Patient-reported duplicate orders
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Site
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.003
+    georgia: 24.3
+    los_angeles: 33.6
+  notes: 'Weighted percentages and global comparison. '
+  comparison:
+    type: multi_level
+  claim_id: PMC13602151.c51
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Geographic location Georgia 405 75.7 131 24.3 388 71.8 148 28.2 Los Angeles 291 66.4 140 33.6 290 68.0 141 32.0
+      p-value 0.003 0.23
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Patient-perceived missed care
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Site
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.23
+  notes: 'Weighted percentages and global comparison. '
+  comparison:
+    type: multi_level
+  claim_id: PMC13602151.c52
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Impact of COVID19 on care Low impact 424 71.9 160 28.1 452 77.0 132 23.0 High impact 259 71.0 107 29.0 212 58.3
+      154) 41.7 p-value 0.78 <0.001
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Patient-reported duplicate orders
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Impact of COVID-19
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.78
+  notes: 'Weighted percentages and global comparison. '
+  comparison:
+    type: multi_level
+  claim_id: PMC13602151.c53
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Impact of COVID19 on care Low impact 424 71.9 160 28.1 452 77.0 132 23.0 High impact 259 71.0 107 29.0 212 58.3
+      154) 41.7 p-value 0.78 <0.001
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Patient-perceived missed care
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Impact of COVID-19
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    high: 41.7
+    low: 23
+  notes: 'Weighted percentages and global comparison. '
+  comparison:
+    type: multi_level
+  claim_id: PMC13602151.c54
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Discussion
+    quote: However, we asked patients to recall duplication and missed care in the past 2 years, which included a pre-COVID
+      time period, and adjustment for patient-reported impact of the COVID19 pandemic did not meaningfully change our results.
+  rests_on: text
+  subject:
+    kind: measured_outcome
+    label: Stability to COVID-19 adjustment
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Care coordination models
+  direction: present
+  significance: not_tested
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  notes: Reported without numeric sensitivity estimates. T2 lists this adjustment for missed care.
+  claim_id: PMC13602151.c55
+  context_id: ctx1
+discrepancies:
+- discrepancy_id: PMC13602151.d01
+  kind: within_paper
+  statements:
+  - locator:
+      section: Methods
+    quote: For purposes of this analysis, participants who reported a breast cancer recurrence (N = 58), a second primary
+      breast cancer (N = 29), or second primary cancer (N = 143) were excluded, as were those without complete outcome or
+      covariate information (N = 193), resulting in 968 participants in the analytic sample.
+  - read_from_figure: true
+    quote: The final box shows 967, following exclusions of 247 for cancer and 198 for incomplete information.
+    locator:
+      section: Results
+      figure_or_table: Figure 1
+  claim_ids:
+  - PMC13602151.c01
+  - PMC13602151.c02
+- discrepancy_id: PMC13602151.d02
+  kind: within_paper
+  statements:
+  - locator:
+      section: Abstract
+    quote: Overall, 29% of participants reported duplication, and 30% reported missed survivorship care.
+  - locator:
+      section: Results
+    quote: Overall, 28.0% of participants reported perceiving that some aspect of their survivorship care was duplicated across
+      primary care and oncology.
+  claim_ids:
+  - PMC13602151.c01
+- discrepancy_id: PMC13602151.d03
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: Missed survivorship care significantly differed by race/ethnicity (p = 0.04) and was greatest amongst Latina (38.3%),
+      Black (32.9%), and Asian (30.8%) women followed by white women (26.4%).
+  - locator:
+      section: Results
+      figure_or_table: Table 1
+    quote: p-value <0.001 0.09
+  claim_ids:
+  - PMC13602151.c04
+- discrepancy_id: PMC13602151.d04
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: More women who received chemotherapy reported experiencing missed care compared to those who did not receive chemotherapy
+      (35.0% vs. 28.0%) (p = 0.01) (Table 1).
+  - locator:
+      section: Results
+      figure_or_table: Table 1
+    quote: p-value 0.03 0.04
+  claim_ids:
+  - PMC13602151.c09
+- discrepancy_id: PMC13602151.d05
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: Participant-reported missed survivorship care did not statistically significantly differ across patient-reported
+      survivorship care delivery model (weighted p = 0.25, Fig. 2B).
+  - read_from_figure: true
+    quote: The p value printed below the stacked bars for missed care is 0.11.
+    locator:
+      section: Results
+      figure_or_table: Figure 2B
+  claim_ids:
+  - PMC13602151.c12
+- discrepancy_id: PMC13602151.d06
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: those who did not (24.5) (both weighted p-values < 0.001, Supplemental Table 1).
+  - read_from_figure: true
+    quote: The duplication column for recurrence imaging prints 0.001.
+    locator:
+      section: Results
+      figure_or_table: Supplemental Table 1
+  claim_ids:
+  - PMC13602151.c14

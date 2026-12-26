@@ -1,0 +1,2118 @@
+schema_version: '0.4'
+paper_id: PMC10487080
+claims:
+- backed_by:
+  - e1
+  locator:
+    section: Methods
+    figure_or_table: Supplemental Table S1
+    quote: In our sample, IL-6 was weakly to moderately correlated with the other inflammatory markers (0.17 < rs < 0.47)
+      (Supplemental Table S1).
+  rests_on: both
+  subject:
+    kind: protein
+    label: Interleukin 6 (IL6)
+    id: ENSG00000136244
+  predicate: positively_associated_with
+  object:
+    kind: protein
+    label: Tumor necrosis factor (TNF)
+    id: ENSG00000232810
+  direction: increase
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    correlation: 0.18227
+    lower_bound: 0.10322
+    upper_bound: 0.25062
+  notes: Log markers, bootstrap bounds rounded from the supplement.
+  comparison:
+    type: continuous
+  claim_id: PMC10487080.c01
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Methods
+    figure_or_table: Supplemental Table S1
+    quote: In our sample, IL-6 was weakly to moderately correlated with the other inflammatory markers (0.17 < rs < 0.47)
+      (Supplemental Table S1).
+  rests_on: both
+  subject:
+    kind: protein
+    label: C-reactive protein (CRP)
+    id: ENSG00000132693
+  predicate: positively_associated_with
+  object:
+    kind: protein
+    label: Interleukin 6 (IL6)
+    id: ENSG00000136244
+  direction: increase
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    correlation: 0.46253
+    lower_bound: 0.40384
+    upper_bound: 0.52461
+  notes: Log markers, bootstrap bounds rounded from the supplement.
+  comparison:
+    type: continuous
+  claim_id: PMC10487080.c02
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Methods
+    figure_or_table: Supplemental Table S1
+    quote: However, TNF-α was not correlated with CRP in this sample.
+  rests_on: both
+  subject:
+    kind: protein
+    label: C-reactive protein (CRP)
+    id: ENSG00000132693
+  predicate: not_associated_with
+  object:
+    kind: protein
+    label: Tumor necrosis factor (TNF)
+    id: ENSG00000232810
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    correlation: -0.02594
+    lower_bound: -0.099
+    upper_bound: 0.0451
+  notes: Log markers, bootstrap bounds rounded from the supplement.
+  comparison:
+    type: continuous
+  claim_id: PMC10487080.c03
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: Using the cut-off score of 16, 26% (n = 285) met the criteria for clinically significant depressive symptoms.
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Clinically elevated CES-D score
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Study visits
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    n: 285
+    percent: 26
+  notes: Screening cutoff only. Visit totals differ between Methods, Table 5 heading and component counts. CRP count also
+    differs.
+  claim_id: PMC10487080.c04
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    quote: 'Elevated inflammation (CRP > 3 mg/L) was more common at visits in which participants were depressed (χ2(1) = 5.29,
+      p = 0.022): At 34.0% of visits in which participants were depressed, they also had clinically elevated CRP levels, whereas
+      they had elevated CRP at only 25.8% of visits in which they were not depressed.'
+  rests_on: text
+  subject:
+    kind: measured_outcome
+    label: CRP above 3 mg/L
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: CES-D ≥16
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.022
+    chi_square: 5.29
+    percent: 34
+    reference_percent: 25.8
+  notes: Visit-level association, incomplete denominator reconciliation.
+  comparison:
+    type: two_group
+    comparator:
+      label: CES-D <16
+  claim_id: PMC10487080.c05
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    quote: In total, 8.9% and 10.5% of participants reported severe focus and memory problems, respectively, on the Kohli
+      scale during at least one visit.
+  rests_on: text
+  subject:
+    kind: measured_outcome
+    label: Severe Kohli focus problems at least once
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Kohli respondents
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    percent: 8.9
+  notes: Participant-level threshold ≥7. Exact prevalence denominator unstated.
+  claim_id: PMC10487080.c06
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    quote: In total, 8.9% and 10.5% of participants reported severe focus and memory problems, respectively, on the Kohli
+      scale during at least one visit.
+  rests_on: text
+  subject:
+    kind: measured_outcome
+    label: Severe Kohli memory problems at least once
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Kohli respondents
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    percent: 10.5
+  notes: Participant-level threshold ≥7. Exact prevalence denominator unstated.
+  claim_id: PMC10487080.c07
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: Depression's relationship with the Kohli focus scores depended on the level of inflammation (χ2(1) = 6.65, p =
+      0.010).
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Kohli focus problems
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: CES-D threshold by Inflammatory index interaction
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.01
+    chi_square: 6.65
+  notes: Greater symptom-associated complaints with higher Inflammatory index in the plot. The memory interaction did not
+    reach 0.05.
+  comparison:
+    type: multi_level
+    adjusted_for:
+    - label: Education
+    - label: Treatment type
+    - label: Months since treatment
+    - label: Fatigue
+    - label: BMI
+    - label: Age
+    - label: Visit within study
+  claim_id: PMC10487080.c08
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: There was also a similar but non-significant trend for Kohli memory scores (χ2(1) = 2.85, p = 0.091), but not BCPT
+      (p = 0.22).
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Kohli memory problems
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: CES-D threshold by Inflammatory index interaction
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.091
+    chi_square: 2.85
+  notes: Greater symptom-associated complaints with higher Inflammatory index in the plot. The memory interaction did not
+    reach 0.05.
+  comparison:
+    type: multi_level
+    adjusted_for:
+    - label: Education
+    - label: Treatment type
+    - label: Months since treatment
+    - label: Fatigue
+    - label: BMI
+    - label: Age
+    - label: Visit within study
+  claim_id: PMC10487080.c09
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    quote: There was also a similar but non-significant trend for Kohli memory scores (χ2(1) = 2.85, p = 0.091), but not BCPT
+      (p = 0.22).
+  rests_on: text
+  subject:
+    kind: measured_outcome
+    label: BCPT cognitive complaints
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: CES-D threshold by Inflammatory index interaction
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.22
+  notes: BCPT interaction null.
+  comparison:
+    type: multi_level
+    adjusted_for:
+    - label: Education
+    - label: Treatment type
+    - label: Months since treatment
+    - label: Fatigue
+    - label: BMI
+    - label: Age
+    - label: Visit within study
+  claim_id: PMC10487080.c10
+  context_id: ctx1
+- backed_by:
+  - e4
+  locator:
+    section: Results
+    figure_or_table: Figure 3
+    quote: There was a significant interaction between depression and intestinal permeability to predict focus problems (χ2(1)
+      = 4.32, p = 0.038) and to marginally predict memory problems (χ2(1) = 2.95, p = 0.086), but not BCPT scores (p = 0.93).
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Kohli focus problems
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: CES-D threshold by LBP interaction
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.038
+    chi_square: 4.32
+  notes: Greater symptom-associated complaints with higher LBP in the plot. The memory interaction did not reach 0.05.
+  comparison:
+    type: multi_level
+    adjusted_for:
+    - label: Education
+    - label: Treatment type
+    - label: Months since treatment
+    - label: Fatigue
+    - label: BMI
+    - label: Age
+    - label: Visit within study
+  claim_id: PMC10487080.c11
+  context_id: ctx1
+- backed_by:
+  - e4
+  locator:
+    section: Results
+    figure_or_table: Figure 3
+    quote: There was a significant interaction between depression and intestinal permeability to predict focus problems (χ2(1)
+      = 4.32, p = 0.038) and to marginally predict memory problems (χ2(1) = 2.95, p = 0.086), but not BCPT scores (p = 0.93).
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Kohli memory problems
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: CES-D threshold by LBP interaction
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.086
+    chi_square: 2.95
+  notes: Greater symptom-associated complaints with higher LBP in the plot. The memory interaction did not reach 0.05.
+  comparison:
+    type: multi_level
+    adjusted_for:
+    - label: Education
+    - label: Treatment type
+    - label: Months since treatment
+    - label: Fatigue
+    - label: BMI
+    - label: Age
+    - label: Visit within study
+  claim_id: PMC10487080.c12
+  context_id: ctx1
+- backed_by:
+  - e5
+  locator:
+    section: Results
+    quote: There was a significant interaction between depression and intestinal permeability to predict focus problems (χ2(1)
+      = 4.32, p = 0.038) and to marginally predict memory problems (χ2(1) = 2.95, p = 0.086), but not BCPT scores (p = 0.93).
+  rests_on: text
+  subject:
+    kind: measured_outcome
+    label: BCPT cognitive complaints
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: CES-D threshold by LBP interaction
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.93
+  notes: BCPT interaction null.
+  comparison:
+    type: multi_level
+    adjusted_for:
+    - label: Education
+    - label: Treatment type
+    - label: Months since treatment
+    - label: Fatigue
+    - label: BMI
+    - label: Age
+    - label: Visit within study
+  claim_id: PMC10487080.c13
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    quote: 'In sensitivity analyses, when substituting CRP for the inflammatory index, the results were less compelling: There
+      was only a marginal interaction between CRP and depression to predict Kohli focus (p = 0.095), and the combination of
+      CRP and depression did not predict Kohli memory (p = 0.56); otherwise, the results were not different.'
+  rests_on: text
+  subject:
+    kind: measured_outcome
+    label: Kohli focus problems
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: CES-D threshold by log CRP interaction
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.095
+  notes: CRP-only sensitivity. Neither reached 0.05.
+  comparison:
+    type: multi_level
+    adjusted_for:
+    - label: Education
+    - label: Treatment type
+    - label: Months since treatment
+    - label: Fatigue
+    - label: BMI
+    - label: Age
+    - label: Visit within study
+  claim_id: PMC10487080.c14
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    quote: 'In sensitivity analyses, when substituting CRP for the inflammatory index, the results were less compelling: There
+      was only a marginal interaction between CRP and depression to predict Kohli focus (p = 0.095), and the combination of
+      CRP and depression did not predict Kohli memory (p = 0.56); otherwise, the results were not different.'
+  rests_on: text
+  subject:
+    kind: measured_outcome
+    label: Kohli memory problems
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: CES-D threshold by log CRP interaction
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.56
+  notes: CRP-only sensitivity. Neither reached 0.05.
+  comparison:
+    type: multi_level
+    adjusted_for:
+    - label: Education
+    - label: Treatment type
+    - label: Months since treatment
+    - label: Fatigue
+    - label: BMI
+    - label: Age
+    - label: Visit within study
+  claim_id: PMC10487080.c15
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table 7
+    quote: In these same models, those who were depressed reported poorer cognitive function on the BCPT (B = 0.43, SE = 0.11,
+      χ2(1) = 17.54, p ≤ 0.001), Kohli focus (B = 1.21, SE = 0.20, χ2(1) = 36.14, p < 0.001), and Kohli memory scales (B =
+      0.88, SE = 0.20, χ2(1) = 19.08, p < 0.001).
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: BCPT cognitive complaints
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: CES-D ≥16
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    coefficient: 0.43
+    se: 0.11
+    chi_square: 17.54
+    p_at_most: 0.001
+  notes: Higher scores indicate greater impairment. Contrast at mean inflammatory index.
+  comparison:
+    type: two_group
+    comparator:
+      label: CES-D <16
+    adjusted_for:
+    - label: Education
+    - label: Treatment type
+    - label: Months since treatment
+    - label: Fatigue
+    - label: BMI
+    - label: Age
+    - label: Visit within study
+    - label: Inflammatory index and symptom interaction
+  claim_id: PMC10487080.c16
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 7
+    quote: In these same models, those who were depressed reported poorer cognitive function on the BCPT (B = 0.43, SE = 0.11,
+      χ2(1) = 17.54, p ≤ 0.001), Kohli focus (B = 1.21, SE = 0.20, χ2(1) = 36.14, p < 0.001), and Kohli memory scales (B =
+      0.88, SE = 0.20, χ2(1) = 19.08, p < 0.001).
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Kohli focus problems
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: CES-D ≥16
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    coefficient: 1.21
+    se: 0.2
+    chi_square: 36.14
+    all_index_levels_p_below: 0.021
+  notes: Higher scores indicate greater impairment. Contrast at mean inflammatory index.
+  comparison:
+    type: two_group
+    comparator:
+      label: CES-D <16
+    adjusted_for:
+    - label: Education
+    - label: Treatment type
+    - label: Months since treatment
+    - label: Fatigue
+    - label: BMI
+    - label: Age
+    - label: Visit within study
+    - label: Inflammatory index and symptom interaction
+  claim_id: PMC10487080.c17
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 7
+    quote: In these same models, those who were depressed reported poorer cognitive function on the BCPT (B = 0.43, SE = 0.11,
+      χ2(1) = 17.54, p ≤ 0.001), Kohli focus (B = 1.21, SE = 0.20, χ2(1) = 36.14, p < 0.001), and Kohli memory scales (B =
+      0.88, SE = 0.20, χ2(1) = 19.08, p < 0.001).
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Kohli memory problems
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: CES-D ≥16
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    coefficient: 0.88
+    se: 0.2
+    chi_square: 19.08
+    all_index_levels_p_below: 0.021
+  notes: Higher scores indicate greater impairment. Contrast at mean inflammatory index.
+  comparison:
+    type: two_group
+    comparator:
+      label: CES-D <16
+    adjusted_for:
+    - label: Education
+    - label: Treatment type
+    - label: Months since treatment
+    - label: Fatigue
+    - label: BMI
+    - label: Age
+    - label: Visit within study
+    - label: Inflammatory index and symptom interaction
+  claim_id: PMC10487080.c18
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    quote: However, inflammation alone did not predict subjective cognitive function (ps > 0.79).
+  rests_on: text
+  subject:
+    kind: other
+    label: Inflammatory index
+    description: Main effect across Kohli focus, Kohli memory and BCPT models
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Subjective cognitive problems
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value:
+      value: 0.79
+      relation: above
+  notes: Average contrast from interaction models. Outcome-specific samples. Without BMI and fatigue, S2 marks additional
+    effects including LBP on focus, depression on animal naming and the Trail A interaction.
+  comparison:
+    type: multi_level
+    adjusted_for:
+    - label: Education
+    - label: Treatment type
+    - label: Months since treatment
+    - label: Fatigue
+    - label: BMI
+    - label: Age
+    - label: Visit within study
+  claim_id: PMC10487080.c19
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    quote: In these models, LBP did not have a direct relationship with subjective cognitive function (ps > 0.12).
+  rests_on: text
+  subject:
+    kind: protein
+    label: Lipopolysaccharide binding protein (LBP)
+    id: ENSG00000129988
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Subjective cognitive problems
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value:
+      value: 0.12
+      relation: above
+  notes: Average contrast from interaction models. Outcome-specific samples. Without BMI and fatigue, S2 marks additional
+    effects including LBP on focus, depression on animal naming and the Trail A interaction.
+  comparison:
+    type: multi_level
+    adjusted_for:
+    - label: Education
+    - label: Treatment type
+    - label: Months since treatment
+    - label: Fatigue
+    - label: BMI
+    - label: Age
+    - label: Visit within study
+  claim_id: PMC10487080.c20
+  context_id: ctx1
+- backed_by:
+  - e6
+  locator:
+    section: Results
+    quote: The combination of heightened inflammation and depression did not predict objective cognitive performance on the
+      animal-naming test (p = 0.80), FAS test (p = 0.45), CPT commission errors (p = 0.59), CPT omission errors (p = 0.40),
+      CPT detectability (p = 0.91), CPT hit reaction time (p = 0.35), 1-back accuracy (p = 0.52), 2-back accuracy (p = 0.56),
+      1-back response time (p = 0.30), 2-back response time (p = 0.44), HVLT recognition (p = 0.38), HVLT percent retained
+      (p = 0.66), or Trail A (p = 0.85) or B (p = 0.47) response times.
+  rests_on: text
+  subject:
+    kind: other
+    label: CES-D by Inflammatory index interactions
+    description: Animal naming, FAS, CPT commissions, omissions, detectability and hit reaction time, 1- and 2-back accuracy
+      and latency, HVLT recognition and percent retained, Trail B, Trail A
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Objective cognitive outcomes
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    animal_p: 0.8
+    fas_p: 0.45
+    commission_p: 0.59
+    omission_p: 0.4
+    detectability_p: 0.91
+    hit_latency_p: 0.35
+    one_accuracy_p: 0.52
+    two_accuracy_p: 0.56
+    one_rt_p: 0.3
+    two_rt_p: 0.44
+    recognition_p: 0.38
+    retention_p: 0.66
+    trail_b_p: 0.47
+    trail_a_p: 0.85
+  notes: Individual interaction tests, no combined test.
+  comparison:
+    type: multi_level
+    adjusted_for:
+    - label: Education
+    - label: Treatment type
+    - label: Months since treatment
+    - label: Fatigue
+    - label: BMI
+    - label: Age
+    - label: Visit within study
+  claim_id: PMC10487080.c21
+  context_id: ctx1
+- backed_by:
+  - e7
+  locator:
+    section: Results
+    quote: The combination of depression and intestinal permeability did not track with objective cognitive performance on
+      the animal-naming test (p = 0.85), FAS test (p = 0.28), CPT commission errors (p = 0.69), CPT omission errors (p = 0.76),
+      CPT detectability (p = 0.79), CPT hit reaction time (p = 0.36), 1-back accuracy (p = 0.90), 2-back accuracy (p = 0.74),
+      1-back response time (p = 0.54), 2-back response time (p = 0.18), HVLT recognition (p = 0.33), HVLT percent retained
+      (p = 0.93), or Trail B completion time (p = 0.23).
+  rests_on: text
+  subject:
+    kind: other
+    label: CES-D by LBP interactions
+    description: Animal naming, FAS, CPT commissions, omissions, detectability and hit reaction time, 1- and 2-back accuracy
+      and latency, HVLT recognition and percent retained, Trail B
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Objective cognitive outcomes
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    animal_p: 0.85
+    fas_p: 0.28
+    commission_p: 0.69
+    omission_p: 0.76
+    detectability_p: 0.79
+    hit_latency_p: 0.36
+    one_accuracy_p: 0.9
+    two_accuracy_p: 0.74
+    one_rt_p: 0.54
+    two_rt_p: 0.18
+    recognition_p: 0.33
+    retention_p: 0.93
+    trail_b_p: 0.23
+  notes: Individual interaction tests, no combined test.
+  comparison:
+    type: multi_level
+    adjusted_for:
+    - label: Education
+    - label: Treatment type
+    - label: Months since treatment
+    - label: Fatigue
+    - label: BMI
+    - label: Age
+    - label: Visit within study
+  claim_id: PMC10487080.c22
+  context_id: ctx1
+- backed_by:
+  - e6
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: The combination of high inflammation and depression predicted HVLT total recall (χ2(1) = 5.15, p = 0.023), such
+      that those who were depressed recalled fewer words only if they had average (B = −2.00, SE = 0.67, χ2(1) = 8.90, p =
+      0.003) and low (B = −3.53, SE = 1.02, χ2(1) = 11.91, p = 0.0006), but not high (p = 0.58), levels of inflammation (Figure
+      1).
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: HVLT total recall
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: CES-D threshold by Inflammatory index interaction
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.023
+    chi_square: 5.15
+  notes: Fewer words with elevated symptoms at low and average inflammation only. Opposite to expected pattern.
+  comparison:
+    type: multi_level
+    adjusted_for:
+    - label: Education
+    - label: Treatment type
+    - label: Months since treatment
+    - label: Fatigue
+    - label: BMI
+    - label: Age
+    - label: Visit within study
+  claim_id: PMC10487080.c23
+  context_id: ctx1
+- backed_by:
+  - e7
+  locator:
+    section: Results
+    figure_or_table: Figure 3
+    quote: 'There were two marginal effects: Depression and intestinal permeability interacted to marginally predict the Trail
+      A completion time (χ2(1) = 3.56, p = 0.059) and HVLT total recall (χ2(1) = 3.00, p = 0.084).'
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Trail A completion time
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: CES-D threshold by LBP interaction
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.059
+    chi_square: 3.56
+  notes: Marginal only. Follow-up contrasts are exploratory.
+  comparison:
+    type: multi_level
+    adjusted_for:
+    - label: Education
+    - label: Treatment type
+    - label: Months since treatment
+    - label: Fatigue
+    - label: BMI
+    - label: Age
+    - label: Visit within study
+  claim_id: PMC10487080.c24
+  context_id: ctx1
+- backed_by:
+  - e7
+  locator:
+    section: Results
+    figure_or_table: Figure 3
+    quote: 'There were two marginal effects: Depression and intestinal permeability interacted to marginally predict the Trail
+      A completion time (χ2(1) = 3.56, p = 0.059) and HVLT total recall (χ2(1) = 3.00, p = 0.084).'
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: HVLT total recall
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: CES-D threshold by LBP interaction
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.084
+    chi_square: 3
+  notes: Marginal only. Follow-up contrasts are exploratory.
+  comparison:
+    type: multi_level
+    adjusted_for:
+    - label: Education
+    - label: Treatment type
+    - label: Months since treatment
+    - label: Fatigue
+    - label: BMI
+    - label: Age
+    - label: Visit within study
+  claim_id: PMC10487080.c25
+  context_id: ctx1
+- backed_by:
+  - e6
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: The combination of high inflammation and depression predicted HVLT total recall (χ2(1) = 5.15, p = 0.023), such
+      that those who were depressed recalled fewer words only if they had average (B = −2.00, SE = 0.67, χ2(1) = 8.90, p =
+      0.003) and low (B = −3.53, SE = 1.02, χ2(1) = 11.91, p = 0.0006), but not high (p = 0.58), levels of inflammation (Figure
+      1).
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: HVLT total recall
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: CES-D ≥16 at low index
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.0006
+    coefficient: -3.53
+    se: 1.02
+    chi_square: 11.91
+  notes: Same-visit conditional contrast. High and low correspond to one SD from mean.
+  comparison:
+    type: two_group
+    comparator:
+      label: CES-D <16 at low index
+    adjusted_for:
+    - label: Education
+    - label: Treatment type
+    - label: Months since treatment
+    - label: Fatigue
+    - label: BMI
+    - label: Age
+    - label: Visit within study
+  claim_id: PMC10487080.c26
+  context_id: ctx1
+- backed_by:
+  - e6
+  locator:
+    section: Results
+    quote: The combination of high inflammation and depression predicted HVLT total recall (χ2(1) = 5.15, p = 0.023), such
+      that those who were depressed recalled fewer words only if they had average (B = −2.00, SE = 0.67, χ2(1) = 8.90, p =
+      0.003) and low (B = −3.53, SE = 1.02, χ2(1) = 11.91, p = 0.0006), but not high (p = 0.58), levels of inflammation (Figure
+      1).
+  rests_on: text
+  subject:
+    kind: measured_outcome
+    label: HVLT total recall
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: CES-D ≥16 at mean index
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.003
+    coefficient: -2
+    se: 0.67
+    chi_square: 8.9
+  notes: Same-visit conditional contrast. High and low correspond to one SD from mean.
+  comparison:
+    type: two_group
+    comparator:
+      label: CES-D <16 at mean index
+    adjusted_for:
+    - label: Education
+    - label: Treatment type
+    - label: Months since treatment
+    - label: Fatigue
+    - label: BMI
+    - label: Age
+    - label: Visit within study
+  claim_id: PMC10487080.c27
+  context_id: ctx1
+- backed_by:
+  - e6
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: The combination of high inflammation and depression predicted HVLT total recall (χ2(1) = 5.15, p = 0.023), such
+      that those who were depressed recalled fewer words only if they had average (B = −2.00, SE = 0.67, χ2(1) = 8.90, p =
+      0.003) and low (B = −3.53, SE = 1.02, χ2(1) = 11.91, p = 0.0006), but not high (p = 0.58), levels of inflammation (Figure
+      1).
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: HVLT total recall
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: CES-D ≥16 at high index
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.58
+  notes: Same-visit conditional contrast. High and low correspond to one SD from mean.
+  comparison:
+    type: two_group
+    comparator:
+      label: CES-D <16 at high index
+    adjusted_for:
+    - label: Education
+    - label: Treatment type
+    - label: Months since treatment
+    - label: Fatigue
+    - label: BMI
+    - label: Age
+    - label: Visit within study
+  claim_id: PMC10487080.c28
+  context_id: ctx1
+- backed_by:
+  - e7
+  locator:
+    section: Results
+    figure_or_table: Figure 3
+    quote: That is, depression predicted a slower Trail A completion time only at higher levels of LBP (B = 5.72, SE = 2.22,
+      χ2(1) = 36.64, p = 0.010), but not at average (p = 0.12) or low (p = 0.96) LBP.
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Trail A completion time
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: CES-D ≥16 at low LBP
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.96
+  notes: Same-visit conditional contrast. High and low correspond to one SD from mean.
+  comparison:
+    type: two_group
+    comparator:
+      label: CES-D <16 at low LBP
+    adjusted_for:
+    - label: Education
+    - label: Treatment type
+    - label: Months since treatment
+    - label: Fatigue
+    - label: BMI
+    - label: Age
+    - label: Visit within study
+  claim_id: PMC10487080.c29
+  context_id: ctx1
+- backed_by:
+  - e7
+  locator:
+    section: Results
+    quote: That is, depression predicted a slower Trail A completion time only at higher levels of LBP (B = 5.72, SE = 2.22,
+      χ2(1) = 36.64, p = 0.010), but not at average (p = 0.12) or low (p = 0.96) LBP.
+  rests_on: text
+  subject:
+    kind: measured_outcome
+    label: Trail A completion time
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: CES-D ≥16 at mean LBP
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.12
+  notes: Same-visit conditional contrast. High and low correspond to one SD from mean.
+  comparison:
+    type: two_group
+    comparator:
+      label: CES-D <16 at mean LBP
+    adjusted_for:
+    - label: Education
+    - label: Treatment type
+    - label: Months since treatment
+    - label: Fatigue
+    - label: BMI
+    - label: Age
+    - label: Visit within study
+  claim_id: PMC10487080.c30
+  context_id: ctx1
+- backed_by:
+  - e7
+  locator:
+    section: Results
+    figure_or_table: Figure 3
+    quote: That is, depression predicted a slower Trail A completion time only at higher levels of LBP (B = 5.72, SE = 2.22,
+      χ2(1) = 36.64, p = 0.010), but not at average (p = 0.12) or low (p = 0.96) LBP.
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Trail A completion time
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: CES-D ≥16 at high LBP
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.01
+    coefficient: 5.72
+    se: 2.22
+    chi_square: 36.64
+  notes: Same-visit conditional contrast. Printed chi-square appears inconsistent with coefficient, SE and p.
+  comparison:
+    type: two_group
+    comparator:
+      label: CES-D <16 at high LBP
+    adjusted_for:
+    - label: Education
+    - label: Treatment type
+    - label: Months since treatment
+    - label: Fatigue
+    - label: BMI
+    - label: Age
+    - label: Visit within study
+  claim_id: PMC10487080.c31
+  context_id: ctx1
+- backed_by:
+  - e7
+  locator:
+    section: Results
+    figure_or_table: Figure 3
+    quote: In contrast, depression predicted a poorer HVLT recall only at average (B = −2.28, SE = 0.72, χ2(1) = 9.92, p =
+      0.002) and low (B = −3.21, SE = 0.96, χ2(1) = 11.18, p = 0.0008), but not high (p = 0.11) LBP.
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: HVLT total recall
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: CES-D ≥16 at low LBP
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.0008
+    coefficient: -3.21
+    se: 0.96
+    chi_square: 11.18
+  notes: Same-visit conditional contrast. High and low correspond to one SD from mean.
+  comparison:
+    type: two_group
+    comparator:
+      label: CES-D <16 at low LBP
+    adjusted_for:
+    - label: Education
+    - label: Treatment type
+    - label: Months since treatment
+    - label: Fatigue
+    - label: BMI
+    - label: Age
+    - label: Visit within study
+  claim_id: PMC10487080.c32
+  context_id: ctx1
+- backed_by:
+  - e7
+  locator:
+    section: Results
+    quote: In contrast, depression predicted a poorer HVLT recall only at average (B = −2.28, SE = 0.72, χ2(1) = 9.92, p =
+      0.002) and low (B = −3.21, SE = 0.96, χ2(1) = 11.18, p = 0.0008), but not high (p = 0.11) LBP.
+  rests_on: text
+  subject:
+    kind: measured_outcome
+    label: HVLT total recall
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: CES-D ≥16 at mean LBP
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.002
+    coefficient: -2.28
+    se: 0.72
+    chi_square: 9.92
+  notes: Same-visit conditional contrast. High and low correspond to one SD from mean.
+  comparison:
+    type: two_group
+    comparator:
+      label: CES-D <16 at mean LBP
+    adjusted_for:
+    - label: Education
+    - label: Treatment type
+    - label: Months since treatment
+    - label: Fatigue
+    - label: BMI
+    - label: Age
+    - label: Visit within study
+  claim_id: PMC10487080.c33
+  context_id: ctx1
+- backed_by:
+  - e7
+  locator:
+    section: Results
+    figure_or_table: Figure 3
+    quote: In contrast, depression predicted a poorer HVLT recall only at average (B = −2.28, SE = 0.72, χ2(1) = 9.92, p =
+      0.002) and low (B = −3.21, SE = 0.96, χ2(1) = 11.18, p = 0.0008), but not high (p = 0.11) LBP.
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: HVLT total recall
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: CES-D ≥16 at high LBP
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.11
+  notes: Same-visit conditional contrast. High and low correspond to one SD from mean.
+  comparison:
+    type: two_group
+    comparator:
+      label: CES-D <16 at high LBP
+    adjusted_for:
+    - label: Education
+    - label: Treatment type
+    - label: Months since treatment
+    - label: Fatigue
+    - label: BMI
+    - label: Age
+    - label: Visit within study
+  claim_id: PMC10487080.c34
+  context_id: ctx1
+- backed_by:
+  - e6
+  locator:
+    section: Results
+    figure_or_table: Figure 2
+    quote: Those who were depressed had more CPT commission errors (B = 4.01, SE = 1.54, χ2(1) = 6.82, p = 0.009), were less
+      able to detect target from non-target stimuli on the CPT (B = 4.66, SE = 1.40, χ2(1) = 11.14, p = 0.0008), were less
+      accurate on the 2-back (B = −0.05, SE = 0.02, χ2(1) = 4.88, p = 0.027), named fewer words on the FAS test (B = −4.33,
+      SE = 1.71, χ2(1) = 6.43, p = 0.011), named marginally fewer animals on the animal-naming test (B = −1.40, SE = 0.85,
+      χ2(1) = 2.72, p = 0.099), recalled fewer words on the HVLT (B = −2.00, SE = 0.67, χ2(1) = 8.90, p = 0.003), were slower
+      on the Trail B test (B = 20.27, SE = 7.05, χ2(1) = 8.26, p = 0.004), and were marginally slower on the Trail A test
+      (B = 3.47, SE = 1.87, χ2(1) = 3.44, p = 0.064) than those who were below the depressive symptom clinical cutoff score
+      (Figure 2).
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: CPT commission errors
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: CES-D ≥16
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.009
+    coefficient: 4.01
+    se: 1.54
+    chi_square: 6.82
+  notes: Higher CPT detectability T-score indicates worse discrimination. Longer trails indicate slower performance. Contrast
+    at mean index.
+  comparison:
+    type: two_group
+    comparator:
+      label: CES-D <16
+    adjusted_for:
+    - label: Education
+    - label: Treatment type
+    - label: Months since treatment
+    - label: Fatigue
+    - label: BMI
+    - label: Age
+    - label: Visit within study
+    - label: Inflammatory index and symptom interaction
+  claim_id: PMC10487080.c35
+  context_id: ctx1
+- backed_by:
+  - e6
+  locator:
+    section: Results
+    figure_or_table: Figure 2
+    quote: Those who were depressed had more CPT commission errors (B = 4.01, SE = 1.54, χ2(1) = 6.82, p = 0.009), were less
+      able to detect target from non-target stimuli on the CPT (B = 4.66, SE = 1.40, χ2(1) = 11.14, p = 0.0008), were less
+      accurate on the 2-back (B = −0.05, SE = 0.02, χ2(1) = 4.88, p = 0.027), named fewer words on the FAS test (B = −4.33,
+      SE = 1.71, χ2(1) = 6.43, p = 0.011), named marginally fewer animals on the animal-naming test (B = −1.40, SE = 0.85,
+      χ2(1) = 2.72, p = 0.099), recalled fewer words on the HVLT (B = −2.00, SE = 0.67, χ2(1) = 8.90, p = 0.003), were slower
+      on the Trail B test (B = 20.27, SE = 7.05, χ2(1) = 8.26, p = 0.004), and were marginally slower on the Trail A test
+      (B = 3.47, SE = 1.87, χ2(1) = 3.44, p = 0.064) than those who were below the depressive symptom clinical cutoff score
+      (Figure 2).
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: CPT detectability T-score
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: CES-D ≥16
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.0008
+    coefficient: 4.66
+    se: 1.4
+    chi_square: 11.14
+  notes: Higher CPT detectability T-score indicates worse discrimination. Longer trails indicate slower performance. Contrast
+    at mean index.
+  comparison:
+    type: two_group
+    comparator:
+      label: CES-D <16
+    adjusted_for:
+    - label: Education
+    - label: Treatment type
+    - label: Months since treatment
+    - label: Fatigue
+    - label: BMI
+    - label: Age
+    - label: Visit within study
+    - label: Inflammatory index and symptom interaction
+  claim_id: PMC10487080.c36
+  context_id: ctx1
+- backed_by:
+  - e6
+  locator:
+    section: Results
+    figure_or_table: Figure 2
+    quote: Those who were depressed had more CPT commission errors (B = 4.01, SE = 1.54, χ2(1) = 6.82, p = 0.009), were less
+      able to detect target from non-target stimuli on the CPT (B = 4.66, SE = 1.40, χ2(1) = 11.14, p = 0.0008), were less
+      accurate on the 2-back (B = −0.05, SE = 0.02, χ2(1) = 4.88, p = 0.027), named fewer words on the FAS test (B = −4.33,
+      SE = 1.71, χ2(1) = 6.43, p = 0.011), named marginally fewer animals on the animal-naming test (B = −1.40, SE = 0.85,
+      χ2(1) = 2.72, p = 0.099), recalled fewer words on the HVLT (B = −2.00, SE = 0.67, χ2(1) = 8.90, p = 0.003), were slower
+      on the Trail B test (B = 20.27, SE = 7.05, χ2(1) = 8.26, p = 0.004), and were marginally slower on the Trail A test
+      (B = 3.47, SE = 1.87, χ2(1) = 3.44, p = 0.064) than those who were below the depressive symptom clinical cutoff score
+      (Figure 2).
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: 2-back accuracy
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: CES-D ≥16
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.027
+    coefficient: -0.05
+    se: 0.02
+    chi_square: 4.88
+  notes: Higher CPT detectability T-score indicates worse discrimination. Longer trails indicate slower performance. Contrast
+    at mean index.
+  comparison:
+    type: two_group
+    comparator:
+      label: CES-D <16
+    adjusted_for:
+    - label: Education
+    - label: Treatment type
+    - label: Months since treatment
+    - label: Fatigue
+    - label: BMI
+    - label: Age
+    - label: Visit within study
+    - label: Inflammatory index and symptom interaction
+  claim_id: PMC10487080.c37
+  context_id: ctx1
+- backed_by:
+  - e6
+  locator:
+    section: Results
+    figure_or_table: Figure 2
+    quote: Those who were depressed had more CPT commission errors (B = 4.01, SE = 1.54, χ2(1) = 6.82, p = 0.009), were less
+      able to detect target from non-target stimuli on the CPT (B = 4.66, SE = 1.40, χ2(1) = 11.14, p = 0.0008), were less
+      accurate on the 2-back (B = −0.05, SE = 0.02, χ2(1) = 4.88, p = 0.027), named fewer words on the FAS test (B = −4.33,
+      SE = 1.71, χ2(1) = 6.43, p = 0.011), named marginally fewer animals on the animal-naming test (B = −1.40, SE = 0.85,
+      χ2(1) = 2.72, p = 0.099), recalled fewer words on the HVLT (B = −2.00, SE = 0.67, χ2(1) = 8.90, p = 0.003), were slower
+      on the Trail B test (B = 20.27, SE = 7.05, χ2(1) = 8.26, p = 0.004), and were marginally slower on the Trail A test
+      (B = 3.47, SE = 1.87, χ2(1) = 3.44, p = 0.064) than those who were below the depressive symptom clinical cutoff score
+      (Figure 2).
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: FAS words
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: CES-D ≥16
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.011
+    coefficient: -4.33
+    se: 1.71
+    chi_square: 6.43
+  notes: Higher CPT detectability T-score indicates worse discrimination. Longer trails indicate slower performance. Contrast
+    at mean index.
+  comparison:
+    type: two_group
+    comparator:
+      label: CES-D <16
+    adjusted_for:
+    - label: Education
+    - label: Treatment type
+    - label: Months since treatment
+    - label: Fatigue
+    - label: BMI
+    - label: Age
+    - label: Visit within study
+    - label: Inflammatory index and symptom interaction
+  claim_id: PMC10487080.c38
+  context_id: ctx1
+- backed_by:
+  - e6
+  locator:
+    section: Results
+    figure_or_table: Figure 2
+    quote: Those who were depressed had more CPT commission errors (B = 4.01, SE = 1.54, χ2(1) = 6.82, p = 0.009), were less
+      able to detect target from non-target stimuli on the CPT (B = 4.66, SE = 1.40, χ2(1) = 11.14, p = 0.0008), were less
+      accurate on the 2-back (B = −0.05, SE = 0.02, χ2(1) = 4.88, p = 0.027), named fewer words on the FAS test (B = −4.33,
+      SE = 1.71, χ2(1) = 6.43, p = 0.011), named marginally fewer animals on the animal-naming test (B = −1.40, SE = 0.85,
+      χ2(1) = 2.72, p = 0.099), recalled fewer words on the HVLT (B = −2.00, SE = 0.67, χ2(1) = 8.90, p = 0.003), were slower
+      on the Trail B test (B = 20.27, SE = 7.05, χ2(1) = 8.26, p = 0.004), and were marginally slower on the Trail A test
+      (B = 3.47, SE = 1.87, χ2(1) = 3.44, p = 0.064) than those who were below the depressive symptom clinical cutoff score
+      (Figure 2).
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Animals named
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: CES-D ≥16
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.099
+    coefficient: -1.4
+    se: 0.85
+    chi_square: 2.72
+  notes: Higher CPT detectability T-score indicates worse discrimination. Longer trails indicate slower performance. Contrast
+    at mean index.
+  comparison:
+    type: two_group
+    comparator:
+      label: CES-D <16
+    adjusted_for:
+    - label: Education
+    - label: Treatment type
+    - label: Months since treatment
+    - label: Fatigue
+    - label: BMI
+    - label: Age
+    - label: Visit within study
+    - label: Inflammatory index and symptom interaction
+  claim_id: PMC10487080.c39
+  context_id: ctx1
+- backed_by:
+  - e6
+  locator:
+    section: Results
+    figure_or_table: Figure 2
+    quote: Those who were depressed had more CPT commission errors (B = 4.01, SE = 1.54, χ2(1) = 6.82, p = 0.009), were less
+      able to detect target from non-target stimuli on the CPT (B = 4.66, SE = 1.40, χ2(1) = 11.14, p = 0.0008), were less
+      accurate on the 2-back (B = −0.05, SE = 0.02, χ2(1) = 4.88, p = 0.027), named fewer words on the FAS test (B = −4.33,
+      SE = 1.71, χ2(1) = 6.43, p = 0.011), named marginally fewer animals on the animal-naming test (B = −1.40, SE = 0.85,
+      χ2(1) = 2.72, p = 0.099), recalled fewer words on the HVLT (B = −2.00, SE = 0.67, χ2(1) = 8.90, p = 0.003), were slower
+      on the Trail B test (B = 20.27, SE = 7.05, χ2(1) = 8.26, p = 0.004), and were marginally slower on the Trail A test
+      (B = 3.47, SE = 1.87, χ2(1) = 3.44, p = 0.064) than those who were below the depressive symptom clinical cutoff score
+      (Figure 2).
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Trail B completion time
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: CES-D ≥16
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.004
+    coefficient: 20.27
+    se: 7.05
+    chi_square: 8.26
+  notes: Higher CPT detectability T-score indicates worse discrimination. Longer trails indicate slower performance. Contrast
+    at mean index.
+  comparison:
+    type: two_group
+    comparator:
+      label: CES-D <16
+    adjusted_for:
+    - label: Education
+    - label: Treatment type
+    - label: Months since treatment
+    - label: Fatigue
+    - label: BMI
+    - label: Age
+    - label: Visit within study
+    - label: Inflammatory index and symptom interaction
+  claim_id: PMC10487080.c40
+  context_id: ctx1
+- backed_by:
+  - e6
+  locator:
+    section: Results
+    figure_or_table: Figure 2
+    quote: Those who were depressed had more CPT commission errors (B = 4.01, SE = 1.54, χ2(1) = 6.82, p = 0.009), were less
+      able to detect target from non-target stimuli on the CPT (B = 4.66, SE = 1.40, χ2(1) = 11.14, p = 0.0008), were less
+      accurate on the 2-back (B = −0.05, SE = 0.02, χ2(1) = 4.88, p = 0.027), named fewer words on the FAS test (B = −4.33,
+      SE = 1.71, χ2(1) = 6.43, p = 0.011), named marginally fewer animals on the animal-naming test (B = −1.40, SE = 0.85,
+      χ2(1) = 2.72, p = 0.099), recalled fewer words on the HVLT (B = −2.00, SE = 0.67, χ2(1) = 8.90, p = 0.003), were slower
+      on the Trail B test (B = 20.27, SE = 7.05, χ2(1) = 8.26, p = 0.004), and were marginally slower on the Trail A test
+      (B = 3.47, SE = 1.87, χ2(1) = 3.44, p = 0.064) than those who were below the depressive symptom clinical cutoff score
+      (Figure 2).
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Trail A completion time
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: CES-D ≥16
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.064
+    coefficient: 3.47
+    se: 1.87
+    chi_square: 3.44
+  notes: Higher CPT detectability T-score indicates worse discrimination. Longer trails indicate slower performance. Contrast
+    at mean index.
+  comparison:
+    type: two_group
+    comparator:
+      label: CES-D <16
+    adjusted_for:
+    - label: Education
+    - label: Treatment type
+    - label: Months since treatment
+    - label: Fatigue
+    - label: BMI
+    - label: Age
+    - label: Visit within study
+    - label: Inflammatory index and symptom interaction
+  claim_id: PMC10487080.c41
+  context_id: ctx1
+- backed_by:
+  - e6
+  locator:
+    section: Results
+    figure_or_table: Table 7
+    quote: Neither depression (ps > 0.11) nor inflammation (ps > 0.17) independently predicted performance on any other neuropsychological
+      test, except that those who were more inflamed named marginally fewer animals (B = −0.88, SE = 0.52, χ2(1) = 2.91, p
+      = 0.088) and were marginally less accurate on the 2-back (B = −0.03, SE = 0.014, χ2(1) = 3.30, p = 0.069).
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Animals named
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Inflammatory index
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.088
+    coefficient: -0.88
+    se: 0.52
+    chi_square: 2.91
+  notes: Marginal only, alpha 0.05.
+  comparison:
+    type: continuous
+    adjusted_for:
+    - label: Education
+    - label: Treatment type
+    - label: Months since treatment
+    - label: Fatigue
+    - label: BMI
+    - label: Age
+    - label: Visit within study
+    - label: Inflammatory index and symptom interaction
+  claim_id: PMC10487080.c42
+  context_id: ctx1
+- backed_by:
+  - e6
+  locator:
+    section: Results
+    quote: In terms of main effects, CRP, unlike the inflammatory index, did not marginally predict animal naming (p = 0.11)
+      or 2-back accuracy (p = 0.25), but the other results were similar.
+  rests_on: text
+  subject:
+    kind: measured_outcome
+    label: Animals named
+  predicate: not_associated_with
+  object:
+    kind: protein
+    label: C-reactive protein (CRP)
+    id: ENSG00000132693
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.11
+  notes: Log CRP substituted for index.
+  comparison:
+    type: continuous
+    adjusted_for:
+    - label: Education
+    - label: Treatment type
+    - label: Months since treatment
+    - label: Fatigue
+    - label: BMI
+    - label: Age
+    - label: Visit within study
+    - label: CRP and symptom interaction
+  claim_id: PMC10487080.c43
+  context_id: ctx1
+- backed_by:
+  - e6
+  locator:
+    section: Results
+    figure_or_table: Table 7
+    quote: Neither depression (ps > 0.11) nor inflammation (ps > 0.17) independently predicted performance on any other neuropsychological
+      test, except that those who were more inflamed named marginally fewer animals (B = −0.88, SE = 0.52, χ2(1) = 2.91, p
+      = 0.088) and were marginally less accurate on the 2-back (B = −0.03, SE = 0.014, χ2(1) = 3.30, p = 0.069).
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: 2-back accuracy
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Inflammatory index
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.069
+    coefficient: -0.03
+    se: 0.014
+    chi_square: 3.3
+  notes: Marginal only, alpha 0.05.
+  comparison:
+    type: continuous
+    adjusted_for:
+    - label: Education
+    - label: Treatment type
+    - label: Months since treatment
+    - label: Fatigue
+    - label: BMI
+    - label: Age
+    - label: Visit within study
+    - label: Inflammatory index and symptom interaction
+  claim_id: PMC10487080.c44
+  context_id: ctx1
+- backed_by:
+  - e6
+  locator:
+    section: Results
+    quote: In terms of main effects, CRP, unlike the inflammatory index, did not marginally predict animal naming (p = 0.11)
+      or 2-back accuracy (p = 0.25), but the other results were similar.
+  rests_on: text
+  subject:
+    kind: measured_outcome
+    label: 2-back accuracy
+  predicate: not_associated_with
+  object:
+    kind: protein
+    label: C-reactive protein (CRP)
+    id: ENSG00000132693
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.25
+  notes: Log CRP substituted for index.
+  comparison:
+    type: continuous
+    adjusted_for:
+    - label: Education
+    - label: Treatment type
+    - label: Months since treatment
+    - label: Fatigue
+    - label: BMI
+    - label: Age
+    - label: Visit within study
+    - label: CRP and symptom interaction
+  claim_id: PMC10487080.c45
+  context_id: ctx1
+- backed_by:
+  - e7
+  locator:
+    section: Results
+    figure_or_table: Table 7
+    quote: Also, in the same models, those with greater intestinal permeability had a slower response time on the 2-back (B
+      = 22.11, SE = 9.14, χ2(1) = 5.85, p = 0.016), slower Trail A completion time (B = 2.05, SE = 0.91, χ2(1) = 5.07, p =
+      0.024), marginally lower HVLT percent retained (B = −2.98, SE = 1.63, χ2(1) = 3.36, p = 0.067), and marginally poorer
+      HVLT recognition (B = −0.11, SE = 0.07, χ2(1) = 2.85, p = 0.092).
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: 2-back response time
+  predicate: positively_associated_with
+  object:
+    kind: protein
+    label: Lipopolysaccharide binding protein (LBP)
+    id: ENSG00000129988
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.016
+    coefficient: 22.11
+    se: 9.14
+    chi_square: 5.85
+  notes: LBP is a proxy. Specificity for psychomotor slowing remains an open question.
+  comparison:
+    type: continuous
+    adjusted_for:
+    - label: Education
+    - label: Treatment type
+    - label: Months since treatment
+    - label: Fatigue
+    - label: BMI
+    - label: Age
+    - label: Visit within study
+    - label: LBP and symptom interaction
+  claim_id: PMC10487080.c46
+  context_id: ctx1
+- backed_by:
+  - e7
+  locator:
+    section: Results
+    figure_or_table: Table 7
+    quote: Also, in the same models, those with greater intestinal permeability had a slower response time on the 2-back (B
+      = 22.11, SE = 9.14, χ2(1) = 5.85, p = 0.016), slower Trail A completion time (B = 2.05, SE = 0.91, χ2(1) = 5.07, p =
+      0.024), marginally lower HVLT percent retained (B = −2.98, SE = 1.63, χ2(1) = 3.36, p = 0.067), and marginally poorer
+      HVLT recognition (B = −0.11, SE = 0.07, χ2(1) = 2.85, p = 0.092).
+  rests_on: both
+  subject:
+    kind: protein
+    label: Lipopolysaccharide binding protein (LBP)
+    id: ENSG00000129988
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: Trail A completion time
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.024
+    coefficient: 2.05
+    se: 0.91
+    chi_square: 5.07
+  notes: LBP is a proxy. Specificity for psychomotor slowing remains an open question.
+  comparison:
+    type: continuous
+    adjusted_for:
+    - label: Education
+    - label: Treatment type
+    - label: Months since treatment
+    - label: Fatigue
+    - label: BMI
+    - label: Age
+    - label: Visit within study
+    - label: LBP and symptom interaction
+  claim_id: PMC10487080.c47
+  context_id: ctx1
+- backed_by:
+  - e7
+  locator:
+    section: Results
+    figure_or_table: Table 7
+    quote: Also, in the same models, those with greater intestinal permeability had a slower response time on the 2-back (B
+      = 22.11, SE = 9.14, χ2(1) = 5.85, p = 0.016), slower Trail A completion time (B = 2.05, SE = 0.91, χ2(1) = 5.07, p =
+      0.024), marginally lower HVLT percent retained (B = −2.98, SE = 1.63, χ2(1) = 3.36, p = 0.067), and marginally poorer
+      HVLT recognition (B = −0.11, SE = 0.07, χ2(1) = 2.85, p = 0.092).
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: HVLT percent retained
+  predicate: not_associated_with
+  object:
+    kind: protein
+    label: Lipopolysaccharide binding protein (LBP)
+    id: ENSG00000129988
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.067
+    coefficient: -2.98
+    se: 1.63
+    chi_square: 3.36
+  notes: LBP is a proxy. Specificity for psychomotor slowing remains an open question.
+  comparison:
+    type: continuous
+    adjusted_for:
+    - label: Education
+    - label: Treatment type
+    - label: Months since treatment
+    - label: Fatigue
+    - label: BMI
+    - label: Age
+    - label: Visit within study
+    - label: LBP and symptom interaction
+  claim_id: PMC10487080.c48
+  context_id: ctx1
+- backed_by:
+  - e7
+  locator:
+    section: Results
+    figure_or_table: Table 7
+    quote: Also, in the same models, those with greater intestinal permeability had a slower response time on the 2-back (B
+      = 22.11, SE = 9.14, χ2(1) = 5.85, p = 0.016), slower Trail A completion time (B = 2.05, SE = 0.91, χ2(1) = 5.07, p =
+      0.024), marginally lower HVLT percent retained (B = −2.98, SE = 1.63, χ2(1) = 3.36, p = 0.067), and marginally poorer
+      HVLT recognition (B = −0.11, SE = 0.07, χ2(1) = 2.85, p = 0.092).
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: HVLT recognition
+  predicate: not_associated_with
+  object:
+    kind: protein
+    label: Lipopolysaccharide binding protein (LBP)
+    id: ENSG00000129988
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.092
+    coefficient: -0.11
+    se: 0.07
+    chi_square: 2.85
+  notes: LBP is a proxy. Specificity for psychomotor slowing remains an open question.
+  comparison:
+    type: continuous
+    adjusted_for:
+    - label: Education
+    - label: Treatment type
+    - label: Months since treatment
+    - label: Fatigue
+    - label: BMI
+    - label: Age
+    - label: Visit within study
+    - label: LBP and symptom interaction
+  claim_id: PMC10487080.c49
+  context_id: ctx1
+- backed_by:
+  - e6
+  locator:
+    section: Results
+    quote: Neither depression (ps > 0.11) nor inflammation (ps > 0.17) independently predicted performance on any other neuropsychological
+      test, except that those who were more inflamed named marginally fewer animals (B = −0.88, SE = 0.52, χ2(1) = 2.91, p
+      = 0.088) and were marginally less accurate on the 2-back (B = −0.03, SE = 0.014, χ2(1) = 3.30, p = 0.069).
+  rests_on: text
+  subject:
+    kind: other
+    label: Elevated depressive symptoms
+    description: CPT omissions and hit latency, 1-back accuracy and latency, 2-back latency, HVLT recognition and retention
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Remaining objective outcomes
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value:
+      value: 0.11
+      relation: above
+  notes: Remaining main effects reported collectively for CPT omissions and hit latency, 1-back accuracy and latency, 2-back
+    latency, HVLT recognition and retention.
+  comparison:
+    type: multi_level
+    adjusted_for:
+    - label: Education
+    - label: Treatment type
+    - label: Months since treatment
+    - label: Fatigue
+    - label: BMI
+    - label: Age
+    - label: Visit within study
+    - label: Inflammatory index and symptom interaction
+  claim_id: PMC10487080.c50
+  context_id: ctx1
+- backed_by:
+  - e6
+  locator:
+    section: Results
+    quote: Neither depression (ps > 0.11) nor inflammation (ps > 0.17) independently predicted performance on any other neuropsychological
+      test, except that those who were more inflamed named marginally fewer animals (B = −0.88, SE = 0.52, χ2(1) = 2.91, p
+      = 0.088) and were marginally less accurate on the 2-back (B = −0.03, SE = 0.014, χ2(1) = 3.30, p = 0.069).
+  rests_on: text
+  subject:
+    kind: other
+    label: Inflammatory index
+    description: FAS, CPT, 1-back, 2-back latency, HVLT, Trails A and B
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Remaining objective outcomes
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value:
+      value: 0.17
+      relation: above
+  notes: Remaining main effects reported collectively for FAS, CPT, 1-back, 2-back latency, HVLT, Trails A and B.
+  comparison:
+    type: multi_level
+    adjusted_for:
+    - label: Education
+    - label: Treatment type
+    - label: Months since treatment
+    - label: Fatigue
+    - label: BMI
+    - label: Age
+    - label: Visit within study
+    - label: Inflammatory index and symptom interaction
+  claim_id: PMC10487080.c51
+  context_id: ctx1
+- backed_by:
+  - e7
+  locator:
+    section: Results
+    quote: Intestinal permeability did not have a direct relationship with any other objective outcome (ps > 0.10).
+  rests_on: text
+  subject:
+    kind: protein
+    label: Lipopolysaccharide binding protein (LBP)
+    id: ENSG00000129988
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Remaining objective outcomes
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value:
+      value: 0.1
+      relation: above
+  notes: Remaining main effects reported collectively for Animal naming, FAS, CPT, 1-back, 2-back accuracy, HVLT total recall
+    and Trail B.
+  comparison:
+    type: multi_level
+    adjusted_for:
+    - label: Education
+    - label: Treatment type
+    - label: Months since treatment
+    - label: Fatigue
+    - label: BMI
+    - label: Age
+    - label: Visit within study
+    - label: LBP and symptom interaction
+  claim_id: PMC10487080.c52
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Methods
+    quote: Compared to those who did not have data to be included in at least one model (n = 16), the included participants
+      (n = 613) received different cancer treatment regimens (p = 0.03) and were less likely to take antidepressants (p =
+      0.04); excluded participants did not differ from included participants on any other variables of interest (ps > 0.06).
+  rests_on: text
+  subject:
+    kind: measured_outcome
+    label: Cancer treatment distribution
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Included participants
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.03
+    n_included: 613
+    n_excluded: 16
+  notes: Selection contrast. Other variables collectively nonsignificant with p above .06.
+  comparison:
+    type: two_group
+    comparator:
+      label: Excluded participants
+  claim_id: PMC10487080.c53
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Methods
+    quote: Compared to those who did not have data to be included in at least one model (n = 16), the included participants
+      (n = 613) received different cancer treatment regimens (p = 0.03) and were less likely to take antidepressants (p =
+      0.04); excluded participants did not differ from included participants on any other variables of interest (ps > 0.06).
+  rests_on: text
+  subject:
+    kind: measured_outcome
+    label: Antidepressant use
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Included participants
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.04
+    n_included: 613
+    n_excluded: 16
+  notes: Selection contrast. Other variables collectively nonsignificant with p above .06.
+  comparison:
+    type: two_group
+    comparator:
+      label: Excluded participants
+  claim_id: PMC10487080.c54
+  context_id: ctx1
+discrepancies:
+- discrepancy_id: PMC10487080.d01
+  kind: within_paper
+  statements:
+  - locator:
+      section: Methods
+    quote: In sum, data from 1015 study visits were used in the current study.
+  - locator:
+      section: Results
+      figure_or_table: Table 5
+    quote: Study 1 (n = 435 Visits) Study 2 (n = 266 Visits) Study 3 (n = 162 Visits) Study 4 (n = 252 Visits) Total (n =
+      1116 Visits)
+  claim_ids:
+  - PMC10487080.c04
+- discrepancy_id: PMC10487080.d02
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: Out of the 1152 CRP observations across studies, 27 of them were above 20 mg/L, 4 were above 50 mg/L, and 1 was
+      above 100 mg/L.
+  - locator:
+      section: Results
+      figure_or_table: Table 5
+    quote: Study 1 (n = 435 Visits) Study 2 (n = 266 Visits) Study 3 (n = 162 Visits) Study 4 (n = 252 Visits) Total (n =
+      1116 Visits)
+  claim_ids:
+  - PMC10487080.c04

@@ -1,0 +1,1656 @@
+schema_version: '0.4'
+paper_id: PMC13711876
+claims:
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: The analytic cohort included 411 breast cancer survivors. Of these, 128 (31.1%) were classified as participants
+      with high psychosocial service use and 283 (68.9%) as participants with lower psychosocial service use.
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: High psychosocial service use
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Survey participants
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    numerator: 128
+    denominator: 411
+    percent: 31.1
+    lower_use: 283
+  notes: 17–27 distinct domains. Measures breadth, not a clinical need threshold. 582 of 993 submissions excluded.
+  claim_id: PMC13711876.c01
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table S1
+    quote: Supplementary analyses demonstrated that model-predicted risk remained moderately associated with the original
+      non-dichotomized psychosocial service-use score (Supplementary Table S1), suggesting that the risk stratification framework
+      retained meaningful information from the underlying count-based outcome despite dichotomization.
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Service-use score
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Survey participants
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    mean: 13.19
+    sd: 6.76
+    median: 12
+    q1: 8
+    q3: 18
+    minimum: 0
+    maximum: 27
+  claim_id: PMC13711876.c02
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Years since diagnosis, mean (SD) 2.9 (3.1) 3.6 (3.2)
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Years since diagnosis
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: High use
+  direction: decrease
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    high: 2.9
+    lower: 3.6
+  notes: Descriptive group comparison only. Age was similar and stage often unspecified.
+  comparison:
+    type: two_group
+    comparator:
+      label: Lower use
+  claim_id: PMC13711876.c03
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: ≥ 1 comorbidity, n (%) 45 (35.2) 90 (31.8)
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Comorbidity percentage
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: High use
+  direction: increase
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    high: 35.2
+    lower: 31.8
+  notes: Descriptive group comparison only. Age was similar and stage often unspecified.
+  comparison:
+    type: two_group
+    comparator:
+      label: Lower use
+  claim_id: PMC13711876.c04
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Income - Below average, n (%) 57 (44.5) 62 (21.9)
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Below-average income percentage
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: High use
+  direction: increase
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    high: 44.5
+    lower: 21.9
+  notes: Descriptive group comparison only. Age was similar and stage often unspecified.
+  comparison:
+    type: two_group
+    comparator:
+      label: Lower use
+  claim_id: PMC13711876.c05
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure S1
+    quote: Using 5-fold cross-validation, the area under the receiver operating characteristic curve (AUC) was 0.675.
+  rests_on: both
+  claim_kind: method_performance
+  method:
+    kind: method
+    label: Demographic and clinical ridge model
+  task:
+    label: Concurrent high-use classification
+  comparison_outcome: standalone
+  metrics:
+  - name: auc
+    higher_is_better: true
+    method_value: 0.675
+  significance: not_reported
+  evaluation_split: cross_validation
+  notes: Stratified five-fold validation. Calibration deciles in S2 show some overprediction at upper risk. Bootstrap slope
+    about 0.89 and intercept about −0.07.
+  claim_id: PMC13711876.c06
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Figure 2 and Figure 3
+    quote: 'The expanded model achieved a cross-validated AUC of 0.748 and a bootstrap median AUC of 0.778 (95% CI: 0.763-0.785).'
+  rests_on: both
+  claim_kind: method_performance
+  method:
+    kind: method
+    label: Ridge model with distress index
+  task:
+    label: Concurrent high-use classification
+  comparison_outcome: outperforms
+  metrics:
+  - name: auc
+    higher_is_better: true
+    method_value: 0.748
+    comparator_value: 0.675
+  significance: not_reported
+  evaluation_split: cross_validation
+  notes: Five folds. Authors describe improved calibration but deviations persist by decile. No external assessment.
+  comparator:
+    kind: method
+    label: Demographic and clinical ridge model
+  claim_id: PMC13711876.c07
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    quote: 'Bootstrap internal validation yielded a median AUC of 0.706 (95% CI: 0.687-0.715).'
+  rests_on: text
+  claim_kind: method_performance
+  method:
+    kind: method
+    label: Demographic and clinical ridge model
+  task:
+    label: Concurrent high-use classification
+  comparison_outcome: standalone
+  metrics:
+  - name: median_auc
+    higher_is_better: true
+    method_value: 0.706
+    uncertainty:
+      ci:
+        low: 0.687
+        high: 0.715
+        level: 95
+  significance: not_reported
+  evaluation_split: authors_own_data
+  notes: Bootstrap validation with 500 resamples.
+  claim_id: PMC13711876.c08
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    quote: 'The expanded model achieved a cross-validated AUC of 0.748 and a bootstrap median AUC of 0.778 (95% CI: 0.763-0.785).'
+  rests_on: text
+  claim_kind: method_performance
+  method:
+    kind: method
+    label: Ridge model with distress index
+  task:
+    label: Concurrent high-use classification
+  comparison_outcome: standalone
+  metrics:
+  - name: median_auc
+    higher_is_better: true
+    method_value: 0.778
+    uncertainty:
+      ci:
+        low: 0.763
+        high: 0.785
+        level: 95
+  significance: not_reported
+  evaluation_split: authors_own_data
+  notes: Bootstrap validation with 500 resamples.
+  claim_id: PMC13711876.c09
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    quote: The Brier score improved to 0.180, indicating better overall classification performance compared with the base
+      model.
+  rests_on: text
+  claim_kind: method_performance
+  method:
+    kind: method
+    label: Ridge model with distress index
+  task:
+    label: Concurrent high-use classification
+  comparison_outcome: outperforms
+  metrics:
+  - name: brier_score
+    higher_is_better: false
+    method_value: 0.18
+    comparator_value: 0.196
+  significance: not_reported
+  evaluation_split: authors_own_data
+  notes: Overall classification error. Separate from bootstrap discrimination.
+  comparator:
+    kind: method
+    label: Demographic and clinical ridge model
+  claim_id: PMC13711876.c10
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table S1
+    quote: Supplementary analyses demonstrated that model-predicted risk remained moderately associated with the original
+      non-dichotomized psychosocial service-use score (Supplementary Table S1), suggesting that the risk stratification framework
+      retained meaningful information from the underlying count-based outcome despite dichotomization.
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Predicted risk
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: Service-use score
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    spearman_r: 0.446
+  notes: Out-of-fold risk versus original count.
+  comparison:
+    type: continuous
+  claim_id: PMC13711876.c11
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Distress index, per unit - 2.58 (1.90-3.49) < 0.001
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: High psychosocial service use
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Distress index one unit higher
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    odds_ratio: 2.58
+    ci:
+      low: 1.9
+      high: 3.49
+      level: 95
+  notes: Unpenalized association. Self-reported stage and income. Temporal ordering unresolved.
+  comparison:
+    type: two_group
+    comparator:
+      label: One unit lower
+    adjusted_for:
+    - label: Years since diagnosis
+    - label: Age
+    - label: Comorbidity
+    - label: Employment
+    - label: Income
+    - label: Disease stage
+  claim_id: PMC13711876.c12
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Years since diagnosis, per year - 0.91 (0.84-0.99) 0.029
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: High psychosocial service use
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: One more year since diagnosis
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.029
+    odds_ratio: 0.91
+    ci:
+      low: 0.84
+      high: 0.99
+      level: 95
+  notes: Unpenalized association. Self-reported stage and income. Temporal ordering unresolved.
+  comparison:
+    type: two_group
+    comparator:
+      label: One year earlier
+    adjusted_for:
+    - label: Distress index
+    - label: Age
+    - label: Comorbidity
+    - label: Employment
+    - label: Income
+    - label: Disease stage
+  claim_id: PMC13711876.c13
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Age, per year - 1.02 (0.99-1.04) 0.195
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: High psychosocial service use
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: One year older
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.195
+    odds_ratio: 1.02
+    ci:
+      low: 0.99
+      high: 1.04
+      level: 95
+  notes: Unpenalized association. Self-reported stage and income. Temporal ordering unresolved.
+  comparison:
+    type: two_group
+    comparator:
+      label: One year younger
+    adjusted_for:
+    - label: Distress index
+    - label: Years since diagnosis
+    - label: Comorbidity
+    - label: Employment
+    - label: Income
+    - label: Disease stage
+  claim_id: PMC13711876.c14
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: ≥ 1 comorbidity No comorbidity 0.73 (0.42-1.26) 0.259
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: High psychosocial service use
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: One or more comorbidities
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.259
+    odds_ratio: 0.73
+    ci:
+      low: 0.42
+      high: 1.26
+      level: 95
+  notes: Unpenalized association. Self-reported stage and income. Temporal ordering unresolved.
+  comparison:
+    type: two_group
+    comparator:
+      label: None
+    adjusted_for:
+    - label: Distress index
+    - label: Years since diagnosis
+    - label: Age
+    - label: Employment
+    - label: Income
+    - label: Disease stage
+  claim_id: PMC13711876.c15
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Employed Not employed 0.88 (0.52-1.50) 0.644
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: High psychosocial service use
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Employed
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.644
+    odds_ratio: 0.88
+    ci:
+      low: 0.52
+      high: 1.5
+      level: 95
+  notes: Unpenalized association. Self-reported stage and income. Temporal ordering unresolved.
+  comparison:
+    type: two_group
+    comparator:
+      label: Not employed
+    adjusted_for:
+    - label: Distress index
+    - label: Years since diagnosis
+    - label: Age
+    - label: Comorbidity
+    - label: Income
+    - label: Disease stage
+  claim_id: PMC13711876.c16
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Income - Below average Above average 4.19 (2.21-7.96) < 0.001
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: High psychosocial service use
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Below average income
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    odds_ratio: 4.19
+    ci:
+      low: 2.21
+      high: 7.96
+      level: 95
+  notes: Unpenalized association. Self-reported stage and income. Temporal ordering unresolved.
+  comparison:
+    type: two_group
+    comparator:
+      label: Above average
+    adjusted_for:
+    - label: Distress index
+    - label: Years since diagnosis
+    - label: Age
+    - label: Comorbidity
+    - label: Employment
+    - label: Disease stage
+  claim_id: PMC13711876.c17
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Income - Average Above average 1.42 (0.73-2.75) 0.302
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: High psychosocial service use
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Average income
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.302
+    odds_ratio: 1.42
+    ci:
+      low: 0.73
+      high: 2.75
+      level: 95
+  notes: Unpenalized association. Self-reported stage and income. Temporal ordering unresolved.
+  comparison:
+    type: two_group
+    comparator:
+      label: Above average
+    adjusted_for:
+    - label: Distress index
+    - label: Years since diagnosis
+    - label: Age
+    - label: Comorbidity
+    - label: Employment
+    - label: Disease stage
+  claim_id: PMC13711876.c18
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Income - Prefer not to answer Above average 6.52 (2.16-19.64) < 0.001
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: High psychosocial service use
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Income undisclosed
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    odds_ratio: 6.52
+    ci:
+      low: 2.16
+      high: 19.64
+      level: 95
+  notes: Unpenalized association. Self-reported stage and income. Temporal ordering unresolved.
+  comparison:
+    type: two_group
+    comparator:
+      label: Above average
+    adjusted_for:
+    - label: Distress index
+    - label: Years since diagnosis
+    - label: Age
+    - label: Comorbidity
+    - label: Employment
+    - label: Disease stage
+  claim_id: PMC13711876.c19
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Metastatic stage Early/DCIS-III 0.39 (0.13-1.11) 0.078
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: High psychosocial service use
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Metastatic
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.078
+    odds_ratio: 0.39
+    ci:
+      low: 0.13
+      high: 1.11
+      level: 95
+  notes: Unpenalized association. Self-reported stage and income. Temporal ordering unresolved.
+  comparison:
+    type: two_group
+    comparator:
+      label: DCIS–III
+    adjusted_for:
+    - label: Distress index
+    - label: Years since diagnosis
+    - label: Age
+    - label: Comorbidity
+    - label: Employment
+    - label: Income
+  claim_id: PMC13711876.c20
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Survivor/unknown stage Early/DCIS-III 0.33 (0.19-0.57) < 0.001
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: High psychosocial service use
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Survivor or unknown stage
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    odds_ratio: 0.33
+    ci:
+      low: 0.19
+      high: 0.57
+      level: 95
+  notes: Unpenalized association. Self-reported stage and income. Temporal ordering unresolved.
+  comparison:
+    type: two_group
+    comparator:
+      label: DCIS–III
+    adjusted_for:
+    - label: Distress index
+    - label: Years since diagnosis
+    - label: Age
+    - label: Comorbidity
+    - label: Employment
+    - label: Income
+  claim_id: PMC13711876.c21
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table S2
+    quote: Under a strategy targeting the highest-risk 20% of participants, the expanded model achieved higher sensitivity
+      and positive predictive value than the base model, indicating more efficient concentration of outreach efforts among
+      women most likely to engage intensively with psychosocial support services.
+  rests_on: both
+  claim_kind: method_performance
+  method:
+    kind: method
+    label: Ridge model with distress index
+  task:
+    label: Outreach to top 20 percent
+  comparison_outcome: outperforms
+  metrics:
+  - name: sensitivity
+    higher_is_better: true
+    method_value: 0.391
+    comparator_value: 0.328
+  - name: specificity
+    higher_is_better: true
+    method_value: 0.883
+    comparator_value: 0.855
+  - name: ppv
+    higher_is_better: true
+    method_value: 0.602
+    comparator_value: 0.506
+  - name: npv
+    higher_is_better: true
+    method_value: 0.762
+    comparator_value: 0.738
+  significance: not_reported
+  evaluation_split: cross_validation
+  notes: Simulated out-of-fold outreach. More selective targeting misses more high-use participants.
+  comparator:
+    kind: method
+    label: Demographic and clinical ridge model
+  claim_id: PMC13711876.c22
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table S2
+    quote: Similar improvements were observed under the more restrictive top 10% targeting strategy, where incorporation of
+      distress burden further increased positive predictive value while maintaining high specificity.
+  rests_on: both
+  claim_kind: method_performance
+  method:
+    kind: method
+    label: Ridge model with distress index
+  task:
+    label: Outreach to top 10 percent
+  comparison_outcome: outperforms
+  metrics:
+  - name: sensitivity
+    higher_is_better: true
+    method_value: 0.227
+    comparator_value: 0.195
+  - name: specificity
+    higher_is_better: true
+    method_value: 0.954
+    comparator_value: 0.94
+  - name: ppv
+    higher_is_better: true
+    method_value: 0.69
+    comparator_value: 0.595
+  - name: npv
+    higher_is_better: true
+    method_value: 0.732
+    comparator_value: 0.721
+  significance: not_reported
+  evaluation_split: cross_validation
+  notes: Simulated out-of-fold outreach. More selective targeting misses more high-use participants.
+  comparator:
+    kind: method
+    label: Demographic and clinical ridge model
+  claim_id: PMC13711876.c23
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table S6A
+    quote: Targeting the highest-risk 30%, 40%, and 50% of participants captured approximately 52%, 61%, and 73% of high-intensity
+      psychosocial service users, respectively (Supplementary Table S6).
+  rests_on: both
+  claim_kind: method_performance
+  method:
+    kind: method
+    label: Ridge model with distress index
+  task:
+    label: Outreach to top 30 percent
+  comparison_outcome: standalone
+  metrics:
+  - name: sensitivity
+    higher_is_better: true
+    method_value: 0.523
+  - name: ppv
+    higher_is_better: true
+    method_value: 0.54
+  - name: npv
+    higher_is_better: true
+    method_value: 0.787
+  significance: not_reported
+  evaluation_split: cross_validation
+  notes: 67 high-use participants captured among 124 targeted.
+  claim_id: PMC13711876.c24
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table S6A
+    quote: Targeting the highest-risk 30%, 40%, and 50% of participants captured approximately 52%, 61%, and 73% of high-intensity
+      psychosocial service users, respectively (Supplementary Table S6).
+  rests_on: both
+  claim_kind: method_performance
+  method:
+    kind: method
+    label: Ridge model with distress index
+  task:
+    label: Outreach to top 40 percent
+  comparison_outcome: standalone
+  metrics:
+  - name: sensitivity
+    higher_is_better: true
+    method_value: 0.609
+  - name: ppv
+    higher_is_better: true
+    method_value: 0.473
+  - name: npv
+    higher_is_better: true
+    method_value: 0.797
+  significance: not_reported
+  evaluation_split: cross_validation
+  notes: 78 high-use participants captured among 165 targeted.
+  claim_id: PMC13711876.c25
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table S6A
+    quote: Targeting the highest-risk 30%, 40%, and 50% of participants captured approximately 52%, 61%, and 73% of high-intensity
+      psychosocial service users, respectively (Supplementary Table S6).
+  rests_on: both
+  claim_kind: method_performance
+  method:
+    kind: method
+    label: Ridge model with distress index
+  task:
+    label: Outreach to top 50 percent
+  comparison_outcome: standalone
+  metrics:
+  - name: sensitivity
+    higher_is_better: true
+    method_value: 0.734
+  - name: ppv
+    higher_is_better: true
+    method_value: 0.456
+  - name: npv
+    higher_is_better: true
+    method_value: 0.834
+  significance: not_reported
+  evaluation_split: cross_validation
+  notes: 94 high-use participants captured among 206 targeted.
+  claim_id: PMC13711876.c26
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure S3 and Table S6B
+    quote: Decision curve analysis further demonstrated positive net benefit across clinically relevant threshold probabilities
+      and showed that the expanded model consistently outperformed default non-targeted outreach approaches (Supplementary
+      Figure S3).
+  rests_on: both
+  claim_kind: method_performance
+  method:
+    kind: method
+    label: Ridge model with distress index
+  task:
+    label: Decision curve net benefit
+  comparison_outcome: outperforms
+  metrics:
+  - name: benefit_at_5pct
+    higher_is_better: true
+    method_value: 0.2765
+    comparator_value: 0.2752
+  - name: benefit_at_10pct
+    higher_is_better: true
+    method_value: 0.2474
+    comparator_value: 0.2349
+  - name: benefit_at_15pct
+    higher_is_better: true
+    method_value: 0.2035
+    comparator_value: 0.1899
+  - name: benefit_at_20pct
+    higher_is_better: true
+    method_value: 0.1782
+    comparator_value: 0.1393
+  - name: benefit_at_25pct
+    higher_is_better: true
+    method_value: 0.1395
+    comparator_value: 0.0819
+  - name: benefit_at_30pct
+    higher_is_better: true
+    method_value: 0.1057
+    comparator_value: 0.0163
+  - name: benefit_at_35pct
+    higher_is_better: true
+    method_value: 0.0827
+    comparator_value: -0.0593
+  - name: benefit_at_40pct
+    higher_is_better: true
+    method_value: 0.0722
+    comparator_value: -0.1476
+  - name: benefit_at_45pct
+    higher_is_better: true
+    method_value: 0.0619
+    comparator_value: -0.2519
+  - name: benefit_at_50pct
+    higher_is_better: true
+    method_value: 0.0438
+    comparator_value: -0.3771
+  - name: benefit_at_55pct
+    higher_is_better: true
+    method_value: 0.0308
+    comparator_value: -0.5301
+  - name: benefit_at_60pct
+    higher_is_better: true
+    method_value: 0.0231
+    comparator_value: -0.7214
+  significance: not_reported
+  evaluation_split: authors_own_data
+  notes: S3 displays thresholds to 30 percent. S6B extends to 60 percent. Simulated utility only.
+  comparator:
+    kind: method
+    label: Contact all
+  claim_id: PMC13711876.c27
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure S3 and Table S6B
+    quote: Decision curve analysis further demonstrated positive net benefit across clinically relevant threshold probabilities
+      and showed that the expanded model consistently outperformed default non-targeted outreach approaches (Supplementary
+      Figure S3).
+  rests_on: both
+  claim_kind: method_performance
+  method:
+    kind: method
+    label: Ridge model with distress index
+  task:
+    label: Decision curve net benefit
+  comparison_outcome: outperforms
+  metrics:
+  - name: benefit_at_5pct
+    higher_is_better: true
+    method_value: 0.2765
+    comparator_value: 0
+  - name: benefit_at_10pct
+    higher_is_better: true
+    method_value: 0.2474
+    comparator_value: 0
+  - name: benefit_at_15pct
+    higher_is_better: true
+    method_value: 0.2035
+    comparator_value: 0
+  - name: benefit_at_20pct
+    higher_is_better: true
+    method_value: 0.1782
+    comparator_value: 0
+  - name: benefit_at_25pct
+    higher_is_better: true
+    method_value: 0.1395
+    comparator_value: 0
+  - name: benefit_at_30pct
+    higher_is_better: true
+    method_value: 0.1057
+    comparator_value: 0
+  - name: benefit_at_35pct
+    higher_is_better: true
+    method_value: 0.0827
+    comparator_value: 0
+  - name: benefit_at_40pct
+    higher_is_better: true
+    method_value: 0.0722
+    comparator_value: 0
+  - name: benefit_at_45pct
+    higher_is_better: true
+    method_value: 0.0619
+    comparator_value: 0
+  - name: benefit_at_50pct
+    higher_is_better: true
+    method_value: 0.0438
+    comparator_value: 0
+  - name: benefit_at_55pct
+    higher_is_better: true
+    method_value: 0.0308
+    comparator_value: 0
+  - name: benefit_at_60pct
+    higher_is_better: true
+    method_value: 0.0231
+    comparator_value: 0
+  significance: not_reported
+  evaluation_split: authors_own_data
+  notes: S3 displays thresholds to 30 percent. S6B extends to 60 percent. Simulated utility only.
+  comparator:
+    kind: method
+    label: Contact none
+  claim_id: PMC13711876.c28
+  context_id: ctx1
+- backed_by:
+  - e4
+  locator:
+    section: Discussion
+    figure_or_table: Table S3
+    quote: Correlations between distress burden and both high-intensity psychosocial service use and the cumulative service-use
+      score were moderate rather than extreme (Supplementary Table S3), indicating related but non-identical constructs.
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Distress index
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: High psychosocial service use
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    point_biserial: 0.357
+  notes: 401 nonmissing index responses versus 411 analytic participants. Predictor imputation described separately.
+  comparison:
+    type: continuous
+  claim_id: PMC13711876.c29
+  context_id: ctx1
+- backed_by:
+  - e4
+  locator:
+    section: Discussion
+    figure_or_table: Table S3
+    quote: Correlations between distress burden and both high-intensity psychosocial service use and the cumulative service-use
+      score were moderate rather than extreme (Supplementary Table S3), indicating related but non-identical constructs.
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Distress index
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: Service-use score
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    spearman: 0.407
+  notes: 401 nonmissing index responses versus 411 analytic participants. Predictor imputation described separately.
+  comparison:
+    type: continuous
+  claim_id: PMC13711876.c30
+  context_id: ctx1
+- backed_by:
+  - e5
+  locator:
+    section: Discussion
+    figure_or_table: Table S4
+    quote: Additional exploratory analyses demonstrated a significant socioeconomic gradient across income categories, with
+      lower-income women reporting both greater distress burden and higher likelihood of high-intensity psychosocial service
+      use (Supplementary Table S4).
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Distress index
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: Ordinal income
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    rho: -0.201
+    below_mean: 1.448
+    average_mean: 1.295
+    above_mean: 1.026
+  notes: Income relative to national wage reference.
+  comparison:
+    type: continuous
+  claim_id: PMC13711876.c31
+  context_id: ctx1
+- backed_by:
+  - e5
+  locator:
+    section: Discussion
+    figure_or_table: Table S4
+    quote: Additional exploratory analyses demonstrated a significant socioeconomic gradient across income categories, with
+      lower-income women reporting both greater distress burden and higher likelihood of high-intensity psychosocial service
+      use (Supplementary Table S4). Importantly, the association between income and high-intensity service use remained statistically
+      significant after adjustment for distress burden, suggesting that economic vulnerability may influence psychosocial
+      service engagement through multiple pathways beyond emotional distress alone.
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: High psychosocial service use
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: Ordinal income
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    beta: -0.76
+  notes: Log-odds coefficient.
+  comparison:
+    type: continuous
+  claim_id: PMC13711876.c32
+  context_id: ctx1
+- backed_by:
+  - e5
+  locator:
+    section: Discussion
+    figure_or_table: Table S4
+    quote: Additional exploratory analyses demonstrated a significant socioeconomic gradient across income categories, with
+      lower-income women reporting both greater distress burden and higher likelihood of high-intensity psychosocial service
+      use (Supplementary Table S4). Importantly, the association between income and high-intensity service use remained statistically
+      significant after adjustment for distress burden, suggesting that economic vulnerability may influence psychosocial
+      service engagement through multiple pathways beyond emotional distress alone.
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: High psychosocial service use
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: Ordinal income
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    beta: -0.651
+  notes: Log-odds coefficient.
+  comparison:
+    type: continuous
+    adjusted_for:
+    - label: Distress index
+  claim_id: PMC13711876.c33
+  context_id: ctx1
+- backed_by:
+  - e5
+  locator:
+    section: Discussion
+    figure_or_table: Table S4
+    quote: Additional exploratory analyses demonstrated a significant socioeconomic gradient across income categories, with
+      lower-income women reporting both greater distress burden and higher likelihood of high-intensity psychosocial service
+      use (Supplementary Table S4). Importantly, the association between income and high-intensity service use remained statistically
+      significant after adjustment for distress burden, suggesting that economic vulnerability may influence psychosocial
+      service engagement through multiple pathways beyond emotional distress alone.
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Distress index
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: High psychosocial service use
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    beta: 0.871
+  notes: Log-odds coefficient.
+  comparison:
+    type: continuous
+    adjusted_for:
+    - label: Ordinal income
+  claim_id: PMC13711876.c34
+  context_id: ctx1
+- backed_by:
+  - e5
+  locator:
+    section: Discussion
+    figure_or_table: Table S5
+    quote: Several psychosocial and family-context variables, including marital status, number of children, dependent children,
+      family support, partner support, and friend support, were evaluated during model development and are presented in Supplementary
+      Table S5. Although selected social-support indicators demonstrated statistically significant associations with psychosocial
+      service use, their inclusion produced only modest improvements in discrimination (AUC increase from 0.748 to 0.760)
+      and overall classification performance (Brier score improvement from 0.180 to 0.174).
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Dependent child count
+  predicate: associated_with
+  object:
+    kind: measured_outcome
+    label: High psychosocial service use
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.041
+  notes: Univariable test. Sign not reported.
+  comparison:
+    type: continuous
+  claim_id: PMC13711876.c35
+  context_id: ctx1
+- backed_by:
+  - e5
+  locator:
+    section: Discussion
+    figure_or_table: Table S5
+    quote: Several psychosocial and family-context variables, including marital status, number of children, dependent children,
+      family support, partner support, and friend support, were evaluated during model development and are presented in Supplementary
+      Table S5. Although selected social-support indicators demonstrated statistically significant associations with psychosocial
+      service use, their inclusion produced only modest improvements in discrimination (AUC increase from 0.748 to 0.760)
+      and overall classification performance (Brier score improvement from 0.180 to 0.174).
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Dependent child count
+  predicate: associated_with
+  object:
+    kind: measured_outcome
+    label: High psychosocial service use
+  direction: not_stated
+  significance: significant
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  notes: Adjusted significance column. No effect estimate given.
+  comparison:
+    type: continuous
+    adjusted_for:
+    - label: Distress burden
+    - label: Income
+  claim_id: PMC13711876.c36
+  context_id: ctx1
+- backed_by:
+  - e5
+  locator:
+    section: Discussion
+    figure_or_table: Table S5
+    quote: Several psychosocial and family-context variables, including marital status, number of children, dependent children,
+      family support, partner support, and friend support, were evaluated during model development and are presented in Supplementary
+      Table S5. Although selected social-support indicators demonstrated statistically significant associations with psychosocial
+      service use, their inclusion produced only modest improvements in discrimination (AUC increase from 0.748 to 0.760)
+      and overall classification performance (Brier score improvement from 0.180 to 0.174).
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: High psychosocial service use
+  predicate: associated_with
+  object:
+    kind: measured_outcome
+    label: Need for partner support
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+  notes: Univariable test. Sign not reported.
+  comparison:
+    type: continuous
+  claim_id: PMC13711876.c37
+  context_id: ctx1
+- backed_by:
+  - e5
+  locator:
+    section: Discussion
+    figure_or_table: Table S5
+    quote: Several psychosocial and family-context variables, including marital status, number of children, dependent children,
+      family support, partner support, and friend support, were evaluated during model development and are presented in Supplementary
+      Table S5. Although selected social-support indicators demonstrated statistically significant associations with psychosocial
+      service use, their inclusion produced only modest improvements in discrimination (AUC increase from 0.748 to 0.760)
+      and overall classification performance (Brier score improvement from 0.180 to 0.174).
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: High psychosocial service use
+  predicate: associated_with
+  object:
+    kind: measured_outcome
+    label: Need for partner support
+  direction: not_stated
+  significance: significant
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  notes: Adjusted significance column. No effect estimate given.
+  comparison:
+    type: continuous
+    adjusted_for:
+    - label: Distress burden
+    - label: Income
+  claim_id: PMC13711876.c38
+  context_id: ctx1
+- backed_by:
+  - e5
+  locator:
+    section: Discussion
+    figure_or_table: Table S5
+    quote: Several psychosocial and family-context variables, including marital status, number of children, dependent children,
+      family support, partner support, and friend support, were evaluated during model development and are presented in Supplementary
+      Table S5. Although selected social-support indicators demonstrated statistically significant associations with psychosocial
+      service use, their inclusion produced only modest improvements in discrimination (AUC increase from 0.748 to 0.760)
+      and overall classification performance (Brier score improvement from 0.180 to 0.174).
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: High psychosocial service use
+  predicate: associated_with
+  object:
+    kind: measured_outcome
+    label: Received family support
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+  notes: Univariable test. Sign not reported.
+  comparison:
+    type: continuous
+  claim_id: PMC13711876.c39
+  context_id: ctx1
+- backed_by:
+  - e5
+  locator:
+    section: Discussion
+    figure_or_table: Table S5
+    quote: Several psychosocial and family-context variables, including marital status, number of children, dependent children,
+      family support, partner support, and friend support, were evaluated during model development and are presented in Supplementary
+      Table S5. Although selected social-support indicators demonstrated statistically significant associations with psychosocial
+      service use, their inclusion produced only modest improvements in discrimination (AUC increase from 0.748 to 0.760)
+      and overall classification performance (Brier score improvement from 0.180 to 0.174).
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: High psychosocial service use
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Received family support
+  direction: 'null'
+  significance: not_significant
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  notes: Adjusted significance column. No effect estimate given.
+  comparison:
+    type: continuous
+    adjusted_for:
+    - label: Distress burden
+    - label: Income
+  claim_id: PMC13711876.c40
+  context_id: ctx1
+- backed_by:
+  - e5
+  locator:
+    section: Discussion
+    figure_or_table: Table S5
+    quote: Several psychosocial and family-context variables, including marital status, number of children, dependent children,
+      family support, partner support, and friend support, were evaluated during model development and are presented in Supplementary
+      Table S5. Although selected social-support indicators demonstrated statistically significant associations with psychosocial
+      service use, their inclusion produced only modest improvements in discrimination (AUC increase from 0.748 to 0.760)
+      and overall classification performance (Brier score improvement from 0.180 to 0.174).
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: High psychosocial service use
+  predicate: associated_with
+  object:
+    kind: measured_outcome
+    label: Received partner support
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+  notes: Univariable test. Sign not reported.
+  comparison:
+    type: continuous
+  claim_id: PMC13711876.c41
+  context_id: ctx1
+- backed_by:
+  - e5
+  locator:
+    section: Discussion
+    figure_or_table: Table S5
+    quote: Several psychosocial and family-context variables, including marital status, number of children, dependent children,
+      family support, partner support, and friend support, were evaluated during model development and are presented in Supplementary
+      Table S5. Although selected social-support indicators demonstrated statistically significant associations with psychosocial
+      service use, their inclusion produced only modest improvements in discrimination (AUC increase from 0.748 to 0.760)
+      and overall classification performance (Brier score improvement from 0.180 to 0.174).
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: High psychosocial service use
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Received partner support
+  direction: 'null'
+  significance: not_significant
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  notes: Adjusted significance column. No effect estimate given.
+  comparison:
+    type: continuous
+    adjusted_for:
+    - label: Distress burden
+    - label: Income
+  claim_id: PMC13711876.c42
+  context_id: ctx1
+- backed_by:
+  - e5
+  locator:
+    section: Discussion
+    figure_or_table: Table S5
+    quote: Several psychosocial and family-context variables, including marital status, number of children, dependent children,
+      family support, partner support, and friend support, were evaluated during model development and are presented in Supplementary
+      Table S5. Although selected social-support indicators demonstrated statistically significant associations with psychosocial
+      service use, their inclusion produced only modest improvements in discrimination (AUC increase from 0.748 to 0.760)
+      and overall classification performance (Brier score improvement from 0.180 to 0.174).
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Friend support
+  predicate: associated_with
+  object:
+    kind: measured_outcome
+    label: High psychosocial service use
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+  notes: Univariable test. Sign not reported.
+  comparison:
+    type: continuous
+  claim_id: PMC13711876.c43
+  context_id: ctx1
+- backed_by:
+  - e5
+  locator:
+    section: Discussion
+    figure_or_table: Table S5
+    quote: Several psychosocial and family-context variables, including marital status, number of children, dependent children,
+      family support, partner support, and friend support, were evaluated during model development and are presented in Supplementary
+      Table S5. Although selected social-support indicators demonstrated statistically significant associations with psychosocial
+      service use, their inclusion produced only modest improvements in discrimination (AUC increase from 0.748 to 0.760)
+      and overall classification performance (Brier score improvement from 0.180 to 0.174).
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Friend support
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: High psychosocial service use
+  direction: 'null'
+  significance: not_significant
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  notes: Adjusted significance column. No effect estimate given.
+  comparison:
+    type: continuous
+    adjusted_for:
+    - label: Distress burden
+    - label: Income
+  claim_id: PMC13711876.c44
+  context_id: ctx1
+- backed_by:
+  - e5
+  locator:
+    section: Discussion
+    figure_or_table: Table S5
+    quote: Several psychosocial and family-context variables, including marital status, number of children, dependent children,
+      family support, partner support, and friend support, were evaluated during model development and are presented in Supplementary
+      Table S5.
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: High psychosocial service use
+  predicate: not_associated_with
+  object:
+    kind: other
+    label: Family variables
+    description: Marital status, child count and need for family support
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    marital_p: 0.35
+    children_p: 0.233
+    family_p: 0.165
+  notes: Univariable associations.
+  comparison:
+    type: multi_level
+  claim_id: PMC13711876.c45
+  context_id: ctx1
+- backed_by:
+  - e5
+  locator:
+    section: Discussion
+    figure_or_table: Table S5
+    quote: Although selected social-support indicators demonstrated statistically significant associations with psychosocial
+      service use, their inclusion produced only modest improvements in discrimination (AUC increase from 0.748 to 0.760)
+      and overall classification performance (Brier score improvement from 0.180 to 0.174).
+  rests_on: both
+  claim_kind: method_performance
+  method:
+    kind: method
+    label: Model with additional social and family variables
+  task:
+    label: Concurrent high-use classification
+  comparison_outcome: outperforms
+  metrics:
+  - name: auc
+    higher_is_better: true
+    method_value: 0.76
+    comparator_value: 0.748
+  - name: brier_score
+    higher_is_better: false
+    method_value: 0.174
+    comparator_value: 0.18
+  significance: not_reported
+  evaluation_split: unclear
+  notes: Discussion values. S5 reports opposite changes, AUC 0.741 and Brier 0.183. Incremental performance unresolved.
+  comparator:
+    kind: method
+    label: Ridge model with distress index
+  claim_id: PMC13711876.c46
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Discussion
+    figure_or_table: Table S3
+    quote: Furthermore, the distress index provided significant incremental classification information beyond demographic
+      and clinical variables, while showing no evidence of problematic collinearity with other predictors (Supplementary Table
+      S3).
+  rests_on: both
+  claim_kind: method_performance
+  method:
+    kind: method
+    label: Ridge model with distress index
+  task:
+    label: Incremental fit over base model
+  comparison_outcome: standalone
+  metrics:
+  - name: likelihood_ratio_chi_square
+    higher_is_better: true
+    method_value: 42.09
+    p_value:
+      value: 0.001
+      relation: below
+  significance: significant
+  evaluation_split: authors_own_data
+  notes: One degree of freedom. Distress variance inflation factor 1.09. This test does not establish an external performance
+    gain.
+  claim_id: PMC13711876.c47
+  context_id: ctx1
+discrepancies:
+- discrepancy_id: PMC13711876.d01
+  kind: within_paper
+  statements:
+  - locator:
+      section: Discussion
+    quote: Although selected social-support indicators demonstrated statistically significant associations with psychosocial
+      service use, their inclusion produced only modest improvements in discrimination (AUC increase from 0.748 to 0.760)
+      and overall classification performance (Brier score improvement from 0.180 to 0.174).
+  - read_from_figure: true
+    quote: AUC declines by 0.007 and Brier score increases by 0.003 with the extra variables.
+    locator:
+      section: Discussion
+      figure_or_table: Table S5
+  claim_ids:
+  - PMC13711876.c46
