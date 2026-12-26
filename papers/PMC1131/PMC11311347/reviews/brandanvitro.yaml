@@ -1,0 +1,77 @@
+schema_version: review-0.1
+paper_id: PMC11311347
+claims_sha256: 8a29da5c19188517fd0f38a1a4eb799bf11200d130d2867235916b03616d8d69
+claims_content_sha256: 8b3f9c684f1e4b0fa8a282a9995abcda0d86119b363b40a3aaa5e6ed57cc54d3
+experiments_sha256: 188bd60e9803291bd01eb11fab0761fdf0cd54967f5dd19d47413e5a84971dcf
+provenance:
+  reviewer: brandanVitro
+  reviewer_id: 207126911
+  model: gpt-6.3-astra
+  reviewed_at: '2026-12-26'
+verdicts:
+- claim_id: PMC11311347.c53
+  verdict: conflicts
+  where: Table 4, NID2 and Supplementary Figure S2
+  quote: NID2 0.901 6.437 7.144
+  note: Cancer mean 6.437 exceeds the benign mean of 0.901. The reported 7.144 is the cancer-to-noncancer ratio,
+    so the direction is higher in cancer.
+- claim_id: PMC11311347.c43
+  verdict: agrees
+  where: Table 6, cancer age column
+  quote: HOXA9 1.11 0.689 1.49 0.173 1.07 0.790 0.93 0.755 1.50 0.109 2.01 0.013 HOXD3 0.95 0.617 1.31 0.071 1.13
+    0.261 0.93 0.503 1.25 0.062 1.36 0.012 PCDH17 0.84 0.726 1.24 0.658 1.61 0.325 0.70 0.292 1.27 0.636 1.43 0.383
+    NID2 0.88 0.531 1.11 0.768 1.09 0.647 1.07 0.793 1.31 0.207 1.30 0.390 NPTX2 1.34 0.416 1.78 0.244 1.30 0.423
+    1.37 0.333 1.51 0.221 1.58 0.235 RASSF1A 1.55 0.304 4.44 0.106 1.38 0.396 0.46 0.065 2.62 0.022 2.70 0.105 SFRP2
+    0.94 0.720 0.93 0.794 1.04 0.797 0.79 0.268 1.23 0.201 1.21 0.440
+  note: All seven age comparisons are nonsignificant. Smallest P is 0.065 for RASSF1A, age at least 70 versus younger.
+- claim_id: PMC11311347.c39
+  verdict: agrees
+  where: Table 6, non-cancer age column
+  quote: HOXA9 1.11 0.689 1.49 0.173 1.07 0.790 0.93 0.755 1.50 0.109 2.01 0.013 HOXD3 0.95 0.617 1.31 0.071 1.13
+    0.261 0.93 0.503 1.25 0.062 1.36 0.012 PCDH17 0.84 0.726 1.24 0.658 1.61 0.325 0.70 0.292 1.27 0.636 1.43 0.383
+    NID2 0.88 0.531 1.11 0.768 1.09 0.647 1.07 0.793 1.31 0.207 1.30 0.390 NPTX2 1.34 0.416 1.78 0.244 1.30 0.423
+    1.37 0.333 1.51 0.221 1.58 0.235 RASSF1A 1.55 0.304 4.44 0.106 1.38 0.396 0.46 0.065 2.62 0.022 2.70 0.105 SFRP2
+    0.94 0.720 0.93 0.794 1.04 0.797 0.79 0.268 1.23 0.201 1.21 0.440
+  note: Minimum P is 0.261 for HOXD3.
+- claim_id: PMC11311347.c31
+  verdict: agrees
+  where: Table 3, stage I
+  quote: Seven-gene-combined analysis I 84.62% (57.77-97.27%) 97.14% (90.17-99.49) 0.87 (0.76-1.00)
+  note: Discovery set of 13 stage I cases. Stage-specific table supports all three values despite different abstract
+    summary.
+- claim_id: PMC11311347.c11
+  verdict: agrees
+  where: Table 5, PCDH17 and Results 3.3
+  quote: PCDH17 0.2722 1.74 6.39 3.71 13.61
+  note: 1.74 vs 0.2722 in non-cancer. Section 3.3 reports significance.
+- claim_id: PMC11311347.c21
+  verdict: agrees
+  where: Table 2, RASSF1A
+  quote: RASSF1A 38.24% (26.71-50.82) 95.71% (87.98-99.11) 67.39 (58.90-75.12) 0.64 (0.55-0.73)
+  note: All metrics match discovery data. CI is for AUC. The exact P in section 3.1 refers to methylation level
+    differences.
+- claim_id: PMC11311347.c35
+  verdict: agrees
+  where: Table 3, stages I–IV
+  quote: I-IV 88.46% (77.03-94.60%) 0.92 (0.86-0.98)
+  note: Specificity shared across rows. This row excludes the additional unknown stage and relapse categories.
+- claim_id: PMC11311347.c41
+  verdict: agrees
+  where: Table 6, non-cancer smoking column
+  quote: RASSF1A 1.55 0.304 4.44 0.106 1.38 0.396 0.46 0.065 2.62 0.022 2.70 0.105
+  note: Includes former smokers. The table gives 2.62 and the prose 2.61.
+- claim_id: PMC11311347.c37
+  verdict: agrees
+  where: Table 3, final row and footnote
+  quote: I-IV + N/A + RE 2 89.47% (78.88-95.09%) 0.92 (0.87-0.98) 1 Stage unknown; 2 relapsed.
+  note: Includes unknown stage and relapsed cases, with common specificity 97.14%.
+- claim_id: PMC11311347.c03
+  verdict: agrees
+  where: Table 5, HOXA9 and Results 3.3
+  quote: HOXA9 2.505 10.16 4.06 26.72 10.67
+  note: Discovery stage I versus non-cancer. Significant per stage comparison in section 3.3.
+- claim_id: PMC11311347.c26
+  verdict: agrees
+  where: Table 4, SFRP2 and Supplementary Figure S2
+  quote: SFRP2 3.279 12.67 3.864 1 Fold change = cancer MPMR/non-cancer MPMR.
+  note: Higher in cancer. Table header and section 3.3 support significance.

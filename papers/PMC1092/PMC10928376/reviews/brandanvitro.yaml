@@ -1,0 +1,84 @@
+schema_version: review-0.1
+paper_id: PMC10928376
+claims_sha256: 4ab054aff78027128d9f2a281278fa886b61ca434c9e4b0fd6f5d20be3ad46f4
+claims_content_sha256: 6bd6116ac88fffd28bf4b837c964653fbbb92f1714d6845f1ea4673787c8611f
+experiments_sha256: d5132bba0aee57efd75229d0f7d2a3147384a98780a2377b0652bc325aa1f471
+provenance:
+  reviewer: brandanVitro
+  reviewer_id: 207126911
+  model: gpt-6.3-astra
+  reviewed_at: '2026-12-26'
+verdicts:
+- claim_id: PMC10928376.c143
+  verdict: agrees
+  where: Results, adenosquamous carcinoma-specific promoters
+  quote: 44% (n = 186) of the adenosquamous carcinoma-specific DMRs overlapped with promoters. These included ZSCAN30
+    and ZIK1, whose promoters became hypermethylated only in adenosquamous carcinoma.
+  note: Limited to the paired series.
+- claim_id: PMC10928376.c125
+  verdict: agrees
+  where: Results, active chromatin in adult lung
+  quote: Overall, only 14% of hypoDMRs and 51% of hyperDMRs were in an active regulatory ChromHMM state in normal
+    lung samples, although shared hypoDMRs were more likely to be in those states.
+  note: The reference is E096. Separate from the fraction active in other tissues.
+- claim_id: PMC10928376.c47
+  verdict: agrees
+  where: Results and Figure 3A, PMD bars
+  quote: In general, hyperDMRs in tumors (analyzing 500-bp bins containing CpGs) were enriched in promoters, exons,
+    CGIs, and partially methylated domains (PMDs), and were depleted over intergenic regions and repeats, whereas
+    hypoDMRs were enriched to a lesser extent in promoters, exons, CGIs, and PMDs (Figure 3A, Figure S11A).
+  note: Enrichment relative to CpG-containing 500 bp bins.
+- claim_id: PMC10928376.c72
+  verdict: agrees
+  where: Results, recurrent promoter hypomethylation
+  quote: Other genes containing recurrently hypomethylated promoters included TNFRSF10A (in five patients), encoding
+    a TNF-related apoptosis-inducing ligand receptor that induces apoptosis [38], and MET (in three patients), a
+    known oncogene implicated in NSCLC.
+  note: Five of the ten matched comparisons.
+- claim_id: PMC10928376.cff43
+  verdict: conflicts
+  where: Results, adult lung ChromHMM overlap and Figure 4A
+  quote: Although hypoDMRs were also enriched in polycomb-repressed states, hyperDMRs were enriched > 50-fold for
+    the bivalent promoter and enhancer states (14_TssBiv and 15_EnhBiv) and > 25-fold for the polycomb-repressed
+    state (16_ReprPC), as well as active promoter and enhancer states.
+  note: The article reports enrichment greater than 25-fold over background in the polycomb-repressed state. The
+    stated direction reverses this finding.
+- claim_id: PMC10928376.c29
+  verdict: agrees
+  where: Results and Supplementary Figure S9C
+  quote: Although never-smoker patients tended to have higher numbers of both hypermethylated differentially methylated
+    regions (hyperDMRs) and hypomethylated differentially methylated regions (hypoDMRs), they tended to have a higher
+    percentage of hypoDMRs relative to smokers (Figure S9A-C; Wilcox test, P > 0.05).
+  note: Two never-smokers versus four smokers with known status. The upward trend is nonsignificant (P = 0.2667).
+- claim_id: PMC10928376.c130
+  verdict: agrees
+  where: Results and Figure 5B, chromosome density
+  quote: However, when DMRs were separated according to smoking status (DMRs unique to smokers, unique to never-smokers,
+    or found in both), the hypoDMRs specific to never-smokers displayed high density across both never-smokers,
+    particularly over chromosomes 16, 19, and 22 (Figure 5B).
+- claim_id: PMC10928376.c144
+  verdict: agrees
+  where: Results, subtype-specific promoter overlap
+  quote: 44% (n = 186) of the adenosquamous carcinoma-specific DMRs overlapped with promoters. These included ZSCAN30
+    and ZIK1, whose promoters became hypermethylated only in adenosquamous carcinoma.
+- claim_id: PMC10928376.c70
+  verdict: agrees
+  where: Results, recurrent promoter alterations
+  quote: SEPT9 exhibited promoter hypomethylation in five patients and hypermethylation in three patients.
+  note: SEPT9 is the earlier name. Five paired decreases, with increases also reported in three patients.
+- claim_id: PMC10928376.c104
+  verdict: different_form
+  where: Results and Figure 3F, DAVID enrichment
+  quote: Genes with hypoDMRs in their promoters in multiple patients were enriched in spleen-specific expression
+    (Q < 0.05) (Figure S15G and H), while genes with hyperDMRs in their promoters were enriched for brain-specific
+    expression (Figure 3F and G). Both sets were enriched on chromosome 19 and in alternative splicing functions.
+    Those overlapping hyperDMRs were also enriched in several functions, including cell adhesion and terms related
+    to homeobox genes and development, reflecting the abundance of hyperDMRs over HOX clusters.
+  note: The term is present, but panel F lists it under UniProt keywords, with corrected P below 0.05 per the caption.
+    The entry omits this significance and uses a GO mapping.
+- claim_id: PMC10928376.c140
+  verdict: agrees
+  where: Results and Figure 6A, subtype-exclusive regions
+  quote: However, 99 hypoDMRs and 18 hyperDMRs were exclusive to acinar cell adenocarcinoma (n = 2 patients), and
+    37 hypoDMRs and 389 hyperDMRs were exclusive to adenosquamous carcinoma (n = 2 patients).
+  note: The two adenosquamous cases are distinct from the acinar pair.
