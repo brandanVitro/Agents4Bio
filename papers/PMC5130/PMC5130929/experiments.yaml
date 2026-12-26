@@ -1,0 +1,45 @@
+schema_version: '0.4'
+paper_id: PMC5130929
+models: []
+contexts:
+- context_id: ctx1
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  model_system: human_in_vivo
+  sex: female
+  age_or_stage: 22 years at diagnosis
+  disease_state:
+    kind: disease
+    label: chronic myeloid leukemia
+    id: MONDO:0011996
+  strain_or_population: Woman with Ph-positive CML and an unplanned pregnancy on imatinib. Clinical sex description
+    used despite discordant reported karyotype.
+- context_id: ctx2
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  model_system: human_in_vivo
+  sex: male
+  age_or_stage: birth through over eight years
+  disease_state: healthy
+  strain_or_population: One child of the index patient, exposed during pregnancy.
+experiments:
+- experiment_id: e01
+  design: case_series
+  reported_n: 1
+  reported_unit: patient
+  assay: UNRESOLVED:blood counts, karyotyping, PCR, ultrasound and clinical follow-up
+  locator: Case presentation
+  context_id: ctx1
+  data_availability:
+    kind: not_deposited
+- experiment_id: e02
+  design: case_series
+  reported_n: 1
+  reported_unit: patient
+  assay: UNRESOLVED:delivery observations, developmental follow-up, blood and transcript tests
+  locator: Case presentation and Discussion
+  context_id: ctx2
+  data_availability:
+    kind: not_deposited
