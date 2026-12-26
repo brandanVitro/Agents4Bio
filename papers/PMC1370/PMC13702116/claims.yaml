@@ -1,0 +1,4191 @@
+schema_version: '0.4'
+paper_id: PMC13702116
+claims:
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: pathological tumor and nodal response group
+  object:
+    kind: disease
+    label: rectal cancer
+    id: MONDO:0006519
+  predicate: occurs_in
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: 'According to the pathological status of the primary tumor and regional lymph nodes after neoadjuvant treatment,
+      patients were classified into four groups: ypT0N0 (n = 34, 15.8%), ypT0N+ (n = 13, 6.0%), residual primary tumor with
+      ypN0 (n = 119, 55.3%), and residual primary tumor with ypN+ (n = 49, 22.8%).'
+  reported_stats:
+    group_1: 34
+    group_2: 13
+    group_3: 119
+    group_4: 49
+  notes: Only group 1 represents pathological complete response.
+  claim_id: PMC13702116.c01
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: ypT0N+
+  object:
+    kind: measured_outcome
+    label: complete primary regression
+  predicate: occurs_in
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: Thus, among the 47 patients with complete regression of the primary tumor (ypT0), 13 (27.7%) had residual ypN-positive
+      disease.
+  reported_stats:
+    numerator: 13
+    denominator: 47
+    percent: 27.7
+  notes: Prognostic relevance after modern total neoadjuvant therapy remains unresolved.
+  claim_id: PMC13702116.c02
+  context_id: ctx1
+- backed_by:
+  - e3
+  subject:
+    kind: measured_outcome
+    label: regional node metastasis
+  object:
+    kind: measured_outcome
+    label: ypT0N+
+  predicate: occurs_in
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table S1A
+    quote: Among the 13 patients with ypT0N+ disease, 4 (30.8%) were classified as ypN1a, 5 (38.5%) as ypN1b, and 4 (30.8%)
+      as ypN1c; none had ypN2 disease. Thus, 9 of 13 patients (69.2%) had metastatic regional lymph nodes, whereas 4 (30.8%)
+      were classified as ypN1c on the basis of tumor deposits in the absence of positive lymph nodes. The median number of
+      positive lymph nodes in the ypT0N+ group was 1 (IQR, 2.0; range, 0-3).
+  reported_stats:
+    numerator: 9
+    denominator: 13
+    ypN1a: 4
+    ypN1b: 5
+    deposit_only: 4
+    positive_node_median: 1
+  notes: Other nodal-positive group had 29/49 with metastatic regional nodes and 20 deposit-only.
+  claim_id: PMC13702116.c03
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: phenotype
+    label: age
+    id: EFO:0000246
+  object:
+    kind: measured_outcome
+    label: pathological tumor and nodal response group
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Age, years, mean ± SD 65.5 ± 9.5 64.1 ± 7.2 68.8 ± 10.6 65.1 ± 9.7 66.9 ± 10.1 0.296
+  comparison:
+    type: multi_level
+  reported_stats:
+    group_1: 64.1
+    group_2: 68.8
+    group_3: 65.1
+    group_4: 66.9
+    p_value: 0.296
+  notes: Global comparison. Mean years.
+  claim_id: PMC13702116.c04
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: sex distribution
+  object:
+    kind: measured_outcome
+    label: pathological tumor and nodal response group
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Sex, n (%) 0.848
+  comparison:
+    type: multi_level
+  reported_stats:
+    group_1: 11
+    group_2: 4
+    group_3: 38
+    group_4: 19
+    p_value: 0.848
+  notes: Global comparison. Female counts.
+  claim_id: PMC13702116.c05
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: ASA class
+  object:
+    kind: measured_outcome
+    label: pathological tumor and nodal response group
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: ASA score, n (%) 0.191 †
+  comparison:
+    type: multi_level
+  reported_stats:
+    group_1: 14
+    group_2: 8
+    group_3: 65
+    group_4: 34
+    p_value: 0.191
+  notes: Global comparison. Class 3 counts.
+  claim_id: PMC13702116.c06
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: serum carcinoembryonic antigen measurement
+    id: EFO:0005760
+  object:
+    kind: measured_outcome
+    label: pathological tumor and nodal response group
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Baseline CEA, ng/mL, median (IQR) 4.25 (4.94) 4.18 (3.18) 3.11 (5.52) 4.14 (4.75) 5.62 (6.71) 0.158
+  comparison:
+    type: multi_level
+  reported_stats:
+    group_1: 4.18
+    group_2: 3.11
+    group_3: 4.14
+    group_4: 5.62
+    p_value: 0.158
+  notes: Global comparison. Median ng/mL.
+  claim_id: PMC13702116.c07
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: clinical T category
+  object:
+    kind: measured_outcome
+    label: pathological tumor and nodal response group
+  predicate: differs_between
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Pretreatment clinical T category, n (%) <0.001 †
+  comparison:
+    type: multi_level
+  reported_stats:
+    group_1: 0
+    group_2: 0
+    group_3: 22
+    group_4: 24
+    p_value:
+      value: 0.001
+      relation: below
+  notes: Global comparison. T4 counts.
+  claim_id: PMC13702116.c08
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: clinical nodal category
+  object:
+    kind: measured_outcome
+    label: pathological tumor and nodal response group
+  predicate: differs_between
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Pretreatment clinical N category, n (%) <0.001 †
+  comparison:
+    type: multi_level
+  reported_stats:
+    group_1: 0
+    group_2: 0
+    group_3: 0
+    group_4: 10
+    p_value:
+      value: 0.001
+      relation: below
+  notes: Global comparison. N2 counts.
+  claim_id: PMC13702116.c09
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: neoadjuvant treatment type
+  object:
+    kind: measured_outcome
+    label: pathological tumor and nodal response group
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Neoadjuvant treatment type, n (%) 0.353
+  comparison:
+    type: multi_level
+  reported_stats:
+    group_1: 30
+    group_2: 9
+    group_3: 93
+    group_4: 36
+    p_value: 0.353
+  notes: Global comparison. Long-course counts.
+  claim_id: PMC13702116.c10
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: neoadjuvant completion
+  object:
+    kind: measured_outcome
+    label: pathological tumor and nodal response group
+  predicate: differs_between
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Neoadjuvant treatment completed, n (%) 0.038 †
+  comparison:
+    type: multi_level
+  reported_stats:
+    group_1: 34
+    group_2: 11
+    group_3: 116
+    group_4: 45
+    p_value: 0.038
+  notes: Global comparison. Completed counts.
+  claim_id: PMC13702116.c11
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: interval to surgery
+  object:
+    kind: measured_outcome
+    label: pathological tumor and nodal response group
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Interval from neoadjuvant treatment to surgery, days, median (IQR) 52 (13.0) 53.5 (10.8) 49 (8.0) 53 (11.5) 52
+      (22.0) 0.227
+  comparison:
+    type: multi_level
+  reported_stats:
+    group_1: 53.5
+    group_2: 49
+    group_3: 53
+    group_4: 52
+    p_value: 0.227
+  notes: Global comparison. Median days. Overall median 52, long-course 55 and short-course 25.
+  claim_id: PMC13702116.c12
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: surgical approach
+  object:
+    kind: measured_outcome
+    label: pathological tumor and nodal response group
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Surgical approach, n (%) 0.278
+  comparison:
+    type: multi_level
+  reported_stats:
+    group_1: 26
+    group_2: 11
+    group_3: 98
+    group_4: 45
+    p_value: 0.278
+  notes: Global comparison. Open counts.
+  claim_id: PMC13702116.c13
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: procedure type
+  object:
+    kind: measured_outcome
+    label: pathological tumor and nodal response group
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Surgical procedure, n (%) 0.053
+  comparison:
+    type: multi_level
+  reported_stats:
+    group_1: 4
+    group_2: 7
+    group_3: 43
+    group_4: 19
+    p_value: 0.053
+  notes: Global comparison. Low anterior resection counts.
+  claim_id: PMC13702116.c14
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: colorectal anastomosis
+  object:
+    kind: measured_outcome
+    label: pathological tumor and nodal response group
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Colorectal anastomosis, n (%) 0.711
+  comparison:
+    type: multi_level
+  reported_stats:
+    group_1: 23
+    group_2: 9
+    group_3: 86
+    group_4: 31
+    p_value: 0.711
+  notes: Global comparison. Counts.
+  claim_id: PMC13702116.c15
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: stoma status
+  object:
+    kind: measured_outcome
+    label: pathological tumor and nodal response group
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Stoma status, n (%) 0.529 †
+  comparison:
+    type: multi_level
+  reported_stats:
+    group_1: 8
+    group_2: 6
+    group_3: 38
+    group_4: 17
+    p_value: 0.529
+  notes: Global comparison. No stoma counts.
+  claim_id: PMC13702116.c16
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: adjuvant chemotherapy
+  object:
+    kind: measured_outcome
+    label: pathological tumor and nodal response group
+  predicate: differs_between
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Adjuvant chemotherapy, n (%) <0.001
+  comparison:
+    type: multi_level
+  reported_stats:
+    group_1: 2
+    group_2: 11
+    group_3: 48
+    group_4: 44
+    p_value:
+      value: 0.001
+      relation: below
+  notes: Global comparison. Treated counts. Strong selection by nodal disease.
+  claim_id: PMC13702116.c17
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: nodes examined
+  object:
+    kind: measured_outcome
+    label: pathological tumor and nodal response group
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Nodes examined, median (IQR) 13 (6) 13.0 (6.75) 13.0 (3.00) 13.0 (3.00) 14.0 (7.00) 0.518
+  comparison:
+    type: multi_level
+  reported_stats:
+    group_1: 13
+    group_2: 13
+    group_3: 13
+    group_4: 14
+    p_value: 0.518
+  notes: Global comparison. Median.
+  claim_id: PMC13702116.c18
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: at least twelve nodes
+  object:
+    kind: measured_outcome
+    label: pathological tumor and nodal response group
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: LN yield, n (%) 0.315
+  comparison:
+    type: multi_level
+  reported_stats:
+    group_1: 21
+    group_2: 11
+    group_3: 90
+    group_4: 35
+    p_value: 0.315
+  notes: Global comparison. Counts.
+  claim_id: PMC13702116.c19
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: circumferential margin positivity
+  object:
+    kind: measured_outcome
+    label: pathological tumor and nodal response group
+  predicate: differs_between
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: CRM status, n (%) <0.001 †
+  comparison:
+    type: multi_level
+  reported_stats:
+    group_1: 0
+    group_2: 0
+    group_3: 22
+    group_4: 24
+    p_value:
+      value: 0.001
+      relation: below
+  notes: Global comparison. Counts.
+  claim_id: PMC13702116.c20
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: histology
+  object:
+    kind: measured_outcome
+    label: pathological tumor and nodal response group
+  predicate: differs_between
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Histologic type, n (%) <0.001 †
+  comparison:
+    type: multi_level
+  reported_stats:
+    group_1: 34
+    group_2: 13
+    group_3: 103
+    group_4: 34
+    p_value:
+      value: 0.001
+      relation: below
+  notes: Global comparison. Conventional adenocarcinoma counts. Biopsy for ypT0, resection otherwise.
+  claim_id: PMC13702116.c21
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: differentiation
+  object:
+    kind: measured_outcome
+    label: pathological tumor and nodal response group
+  predicate: differs_between
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Tumor differentiation, n (%) <0.001 †
+  comparison:
+    type: multi_level
+  reported_stats:
+    group_1: 25
+    group_2: 3
+    group_3: 33
+    group_4: 10
+    p_value:
+      value: 0.001
+      relation: below
+  notes: Global comparison. Well differentiated counts. Different specimen sources.
+  claim_id: PMC13702116.c22
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: disease recurrence
+    id: EFO:0004952
+  object:
+    kind: measured_outcome
+    label: pathological tumor and nodal response group
+  predicate: differs_between
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Recurrence, n (%) 43 (20.0) 2 (5.9) 6 (46.2) 17 (14.3) 18 (36.7) <0.001
+  comparison:
+    type: multi_level
+  reported_stats:
+    group_1: 2
+    group_2: 6
+    group_3: 17
+    group_4: 18
+    p_value:
+      value: 0.001
+      relation: below
+  notes: Global comparison. Counts.
+  claim_id: PMC13702116.c23
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: distant metastasis
+  object:
+    kind: measured_outcome
+    label: pathological tumor and nodal response group
+  predicate: differs_between
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Distant metastasis, n (%) 38 (17.7) 1 (2.9) 6 (46.2) 15 (12.6) 16 (32.7) <0.001
+  comparison:
+    type: multi_level
+  reported_stats:
+    group_1: 1
+    group_2: 6
+    group_3: 15
+    group_4: 16
+    p_value:
+      value: 0.001
+      relation: below
+  notes: Global comparison. Counts.
+  claim_id: PMC13702116.c24
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: local recurrence
+  object:
+    kind: measured_outcome
+    label: pathological tumor and nodal response group
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Local recurrence, n (%) 7 (3.3) 1 (2.9) 0 (0.0) 4 (3.4) 2 (4.1) 1.000 †
+  comparison:
+    type: multi_level
+  reported_stats:
+    group_1: 1
+    group_2: 0
+    group_3: 4
+    group_4: 2
+    p_value: 1
+  notes: Global comparison. Counts, Fisher test.
+  claim_id: PMC13702116.c25
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: mortality
+    id: EFO:0004352
+  object:
+    kind: measured_outcome
+    label: pathological tumor and nodal response group
+  predicate: differs_between
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Death, n (%) 82 (38.1) 9 (26.5) 6 (46.2) 36 (30.3) 31 (63.3) <0.001
+  comparison:
+    type: multi_level
+  reported_stats:
+    group_1: 9
+    group_2: 6
+    group_3: 36
+    group_4: 31
+    p_value:
+      value: 0.001
+      relation: below
+  notes: Global comparison. Counts.
+  claim_id: PMC13702116.c26
+  context_id: ctx1
+- backed_by:
+  - e5
+  subject:
+    kind: measured_outcome
+    label: adjuvant regimen
+  object:
+    kind: disease
+    label: rectal cancer
+    id: MONDO:0006519
+  predicate: occurs_in
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table S4
+    quote: Among the 105 patients who received adjuvant chemotherapy, 39 (37.1%) received FOLFOX, 52 (49.5%) received CAPOX/XELOX,
+      and 14 (13.3%) received capecitabine monotherapy.
+  reported_stats:
+    FOLFOX: 39
+    CAPOX_XELOX: 52
+    capecitabine: 14
+  notes: Among treated patients. Completion not consistently available.
+  claim_id: PMC13702116.c27
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: modified Ryan regression grade
+  object:
+    kind: disease
+    label: rectal cancer
+    id: MONDO:0006519
+  predicate: occurs_in
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Modified Ryan tumor regression grades were 0 in 47 patients (21.9%), 1 in 35 (16.3%), 2 in 88 (40.9%), and 3 in
+      45 (20.9%).
+  reported_stats:
+    grade0: 47
+    grade1: 35
+    grade2: 88
+    grade3: 45
+  notes: Primary bed only.
+  claim_id: PMC13702116.c28
+  context_id: ctx1
+- backed_by:
+  - e4
+  subject:
+    kind: measured_outcome
+    label: lymphovascular invasion
+  object:
+    kind: measured_outcome
+    label: residual primary with ypN+
+  predicate: differs_between
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: LVI positive, n/N (%) ‡ 56/168 (33.3) NA NA 16/119 (13.4) 40/49 (81.6) <0.001 †
+  comparison:
+    type: two_group
+    comparator:
+      label: residual primary with ypN0
+  reported_stats:
+    numerator: 40
+    denominator: 49
+    reference_count: 16
+    reference_n: 119
+    p_value:
+      value: 0.001
+      relation: below
+  notes: Residual tumor only. ypT0 not assessable.
+  claim_id: PMC13702116.c29
+  context_id: ctx1
+- backed_by:
+  - e4
+  subject:
+    kind: measured_outcome
+    label: perineural invasion
+  object:
+    kind: measured_outcome
+    label: residual primary with ypN+
+  predicate: differs_between
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: PNI positive, n/N (%) ‡ 34/168 (20.2) NA NA 11/119 (9.2) 23/49 (46.9) <0.001 †
+  comparison:
+    type: two_group
+    comparator:
+      label: residual primary with ypN0
+  reported_stats:
+    numerator: 23
+    denominator: 49
+    reference_count: 11
+    reference_n: 119
+    p_value:
+      value: 0.001
+      relation: below
+  notes: Residual tumor only. ypT0 not assessable.
+  claim_id: PMC13702116.c30
+  context_id: ctx1
+- backed_by:
+  - e4
+  subject:
+    kind: measured_outcome
+    label: venous invasion
+  object:
+    kind: measured_outcome
+    label: residual primary with ypN+
+  predicate: differs_between
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: VI positive, n/N (%) ‡ 20/168 (11.9) NA NA 5/119 (4.2) 15/49 (30.6) <0.001 †
+  comparison:
+    type: two_group
+    comparator:
+      label: residual primary with ypN0
+  reported_stats:
+    numerator: 15
+    denominator: 49
+    reference_count: 5
+    reference_n: 119
+    p_value:
+      value: 0.001
+      relation: below
+  notes: Residual tumor only. ypT0 not assessable.
+  claim_id: PMC13702116.c31
+  context_id: ctx1
+- backed_by:
+  - e4
+  subject:
+    kind: measured_outcome
+    label: tumor budding
+  object:
+    kind: measured_outcome
+    label: residual primary with ypN+
+  predicate: differs_between
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Tumor budding positive, n/N (%) ‡ 58/168 (34.5) NA NA 31/119 (26.1) 27/49 (55.1) <0.001 †
+  comparison:
+    type: two_group
+    comparator:
+      label: residual primary with ypN0
+  reported_stats:
+    numerator: 27
+    denominator: 49
+    reference_count: 31
+    reference_n: 119
+    p_value:
+      value: 0.001
+      relation: below
+  notes: Residual tumor only. ypT0 not assessable.
+  claim_id: PMC13702116.c32
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: early postoperative mortality
+  object:
+    kind: disease
+    label: rectal cancer
+    id: MONDO:0006519
+  predicate: occurs_in
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: Early postoperative mortality was 2.8% at 30 days (6/215) and 4.7% at 90 days (10/215).
+  reported_stats:
+    deaths_30_days: 6
+    deaths_90_days: 10
+  claim_id: PMC13702116.c33
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: local recurrence
+  object:
+    kind: measured_outcome
+    label: short-course radiotherapy
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: When stratified by neoadjuvant treatment type, local recurrence occurred in 5 of 168 patients treated with long-course
+      chemoradiotherapy (3.0%) and in 2 of 47 patients treated with short-course radiotherapy (4.3%), with no statistically
+      significant difference between treatment groups (Fisher's exact test, p = 0.649).
+  comparison:
+    type: two_group
+    comparator:
+      label: long-course chemoradiotherapy
+  reported_stats:
+    numerator: 2
+    denominator: 47
+    reference_count: 5
+    reference_n: 168
+    p_value: 0.649
+  notes: Exploratory. Only seven events.
+  claim_id: PMC13702116.c34
+  context_id: ctx1
+- backed_by:
+  - e3
+  subject:
+    kind: measured_outcome
+    label: recurrence with distant metastasis
+  object:
+    kind: measured_outcome
+    label: ypT0N+
+  predicate: occurs_in
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table S1B
+    quote: Within the ypT0N+ subgroup, exploratory descriptive stratification showed recurrence and distant metastasis in
+      3 of 9 patients (33.3%) with metastatic regional lymph-node involvement (ypN1a/ypN1b) and in 3 of 4 patients (75.0%)
+      with ypN1c disease; no inferential comparison was performed because of the very small subgroup sizes (Supplementary
+      Table S1, Panel B).
+  reported_stats:
+    metastatic_nodes: 3
+    nodal_n: 9
+    deposits: 3
+    deposits_n: 4
+  notes: All six recurrences involved distant disease. No subgroup test.
+  claim_id: PMC13702116.c35
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: time to recurrence
+  object:
+    kind: measured_outcome
+    label: pathological tumor and nodal response group
+  predicate: differs_between
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2
+    quote: Time to recurrence differed significantly among the four pathological tumor-nodal response groups (global log-rank
+      p < 0.0001; Figure 2). The estimated probabilities of remaining recurrence-free at 5 years were 90.1% for ypT0N0, 53.8%
+      for ypT0N+, 81.6% for residual primary tumor/ypN0, and 46.3% for residual primary tumor/ypN+.
+  comparison:
+    type: multi_level
+  reported_stats:
+    group_1: 90.1
+    group_2: 53.8
+    group_3: 81.6
+    group_4: 46.3
+    p_value:
+      value: 0.0001
+      relation: below
+  notes: 'Global log-rank. Groups 1–4, five-year Kaplan–Meier percentages. Three-year values in T3: 96.2, 53.8, 85.4, 56.8.
+    Death censored for recurrence endpoints. Very small late risk sets.'
+  claim_id: PMC13702116.c36
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: ypT0N+
+  object:
+    kind: measured_outcome
+    label: time to recurrence
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: Pairwise comparisons showed significantly shorter TTR for ypT0N+ compared with ypT0N0 (Holm-adjusted p = 0.005)
+      and residual primary tumor/ypN0 (Holm-adjusted p = 0.007).
+  comparison:
+    type: survival
+    comparator:
+      label: ypT0N0
+  reported_stats:
+    p_value: 0.005
+  notes: Holm-adjusted pairwise log-rank. Null does not imply equivalence.
+  claim_id: PMC13702116.c37
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: ypT0N+
+  object:
+    kind: measured_outcome
+    label: time to recurrence
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: Pairwise comparisons showed significantly shorter TTR for ypT0N+ compared with ypT0N0 (Holm-adjusted p = 0.005)
+      and residual primary tumor/ypN0 (Holm-adjusted p = 0.007).
+  comparison:
+    type: survival
+    comparator:
+      label: residual primary with ypN0
+  reported_stats:
+    p_value: 0.007
+  notes: Holm-adjusted pairwise log-rank. Null does not imply equivalence.
+  claim_id: PMC13702116.c38
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: residual primary with ypN+
+  object:
+    kind: measured_outcome
+    label: time to recurrence
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: Residual primary tumor/ypN+ also had significantly shorter TTR than ypT0N0 (Holm-adjusted p = 0.003) and residual
+      primary tumor/ypN0 (Holm-adjusted p < 0.001).
+  comparison:
+    type: survival
+    comparator:
+      label: ypT0N0
+  reported_stats:
+    p_value: 0.003
+  notes: Holm-adjusted pairwise log-rank. Null does not imply equivalence.
+  claim_id: PMC13702116.c39
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: residual primary with ypN+
+  object:
+    kind: measured_outcome
+    label: time to recurrence
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: Residual primary tumor/ypN+ also had significantly shorter TTR than ypT0N0 (Holm-adjusted p = 0.003) and residual
+      primary tumor/ypN0 (Holm-adjusted p < 0.001).
+  comparison:
+    type: survival
+    comparator:
+      label: residual primary with ypN0
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+  notes: Holm-adjusted pairwise log-rank. Null does not imply equivalence.
+  claim_id: PMC13702116.c40
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: ypT0N+
+  object:
+    kind: measured_outcome
+    label: time to recurrence
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: In contrast, TTR did not differ significantly between ypT0N+ and residual primary tumor/ypN+ (Holm-adjusted p =
+      0.886).
+  comparison:
+    type: survival
+    comparator:
+      label: residual primary with ypN+
+  reported_stats:
+    p_value: 0.886
+  notes: Holm-adjusted pairwise log-rank. Null does not imply equivalence.
+  claim_id: PMC13702116.c41
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: time to distant metastasis
+  object:
+    kind: measured_outcome
+    label: pathological tumor and nodal response group
+  predicate: differs_between
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3
+    quote: Time to distant metastasis also differed significantly among the four groups (global log-rank p < 0.0001; Figure
+      3). The estimated probabilities of remaining free of distant metastasis at 5 years were 93.8% for ypT0N0, 53.8% for
+      ypT0N+, 83.8% for residual primary tumor/ypN0, and 50.3% for residual primary tumor/ypN+.
+  comparison:
+    type: multi_level
+  reported_stats:
+    group_1: 93.8
+    group_2: 53.8
+    group_3: 83.8
+    group_4: 50.3
+    p_value:
+      value: 0.0001
+      relation: below
+  notes: 'Global log-rank. Groups 1–4, five-year Kaplan–Meier percentages. Three-year values in T3: 100, 53.8, 86.4, 61.8.
+    Death censored for recurrence endpoints. Very small late risk sets.'
+  claim_id: PMC13702116.c42
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: ypT0N+
+  object:
+    kind: measured_outcome
+    label: time to distant metastasis
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: Pairwise comparisons demonstrated significantly shorter time to distant metastasis for ypT0N+ compared with ypT0N0
+      (Holm-adjusted p = 0.001) and residual primary tumor/ypN0 (Holm-adjusted p = 0.003).
+  comparison:
+    type: survival
+    comparator:
+      label: ypT0N0
+  reported_stats:
+    p_value: 0.001
+  notes: Holm-adjusted pairwise log-rank. Null does not imply equivalence.
+  claim_id: PMC13702116.c43
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: ypT0N+
+  object:
+    kind: measured_outcome
+    label: time to distant metastasis
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: Pairwise comparisons demonstrated significantly shorter time to distant metastasis for ypT0N+ compared with ypT0N0
+      (Holm-adjusted p = 0.001) and residual primary tumor/ypN0 (Holm-adjusted p = 0.003).
+  comparison:
+    type: survival
+    comparator:
+      label: residual primary with ypN0
+  reported_stats:
+    p_value: 0.003
+  notes: Holm-adjusted pairwise log-rank. Null does not imply equivalence.
+  claim_id: PMC13702116.c44
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: residual primary with ypN+
+  object:
+    kind: measured_outcome
+    label: time to distant metastasis
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: Residual primary tumor/ypN+ also had significantly shorter time to distant metastasis than ypT0N0 (Holm-adjusted
+      p = 0.002) and residual primary tumor/ypN0 (Holm-adjusted p = 0.001).
+  comparison:
+    type: survival
+    comparator:
+      label: ypT0N0
+  reported_stats:
+    p_value: 0.002
+  notes: Holm-adjusted pairwise log-rank. Null does not imply equivalence.
+  claim_id: PMC13702116.c45
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: residual primary with ypN+
+  object:
+    kind: measured_outcome
+    label: time to distant metastasis
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: Residual primary tumor/ypN+ also had significantly shorter time to distant metastasis than ypT0N0 (Holm-adjusted
+      p = 0.002) and residual primary tumor/ypN0 (Holm-adjusted p = 0.001).
+  comparison:
+    type: survival
+    comparator:
+      label: residual primary with ypN0
+  reported_stats:
+    p_value: 0.001
+  notes: Holm-adjusted pairwise log-rank. Null does not imply equivalence.
+  claim_id: PMC13702116.c46
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: ypT0N+
+  object:
+    kind: measured_outcome
+    label: time to distant metastasis
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: The difference between ypT0N+ and residual primary tumor/ypN+ was not statistically significant (Holm-adjusted
+      p = 0.694).
+  comparison:
+    type: survival
+    comparator:
+      label: residual primary with ypN+
+  reported_stats:
+    p_value: 0.694
+  notes: Holm-adjusted pairwise log-rank. Null does not imply equivalence.
+  claim_id: PMC13702116.c47
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  object:
+    kind: measured_outcome
+    label: pathological tumor and nodal response group
+  predicate: differs_between
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4
+    quote: Overall survival varied significantly across the four pathological tumor-nodal response groups (global log-rank
+      p = 0.00013; Figure 4). The corresponding 5-year OS estimates were 70.9% for ypT0N0, 51.3% for ypT0N+, 68.7% for residual
+      primary tumor/ypN0, and 38.8% for residual primary tumor/ypN+.
+  comparison:
+    type: multi_level
+  reported_stats:
+    group_1: 70.9
+    group_2: 51.3
+    group_3: 68.7
+    group_4: 38.8
+    p_value: 0.00013
+  notes: 'Global log-rank. Groups 1–4, five-year Kaplan–Meier percentages. Three-year values in T3: 79.4, 69.2, 75.6, 46.9.
+    Death censored for recurrence endpoints. Very small late risk sets.'
+  claim_id: PMC13702116.c48
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: residual primary with ypN+
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: In pairwise testing, patients with residual primary tumor/ypN+ had poorer OS than those with ypT0N0 (Holm-adjusted
+      p = 0.008) and residual primary tumor/ypN0 (Holm-adjusted p < 0.001).
+  comparison:
+    type: survival
+    comparator:
+      label: ypT0N0
+  reported_stats:
+    p_value: 0.008
+  notes: Holm-adjusted pairwise log-rank. Null does not imply equivalence.
+  claim_id: PMC13702116.c49
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: residual primary with ypN+
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: In pairwise testing, patients with residual primary tumor/ypN+ had poorer OS than those with ypT0N0 (Holm-adjusted
+      p = 0.008) and residual primary tumor/ypN0 (Holm-adjusted p < 0.001).
+  comparison:
+    type: survival
+    comparator:
+      label: residual primary with ypN0
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+  notes: Holm-adjusted pairwise log-rank. Null does not imply equivalence.
+  claim_id: PMC13702116.c50
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: ypT0N+
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: No significant difference was observed between ypT0N0 and ypT0N+ (Holm-adjusted p = 0.757) or between ypT0N+ and
+      residual primary tumor/ypN+ (Holm-adjusted p = 0.685).
+  comparison:
+    type: survival
+    comparator:
+      label: ypT0N0
+  reported_stats:
+    p_value: 0.757
+  notes: Holm-adjusted pairwise log-rank. Null does not imply equivalence.
+  claim_id: PMC13702116.c51
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: ypT0N+
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: No significant difference was observed between ypT0N0 and ypT0N+ (Holm-adjusted p = 0.757) or between ypT0N+ and
+      residual primary tumor/ypN+ (Holm-adjusted p = 0.685).
+  comparison:
+    type: survival
+    comparator:
+      label: residual primary with ypN+
+  reported_stats:
+    p_value: 0.685
+  notes: Holm-adjusted pairwise log-rank. Null does not imply equivalence.
+  claim_id: PMC13702116.c52
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: cumulative recurrence incidence
+  object:
+    kind: measured_outcome
+    label: pathological tumor and nodal response group
+  predicate: differs_between
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table S2B
+    quote: The cumulative incidence of recurrence differed significantly across the four pathological tumor-nodal response
+      groups (global Gray's test p < 0.001). At 5 years, the cumulative incidence of recurrence was 7.9% for ypT0N0, 46.2%
+      for ypT0N+, 15.3% for residual primary tumor/ypN0, and 40.5% for residual primary tumor/ypN+.
+  comparison:
+    type: multi_level
+  reported_stats:
+    group_1: 7.9
+    group_2: 46.2
+    group_3: 15.3
+    group_4: 40.5
+    p_value:
+      value: 0.001
+      relation: below
+  notes: Global Gray test with death competing. Five-year percentages. Three-year estimates 3.3, 46.2, 12.3, 33.6.
+  claim_id: PMC13702116.c53
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: cumulative recurrence incidence
+  object:
+    kind: measured_outcome
+    label: ypT0N+
+  predicate: differs_between
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table S2B
+  comparison:
+    type: two_group
+    comparator:
+      label: ypT0N0
+  reported_stats:
+    p_value: 0.006
+  notes: Pairwise Gray test, Holm adjusted.
+  claim_id: PMC13702116.c54
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: cumulative recurrence incidence
+  object:
+    kind: measured_outcome
+    label: residual primary with ypN0
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table S2B
+  comparison:
+    type: two_group
+    comparator:
+      label: ypT0N0
+  reported_stats:
+    p_value: 0.45
+  notes: Pairwise Gray test, Holm adjusted.
+  claim_id: PMC13702116.c55
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: cumulative recurrence incidence
+  object:
+    kind: measured_outcome
+    label: residual primary with ypN+
+  predicate: differs_between
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table S2B
+  comparison:
+    type: two_group
+    comparator:
+      label: ypT0N0
+  reported_stats:
+    p_value: 0.006
+  notes: Pairwise Gray test, Holm adjusted.
+  claim_id: PMC13702116.c56
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: cumulative recurrence incidence
+  object:
+    kind: measured_outcome
+    label: ypT0N+
+  predicate: differs_between
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table S2B
+  comparison:
+    type: two_group
+    comparator:
+      label: residual primary with ypN0
+  reported_stats:
+    p_value: 0.006
+  notes: Pairwise Gray test, Holm adjusted.
+  claim_id: PMC13702116.c57
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: cumulative recurrence incidence
+  object:
+    kind: measured_outcome
+    label: ypT0N+
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table S2B
+  comparison:
+    type: two_group
+    comparator:
+      label: residual primary with ypN+
+  reported_stats:
+    p_value: 0.466
+  notes: Pairwise Gray test, Holm adjusted.
+  claim_id: PMC13702116.c58
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: cumulative recurrence incidence
+  object:
+    kind: measured_outcome
+    label: residual primary with ypN+
+  predicate: differs_between
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table S2B
+  comparison:
+    type: two_group
+    comparator:
+      label: residual primary with ypN0
+  reported_stats:
+    p_value: 0.006
+  notes: Pairwise Gray test, Holm adjusted.
+  claim_id: PMC13702116.c59
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: cumulative distant metastasis incidence
+  object:
+    kind: measured_outcome
+    label: pathological tumor and nodal response group
+  predicate: differs_between
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table S2C
+    quote: A similar pattern was observed for distant metastasis (global Gray's test p < 0.001). The 5-year cumulative incidence
+      of distant metastasis was 4.6% for ypT0N0, 46.2% for ypT0N+, 13.4% for residual primary tumor/ypN0, and 36.3% for residual
+      primary tumor/ypN+.
+  comparison:
+    type: multi_level
+  reported_stats:
+    group_1: 4.6
+    group_2: 46.2
+    group_3: 13.4
+    group_4: 36.3
+    p_value:
+      value: 0.001
+      relation: below
+  notes: Global Gray test with death competing. Five-year percentages. Three-year estimates 0, 46.2, 11.4, 29.3.
+  claim_id: PMC13702116.c60
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: cumulative distant metastasis incidence
+  object:
+    kind: measured_outcome
+    label: ypT0N+
+  predicate: differs_between
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table S2C
+  comparison:
+    type: two_group
+    comparator:
+      label: ypT0N0
+  reported_stats:
+    p_value: 0.001
+  notes: Pairwise Gray test, Holm adjusted.
+  claim_id: PMC13702116.c61
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: cumulative distant metastasis incidence
+  object:
+    kind: measured_outcome
+    label: residual primary with ypN0
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table S2C
+  comparison:
+    type: two_group
+    comparator:
+      label: ypT0N0
+  reported_stats:
+    p_value: 0.247
+  notes: Pairwise Gray test, Holm adjusted.
+  claim_id: PMC13702116.c62
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: cumulative distant metastasis incidence
+  object:
+    kind: measured_outcome
+    label: residual primary with ypN+
+  predicate: differs_between
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table S2C
+  comparison:
+    type: two_group
+    comparator:
+      label: ypT0N0
+  reported_stats:
+    p_value: 0.006
+  notes: Pairwise Gray test, Holm adjusted.
+  claim_id: PMC13702116.c63
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: cumulative distant metastasis incidence
+  object:
+    kind: measured_outcome
+    label: ypT0N+
+  predicate: differs_between
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table S2C
+  comparison:
+    type: two_group
+    comparator:
+      label: residual primary with ypN0
+  reported_stats:
+    p_value: 0.003
+  notes: Pairwise Gray test, Holm adjusted.
+  claim_id: PMC13702116.c64
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: cumulative distant metastasis incidence
+  object:
+    kind: measured_outcome
+    label: ypT0N+
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table S2C
+  comparison:
+    type: two_group
+    comparator:
+      label: residual primary with ypN+
+  reported_stats:
+    p_value: 0.323
+  notes: Pairwise Gray test, Holm adjusted.
+  claim_id: PMC13702116.c65
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: cumulative distant metastasis incidence
+  object:
+    kind: measured_outcome
+    label: residual primary with ypN+
+  predicate: differs_between
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table S2C
+  comparison:
+    type: two_group
+    comparator:
+      label: residual primary with ypN0
+  reported_stats:
+    p_value: 0.007
+  notes: Pairwise Gray test, Holm adjusted.
+  claim_id: PMC13702116.c66
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: ypT0N+
+  object:
+    kind: measured_outcome
+    label: time to recurrence
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: 'Group 2: ypT0N+ 9.35 (1.88-46.37) 0.006 7.56 (1.49-38.40) 0.015'
+  comparison:
+    type: survival
+    comparator:
+      label: ypT0N0
+  reported_stats:
+    hazard_ratio: 9.35
+    p_value: 0.006
+    ci:
+      low: 1.88
+      high: 46.37
+      level: 95
+  notes: Time from surgery. Treatment selection by indication, especially adjuvant chemotherapy. Primary model has 43 events
+    and just two in the reference response group.
+  claim_id: PMC13702116.c67
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: ypT0N+
+  object:
+    kind: measured_outcome
+    label: time to recurrence
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: 'Group 2: ypT0N+ 9.35 (1.88-46.37) 0.006 7.56 (1.49-38.40) 0.015'
+  comparison:
+    type: survival
+    comparator:
+      label: ypT0N0
+    adjusted_for:
+    - label: age
+    - label: baseline CEA
+    - label: neoadjuvant treatment
+  reported_stats:
+    hazard_ratio: 7.56
+    p_value: 0.015
+    ci:
+      low: 1.49
+      high: 38.4
+      level: 95
+  notes: Time from surgery. Treatment selection by indication, especially adjuvant chemotherapy. Primary model has 43 events
+    and just two in the reference response group.
+  claim_id: PMC13702116.c68
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: residual primary with ypN0
+  object:
+    kind: measured_outcome
+    label: time to recurrence
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: 'Group 3: residual primary tumor/ypN0 2.43 (0.56-10.53) 0.235 2.15 (0.49-9.40) 0.307'
+  comparison:
+    type: survival
+    comparator:
+      label: ypT0N0
+  reported_stats:
+    hazard_ratio: 2.43
+    p_value: 0.235
+    ci:
+      low: 0.56
+      high: 10.53
+      level: 95
+  notes: Time from surgery. Treatment selection by indication, especially adjuvant chemotherapy. Primary model has 43 events
+    and just two in the reference response group.
+  claim_id: PMC13702116.c69
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: residual primary with ypN0
+  object:
+    kind: measured_outcome
+    label: time to recurrence
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: 'Group 3: residual primary tumor/ypN0 2.43 (0.56-10.53) 0.235 2.15 (0.49-9.40) 0.307'
+  comparison:
+    type: survival
+    comparator:
+      label: ypT0N0
+    adjusted_for:
+    - label: age
+    - label: baseline CEA
+    - label: neoadjuvant treatment
+  reported_stats:
+    hazard_ratio: 2.15
+    p_value: 0.307
+    ci:
+      low: 0.49
+      high: 9.4
+      level: 95
+  notes: Time from surgery. Treatment selection by indication, especially adjuvant chemotherapy. Primary model has 43 events
+    and just two in the reference response group.
+  claim_id: PMC13702116.c70
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: residual primary with ypN+
+  object:
+    kind: measured_outcome
+    label: time to recurrence
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: 'Group 4: residual primary tumor/ypN+ 8.46 (1.96-36.48) 0.004 7.10 (1.64-30.83) 0.009'
+  comparison:
+    type: survival
+    comparator:
+      label: ypT0N0
+  reported_stats:
+    hazard_ratio: 8.46
+    p_value: 0.004
+    ci:
+      low: 1.96
+      high: 36.48
+      level: 95
+  notes: Time from surgery. Treatment selection by indication, especially adjuvant chemotherapy. Primary model has 43 events
+    and just two in the reference response group.
+  claim_id: PMC13702116.c71
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: residual primary with ypN+
+  object:
+    kind: measured_outcome
+    label: time to recurrence
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: 'Group 4: residual primary tumor/ypN+ 8.46 (1.96-36.48) 0.004 7.10 (1.64-30.83) 0.009'
+  comparison:
+    type: survival
+    comparator:
+      label: ypT0N0
+    adjusted_for:
+    - label: age
+    - label: baseline CEA
+    - label: neoadjuvant treatment
+  reported_stats:
+    hazard_ratio: 7.1
+    p_value: 0.009
+    ci:
+      low: 1.64
+      high: 30.83
+      level: 95
+  notes: Time from surgery. Treatment selection by indication, especially adjuvant chemotherapy. Primary model has 43 events
+    and just two in the reference response group.
+  claim_id: PMC13702116.c72
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: phenotype
+    label: age
+    id: EFO:0000246
+  object:
+    kind: measured_outcome
+    label: time to recurrence
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Age, per 1-year increase 1.02 (0.98-1.05) 0.322 1.01 (0.97-1.04) 0.772
+  comparison:
+    type: survival
+    comparator:
+      label: per year
+  reported_stats:
+    hazard_ratio: 1.02
+    p_value: 0.322
+    ci:
+      low: 0.98
+      high: 1.05
+      level: 95
+  notes: Time from surgery. Treatment selection by indication, especially adjuvant chemotherapy. Primary model has 43 events
+    and just two in the reference response group.
+  claim_id: PMC13702116.c73
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: phenotype
+    label: age
+    id: EFO:0000246
+  object:
+    kind: measured_outcome
+    label: time to recurrence
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Age, per 1-year increase 1.02 (0.98-1.05) 0.322 1.01 (0.97-1.04) 0.772
+  comparison:
+    type: survival
+    comparator:
+      label: per year
+    adjusted_for:
+    - label: pathological response group
+    - label: baseline CEA
+    - label: neoadjuvant treatment
+  reported_stats:
+    hazard_ratio: 1.01
+    p_value: 0.772
+    ci:
+      low: 0.97
+      high: 1.04
+      level: 95
+  notes: Time from surgery. Treatment selection by indication, especially adjuvant chemotherapy. Primary model has 43 events
+    and just two in the reference response group.
+  claim_id: PMC13702116.c74
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: serum carcinoembryonic antigen measurement
+    id: EFO:0005760
+  object:
+    kind: measured_outcome
+    label: time to recurrence
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Baseline CEA, per 1 ng/mL increase 1.06 (1.03-1.10) <0.001 1.07 (1.03-1.11) <0.001
+  comparison:
+    type: survival
+    comparator:
+      label: per ng/mL
+  reported_stats:
+    hazard_ratio: 1.06
+    p_value:
+      value: 0.001
+      relation: below
+    ci:
+      low: 1.03
+      high: 1.1
+      level: 95
+  notes: Time from surgery. Treatment selection by indication, especially adjuvant chemotherapy. Primary model has 43 events
+    and just two in the reference response group.
+  claim_id: PMC13702116.c75
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: serum carcinoembryonic antigen measurement
+    id: EFO:0005760
+  object:
+    kind: measured_outcome
+    label: time to recurrence
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Baseline CEA, per 1 ng/mL increase 1.06 (1.03-1.10) <0.001 1.07 (1.03-1.11) <0.001
+  comparison:
+    type: survival
+    comparator:
+      label: per ng/mL
+    adjusted_for:
+    - label: pathological response group
+    - label: age
+    - label: neoadjuvant treatment
+  reported_stats:
+    hazard_ratio: 1.07
+    p_value:
+      value: 0.001
+      relation: below
+    ci:
+      low: 1.03
+      high: 1.11
+      level: 95
+  notes: Time from surgery. Treatment selection by indication, especially adjuvant chemotherapy. Primary model has 43 events
+    and just two in the reference response group.
+  claim_id: PMC13702116.c76
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: short-course radiotherapy
+  object:
+    kind: measured_outcome
+    label: time to recurrence
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Short-course RT 2.15 (1.10-4.20) 0.026 1.73 (0.82-3.65) 0.150
+  comparison:
+    type: survival
+    comparator:
+      label: long-course chemoradiotherapy
+  reported_stats:
+    hazard_ratio: 2.15
+    p_value: 0.026
+    ci:
+      low: 1.1
+      high: 4.2
+      level: 95
+  notes: Time from surgery. Treatment selection by indication, especially adjuvant chemotherapy. Primary model has 43 events
+    and just two in the reference response group.
+  claim_id: PMC13702116.c77
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: short-course radiotherapy
+  object:
+    kind: measured_outcome
+    label: time to recurrence
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Short-course RT 2.15 (1.10-4.20) 0.026 1.73 (0.82-3.65) 0.150
+  comparison:
+    type: survival
+    comparator:
+      label: long-course chemoradiotherapy
+    adjusted_for:
+    - label: pathological response group
+    - label: age
+    - label: baseline CEA
+  reported_stats:
+    hazard_ratio: 1.73
+    p_value: 0.15
+    ci:
+      low: 0.82
+      high: 3.65
+      level: 95
+  notes: Time from surgery. Treatment selection by indication, especially adjuvant chemotherapy. Primary model has 43 events
+    and just two in the reference response group.
+  claim_id: PMC13702116.c78
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: interval to surgery
+  object:
+    kind: measured_outcome
+    label: time to recurrence
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Interval from neoadjuvant treatment to surgery, per 1-day increase 0.983 (0.963-1.003) 0.093 - -
+  comparison:
+    type: survival
+    comparator:
+      label: per day
+  reported_stats:
+    hazard_ratio: 0.983
+    p_value: 0.093
+    ci:
+      low: 0.963
+      high: 1.003
+      level: 95
+  notes: Time from surgery. Treatment selection by indication, especially adjuvant chemotherapy. Primary model has 43 events
+    and just two in the reference response group.
+  claim_id: PMC13702116.c79
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: ultralow anterior resection
+  object:
+    kind: measured_outcome
+    label: time to recurrence
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: uLAR 0.56 (0.27-1.16) 0.121 - -
+  comparison:
+    type: survival
+    comparator:
+      label: low anterior resection
+  reported_stats:
+    hazard_ratio: 0.56
+    p_value: 0.121
+    ci:
+      low: 0.27
+      high: 1.16
+      level: 95
+  notes: Time from surgery. Treatment selection by indication, especially adjuvant chemotherapy. Primary model has 43 events
+    and just two in the reference response group.
+  claim_id: PMC13702116.c80
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: abdominoperineal resection
+  object:
+    kind: measured_outcome
+    label: time to recurrence
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: APR 0.85 (0.41-1.76) 0.665 - -
+  comparison:
+    type: survival
+    comparator:
+      label: low anterior resection
+  reported_stats:
+    hazard_ratio: 0.85
+    p_value: 0.665
+    ci:
+      low: 0.41
+      high: 1.76
+      level: 95
+  notes: Time from surgery. Treatment selection by indication, especially adjuvant chemotherapy. Primary model has 43 events
+    and just two in the reference response group.
+  claim_id: PMC13702116.c81
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: positive circumferential margin
+  object:
+    kind: measured_outcome
+    label: time to recurrence
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: CRM status, positive vs. negative 4.74 (2.58-8.71) <0.001 - -
+  comparison:
+    type: survival
+    comparator:
+      label: negative
+  reported_stats:
+    hazard_ratio: 4.74
+    p_value:
+      value: 0.001
+      relation: below
+    ci:
+      low: 2.58
+      high: 8.71
+      level: 95
+  notes: Time from surgery. Treatment selection by indication, especially adjuvant chemotherapy. Primary model has 43 events
+    and just two in the reference response group.
+  claim_id: PMC13702116.c82
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: moderate differentiation
+  object:
+    kind: measured_outcome
+    label: time to recurrence
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Moderately differentiated 4.56 (1.79-11.65) 0.002 - -
+  comparison:
+    type: survival
+    comparator:
+      label: well differentiated
+  reported_stats:
+    hazard_ratio: 4.56
+    p_value: 0.002
+    ci:
+      low: 1.79
+      high: 11.65
+      level: 95
+  notes: Time from surgery. Treatment selection by indication, especially adjuvant chemotherapy. Primary model has 43 events
+    and just two in the reference response group.
+  claim_id: PMC13702116.c83
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: poor differentiation
+  object:
+    kind: measured_outcome
+    label: time to recurrence
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Poorly differentiated 3.84 (0.92-16.12) 0.066 - -
+  comparison:
+    type: survival
+    comparator:
+      label: well differentiated
+  reported_stats:
+    hazard_ratio: 3.84
+    p_value: 0.066
+    ci:
+      low: 0.92
+      high: 16.12
+      level: 95
+  notes: Time from surgery. Treatment selection by indication, especially adjuvant chemotherapy. Primary model has 43 events
+    and just two in the reference response group.
+  claim_id: PMC13702116.c84
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: adjuvant chemotherapy
+  object:
+    kind: measured_outcome
+    label: time to recurrence
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Adjuvant chemotherapy, yes vs. no 4.74 (2.20-10.21) <0.001 - -
+  comparison:
+    type: survival
+    comparator:
+      label: none
+  reported_stats:
+    hazard_ratio: 4.74
+    p_value:
+      value: 0.001
+      relation: below
+    ci:
+      low: 2.2
+      high: 10.21
+      level: 95
+  notes: Time from surgery. Treatment selection by indication, especially adjuvant chemotherapy. Primary model has 43 events
+    and just two in the reference response group.
+  claim_id: PMC13702116.c85
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: at least twelve nodes
+  object:
+    kind: measured_outcome
+    label: time to recurrence
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: LN yield ≥ 12 vs. <12 1.10 (0.55-2.18) 0.787 - -
+  comparison:
+    type: survival
+    comparator:
+      label: fewer than twelve
+  reported_stats:
+    hazard_ratio: 1.1
+    p_value: 0.787
+    ci:
+      low: 0.55
+      high: 2.18
+      level: 95
+  notes: Time from surgery. Treatment selection by indication, especially adjuvant chemotherapy. Primary model has 43 events
+    and just two in the reference response group.
+  claim_id: PMC13702116.c86
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: ypT0N+
+  object:
+    kind: measured_outcome
+    label: time to recurrence
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table S2A1
+    quote: Reparameterization of the model using residual primary tumor/ypN0 as the reference group showed higher recurrence
+      hazards for both ypT0N+ (aHR 3.51, 95% CI 1.35-9.13; p = 0.010) and residual primary tumor/ypN+ (aHR 3.30, 95% CI 1.69-6.44;
+      p < 0.001).
+  comparison:
+    type: survival
+    comparator:
+      label: residual primary with ypN0
+    adjusted_for:
+    - label: age
+    - label: baseline CEA
+    - label: neoadjuvant treatment
+  reported_stats:
+    hazard_ratio: 3.51
+    p_value: 0.01
+    ci:
+      low: 1.35
+      high: 9.13
+      level: 95
+  notes: Reparameterized.
+  claim_id: PMC13702116.c87
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: residual primary with ypN+
+  object:
+    kind: measured_outcome
+    label: time to recurrence
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table S2A1
+    quote: Reparameterization of the model using residual primary tumor/ypN0 as the reference group showed higher recurrence
+      hazards for both ypT0N+ (aHR 3.51, 95% CI 1.35-9.13; p = 0.010) and residual primary tumor/ypN+ (aHR 3.30, 95% CI 1.69-6.44;
+      p < 0.001).
+  comparison:
+    type: survival
+    comparator:
+      label: residual primary with ypN0
+    adjusted_for:
+    - label: age
+    - label: baseline CEA
+    - label: neoadjuvant treatment
+  reported_stats:
+    hazard_ratio: 3.3
+    p_value:
+      value: 0.001
+      relation: below
+    ci:
+      low: 1.69
+      high: 6.44
+      level: 95
+  notes: Reparameterized.
+  claim_id: PMC13702116.c88
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: ypT0N+
+  object:
+    kind: measured_outcome
+    label: time to recurrence
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table S2A2
+    quote: 'Results from Firth penalized Cox regression were consistent with the primary analysis: compared with ypT0N0, the
+      penalized HR was 6.62 for ypT0N+ (95% CI 1.64-36.72; p = 0.008) and 5.84 for residual primary tumor/ypN+ (95% CI 1.83-29.31;
+      p = 0.002).'
+  comparison:
+    type: survival
+    comparator:
+      label: ypT0N0
+    adjusted_for:
+    - label: age
+    - label: baseline CEA
+    - label: neoadjuvant treatment
+  reported_stats:
+    hazard_ratio: 6.62
+    p_value: 0.008
+    ci:
+      low: 1.64
+      high: 36.72
+      level: 95
+  notes: Firth penalization.
+  claim_id: PMC13702116.c89
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: residual primary with ypN0
+  object:
+    kind: measured_outcome
+    label: time to recurrence
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table S2A2
+  comparison:
+    type: survival
+    comparator:
+      label: ypT0N0
+    adjusted_for:
+    - label: age
+    - label: baseline CEA
+    - label: neoadjuvant treatment
+  reported_stats:
+    hazard_ratio: 1.8
+    p_value: 0.354
+    ci:
+      low: 0.56
+      high: 9.06
+      level: 95
+  notes: Firth penalization.
+  claim_id: PMC13702116.c90
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: residual primary with ypN+
+  object:
+    kind: measured_outcome
+    label: time to recurrence
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table S2A2
+    quote: 'Results from Firth penalized Cox regression were consistent with the primary analysis: compared with ypT0N0, the
+      penalized HR was 6.62 for ypT0N+ (95% CI 1.64-36.72; p = 0.008) and 5.84 for residual primary tumor/ypN+ (95% CI 1.83-29.31;
+      p = 0.002).'
+  comparison:
+    type: survival
+    comparator:
+      label: ypT0N0
+    adjusted_for:
+    - label: age
+    - label: baseline CEA
+    - label: neoadjuvant treatment
+  reported_stats:
+    hazard_ratio: 5.84
+    p_value: 0.002
+    ci:
+      low: 1.83
+      high: 29.31
+      level: 95
+  notes: Firth penalization.
+  claim_id: PMC13702116.c91
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: ypT0N+
+  object:
+    kind: measured_outcome
+    label: time to recurrence
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table S2A3
+    quote: Further adjustment for pretreatment clinical T category yielded a similar estimate for ypT0N+ (aHR 7.72, 95% CI
+      1.52-39.12; p = 0.014), whereas the estimate for residual primary tumor/ypN+ was attenuated (aHR 3.79, 95% CI 0.81-17.71;
+      p = 0.090).
+  comparison:
+    type: survival
+    comparator:
+      label: ypT0N0
+    adjusted_for:
+    - label: age
+    - label: baseline CEA
+    - label: neoadjuvant treatment
+    - label: clinical T
+  reported_stats:
+    hazard_ratio: 7.72
+    p_value: 0.014
+    ci:
+      low: 1.52
+      high: 39.12
+      level: 95
+  notes: Clinical T violates proportional hazards. Supportive only.
+  claim_id: PMC13702116.c92
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: residual primary with ypN0
+  object:
+    kind: measured_outcome
+    label: time to recurrence
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table S2A3
+  comparison:
+    type: survival
+    comparator:
+      label: ypT0N0
+    adjusted_for:
+    - label: age
+    - label: baseline CEA
+    - label: neoadjuvant treatment
+    - label: clinical T
+  reported_stats:
+    hazard_ratio: 1.62
+    p_value: 0.528
+    ci:
+      low: 0.36
+      high: 7.23
+      level: 95
+  notes: Clinical T violates proportional hazards. Supportive only.
+  claim_id: PMC13702116.c93
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: residual primary with ypN+
+  object:
+    kind: measured_outcome
+    label: time to recurrence
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table S2A3
+    quote: Further adjustment for pretreatment clinical T category yielded a similar estimate for ypT0N+ (aHR 7.72, 95% CI
+      1.52-39.12; p = 0.014), whereas the estimate for residual primary tumor/ypN+ was attenuated (aHR 3.79, 95% CI 0.81-17.71;
+      p = 0.090).
+  comparison:
+    type: survival
+    comparator:
+      label: ypT0N0
+    adjusted_for:
+    - label: age
+    - label: baseline CEA
+    - label: neoadjuvant treatment
+    - label: clinical T
+  reported_stats:
+    hazard_ratio: 3.79
+    p_value: 0.09
+    ci:
+      low: 0.81
+      high: 17.71
+      level: 95
+  notes: Clinical T violates proportional hazards. Supportive only.
+  claim_id: PMC13702116.c94
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: ypT0N+
+  object:
+    kind: measured_outcome
+    label: time to recurrence
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table S2A4
+    quote: The association for ypT0N+ was also retained when baseline CEA was entered after natural-log transformation (aHR
+      7.98, 95% CI 1.57-40.70; p = 0.012).
+  comparison:
+    type: survival
+    comparator:
+      label: ypT0N0
+    adjusted_for:
+    - label: age
+    - label: log baseline CEA
+    - label: neoadjuvant treatment
+  reported_stats:
+    hazard_ratio: 7.98
+    p_value: 0.012
+    ci:
+      low: 1.57
+      high: 40.7
+      level: 95
+  notes: Log transformed CEA.
+  claim_id: PMC13702116.c95
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: residual primary with ypN0
+  object:
+    kind: measured_outcome
+    label: time to recurrence
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table S2A4
+  comparison:
+    type: survival
+    comparator:
+      label: ypT0N0
+    adjusted_for:
+    - label: age
+    - label: log baseline CEA
+    - label: neoadjuvant treatment
+  reported_stats:
+    hazard_ratio: 2.43
+    p_value: 0.236
+    ci:
+      low: 0.56
+      high: 10.53
+      level: 95
+  notes: Log transformed CEA.
+  claim_id: PMC13702116.c96
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: residual primary with ypN+
+  object:
+    kind: measured_outcome
+    label: time to recurrence
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table S2A4
+  comparison:
+    type: survival
+    comparator:
+      label: ypT0N0
+    adjusted_for:
+    - label: age
+    - label: log baseline CEA
+    - label: neoadjuvant treatment
+  reported_stats:
+    hazard_ratio: 6.81
+    p_value: 0.011
+    ci:
+      low: 1.57
+      high: 29.62
+      level: 95
+  notes: Log transformed CEA.
+  claim_id: PMC13702116.c97
+  context_id: ctx1
+- backed_by:
+  - e6
+  subject:
+    kind: measured_outcome
+    label: ypT0N+
+  object:
+    kind: measured_outcome
+    label: time to recurrence
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table S2E
+    quote: Within this baseline-stage-homogeneous subgroup, ypT0N+ remained associated with a higher recurrence hazard compared
+      with ypT0N0 (aHR 6.34, 95% CI 1.19-33.79; p = 0.031).
+  comparison:
+    type: survival
+    comparator:
+      label: ypT0N0
+    adjusted_for:
+    - label: age
+    - label: baseline CEA
+    - label: neoadjuvant treatment
+  reported_stats:
+    hazard_ratio: 6.34
+    p_value: 0.031
+    ci:
+      low: 1.19
+      high: 33.79
+      level: 95
+  notes: cT3N1 only, 21 events.
+  claim_id: PMC13702116.c98
+  context_id: ctx1
+- backed_by:
+  - e6
+  subject:
+    kind: measured_outcome
+    label: residual primary with ypN0
+  object:
+    kind: measured_outcome
+    label: time to recurrence
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table S2E
+    quote: The corresponding estimates were 1.12 (95% CI 0.23-5.45; p = 0.884) for residual primary tumor/ypN0 and 4.27 (95%
+      CI 0.83-21.87; p = 0.081) for residual primary tumor/ypN+.
+  comparison:
+    type: survival
+    comparator:
+      label: ypT0N0
+    adjusted_for:
+    - label: age
+    - label: baseline CEA
+    - label: neoadjuvant treatment
+  reported_stats:
+    hazard_ratio: 1.12
+    p_value: 0.884
+    ci:
+      low: 0.23
+      high: 5.45
+      level: 95
+  notes: cT3N1 only, 21 events.
+  claim_id: PMC13702116.c99
+  context_id: ctx1
+- backed_by:
+  - e6
+  subject:
+    kind: measured_outcome
+    label: residual primary with ypN+
+  object:
+    kind: measured_outcome
+    label: time to recurrence
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table S2E
+    quote: The corresponding estimates were 1.12 (95% CI 0.23-5.45; p = 0.884) for residual primary tumor/ypN0 and 4.27 (95%
+      CI 0.83-21.87; p = 0.081) for residual primary tumor/ypN+.
+  comparison:
+    type: survival
+    comparator:
+      label: ypT0N0
+    adjusted_for:
+    - label: age
+    - label: baseline CEA
+    - label: neoadjuvant treatment
+  reported_stats:
+    hazard_ratio: 4.27
+    p_value: 0.081
+    ci:
+      low: 0.83
+      high: 21.87
+      level: 95
+  notes: cT3N1 only, 21 events.
+  claim_id: PMC13702116.c100
+  context_id: ctx1
+- backed_by:
+  - e7
+  subject:
+    kind: measured_outcome
+    label: ypT0N+
+  object:
+    kind: measured_outcome
+    label: time to recurrence
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table S2F
+    quote: Compared with ypT0N0, ypT0N+ remained associated with a higher recurrence hazard (aHR 7.37, 95% CI 1.42-38.33;
+      p = 0.018), as did residual primary tumor/ypN+ (aHR 5.56, 95% CI 1.15-26.81; p = 0.032).
+  comparison:
+    type: survival
+    comparator:
+      label: ypT0N0
+    adjusted_for:
+    - label: age
+    - label: baseline CEA
+    - label: neoadjuvant treatment
+  reported_stats:
+    hazard_ratio: 7.37
+    p_value: 0.018
+    ci:
+      low: 1.42
+      high: 38.33
+      level: 95
+  notes: Negative CRM only, 24 events.
+  claim_id: PMC13702116.c101
+  context_id: ctx1
+- backed_by:
+  - e7
+  subject:
+    kind: measured_outcome
+    label: residual primary with ypN0
+  object:
+    kind: measured_outcome
+    label: time to recurrence
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table S2F
+  comparison:
+    type: survival
+    comparator:
+      label: ypT0N0
+    adjusted_for:
+    - label: age
+    - label: baseline CEA
+    - label: neoadjuvant treatment
+  reported_stats:
+    hazard_ratio: 1.31
+    p_value: 0.73
+    ci:
+      low: 0.28
+      high: 6.2
+      level: 95
+  notes: Negative CRM only, 24 events.
+  claim_id: PMC13702116.c102
+  context_id: ctx1
+- backed_by:
+  - e7
+  subject:
+    kind: measured_outcome
+    label: residual primary with ypN+
+  object:
+    kind: measured_outcome
+    label: time to recurrence
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table S2F
+    quote: Compared with ypT0N0, ypT0N+ remained associated with a higher recurrence hazard (aHR 7.37, 95% CI 1.42-38.33;
+      p = 0.018), as did residual primary tumor/ypN+ (aHR 5.56, 95% CI 1.15-26.81; p = 0.032).
+  comparison:
+    type: survival
+    comparator:
+      label: ypT0N0
+    adjusted_for:
+    - label: age
+    - label: baseline CEA
+    - label: neoadjuvant treatment
+  reported_stats:
+    hazard_ratio: 5.56
+    p_value: 0.032
+    ci:
+      low: 1.15
+      high: 26.81
+      level: 95
+  notes: Negative CRM only, 24 events.
+  claim_id: PMC13702116.c103
+  context_id: ctx1
+- backed_by:
+  - e8
+  subject:
+    kind: measured_outcome
+    label: ypT0N+
+  object:
+    kind: measured_outcome
+    label: time to recurrence
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table S2D
+    quote: For ypT0N+, the adjusted HR remained elevated but was estimated with substantial imprecision and did not reach
+      statistical significance (aHR 6.16, 95% CI 0.66-57.13; p = 0.110).
+  comparison:
+    type: survival
+    comparator:
+      label: ypT0N0
+    adjusted_for:
+    - label: age
+    - label: baseline CEA
+    - label: neoadjuvant treatment
+  reported_stats:
+    hazard_ratio: 6.16
+    p_value: 0.11
+    ci:
+      low: 0.66
+      high: 57.13
+      level: 95
+  notes: At least 12 nodes, 32 events. Imprecise.
+  claim_id: PMC13702116.c104
+  context_id: ctx1
+- backed_by:
+  - e8
+  subject:
+    kind: measured_outcome
+    label: residual primary with ypN0
+  object:
+    kind: measured_outcome
+    label: time to recurrence
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table S2D
+  comparison:
+    type: survival
+    comparator:
+      label: ypT0N0
+    adjusted_for:
+    - label: age
+    - label: baseline CEA
+    - label: neoadjuvant treatment
+  reported_stats:
+    hazard_ratio: 3.02
+    p_value: 0.288
+    ci:
+      low: 0.39
+      high: 23.15
+      level: 95
+  notes: At least 12 nodes, 32 events. Imprecise.
+  claim_id: PMC13702116.c105
+  context_id: ctx1
+- backed_by:
+  - e8
+  subject:
+    kind: measured_outcome
+    label: residual primary with ypN+
+  object:
+    kind: measured_outcome
+    label: time to recurrence
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table S2D
+    quote: In contrast, residual primary tumor/ypN+ retained a statistically significant association with recurrence (aHR
+      8.00, 95% CI 1.03-61.97; p = 0.047).
+  comparison:
+    type: survival
+    comparator:
+      label: ypT0N0
+    adjusted_for:
+    - label: age
+    - label: baseline CEA
+    - label: neoadjuvant treatment
+  reported_stats:
+    hazard_ratio: 8
+    p_value: 0.047
+    ci:
+      low: 1.03
+      high: 61.97
+      level: 95
+  notes: At least 12 nodes, 32 events. Imprecise.
+  claim_id: PMC13702116.c106
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: cT4
+  object:
+    kind: measured_outcome
+    label: time to recurrence
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table S2A3
+    quote: Pretreatment cT4 disease was associated with a higher recurrence hazard than cT3 disease in this model (aHR 3.45,
+      95% CI 1.63-7.30; p = 0.001).
+  comparison:
+    type: survival
+    comparator:
+      label: cT3
+    adjusted_for:
+    - label: pathological response group
+    - label: age
+    - label: baseline CEA
+    - label: neoadjuvant treatment
+  reported_stats:
+    hazard_ratio: 3.45
+    p_value: 0.001
+    ci:
+      low: 1.63
+      high: 7.3
+      level: 95
+  notes: Proportional hazards violated. Supportive only.
+  claim_id: PMC13702116.c107
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: log baseline CEA
+  object:
+    kind: measured_outcome
+    label: time to recurrence
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table S2A4
+  comparison:
+    type: survival
+    comparator:
+      label: per unit
+    adjusted_for:
+    - label: pathological response group
+    - label: age
+    - label: neoadjuvant treatment
+  reported_stats:
+    hazard_ratio: 1.82
+    p_value: 0.003
+    ci:
+      low: 1.23
+      high: 2.7
+      level: 95
+  notes: Log-scale sensitivity.
+  claim_id: PMC13702116.c108
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: ypT0N+
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: By comparison, neither ypT0N+ (aHR 1.11, 95% CI 0.39-3.20; p = 0.845) nor residual primary tumor/ypN0 (aHR 0.93,
+      95% CI 0.44-1.94; p = 0.839) differed significantly from ypT0N0.
+  comparison:
+    type: survival
+    comparator:
+      label: ypT0N0
+    adjusted_for:
+    - label: age
+    - label: baseline CEA
+    - label: neoadjuvant treatment
+  reported_stats:
+    hazard_ratio: 1.11
+    p_value: 0.845
+    ci:
+      low: 0.39
+      high: 3.2
+      level: 95
+  notes: All-cause mortality. Group 4 lower limit rounds to unity at P=.049.
+  claim_id: PMC13702116.c109
+  context_id: ctx1
+- backed_by:
+  - e9
+  subject:
+    kind: measured_outcome
+    label: ypT0N+
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table S3
+  comparison:
+    type: survival
+    comparator:
+      label: ypT0N0
+  reported_stats:
+    hazard_ratio: 2.65
+    p_value: 0.092
+    ci:
+      low: 0.85
+      high: 8.22
+      level: 95
+  notes: Excludes deaths within 90 days. 72 deaths. Threshold strictly below .05.
+  claim_id: PMC13702116.c110
+  context_id: ctx1
+- backed_by:
+  - e9
+  subject:
+    kind: measured_outcome
+    label: ypT0N+
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table S3
+  comparison:
+    type: survival
+    comparator:
+      label: ypT0N0
+    adjusted_for:
+    - label: age
+    - label: baseline CEA
+    - label: neoadjuvant treatment
+  reported_stats:
+    hazard_ratio: 1.62
+    p_value: 0.411
+    ci:
+      low: 0.51
+      high: 5.17
+      level: 95
+  notes: Excludes deaths within 90 days. 72 deaths. Threshold strictly below .05.
+  claim_id: PMC13702116.c111
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: residual primary with ypN0
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: By comparison, neither ypT0N+ (aHR 1.11, 95% CI 0.39-3.20; p = 0.845) nor residual primary tumor/ypN0 (aHR 0.93,
+      95% CI 0.44-1.94; p = 0.839) differed significantly from ypT0N0.
+  comparison:
+    type: survival
+    comparator:
+      label: ypT0N0
+    adjusted_for:
+    - label: age
+    - label: baseline CEA
+    - label: neoadjuvant treatment
+  reported_stats:
+    hazard_ratio: 0.93
+    p_value: 0.839
+    ci:
+      low: 0.44
+      high: 1.94
+      level: 95
+  notes: All-cause mortality. Group 4 lower limit rounds to unity at P=.049.
+  claim_id: PMC13702116.c112
+  context_id: ctx1
+- backed_by:
+  - e9
+  subject:
+    kind: measured_outcome
+    label: residual primary with ypN0
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table S3
+  comparison:
+    type: survival
+    comparator:
+      label: ypT0N0
+  reported_stats:
+    hazard_ratio: 1.5
+    p_value: 0.366
+    ci:
+      low: 0.62
+      high: 3.59
+      level: 95
+  notes: Excludes deaths within 90 days. 72 deaths. Threshold strictly below .05.
+  claim_id: PMC13702116.c113
+  context_id: ctx1
+- backed_by:
+  - e9
+  subject:
+    kind: measured_outcome
+    label: residual primary with ypN0
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table S3
+  comparison:
+    type: survival
+    comparator:
+      label: ypT0N0
+    adjusted_for:
+    - label: age
+    - label: baseline CEA
+    - label: neoadjuvant treatment
+  reported_stats:
+    hazard_ratio: 1.18
+    p_value: 0.711
+    ci:
+      low: 0.49
+      high: 2.87
+      level: 95
+  notes: Excludes deaths within 90 days. 72 deaths. Threshold strictly below .05.
+  claim_id: PMC13702116.c114
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: residual primary with ypN+
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: In the adjusted Cox model containing pathological tumor-nodal response group, neoadjuvant treatment type, age,
+      and baseline CEA, the residual primary tumor/ypN+ group had a higher mortality hazard than ypT0N0 (aHR 2.16, 95% CI
+      1.00-4.63; p = 0.049).
+  comparison:
+    type: survival
+    comparator:
+      label: ypT0N0
+    adjusted_for:
+    - label: age
+    - label: baseline CEA
+    - label: neoadjuvant treatment
+  reported_stats:
+    hazard_ratio: 2.16
+    p_value: 0.049
+    ci:
+      low: 1
+      high: 4.63
+      level: 95
+  notes: All-cause mortality. Group 4 lower limit rounds to unity at P=.049.
+  claim_id: PMC13702116.c115
+  context_id: ctx1
+- backed_by:
+  - e9
+  subject:
+    kind: measured_outcome
+    label: residual primary with ypN+
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table S3
+  comparison:
+    type: survival
+    comparator:
+      label: ypT0N0
+  reported_stats:
+    hazard_ratio: 4.54
+    p_value: 0.001
+    ci:
+      low: 1.88
+      high: 10.96
+      level: 95
+  notes: Excludes deaths within 90 days. 72 deaths. Threshold strictly below .05.
+  claim_id: PMC13702116.c116
+  context_id: ctx1
+- backed_by:
+  - e9
+  subject:
+    kind: measured_outcome
+    label: residual primary with ypN+
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table S3
+  comparison:
+    type: survival
+    comparator:
+      label: ypT0N0
+    adjusted_for:
+    - label: age
+    - label: baseline CEA
+    - label: neoadjuvant treatment
+  reported_stats:
+    hazard_ratio: 3.12
+    p_value: 0.013
+    ci:
+      low: 1.27
+      high: 7.68
+      level: 95
+  notes: Excludes deaths within 90 days. 72 deaths. Threshold strictly below .05.
+  claim_id: PMC13702116.c117
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: phenotype
+    label: age
+    id: EFO:0000246
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: Mortality hazard also increased with age (aHR 1.04 per year, 95% CI 1.01-1.07; p = 0.006) and baseline CEA concentration
+      (aHR 1.06 per 1 ng/mL increase, 95% CI 1.03-1.09; p < 0.001), whereas neoadjuvant treatment type was not statistically
+      significant.
+  comparison:
+    type: survival
+    comparator:
+      label: per year
+    adjusted_for:
+    - label: pathological response group
+    - label: baseline CEA
+    - label: neoadjuvant treatment
+  reported_stats:
+    hazard_ratio: 1.04
+    p_value: 0.006
+    ci:
+      low: 1.01
+      high: 1.07
+      level: 95
+  notes: All-cause mortality. Group 4 lower limit rounds to unity at P=.049.
+  claim_id: PMC13702116.c118
+  context_id: ctx1
+- backed_by:
+  - e9
+  subject:
+    kind: phenotype
+    label: age
+    id: EFO:0000246
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table S3
+  comparison:
+    type: survival
+    comparator:
+      label: per year
+  reported_stats:
+    hazard_ratio: 1.06
+    p_value:
+      value: 0.001
+      relation: below
+    ci:
+      low: 1.03
+      high: 1.09
+      level: 95
+  notes: Excludes deaths within 90 days. 72 deaths. Threshold strictly below .05.
+  claim_id: PMC13702116.c119
+  context_id: ctx1
+- backed_by:
+  - e9
+  subject:
+    kind: phenotype
+    label: age
+    id: EFO:0000246
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table S3
+  comparison:
+    type: survival
+    comparator:
+      label: per year
+    adjusted_for:
+    - label: pathological response group
+    - label: baseline CEA
+    - label: neoadjuvant treatment
+  reported_stats:
+    hazard_ratio: 1.04
+    p_value: 0.008
+    ci:
+      low: 1.01
+      high: 1.08
+      level: 95
+  notes: Excludes deaths within 90 days. 72 deaths. Threshold strictly below .05.
+  claim_id: PMC13702116.c120
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: serum carcinoembryonic antigen measurement
+    id: EFO:0005760
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: Mortality hazard also increased with age (aHR 1.04 per year, 95% CI 1.01-1.07; p = 0.006) and baseline CEA concentration
+      (aHR 1.06 per 1 ng/mL increase, 95% CI 1.03-1.09; p < 0.001), whereas neoadjuvant treatment type was not statistically
+      significant.
+  comparison:
+    type: survival
+    comparator:
+      label: per ng/mL
+    adjusted_for:
+    - label: pathological response group
+    - label: age
+    - label: neoadjuvant treatment
+  reported_stats:
+    hazard_ratio: 1.06
+    p_value:
+      value: 0.001
+      relation: below
+    ci:
+      low: 1.03
+      high: 1.09
+      level: 95
+  notes: All-cause mortality. Group 4 lower limit rounds to unity at P=.049.
+  claim_id: PMC13702116.c121
+  context_id: ctx1
+- backed_by:
+  - e9
+  subject:
+    kind: measured_outcome
+    label: serum carcinoembryonic antigen measurement
+    id: EFO:0005760
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table S3
+  comparison:
+    type: survival
+    comparator:
+      label: per ng/mL
+  reported_stats:
+    hazard_ratio: 1.05
+    p_value:
+      value: 0.001
+      relation: below
+    ci:
+      low: 1.03
+      high: 1.08
+      level: 95
+  notes: Excludes deaths within 90 days. 72 deaths. Threshold strictly below .05.
+  claim_id: PMC13702116.c122
+  context_id: ctx1
+- backed_by:
+  - e9
+  subject:
+    kind: measured_outcome
+    label: serum carcinoembryonic antigen measurement
+    id: EFO:0005760
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table S3
+  comparison:
+    type: survival
+    comparator:
+      label: per ng/mL
+    adjusted_for:
+    - label: pathological response group
+    - label: age
+    - label: neoadjuvant treatment
+  reported_stats:
+    hazard_ratio: 1.07
+    p_value:
+      value: 0.001
+      relation: below
+    ci:
+      low: 1.03
+      high: 1.1
+      level: 95
+  notes: Excludes deaths within 90 days. 72 deaths. Threshold strictly below .05.
+  claim_id: PMC13702116.c123
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: short-course radiotherapy
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: Mortality hazard also increased with age (aHR 1.04 per year, 95% CI 1.01-1.07; p = 0.006) and baseline CEA concentration
+      (aHR 1.06 per 1 ng/mL increase, 95% CI 1.03-1.09; p < 0.001), whereas neoadjuvant treatment type was not statistically
+      significant.
+  comparison:
+    type: survival
+    comparator:
+      label: long-course chemoradiotherapy
+    adjusted_for:
+    - label: pathological response group
+    - label: age
+    - label: baseline CEA
+  notes: No numerical treatment estimate for the full OS cohort.
+  claim_id: PMC13702116.c124
+  context_id: ctx1
+- backed_by:
+  - e9
+  subject:
+    kind: measured_outcome
+    label: short-course radiotherapy
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table S3
+  comparison:
+    type: survival
+    comparator:
+      label: long-course chemoradiotherapy
+  reported_stats:
+    hazard_ratio: 2.72
+    p_value:
+      value: 0.001
+      relation: below
+    ci:
+      low: 1.68
+      high: 4.41
+      level: 95
+  notes: Excludes deaths within 90 days. 72 deaths. Threshold strictly below .05.
+  claim_id: PMC13702116.c125
+  context_id: ctx1
+- backed_by:
+  - e9
+  subject:
+    kind: measured_outcome
+    label: short-course radiotherapy
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table S3
+  comparison:
+    type: survival
+    comparator:
+      label: long-course chemoradiotherapy
+    adjusted_for:
+    - label: pathological response group
+    - label: age
+    - label: baseline CEA
+  reported_stats:
+    hazard_ratio: 1.74
+    p_value: 0.05
+    ci:
+      low: 1
+      high: 3.03
+      level: 95
+  notes: Excludes deaths within 90 days. 72 deaths. Threshold strictly below .05.
+  claim_id: PMC13702116.c126
+  context_id: ctx1

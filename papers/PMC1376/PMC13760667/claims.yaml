@@ -1,0 +1,999 @@
+schema_version: '0.4'
+paper_id: PMC13760667
+claims:
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: interobserver agreement
+  object:
+    kind: disease
+    label: colorectal cancer
+    id: MONDO:0005575
+  predicate: occurs_in
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Materials and methods
+    quote: 'To assess interobserver agreement, IHC slides were independently evaluated by two blinded pathologists. The Cohen''s
+      kappa coefficient (κ) was 0.82 (95% CI: 0.75-0.89), indicating excellent interobserver agreement. Discordant cases were
+      jointly reviewed using a multi-head microscope to reach a final consensus.'
+  reported_stats:
+    cohen_kappa: 0.82
+    ci:
+      low: 0.75
+      high: 0.89
+      level: 95
+  notes: Two blinded pathologists with consensus review of discordant slides.
+  claim_id: PMC13760667.c01
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: positive nuclear staining
+    measures:
+      kind: protein
+      label: TP53
+      id: ENSG00000141510
+  object:
+    kind: disease
+    label: malignant colon neoplasm
+    id: MONDO:0021063
+  predicate: occurs_in
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table I
+    quote: Colon, n 21 47 34 6 9 19 12 56
+  reported_stats:
+    numerator: 47
+    denominator: 68
+  notes: Moderate or strong nuclear p53 in at least 10% of tumor cells.
+  claim_id: PMC13760667.c02
+  context_id: ctx2
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: nuclear staining grade
+    measures:
+      kind: protein
+      label: CTNNB1
+      id: ENSG00000168036
+  object:
+    kind: disease
+    label: malignant colon neoplasm
+    id: MONDO:0021063
+  predicate: occurs_in
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table I
+    quote: Colon, n 21 47 34 6 9 19 12 56
+  reported_stats:
+    negative: 34
+    weak: 6
+    moderate: 9
+    strong: 19
+  notes: Intensity only, scored zero to three.
+  claim_id: PMC13760667.c03
+  context_id: ctx2
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: weak positive cytoplasmic staining
+    measures:
+      kind: protein
+      label: CTNNB1
+      id: ENSG00000168036
+  object:
+    kind: disease
+    label: malignant colon neoplasm
+    id: MONDO:0021063
+  predicate: occurs_in
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table I
+    quote: Colon, n 21 47 34 6 9 19 12 56
+  reported_stats:
+    numerator: 12
+    denominator: 68
+    strong: 56
+  notes: Weak category defined as moderate staining in 5–29% of cells. Strong requires strong staining in at least 30%.
+  claim_id: PMC13760667.c04
+  context_id: ctx2
+- backed_by:
+  - e3
+  subject:
+    kind: measured_outcome
+    label: positive nuclear staining
+    measures:
+      kind: protein
+      label: TP53
+      id: ENSG00000141510
+  object:
+    kind: disease
+    label: rectal cancer
+    id: MONDO:0006519
+  predicate: occurs_in
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table I
+    quote: Rectal, n 32 71 27 9 14 53 18 85
+  reported_stats:
+    numerator: 71
+    denominator: 103
+  notes: Moderate or strong nuclear p53 in at least 10% of tumor cells.
+  claim_id: PMC13760667.c05
+  context_id: ctx3
+- backed_by:
+  - e3
+  subject:
+    kind: measured_outcome
+    label: nuclear staining grade
+    measures:
+      kind: protein
+      label: CTNNB1
+      id: ENSG00000168036
+  object:
+    kind: disease
+    label: rectal cancer
+    id: MONDO:0006519
+  predicate: occurs_in
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table I
+    quote: Rectal, n 32 71 27 9 14 53 18 85
+  reported_stats:
+    negative: 27
+    weak: 9
+    moderate: 14
+    strong: 53
+  notes: Intensity only, scored zero to three.
+  claim_id: PMC13760667.c06
+  context_id: ctx3
+- backed_by:
+  - e3
+  subject:
+    kind: measured_outcome
+    label: weak positive cytoplasmic staining
+    measures:
+      kind: protein
+      label: CTNNB1
+      id: ENSG00000168036
+  object:
+    kind: disease
+    label: rectal cancer
+    id: MONDO:0006519
+  predicate: occurs_in
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table I
+    quote: Rectal, n 32 71 27 9 14 53 18 85
+  reported_stats:
+    numerator: 18
+    denominator: 103
+    strong: 85
+  notes: Weak category defined as moderate staining in 5–29% of cells. Strong requires strong staining in at least 30%.
+  claim_id: PMC13760667.c07
+  context_id: ctx3
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: positive nuclear staining
+    measures:
+      kind: protein
+      label: TP53
+      id: ENSG00000141510
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2A
+    quote: In patients with colon cancer, neither p53 expression nor nuclear β-catenin intensity was significantly associated
+      with OS (P=0.891 and P=0.683, respectively).
+  comparison:
+    type: survival
+    comparator:
+      label: negative nuclear staining
+  reported_stats:
+    p_value: 0.891
+  notes: Log-rank. Within-site comparison.
+  claim_id: PMC13760667.c08
+  context_id: ctx2
+- backed_by:
+  - e3
+  subject:
+    kind: measured_outcome
+    label: positive nuclear staining
+    measures:
+      kind: protein
+      label: TP53
+      id: ENSG00000141510
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2B
+    quote: Similar results were observed in rectal cancer patients (P=0.755 and P=0.448, respectively; Figs. 2, and 3A and
+      B).
+  comparison:
+    type: survival
+    comparator:
+      label: negative nuclear staining
+  reported_stats:
+    p_value: 0.755
+  notes: Log-rank. Within-site comparison.
+  claim_id: PMC13760667.c09
+  context_id: ctx3
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: positive nuclear staining
+    measures:
+      kind: protein
+      label: CTNNB1
+      id: ENSG00000168036
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3A
+    quote: In patients with colon cancer, neither p53 expression nor nuclear β-catenin intensity was significantly associated
+      with OS (P=0.891 and P=0.683, respectively).
+  comparison:
+    type: survival
+    comparator:
+      label: negative nuclear staining
+  reported_stats:
+    p_value: 0.683
+  notes: Log-rank. Within-site comparison.
+  claim_id: PMC13760667.c10
+  context_id: ctx2
+- backed_by:
+  - e3
+  subject:
+    kind: measured_outcome
+    label: positive nuclear staining
+    measures:
+      kind: protein
+      label: CTNNB1
+      id: ENSG00000168036
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3B
+    quote: Similar results were observed in rectal cancer patients (P=0.755 and P=0.448, respectively; Figs. 2, and 3A and
+      B).
+  comparison:
+    type: survival
+    comparator:
+      label: negative nuclear staining
+  reported_stats:
+    p_value: 0.448
+  notes: Log-rank. Within-site comparison.
+  claim_id: PMC13760667.c11
+  context_id: ctx3
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: weak positive cytoplasmic staining
+    measures:
+      kind: protein
+      label: CTNNB1
+      id: ENSG00000168036
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3C
+    quote: Cytoplasmic β-catenin intensity (weak positive vs. strong positive) was not associated with OS in colon cancer
+      (P=0.718; Fig. 3C).
+  comparison:
+    type: survival
+    comparator:
+      label: strong positive cytoplasmic staining
+  reported_stats:
+    p_value: 0.718
+  notes: Log-rank. Within-site comparison.
+  claim_id: PMC13760667.c12
+  context_id: ctx2
+- backed_by:
+  - e3
+  subject:
+    kind: measured_outcome
+    label: weak positive cytoplasmic staining
+    measures:
+      kind: protein
+      label: CTNNB1
+      id: ENSG00000168036
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3D
+    quote: 'However, among rectal cancer patients (n=103), those with lower cytoplasmic β-catenin intensity (weak positive)
+      exhibited significantly shorter OS compared with those with higher intensity (strong positive) (median OS: 94 months
+      vs. not reached; P=0.026; Fig. 3D).'
+  comparison:
+    type: survival
+    comparator:
+      label: strong positive cytoplasmic staining
+  reported_stats:
+    weak_median_months: 94
+    p_value: 0.026
+  notes: Log-rank. Strong group median unreached. Only 18 weak cases. No test of interaction by site.
+  claim_id: PMC13760667.c13
+  context_id: ctx3
+- backed_by:
+  - e3
+  subject:
+    kind: measured_outcome
+    label: male sex
+  object:
+    kind: measured_outcome
+    label: weak positive cytoplasmic staining
+    measures:
+      kind: protein
+      label: CTNNB1
+      id: ENSG00000168036
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table II
+    quote: Sex, n (%) 0.186 Male 13 (72.2) 47 (55.3) Female 5 (27.8) 38 (44.7)
+  comparison:
+    type: two_group
+    comparator:
+      label: strong positive cytoplasmic staining
+  reported_stats:
+    weak: 72.2
+    strong: 55.3
+    p_value: 0.186
+  notes: Percent. Weak n=18 vs strong n=85.
+  claim_id: PMC13760667.c14
+  context_id: ctx3
+- backed_by:
+  - e3
+  subject:
+    kind: phenotype
+    label: age
+    id: EFO:0000246
+  object:
+    kind: measured_outcome
+    label: weak positive cytoplasmic staining
+    measures:
+      kind: protein
+      label: CTNNB1
+      id: ENSG00000168036
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table II
+    quote: Median age, years (IQR) 62 (54-70) 63 (58-70) 0.487
+  comparison:
+    type: two_group
+    comparator:
+      label: strong positive cytoplasmic staining
+  reported_stats:
+    weak: 62
+    strong: 63
+    p_value: 0.487
+  notes: Median years. Weak n=18 vs strong n=85.
+  claim_id: PMC13760667.c15
+  context_id: ctx3
+- backed_by:
+  - e3
+  subject:
+    kind: measured_outcome
+    label: histological differentiation
+  object:
+    kind: measured_outcome
+    label: weak positive cytoplasmic staining
+    measures:
+      kind: protein
+      label: CTNNB1
+      id: ENSG00000168036
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table II
+    quote: Histological 0.394 differentiation, n (%) W/D 5 (27.8) 27 (31.8) M/D 11 (61.1) 55 (64.7) P/D and others 2 (11.1)
+      3 (3.5)
+  comparison:
+    type: two_group
+    comparator:
+      label: strong positive cytoplasmic staining
+  reported_stats:
+    weak: 61.1
+    strong: 64.7
+    p_value: 0.394
+  notes: Moderately differentiated percent, omnibus test. Weak n=18 vs strong n=85.
+  claim_id: PMC13760667.c16
+  context_id: ctx3
+- backed_by:
+  - e3
+  subject:
+    kind: measured_outcome
+    label: TNM stage
+  object:
+    kind: measured_outcome
+    label: weak positive cytoplasmic staining
+    measures:
+      kind: protein
+      label: CTNNB1
+      id: ENSG00000168036
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table II
+    quote: TNM stage, n (%) 0.229 I 1 (5.6) 22 (25.9) II 7 (38.9) 33 (38.8) III 9 (50.0) 27 (31.8) IV 1 (5.6) 3 (3.5)
+  comparison:
+    type: two_group
+    comparator:
+      label: strong positive cytoplasmic staining
+  reported_stats:
+    weak: 50
+    strong: 31.8
+    p_value: 0.229
+  notes: Stage III percent, omnibus test. Weak n=18 vs strong n=85.
+  claim_id: PMC13760667.c17
+  context_id: ctx3
+- backed_by:
+  - e3
+  subject:
+    kind: measured_outcome
+    label: serum carcinoembryonic antigen measurement
+    id: EFO:0005760
+  object:
+    kind: measured_outcome
+    label: weak positive cytoplasmic staining
+    measures:
+      kind: protein
+      label: CTNNB1
+      id: ENSG00000168036
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table II
+    quote: Mean CEA, ng/ml (SD) 3.9 (8.0) 4.4 (8.2) 0.137
+  comparison:
+    type: two_group
+    comparator:
+      label: strong positive cytoplasmic staining
+  reported_stats:
+    weak: 3.9
+    strong: 4.4
+    p_value: 0.137
+  notes: Mean ng/mL. Weak n=18 vs strong n=85.
+  claim_id: PMC13760667.c18
+  context_id: ctx3
+- backed_by:
+  - e3
+  subject:
+    kind: measured_outcome
+    label: female sex
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table III
+    quote: Female 0.625 (0.289-1.354) 0.234
+  comparison:
+    type: survival
+    comparator:
+      label: male
+    adjusted_for:
+    - label: age
+    - label: histological differentiation
+    - label: TNM stage
+    - label: p53 staining
+    - label: cytoplasmic beta-catenin intensity
+  reported_stats:
+    hazard_ratio: 0.625
+    p_value: 0.234
+    ci:
+      low: 0.289
+      high: 1.354
+      level: 95
+  notes: 'Cox model, all-cause death. Nuclear beta-catenin has no displayed adjusted coefficient. '
+  claim_id: PMC13760667.c19
+  context_id: ctx3
+- backed_by:
+  - e3
+  subject:
+    kind: phenotype
+    label: age
+    id: EFO:0000246
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table III
+    quote: Age, years (per year) 1.016 (0.982-1.051) 0.359
+  comparison:
+    type: survival
+    comparator:
+      label: per year
+    adjusted_for:
+    - label: sex
+    - label: histological differentiation
+    - label: TNM stage
+    - label: p53 staining
+    - label: cytoplasmic beta-catenin intensity
+  reported_stats:
+    hazard_ratio: 1.016
+    p_value: 0.359
+    ci:
+      low: 0.982
+      high: 1.051
+      level: 95
+  notes: 'Cox model, all-cause death. Nuclear beta-catenin has no displayed adjusted coefficient. '
+  claim_id: PMC13760667.c20
+  context_id: ctx3
+- backed_by:
+  - e3
+  subject:
+    kind: measured_outcome
+    label: moderate differentiation
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table III
+    quote: M/D 0.940 (0.423-2.085) 0.878
+  comparison:
+    type: survival
+    comparator:
+      label: well differentiated
+    adjusted_for:
+    - label: sex
+    - label: age
+    - label: TNM stage
+    - label: p53 staining
+    - label: cytoplasmic beta-catenin intensity
+  reported_stats:
+    hazard_ratio: 0.94
+    p_value: 0.878
+    ci:
+      low: 0.423
+      high: 2.085
+      level: 95
+  notes: 'Cox model, all-cause death. Nuclear beta-catenin has no displayed adjusted coefficient. '
+  claim_id: PMC13760667.c21
+  context_id: ctx3
+- backed_by:
+  - e3
+  subject:
+    kind: measured_outcome
+    label: poor differentiation or other
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table III
+    quote: P/D or others 3.071 (0.828-11.395) 0.094
+  comparison:
+    type: survival
+    comparator:
+      label: well differentiated
+    adjusted_for:
+    - label: sex
+    - label: age
+    - label: TNM stage
+    - label: p53 staining
+    - label: cytoplasmic beta-catenin intensity
+  reported_stats:
+    hazard_ratio: 3.071
+    p_value: 0.094
+    ci:
+      low: 0.828
+      high: 11.395
+      level: 95
+  notes: 'Cox model, all-cause death. Nuclear beta-catenin has no displayed adjusted coefficient. '
+  claim_id: PMC13760667.c22
+  context_id: ctx3
+- backed_by:
+  - e3
+  subject:
+    kind: measured_outcome
+    label: TNM stage II
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table III
+    quote: II 1.685 (0.762-3.725) 0.197
+  comparison:
+    type: survival
+    comparator:
+      label: stage I
+    adjusted_for:
+    - label: sex
+    - label: age
+    - label: histological differentiation
+    - label: p53 staining
+    - label: cytoplasmic beta-catenin intensity
+  reported_stats:
+    hazard_ratio: 1.685
+    p_value: 0.197
+    ci:
+      low: 0.762
+      high: 3.725
+      level: 95
+  notes: 'Cox model, all-cause death. Nuclear beta-catenin has no displayed adjusted coefficient. '
+  claim_id: PMC13760667.c23
+  context_id: ctx3
+- backed_by:
+  - e3
+  subject:
+    kind: measured_outcome
+    label: TNM stage III or IV
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table III
+    quote: III/IV 17.856 (4.895-65.140) <0.001
+  comparison:
+    type: survival
+    comparator:
+      label: stage I
+    adjusted_for:
+    - label: sex
+    - label: age
+    - label: histological differentiation
+    - label: p53 staining
+    - label: cytoplasmic beta-catenin intensity
+  reported_stats:
+    hazard_ratio: 17.856
+    p_value:
+      value: 0.001
+      relation: below
+    ci:
+      low: 4.895
+      high: 65.14
+      level: 95
+  notes: 'Cox model, all-cause death. Nuclear beta-catenin has no displayed adjusted coefficient. '
+  claim_id: PMC13760667.c24
+  context_id: ctx3
+- backed_by:
+  - e3
+  subject:
+    kind: measured_outcome
+    label: positive nuclear staining
+    measures:
+      kind: protein
+      label: TP53
+      id: ENSG00000141510
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table III
+    quote: Positive 1.103 (0.509-2.393) 0.804
+  comparison:
+    type: survival
+    comparator:
+      label: negative p53
+    adjusted_for:
+    - label: sex
+    - label: age
+    - label: histological differentiation
+    - label: TNM stage
+    - label: cytoplasmic beta-catenin intensity
+  reported_stats:
+    hazard_ratio: 1.103
+    p_value: 0.804
+    ci:
+      low: 0.509
+      high: 2.393
+      level: 95
+  notes: 'Cox model, all-cause death. Nuclear beta-catenin has no displayed adjusted coefficient. '
+  claim_id: PMC13760667.c25
+  context_id: ctx3
+- backed_by:
+  - e3
+  subject:
+    kind: measured_outcome
+    label: weak positive cytoplasmic staining
+    measures:
+      kind: protein
+      label: CTNNB1
+      id: ENSG00000168036
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table III
+    quote: Weak positive 2.271 (1.063-4.852) 0.034
+  comparison:
+    type: survival
+    comparator:
+      label: strong positive cytoplasmic staining
+    adjusted_for:
+    - label: sex
+    - label: age
+    - label: histological differentiation
+    - label: TNM stage
+    - label: p53 staining
+  reported_stats:
+    hazard_ratio: 2.271
+    p_value: 0.034
+    ci:
+      low: 1.063
+      high: 4.852
+      level: 95
+  notes: Cox model, all-cause death. Nuclear beta-catenin has no displayed adjusted coefficient. Weak group small. Observational
+    association awaits modern validation.
+  claim_id: PMC13760667.c26
+  context_id: ctx3
+- backed_by:
+  - e3
+  subject:
+    kind: measured_outcome
+    label: cytoplasmic staining category
+    measures:
+      kind: protein
+      label: CTNNB1
+      id: ENSG00000168036
+  object:
+    kind: measured_outcome
+    label: nuclear staining grade
+    measures:
+      kind: protein
+      label: CTNNB1
+      id: ENSG00000168036
+  predicate: differs_between
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4
+    quote: A significant association was observed between cytoplasmic and nuclear β-catenin intensity (Fisher's exact test;
+      P<0.001; Fig. 4).
+  comparison:
+    type: multi_level
+  reported_stats:
+    zero_weak: 13
+    zero_strong: 14
+    one_weak: 1
+    one_strong: 8
+    two_weak: 2
+    two_strong: 12
+    three_weak: 2
+    three_strong: 51
+    p_value:
+      value: 0.001
+      relation: below
+  notes: Fisher exact test. Pairs are weak and strong cytoplasmic counts per nuclear grade.
+  claim_id: PMC13760667.c27
+  context_id: ctx3
+- backed_by:
+  - e3
+  subject:
+    kind: protein
+    label: CTNNB1
+    id: ENSG00000168036
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: associated_with
+  direction: not_stated
+  claim_type: open_question
+  asserted_strength: associational
+  author_certainty: speculated
+  rests_on: text
+  locator:
+    section: Discussion
+    quote: The molecular mechanisms linking low cytoplasmic β-catenin expression to poor prognosis in rectal cancer remain
+      to be fully elucidated, but several pathways may explain this phenomenon.
+  notes: What explains the association between low cytoplasmic beta-catenin and poorer rectal cancer prognosis? Adhesion and
+    signaling hypotheses remain untested.
+  claim_id: PMC13760667.c28
+  context_id: ctx3

@@ -1,0 +1,2668 @@
+schema_version: '0.4'
+paper_id: PMC13707151
+claims:
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: deaths during complete follow-up
+  object:
+    kind: disease
+    label: rectal cancer
+    id: MONDO:0006519
+  predicate: occurs_in
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: 'Of 917 patients with rectal cancer who underwent primary tumour resection at LUHS Kaunas Clinics between 2004
+      and 2023, 78 were excluded due to stage IV disease and/or unknown vital status, yielding a final cohort of 839 patients:
+      426 in the 2004-2013 cohort and 413 in the 2014-2023 cohort. The median follow-up was 142 months (IQR 80-190) and 58
+      months (IQR 30-82), respectively. During the observation period, 323 deaths (75.8%) occurred in the 2004-2013 cohort
+      and 163 (39.5%) in the 2014-2023 cohort; these crude rates reflect the substantially longer follow-up in the earlier
+      cohort.'
+  reported_stats:
+    later_deaths: 163
+    earlier_deaths: 323
+    later_median_months: 58
+    earlier_median_months: 142
+  notes: Unequal follow-up. No interpretation as a survival comparison.
+  claim_id: PMC13707151.c01
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: deaths within five years
+  object:
+    kind: disease
+    label: rectal cancer
+    id: MONDO:0006519
+  predicate: occurs_in
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Within the pre-specified 60-month horizon of the primary analysis there were 150 deaths (35.2%) in the 2004-2013
+      cohort and 111 (26.9%) in the 2014-2023 cohort, of which 122 and 76, respectively, were attributed to rectal cancer.
+      Deaths from causes other than rectal cancer numbered 31 (7.3%) and 37 (9.0%), so that the share of all deaths not attributable
+      to rectal cancer rose from 20.7% in 2004-2013 to 33.3% in 2014-2023. No patient in the 2004-2013 cohort had less than
+      60 months of follow-up for overall survival, whereas 42 patients (10.2%) in the 2014-2023 cohort were censored before
+      60 months.
+  reported_stats:
+    later_deaths: 111
+    earlier_deaths: 150
+    later_cancer: 76
+    earlier_cancer: 122
+    later_censored_early: 42
+    earlier_censored_early: 0
+  notes: Used T3 and F1. Reported noncancer counts 37 and 31 do not reconcile with all-cause and cancer totals.
+  claim_id: PMC13707151.c02
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: male sex
+  object:
+    kind: measured_outcome
+    label: diagnosis in 2014–2023
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Men, n (%) 263 (61.74) 234 (56.66) 497 (59.24) 0.134
+  comparison:
+    type: two_group
+    comparator:
+      label: diagnosis in 2004–2013
+  reported_stats:
+    later: 56.66
+    earlier: 61.74
+    p_value: 0.134
+  notes: ' Values in percent, P for overall distribution.'
+  claim_id: PMC13707151.c03
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: phenotype
+    label: age
+    id: EFO:0000246
+  object:
+    kind: measured_outcome
+    label: diagnosis in 2014–2023
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Age at diagnosis, years 0.612 median 68.0 69.0 68.0
+  comparison:
+    type: two_group
+    comparator:
+      label: diagnosis in 2004–2013
+  reported_stats:
+    later: 69
+    earlier: 68
+    p_value: 0.612
+  notes: Medians in years.
+  claim_id: PMC13707151.c04
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: adenocarcinoma
+  object:
+    kind: measured_outcome
+    label: diagnosis in 2014–2023
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Tumor morphology (histology), n (%) 0.265 Adenocarcinoma 393 (92.25) 389 (94.19) 782 (93.21)
+  comparison:
+    type: two_group
+    comparator:
+      label: diagnosis in 2004–2013
+  reported_stats:
+    later: 94.19
+    earlier: 92.25
+    p_value: 0.265
+  notes: ' Values in percent, P for overall distribution.'
+  claim_id: PMC13707151.c05
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: recorded tumor location
+  object:
+    kind: measured_outcome
+    label: diagnosis in 2014–2023
+  predicate: differs_between
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Tumor location, n (%) <0.001 Low rectal (0-5 cm) 148 (34.75) 245 (59.32) 393 (46.85) Mid rectal (6-10 cm) 216 (50.70)
+      99 (23.97) 315 (37.54) High rectal (11-15 cm) 62 (14.55) 69 (16.71) 131 (15.61)
+  comparison:
+    type: two_group
+    comparator:
+      label: diagnosis in 2004–2013
+  reported_stats:
+    later: 59.32
+    earlier: 34.75
+    p_value:
+      value: 0.001
+      relation: below
+  notes: Low rectal fraction. MRI and referral changes. Values in percent, P for overall distribution.
+  claim_id: PMC13707151.c06
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: recorded tumor grade
+  object:
+    kind: measured_outcome
+    label: diagnosis in 2014–2023
+  predicate: differs_between
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Tumor grade, n (%) <0.001 Grade 1 165 (38.73) 48 (11.62) 213 (25.39) Grade 2 235 (55.16) 325 (78.69) 560 (66.75)
+      Grade 3 26 (6.10) 40 (9.69) 66 (7.86)
+  comparison:
+    type: two_group
+    comparator:
+      label: diagnosis in 2004–2013
+  reported_stats:
+    later: 11.62
+    earlier: 38.73
+    p_value:
+      value: 0.001
+      relation: below
+  notes: Grade 1 fraction. Reporting criteria changed. Values in percent, P for overall distribution.
+  claim_id: PMC13707151.c07
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: clinical stage
+  object:
+    kind: measured_outcome
+    label: diagnosis in 2014–2023
+  predicate: differs_between
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Clinical stage (overall), n (%) <0.001 I 10 (2.35) 52 (12.59) 62 (7.39) II 63 (14.79) 62 (15.01) 125 (14.90) III
+      353 (82.86) 299 (72.40) 652 (77.71)
+  comparison:
+    type: two_group
+    comparator:
+      label: diagnosis in 2004–2013
+  reported_stats:
+    later: 12.59
+    earlier: 2.35
+    p_value:
+      value: 0.001
+      relation: below
+  notes: Stage I fraction. Stage III fell from 82.86 to 72.40%. Values in percent, P for overall distribution.
+  claim_id: PMC13707151.c08
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: clinical T category
+  object:
+    kind: measured_outcome
+    label: diagnosis in 2014–2023
+  predicate: differs_between
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: cT stage, n (%) <0.001 cT1 0 (0) 14 (3.4) 14 (1.7) cT2 27 (6.3) 55 (13.3) 82 (9.8)
+  comparison:
+    type: two_group
+    comparator:
+      label: diagnosis in 2004–2013
+  reported_stats:
+    later: 16.7
+    earlier: 6.3
+    p_value:
+      value: 0.001
+      relation: below
+  notes: T1–2 fraction. Values in percent, P for overall distribution.
+  claim_id: PMC13707151.c09
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: clinical nodal distribution
+  object:
+    kind: measured_outcome
+    label: diagnosis in 2014–2023
+  predicate: differs_between
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: cN stage, n (%) <0.001 cN0 85 (20.0) 114 (27.6) 199 (23.7) cN1 238 (55.8) 129 (31.2) 367 (43.7) cN2 103 (24.2)
+      168 (40.7) 271 (32.3) cNx 0 2 (0.5) 2 (0.3)
+  comparison:
+    type: two_group
+    comparator:
+      label: diagnosis in 2004–2013
+  reported_stats:
+    later: 27.6
+    earlier: 20
+    p_value:
+      value: 0.001
+      relation: below
+  notes: N0 fraction. N2 also rose from 24.2 to 40.7%. Values in percent, P for overall distribution.
+  claim_id: PMC13707151.c10
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: pathological stage
+  object:
+    kind: measured_outcome
+    label: diagnosis in 2014–2023
+  predicate: differs_between
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Pathological stage (overall), n (%) <0.001 0 11 (2.6) 26 (6.3) 37 (4.4) I 82 (19.2) 114 (27.6) 196 (23.4) II 159
+      (37.3) 149 (36.1) 308 (36.7) III 173 (40.6) 115 (27.8) 288 (34.3)
+  comparison:
+    type: two_group
+    comparator:
+      label: diagnosis in 2004–2013
+  reported_stats:
+    later: 33.9
+    earlier: 21.8
+    p_value:
+      value: 0.001
+      relation: below
+  notes: Stage 0–I fraction. Values in percent, P for overall distribution.
+  claim_id: PMC13707151.c11
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: pathological T category
+  object:
+    kind: measured_outcome
+    label: diagnosis in 2014–2023
+  predicate: differs_between
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: pT stage, n (%) <0.001 pT0 11 (2.6) 33 (8.0) 44 (5.2) pT1 15 (3.5) 51 (12.3) 66 (7.9) pT2 89 (20.9) 105 (25.4)
+      194 (23.1)
+  comparison:
+    type: two_group
+    comparator:
+      label: diagnosis in 2004–2013
+  reported_stats:
+    later: 45.7
+    earlier: 27
+    p_value:
+      value: 0.001
+      relation: below
+  notes: T0–2 fraction. Values in percent, P for overall distribution.
+  claim_id: PMC13707151.c12
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: pathological nodal category
+  object:
+    kind: measured_outcome
+    label: diagnosis in 2014–2023
+  predicate: differs_between
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: pN stage, n (%) <0.001 pN0 253 (59.4) 289 (70.0) 542 (64.6) pN1 120 (28.2) 93 (22.5) 213 (25.4) pN2 52 (12.2) 22
+      (5.3) 74 (8.8)
+  comparison:
+    type: two_group
+    comparator:
+      label: diagnosis in 2004–2013
+  reported_stats:
+    later: 70
+    earlier: 59.4
+    p_value:
+      value: 0.001
+      relation: below
+  notes: N0 fraction. N2 fell from 12.2 to 5.3%. Values in percent, P for overall distribution.
+  claim_id: PMC13707151.c13
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: clinical node negativity
+  object:
+    kind: measured_outcome
+    label: diagnosis in 2014–2023
+  predicate: differs_between
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: The rate of clinically node-negative disease (cN0) was higher in the later cohort (27.6% vs. 20.0%; p = 0.01).
+  comparison:
+    type: two_group
+    comparator:
+      label: diagnosis in 2004–2013
+  reported_stats:
+    later: 114
+    earlier: 85
+    p_value: 0.01
+  notes: Binary comparison in Results.
+  claim_id: PMC13707151.c14
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: neoadjuvant with or without adjuvant therapy
+  object:
+    kind: measured_outcome
+    label: diagnosis in 2014–2023
+  predicate: differs_between
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Neoadjuvant or perioperative treatment increased from 37.1% to 55.2% (p < 0.001), while surgery alone decreased
+      from 42.7% to 30.3% (p < 0.001).
+  comparison:
+    type: two_group
+    comparator:
+      label: diagnosis in 2004–2013
+  reported_stats:
+    later_count: 228
+    earlier_count: 158
+    p_value:
+      value: 0.001
+      relation: below
+  notes: Specific P bound in text. TNT nested in chemoradiotherapy. Later preoperative radiation categories total 232 versus
+    228 neoadjuvant by treatment grouping, retained separately.
+  claim_id: PMC13707151.c15
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: surgery alone
+  object:
+    kind: measured_outcome
+    label: diagnosis in 2014–2023
+  predicate: differs_between
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Neoadjuvant or perioperative treatment increased from 37.1% to 55.2% (p < 0.001), while surgery alone decreased
+      from 42.7% to 30.3% (p < 0.001).
+  comparison:
+    type: two_group
+    comparator:
+      label: diagnosis in 2004–2013
+  reported_stats:
+    later_count: 125
+    earlier_count: 182
+    p_value:
+      value: 0.001
+      relation: below
+  notes: Specific P bound in text. TNT nested in chemoradiotherapy. Later preoperative radiation categories total 232 versus
+    228 neoadjuvant by treatment grouping, retained separately.
+  claim_id: PMC13707151.c16
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: neoadjuvant chemoradiotherapy
+  object:
+    kind: measured_outcome
+    label: diagnosis in 2014–2023
+  predicate: differs_between
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: This transition was accompanied by a more than threefold increase in neoadjuvant chemoradiotherapy (74/426 (17.4%)
+      to 224/413 (54.2%); p < 0.001) and by the introduction of total neoadjuvant treatment (TNT), administered to 51/413
+      patients (12.3%) in the later cohort (p < 0.001).
+  comparison:
+    type: two_group
+    comparator:
+      label: diagnosis in 2004–2013
+  reported_stats:
+    later_count: 224
+    earlier_count: 74
+    p_value:
+      value: 0.001
+      relation: below
+  notes: Specific P bound in text. TNT nested in chemoradiotherapy. Later preoperative radiation categories total 232 versus
+    228 neoadjuvant by treatment grouping, retained separately.
+  claim_id: PMC13707151.c17
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: total neoadjuvant treatment
+  object:
+    kind: measured_outcome
+    label: diagnosis in 2014–2023
+  predicate: differs_between
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: This transition was accompanied by a more than threefold increase in neoadjuvant chemoradiotherapy (74/426 (17.4%)
+      to 224/413 (54.2%); p < 0.001) and by the introduction of total neoadjuvant treatment (TNT), administered to 51/413
+      patients (12.3%) in the later cohort (p < 0.001).
+  comparison:
+    type: two_group
+    comparator:
+      label: diagnosis in 2004–2013
+  reported_stats:
+    later_count: 51
+    earlier_count: 0
+    p_value:
+      value: 0.001
+      relation: below
+  notes: Specific P bound in text. TNT nested in chemoradiotherapy. Later preoperative radiation categories total 232 versus
+    228 neoadjuvant by treatment grouping, retained separately.
+  claim_id: PMC13707151.c18
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: standalone neoadjuvant radiotherapy
+  object:
+    kind: measured_outcome
+    label: diagnosis in 2014–2023
+  predicate: differs_between
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Conversely, standalone neoadjuvant radiotherapy declined from 84/426 (19.7%) to 8/413 (1.9%), and adjuvant radiotherapy
+      from 24/426 (5.6%) to 3/413 (0.7%) (both p < 0.001).
+  comparison:
+    type: two_group
+    comparator:
+      label: diagnosis in 2004–2013
+  reported_stats:
+    later_count: 8
+    earlier_count: 84
+    p_value:
+      value: 0.001
+      relation: below
+  notes: Specific P bound in text. TNT nested in chemoradiotherapy. Later preoperative radiation categories total 232 versus
+    228 neoadjuvant by treatment grouping, retained separately.
+  claim_id: PMC13707151.c19
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: adjuvant radiotherapy
+  object:
+    kind: measured_outcome
+    label: diagnosis in 2014–2023
+  predicate: differs_between
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Conversely, standalone neoadjuvant radiotherapy declined from 84/426 (19.7%) to 8/413 (1.9%), and adjuvant radiotherapy
+      from 24/426 (5.6%) to 3/413 (0.7%) (both p < 0.001).
+  comparison:
+    type: two_group
+    comparator:
+      label: diagnosis in 2004–2013
+  reported_stats:
+    later_count: 3
+    earlier_count: 24
+    p_value:
+      value: 0.001
+      relation: below
+  notes: Specific P bound in text. TNT nested in chemoradiotherapy. Later preoperative radiation categories total 232 versus
+    228 neoadjuvant by treatment grouping, retained separately.
+  claim_id: PMC13707151.c20
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: no radiotherapy
+  object:
+    kind: measured_outcome
+    label: diagnosis in 2014–2023
+  predicate: differs_between
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: The proportion of patients receiving no radiotherapy decreased from 201/426 (47.2%) to 134/413 (32.4%) (p < 0.001),
+      while adjuvant chemoradiotherapy use remained stable (43/426, 10.1% vs. 37/413, 9.0%); radiotherapy modality was not
+      recorded for 7/413 patients (1.7%) in the later cohort.
+  comparison:
+    type: two_group
+    comparator:
+      label: diagnosis in 2004–2013
+  reported_stats:
+    later_count: 134
+    earlier_count: 201
+    p_value:
+      value: 0.001
+      relation: below
+  notes: Specific P bound in text. TNT nested in chemoradiotherapy. Later preoperative radiation categories total 232 versus
+    228 neoadjuvant by treatment grouping, retained separately.
+  claim_id: PMC13707151.c21
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: adjuvant chemoradiotherapy
+  object:
+    kind: measured_outcome
+    label: diagnosis in 2014–2023
+  predicate: differs_between
+  direction: not_stated
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: The proportion of patients receiving no radiotherapy decreased from 201/426 (47.2%) to 134/413 (32.4%) (p < 0.001),
+      while adjuvant chemoradiotherapy use remained stable (43/426, 10.1% vs. 37/413, 9.0%); radiotherapy modality was not
+      recorded for 7/413 patients (1.7%) in the later cohort.
+  comparison:
+    type: two_group
+    comparator:
+      label: diagnosis in 2004–2013
+  reported_stats:
+    later: 37
+    earlier: 43
+  notes: Described as stable. Table P is for all modalities.
+  claim_id: PMC13707151.c22
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: neoadjuvant or adjuvant treatment
+  object:
+    kind: measured_outcome
+    label: diagnosis in 2014–2023
+  predicate: differs_between
+  direction: not_stated
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: (N)AT 0 0 0 0 0 6/52 (11.5) 2/52 (3.9) 6/52 (11.5) 2/52 (3.9) 8/52 (15.4)
+  comparison:
+    type: two_group
+    comparator:
+      label: diagnosis in 2004–2013
+  reported_stats:
+    later: 8
+    later_n: 52
+    earlier: 0
+    earlier_n: 10
+  notes: Clinical stage I. Includes adjuvant alone.
+  claim_id: PMC13707151.c23
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: diagnosis in 2014–2023
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: associated_with
+  direction: not_stated
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 5-year KM OS 90.0 (47.3-98.5); CSS 100.0 (no cancer-related death) OS 82.6 (69.3-90.6); CSS 92.2 (80.5-97.0)
+  comparison:
+    type: survival
+    comparator:
+      label: diagnosis in 2004–2013
+  reported_stats:
+    later_percent: 82.6
+    earlier_percent: 90
+  notes: Clinical stage I. Five-year Kaplan–Meier estimates. Log-rank tests from Results when given.
+  claim_id: PMC13707151.c24
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: diagnosis in 2014–2023
+  object:
+    kind: measured_outcome
+    label: cancer specific survival
+  predicate: associated_with
+  direction: not_stated
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 5-year KM OS 90.0 (47.3-98.5); CSS 100.0 (no cancer-related death) OS 82.6 (69.3-90.6); CSS 92.2 (80.5-97.0)
+  comparison:
+    type: survival
+    comparator:
+      label: diagnosis in 2004–2013
+  reported_stats:
+    later_percent: 92.2
+    earlier_percent: 100
+  notes: Clinical stage I. Five-year Kaplan–Meier estimates. Log-rank tests from Results when given.
+  claim_id: PMC13707151.c25
+  context_id: ctx1
+- backed_by:
+  - e3
+  subject:
+    kind: measured_outcome
+    label: neoadjuvant or adjuvant treatment
+  object:
+    kind: measured_outcome
+    label: diagnosis in 2014–2023
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: (N)AT 31/63 (49.2) 9/63 (14.3) 30/63 (47.6) 10/63 (15.9) 40/63 (63.5) 25/62 (40.3) 4/62 (6.5) 23/62 (37.1) 6/62
+      (9.7) 29/62 (46.8)
+  comparison:
+    type: two_group
+    comparator:
+      label: diagnosis in 2004–2013
+  reported_stats:
+    later: 29
+    later_n: 62
+    earlier: 40
+    earlier_n: 63
+    p_value: 0.06
+  notes: Clinical stage II. Includes adjuvant alone.
+  claim_id: PMC13707151.c26
+  context_id: ctx1
+- backed_by:
+  - e3
+  subject:
+    kind: measured_outcome
+    label: diagnosis in 2014–2023
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 5-year KM OS 74.6 (61.9-83.6); CSS 79.1 (66.6-87.3) OS 78.1 (65.3-86.7); CSS 88.3 (77.0-94.3)
+  comparison:
+    type: survival
+    comparator:
+      label: diagnosis in 2004–2013
+  reported_stats:
+    later_percent: 78.1
+    earlier_percent: 74.6
+    p_value: 0.59
+  notes: Clinical stage II. Five-year Kaplan–Meier estimates. Log-rank tests from Results when given.
+  claim_id: PMC13707151.c27
+  context_id: ctx1
+- backed_by:
+  - e3
+  subject:
+    kind: measured_outcome
+    label: diagnosis in 2014–2023
+  object:
+    kind: measured_outcome
+    label: cancer specific survival
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 5-year KM OS 74.6 (61.9-83.6); CSS 79.1 (66.6-87.3) OS 78.1 (65.3-86.7); CSS 88.3 (77.0-94.3)
+  comparison:
+    type: survival
+    comparator:
+      label: diagnosis in 2004–2013
+  reported_stats:
+    later_percent: 88.3
+    earlier_percent: 79.1
+    p_value: 0.16
+  notes: Clinical stage II. Five-year Kaplan–Meier estimates. Log-rank tests from Results when given.
+  claim_id: PMC13707151.c28
+  context_id: ctx1
+- backed_by:
+  - e4
+  subject:
+    kind: measured_outcome
+    label: neoadjuvant or adjuvant treatment
+  object:
+    kind: measured_outcome
+    label: diagnosis in 2014–2023
+  predicate: differs_between
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: (N)AT 144/353 (40.8) 60/353 (17.0) 136/353 (38.5) 68/353 (19.3) 204/353 (57.8) 196/299 (65.5) 55/299 (18.4) 181/299
+      (60.5) 70/299 (23.4) 251/299 (83.9)
+  comparison:
+    type: two_group
+    comparator:
+      label: diagnosis in 2004–2013
+  reported_stats:
+    later: 251
+    later_n: 299
+    earlier: 204
+    earlier_n: 353
+    p_value:
+      value: 0.001
+      relation: below
+  notes: Clinical stage III. Includes adjuvant alone.
+  claim_id: PMC13707151.c29
+  context_id: ctx1
+- backed_by:
+  - e4
+  subject:
+    kind: measured_outcome
+    label: diagnosis in 2014–2023
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 5-year KM OS 62.3 (57.0-67.1); CSS 67.9 (62.7-72.6) OS 67.6 (61.7-72.8); CSS 77.3 (72.0-81.7)
+  comparison:
+    type: survival
+    comparator:
+      label: diagnosis in 2004–2013
+  reported_stats:
+    later_percent: 67.6
+    earlier_percent: 62.3
+    p_value: 0.15
+  notes: Clinical stage III. Five-year Kaplan–Meier estimates. Log-rank tests from Results when given.
+  claim_id: PMC13707151.c30
+  context_id: ctx1
+- backed_by:
+  - e4
+  subject:
+    kind: measured_outcome
+    label: diagnosis in 2014–2023
+  object:
+    kind: measured_outcome
+    label: cancer specific survival
+  predicate: positively_associated_with
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 5-year KM OS 62.3 (57.0-67.1); CSS 67.9 (62.7-72.6) OS 67.6 (61.7-72.8); CSS 77.3 (72.0-81.7)
+  comparison:
+    type: survival
+    comparator:
+      label: diagnosis in 2004–2013
+  reported_stats:
+    later_percent: 77.3
+    earlier_percent: 67.9
+    p_value: 0.009
+  notes: Clinical stage III. Five-year Kaplan–Meier estimates. Log-rank tests from Results when given.
+  claim_id: PMC13707151.c31
+  context_id: ctx1
+- backed_by:
+  - e4
+  subject:
+    kind: measured_outcome
+    label: neoadjuvant chemoradiotherapy or TNT
+  object:
+    kind: measured_outcome
+    label: diagnosis in 2014–2023
+  predicate: differs_between
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Discussion
+    quote: Most strikingly, the proportion of clinical stage III patients receiving neoadjuvant chemoradiotherapy or TNT rose
+      from 15.9% to 70.9% (p < 0.001).
+  comparison:
+    type: two_group
+    comparator:
+      label: diagnosis in 2004–2013
+  reported_stats:
+    later_percent: 70.9
+    earlier_percent: 15.9
+    p_value:
+      value: 0.001
+      relation: below
+  notes: Clinical stage III only.
+  claim_id: PMC13707151.c32
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: diagnosis in 2014–2023
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: positively_associated_with
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1A
+    quote: 5-year rate, % (95% CI) 64.8 (60.0-69.1) 71.3 (66.4-75.5) 0.77 (0.60-0.99) 0.039
+  comparison:
+    type: survival
+    comparator:
+      label: diagnosis in 2004–2013
+  reported_stats:
+    hazard_ratio: 0.77
+    later_percent: 71.3
+    earlier_percent: 64.8
+    p_value: 0.039
+    ci:
+      low: 0.6
+      high: 0.99
+      level: 95
+  notes: Unadjusted 60-month Cox and Kaplan–Meier percentages from T2. Log-rank P reported identically.
+  claim_id: PMC13707151.c33
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: diagnosis in 2014–2023
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: positively_associated_with
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Median survival, months (95% CI) 95.0 (80.2-109.8) NR (NR-NR) - 0.039
+  comparison:
+    type: survival
+    comparator:
+      label: diagnosis in 2004–2013
+  reported_stats:
+    earlier_median_months: 95
+    p_value: 0.039
+    ci:
+      low: 80.2
+      high: 109.8
+      level: 95
+  notes: Complete follow-up. Later median not reached. Interval for earlier median. Log-rank test.
+  claim_id: PMC13707151.c34
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: diagnosis in 2014–2023
+  object:
+    kind: measured_outcome
+    label: cancer specific survival
+  predicate: positively_associated_with
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1B
+    quote: 5-year rate, % (95% CI) 70.4 (65.7-74.6) 80.8 (76.6-84.4) 0.60 (0.45-0.80) 0.0005
+  comparison:
+    type: survival
+    comparator:
+      label: diagnosis in 2004–2013
+  reported_stats:
+    hazard_ratio: 0.6
+    later_percent: 80.8
+    earlier_percent: 70.4
+    p_value: 0.0005
+    ci:
+      low: 0.45
+      high: 0.8
+      level: 95
+  notes: Unadjusted 60-month Cox and Kaplan–Meier percentages from T2. Log-rank P reported identically.
+  claim_id: PMC13707151.c35
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: diagnosis in 2014–2023
+  object:
+    kind: measured_outcome
+    label: cancer specific survival
+  predicate: positively_associated_with
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Median survival, months (95% CI) 201.0 (150.9-251.1) NR (NR-NR) - 0.0005
+  comparison:
+    type: survival
+    comparator:
+      label: diagnosis in 2004–2013
+  reported_stats:
+    earlier_median_months: 201
+    p_value: 0.0005
+    ci:
+      low: 150.9
+      high: 251.1
+      level: 95
+  notes: Complete follow-up. Later median not reached. Interval for earlier median. Log-rank test.
+  claim_id: PMC13707151.c36
+  context_id: ctx1
+- backed_by:
+  - e9
+  subject:
+    kind: measured_outcome
+    label: diagnosis in 2014–2023
+  object:
+    kind: measured_outcome
+    label: cancer specific survival
+  predicate: positively_associated_with
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: In the landmark sensitivity analysis beginning 6 months after diagnosis (35 patients excluded because of death
+      before the landmark, 23 in the earlier and 11 in the later cohort, plus one patient with censoring before the landmark),
+      the cancer-specific survival advantage of the 2014-2023 cohort was essentially unchanged (HR 0.65; 95% CI 0.48-0.88;
+      log-rank p = 0.006; HR 0.64; 95% CI 0.45-0.89; p = 0.008 after multivariable adjustment), whereas the difference in
+      overall survival remained non-significant (HR 0.83; 95% CI 0.64-1.07; p = 0.15), indicating that immortal time between
+      diagnosis and surgery does not account for the observed cancer-specific difference.
+  comparison:
+    type: survival
+    comparator:
+      label: diagnosis in 2004–2013
+  reported_stats:
+    hazard_ratio: 0.65
+    p_value: 0.006
+    ci:
+      low: 0.48
+      high: 0.88
+      level: 95
+  notes: Six-month landmark. 34 early deaths and one censored excluded per breakdown. Unadjusted CSS P is log-rank. OS adjustment
+    unclear.
+  claim_id: PMC13707151.c37
+  context_id: ctx1
+- backed_by:
+  - e9
+  subject:
+    kind: measured_outcome
+    label: diagnosis in 2014–2023
+  object:
+    kind: measured_outcome
+    label: cancer specific survival
+  predicate: positively_associated_with
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: In the landmark sensitivity analysis beginning 6 months after diagnosis (35 patients excluded because of death
+      before the landmark, 23 in the earlier and 11 in the later cohort, plus one patient with censoring before the landmark),
+      the cancer-specific survival advantage of the 2014-2023 cohort was essentially unchanged (HR 0.65; 95% CI 0.48-0.88;
+      log-rank p = 0.006; HR 0.64; 95% CI 0.45-0.89; p = 0.008 after multivariable adjustment), whereas the difference in
+      overall survival remained non-significant (HR 0.83; 95% CI 0.64-1.07; p = 0.15), indicating that immortal time between
+      diagnosis and surgery does not account for the observed cancer-specific difference.
+  comparison:
+    type: survival
+    comparator:
+      label: diagnosis in 2004–2013
+    adjusted_for:
+    - label: sex
+    - label: age group
+    - label: histology
+    - label: grade
+    - label: location
+    - label: clinical stage
+    - label: perioperative treatment
+  reported_stats:
+    hazard_ratio: 0.64
+    p_value: 0.008
+    ci:
+      low: 0.45
+      high: 0.89
+      level: 95
+  notes: Six-month landmark. 34 early deaths and one censored excluded per breakdown. Unadjusted CSS P is log-rank. OS adjustment
+    unclear.
+  claim_id: PMC13707151.c38
+  context_id: ctx1
+- backed_by:
+  - e9
+  subject:
+    kind: measured_outcome
+    label: diagnosis in 2014–2023
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: In the landmark sensitivity analysis beginning 6 months after diagnosis (35 patients excluded because of death
+      before the landmark, 23 in the earlier and 11 in the later cohort, plus one patient with censoring before the landmark),
+      the cancer-specific survival advantage of the 2014-2023 cohort was essentially unchanged (HR 0.65; 95% CI 0.48-0.88;
+      log-rank p = 0.006; HR 0.64; 95% CI 0.45-0.89; p = 0.008 after multivariable adjustment), whereas the difference in
+      overall survival remained non-significant (HR 0.83; 95% CI 0.64-1.07; p = 0.15), indicating that immortal time between
+      diagnosis and surgery does not account for the observed cancer-specific difference.
+  comparison:
+    type: survival
+    comparator:
+      label: diagnosis in 2004–2013
+  reported_stats:
+    hazard_ratio: 0.83
+    p_value: 0.15
+    ci:
+      low: 0.64
+      high: 1.07
+      level: 95
+  notes: Six-month landmark. 34 early deaths and one censored excluded per breakdown. Unadjusted CSS P is log-rank. OS adjustment
+    unclear.
+  claim_id: PMC13707151.c39
+  context_id: ctx1
+- backed_by:
+  - e5
+  subject:
+    kind: measured_outcome
+    label: diagnosis in 2014–2023
+  object:
+    kind: measured_outcome
+    label: cancer specific survival
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: Differences in pathological stage 0 (90.9% vs. 92.3%; p = 0.92) and pathological stage III (61.0% vs.
+  comparison:
+    type: survival
+    comparator:
+      label: diagnosis in 2004–2013
+  reported_stats:
+    later_percent: 92.3
+    earlier_percent: 90.9
+    p_value: 0.92
+  notes: Five-year pathological stage 0. Descriptive strata affected by treatment response and TNM edition.
+  claim_id: PMC13707151.c40
+  context_id: ctx1
+- backed_by:
+  - e5
+  subject:
+    kind: measured_outcome
+    label: diagnosis in 2014–2023
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: Corresponding five-year overall survival estimates were 90.9% vs. 91.7% (p = 0.97) for stage 0, 72.0% vs.
+  comparison:
+    type: survival
+    comparator:
+      label: diagnosis in 2004–2013
+  reported_stats:
+    later_percent: 91.7
+    earlier_percent: 90.9
+    p_value: 0.97
+  notes: Five-year pathological stage 0. Descriptive strata affected by treatment response and TNM edition.
+  claim_id: PMC13707151.c41
+  context_id: ctx1
+- backed_by:
+  - e6
+  subject:
+    kind: measured_outcome
+    label: diagnosis in 2014–2023
+  object:
+    kind: measured_outcome
+    label: cancer specific survival
+  predicate: positively_associated_with
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: Five-year cancer-specific survival improved from 81.1% to 92.8% in pathological stage I (log-rank p = 0.018) and
+      from 73.8% to 83.8% in pathological stage II (p = 0.026).
+  comparison:
+    type: survival
+    comparator:
+      label: diagnosis in 2004–2013
+  reported_stats:
+    later_percent: 92.8
+    earlier_percent: 81.1
+    p_value: 0.018
+  notes: Five-year pathological stage 1. Descriptive strata affected by treatment response and TNM edition.
+  claim_id: PMC13707151.c42
+  context_id: ctx1
+- backed_by:
+  - e6
+  subject:
+    kind: measured_outcome
+    label: diagnosis in 2014–2023
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: 91.7% (p = 0.97) for stage 0, 72.0% vs. 80.9% (p = 0.15) for stage I, 69.8% vs.
+  comparison:
+    type: survival
+    comparator:
+      label: diagnosis in 2004–2013
+  reported_stats:
+    later_percent: 80.9
+    earlier_percent: 72
+    p_value: 0.15
+  notes: Five-year pathological stage 1. Descriptive strata affected by treatment response and TNM edition.
+  claim_id: PMC13707151.c43
+  context_id: ctx1
+- backed_by:
+  - e7
+  subject:
+    kind: measured_outcome
+    label: diagnosis in 2014–2023
+  object:
+    kind: measured_outcome
+    label: cancer specific survival
+  predicate: positively_associated_with
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: Five-year cancer-specific survival improved from 81.1% to 92.8% in pathological stage I (log-rank p = 0.018) and
+      from 73.8% to 83.8% in pathological stage II (p = 0.026).
+  comparison:
+    type: survival
+    comparator:
+      label: diagnosis in 2004–2013
+  reported_stats:
+    later_percent: 83.8
+    earlier_percent: 73.8
+    p_value: 0.026
+  notes: Five-year pathological stage 2. Descriptive strata affected by treatment response and TNM edition.
+  claim_id: PMC13707151.c44
+  context_id: ctx1
+- backed_by:
+  - e7
+  subject:
+    kind: measured_outcome
+    label: diagnosis in 2014–2023
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: 80.9% (p = 0.15) for stage I, 69.8% vs. 74.5% (p = 0.32) for stage II and 55.5% vs.
+  comparison:
+    type: survival
+    comparator:
+      label: diagnosis in 2004–2013
+  reported_stats:
+    later_percent: 74.5
+    earlier_percent: 69.8
+    p_value: 0.32
+  notes: Five-year pathological stage 2. Descriptive strata affected by treatment response and TNM edition.
+  claim_id: PMC13707151.c45
+  context_id: ctx1
+- backed_by:
+  - e8
+  subject:
+    kind: measured_outcome
+    label: diagnosis in 2014–2023
+  object:
+    kind: measured_outcome
+    label: cancer specific survival
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: 92.3%; p = 0.92) and pathological stage III (61.0% vs. 64.1%; p = 0.56) were not statistically significant.
+  comparison:
+    type: survival
+    comparator:
+      label: diagnosis in 2004–2013
+  reported_stats:
+    later_percent: 64.1
+    earlier_percent: 61
+    p_value: 0.56
+  notes: Five-year pathological stage 3. Descriptive strata affected by treatment response and TNM edition.
+  claim_id: PMC13707151.c46
+  context_id: ctx1
+- backed_by:
+  - e8
+  subject:
+    kind: measured_outcome
+    label: diagnosis in 2014–2023
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: 74.5% (p = 0.32) for stage II and 55.5% vs. 55.0% (p = 0.98) for stage III.
+  comparison:
+    type: survival
+    comparator:
+      label: diagnosis in 2004–2013
+  reported_stats:
+    later_percent: 55
+    earlier_percent: 55.5
+    p_value: 0.98
+  notes: Five-year pathological stage 3. Descriptive strata affected by treatment response and TNM edition.
+  claim_id: PMC13707151.c47
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: female sex
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Female sex 1.023 0.797-1.313 0.858 1.090 0.820-1.449 0.551
+  comparison:
+    type: survival
+    comparator:
+      label: male sex
+    adjusted_for:
+    - label: age group
+    - label: diagnosis period
+    - label: histology
+    - label: grade
+    - label: location
+    - label: clinical stage
+    - label: perioperative treatment
+  reported_stats:
+    hazard_ratio: 1.023
+    p_value: 0.858
+    ci:
+      low: 0.797
+      high: 1.313
+      level: 95
+  notes: 60-month Cox model.
+  claim_id: PMC13707151.c48
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: female sex
+  object:
+    kind: measured_outcome
+    label: cancer specific survival
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Female sex 1.023 0.797-1.313 0.858 1.090 0.820-1.449 0.551
+  comparison:
+    type: survival
+    comparator:
+      label: male sex
+    adjusted_for:
+    - label: age group
+    - label: diagnosis period
+    - label: histology
+    - label: grade
+    - label: location
+    - label: clinical stage
+    - label: perioperative treatment
+  reported_stats:
+    hazard_ratio: 1.09
+    p_value: 0.551
+    ci:
+      low: 0.82
+      high: 1.449
+      level: 95
+  notes: 60-month Cox model.
+  claim_id: PMC13707151.c49
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: age ≥65 years
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Age ≥ 65 years 2.250 1.671-3.029 <0.001 2.029 1.457-2.826 <0.001
+  comparison:
+    type: survival
+    comparator:
+      label: age <65
+    adjusted_for:
+    - label: sex
+    - label: diagnosis period
+    - label: histology
+    - label: grade
+    - label: location
+    - label: clinical stage
+    - label: perioperative treatment
+  reported_stats:
+    hazard_ratio: 2.25
+    p_value:
+      value: 0.001
+      relation: below
+    ci:
+      low: 1.671
+      high: 3.029
+      level: 95
+  notes: 60-month Cox model.
+  claim_id: PMC13707151.c50
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: age ≥65 years
+  object:
+    kind: measured_outcome
+    label: cancer specific survival
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Age ≥ 65 years 2.250 1.671-3.029 <0.001 2.029 1.457-2.826 <0.001
+  comparison:
+    type: survival
+    comparator:
+      label: age <65
+    adjusted_for:
+    - label: sex
+    - label: diagnosis period
+    - label: histology
+    - label: grade
+    - label: location
+    - label: clinical stage
+    - label: perioperative treatment
+  reported_stats:
+    hazard_ratio: 2.029
+    p_value:
+      value: 0.001
+      relation: below
+    ci:
+      low: 1.457
+      high: 2.826
+      level: 95
+  notes: 60-month Cox model.
+  claim_id: PMC13707151.c51
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: diagnosis in 2014–2023
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Cohort period (2014-2023 vs. 2004-2013) 0.837 0.636-1.101 0.202 0.618 0.450-0.849 0.003
+  comparison:
+    type: survival
+    comparator:
+      label: diagnosis in 2004–2013
+    adjusted_for:
+    - label: sex
+    - label: age group
+    - label: histology
+    - label: grade
+    - label: location
+    - label: clinical stage
+    - label: perioperative treatment
+  reported_stats:
+    hazard_ratio: 0.837
+    p_value: 0.202
+    ci:
+      low: 0.636
+      high: 1.101
+      level: 95
+  notes: 60-month Cox model. Stage alone attenuated the crude cohort log HR by 24.3% per Methods. Residual confounding possible.
+  claim_id: PMC13707151.c52
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: diagnosis in 2014–2023
+  object:
+    kind: measured_outcome
+    label: cancer specific survival
+  predicate: positively_associated_with
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Cohort period (2014-2023 vs. 2004-2013) 0.837 0.636-1.101 0.202 0.618 0.450-0.849 0.003
+  comparison:
+    type: survival
+    comparator:
+      label: diagnosis in 2004–2013
+    adjusted_for:
+    - label: sex
+    - label: age group
+    - label: histology
+    - label: grade
+    - label: location
+    - label: clinical stage
+    - label: perioperative treatment
+  reported_stats:
+    hazard_ratio: 0.618
+    p_value: 0.003
+    ci:
+      low: 0.45
+      high: 0.849
+      level: 95
+  notes: 60-month Cox model. Stage alone attenuated the crude cohort log HR by 12.8% per Methods. Residual confounding possible.
+  claim_id: PMC13707151.c53
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: mucinous or signet ring carcinoma
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Mucinous/signet ring cell carcinoma 1.465 0.956-2.244 0.079 1.445 0.883-2.366 0.143
+  comparison:
+    type: survival
+    comparator:
+      label: adenocarcinoma
+    adjusted_for:
+    - label: sex
+    - label: age group
+    - label: diagnosis period
+    - label: grade
+    - label: location
+    - label: clinical stage
+    - label: perioperative treatment
+  reported_stats:
+    hazard_ratio: 1.465
+    p_value: 0.079
+    ci:
+      low: 0.956
+      high: 2.244
+      level: 95
+  notes: 60-month Cox model.
+  claim_id: PMC13707151.c54
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: mucinous or signet ring carcinoma
+  object:
+    kind: measured_outcome
+    label: cancer specific survival
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Mucinous/signet ring cell carcinoma 1.465 0.956-2.244 0.079 1.445 0.883-2.366 0.143
+  comparison:
+    type: survival
+    comparator:
+      label: adenocarcinoma
+    adjusted_for:
+    - label: sex
+    - label: age group
+    - label: diagnosis period
+    - label: grade
+    - label: location
+    - label: clinical stage
+    - label: perioperative treatment
+  reported_stats:
+    hazard_ratio: 1.445
+    p_value: 0.143
+    ci:
+      low: 0.883
+      high: 2.366
+      level: 95
+  notes: 60-month Cox model.
+  claim_id: PMC13707151.c55
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: grade 2
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Tumour grade 2 (ref. grade 1) 0.911 0.675-1.228 0.539 0.866 0.615-1.221 0.413
+  comparison:
+    type: survival
+    comparator:
+      label: grade 1
+    adjusted_for:
+    - label: sex
+    - label: age group
+    - label: diagnosis period
+    - label: histology
+    - label: location
+    - label: clinical stage
+    - label: perioperative treatment
+  reported_stats:
+    hazard_ratio: 0.911
+    p_value: 0.539
+    ci:
+      low: 0.675
+      high: 1.228
+      level: 95
+  notes: 60-month Cox model.
+  claim_id: PMC13707151.c56
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: grade 2
+  object:
+    kind: measured_outcome
+    label: cancer specific survival
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Tumour grade 2 (ref. grade 1) 0.911 0.675-1.228 0.539 0.866 0.615-1.221 0.413
+  comparison:
+    type: survival
+    comparator:
+      label: grade 1
+    adjusted_for:
+    - label: sex
+    - label: age group
+    - label: diagnosis period
+    - label: histology
+    - label: location
+    - label: clinical stage
+    - label: perioperative treatment
+  reported_stats:
+    hazard_ratio: 0.866
+    p_value: 0.413
+    ci:
+      low: 0.615
+      high: 1.221
+      level: 95
+  notes: 60-month Cox model.
+  claim_id: PMC13707151.c57
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: grade 3
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Tumour grade 3 (ref. grade 1) 1.903 1.220-2.970 0.005 1.442 0.836-2.487 0.189
+  comparison:
+    type: survival
+    comparator:
+      label: grade 1
+    adjusted_for:
+    - label: sex
+    - label: age group
+    - label: diagnosis period
+    - label: histology
+    - label: location
+    - label: clinical stage
+    - label: perioperative treatment
+  reported_stats:
+    hazard_ratio: 1.903
+    p_value: 0.005
+    ci:
+      low: 1.22
+      high: 2.97
+      level: 95
+  notes: 60-month Cox model.
+  claim_id: PMC13707151.c58
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: grade 3
+  object:
+    kind: measured_outcome
+    label: cancer specific survival
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Tumour grade 3 (ref. grade 1) 1.903 1.220-2.970 0.005 1.442 0.836-2.487 0.189
+  comparison:
+    type: survival
+    comparator:
+      label: grade 1
+    adjusted_for:
+    - label: sex
+    - label: age group
+    - label: diagnosis period
+    - label: histology
+    - label: location
+    - label: clinical stage
+    - label: perioperative treatment
+  reported_stats:
+    hazard_ratio: 1.442
+    p_value: 0.189
+    ci:
+      low: 0.836
+      high: 2.487
+      level: 95
+  notes: 60-month Cox model.
+  claim_id: PMC13707151.c59
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: mid rectal tumor
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Mid rectal (ref. low rectal) 0.835 0.628-1.112 0.217 0.902 0.651-1.248 0.532
+  comparison:
+    type: survival
+    comparator:
+      label: low rectal
+    adjusted_for:
+    - label: sex
+    - label: age group
+    - label: diagnosis period
+    - label: histology
+    - label: grade
+    - label: clinical stage
+    - label: perioperative treatment
+  reported_stats:
+    hazard_ratio: 0.835
+    p_value: 0.217
+    ci:
+      low: 0.628
+      high: 1.112
+      level: 95
+  notes: 60-month Cox model.
+  claim_id: PMC13707151.c60
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: mid rectal tumor
+  object:
+    kind: measured_outcome
+    label: cancer specific survival
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Mid rectal (ref. low rectal) 0.835 0.628-1.112 0.217 0.902 0.651-1.248 0.532
+  comparison:
+    type: survival
+    comparator:
+      label: low rectal
+    adjusted_for:
+    - label: sex
+    - label: age group
+    - label: diagnosis period
+    - label: histology
+    - label: grade
+    - label: clinical stage
+    - label: perioperative treatment
+  reported_stats:
+    hazard_ratio: 0.902
+    p_value: 0.532
+    ci:
+      low: 0.651
+      high: 1.248
+      level: 95
+  notes: 60-month Cox model.
+  claim_id: PMC13707151.c61
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: high rectal tumor
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: High rectal (ref. low rectal) 1.044 0.728-1.495 0.816 1.141 0.754-1.726 0.532
+  comparison:
+    type: survival
+    comparator:
+      label: low rectal
+    adjusted_for:
+    - label: sex
+    - label: age group
+    - label: diagnosis period
+    - label: histology
+    - label: grade
+    - label: clinical stage
+    - label: perioperative treatment
+  reported_stats:
+    hazard_ratio: 1.044
+    p_value: 0.816
+    ci:
+      low: 0.728
+      high: 1.495
+      level: 95
+  notes: 60-month Cox model.
+  claim_id: PMC13707151.c62
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: high rectal tumor
+  object:
+    kind: measured_outcome
+    label: cancer specific survival
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: High rectal (ref. low rectal) 1.044 0.728-1.495 0.816 1.141 0.754-1.726 0.532
+  comparison:
+    type: survival
+    comparator:
+      label: low rectal
+    adjusted_for:
+    - label: sex
+    - label: age group
+    - label: diagnosis period
+    - label: histology
+    - label: grade
+    - label: clinical stage
+    - label: perioperative treatment
+  reported_stats:
+    hazard_ratio: 1.141
+    p_value: 0.532
+    ci:
+      low: 0.754
+      high: 1.726
+      level: 95
+  notes: 60-month Cox model.
+  claim_id: PMC13707151.c63
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: clinical stage III
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Clinical stage III (ref. stage I-II) 1.929 1.349-2.758 <0.001 2.035 1.310-3.161 0.002
+  comparison:
+    type: survival
+    comparator:
+      label: stage I–II
+    adjusted_for:
+    - label: sex
+    - label: age group
+    - label: diagnosis period
+    - label: histology
+    - label: grade
+    - label: location
+    - label: perioperative treatment
+  reported_stats:
+    hazard_ratio: 1.929
+    p_value:
+      value: 0.001
+      relation: below
+    ci:
+      low: 1.349
+      high: 2.758
+      level: 95
+  notes: 60-month Cox model.
+  claim_id: PMC13707151.c64
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: clinical stage III
+  object:
+    kind: measured_outcome
+    label: cancer specific survival
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Clinical stage III (ref. stage I-II) 1.929 1.349-2.758 <0.001 2.035 1.310-3.161 0.002
+  comparison:
+    type: survival
+    comparator:
+      label: stage I–II
+    adjusted_for:
+    - label: sex
+    - label: age group
+    - label: diagnosis period
+    - label: histology
+    - label: grade
+    - label: location
+    - label: perioperative treatment
+  reported_stats:
+    hazard_ratio: 2.035
+    p_value: 0.002
+    ci:
+      low: 1.31
+      high: 3.161
+      level: 95
+  notes: 60-month Cox model.
+  claim_id: PMC13707151.c65
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: neoadjuvant with or without adjuvant treatment
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Neoadjuvant ± adjuvant treatment 0.842 0.622-1.140 0.266 1.197 0.843-1.699 0.314
+  comparison:
+    type: survival
+    comparator:
+      label: none
+    adjusted_for:
+    - label: sex
+    - label: age group
+    - label: diagnosis period
+    - label: histology
+    - label: grade
+    - label: location
+    - label: clinical stage
+  reported_stats:
+    hazard_ratio: 0.842
+    p_value: 0.266
+    ci:
+      low: 0.622
+      high: 1.14
+      level: 95
+  notes: 60-month Cox model.
+  claim_id: PMC13707151.c66
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: neoadjuvant with or without adjuvant treatment
+  object:
+    kind: measured_outcome
+    label: cancer specific survival
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Neoadjuvant ± adjuvant treatment 0.842 0.622-1.140 0.266 1.197 0.843-1.699 0.314
+  comparison:
+    type: survival
+    comparator:
+      label: none
+    adjusted_for:
+    - label: sex
+    - label: age group
+    - label: diagnosis period
+    - label: histology
+    - label: grade
+    - label: location
+    - label: clinical stage
+  reported_stats:
+    hazard_ratio: 1.197
+    p_value: 0.314
+    ci:
+      low: 0.843
+      high: 1.699
+      level: 95
+  notes: 60-month Cox model.
+  claim_id: PMC13707151.c67
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: adjuvant treatment only
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Adjuvant treatment only 0.979 0.691-1.388 0.907 1.050 0.691-1.597 0.818
+  comparison:
+    type: survival
+    comparator:
+      label: none
+    adjusted_for:
+    - label: sex
+    - label: age group
+    - label: diagnosis period
+    - label: histology
+    - label: grade
+    - label: location
+    - label: clinical stage
+  reported_stats:
+    hazard_ratio: 0.979
+    p_value: 0.907
+    ci:
+      low: 0.691
+      high: 1.388
+      level: 95
+  notes: 60-month Cox model.
+  claim_id: PMC13707151.c68
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: adjuvant treatment only
+  object:
+    kind: measured_outcome
+    label: cancer specific survival
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Adjuvant treatment only 0.979 0.691-1.388 0.907 1.050 0.691-1.597 0.818
+  comparison:
+    type: survival
+    comparator:
+      label: none
+    adjusted_for:
+    - label: sex
+    - label: age group
+    - label: diagnosis period
+    - label: histology
+    - label: grade
+    - label: location
+    - label: clinical stage
+  reported_stats:
+    hazard_ratio: 1.05
+    p_value: 0.818
+    ci:
+      low: 0.691
+      high: 1.597
+      level: 95
+  notes: 60-month Cox model.
+  claim_id: PMC13707151.c69
+  context_id: ctx1
+- backed_by:
+  - e10
+  subject:
+    kind: measured_outcome
+    label: pathological complete response
+    id: EFO:0009697
+  object:
+    kind: measured_outcome
+    label: diagnosis in 2014–2023
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: Among patients treated with neoadjuvant chemoradiotherapy or TNT, pCR (ypT0N0) was observed in 24/224 (10.7%) patients
+      in 2014-2023 and 8/74 (10.8%) in 2004-2013 (p = 0.98); across all neoadjuvantly treated patients, the rates were 25/228
+      (11.0%) and 11/158 (7.0%), respectively (p = 0.18).
+  comparison:
+    type: two_group
+    comparator:
+      label: diagnosis in 2004–2013
+  reported_stats:
+    numerator: 24
+    denominator: 224
+    earlier: 8
+    earlier_n: 74
+    p_value: 0.98
+  notes: Neoadjuvant chemoradiation including TNT only.
+  claim_id: PMC13707151.c70
+  context_id: ctx1
+- backed_by:
+  - e11
+  subject:
+    kind: measured_outcome
+    label: pathological complete response
+    id: EFO:0009697
+  object:
+    kind: measured_outcome
+    label: diagnosis in 2014–2023
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: Among patients treated with neoadjuvant chemoradiotherapy or TNT, pCR (ypT0N0) was observed in 24/224 (10.7%) patients
+      in 2014-2023 and 8/74 (10.8%) in 2004-2013 (p = 0.98); across all neoadjuvantly treated patients, the rates were 25/228
+      (11.0%) and 11/158 (7.0%), respectively (p = 0.18).
+  comparison:
+    type: two_group
+    comparator:
+      label: diagnosis in 2004–2013
+  reported_stats:
+    numerator: 25
+    denominator: 228
+    earlier: 11
+    earlier_n: 158
+    p_value: 0.18
+  notes: All neoadjuvant, known categories where specified. P and counts retained as reported. No inference of equivalence.
+  claim_id: PMC13707151.c71
+  context_id: ctx1
+- backed_by:
+  - e12
+  subject:
+    kind: measured_outcome
+    label: ypT0–2
+  object:
+    kind: measured_outcome
+    label: diagnosis in 2014–2023
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: Among neoadjuvantly treated patients, ypT0-T2 disease was recorded in 57/157 (36.3%) in 2004-2013 and 91/219 (41.6%)
+      in 2014-2023 (p = 0.45), ypN0 in 108/157 (68.8%) and 150/219 (68.5%) (p = 0.60), and pathological stage 0-I in 49/158
+      (31.0%) and 61/228 (26.8%) (p = 0.36).
+  comparison:
+    type: two_group
+    comparator:
+      label: diagnosis in 2004–2013
+  reported_stats:
+    numerator: 91
+    denominator: 219
+    earlier: 57
+    earlier_n: 157
+    p_value: 0.45
+  notes: All neoadjuvant, known categories where specified. P and counts retained as reported. No inference of equivalence.
+  claim_id: PMC13707151.c72
+  context_id: ctx1
+- backed_by:
+  - e12
+  subject:
+    kind: measured_outcome
+    label: ypN0
+  object:
+    kind: measured_outcome
+    label: diagnosis in 2014–2023
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: Among neoadjuvantly treated patients, ypT0-T2 disease was recorded in 57/157 (36.3%) in 2004-2013 and 91/219 (41.6%)
+      in 2014-2023 (p = 0.45), ypN0 in 108/157 (68.8%) and 150/219 (68.5%) (p = 0.60), and pathological stage 0-I in 49/158
+      (31.0%) and 61/228 (26.8%) (p = 0.36).
+  comparison:
+    type: two_group
+    comparator:
+      label: diagnosis in 2004–2013
+  reported_stats:
+    numerator: 150
+    denominator: 219
+    earlier: 108
+    earlier_n: 157
+    p_value: 0.6
+  notes: All neoadjuvant, known categories where specified. P and counts retained as reported. No inference of equivalence.
+  claim_id: PMC13707151.c73
+  context_id: ctx1
+- backed_by:
+  - e11
+  subject:
+    kind: measured_outcome
+    label: pathological stage 0–I
+  object:
+    kind: measured_outcome
+    label: diagnosis in 2014–2023
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: Among neoadjuvantly treated patients, ypT0-T2 disease was recorded in 57/157 (36.3%) in 2004-2013 and 91/219 (41.6%)
+      in 2014-2023 (p = 0.45), ypN0 in 108/157 (68.8%) and 150/219 (68.5%) (p = 0.60), and pathological stage 0-I in 49/158
+      (31.0%) and 61/228 (26.8%) (p = 0.36).
+  comparison:
+    type: two_group
+    comparator:
+      label: diagnosis in 2004–2013
+  reported_stats:
+    numerator: 61
+    denominator: 228
+    earlier: 49
+    earlier_n: 158
+    p_value: 0.36
+  notes: All neoadjuvant, known categories where specified. P and counts retained as reported. No inference of equivalence.
+  claim_id: PMC13707151.c74
+  context_id: ctx1
+discrepancies:
+- discrepancy_id: d1
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: Within the pre-specified 60-month horizon of the primary analysis there were 150 deaths (35.2%) in the 2004-2013
+      cohort and 111 (26.9%) in the 2014-2023 cohort, of which 122 and 76, respectively, were attributed to rectal cancer.
+  - locator:
+      section: Results
+    quote: Deaths from causes other than rectal cancer numbered 31 (7.3%) and 37 (9.0%), so that the share of all deaths not
+      attributable to rectal cancer rose from 20.7% in 2004-2013 to 33.3% in 2014-2023.
+  claim_ids:
+  - PMC13707151.c02
+- discrepancy_id: d2
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+      figure_or_table: Table 1
+    quote: Neoadjuvant or neoadjuvant + adjuvant treatment, 158 (37.1) 228 (55.2) 386 (46.0)
+  - locator:
+      section: Results
+      figure_or_table: Table 1
+    quote: Neoadjuvant radiotherapy 84 (19.71) 8 (1.94) 92 (10.96) Neoadjuvant chemoradiotherapy 74 (17.37) 224 (54.24) 298
+      (35.52)
+  claim_ids:
+  - PMC13707151.c15
+  - PMC13707151.c17
+  - PMC13707151.c19
+- discrepancy_id: d3
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: Among patients treated with neoadjuvant chemoradiotherapy or TNT, pCR (ypT0N0) was observed in 24/224 (10.7%) patients
+      in 2014-2023 and 8/74 (10.8%) in 2004-2013 (p = 0.98); across all neoadjuvantly treated patients, the rates were 25/228
+      (11.0%) and 11/158 (7.0%), respectively (p = 0.18).
+  - locator:
+      section: Conclusions
+    quote: Pathological complete response rates among neoadjuvantly treated patients remained stable at approximately 11%
+      (10.8% vs. 10.7%; p = 0.98), indicating that the survival gain did not arise from greater per-patient tumour responsiveness.
+  claim_ids:
+  - PMC13707151.c70
+  - PMC13707151.c71
