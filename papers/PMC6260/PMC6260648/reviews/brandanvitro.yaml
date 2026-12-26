@@ -1,0 +1,75 @@
+schema_version: review-0.1
+paper_id: PMC6260648
+claims_sha256: 98e8fe74678320b45a38959875010c1735f4b1610914129276aa5e8453d90386
+claims_content_sha256: 58abf7c65c286c84c03670cc43277d5f304cd2ca272ad215aaf2459871aa1340
+experiments_sha256: 7fcc951c49efecc74f61d1466a17681a3e5f704f9584cc67d8a540a6124e8fde
+provenance:
+  reviewer: brandanVitro
+  reviewer_id: 207126911
+  model: gpt-6.3-astra
+  reviewed_at: '2026-12-26'
+verdicts:
+- claim_id: PMC6260648.c27
+  verdict: agrees
+  where: Results, Table 3B
+  quote: B GS clinically insignificant vs clinically significant ProCUrE 59.40% 76.40% Age-adjusted PSA 38.20% 84.20%
+  note: Age-adjusted PSA predictive values in the validation data. The chi-square annotations concern positivity
+    across risk groups.
+- claim_id: PMC6260648.c76
+  verdict: agrees
+  where: Results, additional discriminative value to PCPT
+  quote: To determine whether ProCUrE could add additional value to current clinical nomograms, we used the PCPT
+    risk calculator for risk assessment in a subset of 144 patients (out of 408 patients in total) that had family
+    history, ethnicity, and DRE results available. We assessed the diagnostic (detection of any PCa) and prognostic
+    (detection of GS ≥ 7 PCa) value of PCPT (AUC = 0.741; 0.771, respectively) and ProCUrE (AUC = 0.746; 0.730,
+    respectively) individually.
+  note: The subset contains 144 patients. The DeLong comparison pertains to the increase to 0.822 with ProCUrE.
+- claim_id: PMC6260648.c32
+  verdict: agrees
+  where: Results, Table 3B
+  quote: Benign, GS6, GS7 vs GS ≥ 8 ProCUrE 31.3% 94.3%
+- claim_id: PMC6260648.c11
+  verdict: agrees
+  where: Results, methylation and clinical variables, Table S1
+  quote: 'APC, GSTP1, KLK10, TBX15, and TGFB2 showed significant association with age and %core (Additional file
+    1: Table S1; Spearman''s ρ p < 0.05).'
+  note: Supplemental Spearman coefficient 0.151 for age with KLK10, n = 401, P < 0.01.
+- claim_id: PMC6260648.c43
+  verdict: agrees
+  where: Results, Figure 3a
+  quote: ProCUrE status identified 31.6% PCa patients with 11.9% false positive cases, while age-adjusted PSA detected
+    75.3% PCa patients but also had a high number (69.5%) of false positives.
+  note: Validation bars for cancer and benign biopsies confirm the respective percentages.
+- claim_id: PMC6260648.c62
+  verdict: agrees
+  where: Results, Table 4A and early prognostication
+  quote: PSA 4.565 10.48 5.915 1.98*** 1.46 2.68 < 0.0001
+  note: PSA odds ratio per IQR in the univariable model. The Results explicitly attribute this estimate to validation
+    even though the table footnote says training. The split is uncertain.
+- claim_id: PMC6260648.c19
+  verdict: agrees
+  where: Results, methylation and clinical variables, Table S1
+  quote: Additionally, GSTP1, KLK10, and TBX15 were associated with PSA (Spearman's ρ p < 0.05).
+  note: Supplemental rho = 0.182 for PSA with TBX15, n = 407, P < 0.01.
+- claim_id: PMC6260648.c30
+  verdict: agrees
+  where: Results, Table 3B
+  quote: Benign, GS6, GS7(3 + 4) vs GS ≥ 7 (4 + 3) ProCUrE 37.5% 86.8%
+- claim_id: PMC6260648.c16
+  verdict: agrees
+  where: Results, methylation and clinical variables, Table S1
+  quote: 'APC, GSTP1, KLK10, TBX15, and TGFB2 showed significant association with age and %core (Additional file
+    1: Table S1; Spearman''s ρ p < 0.05).'
+  note: Supplemental rho = 0.194 for positive core percentage with TGFB2, n = 212, P < 0.01.
+- claim_id: PMC6260648.c21
+  verdict: agrees
+  where: Results, methylation and clinical variables, Table S1
+  quote: HOXD3 did not correlate with any clinical variables.
+  note: No significant correlation with age, PSA, positive core percentage or prostate volume.
+- claim_id: PMC6260648.c79
+  verdict: conflicts
+  where: Results, Table 4A
+  quote: HOXD3 0.43965 5.2043 4.7646 1.54*** 1.24 1.90 < 0.0001
+  note: The interquartile odds ratio of 1.54 and its entire interval above one indicate higher odds with greater
+    HOXD3 methylation. The decrease direction contradicts this. Table 4 also labels the analysis as training while
+    the surrounding prose refers to validation.

@@ -1,0 +1,87 @@
+schema_version: review-0.1
+paper_id: PMC6468488
+claims_sha256: d66bcae7beeace3b4432273c179c67046190ec3e289ece2886b95bafd9c07a2d
+claims_content_sha256: 59a4ae7029f9d4c4f92ca692f348e2608b3865dc957f75cb57628a7139b50b19
+experiments_sha256: 8254440fa7c57efb49da39182434b22d7733f60ce75be56cd439b3d6dfe62e08
+provenance:
+  reviewer: brandanVitro
+  reviewer_id: 207126911
+  model: gpt-6.3-astra
+  reviewed_at: '2026-12-26'
+verdicts:
+- claim_id: PMC6468488.c30
+  verdict: agrees
+  where: Results 2.6, Figure 5E
+  quote: Cancer cell migration and invasion were significantly inhibited in si-RACGAP1-transfected cells compared
+    with mock- or siRNA-control-transfected PDAC cells. However, transfection of si-RACGAP1 did not significantly
+    affect cell proliferation (Figure 5C-E).
+  note: In the PANC-1 panel both intervention bars are below control and the legend assigns P < 0.0001 to the marked
+    contrasts.
+- claim_id: PMC6468488.c71
+  verdict: conflicts
+  where: Results 2.4, supplementary Figure S5, page 3
+  quote: In addition, TCGA database analyses showed that high expression of RACGAP1 was closely associated with
+    poor prognosis (3-year overall survival) of several cancers, e.g., kidney renal papillary cell carcinoma, hepatocellular
+    carcinoma, lung adenocarcinoma, sarcoma and skin cutaneous melanoma (Figure S5).
+  note: The adverse direction is correct. The significance field says the test result was unreported, but the kidney
+    papillary cancer panel explicitly reports P = 0.00010 with 142 per group.
+- claim_id: PMC6468488.c76
+  verdict: conflicts
+  where: Discussion, Figure 6 and Table 4
+  quote: Among these targets, expression of 12 genes (MMP28, CEP55, CDK1, ANLN, S100A14, SLC6A14, TRIM29, TMPRSS4,
+    SERPINB3, CAPN8, MELK and FAR2) was closely associated with a worse prognosis in patients with PDAC.
+  note: The high CDK1 group has shorter overall survival. The increase direction contradicts the plotted comparison
+    despite the matching Table 4 P value.
+- claim_id: PMC6468488.c70
+  verdict: agrees
+  where: Results 2.4 and supplementary Figure S4
+  quote: We extracted samples of PDAC from the TCGA database. We analyzed clinicopathological factors of miR-204-5p
+    and RACGAP1 expression (miR-204-5p; Figures S3 and S4, RACGAP1). The recurrence of RACGAP1 showed high expression
+    with a significant difference (p < 0.0015).
+  note: The claim follows the text. The recurrence panel confirms higher expression in the 71 recurrent versus 53
+    nonrecurrent cases but prints P = 0.0015 where the prose uses a strict bound.
+- claim_id: PMC6468488.c64
+  verdict: agrees
+  where: Results 2.7, Figures 6 and S6
+  quote: Using this strategy, we identified 64 putative genes affected by RACGAP1 in PDAC cells (Table 4). Among
+    these genes, high expression levels of 12 genes (MMP28, CEP55, CDK1, ANLN, S100A14, SLC6A14, TRIM29, TMPRSS4,
+    SERPINB3, CAPN8, MELK and FAR2) were significantly associated with overall survival in patients with PDAC, according
+    to analyses of data from TCGA database (Figure 6).
+  note: The twelve listed genes match the downstream panel. The denominator is the candidate gene count.
+- claim_id: PMC6468488.c43
+  verdict: agrees
+  where: Table 3 and Figure 2A
+  quote: 4585 MUC4 mucin 4, cell surface associated 0 1 1.42 −1.569 0.02640
+  note: The MUC4 high-expression group has poorer overall survival with 87 per arm.
+- claim_id: PMC6468488.c54
+  verdict: agrees
+  where: Table 4 and Figure 6
+  quote: 983 CDK1 cyclin-dependent kinase 1 - - 1.41425 −1.03595 0.00137
+  note: Higher CDK1 expression accompanies shorter overall survival in the two groups of 87. The panel rounds the
+    table value to 0.0014.
+- claim_id: PMC6468488.c20
+  verdict: different_form
+  where: Results 2.5, Figure 4C
+  quote: miR-204-5p suppressed luciferase reporter activity in SW1990 and PANC-1 cells transfected with the wild-type
+    RACGAP1 vector compared with the mock- or miR-control-transfected cells. On the other hand, luciferase reporter
+    activity was not decreased in cells transfected with the vector harboring the RACGAP1 3′-UTR deletion (Figure
+    4C, lower). These results suggest that miR-204-5p directly binds to putative binding site within the 3′-UTR
+    of RACGAP1.
+  note: The authors specifically infer a site-dependent interaction from reporter results in both lines, including
+    SW1990. A generic association is less specific.
+- claim_id: PMC6468488.c07
+  verdict: agrees
+  where: Results 2.6 and Figure 3A
+  quote: High expression levels of RACGAP1 in two cell lines, SW1990 and PANC-1, were confirmed by PCR (Figure 3A).
+  note: Expression was detected in SW1990. The plotted tissue significance comparison does not test that cell line.
+- claim_id: PMC6468488.c61
+  verdict: agrees
+  where: Table 4 and Figure 6
+  quote: 388743 CAPN8 calpain 8 - - 1.92729 −2.40223 0.0242
+  note: The higher expression group has poorer survival, with matching P in both locations.
+- claim_id: PMC6468488.c44
+  verdict: agrees
+  where: Table 3, Figure 2A and Results 2.3
+  quote: 55771 PRR11 proline rich 11 1 0 1.42 −1.406 0.04200
+  note: The PRR11 row, graph and Results agree on identity. The legend uses PRP11. The high group shows worse overall
+    survival.
