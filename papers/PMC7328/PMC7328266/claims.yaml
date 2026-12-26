@@ -1,0 +1,1346 @@
+schema_version: '0.4'
+paper_id: PMC7328266
+claims:
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: prior-year FIT
+  object:
+    kind: measured_outcome
+    label: symptomatic CRC cases
+  predicate: occurs_in
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: Among the 1527 cases diagnosed in patients with symptoms, 317 (20.7%) patients had undergone a FIT in the year
+      before the diagnosis of CRC. In 279 cases, the result had been positive and this was the first step towards their CRC
+      diagnosis (group 1). Group 2 was composed of the 1248 cases of CRC (81.7%). Considering these cases, 1210 patients with
+      CRC did not undergo any FIT while 38 patients presented a negative result in the year before the diagnosis.
+  reported_stats:
+    numerator: 317
+    denominator: 1527
+    positive: 279
+    negative: 38
+    untested: 1210
+  claim_id: PMC7328266.c01
+  context_id: ctx1
+- backed_by:
+  - e4
+  subject:
+    kind: measured_outcome
+    label: early stage I–II
+  object:
+    kind: measured_outcome
+    label: screen-detected cases
+  predicate: occurs_in
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: The CRC was detected in early stages (stages I - II) in 71.6% of cases and the 3-year survival was 93%.
+  reported_stats:
+    percent: 71.6
+    survival_3y_percent: 93
+  notes: Excluded from symptomatic analyses.
+  claim_id: PMC7328266.c02
+  context_id: ctx2
+- backed_by:
+  - e3
+  subject:
+    kind: measured_outcome
+    label: anaemia prompting FIT
+  object:
+    kind: measured_outcome
+    label: positive FIT within one year
+  predicate: occurs_in
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Anaemia 70 (25.2) 22 (44.9) Abnormal bowel movements 40 (14.3) 4 (8.2)
+  reported_stats:
+    numerator: 70
+    denominator: 279
+    bowel_changes: 40
+    unknown: 93
+    negative_anaemia: 22
+    negative_total: 49
+  notes: Table gives 44.9% among negatives versus 40.3% in Results. Positive and negative groups have different lookback periods.
+  claim_id: PMC7328266.c03
+  context_id: ctx1
+- backed_by:
+  - e5
+  subject:
+    kind: measured_outcome
+    label: histological diagnosis within three months
+  object:
+    kind: measured_outcome
+    label: positive FIT within one year
+  predicate: occurs_in
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Discussion
+    quote: In our study, we found that 75.1% of patients with CRC detected after a positive FIT were diagnosed within 3 months
+      (from the FIT test results to histological diagnosis).
+  reported_stats:
+    percent: 75.1
+  notes: Elapsed from positive result. No comparison group time available.
+  claim_id: PMC7328266.c04
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: stage distribution
+  object:
+    kind: measured_outcome
+    label: positive FIT within one year
+  predicate: differs_between
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Stage I 51 (18.3) 170 (13.6) Stage II 92 (33.0) 398 (31.9) Stage III 64 (22.9) 308 (24.7) 0.04(***) Stage IV 72
+      (25.8) 370 (29.7)
+  comparison:
+    type: two_group
+    comparator:
+      label: no or negative FIT within one year
+  reported_stats:
+    stage_one_pct: 18.3
+    reference_stage_one_pct: 13.6
+    stage_four_pct: 25.8
+    reference_stage_four_pct: 29.7
+    p_value: 0.04
+  notes: Linear trend across stages, not the dichotomized comparison.
+  claim_id: PMC7328266.c05
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: early stage I–II
+  object:
+    kind: measured_outcome
+    label: positive FIT within one year
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2
+    quote: Group 1 143 (51.3) 136 (48.7) 0.08 1 Group 2 568 (45.5) 678 (54.5) 1.28 0.98-1.70
+  comparison:
+    type: two_group
+    comparator:
+      label: no or negative FIT within one year
+  reported_stats:
+    positive_pct: 51.3
+    other_pct: 45.5
+    p_value: 0.08
+  notes: Binary comparison P from Table 3. Abstract attributes trend P=.04 to early-stage comparison.
+  claim_id: PMC7328266.c06
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: advanced stage III–IV
+  object:
+    kind: measured_outcome
+    label: no or negative FIT within one year
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Group 2 568 (45.5) 678 (54.5) 1.28 0.98-1.70
+  comparison:
+    type: two_group
+    comparator:
+      label: positive FIT within one year
+    adjusted_for:
+    - label: age
+    - label: histology
+  reported_stats:
+    odds_ratio: 1.28
+    ci:
+      low: 0.98
+      high: 1.7
+      level: 95
+  notes: Binary logistic regression. Stage known in 1525. Age counts differ between T1 and T3.
+  claim_id: PMC7328266.c07
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: advanced stage III–IV
+  object:
+    kind: measured_outcome
+    label: age 50–69
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 50-69 244 (49.9) 245 (50.1) 0.19 0.86 0.52-1.43
+  comparison:
+    type: two_group
+    comparator:
+      label: age up to 49
+    adjusted_for:
+    - label: diagnostic route
+    - label: histology
+  reported_stats:
+    odds_ratio: 0.86
+    ci:
+      low: 0.52
+      high: 1.43
+      level: 95
+  notes: Binary logistic regression. Stage known in 1525. Age counts differ between T1 and T3.
+  claim_id: PMC7328266.c08
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: advanced stage III–IV
+  object:
+    kind: measured_outcome
+    label: age 70 and over
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: ≥ 70 434 (45.0) 530 (55.0) 1.07 0.66-1.74
+  comparison:
+    type: two_group
+    comparator:
+      label: age up to 49
+    adjusted_for:
+    - label: diagnostic route
+    - label: histology
+  reported_stats:
+    odds_ratio: 1.07
+    ci:
+      low: 0.66
+      high: 1.74
+      level: 95
+  notes: Binary logistic regression. Stage known in 1525. Age counts differ between T1 and T3.
+  claim_id: PMC7328266.c09
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: advanced stage III–IV
+  object:
+    kind: measured_outcome
+    label: age group
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 50-69 244 (49.9) 245 (50.1) 0.19 0.86 0.52-1.43
+  comparison:
+    type: multi_level
+  reported_stats:
+    p_value: 0.19
+  notes: Univariate. Adjusted histology intervals visibly displaced and not assigned to estimates.
+  claim_id: PMC7328266.c10
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: advanced stage III–IV
+  object:
+    kind: measured_outcome
+    label: tumour site
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Distal colon 310 (45.7) 368 (54.3) 0.71 - -
+  comparison:
+    type: multi_level
+  reported_stats:
+    p_value: 0.71
+  notes: Univariate. Adjusted histology intervals visibly displaced and not assigned to estimates.
+  claim_id: PMC7328266.c11
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: advanced stage III–IV
+  object:
+    kind: measured_outcome
+    label: histology
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Mucinous adenocarcinoma 21 (43.7) 27 (56.3) 0.06 1.14 1.15-6.46
+  comparison:
+    type: multi_level
+  reported_stats:
+    p_value: 0.06
+  notes: Univariate. Adjusted histology intervals visibly displaced and not assigned to estimates.
+  claim_id: PMC7328266.c12
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: advanced stage III–IV
+  object:
+    kind: measured_outcome
+    label: mucinous adenocarcinoma
+  predicate: differs_between
+  direction: increase
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Mucinous adenocarcinoma 21 (43.7) 27 (56.3) 0.06 1.14 1.15-6.46
+  comparison:
+    type: two_group
+    comparator:
+      label: adenocarcinoma
+    adjusted_for:
+    - label: age
+    - label: diagnostic route
+  reported_stats:
+    odds_ratio: 1.14
+  notes: Only point estimate dependable. Interval column displaced.
+  claim_id: PMC7328266.c13
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: advanced stage III–IV
+  object:
+    kind: measured_outcome
+    label: other histology
+  predicate: differs_between
+  direction: increase
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Othersb 7 (25.0) 21 (75.0) 2.72
+  comparison:
+    type: two_group
+    comparator:
+      label: adenocarcinoma
+    adjusted_for:
+    - label: age
+    - label: diagnostic route
+  reported_stats:
+    odds_ratio: 2.72
+  notes: Only point estimate dependable. Interval column displaced.
+  claim_id: PMC7328266.c14
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: positive FIT within one year
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: positively_associated_with
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3
+    quote: The 3-year survival in CRC was 72% (95% CI;66-78) in group 1 and 59%(95% CI;56-62) in group 2 (p < 0.0005; (Fig.
+      3).
+  comparison:
+    type: survival
+    comparator:
+      label: no or negative FIT within one year
+  reported_stats:
+    positive_3y_pct: 72
+    other_3y_pct: 59
+    positive_lower: 66
+    positive_upper: 78
+    other_lower: 56
+    other_upper: 62
+    p_value:
+      value: 0.0005
+      relation: below
+  notes: Unadjusted Kaplan–Meier and log-rank. Other routes heterogeneous.
+  claim_id: PMC7328266.c15
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: no or negative FIT within one year
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Group 2 59 0.01 1.50 1.22-1.84
+  comparison:
+    type: survival
+    comparator:
+      label: positive FIT within one year
+    adjusted_for:
+    - label: age
+    - label: histology
+    - label: stage
+  reported_stats:
+    hazard_ratio: 1.5
+    ci:
+      low: 1.22
+      high: 1.84
+      level: 95
+  notes: 'Cox death hazard, inference by interval. Complete model n unclear. '
+  claim_id: PMC7328266.c16
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: age 50–69
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: 50-69 72 0.02 1.35 0.83-2.19
+  comparison:
+    type: survival
+    comparator:
+      label: age up to 49
+    adjusted_for:
+    - label: diagnostic route
+    - label: histology
+    - label: stage
+  reported_stats:
+    hazard_ratio: 1.35
+    ci:
+      low: 0.83
+      high: 2.19
+      level: 95
+  notes: 'Cox death hazard, inference by interval. Complete model n unclear. '
+  claim_id: PMC7328266.c17
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: age 70 or above
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: ≥ 70 54 0.02 < 0.0005 2.96 1.85-4.75
+  comparison:
+    type: survival
+    comparator:
+      label: age up to 49
+    adjusted_for:
+    - label: diagnostic route
+    - label: histology
+    - label: stage
+  reported_stats:
+    hazard_ratio: 2.96
+    ci:
+      low: 1.85
+      high: 4.75
+      level: 95
+  notes: Cox death hazard, inference by interval. Complete model n unclear. Table threshold includes 70.
+  claim_id: PMC7328266.c18
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: mucinous adenocarcinoma
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: positively_associated_with
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Mucinous adenocarcinoma 73 0.06 0.18 0.53 0.34-0.83
+  comparison:
+    type: survival
+    comparator:
+      label: adenocarcinoma
+    adjusted_for:
+    - label: diagnostic route
+    - label: age
+    - label: stage
+  reported_stats:
+    hazard_ratio: 0.53
+    ci:
+      low: 0.34
+      high: 0.83
+      level: 95
+  notes: Cox death hazard, inference by interval. Complete model n unclear. Mucinous CI excludes one despite omission from
+    main summary.
+  claim_id: PMC7328266.c19
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: other histology
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Othersb 42 0.09 1.32 0.81-2.14
+  comparison:
+    type: survival
+    comparator:
+      label: adenocarcinoma
+    adjusted_for:
+    - label: diagnostic route
+    - label: age
+    - label: stage
+  reported_stats:
+    hazard_ratio: 1.32
+    ci:
+      low: 0.81
+      high: 2.14
+      level: 95
+  notes: 'Cox death hazard, inference by interval. Complete model n unclear. '
+  claim_id: PMC7328266.c20
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: stage II
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Stage II 82 0.02 < 0.0005 1.32 0.97-1.79
+  comparison:
+    type: survival
+    comparator:
+      label: stage I
+    adjusted_for:
+    - label: diagnostic route
+    - label: age
+    - label: histology
+  reported_stats:
+    hazard_ratio: 1.32
+    ci:
+      low: 0.97
+      high: 1.79
+      level: 95
+  notes: 'Cox death hazard, inference by interval. Complete model n unclear. '
+  claim_id: PMC7328266.c21
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: stage III
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Stage III 67 0.03 2.18 1.61-2.95
+  comparison:
+    type: survival
+    comparator:
+      label: stage I
+    adjusted_for:
+    - label: diagnostic route
+    - label: age
+    - label: histology
+  reported_stats:
+    hazard_ratio: 2.18
+    ci:
+      low: 1.61
+      high: 2.95
+      level: 95
+  notes: 'Cox death hazard, inference by interval. Complete model n unclear. '
+  claim_id: PMC7328266.c22
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: stage IV
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Stage IV 18 0.02 8.83 6.63-11.77
+  comparison:
+    type: survival
+    comparator:
+      label: stage I
+    adjusted_for:
+    - label: diagnostic route
+    - label: age
+    - label: histology
+  reported_stats:
+    hazard_ratio: 8.83
+    ci:
+      low: 6.63
+      high: 11.77
+      level: 95
+  notes: 'Cox death hazard, inference by interval. Complete model n unclear. '
+  claim_id: PMC7328266.c23
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: three-year survival
+  object:
+    kind: measured_outcome
+    label: age group
+  predicate: differs_between
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: ≥ 70 54 0.02 < 0.0005 2.96 1.85-4.75
+  comparison:
+    type: multi_level
+  reported_stats:
+    young: 80
+    middle: 72
+    older: 54
+    p_value:
+      value: 0.0005
+      relation: below
+  notes: Unadjusted percentages in table order.
+  claim_id: PMC7328266.c24
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: three-year survival
+  object:
+    kind: measured_outcome
+    label: histology
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Mucinous adenocarcinoma 73 0.06 0.18 0.53 0.34-0.83
+  comparison:
+    type: multi_level
+  reported_stats:
+    adenocarcinoma: 61
+    mucinous: 73
+    other: 42
+    p_value: 0.18
+  notes: Unadjusted percentages in table order.
+  claim_id: PMC7328266.c25
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: three-year survival
+  object:
+    kind: measured_outcome
+    label: stage
+  predicate: differs_between
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Stage II 82 0.02 < 0.0005 1.32 0.97-1.79
+  comparison:
+    type: multi_level
+  reported_stats:
+    stage_one: 92
+    stage_two: 82
+    stage_three: 67
+    stage_four: 18
+    p_value:
+      value: 0.0005
+      relation: below
+  notes: Unadjusted percentages in table order.
+  claim_id: PMC7328266.c26
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: three-year survival
+  object:
+    kind: measured_outcome
+    label: tumour site
+  predicate: differs_between
+  direction: not_stated
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Distal colon 62 0.02 < 0.25
+  comparison:
+    type: multi_level
+  reported_stats:
+    rectum: 57
+    distal: 62
+    proximal: 63
+    p_value:
+      value: 0.25
+      relation: below
+  notes: Bound too loose to infer significance at .05.
+  claim_id: PMC7328266.c27
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: positive FIT within one year
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: positively_associated_with
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: We also analysed the survival between the group 1 and the group 2 but without the 49 false-negative FIT results
+      and the 3-year survival in CRC was 72% in group 1 and 58% in group 2 (p < 0.0005).
+  comparison:
+    type: survival
+    comparator:
+      label: other route excluding 49 false negatives
+  reported_stats:
+    positive_3y_pct: 72
+    other_3y_pct: 58
+    p_value:
+      value: 0.0005
+      relation: below
+  notes: Sensitivity analysis removes negatives over two years.
+  claim_id: PMC7328266.c28
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: negative FIT within two years
+  object:
+    kind: measured_outcome
+    label: other diagnostic routes
+  predicate: occurs_in
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: In group 2, 38 CRC cases with negative FITs were detected in the year before diagnosis and 11 patients with a negative
+      FIT were identified in the previous year. Overall, 49 false-negative FIT results were identified in group 2 in the 24
+      months before diagnosis.
+  reported_stats:
+    numerator: 49
+    denominator: 1248
+    prior_year: 38
+    preceding_year: 11
+  notes: CRC cases only. Not a diagnostic sensitivity estimate.
+  claim_id: PMC7328266.c29
+  context_id: ctx1
+- backed_by:
+  - e3
+  subject:
+    kind: measured_outcome
+    label: age group
+  object:
+    kind: measured_outcome
+    label: negative FIT within two years
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: 50-69 74 (26.5) 17 (34.7) 0.4
+  comparison:
+    type: two_group
+    comparator:
+      label: positive FIT within one year
+  reported_stats:
+    p_value: 0.4
+  notes: Crude distribution test. Exact .05 left uninterpreted.
+  claim_id: PMC7328266.c30
+  context_id: ctx1
+- backed_by:
+  - e3
+  subject:
+    kind: measured_outcome
+    label: sex
+  object:
+    kind: measured_outcome
+    label: negative FIT within two years
+  predicate: differs_between
+  direction: not_stated
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: Men 177(63.4) 24 (49) 0.05 1
+  comparison:
+    type: two_group
+    comparator:
+      label: positive FIT within one year
+  reported_stats:
+    p_value: 0.05
+  notes: Crude distribution test. Exact .05 left uninterpreted.
+  claim_id: PMC7328266.c31
+  context_id: ctx1
+- backed_by:
+  - e3
+  subject:
+    kind: measured_outcome
+    label: tumour site
+  object:
+    kind: measured_outcome
+    label: negative FIT within two years
+  predicate: differs_between
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: Distal 115(41.2) 17 (34.7) 0.03 2.01 0.70-5.78
+  comparison:
+    type: two_group
+    comparator:
+      label: positive FIT within one year
+  reported_stats:
+    p_value: 0.03
+  notes: Crude distribution test. Exact .05 left uninterpreted.
+  claim_id: PMC7328266.c32
+  context_id: ctx1
+- backed_by:
+  - e3
+  subject:
+    kind: measured_outcome
+    label: histology
+  object:
+    kind: measured_outcome
+    label: negative FIT within two years
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: Mucinous adenocarcinoma 7 (2.5) 2 (4.1) 0.8
+  comparison:
+    type: two_group
+    comparator:
+      label: positive FIT within one year
+  reported_stats:
+    p_value: 0.8
+  notes: Crude distribution test. Exact .05 left uninterpreted.
+  claim_id: PMC7328266.c33
+  context_id: ctx1
+- backed_by:
+  - e3
+  subject:
+    kind: measured_outcome
+    label: stage
+  object:
+    kind: measured_outcome
+    label: negative FIT within two years
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: Stage II 92(33) 18 (36.7) 0.18 2.87 0.79-10.4
+  comparison:
+    type: two_group
+    comparator:
+      label: positive FIT within one year
+  reported_stats:
+    p_value: 0.18
+  notes: Crude distribution test. Exact .05 left uninterpreted.
+  claim_id: PMC7328266.c34
+  context_id: ctx1
+- backed_by:
+  - e3
+  subject:
+    kind: measured_outcome
+    label: negative versus positive FIT
+  object:
+    kind: measured_outcome
+    label: women
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: Women 102(36.6) 25 (51) 1.8 0.95-3,4
+  comparison:
+    type: two_group
+    comparator:
+      label: men
+    adjusted_for:
+    - label: site
+    - label: stage
+  reported_stats:
+    odds_ratio: 1.8
+    ci:
+      low: 0.95
+      high: 3.4
+      level: 95
+  notes: Negative over two years compared with positive over one year among CRC cases. Wide intervals.
+  claim_id: PMC7328266.c35
+  context_id: ctx1
+- backed_by:
+  - e3
+  subject:
+    kind: measured_outcome
+    label: negative versus positive FIT
+  object:
+    kind: measured_outcome
+    label: distal colon
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: Distal 115(41.2) 17 (34.7) 0.03 2.01 0.70-5.78
+  comparison:
+    type: two_group
+    comparator:
+      label: rectum
+    adjusted_for:
+    - label: sex
+    - label: stage
+  reported_stats:
+    odds_ratio: 2.01
+    ci:
+      low: 0.7
+      high: 5.78
+      level: 95
+  notes: Negative over two years compared with positive over one year among CRC cases. Wide intervals.
+  claim_id: PMC7328266.c36
+  context_id: ctx1
+- backed_by:
+  - e3
+  subject:
+    kind: measured_outcome
+    label: negative versus positive FIT
+  object:
+    kind: measured_outcome
+    label: proximal colon
+  predicate: differs_between
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: Proximal 94(33.7) 24 (49.0) 3.57 1.27-10.03
+  comparison:
+    type: two_group
+    comparator:
+      label: rectum
+    adjusted_for:
+    - label: sex
+    - label: stage
+  reported_stats:
+    odds_ratio: 3.57
+    ci:
+      low: 1.27
+      high: 10.03
+      level: 95
+  notes: Negative over two years compared with positive over one year among CRC cases. Wide intervals.
+  claim_id: PMC7328266.c37
+  context_id: ctx1
+- backed_by:
+  - e3
+  subject:
+    kind: measured_outcome
+    label: negative versus positive FIT
+  object:
+    kind: measured_outcome
+    label: stage II
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: Stage II 92(33) 18 (36.7) 0.18 2.87 0.79-10.4
+  comparison:
+    type: two_group
+    comparator:
+      label: stage I
+    adjusted_for:
+    - label: sex
+    - label: site
+  reported_stats:
+    odds_ratio: 2.87
+    ci:
+      low: 0.79
+      high: 10.4
+      level: 95
+  notes: Negative over two years compared with positive over one year among CRC cases. Wide intervals.
+  claim_id: PMC7328266.c38
+  context_id: ctx1
+- backed_by:
+  - e3
+  subject:
+    kind: measured_outcome
+    label: negative versus positive FIT
+  object:
+    kind: measured_outcome
+    label: stage III
+  predicate: differs_between
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: Stage III 64(22.9) 15 (30.6) 4.1 1.10-15.36
+  comparison:
+    type: two_group
+    comparator:
+      label: stage I
+    adjusted_for:
+    - label: sex
+    - label: site
+  reported_stats:
+    odds_ratio: 4.1
+    ci:
+      low: 1.1
+      high: 15.36
+      level: 95
+  notes: Negative over two years compared with positive over one year among CRC cases. Wide intervals.
+  claim_id: PMC7328266.c39
+  context_id: ctx1
+- backed_by:
+  - e3
+  subject:
+    kind: measured_outcome
+    label: negative versus positive FIT
+  object:
+    kind: measured_outcome
+    label: stage IV
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: Stage IV 72 (25.8) 13 (26.5) 2.82 0.74-10.69
+  comparison:
+    type: two_group
+    comparator:
+      label: stage I
+    adjusted_for:
+    - label: sex
+    - label: site
+  reported_stats:
+    odds_ratio: 2.82
+    ci:
+      low: 0.74
+      high: 10.69
+      level: 95
+  notes: Negative over two years compared with positive over one year among CRC cases. Wide intervals.
+  claim_id: PMC7328266.c40
+  context_id: ctx1
+- backed_by:
+  - e3
+  subject:
+    kind: measured_outcome
+    label: negative FIT within two years
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: Overall 3-year survival 72% 63% 0.5
+  comparison:
+    type: survival
+    comparator:
+      label: positive FIT within one year
+  reported_stats:
+    negative_3y_pct: 63
+    positive_3y_pct: 72
+    p_value: 0.5
+  notes: Small negative subgroup. Mechanism of the route association unresolved.
+  claim_id: PMC7328266.c41
+  context_id: ctx1
+discrepancies:
+- discrepancy_id: d1
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: The most common reason for requesting a FIT in patients with false-negative results was anaemia (40.3%) (Table
+      2).
+  - locator:
+      section: Results
+      figure_or_table: Table 2
+    read_from_figure: true
+    quote: Anaemia in 22 of 49 negative cases, printed as 44.9%.
+  claim_ids:
+  - PMC7328266.c03
+- discrepancy_id: d2
+  kind: within_paper
+  statements:
+  - locator:
+      section: Abstract
+    quote: The rate of early-stage disease (stage I or II) was higher in group 1 (51.3% vs 45.5% in group 2) (p = 0.04).
+  - locator:
+      section: Results
+      figure_or_table: Table 3
+    quote: Group 1 143 (51.3) 136 (48.7) 0.08 1
+  claim_ids:
+  - PMC7328266.c05
+  - PMC7328266.c06

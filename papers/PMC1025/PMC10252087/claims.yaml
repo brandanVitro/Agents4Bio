@@ -1,0 +1,2192 @@
+schema_version: '0.4'
+paper_id: PMC10252087
+claims:
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: palliative intent
+  object:
+    kind: disease
+    label: colorectal cancer
+    id: MONDO:0005575
+  predicate: occurs_in
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: Of a total of 337 patients with metastatic colorectal cancer, 108 patients (32%) were considered curable and were
+      administered neoadjuvant treatment, while 229 patients (68%) were considered palliative.
+  reported_stats:
+    numerator: 229
+    denominator: 337
+    chemotherapy_only: 121
+    with_targeted: 108
+    neoadjuvant: 108
+  notes: Ten excluded. Early and late targeted groups split at median start, 54 each. Late chemo requires survival to index.
+  claim_id: PMC10252087.c01
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: recurrent metastatic disease
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: asserted_without_test
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: No differences in overall survival were observed between recurrent and de novo metastatic colorectal cancer.
+  comparison:
+    type: survival
+    comparator:
+      label: de novo metastatic disease
+  notes: No estimates shown.
+  claim_id: PMC10252087.c02
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: phenotype
+    label: age
+    id: EFO:0000246
+  object:
+    kind: measured_outcome
+    label: chemotherapy plus targeted treatment
+  predicate: differs_between
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Age (mean ± SD) * 67.1 ± 10.7 61.3 ± 9.6
+  comparison:
+    type: two_group
+    comparator:
+      label: chemotherapy only
+  reported_stats:
+    targeted: 61.3
+    chemo: 67.1
+    p_value:
+      value: 0.05
+      relation: below
+  notes: Mean years.
+  claim_id: PMC10252087.c03
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: cardiovascular disease
+  object:
+    kind: measured_outcome
+    label: chemotherapy plus targeted treatment
+  predicate: differs_between
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Cardiovascular disease * 42 (25) 19 (11)
+  comparison:
+    type: two_group
+    comparator:
+      label: chemotherapy only
+  reported_stats:
+    targeted: 11
+    chemo: 25
+    p_value:
+      value: 0.05
+      relation: below
+  notes: Percent.
+  claim_id: PMC10252087.c04
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: hypertension
+    id: MP:0000231
+  object:
+    kind: measured_outcome
+    label: chemotherapy plus targeted treatment
+  predicate: differs_between
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Hypertonia * 64 (38) 46 (27)
+  comparison:
+    type: two_group
+    comparator:
+      label: chemotherapy only
+  reported_stats:
+    targeted: 27
+    chemo: 38
+    p_value:
+      value: 0.05
+      relation: below
+  notes: Percent.
+  claim_id: PMC10252087.c05
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: serum carcinoembryonic antigen measurement
+    id: EFO:0005760
+  object:
+    kind: measured_outcome
+    label: chemotherapy plus targeted treatment
+  predicate: differs_between
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: CEA at baseline (mean ± SD) * 106 ± 289 ng/mL(n = 132) 171 ± 363 ng/mL(n = 133)
+  comparison:
+    type: two_group
+    comparator:
+      label: chemotherapy only
+  reported_stats:
+    targeted: 171
+    chemo: 106
+    p_value:
+      value: 0.05
+      relation: below
+  notes: Mean ng/mL in 133 vs 132.
+  claim_id: PMC10252087.c06
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: RAS wild-type status
+  object:
+    kind: measured_outcome
+    label: chemotherapy plus targeted treatment
+  predicate: differs_between
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Wild type 64 (38) 90 (54)
+  comparison:
+    type: two_group
+    comparator:
+      label: chemotherapy only
+  reported_stats:
+    targeted: 54
+    chemo: 38
+    p_value:
+      value: 0.05
+      relation: below
+  notes: Percent. RAS star for overall distribution.
+  claim_id: PMC10252087.c07
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: clinical characteristics
+  object:
+    kind: measured_outcome
+    label: chemotherapy plus targeted treatment
+  predicate: not_associated_with
+  direction: 'null'
+  significance: asserted_without_test
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: No differences between the groups were observed regarding gender proportions, performance status, the location
+      of the primary tumor, the number of metastases, surgery of the primary tumor or liver, and the proportion of patients
+      considered neoadjuvant at the point in time for metastatic colorectal cancer.
+  comparison:
+    type: two_group
+    comparator:
+      label: chemotherapy only
+  notes: No reported differences in sex, performance status, tumor site, metastatic burden, surgery or treatment intent.
+  claim_id: PMC10252087.c08
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: rectal radiotherapy
+  object:
+    kind: measured_outcome
+    label: rectal primaries
+  predicate: occurs_in
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: In patients with rectal cancer considered neoadjuvant and palliative, 83% and 67% underwent radiotherapy against
+      the rectal tumor, respectively.
+  reported_stats:
+    neoadjuvant_pct: 83
+    palliative_pct: 67
+  claim_id: PMC10252087.c09
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: phenotype
+    label: age
+    id: EFO:0000246
+  object:
+    kind: measured_outcome
+    label: early targeted therapy
+  predicate: differs_between
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Age (mean ± SD) 68.5 ± 10.7 59.8 ± 9.8 *** 68.3 ± 10.7 64.7 ± 7.8 *
+  comparison:
+    type: two_group
+    comparator:
+      label: chemotherapy only
+  reported_stats:
+    targeted: 59.8
+    comparison_years: 68.5
+    p_value:
+      value: 0.001
+      relation: below
+  notes: Mean years. Groups interpreted according to Results.
+  claim_id: PMC10252087.c10
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: phenotype
+    label: age
+    id: EFO:0000246
+  object:
+    kind: measured_outcome
+    label: late targeted therapy
+  predicate: differs_between
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Age (mean ± SD) 68.5 ± 10.7 59.8 ± 9.8 *** 68.3 ± 10.7 64.7 ± 7.8 *
+  comparison:
+    type: two_group
+    comparator:
+      label: late chemotherapy survivors
+  reported_stats:
+    targeted: 64.7
+    comparison_years: 68.3
+    p_value:
+      value: 0.05
+      relation: below
+  notes: Mean years. Groups interpreted according to Results.
+  claim_id: PMC10252087.c11
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: hypertension
+    id: MP:0000231
+  object:
+    kind: measured_outcome
+    label: early targeted therapy
+  predicate: differs_between
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Hypertonia 47 (38) 11 (20) * 44 (41) 18 (33)
+  comparison:
+    type: two_group
+    comparator:
+      label: chemotherapy only
+  reported_stats:
+    targeted_pct: 20
+    chemo_pct: 38
+    p_value:
+      value: 0.05
+      relation: below
+  notes: Early targeted vs entire chemo-only palliative cohort per S101.
+  claim_id: PMC10252087.c12
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: ECOG performance status zero
+  object:
+    kind: measured_outcome
+    label: late targeted therapy
+  predicate: differs_between
+  direction: increase
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Like the early targeted and palliative groups, patients in the late targeted group were younger and had a better
+      performance status than patients receiving chemotherapy only (Table 3).
+  comparison:
+    type: two_group
+    comparator:
+      label: late chemotherapy survivors
+  reported_stats:
+    targeted_pct: 61
+    chemo_pct: 38
+  notes: Better reported performance. No test marker.
+  claim_id: PMC10252087.c13
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: subgroup clinical characteristics
+  object:
+    kind: measured_outcome
+    label: targeted therapy groups
+  predicate: not_associated_with
+  direction: 'null'
+  significance: asserted_without_test
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: No differences were observed between the early targeted and palliative groups and between the late targeted and
+      late chemo groups regarding gender proportions, CEA levels, the location of the primary tumor, the number of metastatic
+      sites, or the percentage undergoing surgery of the primary tumor or liver or RAS mutations.
+  comparison:
+    type: two_group
+    comparator:
+      label: respective chemotherapy groups
+  notes: No differences reported in sex, CEA, site, metastatic count, surgery or RAS. Several table denominators do not reconcile.
+  claim_id: PMC10252087.c14
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: fluoropyrimidine cycles
+  object:
+    kind: measured_outcome
+    label: chemotherapy plus targeted treatment
+  predicate: differs_between
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table S1
+    quote: The chemotherapy plus targeted therapy group received a significantly higher number of chemotherapy cycles including
+      fluoropyrimidines, irinotecan, and oxaliplatin combinations compared to patients receiving chemotherapy only (see Supplementary
+      Table S1).
+  comparison:
+    type: two_group
+    comparator:
+      label: chemotherapy only
+  reported_stats:
+    targeted: 26.8
+    chemo: 14.6
+    p_value:
+      value: 0.05
+      relation: below
+  notes: Means. S1 headers 168 and 169 match full sample despite palliative caption. Targeted-agent counts also vary between
+    S1 and text.
+  claim_id: PMC10252087.c15
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: oxaliplatin cycles
+  object:
+    kind: measured_outcome
+    label: chemotherapy plus targeted treatment
+  predicate: differs_between
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table S1
+    quote: The chemotherapy plus targeted therapy group received a significantly higher number of chemotherapy cycles including
+      fluoropyrimidines, irinotecan, and oxaliplatin combinations compared to patients receiving chemotherapy only (see Supplementary
+      Table S1).
+  comparison:
+    type: two_group
+    comparator:
+      label: chemotherapy only
+  reported_stats:
+    targeted: 7.8
+    chemo: 4.5
+    p_value:
+      value: 0.05
+      relation: below
+  notes: Means. S1 headers 168 and 169 match full sample despite palliative caption. Targeted-agent counts also vary between
+    S1 and text.
+  claim_id: PMC10252087.c16
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: irinotecan cycles
+  object:
+    kind: measured_outcome
+    label: chemotherapy plus targeted treatment
+  predicate: differs_between
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table S1
+    quote: The chemotherapy plus targeted therapy group received a significantly higher number of chemotherapy cycles including
+      fluoropyrimidines, irinotecan, and oxaliplatin combinations compared to patients receiving chemotherapy only (see Supplementary
+      Table S1).
+  comparison:
+    type: two_group
+    comparator:
+      label: chemotherapy only
+  reported_stats:
+    targeted: 16
+    chemo: 4.5
+    p_value:
+      value: 0.05
+      relation: below
+  notes: Means. S1 headers 168 and 169 match full sample despite palliative caption. Targeted-agent counts also vary between
+    S1 and text.
+  claim_id: PMC10252087.c17
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: targeted agent distribution
+  object:
+    kind: measured_outcome
+    label: chemotherapy plus targeted treatment
+  predicate: occurs_in
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: In the targeted therapy group, 51% of patients received bevacizumab, 35% received EGFr-targeted therapy, and 14%
+      were treated with both bevacizumab and EGFr-targeted therapies during their lifetime.
+  reported_stats:
+    bevacizumab_pct: 51
+    egfr_pct: 35
+    both_pct: 14
+  notes: S1 agrees on proportions. Its counts 86 and 59 differ from S111 counts of 83 and 62 for single classes.
+  claim_id: PMC10252087.c18
+  context_id: ctx1
+- backed_by:
+  - e6
+  subject:
+    kind: measured_outcome
+    label: time to targeted treatment
+  object:
+    kind: measured_outcome
+    label: palliative targeted therapy
+  predicate: occurs_in
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2
+    quote: In palliative patients exposed to bevacizumab, the median day until the introduction of bevacizumab was 102 days,
+      while the corresponding figure for patients exposed to EGFr-targeted therapy was 182 days (Figure 2).
+  reported_stats:
+    median_bevacizumab_days: 102
+    median_egfr_days: 182
+    median_overall_days: 131.5
+  notes: From metastatic diagnosis. Overall index from S118. Cohort patterns only.
+  claim_id: PMC10252087.c19
+  context_id: ctx1
+- backed_by:
+  - e6
+  subject:
+    kind: measured_outcome
+    label: first-line targeted treatment
+  object:
+    kind: measured_outcome
+    label: palliative targeted therapy
+  predicate: occurs_in
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: Patients in the early targeted and late targeted groups were treated on average with 10.6 ± 9.6 and 8.2 ± 7.2 bevacizumab
+      treatments, respectively, and on average with 15.6 ± 11.6 and 11.1 ± 14.1 EGFr treatments, respectively. In the early
+      targeted group, 62.5% of patients were introduced to targeted therapy in the first line, 20.0% in the second line, 7.5%
+      in the third line, 5.0% in the fourth line, and 5.0% in later lines of therapy. In the late targeted group, 11.6% of
+      patients were introduced to targeted therapy in the first line, 16.3% in the second line, 37.2% in the third line, 23.3%
+      in the fourth line, and 11.6% in later lines of therapy.
+  reported_stats:
+    early_pct: 62.5
+    late_pct: 11.6
+    mean_early_bevacizumab_cycles: 10.6
+    mean_late_bevacizumab_cycles: 8.2
+    mean_early_egfr_cycles: 15.6
+    mean_late_egfr_cycles: 11.1
+  notes: Timing split at 131.5 days. Percentages reported without line-specific denominators.
+  claim_id: PMC10252087.c20
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: phenotype
+    label: age
+    id: EFO:0000246
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Age 1.00 (0.99-1.02) 0.58 1.70 (0.87-3.32) 0.12
+  comparison:
+    type: survival
+    comparator:
+      label: increasing age
+  reported_stats:
+    hazard_ratio: 1
+    p_value: 0.58
+    ci:
+      low: 0.99
+      high: 1.02
+      level: 95
+  notes: Palliative Cox. Adjusted age entry duplicates both-therapy estimate, scale unclear.
+  claim_id: PMC10252087.c21
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: male sex
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Male 1.04 (0.78-1.38) 0.79 0.94 (0.69-1.28) 0.68
+  comparison:
+    type: survival
+    comparator:
+      label: female
+    adjusted_for:
+    - label: age
+    - label: ECOG
+    - label: hypertension
+    - label: cardiovascular disease
+    - label: diabetes
+    - label: tumor site
+    - label: liver metastases
+    - label: lung metastases
+    - label: metastatic site count
+    - label: RAS status
+    - label: time-varying targeted therapy
+  reported_stats:
+    hazard_ratio: 0.94
+    p_value: 0.68
+    ci:
+      low: 0.69
+      high: 1.28
+      level: 95
+  notes: Palliative Cox. Adjustment inferred from table columns.
+  claim_id: PMC10252087.c22
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: ECOG 1
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: 1 1.66 (1.23-2.24) <0.001 1.79 (1.27-2.52) <0.001
+  comparison:
+    type: survival
+    comparator:
+      label: '0'
+  reported_stats:
+    hazard_ratio: 1.66
+    p_value:
+      value: 0.001
+      relation: below
+    ci:
+      low: 1.23
+      high: 2.24
+      level: 95
+  notes: Palliative Cox. Univariable.
+  claim_id: PMC10252087.c23
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: ECOG 1
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: 1 1.66 (1.23-2.24) <0.001 1.79 (1.27-2.52) <0.001
+  comparison:
+    type: survival
+    comparator:
+      label: '0'
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: hypertension
+    - label: cardiovascular disease
+    - label: diabetes
+    - label: tumor site
+    - label: liver metastases
+    - label: lung metastases
+    - label: metastatic site count
+    - label: RAS status
+    - label: time-varying targeted therapy
+  reported_stats:
+    hazard_ratio: 1.79
+    p_value:
+      value: 0.001
+      relation: below
+    ci:
+      low: 1.27
+      high: 2.52
+      level: 95
+  notes: Palliative Cox. Adjustment inferred from table columns.
+  claim_id: PMC10252087.c24
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: ECOG 2
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: 2 1.62 (0.75-3.53) 0.22 2.94 (1.24-6.99 <0.05
+  comparison:
+    type: survival
+    comparator:
+      label: '0'
+  reported_stats:
+    hazard_ratio: 1.62
+    p_value: 0.22
+    ci:
+      low: 0.75
+      high: 3.53
+      level: 95
+  notes: Palliative Cox. Univariable.
+  claim_id: PMC10252087.c25
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: ECOG 2
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: 2 1.62 (0.75-3.53) 0.22 2.94 (1.24-6.99 <0.05
+  comparison:
+    type: survival
+    comparator:
+      label: '0'
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: hypertension
+    - label: cardiovascular disease
+    - label: diabetes
+    - label: tumor site
+    - label: liver metastases
+    - label: lung metastases
+    - label: metastatic site count
+    - label: RAS status
+    - label: time-varying targeted therapy
+  reported_stats:
+    hazard_ratio: 2.94
+    p_value:
+      value: 0.05
+      relation: below
+    ci:
+      low: 1.24
+      high: 6.99
+      level: 95
+  notes: Palliative Cox. Adjustment inferred from table columns.
+  claim_id: PMC10252087.c26
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: ECOG 3
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: 3 7.31 (2.91-18.37) <0.001 10.72 (3.79-30.3) <0.001
+  comparison:
+    type: survival
+    comparator:
+      label: '0'
+  reported_stats:
+    hazard_ratio: 7.31
+    p_value:
+      value: 0.001
+      relation: below
+    ci:
+      low: 2.91
+      high: 18.37
+      level: 95
+  notes: Palliative Cox. Univariable.
+  claim_id: PMC10252087.c27
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: ECOG 3
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: 3 7.31 (2.91-18.37) <0.001 10.72 (3.79-30.3) <0.001
+  comparison:
+    type: survival
+    comparator:
+      label: '0'
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: hypertension
+    - label: cardiovascular disease
+    - label: diabetes
+    - label: tumor site
+    - label: liver metastases
+    - label: lung metastases
+    - label: metastatic site count
+    - label: RAS status
+    - label: time-varying targeted therapy
+  reported_stats:
+    hazard_ratio: 10.72
+    p_value:
+      value: 0.001
+      relation: below
+    ci:
+      low: 3.79
+      high: 30.3
+      level: 95
+  notes: Palliative Cox. Adjustment inferred from table columns.
+  claim_id: PMC10252087.c28
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: hypertension
+    id: MP:0000231
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Yes 1.15 (0.85-1.55) 0.36 1.11 (0.78-1.58) 0.57
+  comparison:
+    type: survival
+    comparator:
+      label: absent
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: ECOG
+    - label: cardiovascular disease
+    - label: diabetes
+    - label: tumor site
+    - label: liver metastases
+    - label: lung metastases
+    - label: metastatic site count
+    - label: RAS status
+    - label: time-varying targeted therapy
+  reported_stats:
+    hazard_ratio: 1.11
+    p_value: 0.57
+    ci:
+      low: 0.78
+      high: 1.58
+      level: 95
+  notes: Palliative Cox. Adjustment inferred from table columns.
+  claim_id: PMC10252087.c29
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: cardiovascular disease
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Yes 1.08 (0.76-1.55) 0.67 0.93 (0.61-1.41) 0.73
+  comparison:
+    type: survival
+    comparator:
+      label: absent
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: ECOG
+    - label: hypertension
+    - label: diabetes
+    - label: tumor site
+    - label: liver metastases
+    - label: lung metastases
+    - label: metastatic site count
+    - label: RAS status
+    - label: time-varying targeted therapy
+  reported_stats:
+    hazard_ratio: 0.93
+    p_value: 0.73
+    ci:
+      low: 0.61
+      high: 1.41
+      level: 95
+  notes: Palliative Cox. Adjustment inferred from table columns.
+  claim_id: PMC10252087.c30
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: diabetes
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Yes 1.24 (0.81-1.91) 0.32 0.81 (0.51-1.30) 0.39
+  comparison:
+    type: survival
+    comparator:
+      label: absent
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: ECOG
+    - label: hypertension
+    - label: cardiovascular disease
+    - label: tumor site
+    - label: liver metastases
+    - label: lung metastases
+    - label: metastatic site count
+    - label: RAS status
+    - label: time-varying targeted therapy
+  reported_stats:
+    hazard_ratio: 0.81
+    p_value: 0.39
+    ci:
+      low: 0.51
+      high: 1.3
+      level: 95
+  notes: Palliative Cox. Adjustment inferred from table columns.
+  claim_id: PMC10252087.c31
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: left colon
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Left colon 0.74 (0.53-1.05) 0.09 0.55 (0.38-0.79) <0.01
+  comparison:
+    type: survival
+    comparator:
+      label: right colon
+  reported_stats:
+    hazard_ratio: 0.74
+    p_value: 0.09
+    ci:
+      low: 0.53
+      high: 1.05
+      level: 95
+  notes: Palliative Cox. Univariable.
+  claim_id: PMC10252087.c32
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: left colon
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: positively_associated_with
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Left colon 0.74 (0.53-1.05) 0.09 0.55 (0.38-0.79) <0.01
+  comparison:
+    type: survival
+    comparator:
+      label: right colon
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: ECOG
+    - label: hypertension
+    - label: cardiovascular disease
+    - label: diabetes
+    - label: liver metastases
+    - label: lung metastases
+    - label: metastatic site count
+    - label: RAS status
+    - label: time-varying targeted therapy
+  reported_stats:
+    hazard_ratio: 0.55
+    p_value:
+      value: 0.01
+      relation: below
+    ci:
+      low: 0.38
+      high: 0.79
+      level: 95
+  notes: Palliative Cox. Adjustment inferred from table columns.
+  claim_id: PMC10252087.c33
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: rectum
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: positively_associated_with
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Rectum 0.62 (0.44-0.88) <0.01 0.45 (0.30-0.67) <0.001
+  comparison:
+    type: survival
+    comparator:
+      label: right colon
+  reported_stats:
+    hazard_ratio: 0.62
+    p_value:
+      value: 0.01
+      relation: below
+    ci:
+      low: 0.44
+      high: 0.88
+      level: 95
+  notes: Palliative Cox. Univariable.
+  claim_id: PMC10252087.c34
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: rectum
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: positively_associated_with
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Rectum 0.62 (0.44-0.88) <0.01 0.45 (0.30-0.67) <0.001
+  comparison:
+    type: survival
+    comparator:
+      label: right colon
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: ECOG
+    - label: hypertension
+    - label: cardiovascular disease
+    - label: diabetes
+    - label: liver metastases
+    - label: lung metastases
+    - label: metastatic site count
+    - label: RAS status
+    - label: time-varying targeted therapy
+  reported_stats:
+    hazard_ratio: 0.45
+    p_value:
+      value: 0.001
+      relation: below
+    ci:
+      low: 0.3
+      high: 0.67
+      level: 95
+  notes: Palliative Cox. Adjustment inferred from table columns.
+  claim_id: PMC10252087.c35
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: multiple tumors
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Multiple tumors 0.75 (0.30-1.88) 0.55 0.72 (0.28-1.89) 0.51
+  comparison:
+    type: survival
+    comparator:
+      label: right colon
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: ECOG
+    - label: hypertension
+    - label: cardiovascular disease
+    - label: diabetes
+    - label: liver metastases
+    - label: lung metastases
+    - label: metastatic site count
+    - label: RAS status
+    - label: time-varying targeted therapy
+  reported_stats:
+    hazard_ratio: 0.72
+    p_value: 0.51
+    ci:
+      low: 0.28
+      high: 1.89
+      level: 95
+  notes: Palliative Cox. Adjustment inferred from table columns.
+  claim_id: PMC10252087.c36
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: liver metastases
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Yes 1.65 (1.18-2.31) <0.01 1.53 (1.06-2.19) <0.05
+  comparison:
+    type: survival
+    comparator:
+      label: absent
+  reported_stats:
+    hazard_ratio: 1.65
+    p_value:
+      value: 0.01
+      relation: below
+    ci:
+      low: 1.18
+      high: 2.31
+      level: 95
+  notes: Palliative Cox. Univariable.
+  claim_id: PMC10252087.c37
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: liver metastases
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Yes 1.65 (1.18-2.31) <0.01 1.53 (1.06-2.19) <0.05
+  comparison:
+    type: survival
+    comparator:
+      label: absent
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: ECOG
+    - label: hypertension
+    - label: cardiovascular disease
+    - label: diabetes
+    - label: tumor site
+    - label: lung metastases
+    - label: metastatic site count
+    - label: RAS status
+    - label: time-varying targeted therapy
+  reported_stats:
+    hazard_ratio: 1.53
+    p_value:
+      value: 0.05
+      relation: below
+    ci:
+      low: 1.06
+      high: 2.19
+      level: 95
+  notes: Palliative Cox. Adjustment inferred from table columns.
+  claim_id: PMC10252087.c38
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: lung metastases
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: positively_associated_with
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Yes 0.71 (0.53-0.94) <0.05 0.80 (0.55-1.17) 0.25
+  comparison:
+    type: survival
+    comparator:
+      label: absent
+  reported_stats:
+    hazard_ratio: 0.71
+    p_value:
+      value: 0.05
+      relation: below
+    ci:
+      low: 0.53
+      high: 0.94
+      level: 95
+  notes: Palliative Cox. Univariable.
+  claim_id: PMC10252087.c39
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: lung metastases
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Yes 0.71 (0.53-0.94) <0.05 0.80 (0.55-1.17) 0.25
+  comparison:
+    type: survival
+    comparator:
+      label: absent
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: ECOG
+    - label: hypertension
+    - label: cardiovascular disease
+    - label: diabetes
+    - label: tumor site
+    - label: liver metastases
+    - label: metastatic site count
+    - label: RAS status
+    - label: time-varying targeted therapy
+  reported_stats:
+    hazard_ratio: 0.8
+    p_value: 0.25
+    ci:
+      low: 0.55
+      high: 1.17
+      level: 95
+  notes: Palliative Cox. Adjustment inferred from table columns.
+  claim_id: PMC10252087.c40
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: number of metastatic sites
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: of metastatic sites 1.04 (0.89-1.21) 0.64 1.11 (0.92-1.35) 0.27
+  comparison:
+    type: survival
+    comparator:
+      label: per site
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: ECOG
+    - label: hypertension
+    - label: cardiovascular disease
+    - label: diabetes
+    - label: tumor site
+    - label: liver metastases
+    - label: lung metastases
+    - label: RAS status
+    - label: time-varying targeted therapy
+  reported_stats:
+    hazard_ratio: 1.11
+    p_value: 0.27
+    ci:
+      low: 0.92
+      high: 1.35
+      level: 95
+  notes: Palliative Cox. Adjustment inferred from table columns.
+  claim_id: PMC10252087.c41
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: RAS mutation
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Mutated 1.14 (0.83-1.56) 0.43 1.27 (0.88-1.81) 0.20
+  comparison:
+    type: survival
+    comparator:
+      label: wild type
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: ECOG
+    - label: hypertension
+    - label: cardiovascular disease
+    - label: diabetes
+    - label: tumor site
+    - label: liver metastases
+    - label: lung metastases
+    - label: metastatic site count
+    - label: time-varying targeted therapy
+  reported_stats:
+    hazard_ratio: 1.27
+    p_value: 0.2
+    ci:
+      low: 0.88
+      high: 1.81
+      level: 95
+  notes: Palliative Cox. Adjustment inferred from table columns.
+  claim_id: PMC10252087.c42
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: unknown RAS status
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Unknown 1.44 (0.97-2.12) 0.07 1.62 (1.30-3.09) <0.01
+  comparison:
+    type: survival
+    comparator:
+      label: wild type
+  reported_stats:
+    hazard_ratio: 1.44
+    p_value: 0.07
+    ci:
+      low: 0.97
+      high: 2.12
+      level: 95
+  notes: Palliative Cox. Unknown status may reflect treatment era.
+  claim_id: PMC10252087.c43
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: unknown RAS status
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Unknown 1.44 (0.97-2.12) 0.07 1.62 (1.30-3.09) <0.01
+  comparison:
+    type: survival
+    comparator:
+      label: wild type
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: ECOG
+    - label: hypertension
+    - label: cardiovascular disease
+    - label: diabetes
+    - label: tumor site
+    - label: liver metastases
+    - label: lung metastases
+    - label: metastatic site count
+    - label: time-varying targeted therapy
+  reported_stats:
+    hazard_ratio: 1.62
+    p_value:
+      value: 0.01
+      relation: below
+    ci:
+      low: 1.3
+      high: 3.09
+      level: 95
+  notes: Palliative Cox. Unknown status may reflect treatment era.
+  claim_id: PMC10252087.c44
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: bevacizumab exposure
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Bevacizumab 0.89 (0.62-1.27) 0.52 0.81 (0.54-1.20) 0.30
+  comparison:
+    type: survival
+    comparator:
+      label: chemotherapy only
+  reported_stats:
+    hazard_ratio: 0.89
+    p_value: 0.52
+    ci:
+      low: 0.62
+      high: 1.27
+      level: 95
+  notes: Palliative Cox. Time-dependent exposure. Selection, later-line use and chemotherapy duration could confound association.
+  claim_id: PMC10252087.c45
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: bevacizumab exposure
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Bevacizumab 0.89 (0.62-1.27) 0.52 0.81 (0.54-1.20) 0.30
+  comparison:
+    type: survival
+    comparator:
+      label: chemotherapy only
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: ECOG
+    - label: hypertension
+    - label: cardiovascular disease
+    - label: diabetes
+    - label: tumor site
+    - label: liver metastases
+    - label: lung metastases
+    - label: metastatic site count
+    - label: RAS status
+  reported_stats:
+    hazard_ratio: 0.81
+    p_value: 0.3
+    ci:
+      low: 0.54
+      high: 1.2
+      level: 95
+  notes: Palliative Cox. Time-dependent exposure. Selection, later-line use and chemotherapy duration could confound association.
+  claim_id: PMC10252087.c46
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: EGFR-directed treatment
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: EGFr 1.55 (1.05-2.30) <0.05 1.74 (1.11-2.72) 0.05
+  comparison:
+    type: survival
+    comparator:
+      label: chemotherapy only
+  reported_stats:
+    hazard_ratio: 1.55
+    p_value:
+      value: 0.05
+      relation: below
+    ci:
+      low: 1.05
+      high: 2.3
+      level: 95
+  notes: Palliative Cox. Time-dependent exposure. Selection, later-line use and chemotherapy duration could confound association.
+  claim_id: PMC10252087.c47
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: EGFR-directed treatment
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: EGFr 1.55 (1.05-2.30) <0.05 1.74 (1.11-2.72) 0.05
+  comparison:
+    type: survival
+    comparator:
+      label: chemotherapy only
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: ECOG
+    - label: hypertension
+    - label: cardiovascular disease
+    - label: diabetes
+    - label: tumor site
+    - label: liver metastases
+    - label: lung metastases
+    - label: metastatic site count
+    - label: RAS status
+  reported_stats:
+    hazard_ratio: 1.74
+    p_value: 0.05
+    ci:
+      low: 1.11
+      high: 2.72
+      level: 95
+  notes: Palliative Cox. Time-dependent exposure. Selection, later-line use and chemotherapy duration could confound association.
+    P printed as .05 despite interval excluding one. Exact significance unclear.
+  claim_id: PMC10252087.c48
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: both classes of targeted therapy
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Both therapies 1.49 (0.78-2.83) 0.23 1.70 (0.87-3.32) 0.12
+  comparison:
+    type: survival
+    comparator:
+      label: chemotherapy only
+  reported_stats:
+    hazard_ratio: 1.49
+    p_value: 0.23
+    ci:
+      low: 0.78
+      high: 2.83
+      level: 95
+  notes: Palliative Cox. Time-dependent exposure. Selection, later-line use and chemotherapy duration could confound association.
+  claim_id: PMC10252087.c49
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: both classes of targeted therapy
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Both therapies 1.49 (0.78-2.83) 0.23 1.70 (0.87-3.32) 0.12
+  comparison:
+    type: survival
+    comparator:
+      label: chemotherapy only
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: ECOG
+    - label: hypertension
+    - label: cardiovascular disease
+    - label: diabetes
+    - label: tumor site
+    - label: liver metastases
+    - label: lung metastases
+    - label: metastatic site count
+    - label: RAS status
+  reported_stats:
+    hazard_ratio: 1.7
+    p_value: 0.12
+    ci:
+      low: 0.87
+      high: 3.32
+      level: 95
+  notes: Palliative Cox. Time-dependent exposure. Selection, later-line use and chemotherapy duration could confound association.
+  claim_id: PMC10252087.c50
+  context_id: ctx1
+- backed_by:
+  - e3
+  subject:
+    kind: measured_outcome
+    label: serum carcinoembryonic antigen measurement
+    id: EFO:0005760
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: CEA *n = 183 1.0009(1.0004-1.0013) <0.001 1.0006(0.9999-1.0012) 0.06
+  comparison:
+    type: survival
+    comparator:
+      label: higher baseline concentration
+  reported_stats:
+    hazard_ratio: 1.0009
+    p_value:
+      value: 0.001
+      relation: below
+    ci:
+      low: 1.0004
+      high: 1.0013
+      level: 95
+  notes: Palliative Cox. Separate analysis owing to missing CEA. Exact covariates unspecified.
+  claim_id: PMC10252087.c51
+  context_id: ctx1
+- backed_by:
+  - e3
+  subject:
+    kind: measured_outcome
+    label: serum carcinoembryonic antigen measurement
+    id: EFO:0005760
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: CEA *n = 183 1.0009(1.0004-1.0013) <0.001 1.0006(0.9999-1.0012) 0.06
+  comparison:
+    type: survival
+    comparator:
+      label: higher baseline concentration
+    adjusted_for:
+    - label: separate multivariable model
+  reported_stats:
+    hazard_ratio: 1.0006
+    p_value: 0.06
+    ci:
+      low: 0.9999
+      high: 1.0012
+      level: 95
+  notes: Palliative Cox. Separate analysis owing to missing CEA. Exact covariates unspecified.
+  claim_id: PMC10252087.c52
+  context_id: ctx1
+- backed_by:
+  - e4
+  subject:
+    kind: measured_outcome
+    label: total medication cost
+  object:
+    kind: measured_outcome
+    label: chemotherapy plus targeted treatment
+  predicate: differs_between
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: Chemotherapy + targeted therapy 60 22,150 ± 24,079 *** 7249 ± 4801 *** Chemotherapy 48 1184 ± 712 737 ± 1188
+  comparison:
+    type: two_group
+    comparator:
+      label: chemotherapy only
+  reported_stats:
+    mean: 22150
+    sd: 24079
+    reference_mean: 1184
+    reference_sd: 712
+    n: 60
+    reference_n: 48
+    p_value:
+      value: 0.001
+      relation: below
+  notes: Mean EUR using standard cycle costs, excluding dose reductions and non-drug costs. Neoadjuvant.
+  claim_id: PMC10252087.c53
+  context_id: ctx1
+- backed_by:
+  - e4
+  subject:
+    kind: measured_outcome
+    label: annual medication cost
+  object:
+    kind: measured_outcome
+    label: chemotherapy plus targeted treatment
+  predicate: differs_between
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: Chemotherapy + targeted therapy 60 22,150 ± 24,079 *** 7249 ± 4801 *** Chemotherapy 48 1184 ± 712 737 ± 1188
+  comparison:
+    type: two_group
+    comparator:
+      label: chemotherapy only
+  reported_stats:
+    mean: 7249
+    sd: 4801
+    reference_mean: 737
+    reference_sd: 1188
+    n: 60
+    reference_n: 48
+    p_value:
+      value: 0.001
+      relation: below
+  notes: Mean EUR using standard cycle costs, excluding dose reductions and non-drug costs. Neoadjuvant.
+  claim_id: PMC10252087.c54
+  context_id: ctx1
+- backed_by:
+  - e5
+  subject:
+    kind: measured_outcome
+    label: total medication cost
+  object:
+    kind: measured_outcome
+    label: chemotherapy plus targeted treatment
+  predicate: differs_between
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: 'Chemotherapy + targeted therapy 108 20,925 ± 17,480 *** 11,437 ± 6868 *** Chemotherapy # 120 1514 ± 1962 1322
+      ± 1351'
+  comparison:
+    type: two_group
+    comparator:
+      label: chemotherapy only
+  reported_stats:
+    mean: 20925
+    sd: 17480
+    reference_mean: 1514
+    reference_sd: 1962
+    n: 108
+    reference_n: 120
+    p_value:
+      value: 0.001
+      relation: below
+  notes: Mean EUR using standard cycle costs, excluding dose reductions and non-drug costs. Palliative.
+  claim_id: PMC10252087.c55
+  context_id: ctx1
+- backed_by:
+  - e5
+  subject:
+    kind: measured_outcome
+    label: annual medication cost
+  object:
+    kind: measured_outcome
+    label: chemotherapy plus targeted treatment
+  predicate: differs_between
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: 'Chemotherapy + targeted therapy 108 20,925 ± 17,480 *** 11,437 ± 6868 *** Chemotherapy # 120 1514 ± 1962 1322
+      ± 1351'
+  comparison:
+    type: two_group
+    comparator:
+      label: chemotherapy only
+  reported_stats:
+    mean: 11437
+    sd: 6868
+    reference_mean: 1322
+    reference_sd: 1351
+    n: 108
+    reference_n: 120
+    p_value:
+      value: 0.001
+      relation: below
+  notes: Mean EUR using standard cycle costs, excluding dose reductions and non-drug costs. Palliative.
+  claim_id: PMC10252087.c56
+  context_id: ctx1
+- backed_by:
+  - e6
+  subject:
+    kind: measured_outcome
+    label: total medication cost
+  object:
+    kind: measured_outcome
+    label: early targeted therapy
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: Early targeted 54 23,982 ± 18,129 † 15,190 ± 6569 *** Late targeted 54 17,868 ± 16,407 7685 ± 4836
+  comparison:
+    type: two_group
+    comparator:
+      label: late targeted therapy
+  reported_stats:
+    mean: 23982
+    sd: 18129
+    reference_mean: 17868
+    reference_sd: 16407
+    n: 54
+    reference_n: 54
+    p_value: 0.07
+  notes: Mean EUR using standard cycle costs, excluding dose reductions and non-drug costs. Palliative.
+  claim_id: PMC10252087.c57
+  context_id: ctx1
+- backed_by:
+  - e6
+  subject:
+    kind: measured_outcome
+    label: annual medication cost
+  object:
+    kind: measured_outcome
+    label: early targeted therapy
+  predicate: differs_between
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: Early targeted 54 23,982 ± 18,129 † 15,190 ± 6569 *** Late targeted 54 17,868 ± 16,407 7685 ± 4836
+  comparison:
+    type: two_group
+    comparator:
+      label: late targeted therapy
+  reported_stats:
+    mean: 15190
+    sd: 6569
+    reference_mean: 7685
+    reference_sd: 4836
+    n: 54
+    reference_n: 54
+    p_value:
+      value: 0.001
+      relation: below
+  notes: Mean EUR using standard cycle costs, excluding dose reductions and non-drug costs. Palliative.
+  claim_id: PMC10252087.c58
+  context_id: ctx1
+discrepancies:
+- discrepancy_id: d1
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: Patients treated with bevacizumab (Avastin®) received on average 13.0 ± 12.5 cycles (n = 83), and patients treated
+      with EGFr-targeted therapy received on average 9.1 ± 9.0 cycles (n = 62).
+  - locator:
+      section: Results
+      figure_or_table: Supplementary Table S1
+    read_from_figure: true
+    quote: Single class counts of 86 bevacizumab and 59 EGFR.
+  claim_ids:
+  - PMC10252087.c18

@@ -1,0 +1,2439 @@
+schema_version: '0.4'
+paper_id: PMC9844641
+claims:
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: qualifying aspirin exposure at surgery
+  object:
+    kind: disease
+    label: colorectal cancer
+    id: MONDO:0005575
+  predicate: occurs_in
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Overall, n (row%) 6764 (21.0) 25,431 (79.0) 32,195 (100) -
+  reported_stats:
+    numerator: 6764
+    denominator: 32195
+    median_followup_years: 4.2
+  notes: Users older (74.4 vs 68.3), more comorbidity, more stage I disease. Residual confounding possible.
+  claim_id: PMC9844641.c01
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: mortality
+    id: EFO:0004352
+  object:
+    kind: disease
+    label: colorectal cancer
+    id: MONDO:0005575
+  predicate: occurs_in
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: All‐cause deaths 2127 (31.4) 5188 (20.4) 7315 (22.7)
+  reported_stats:
+    numerator: 7315
+    denominator: 32195
+    exposed: 2127
+    unexposed: 5188
+  notes: Table total equals the two all-cause cells. Narrative also describes 11015 deaths, apparently adding CRC deaths to
+    all-cause deaths. CRC-specific cells sum to 3793 vs printed total 3700.
+  claim_id: PMC9844641.c02
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: disease recurrence
+    id: EFO:0004952
+  object:
+    kind: disease
+    label: colorectal cancer
+    id: MONDO:0005575
+  predicate: occurs_in
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: A total of 4584 relapses were recorded of which 76 were excluded in the analysis as data was missing on date.
+  reported_stats:
+    numerator: 4584
+    denominator: 32195
+    missing_dates: 76
+  notes: Relapse row agrees with text. Nonrelapse cell for users inconsistent with denominator. Incomplete capture possible.
+  claim_id: PMC9844641.c03
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: diagnosis 2012–2016
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: positively_associated_with
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: 2012-2016 3526 (52.1) 13,746 (54.1) 17,272 (53.7) 0.91 (0.86-0.95)
+  comparison:
+    type: survival
+    comparator:
+      label: 2007–11
+  reported_stats:
+    hazard_ratio: 0.91
+    ci:
+      low: 0.86
+      high: 0.95
+      level: 95
+  notes: Univariable all-cause Cox model. Baseline columns stratify by exposure but HR concerns death.
+  claim_id: PMC9844641.c04
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: age 18–49
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: positively_associated_with
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: 18-49 17 (0.3) 1586 (6.2) 1603 (5.0) 0.68 (0.58-0.80)
+  comparison:
+    type: survival
+    comparator:
+      label: 60–69
+  reported_stats:
+    hazard_ratio: 0.68
+    ci:
+      low: 0.58
+      high: 0.8
+      level: 95
+  notes: Univariable all-cause Cox model. Baseline columns stratify by exposure but HR concerns death.
+  claim_id: PMC9844641.c05
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: age 50–59
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: positively_associated_with
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: 50-59 216 (3.2) 3245 (12.8) 3461 (10.8) 0.70 (0.63-0.79)
+  comparison:
+    type: survival
+    comparator:
+      label: 60–69
+  reported_stats:
+    hazard_ratio: 0.7
+    ci:
+      low: 0.63
+      high: 0.79
+      level: 95
+  notes: Univariable all-cause Cox model. Baseline columns stratify by exposure but HR concerns death.
+  claim_id: PMC9844641.c06
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: age 70–79
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: 70-79 3233 (47.8) 9070 (35.7) 12,303 (38.2) 1.81 (1.70-1.93)
+  comparison:
+    type: survival
+    comparator:
+      label: 60–69
+  reported_stats:
+    hazard_ratio: 1.81
+    ci:
+      low: 1.7
+      high: 1.93
+      level: 95
+  notes: Univariable all-cause Cox model. Baseline columns stratify by exposure but HR concerns death.
+  claim_id: PMC9844641.c07
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: age 80–85
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: 80-85 1903 (28.1) 3791 (14.9) 5694 (17.7) 3.27 (3.06-3.50)
+  comparison:
+    type: survival
+    comparator:
+      label: 60–69
+  reported_stats:
+    hazard_ratio: 3.27
+    ci:
+      low: 3.06
+      high: 3.5
+      level: 95
+  notes: Univariable all-cause Cox model. Baseline columns stratify by exposure but HR concerns death.
+  claim_id: PMC9844641.c08
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: female sex
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: positively_associated_with
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Female 2596 (38.4) 12,364 (48.6) 14,960 (46.5) 0.80 (0.77-0.84)
+  comparison:
+    type: survival
+    comparator:
+      label: male
+  reported_stats:
+    hazard_ratio: 0.8
+    ci:
+      low: 0.77
+      high: 0.84
+      level: 95
+  notes: Univariable all-cause Cox model. Baseline columns stratify by exposure but HR concerns death.
+  claim_id: PMC9844641.c09
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: left colon
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: positively_associated_with
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Colon, left 2006 (29.7) 7337 (28.9) 9343 (29.0) 0.80 (0.76-0.85)
+  comparison:
+    type: survival
+    comparator:
+      label: right colon
+  reported_stats:
+    hazard_ratio: 0.8
+    ci:
+      low: 0.76
+      high: 0.85
+      level: 95
+  notes: Univariable all-cause Cox model. Baseline columns stratify by exposure but HR concerns death.
+  claim_id: PMC9844641.c10
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: rectum
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: positively_associated_with
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Rectum 2026 (30.0) 8903 (35.01) 10,929 (34.0) 0.83 (0.79-0.88)
+  comparison:
+    type: survival
+    comparator:
+      label: right colon
+  reported_stats:
+    hazard_ratio: 0.83
+    ci:
+      low: 0.79
+      high: 0.88
+      level: 95
+  notes: Univariable all-cause Cox model. Baseline columns stratify by exposure but HR concerns death.
+  claim_id: PMC9844641.c11
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: stage II
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Stage II 2631 (38.9) 9767 (38.4) 12,398 (38.5) 1.35 (1.26-1.44)
+  comparison:
+    type: survival
+    comparator:
+      label: I
+  reported_stats:
+    hazard_ratio: 1.35
+    ci:
+      low: 1.26
+      high: 1.44
+      level: 95
+  notes: Univariable all-cause Cox model. Baseline columns stratify by exposure but HR concerns death.
+  claim_id: PMC9844641.c12
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: stage III
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Stage III 2384 (35.3) 9609 (37.8) 11,993 (37.3) 2.26 (2.12-2.42)
+  comparison:
+    type: survival
+    comparator:
+      label: I
+  reported_stats:
+    hazard_ratio: 2.26
+    ci:
+      low: 2.12
+      high: 2.42
+      level: 95
+  notes: Univariable all-cause Cox model. Baseline columns stratify by exposure but HR concerns death.
+  claim_id: PMC9844641.c13
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: high grade
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: High‐grade 1240 (18.3) 4409 (17.3) 5649 (17.6) 1.53 (1.45-1.62)
+  comparison:
+    type: survival
+    comparator:
+      label: low grade
+  reported_stats:
+    hazard_ratio: 1.53
+    ci:
+      low: 1.45
+      high: 1.62
+      level: 95
+  notes: Univariable all-cause Cox model. Baseline columns stratify by exposure but HR concerns death.
+  claim_id: PMC9844641.c14
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: Charlson index 1
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: 1 1507 (22.3) 2278 (9.0) 3785 (11.8) 1.78 (1.66-1.91)
+  comparison:
+    type: survival
+    comparator:
+      label: '0'
+  reported_stats:
+    hazard_ratio: 1.78
+    ci:
+      low: 1.66
+      high: 1.91
+      level: 95
+  notes: Univariable all-cause Cox model. Baseline columns stratify by exposure but HR concerns death.
+  claim_id: PMC9844641.c15
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: Charlson index ≥2
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: ≥2 2614 (38.7) 5810 (22.9) 8424 (26.2) 2.11 (2.01-2.22)
+  comparison:
+    type: survival
+    comparator:
+      label: '0'
+  reported_stats:
+    hazard_ratio: 2.11
+    ci:
+      low: 2.01
+      high: 2.22
+      level: 95
+  notes: Univariable all-cause Cox model. Baseline columns stratify by exposure but HR concerns death.
+  claim_id: PMC9844641.c16
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: ASA score 3–5
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Score 3-5 3238 (47.9) 5402 (21.2) 8640 (26.8) 2.67 (2.54-2.80)
+  comparison:
+    type: survival
+    comparator:
+      label: 1–2
+  reported_stats:
+    hazard_ratio: 2.67
+    ci:
+      low: 2.54
+      high: 2.8
+      level: 95
+  notes: Univariable all-cause Cox model. Baseline columns stratify by exposure but HR concerns death.
+  claim_id: PMC9844641.c17
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: chemical
+    label: acetylsalicylic acid
+    id: CHEBI:15365
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Aspirin use d 1.64 (1.56-1.72) 1.24 (1.18-1.31) 1.03 (0.97-1.08)
+  comparison:
+    type: survival
+    comparator:
+      label: no qualifying aspirin use at surgery
+  reported_stats:
+    hazard_ratio: 1.64
+    ci:
+      low: 1.56
+      high: 1.72
+      level: 95
+  notes: Fixed surgery-date exposure. Hazard of death. Indication bias possible.
+  claim_id: PMC9844641.c18
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: chemical
+    label: acetylsalicylic acid
+    id: CHEBI:15365
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Aspirin use d 1.64 (1.56-1.72) 1.24 (1.18-1.31) 1.03 (0.97-1.08)
+  comparison:
+    type: survival
+    comparator:
+      label: no qualifying aspirin use at surgery
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: diagnosis year
+  reported_stats:
+    hazard_ratio: 1.24
+    ci:
+      low: 1.18
+      high: 1.31
+      level: 95
+  notes: Fixed surgery-date exposure. Hazard of death. Indication bias possible.
+  claim_id: PMC9844641.c19
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: chemical
+    label: acetylsalicylic acid
+    id: CHEBI:15365
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Aspirin use d 1.64 (1.56-1.72) 1.24 (1.18-1.31) 1.03 (0.97-1.08)
+  comparison:
+    type: survival
+    comparator:
+      label: no qualifying aspirin use at surgery
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: diagnosis year
+    - label: Charlson index
+    - label: hypertension
+    - label: ASA score
+  reported_stats:
+    hazard_ratio: 1.03
+    ci:
+      low: 0.97
+      high: 1.08
+      level: 95
+  notes: Fixed surgery-date exposure. Hazard of death. Indication bias possible.
+  claim_id: PMC9844641.c20
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: time-updated aspirin use
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Aspirin use 1.75 (1.66-1.83) 1.33 (1.26-1.40) 1.09 (1.04-1.15)
+  comparison:
+    type: survival
+    comparator:
+      label: nonuser person-time
+  reported_stats:
+    hazard_ratio: 1.75
+    ci:
+      low: 1.66
+      high: 1.83
+      level: 95
+  notes: Time-updated, baseline and new users pooled. Hazard of death. Indication bias possible.
+  claim_id: PMC9844641.c21
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: time-updated aspirin use
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Aspirin use 1.75 (1.66-1.83) 1.33 (1.26-1.40) 1.09 (1.04-1.15)
+  comparison:
+    type: survival
+    comparator:
+      label: nonuser person-time
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: diagnosis year
+  reported_stats:
+    hazard_ratio: 1.33
+    ci:
+      low: 1.26
+      high: 1.4
+      level: 95
+  notes: Time-updated, baseline and new users pooled. Hazard of death. Indication bias possible.
+  claim_id: PMC9844641.c22
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: time-updated aspirin use
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Aspirin use 1.75 (1.66-1.83) 1.33 (1.26-1.40) 1.09 (1.04-1.15)
+  comparison:
+    type: survival
+    comparator:
+      label: nonuser person-time
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: diagnosis year
+    - label: Charlson index
+    - label: hypertension
+    - label: ASA score
+  reported_stats:
+    hazard_ratio: 1.09
+    ci:
+      low: 1.04
+      high: 1.15
+      level: 95
+  notes: Time-updated, baseline and new users pooled. Hazard of death. Indication bias possible.
+  claim_id: PMC9844641.c23
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: baseline aspirin in time-updated model
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Among aspirin‐users (pre‐ and post‐surgery) 1.72 (1.63-1.81) 1.29 (1.23-1.36) 1.04 (0.98-1.10)
+  comparison:
+    type: survival
+    comparator:
+      label: nonuser person-time
+  reported_stats:
+    hazard_ratio: 1.72
+    ci:
+      low: 1.63
+      high: 1.81
+      level: 95
+  notes: Time-updated model, users at surgery. Hazard of death. Indication bias possible.
+  claim_id: PMC9844641.c24
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: baseline aspirin in time-updated model
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Among aspirin‐users (pre‐ and post‐surgery) 1.72 (1.63-1.81) 1.29 (1.23-1.36) 1.04 (0.98-1.10)
+  comparison:
+    type: survival
+    comparator:
+      label: nonuser person-time
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: diagnosis year
+  reported_stats:
+    hazard_ratio: 1.29
+    ci:
+      low: 1.23
+      high: 1.36
+      level: 95
+  notes: Time-updated model, users at surgery. Hazard of death. Indication bias possible.
+  claim_id: PMC9844641.c25
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: baseline aspirin in time-updated model
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Among aspirin‐users (pre‐ and post‐surgery) 1.72 (1.63-1.81) 1.29 (1.23-1.36) 1.04 (0.98-1.10)
+  comparison:
+    type: survival
+    comparator:
+      label: nonuser person-time
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: diagnosis year
+    - label: Charlson index
+    - label: hypertension
+    - label: ASA score
+  reported_stats:
+    hazard_ratio: 1.04
+    ci:
+      low: 0.98
+      high: 1.1
+      level: 95
+  notes: Time-updated model, users at surgery. Hazard of death. Indication bias possible.
+  claim_id: PMC9844641.c26
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: new aspirin use after surgery
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Among non‐users (post‐surgery use only) 1.87 (1.71-2.05) 1.50 (1.36-1.64) 1.36 (1.24-1.49)
+  comparison:
+    type: survival
+    comparator:
+      label: nonuser person-time
+  reported_stats:
+    hazard_ratio: 1.87
+    ci:
+      low: 1.71
+      high: 2.05
+      level: 95
+  notes: Time-updated model, initiators after surgery. Hazard of death. Indication bias possible.
+  claim_id: PMC9844641.c27
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: new aspirin use after surgery
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Among non‐users (post‐surgery use only) 1.87 (1.71-2.05) 1.50 (1.36-1.64) 1.36 (1.24-1.49)
+  comparison:
+    type: survival
+    comparator:
+      label: nonuser person-time
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: diagnosis year
+  reported_stats:
+    hazard_ratio: 1.5
+    ci:
+      low: 1.36
+      high: 1.64
+      level: 95
+  notes: Time-updated model, initiators after surgery. Hazard of death. Indication bias possible.
+  claim_id: PMC9844641.c28
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: new aspirin use after surgery
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Among non‐users (post‐surgery use only) 1.87 (1.71-2.05) 1.50 (1.36-1.64) 1.36 (1.24-1.49)
+  comparison:
+    type: survival
+    comparator:
+      label: nonuser person-time
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: diagnosis year
+    - label: Charlson index
+    - label: hypertension
+    - label: ASA score
+  reported_stats:
+    hazard_ratio: 1.36
+    ci:
+      low: 1.24
+      high: 1.49
+      level: 95
+  notes: Time-updated model, initiators after surgery. Hazard of death. Indication bias possible.
+  claim_id: PMC9844641.c29
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: chemical
+    label: acetylsalicylic acid
+    id: CHEBI:15365
+  object:
+    kind: measured_outcome
+    label: CRC-specific survival
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Aspirin use d 1.28 (1.19-1.38) 1.08 (1.00-1.17) 0.99 (0.91-1.07)
+  comparison:
+    type: survival
+    comparator:
+      label: no qualifying aspirin use at surgery
+  reported_stats:
+    hazard_ratio: 1.28
+    ci:
+      low: 1.19
+      high: 1.38
+      level: 95
+  notes: Fixed surgery-date exposure. Hazard of death. Indication bias possible.
+  claim_id: PMC9844641.c30
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: chemical
+    label: acetylsalicylic acid
+    id: CHEBI:15365
+  object:
+    kind: measured_outcome
+    label: CRC-specific survival
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Aspirin use d 1.28 (1.19-1.38) 1.08 (1.00-1.17) 0.99 (0.91-1.07)
+  comparison:
+    type: survival
+    comparator:
+      label: no qualifying aspirin use at surgery
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: diagnosis year
+  reported_stats:
+    hazard_ratio: 1.08
+    ci:
+      low: 1
+      high: 1.17
+      level: 95
+  notes: Fixed surgery-date exposure. Hazard of death. Indication bias possible. Rounded boundary, no exact P.
+  claim_id: PMC9844641.c31
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: chemical
+    label: acetylsalicylic acid
+    id: CHEBI:15365
+  object:
+    kind: measured_outcome
+    label: CRC-specific survival
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Aspirin use d 1.28 (1.19-1.38) 1.08 (1.00-1.17) 0.99 (0.91-1.07)
+  comparison:
+    type: survival
+    comparator:
+      label: no qualifying aspirin use at surgery
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: diagnosis year
+    - label: Charlson index
+    - label: hypertension
+    - label: ASA score
+  reported_stats:
+    hazard_ratio: 0.99
+    ci:
+      low: 0.91
+      high: 1.07
+      level: 95
+  notes: Fixed surgery-date exposure. Hazard of death. Indication bias possible.
+  claim_id: PMC9844641.c32
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: time-updated aspirin use
+  object:
+    kind: measured_outcome
+    label: CRC-specific survival
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Aspirin use 1.29 (1.20-1.39) 1.09 (1.01-1.17) 0.98 (0.91-1.06)
+  comparison:
+    type: survival
+    comparator:
+      label: nonuser person-time
+  reported_stats:
+    hazard_ratio: 1.29
+    ci:
+      low: 1.2
+      high: 1.39
+      level: 95
+  notes: Time-updated, baseline and new users pooled. Hazard of death. Indication bias possible.
+  claim_id: PMC9844641.c33
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: time-updated aspirin use
+  object:
+    kind: measured_outcome
+    label: CRC-specific survival
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Aspirin use 1.29 (1.20-1.39) 1.09 (1.01-1.17) 0.98 (0.91-1.06)
+  comparison:
+    type: survival
+    comparator:
+      label: nonuser person-time
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: diagnosis year
+  reported_stats:
+    hazard_ratio: 1.09
+    ci:
+      low: 1.01
+      high: 1.17
+      level: 95
+  notes: Time-updated, baseline and new users pooled. Hazard of death. Indication bias possible.
+  claim_id: PMC9844641.c34
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: time-updated aspirin use
+  object:
+    kind: measured_outcome
+    label: CRC-specific survival
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Aspirin use 1.29 (1.20-1.39) 1.09 (1.01-1.17) 0.98 (0.91-1.06)
+  comparison:
+    type: survival
+    comparator:
+      label: nonuser person-time
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: diagnosis year
+    - label: Charlson index
+    - label: hypertension
+    - label: ASA score
+  reported_stats:
+    hazard_ratio: 0.98
+    ci:
+      low: 0.91
+      high: 1.06
+      level: 95
+  notes: Time-updated, baseline and new users pooled. Hazard of death. Indication bias possible.
+  claim_id: PMC9844641.c35
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: baseline aspirin in time-updated model
+  object:
+    kind: measured_outcome
+    label: CRC-specific survival
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Among aspirin‐users (pre‐ and post‐surgery) 1.30 (1.21-1.40) 1.09 (1.01-1.17) 0.98 (0.90-1.06)
+  comparison:
+    type: survival
+    comparator:
+      label: nonuser person-time
+  reported_stats:
+    hazard_ratio: 1.3
+    ci:
+      low: 1.21
+      high: 1.4
+      level: 95
+  notes: Time-updated model, users at surgery. Hazard of death. Indication bias possible.
+  claim_id: PMC9844641.c36
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: baseline aspirin in time-updated model
+  object:
+    kind: measured_outcome
+    label: CRC-specific survival
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Among aspirin‐users (pre‐ and post‐surgery) 1.30 (1.21-1.40) 1.09 (1.01-1.17) 0.98 (0.90-1.06)
+  comparison:
+    type: survival
+    comparator:
+      label: nonuser person-time
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: diagnosis year
+  reported_stats:
+    hazard_ratio: 1.09
+    ci:
+      low: 1.01
+      high: 1.17
+      level: 95
+  notes: Time-updated model, users at surgery. Hazard of death. Indication bias possible.
+  claim_id: PMC9844641.c37
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: baseline aspirin in time-updated model
+  object:
+    kind: measured_outcome
+    label: CRC-specific survival
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Among aspirin‐users (pre‐ and post‐surgery) 1.30 (1.21-1.40) 1.09 (1.01-1.17) 0.98 (0.90-1.06)
+  comparison:
+    type: survival
+    comparator:
+      label: nonuser person-time
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: diagnosis year
+    - label: Charlson index
+    - label: hypertension
+    - label: ASA score
+  reported_stats:
+    hazard_ratio: 0.98
+    ci:
+      low: 0.9
+      high: 1.06
+      level: 95
+  notes: Time-updated model, users at surgery. Hazard of death. Indication bias possible.
+  claim_id: PMC9844641.c38
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: new aspirin use after surgery
+  object:
+    kind: measured_outcome
+    label: CRC-specific survival
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Among non‐users (post‐surgery use only) 1.25 (1.08-1.46) 1.09 (0.93-1.26) 1.02 (0.87-1.19)
+  comparison:
+    type: survival
+    comparator:
+      label: nonuser person-time
+  reported_stats:
+    hazard_ratio: 1.25
+    ci:
+      low: 1.08
+      high: 1.46
+      level: 95
+  notes: Time-updated model, initiators after surgery. Hazard of death. Indication bias possible.
+  claim_id: PMC9844641.c39
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: new aspirin use after surgery
+  object:
+    kind: measured_outcome
+    label: CRC-specific survival
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Among non‐users (post‐surgery use only) 1.25 (1.08-1.46) 1.09 (0.93-1.26) 1.02 (0.87-1.19)
+  comparison:
+    type: survival
+    comparator:
+      label: nonuser person-time
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: diagnosis year
+  reported_stats:
+    hazard_ratio: 1.09
+    ci:
+      low: 0.93
+      high: 1.26
+      level: 95
+  notes: Time-updated model, initiators after surgery. Hazard of death. Indication bias possible.
+  claim_id: PMC9844641.c40
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: new aspirin use after surgery
+  object:
+    kind: measured_outcome
+    label: CRC-specific survival
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Among non‐users (post‐surgery use only) 1.25 (1.08-1.46) 1.09 (0.93-1.26) 1.02 (0.87-1.19)
+  comparison:
+    type: survival
+    comparator:
+      label: nonuser person-time
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: diagnosis year
+    - label: Charlson index
+    - label: hypertension
+    - label: ASA score
+  reported_stats:
+    hazard_ratio: 1.02
+    ci:
+      low: 0.87
+      high: 1.19
+      level: 95
+  notes: Time-updated model, initiators after surgery. Hazard of death. Indication bias possible.
+  claim_id: PMC9844641.c41
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: chemical
+    label: acetylsalicylic acid
+    id: CHEBI:15365
+  object:
+    kind: measured_outcome
+    label: relapse-free survival
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Aspirin use d 1.42 (1.35-1.49) 1.17 (1.11-1.23) 1.01 (0.96-1.06)
+  comparison:
+    type: survival
+    comparator:
+      label: no qualifying aspirin use at surgery
+  reported_stats:
+    hazard_ratio: 1.42
+    ci:
+      low: 1.35
+      high: 1.49
+      level: 95
+  notes: Fixed surgery-date exposure. Event includes recurrence, metastasis or death from any cause.
+  claim_id: PMC9844641.c42
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: chemical
+    label: acetylsalicylic acid
+    id: CHEBI:15365
+  object:
+    kind: measured_outcome
+    label: relapse-free survival
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Aspirin use d 1.42 (1.35-1.49) 1.17 (1.11-1.23) 1.01 (0.96-1.06)
+  comparison:
+    type: survival
+    comparator:
+      label: no qualifying aspirin use at surgery
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: diagnosis year
+  reported_stats:
+    hazard_ratio: 1.17
+    ci:
+      low: 1.11
+      high: 1.23
+      level: 95
+  notes: Fixed surgery-date exposure. Event includes recurrence, metastasis or death from any cause.
+  claim_id: PMC9844641.c43
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: chemical
+    label: acetylsalicylic acid
+    id: CHEBI:15365
+  object:
+    kind: measured_outcome
+    label: relapse-free survival
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Aspirin use d 1.42 (1.35-1.49) 1.17 (1.11-1.23) 1.01 (0.96-1.06)
+  comparison:
+    type: survival
+    comparator:
+      label: no qualifying aspirin use at surgery
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: diagnosis year
+    - label: Charlson index
+    - label: hypertension
+    - label: ASA score
+  reported_stats:
+    hazard_ratio: 1.01
+    ci:
+      low: 0.96
+      high: 1.06
+      level: 95
+  notes: Fixed surgery-date exposure. Event includes recurrence, metastasis or death from any cause.
+  claim_id: PMC9844641.c44
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: chemical
+    label: acetylsalicylic acid
+    id: CHEBI:15365
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: not_reported
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: Overall survival (OS, top panel) and CRC‐specific survival (bottom panel) estimated with the Kaplan-Meier method
+      (left panels) and standardized over age, sex, year of diagnosis, Charlson comorbidity index, and hypertension (right
+      panels), by aspirin exposure at the time of CRC‐surgery
+  comparison:
+    type: survival
+    comparator:
+      label: no qualifying aspirin use at surgery
+  notes: Lower crude Kaplan–Meier curve among users. Visual comparison only.
+  claim_id: PMC9844641.c45
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: chemical
+    label: acetylsalicylic acid
+    id: CHEBI:15365
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: associated_with
+  direction: not_stated
+  significance: not_reported
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: Overall survival (OS, top panel) and CRC‐specific survival (bottom panel) estimated with the Kaplan-Meier method
+      (left panels) and standardized over age, sex, year of diagnosis, Charlson comorbidity index, and hypertension (right
+      panels), by aspirin exposure at the time of CRC‐surgery
+  comparison:
+    type: survival
+    comparator:
+      label: no qualifying aspirin use at surgery
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: diagnosis year
+    - label: Charlson index
+    - label: hypertension
+  notes: Little visual separation after standardization. ASA score absent from caption. No equivalence test.
+  claim_id: PMC9844641.c46
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: chemical
+    label: acetylsalicylic acid
+    id: CHEBI:15365
+  object:
+    kind: measured_outcome
+    label: CRC-specific survival
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: not_reported
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: Overall survival (OS, top panel) and CRC‐specific survival (bottom panel) estimated with the Kaplan-Meier method
+      (left panels) and standardized over age, sex, year of diagnosis, Charlson comorbidity index, and hypertension (right
+      panels), by aspirin exposure at the time of CRC‐surgery
+  comparison:
+    type: survival
+    comparator:
+      label: no qualifying aspirin use at surgery
+  notes: Lower crude Kaplan–Meier curve among users. Visual comparison only.
+  claim_id: PMC9844641.c47
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: chemical
+    label: acetylsalicylic acid
+    id: CHEBI:15365
+  object:
+    kind: measured_outcome
+    label: CRC-specific survival
+  predicate: associated_with
+  direction: not_stated
+  significance: not_reported
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: On the survival scale, the CRC‐specific survival (unadjusted and standardized) did not differ noticeably from OS
+      (Figure 1).
+  comparison:
+    type: survival
+    comparator:
+      label: no qualifying aspirin use at surgery
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: diagnosis year
+    - label: Charlson index
+    - label: hypertension
+  notes: Little visual separation after standardization. ASA score absent from caption. No equivalence test.
+  claim_id: PMC9844641.c48
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: chemical
+    label: acetylsalicylic acid
+    id: CHEBI:15365
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: asserted_without_test
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2
+    quote: Allowing for non‐proportional hazards did not reveal any trend in aspirin effect over follow‐up (Figure 2).
+  comparison:
+    type: survival
+    comparator:
+      label: no qualifying aspirin use at surgery
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: diagnosis year
+    - label: Charlson index
+    - label: hypertension
+    - label: ASA score
+  notes: Authors report no clear temporal trend. Nonproportional hazards model for fixed exposure, distinct from changes in
+    exposure.
+  claim_id: PMC9844641.c49
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: chemical
+    label: acetylsalicylic acid
+    id: CHEBI:15365
+  object:
+    kind: measured_outcome
+    label: CRC-specific survival
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: not_reported
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Discussion
+    figure_or_table: Figure 2
+    quote: Initially, those that were aspirin users at the time of surgery experienced an increased CRC‐specific mortality
+      rate.
+  comparison:
+    type: survival
+    comparator:
+      label: no qualifying aspirin use at surgery
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: diagnosis year
+    - label: Charlson index
+    - label: hypertension
+    - label: ASA score
+  notes: Higher modeled CRC mortality hazard immediately after surgery. Time-specific inference only.
+  claim_id: PMC9844641.c50
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: chemical
+    label: acetylsalicylic acid
+    id: CHEBI:15365
+  object:
+    kind: measured_outcome
+    label: CRC-specific survival
+  predicate: positively_associated_with
+  direction: increase
+  significance: not_reported
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: suggested
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2
+    quote: However, when allowing for non‐proportional hazards, a protective effect of aspirin was observed after approximately
+      3 years following surgery (Figure 2).
+  comparison:
+    type: survival
+    comparator:
+      label: no qualifying aspirin use at surgery
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: diagnosis year
+    - label: Charlson index
+    - label: hypertension
+    - label: ASA score
+  notes: After about three years, modeled CRC death hazard below one with pointwise band below one. Exploratory, average adjusted
+    estimate null.
+  claim_id: PMC9844641.c51
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: chemical
+    label: acetylsalicylic acid
+    id: CHEBI:15365
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: asserted_without_test
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: As an exploratory model, we adjusted for the potential mediator stage and the hazard ratio of all‐cause and CRC‐specific
+      mortality remained unchanged (data not shown).
+  comparison:
+    type: survival
+    comparator:
+      label: no qualifying aspirin use at surgery
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: diagnosis year
+    - label: Charlson index
+    - label: hypertension
+    - label: ASA score
+    - label: stage
+  notes: Stage adjustment reportedly did not change null findings. No estimates shown.
+  claim_id: PMC9844641.c52
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: choice of aspirin exposure start date
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: asserted_without_test
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: Whether patients were considered exposed at the dispense date or when they had accumulated 180‐days of use within
+      the same episode, the results of all‐cause and CRC‐specific mortality were not noticeably different (data not shown).
+  comparison:
+    type: two_group
+    comparator:
+      label: date accumulating 180 days
+  notes: Authors found no material change using dispensing date. No estimates shown.
+  claim_id: PMC9844641.c53
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: chemical
+    label: acetylsalicylic acid
+    id: CHEBI:15365
+  object:
+    kind: measured_outcome
+    label: CRC-specific survival
+  predicate: not_associated_with
+  direction: 'null'
+  significance: asserted_without_test
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: As an exploratory model, we adjusted for the potential mediator stage and the hazard ratio of all‐cause and CRC‐specific
+      mortality remained unchanged (data not shown).
+  comparison:
+    type: survival
+    comparator:
+      label: no qualifying aspirin use at surgery
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: diagnosis year
+    - label: Charlson index
+    - label: hypertension
+    - label: ASA score
+    - label: stage
+  notes: Stage adjustment reportedly did not change null findings. No estimates shown.
+  claim_id: PMC9844641.c54
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: choice of aspirin exposure start date
+  object:
+    kind: measured_outcome
+    label: CRC-specific survival
+  predicate: not_associated_with
+  direction: 'null'
+  significance: asserted_without_test
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: Whether patients were considered exposed at the dispense date or when they had accumulated 180‐days of use within
+      the same episode, the results of all‐cause and CRC‐specific mortality were not noticeably different (data not shown).
+  comparison:
+    type: two_group
+    comparator:
+      label: date accumulating 180 days
+  notes: Authors found no material change using dispensing date. No estimates shown.
+  claim_id: PMC9844641.c55
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: aspirin at surgery in stage I
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table S2
+    quote: When including an interaction with age, sex, tumor location, and disease stage (separately), no significant effects
+      of aspirin use were seen within any of the different strata (Table S2).
+  comparison:
+    type: survival
+    comparator:
+      label: no qualifying aspirin use at surgery in stage I
+    adjusted_for:
+    - label: sex
+    - label: diagnosis year
+    - label: Charlson index
+    - label: hypertension
+    - label: ASA score
+  reported_stats:
+    hazard_ratio: 1.17
+    ci:
+      low: 1.03
+      high: 1.43
+      level: 95
+  notes: Interaction model, adjustment as printed. Stage I interval excludes one despite text. Age and sex subgroup intervals
+    all include one. No interaction P provided.
+  claim_id: PMC9844641.c56
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: aspirin at surgery in stage II
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table S2
+    quote: When including an interaction with age, sex, tumor location, and disease stage (separately), no significant effects
+      of aspirin use were seen within any of the different strata (Table S2).
+  comparison:
+    type: survival
+    comparator:
+      label: no qualifying aspirin use at surgery in stage II
+    adjusted_for:
+    - label: sex
+    - label: diagnosis year
+    - label: Charlson index
+    - label: hypertension
+    - label: ASA score
+  reported_stats:
+    hazard_ratio: 1.07
+    ci:
+      low: 0.98
+      high: 1.17
+      level: 95
+  notes: Interaction model, adjustment as printed. Stage I interval excludes one despite text. Age and sex subgroup intervals
+    all include one. No interaction P provided.
+  claim_id: PMC9844641.c57
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: aspirin at surgery in stage III
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table S2
+    quote: When including an interaction with age, sex, tumor location, and disease stage (separately), no significant effects
+      of aspirin use were seen within any of the different strata (Table S2).
+  comparison:
+    type: survival
+    comparator:
+      label: no qualifying aspirin use at surgery in stage III
+    adjusted_for:
+    - label: sex
+    - label: diagnosis year
+    - label: Charlson index
+    - label: hypertension
+    - label: ASA score
+  reported_stats:
+    hazard_ratio: 0.96
+    ci:
+      low: 0.89
+      high: 1.04
+      level: 95
+  notes: Interaction model, adjustment as printed. Stage I interval excludes one despite text. Age and sex subgroup intervals
+    all include one. No interaction P provided.
+  claim_id: PMC9844641.c58
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: aspirin at surgery in colon
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table S2
+    quote: When including an interaction with age, sex, tumor location, and disease stage (separately), no significant effects
+      of aspirin use were seen within any of the different strata (Table S2).
+  comparison:
+    type: survival
+    comparator:
+      label: no qualifying aspirin use at surgery in colon
+    adjusted_for:
+    - label: sex
+    - label: diagnosis year
+    - label: Charlson index
+    - label: hypertension
+    - label: ASA score
+  reported_stats:
+    hazard_ratio: 1.04
+    ci:
+      low: 0.98
+      high: 1.11
+      level: 95
+  notes: Interaction model, adjustment as printed. Stage I interval excludes one despite text. Age and sex subgroup intervals
+    all include one. No interaction P provided.
+  claim_id: PMC9844641.c59
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: aspirin at surgery in rectum
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table S2
+    quote: When including an interaction with age, sex, tumor location, and disease stage (separately), no significant effects
+      of aspirin use were seen within any of the different strata (Table S2).
+  comparison:
+    type: survival
+    comparator:
+      label: no qualifying aspirin use at surgery in rectum
+    adjusted_for:
+    - label: sex
+    - label: diagnosis year
+    - label: Charlson index
+    - label: hypertension
+    - label: ASA score
+  reported_stats:
+    hazard_ratio: 0.99
+    ci:
+      low: 0.9
+      high: 1.09
+      level: 95
+  notes: Interaction model, adjustment as printed. Stage I interval excludes one despite text. Age and sex subgroup intervals
+    all include one. No interaction P provided.
+  claim_id: PMC9844641.c60
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: chemical
+    label: acetylsalicylic acid
+    id: CHEBI:15365
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table S3
+    quote: Sensitivity analysis using the complete study period did not change the results (Table S3).
+  comparison:
+    type: survival
+    comparator:
+      label: no qualifying aspirin use at surgery
+  reported_stats:
+    hazard_ratio: 1.65
+    ci:
+      low: 1.57
+      high: 1.73
+      level: 95
+  notes: Unrestricted follow-up. Crude CRC interval malformed and omitted.
+  claim_id: PMC9844641.c61
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: chemical
+    label: acetylsalicylic acid
+    id: CHEBI:15365
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table S3
+    quote: Sensitivity analysis using the complete study period did not change the results (Table S3).
+  comparison:
+    type: survival
+    comparator:
+      label: no qualifying aspirin use at surgery
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: diagnosis year
+  reported_stats:
+    hazard_ratio: 1.24
+    ci:
+      low: 1.18
+      high: 1.3
+      level: 95
+  notes: Unrestricted follow-up. Crude CRC interval malformed and omitted.
+  claim_id: PMC9844641.c62
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: chemical
+    label: acetylsalicylic acid
+    id: CHEBI:15365
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table S3
+    quote: Sensitivity analysis using the complete study period did not change the results (Table S3).
+  comparison:
+    type: survival
+    comparator:
+      label: no qualifying aspirin use at surgery
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: diagnosis year
+    - label: Charlson index
+    - label: hypertension
+    - label: ASA score
+  reported_stats:
+    hazard_ratio: 1.02
+    ci:
+      low: 0.97
+      high: 1.08
+      level: 95
+  notes: Unrestricted follow-up. Crude CRC interval malformed and omitted.
+  claim_id: PMC9844641.c63
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: chemical
+    label: acetylsalicylic acid
+    id: CHEBI:15365
+  object:
+    kind: measured_outcome
+    label: CRC-specific survival
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table S3
+    quote: Sensitivity analysis using the complete study period did not change the results (Table S3).
+  comparison:
+    type: survival
+    comparator:
+      label: no qualifying aspirin use at surgery
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: diagnosis year
+  reported_stats:
+    hazard_ratio: 1.07
+    ci:
+      low: 0.99
+      high: 1.15
+      level: 95
+  notes: Unrestricted follow-up. Crude CRC interval malformed and omitted.
+  claim_id: PMC9844641.c64
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: chemical
+    label: acetylsalicylic acid
+    id: CHEBI:15365
+  object:
+    kind: measured_outcome
+    label: CRC-specific survival
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table S3
+    quote: Sensitivity analysis using the complete study period did not change the results (Table S3).
+  comparison:
+    type: survival
+    comparator:
+      label: no qualifying aspirin use at surgery
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: diagnosis year
+    - label: Charlson index
+    - label: hypertension
+    - label: ASA score
+  reported_stats:
+    hazard_ratio: 0.98
+    ci:
+      low: 0.91
+      high: 1.06
+      level: 95
+  notes: Unrestricted follow-up. Crude CRC interval malformed and omitted.
+  claim_id: PMC9844641.c65
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: aspirin use at index
+  object:
+    kind: measured_outcome
+    label: population comparators
+  predicate: occurs_in
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table S4
+    quote: Similar to the patients, aspirin users among comparators were older and had a higher CCI score (Table S4).
+  reported_stats:
+    numerator: 41083
+    denominator: 193165
+    mean_age: 74.8
+    nonuser_mean_age: 68.1
+  notes: More comorbidity among users. Some year totals do not add up.
+  claim_id: PMC9844641.c66
+  context_id: ctx2
+- backed_by:
+  - e2
+  subject:
+    kind: chemical
+    label: acetylsalicylic acid
+    id: CHEBI:15365
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: 'Multivariable analyses showed inferior OS among comparator who were aspirin users (adjusted HR = 1.26, 95% CI:
+      1.23-1.30) compared to non‐users, despite adjustments for CCI and hypertension.'
+  comparison:
+    type: survival
+    comparator:
+      label: no qualifying aspirin at index
+    adjusted_for:
+    - label: Charlson index
+    - label: hypertension
+  reported_stats:
+    hazard_ratio: 1.26
+    ci:
+      low: 1.23
+      high: 1.3
+      level: 95
+  notes: CRC-free at matching. Residual confounding by indication plausible.
+  claim_id: PMC9844641.c67
+  context_id: ctx2
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  object:
+    kind: measured_outcome
+    label: CRC-free comparators
+  predicate: differs_between
+  direction: increase
+  significance: not_reported
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure S1
+    quote: The standardized OS indicated superior survival in comparators compared with CRC‐patients, indifferent of aspirin
+      use (Figure S1).
+  comparison:
+    type: two_group
+    comparator:
+      label: surgical cases
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: diagnosis year
+    - label: Charlson index
+    - label: hypertension
+  notes: Standardized curves higher in comparators for both exposure strata. Risk counts differ from Tables 1 and S4.
+  claim_id: PMC9844641.c68
+  context_id: ctx2
+- backed_by:
+  - e1
+  subject:
+    kind: chemical
+    label: acetylsalicylic acid
+    id: CHEBI:15365
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: associated_with
+  direction: not_stated
+  claim_type: open_question
+  asserted_strength: associational
+  author_certainty: speculated
+  rests_on: text
+  locator:
+    section: Discussion
+    quote: There were signs of a potential CRC‐specific effect associated with aspirin from approximately 3 years following
+      surgery that warrant further investigation. Randomized, placebo‐controlled biomarker‐based clinical trials are needed
+      to evaluate the impact of adjuvant aspirin in CRC.
+  notes: Does adjuvant aspirin improve survival in biomarker-selected patients? Authors seek randomized evaluation and investigation
+    of the late CRC-specific signal.
+  claim_id: PMC9844641.c69
+  context_id: ctx1
+discrepancies:
+- discrepancy_id: d1
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: During follow up at a total of 11,015 patients died, 7315 deaths from any cause and 3700 were secondary to CRC.
+  - locator:
+      section: Results
+      figure_or_table: Table 1
+    quote: All‐cause deaths 2127 (31.4) 5188 (20.4) 7315 (22.7)
+  claim_ids:
+  - PMC9844641.c02
+- discrepancy_id: d2
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: When including an interaction with age, sex, tumor location, and disease stage (separately), no significant effects
+      of aspirin use were seen within any of the different strata (Table S2).
+  - locator:
+      section: Results
+      figure_or_table: Supplementary Table S2
+    read_from_figure: true
+    quote: For stage I the estimate is 1.17 with bounds of 1.03 and 1.43.
+  claim_ids:
+  - PMC9844641.c56

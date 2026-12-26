@@ -1,0 +1,4256 @@
+schema_version: '0.4'
+paper_id: PMC12663125
+claims:
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: mortality
+    id: EFO:0004352
+  object:
+    kind: disease
+    label: colorectal cancer
+    id: MONDO:0005575
+  predicate: occurs_in
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Death Events 214 (31.5%) CRC Deaths 140 (20.6%) CRC Relapse Events 205 (30.1%) Follow-up (Median, IQR), years 9.6
+      (4.6-14.6)
+  reported_stats:
+    numerator: 214
+    denominator: 680
+    crc_deaths: 140
+    relapse_events: 205
+    median_followup_years: 9.6
+  notes: Table 3 strata sum to 212 deaths and 199 RFS events. No reconciliation supplied. Relapse is not the entire composite.
+    Female percentage conflicts with count and CRP lower quartile lies below stated imputation floor.
+  claim_id: PMC12663125.c01
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: C-reactive protein measurement
+    id: EFO:0004458
+  object:
+    kind: measured_outcome
+    label: postoperative blood collection interval
+  predicate: differs_between
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure 2
+    quote: Median poCRP was slightly higher in samples collected within 2 weeks-3 months, but IS remained consistent across
+      time points (Supp.
+  comparison:
+    type: multi_level
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+  notes: Two weeks to three months highest median vs later draws. Cross-sectional between patients.
+  claim_id: PMC12663125.c02
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: tumor immune cell score
+  object:
+    kind: measured_outcome
+    label: postoperative blood collection interval
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure 2
+    quote: Median poCRP was slightly higher in samples collected within 2 weeks-3 months, but IS remained consistent across
+      time points (Supp.
+  comparison:
+    type: multi_level
+  reported_stats:
+    p_value: 0.973
+  notes: Scores from tissue. Between sampling groups.
+  claim_id: PMC12663125.c03
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: C-reactive protein measurement
+    id: EFO:0004458
+  object:
+    kind: measured_outcome
+    label: blood draw relative to chemotherapy
+  predicate: differs_between
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure 9
+    quote: Patients sampled before chemotherapy showed elevated poCRP levels, likely due to proximity to surgery.
+  comparison:
+    type: multi_level
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+  notes: Highest median before chemotherapy. Results points to S8 but timing panels are S9. Cross-sectional between patients.
+  claim_id: PMC12663125.c04
+  context_id: ctx2
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: tumor immune cell score
+  object:
+    kind: measured_outcome
+    label: blood draw relative to chemotherapy
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure 9
+    quote: The distribution of IS was similar for all patients regardless of the time of blood sampling relative to receipt
+      of chemotherapy.
+  comparison:
+    type: multi_level
+  reported_stats:
+    p_value: 0.814
+  notes: Scores from tissue. Between sampling groups.
+  claim_id: PMC12663125.c05
+  context_id: ctx2
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: C-reactive protein measurement
+    id: EFO:0004458
+  object:
+    kind: measured_outcome
+    label: tumor immune cell score
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure 3
+    quote: poCRP and IS were neither correlated in the overall patient population nor in the subgroups by time of blood sampling
+      or by stage at diagnosis (Supp.
+  comparison:
+    type: continuous
+  reported_stats:
+    pearson_r: 0.036
+    p_value: 0.58
+  notes: As plotted, restricted visible CRP range. All timing and stage panels in S4–5 also nonsignificant. Underlying sample
+    for the displayed correlation unclear.
+  claim_id: PMC12663125.c06
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: C-reactive protein measurement
+    id: EFO:0004458
+  object:
+    kind: measured_outcome
+    label: tumor immune cell score
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table 1
+    quote: poCRP and IS were neither correlated in the overall patient population nor in the subgroups by time of blood sampling
+      or by stage at diagnosis (Supp.
+  comparison:
+    type: two_group
+    comparator:
+      label: CRP below 5 mg/L
+  reported_stats:
+    kappa: -0.04
+    p_value: 0.22
+  notes: Categorical agreement against tissue score cut at 25th percentile.
+  claim_id: PMC12663125.c07
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: stage IV disease
+  object:
+    kind: measured_outcome
+    label: CRIS-4
+  predicate: occurs_in
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure 6
+    quote: CRIS subtyping showed that CRIS-1 to 3 was largely dominated by non-metastatic patients (stage I-III), while CRIS-4
+      predominated in stage IV patients (Supp.
+  reported_stats:
+    numerator: 21
+    denominator: 68
+    stage_iv_cris1: 28
+    stage_iv_cris2: 10
+    stage_iv_cris3: 27
+  notes: Higher stage IV proportion within CRIS-4. CRIS-4 does not predominate numerically within stage IV despite wording
+    in Results.
+  claim_id: PMC12663125.c08
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: C-reactive protein measurement
+    id: EFO:0004458
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: High (40.8%) 2.09 (1.51-2.90) 2.00 (1.44-2.79) Low (41.1%) 1.30 (0.89-1.89) 1.27 (0.88-1.84)
+  comparison:
+    type: survival
+    comparator:
+      label: CRP <5 mg/L
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: TNM stage
+    - label: BMI
+    - label: site
+    - label: sidedness
+    - label: adjuvant chemotherapy
+    - label: sampling time
+  reported_stats:
+    hazard_ratio: 2.09
+    ci:
+      low: 1.51
+      high: 2.9
+      level: 95
+  notes: Cox mortality hazard. High vs low CRP.
+  claim_id: PMC12663125.c09
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: C-reactive protein measurement
+    id: EFO:0004458
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: High (40.8%) 2.09 (1.51-2.90) 2.00 (1.44-2.79) Low (41.1%) 1.30 (0.89-1.89) 1.27 (0.88-1.84)
+  comparison:
+    type: survival
+    comparator:
+      label: CRP <5 mg/L
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: TNM stage
+    - label: BMI
+    - label: site
+    - label: sidedness
+    - label: adjuvant chemotherapy
+    - label: sampling time
+    - label: immune score
+  reported_stats:
+    hazard_ratio: 2
+    ci:
+      low: 1.44
+      high: 2.79
+      level: 95
+  notes: Cox mortality hazard. High vs low CRP.
+  claim_id: PMC12663125.c10
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: low tissue immune score
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: High (40.8%) 2.09 (1.51-2.90) 2.00 (1.44-2.79) Low (41.1%) 1.30 (0.89-1.89) 1.27 (0.88-1.84)
+  comparison:
+    type: survival
+    comparator:
+      label: score ≥25th percentile
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: TNM stage
+    - label: BMI
+    - label: site
+    - label: sidedness
+    - label: adjuvant chemotherapy
+    - label: sampling time
+  reported_stats:
+    hazard_ratio: 1.3
+    ci:
+      low: 0.89
+      high: 1.89
+      level: 95
+  notes: Cox mortality hazard. Binary score contrast.
+  claim_id: PMC12663125.c11
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: low tissue immune score
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: High (40.8%) 2.09 (1.51-2.90) 2.00 (1.44-2.79) Low (41.1%) 1.30 (0.89-1.89) 1.27 (0.88-1.84)
+  comparison:
+    type: survival
+    comparator:
+      label: score ≥25th percentile
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: TNM stage
+    - label: BMI
+    - label: site
+    - label: sidedness
+    - label: adjuvant chemotherapy
+    - label: sampling time
+    - label: CRP
+  reported_stats:
+    hazard_ratio: 1.27
+    ci:
+      low: 0.88
+      high: 1.84
+      level: 95
+  notes: Cox mortality hazard. Binary score contrast.
+  claim_id: PMC12663125.c12
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: C-reactive protein measurement
+    id: EFO:0004458
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: per SD increase 1.14 (1.04-1.26) 1.13 (1.03-1.25) per SD decrease 1.17 (1.01-1.35) 1.16 (1.00-1.34)
+  comparison:
+    type: survival
+    comparator:
+      label: per SD increase
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: TNM stage
+    - label: BMI
+    - label: site
+    - label: sidedness
+    - label: adjuvant chemotherapy
+    - label: sampling time
+  reported_stats:
+    hazard_ratio: 1.14
+    ci:
+      low: 1.04
+      high: 1.26
+      level: 95
+  notes: Cox mortality hazard. Continuous scale. Splines in supplementary Figure 7.
+  claim_id: PMC12663125.c13
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: C-reactive protein measurement
+    id: EFO:0004458
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: per SD increase 1.14 (1.04-1.26) 1.13 (1.03-1.25) per SD decrease 1.17 (1.01-1.35) 1.16 (1.00-1.34)
+  comparison:
+    type: survival
+    comparator:
+      label: per SD increase
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: TNM stage
+    - label: BMI
+    - label: site
+    - label: sidedness
+    - label: adjuvant chemotherapy
+    - label: sampling time
+    - label: immune score
+  reported_stats:
+    hazard_ratio: 1.13
+    ci:
+      low: 1.03
+      high: 1.25
+      level: 95
+  notes: Cox mortality hazard. Continuous scale. Splines in supplementary Figure 7.
+  claim_id: PMC12663125.c14
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: decreasing tumor immune cell score
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: per SD increase 1.14 (1.04-1.26) 1.13 (1.03-1.25) per SD decrease 1.17 (1.01-1.35) 1.16 (1.00-1.34)
+  comparison:
+    type: survival
+    comparator:
+      label: per SD decrease
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: TNM stage
+    - label: BMI
+    - label: site
+    - label: sidedness
+    - label: adjuvant chemotherapy
+    - label: sampling time
+  reported_stats:
+    hazard_ratio: 1.17
+    ci:
+      low: 1.01
+      high: 1.35
+      level: 95
+  notes: Cox mortality hazard. Continuous scale. Splines in supplementary Figure 7.
+  claim_id: PMC12663125.c15
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: decreasing tumor immune cell score
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: per SD increase 1.14 (1.04-1.26) 1.13 (1.03-1.25) per SD decrease 1.17 (1.01-1.35) 1.16 (1.00-1.34)
+  comparison:
+    type: survival
+    comparator:
+      label: per SD decrease
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: TNM stage
+    - label: BMI
+    - label: site
+    - label: sidedness
+    - label: adjuvant chemotherapy
+    - label: sampling time
+    - label: CRP
+  reported_stats:
+    hazard_ratio: 1.16
+    ci:
+      low: 1
+      high: 1.34
+      level: 95
+  notes: Cox mortality hazard. Continuous scale. Splines in supplementary Figure 7. Marked significant by authors despite
+    rounded bound.
+  claim_id: PMC12663125.c16
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: continuous CRP by immune score interaction
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Pinteraction = 0.318
+  comparison:
+    type: survival
+    comparator:
+      label: main effects
+  reported_stats:
+    p_value: 0.318
+  notes: Interaction test. No evidence of multiplicative interaction.
+  claim_id: PMC12663125.c17
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: C-reactive protein measurement
+    id: EFO:0004458
+  object:
+    kind: measured_outcome
+    label: CRC-specific survival
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: High (28.9%) 2.52 (1.67-3.81) 2.36 (1.55-3.58) Low (31.8%) 1.41 (0.90-2.20) 1.35 (0.87-2.11)
+  comparison:
+    type: survival
+    comparator:
+      label: CRP <5 mg/L
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: TNM stage
+    - label: BMI
+    - label: site
+    - label: sidedness
+    - label: adjuvant chemotherapy
+    - label: sampling time
+  reported_stats:
+    hazard_ratio: 2.52
+    ci:
+      low: 1.67
+      high: 3.81
+      level: 95
+  notes: Fine–Gray subdistribution hazard for CRC death. High vs low CRP.
+  claim_id: PMC12663125.c18
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: C-reactive protein measurement
+    id: EFO:0004458
+  object:
+    kind: measured_outcome
+    label: CRC-specific survival
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: High (28.9%) 2.52 (1.67-3.81) 2.36 (1.55-3.58) Low (31.8%) 1.41 (0.90-2.20) 1.35 (0.87-2.11)
+  comparison:
+    type: survival
+    comparator:
+      label: CRP <5 mg/L
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: TNM stage
+    - label: BMI
+    - label: site
+    - label: sidedness
+    - label: adjuvant chemotherapy
+    - label: sampling time
+    - label: immune score
+  reported_stats:
+    hazard_ratio: 2.36
+    ci:
+      low: 1.55
+      high: 3.58
+      level: 95
+  notes: Fine–Gray subdistribution hazard for CRC death. High vs low CRP.
+  claim_id: PMC12663125.c19
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: low tissue immune score
+  object:
+    kind: measured_outcome
+    label: CRC-specific survival
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: High (28.9%) 2.52 (1.67-3.81) 2.36 (1.55-3.58) Low (31.8%) 1.41 (0.90-2.20) 1.35 (0.87-2.11)
+  comparison:
+    type: survival
+    comparator:
+      label: score ≥25th percentile
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: TNM stage
+    - label: BMI
+    - label: site
+    - label: sidedness
+    - label: adjuvant chemotherapy
+    - label: sampling time
+  reported_stats:
+    hazard_ratio: 1.41
+    ci:
+      low: 0.9
+      high: 2.2
+      level: 95
+  notes: Fine–Gray subdistribution hazard for CRC death. Binary score contrast.
+  claim_id: PMC12663125.c20
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: low tissue immune score
+  object:
+    kind: measured_outcome
+    label: CRC-specific survival
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: High (28.9%) 2.52 (1.67-3.81) 2.36 (1.55-3.58) Low (31.8%) 1.41 (0.90-2.20) 1.35 (0.87-2.11)
+  comparison:
+    type: survival
+    comparator:
+      label: score ≥25th percentile
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: TNM stage
+    - label: BMI
+    - label: site
+    - label: sidedness
+    - label: adjuvant chemotherapy
+    - label: sampling time
+    - label: CRP
+  reported_stats:
+    hazard_ratio: 1.35
+    ci:
+      low: 0.87
+      high: 2.11
+      level: 95
+  notes: Fine–Gray subdistribution hazard for CRC death. Binary score contrast.
+  claim_id: PMC12663125.c21
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: C-reactive protein measurement
+    id: EFO:0004458
+  object:
+    kind: measured_outcome
+    label: CRC-specific survival
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: per SD increase 1.17 (1.06-1.30) 1.16 (1.05-1.28) per SD decrease 1.27 (1.05-1.53) 1.25 (1.04-1.51)
+  comparison:
+    type: survival
+    comparator:
+      label: per SD increase
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: TNM stage
+    - label: BMI
+    - label: site
+    - label: sidedness
+    - label: adjuvant chemotherapy
+    - label: sampling time
+  reported_stats:
+    hazard_ratio: 1.17
+    ci:
+      low: 1.06
+      high: 1.3
+      level: 95
+  notes: Fine–Gray subdistribution hazard for CRC death. Continuous scale. Splines in supplementary Figure 7.
+  claim_id: PMC12663125.c22
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: C-reactive protein measurement
+    id: EFO:0004458
+  object:
+    kind: measured_outcome
+    label: CRC-specific survival
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: per SD increase 1.17 (1.06-1.30) 1.16 (1.05-1.28) per SD decrease 1.27 (1.05-1.53) 1.25 (1.04-1.51)
+  comparison:
+    type: survival
+    comparator:
+      label: per SD increase
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: TNM stage
+    - label: BMI
+    - label: site
+    - label: sidedness
+    - label: adjuvant chemotherapy
+    - label: sampling time
+    - label: immune score
+  reported_stats:
+    hazard_ratio: 1.16
+    ci:
+      low: 1.05
+      high: 1.28
+      level: 95
+  notes: Fine–Gray subdistribution hazard for CRC death. Continuous scale. Splines in supplementary Figure 7.
+  claim_id: PMC12663125.c23
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: decreasing tumor immune cell score
+  object:
+    kind: measured_outcome
+    label: CRC-specific survival
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: per SD increase 1.17 (1.06-1.30) 1.16 (1.05-1.28) per SD decrease 1.27 (1.05-1.53) 1.25 (1.04-1.51)
+  comparison:
+    type: survival
+    comparator:
+      label: per SD decrease
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: TNM stage
+    - label: BMI
+    - label: site
+    - label: sidedness
+    - label: adjuvant chemotherapy
+    - label: sampling time
+  reported_stats:
+    hazard_ratio: 1.27
+    ci:
+      low: 1.05
+      high: 1.53
+      level: 95
+  notes: Fine–Gray subdistribution hazard for CRC death. Continuous scale. Splines in supplementary Figure 7.
+  claim_id: PMC12663125.c24
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: decreasing tumor immune cell score
+  object:
+    kind: measured_outcome
+    label: CRC-specific survival
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: per SD increase 1.17 (1.06-1.30) 1.16 (1.05-1.28) per SD decrease 1.27 (1.05-1.53) 1.25 (1.04-1.51)
+  comparison:
+    type: survival
+    comparator:
+      label: per SD decrease
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: TNM stage
+    - label: BMI
+    - label: site
+    - label: sidedness
+    - label: adjuvant chemotherapy
+    - label: sampling time
+    - label: CRP
+  reported_stats:
+    hazard_ratio: 1.25
+    ci:
+      low: 1.04
+      high: 1.51
+      level: 95
+  notes: Fine–Gray subdistribution hazard for CRC death. Continuous scale. Splines in supplementary Figure 7.
+  claim_id: PMC12663125.c25
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: continuous CRP by immune score interaction
+  object:
+    kind: measured_outcome
+    label: CRC-specific survival
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Pinteraction = 0.455
+  comparison:
+    type: survival
+    comparator:
+      label: main effects
+  reported_stats:
+    p_value: 0.455
+  notes: Interaction test. No evidence of multiplicative interaction.
+  claim_id: PMC12663125.c26
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: C-reactive protein measurement
+    id: EFO:0004458
+  object:
+    kind: measured_outcome
+    label: relapse-free survival
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: High (35.3%) 1.65 (1.18-2.31) 1.59 (1.13-2.22) Low (41.5%) 1.38 (0.95-2.00) 1.37 (0.94-1.99)
+  comparison:
+    type: survival
+    comparator:
+      label: CRP <5 mg/L
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: TNM stage
+    - label: BMI
+    - label: site
+    - label: sidedness
+    - label: adjuvant chemotherapy
+    - label: sampling time
+  reported_stats:
+    hazard_ratio: 1.65
+    ci:
+      low: 1.18
+      high: 2.31
+      level: 95
+  notes: Fine–Gray subdistribution hazard for relapse or CRC death. High vs low CRP.
+  claim_id: PMC12663125.c27
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: C-reactive protein measurement
+    id: EFO:0004458
+  object:
+    kind: measured_outcome
+    label: relapse-free survival
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: High (35.3%) 1.65 (1.18-2.31) 1.59 (1.13-2.22) Low (41.5%) 1.38 (0.95-2.00) 1.37 (0.94-1.99)
+  comparison:
+    type: survival
+    comparator:
+      label: CRP <5 mg/L
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: TNM stage
+    - label: BMI
+    - label: site
+    - label: sidedness
+    - label: adjuvant chemotherapy
+    - label: sampling time
+    - label: immune score
+  reported_stats:
+    hazard_ratio: 1.59
+    ci:
+      low: 1.13
+      high: 2.22
+      level: 95
+  notes: Fine–Gray subdistribution hazard for relapse or CRC death. High vs low CRP.
+  claim_id: PMC12663125.c28
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: low tissue immune score
+  object:
+    kind: measured_outcome
+    label: relapse-free survival
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: High (35.3%) 1.65 (1.18-2.31) 1.59 (1.13-2.22) Low (41.5%) 1.38 (0.95-2.00) 1.37 (0.94-1.99)
+  comparison:
+    type: survival
+    comparator:
+      label: score ≥25th percentile
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: TNM stage
+    - label: BMI
+    - label: site
+    - label: sidedness
+    - label: adjuvant chemotherapy
+    - label: sampling time
+  reported_stats:
+    hazard_ratio: 1.38
+    ci:
+      low: 0.95
+      high: 2
+      level: 95
+  notes: Fine–Gray subdistribution hazard for relapse or CRC death. Binary score contrast.
+  claim_id: PMC12663125.c29
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: low tissue immune score
+  object:
+    kind: measured_outcome
+    label: relapse-free survival
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: High (35.3%) 1.65 (1.18-2.31) 1.59 (1.13-2.22) Low (41.5%) 1.38 (0.95-2.00) 1.37 (0.94-1.99)
+  comparison:
+    type: survival
+    comparator:
+      label: score ≥25th percentile
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: TNM stage
+    - label: BMI
+    - label: site
+    - label: sidedness
+    - label: adjuvant chemotherapy
+    - label: sampling time
+    - label: CRP
+  reported_stats:
+    hazard_ratio: 1.37
+    ci:
+      low: 0.94
+      high: 1.99
+      level: 95
+  notes: Fine–Gray subdistribution hazard for relapse or CRC death. Binary score contrast.
+  claim_id: PMC12663125.c30
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: C-reactive protein measurement
+    id: EFO:0004458
+  object:
+    kind: measured_outcome
+    label: relapse-free survival
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: per SD increase 1.14 (1.02-1.27) 1.14 (1.02-1.26) per SD decrease 1.27 (1.08-1.49) 1.26 (1.08-1.47)
+  comparison:
+    type: survival
+    comparator:
+      label: per SD increase
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: TNM stage
+    - label: BMI
+    - label: site
+    - label: sidedness
+    - label: adjuvant chemotherapy
+    - label: sampling time
+  reported_stats:
+    hazard_ratio: 1.14
+    ci:
+      low: 1.02
+      high: 1.27
+      level: 95
+  notes: Fine–Gray subdistribution hazard for relapse or CRC death. Continuous scale. Splines in supplementary Figure 7.
+  claim_id: PMC12663125.c31
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: C-reactive protein measurement
+    id: EFO:0004458
+  object:
+    kind: measured_outcome
+    label: relapse-free survival
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: per SD increase 1.14 (1.02-1.27) 1.14 (1.02-1.26) per SD decrease 1.27 (1.08-1.49) 1.26 (1.08-1.47)
+  comparison:
+    type: survival
+    comparator:
+      label: per SD increase
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: TNM stage
+    - label: BMI
+    - label: site
+    - label: sidedness
+    - label: adjuvant chemotherapy
+    - label: sampling time
+    - label: immune score
+  reported_stats:
+    hazard_ratio: 1.14
+    ci:
+      low: 1.02
+      high: 1.26
+      level: 95
+  notes: Fine–Gray subdistribution hazard for relapse or CRC death. Continuous scale. Splines in supplementary Figure 7.
+  claim_id: PMC12663125.c32
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: decreasing tumor immune cell score
+  object:
+    kind: measured_outcome
+    label: relapse-free survival
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: per SD increase 1.14 (1.02-1.27) 1.14 (1.02-1.26) per SD decrease 1.27 (1.08-1.49) 1.26 (1.08-1.47)
+  comparison:
+    type: survival
+    comparator:
+      label: per SD decrease
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: TNM stage
+    - label: BMI
+    - label: site
+    - label: sidedness
+    - label: adjuvant chemotherapy
+    - label: sampling time
+  reported_stats:
+    hazard_ratio: 1.27
+    ci:
+      low: 1.08
+      high: 1.49
+      level: 95
+  notes: Fine–Gray subdistribution hazard for relapse or CRC death. Continuous scale. Splines in supplementary Figure 7.
+  claim_id: PMC12663125.c33
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: decreasing tumor immune cell score
+  object:
+    kind: measured_outcome
+    label: relapse-free survival
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: per SD increase 1.14 (1.02-1.27) 1.14 (1.02-1.26) per SD decrease 1.27 (1.08-1.49) 1.26 (1.08-1.47)
+  comparison:
+    type: survival
+    comparator:
+      label: per SD decrease
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: TNM stage
+    - label: BMI
+    - label: site
+    - label: sidedness
+    - label: adjuvant chemotherapy
+    - label: sampling time
+    - label: CRP
+  reported_stats:
+    hazard_ratio: 1.26
+    ci:
+      low: 1.08
+      high: 1.47
+      level: 95
+  notes: Fine–Gray subdistribution hazard for relapse or CRC death. Continuous scale. Splines in supplementary Figure 7.
+  claim_id: PMC12663125.c34
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: continuous CRP by immune score interaction
+  object:
+    kind: measured_outcome
+    label: relapse-free survival
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Pinteraction = 0.394
+  comparison:
+    type: survival
+    comparator:
+      label: main effects
+  reported_stats:
+    p_value: 0.394
+  notes: Interaction test. No evidence of multiplicative interaction.
+  claim_id: PMC12663125.c35
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  object:
+    kind: measured_outcome
+    label: CRIS profile
+  predicate: differs_between
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: Patients classified as CRIS-4 had the poorest OS compared to those in all the other CRIS categories (Fig.
+  comparison:
+    type: multi_level
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.0001
+      relation: below
+  notes: 'Global Kaplan–Meier comparison. Lowest curve in group 4. '
+  claim_id: PMC12663125.c36
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: ordinal CRIS category
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Overall Survival 1 70/310 (22.6%) 1.00 (ref) 1.00 (ref) <0.001
+  comparison:
+    type: survival
+    comparator:
+      label: increasing category number
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+  notes: Trend P for numeric CRIS. Table provides one trend column.
+  claim_id: PMC12663125.c37
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: CRIS-2 low CRP low immune score
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 2 22/73 (30.1%) 1.37 (0.85-2.21) 1.18 (0.72-1.94)
+  comparison:
+    type: survival
+    comparator:
+      label: CRIS-1 low CRP high immune score
+  reported_stats:
+    hazard_ratio: 1.37
+    ci:
+      low: 0.85
+      high: 2.21
+      level: 95
+  notes: Cox mortality hazard. Model 1 interpreted as univariable from Methods.
+  claim_id: PMC12663125.c38
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: CRIS-2 low CRP low immune score
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 2 22/73 (30.1%) 1.37 (0.85-2.21) 1.18 (0.72-1.94)
+  comparison:
+    type: survival
+    comparator:
+      label: CRIS-1 low CRP high immune score
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: TNM stage
+    - label: BMI
+    - label: site
+    - label: sidedness
+    - label: adjuvant chemotherapy
+    - label: sampling time
+  reported_stats:
+    hazard_ratio: 1.18
+    ci:
+      low: 0.72
+      high: 1.94
+      level: 95
+  notes: Cox mortality hazard. Adjusted.
+  claim_id: PMC12663125.c39
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: CRIS-3 high CRP high immune score
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 3 83/229 (36.2%) 1.85 (1.35-2.54) 1.92 (1.39-2.66)
+  comparison:
+    type: survival
+    comparator:
+      label: CRIS-1 low CRP high immune score
+  reported_stats:
+    hazard_ratio: 1.85
+    ci:
+      low: 1.35
+      high: 2.54
+      level: 95
+  notes: Cox mortality hazard. Model 1 interpreted as univariable from Methods.
+  claim_id: PMC12663125.c40
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: CRIS-3 high CRP high immune score
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 3 83/229 (36.2%) 1.85 (1.35-2.54) 1.92 (1.39-2.66)
+  comparison:
+    type: survival
+    comparator:
+      label: CRIS-1 low CRP high immune score
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: TNM stage
+    - label: BMI
+    - label: site
+    - label: sidedness
+    - label: adjuvant chemotherapy
+    - label: sampling time
+  reported_stats:
+    hazard_ratio: 1.92
+    ci:
+      low: 1.39
+      high: 2.66
+      level: 95
+  notes: Cox mortality hazard. Adjusted.
+  claim_id: PMC12663125.c41
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: CRIS-4 high CRP low immune score
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 4 37/68 (54.4%) 3.23 (2.17-4.79) 2.01 (1.32-3.08)
+  comparison:
+    type: survival
+    comparator:
+      label: CRIS-1 low CRP high immune score
+  reported_stats:
+    hazard_ratio: 3.23
+    ci:
+      low: 2.17
+      high: 4.79
+      level: 95
+  notes: Cox mortality hazard. Model 1 interpreted as univariable from Methods.
+  claim_id: PMC12663125.c42
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: CRIS-4 high CRP low immune score
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 4 37/68 (54.4%) 3.23 (2.17-4.79) 2.01 (1.32-3.08)
+  comparison:
+    type: survival
+    comparator:
+      label: CRIS-1 low CRP high immune score
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: TNM stage
+    - label: BMI
+    - label: site
+    - label: sidedness
+    - label: adjuvant chemotherapy
+    - label: sampling time
+  reported_stats:
+    hazard_ratio: 2.01
+    ci:
+      low: 1.32
+      high: 3.08
+      level: 95
+  notes: Cox mortality hazard. Adjusted.
+  claim_id: PMC12663125.c43
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: CRC-specific survival
+  object:
+    kind: measured_outcome
+    label: CRIS profile
+  predicate: differs_between
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure 8
+    quote: 1), with similar trends observed for CSS and RFS (Supp. Fig. 8).
+  comparison:
+    type: multi_level
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.0001
+      relation: below
+  notes: 'Global Kaplan–Meier comparison. Lowest curve in group 4. '
+  claim_id: PMC12663125.c44
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: ordinal CRIS category
+  object:
+    kind: measured_outcome
+    label: CRC-specific survival
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: CRC Specific Survivala 1 39/310 (12.6%) 1.00 (ref) 1.00 (ref) <0.001
+  comparison:
+    type: survival
+    comparator:
+      label: increasing category number
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+  notes: Trend P for numeric CRIS. Table provides one trend column.
+  claim_id: PMC12663125.c45
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: CRIS-2 low CRP low immune score
+  object:
+    kind: measured_outcome
+    label: CRC-specific survival
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 2 16/73 (21.9%) 1.79 (1.00-3.20) 1.50 (0.81-2.76)
+  comparison:
+    type: survival
+    comparator:
+      label: CRIS-1 low CRP high immune score
+  reported_stats:
+    hazard_ratio: 1.79
+    ci:
+      low: 1
+      high: 3.2
+      level: 95
+  notes: Fine–Gray subdistribution hazard for CRC death. Model 1 interpreted as univariable from Methods. Marked significant
+    by authors despite rounded bound.
+  claim_id: PMC12663125.c46
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: CRIS-2 low CRP low immune score
+  object:
+    kind: measured_outcome
+    label: CRC-specific survival
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 2 16/73 (21.9%) 1.79 (1.00-3.20) 1.50 (0.81-2.76)
+  comparison:
+    type: survival
+    comparator:
+      label: CRIS-1 low CRP high immune score
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: TNM stage
+    - label: BMI
+    - label: site
+    - label: sidedness
+    - label: adjuvant chemotherapy
+    - label: sampling time
+  reported_stats:
+    hazard_ratio: 1.5
+    ci:
+      low: 0.81
+      high: 2.76
+      level: 95
+  notes: Fine–Gray subdistribution hazard for CRC death. Adjusted.
+  claim_id: PMC12663125.c47
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: CRIS-3 high CRP high immune score
+  object:
+    kind: measured_outcome
+    label: CRC-specific survival
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 3 54/229 (23.6%) 2.11 (1.40-3.19) 2.47 (1.61-3.77)
+  comparison:
+    type: survival
+    comparator:
+      label: CRIS-1 low CRP high immune score
+  reported_stats:
+    hazard_ratio: 2.11
+    ci:
+      low: 1.4
+      high: 3.19
+      level: 95
+  notes: Fine–Gray subdistribution hazard for CRC death. Model 1 interpreted as univariable from Methods.
+  claim_id: PMC12663125.c48
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: CRIS-3 high CRP high immune score
+  object:
+    kind: measured_outcome
+    label: CRC-specific survival
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 3 54/229 (23.6%) 2.11 (1.40-3.19) 2.47 (1.61-3.77)
+  comparison:
+    type: survival
+    comparator:
+      label: CRIS-1 low CRP high immune score
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: TNM stage
+    - label: BMI
+    - label: site
+    - label: sidedness
+    - label: adjuvant chemotherapy
+    - label: sampling time
+  reported_stats:
+    hazard_ratio: 2.47
+    ci:
+      low: 1.61
+      high: 3.77
+      level: 95
+  notes: Fine–Gray subdistribution hazard for CRC death. Adjusted.
+  claim_id: PMC12663125.c49
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: CRIS-4 high CRP low immune score
+  object:
+    kind: measured_outcome
+    label: CRC-specific survival
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 4 31/68 (45.6%) 4.56 (2.84-7.31) 2.60 (1.57-4.32)
+  comparison:
+    type: survival
+    comparator:
+      label: CRIS-1 low CRP high immune score
+  reported_stats:
+    hazard_ratio: 4.56
+    ci:
+      low: 2.84
+      high: 7.31
+      level: 95
+  notes: Fine–Gray subdistribution hazard for CRC death. Model 1 interpreted as univariable from Methods.
+  claim_id: PMC12663125.c50
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: CRIS-4 high CRP low immune score
+  object:
+    kind: measured_outcome
+    label: CRC-specific survival
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 4 31/68 (45.6%) 4.56 (2.84-7.31) 2.60 (1.57-4.32)
+  comparison:
+    type: survival
+    comparator:
+      label: CRIS-1 low CRP high immune score
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: TNM stage
+    - label: BMI
+    - label: site
+    - label: sidedness
+    - label: adjuvant chemotherapy
+    - label: sampling time
+  reported_stats:
+    hazard_ratio: 2.6
+    ci:
+      low: 1.57
+      high: 4.32
+      level: 95
+  notes: Fine–Gray subdistribution hazard for CRC death. Adjusted.
+  claim_id: PMC12663125.c51
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: relapse-free survival
+  object:
+    kind: measured_outcome
+    label: CRIS profile
+  predicate: differs_between
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure 8
+    quote: 1), with similar trends observed for CSS and RFS (Supp. Fig. 8).
+  comparison:
+    type: multi_level
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.0001
+      relation: below
+  notes: Global Kaplan–Meier comparison. Lowest curve in group 4. RFS risk table starts with fewer people than Table 3.
+  claim_id: PMC12663125.c52
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: ordinal CRIS category
+  object:
+    kind: measured_outcome
+    label: relapse-free survival
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Relapse-Free Survivala 1 68/310 (21.9%) 1.00 (ref) 1.00 (ref) <0.001
+  comparison:
+    type: survival
+    comparator:
+      label: increasing category number
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+  notes: Trend P for numeric CRIS. Table provides one trend column.
+  claim_id: PMC12663125.c53
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: CRIS-2 low CRP low immune score
+  object:
+    kind: measured_outcome
+    label: relapse-free survival
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 2 25/73 (34.2%) 1.64 (1.04-2.60) 1.48 (0.92-2.38)
+  comparison:
+    type: survival
+    comparator:
+      label: CRIS-1 low CRP high immune score
+  reported_stats:
+    hazard_ratio: 1.64
+    ci:
+      low: 1.04
+      high: 2.6
+      level: 95
+  notes: Fine–Gray subdistribution hazard for relapse or CRC death. Model 1 interpreted as univariable from Methods.
+  claim_id: PMC12663125.c54
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: CRIS-2 low CRP low immune score
+  object:
+    kind: measured_outcome
+    label: relapse-free survival
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 2 25/73 (34.2%) 1.64 (1.04-2.60) 1.48 (0.92-2.38)
+  comparison:
+    type: survival
+    comparator:
+      label: CRIS-1 low CRP high immune score
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: TNM stage
+    - label: BMI
+    - label: site
+    - label: sidedness
+    - label: adjuvant chemotherapy
+    - label: sampling time
+  reported_stats:
+    hazard_ratio: 1.48
+    ci:
+      low: 0.92
+      high: 2.38
+      level: 95
+  notes: Fine–Gray subdistribution hazard for relapse or CRC death. Adjusted.
+  claim_id: PMC12663125.c55
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: CRIS-3 high CRP high immune score
+  object:
+    kind: measured_outcome
+    label: relapse-free survival
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 3 70/229 (30.6%) 1.65 (1.17-2.28) 1.77 (1.26-2.48)
+  comparison:
+    type: survival
+    comparator:
+      label: CRIS-1 low CRP high immune score
+  reported_stats:
+    hazard_ratio: 1.65
+    ci:
+      low: 1.17
+      high: 2.28
+      level: 95
+  notes: Fine–Gray subdistribution hazard for relapse or CRC death. Model 1 interpreted as univariable from Methods.
+  claim_id: PMC12663125.c56
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: CRIS-3 high CRP high immune score
+  object:
+    kind: measured_outcome
+    label: relapse-free survival
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 3 70/229 (30.6%) 1.65 (1.17-2.28) 1.77 (1.26-2.48)
+  comparison:
+    type: survival
+    comparator:
+      label: CRIS-1 low CRP high immune score
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: TNM stage
+    - label: BMI
+    - label: site
+    - label: sidedness
+    - label: adjuvant chemotherapy
+    - label: sampling time
+  reported_stats:
+    hazard_ratio: 1.77
+    ci:
+      low: 1.26
+      high: 2.48
+      level: 95
+  notes: Fine–Gray subdistribution hazard for relapse or CRC death. Adjusted.
+  claim_id: PMC12663125.c57
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: CRIS-4 high CRP low immune score
+  object:
+    kind: measured_outcome
+    label: relapse-free survival
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 4 36/68 (52.9%) 3.61 (2.41-5.39) 2.08 (1.35-3.19)
+  comparison:
+    type: survival
+    comparator:
+      label: CRIS-1 low CRP high immune score
+  reported_stats:
+    hazard_ratio: 3.61
+    ci:
+      low: 2.41
+      high: 5.39
+      level: 95
+  notes: Fine–Gray subdistribution hazard for relapse or CRC death. Model 1 interpreted as univariable from Methods.
+  claim_id: PMC12663125.c58
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: CRIS-4 high CRP low immune score
+  object:
+    kind: measured_outcome
+    label: relapse-free survival
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 4 36/68 (52.9%) 3.61 (2.41-5.39) 2.08 (1.35-3.19)
+  comparison:
+    type: survival
+    comparator:
+      label: CRIS-1 low CRP high immune score
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: TNM stage
+    - label: BMI
+    - label: site
+    - label: sidedness
+    - label: adjuvant chemotherapy
+    - label: sampling time
+  reported_stats:
+    hazard_ratio: 2.08
+    ci:
+      low: 1.35
+      high: 3.19
+      level: 95
+  notes: Fine–Gray subdistribution hazard for relapse or CRC death. Adjusted.
+  claim_id: PMC12663125.c59
+  context_id: ctx1
+- claim_kind: method_performance
+  backed_by:
+  - e1
+  method:
+    kind: method
+    label: age, TNM stage and CRIS
+  task:
+    label: Ten-year overall survival
+  comparison_outcome: outperforms
+  metrics:
+  - name: c_index
+    higher_is_better: true
+    method_value: 0.75
+    p_value: 0.016
+    uncertainty:
+      ci:
+        low: 0.72
+        high: 0.78
+        level: 95
+    comparator_value: 0.74
+  - name: integrated_brier_score_percent_change
+    higher_is_better: false
+    method_value: -0.5
+    p_value: 0.037
+    unit: percent
+    uncertainty:
+      ci:
+        low: -1
+        high: -0.1
+        level: 95
+  significance: significant
+  evaluation_split: authors_own_data
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table 3
+    quote: Moreover, adding the CRIS profile to prognostic models that included age and TNM stage significantly improved 10
+      year overall model discrimination and calibration, as shown by increased C-indices and lower Integrated Brier Scores
+      (Supp.
+  notes: Reference C-index 95% CI 0.70–0.77. Brier entry is percentage change. Internal analysis only.
+  comparator:
+    kind: method
+    label: age and TNM stage
+  claim_id: PMC12663125.c60
+  context_id: ctx1
+- claim_kind: method_performance
+  backed_by:
+  - e1
+  method:
+    kind: method
+    label: age, TNM stage and CRIS
+  task:
+    label: Ten-year CRC-specific survival
+  comparison_outcome: outperforms
+  metrics:
+  - name: c_index
+    higher_is_better: true
+    method_value: 0.84
+    p_value: 0.049
+    uncertainty:
+      ci:
+        low: 0.81
+        high: 0.87
+        level: 95
+    comparator_value: 0.82
+  - name: integrated_brier_score_percent_change
+    higher_is_better: false
+    method_value: -0.5
+    p_value: 0.013
+    unit: percent
+    uncertainty:
+      ci:
+        low: -1
+        high: -0.1
+        level: 95
+  significance: significant
+  evaluation_split: authors_own_data
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table 3
+    quote: Moreover, adding the CRIS profile to prognostic models that included age and TNM stage significantly improved 10
+      year overall model discrimination and calibration, as shown by increased C-indices and lower Integrated Brier Scores
+      (Supp.
+  notes: Reference C-index 95% CI 0.79–0.86. Brier entry is percentage change. Internal analysis only.
+  comparator:
+    kind: method
+    label: age and TNM stage
+  claim_id: PMC12663125.c61
+  context_id: ctx1
+- claim_kind: method_performance
+  backed_by:
+  - e1
+  method:
+    kind: method
+    label: age, TNM stage and CRIS
+  task:
+    label: Ten-year relapse-free survival
+  comparison_outcome: outperforms
+  metrics:
+  - name: c_index
+    higher_is_better: true
+    method_value: 0.76
+    p_value: 0.014
+    uncertainty:
+      ci:
+        low: 0.72
+        high: 0.79
+        level: 95
+    comparator_value: 0.74
+  - name: integrated_brier_score_percent_change
+    higher_is_better: false
+    method_value: -0.5
+    p_value: 0.039
+    unit: percent
+    uncertainty:
+      ci:
+        low: -1
+        high: -0.1
+        level: 95
+  significance: significant
+  evaluation_split: authors_own_data
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table 3
+    quote: Moreover, adding the CRIS profile to prognostic models that included age and TNM stage significantly improved 10
+      year overall model discrimination and calibration, as shown by increased C-indices and lower Integrated Brier Scores
+      (Supp.
+  notes: Reference C-index 95% CI 0.71–0.78. Brier entry is percentage change. Internal analysis only.
+  comparator:
+    kind: method
+    label: age and TNM stage
+  claim_id: PMC12663125.c62
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: C-reactive protein measurement
+    id: EFO:0004458
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table 2
+    quote: However, for the association between individual poCRP and survival stratified by time of blood collection, poCRP
+      measured 3-6 months after surgery consistently showed no significant associations with survival outcomes (Supp.
+  comparison:
+    type: survival
+    comparator:
+      label: CRP <5 mg/L at 2 weeks to 3 months
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: TNM stage
+  reported_stats:
+    hazard_ratio: 1.53
+    ci:
+      low: 0.96
+      high: 2.43
+      level: 95
+  notes: Cox mortality hazard. High vs low within 2 weeks to 3 months after surgery.
+  claim_id: PMC12663125.c63
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: C-reactive protein measurement
+    id: EFO:0004458
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table 2
+    quote: However, for the association between individual poCRP and survival stratified by time of blood collection, poCRP
+      measured 3-6 months after surgery consistently showed no significant associations with survival outcomes (Supp.
+  comparison:
+    type: survival
+    comparator:
+      label: CRP <5 mg/L at 3–6 months
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: TNM stage
+  reported_stats:
+    hazard_ratio: 1.19
+    ci:
+      low: 0.58
+      high: 2.41
+      level: 95
+  notes: Cox mortality hazard. High vs low within 3–6 months after surgery.
+  claim_id: PMC12663125.c64
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: C-reactive protein measurement
+    id: EFO:0004458
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table 2
+    quote: However, for the association between individual poCRP and survival stratified by time of blood collection, poCRP
+      measured 3-6 months after surgery consistently showed no significant associations with survival outcomes (Supp.
+  comparison:
+    type: survival
+    comparator:
+      label: CRP <5 mg/L at 6–12 months
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: TNM stage
+  reported_stats:
+    hazard_ratio: 1.92
+    ci:
+      low: 1.1
+      high: 3.36
+      level: 95
+  notes: Cox mortality hazard. High vs low within 6–12 months after surgery.
+  claim_id: PMC12663125.c65
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: C-reactive protein measurement
+    id: EFO:0004458
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table 2
+    quote: However, for the association between individual poCRP and survival stratified by time of blood collection, poCRP
+      measured 3-6 months after surgery consistently showed no significant associations with survival outcomes (Supp.
+  comparison:
+    type: survival
+    comparator:
+      label: CRP <5 mg/L at over 12 months
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: TNM stage
+  reported_stats:
+    hazard_ratio: 2.77
+    ci:
+      low: 1.35
+      high: 5.65
+      level: 95
+  notes: Cox mortality hazard. High vs low within over 12 months after surgery.
+  claim_id: PMC12663125.c66
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: CRIS-4 high CRP low immune score
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table 4
+    quote: Subgroup analyses showed even stronger associations in non-metastatic (stage I-III) compared to late-stage patients
+      (Supp.
+  comparison:
+    type: survival
+    comparator:
+      label: CRIS-1 low CRP high immune score in stage IV
+    adjusted_for:
+    - label: sex
+    - label: age
+    - label: adjuvant chemotherapy
+    - label: sampling time
+  reported_stats:
+    hazard_ratio: 2.14
+    ci:
+      low: 1.11
+      high: 4.11
+      level: 95
+  notes: Cox mortality hazard. Stage IV only. Authors report stronger association in nonmetastatic disease but the other column
+    heading says III while title and prose say I–III. No formal heterogeneity test.
+  claim_id: PMC12663125.c67
+  context_id: ctx1
+- backed_by:
+  - e6
+  subject:
+    kind: measured_outcome
+    label: CRIS-4 high CRP low immune score
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table 5
+    quote: Sensitivity analyses limited to patients with blood samples collected 2 weeks-3 months post-surgery showed significant
+      exposure-outcome associations only for RFS (Supp.
+  comparison:
+    type: survival
+    comparator:
+      label: CRIS-1 low CRP high immune score
+  reported_stats:
+    hazard_ratio: 2.35
+    ci:
+      low: 1.21
+      high: 4.53
+      level: 95
+  notes: Cox mortality hazard. Restricted to 2 weeks to 3 months. Only RFS retains significance after adjustment.
+  claim_id: PMC12663125.c68
+  context_id: ctx1
+- backed_by:
+  - e6
+  subject:
+    kind: measured_outcome
+    label: CRIS-4 high CRP low immune score
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table 5
+    quote: Sensitivity analyses limited to patients with blood samples collected 2 weeks-3 months post-surgery showed significant
+      exposure-outcome associations only for RFS (Supp.
+  comparison:
+    type: survival
+    comparator:
+      label: CRIS-1 low CRP high immune score
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: TNM stage
+  reported_stats:
+    hazard_ratio: 1.24
+    ci:
+      low: 0.63
+      high: 2.45
+      level: 95
+  notes: Cox mortality hazard. Restricted to 2 weeks to 3 months. Only RFS retains significance after adjustment.
+  claim_id: PMC12663125.c69
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: C-reactive protein measurement
+    id: EFO:0004458
+  object:
+    kind: measured_outcome
+    label: CRC-specific survival
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table 2
+    quote: However, for the association between individual poCRP and survival stratified by time of blood collection, poCRP
+      measured 3-6 months after surgery consistently showed no significant associations with survival outcomes (Supp.
+  comparison:
+    type: survival
+    comparator:
+      label: CRP <5 mg/L at 2 weeks to 3 months
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: TNM stage
+  reported_stats:
+    hazard_ratio: 1.83
+    ci:
+      low: 1.01
+      high: 3.34
+      level: 95
+  notes: Fine–Gray subdistribution hazard for CRC death. High vs low within 2 weeks to 3 months after surgery.
+  claim_id: PMC12663125.c70
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: C-reactive protein measurement
+    id: EFO:0004458
+  object:
+    kind: measured_outcome
+    label: CRC-specific survival
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table 2
+    quote: However, for the association between individual poCRP and survival stratified by time of blood collection, poCRP
+      measured 3-6 months after surgery consistently showed no significant associations with survival outcomes (Supp.
+  comparison:
+    type: survival
+    comparator:
+      label: CRP <5 mg/L at 3–6 months
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: TNM stage
+  reported_stats:
+    hazard_ratio: 1.47
+    ci:
+      low: 0.6
+      high: 3.58
+      level: 95
+  notes: Fine–Gray subdistribution hazard for CRC death. High vs low within 3–6 months after surgery.
+  claim_id: PMC12663125.c71
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: C-reactive protein measurement
+    id: EFO:0004458
+  object:
+    kind: measured_outcome
+    label: CRC-specific survival
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table 2
+    quote: However, for the association between individual poCRP and survival stratified by time of blood collection, poCRP
+      measured 3-6 months after surgery consistently showed no significant associations with survival outcomes (Supp.
+  comparison:
+    type: survival
+    comparator:
+      label: CRP <5 mg/L at 6–12 months
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: TNM stage
+  reported_stats:
+    hazard_ratio: 1.49
+    ci:
+      low: 0.71
+      high: 3.11
+      level: 95
+  notes: Fine–Gray subdistribution hazard for CRC death. High vs low within 6–12 months after surgery.
+  claim_id: PMC12663125.c72
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: C-reactive protein measurement
+    id: EFO:0004458
+  object:
+    kind: measured_outcome
+    label: CRC-specific survival
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table 2
+    quote: However, for the association between individual poCRP and survival stratified by time of blood collection, poCRP
+      measured 3-6 months after surgery consistently showed no significant associations with survival outcomes (Supp.
+  comparison:
+    type: survival
+    comparator:
+      label: CRP <5 mg/L at over 12 months
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: TNM stage
+  reported_stats:
+    hazard_ratio: 4.35
+    ci:
+      low: 1.87
+      high: 10.15
+      level: 95
+  notes: Fine–Gray subdistribution hazard for CRC death. High vs low within over 12 months after surgery.
+  claim_id: PMC12663125.c73
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: CRIS-4 high CRP low immune score
+  object:
+    kind: measured_outcome
+    label: CRC-specific survival
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table 4
+    quote: Subgroup analyses showed even stronger associations in non-metastatic (stage I-III) compared to late-stage patients
+      (Supp.
+  comparison:
+    type: survival
+    comparator:
+      label: CRIS-1 low CRP high immune score in stage IV
+    adjusted_for:
+    - label: sex
+    - label: age
+    - label: adjuvant chemotherapy
+    - label: sampling time
+  reported_stats:
+    hazard_ratio: 1.9
+    ci:
+      low: 0.96
+      high: 3.75
+      level: 95
+  notes: Fine–Gray subdistribution hazard for CRC death. Stage IV only. Authors report stronger association in nonmetastatic
+    disease but the other column heading says III while title and prose say I–III. No formal heterogeneity test.
+  claim_id: PMC12663125.c74
+  context_id: ctx1
+- backed_by:
+  - e6
+  subject:
+    kind: measured_outcome
+    label: CRIS-4 high CRP low immune score
+  object:
+    kind: measured_outcome
+    label: CRC-specific survival
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table 5
+    quote: Sensitivity analyses limited to patients with blood samples collected 2 weeks-3 months post-surgery showed significant
+      exposure-outcome associations only for RFS (Supp.
+  comparison:
+    type: survival
+    comparator:
+      label: CRIS-1 low CRP high immune score
+  reported_stats:
+    hazard_ratio: 4.03
+    ci:
+      low: 1.79
+      high: 9.07
+      level: 95
+  notes: Fine–Gray subdistribution hazard for CRC death. Restricted to 2 weeks to 3 months. Only RFS retains significance
+    after adjustment.
+  claim_id: PMC12663125.c75
+  context_id: ctx1
+- backed_by:
+  - e6
+  subject:
+    kind: measured_outcome
+    label: CRIS-4 high CRP low immune score
+  object:
+    kind: measured_outcome
+    label: CRC-specific survival
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table 5
+    quote: Sensitivity analyses limited to patients with blood samples collected 2 weeks-3 months post-surgery showed significant
+      exposure-outcome associations only for RFS (Supp.
+  comparison:
+    type: survival
+    comparator:
+      label: CRIS-1 low CRP high immune score
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: TNM stage
+  reported_stats:
+    hazard_ratio: 1.78
+    ci:
+      low: 0.76
+      high: 4.16
+      level: 95
+  notes: Fine–Gray subdistribution hazard for CRC death. Restricted to 2 weeks to 3 months. Only RFS retains significance
+    after adjustment.
+  claim_id: PMC12663125.c76
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: C-reactive protein measurement
+    id: EFO:0004458
+  object:
+    kind: measured_outcome
+    label: relapse-free survival
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table 2
+    quote: However, for the association between individual poCRP and survival stratified by time of blood collection, poCRP
+      measured 3-6 months after surgery consistently showed no significant associations with survival outcomes (Supp.
+  comparison:
+    type: survival
+    comparator:
+      label: CRP <5 mg/L at 2 weeks to 3 months
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: TNM stage
+  reported_stats:
+    hazard_ratio: 1.87
+    ci:
+      low: 1.13
+      high: 3.1
+      level: 95
+  notes: Fine–Gray subdistribution hazard for relapse or CRC death. High vs low within 2 weeks to 3 months after surgery.
+  claim_id: PMC12663125.c77
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: C-reactive protein measurement
+    id: EFO:0004458
+  object:
+    kind: measured_outcome
+    label: relapse-free survival
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table 2
+    quote: However, for the association between individual poCRP and survival stratified by time of blood collection, poCRP
+      measured 3-6 months after surgery consistently showed no significant associations with survival outcomes (Supp.
+  comparison:
+    type: survival
+    comparator:
+      label: CRP <5 mg/L at 3–6 months
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: TNM stage
+  reported_stats:
+    hazard_ratio: 1.41
+    ci:
+      low: 0.7
+      high: 2.85
+      level: 95
+  notes: Fine–Gray subdistribution hazard for relapse or CRC death. High vs low within 3–6 months after surgery.
+  claim_id: PMC12663125.c78
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: C-reactive protein measurement
+    id: EFO:0004458
+  object:
+    kind: measured_outcome
+    label: relapse-free survival
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table 2
+    quote: However, for the association between individual poCRP and survival stratified by time of blood collection, poCRP
+      measured 3-6 months after surgery consistently showed no significant associations with survival outcomes (Supp.
+  comparison:
+    type: survival
+    comparator:
+      label: CRP <5 mg/L at 6–12 months
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: TNM stage
+  reported_stats:
+    hazard_ratio: 1.53
+    ci:
+      low: 0.86
+      high: 2.72
+      level: 95
+  notes: Fine–Gray subdistribution hazard for relapse or CRC death. High vs low within 6–12 months after surgery.
+  claim_id: PMC12663125.c79
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: C-reactive protein measurement
+    id: EFO:0004458
+  object:
+    kind: measured_outcome
+    label: relapse-free survival
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table 2
+    quote: However, for the association between individual poCRP and survival stratified by time of blood collection, poCRP
+      measured 3-6 months after surgery consistently showed no significant associations with survival outcomes (Supp.
+  comparison:
+    type: survival
+    comparator:
+      label: CRP <5 mg/L at over 12 months
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: TNM stage
+  reported_stats:
+    hazard_ratio: 1.88
+    ci:
+      low: 0.97
+      high: 3.63
+      level: 95
+  notes: Fine–Gray subdistribution hazard for relapse or CRC death. High vs low within over 12 months after surgery.
+  claim_id: PMC12663125.c80
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: CRIS-4 high CRP low immune score
+  object:
+    kind: measured_outcome
+    label: relapse-free survival
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table 4
+    quote: Subgroup analyses showed even stronger associations in non-metastatic (stage I-III) compared to late-stage patients
+      (Supp.
+  comparison:
+    type: survival
+    comparator:
+      label: CRIS-1 low CRP high immune score in stage IV
+    adjusted_for:
+    - label: sex
+    - label: age
+    - label: adjuvant chemotherapy
+    - label: sampling time
+  reported_stats:
+    hazard_ratio: 1.85
+    ci:
+      low: 0.98
+      high: 3.51
+      level: 95
+  notes: Fine–Gray subdistribution hazard for relapse or CRC death. Stage IV only. Authors report stronger association in
+    nonmetastatic disease but the other column heading says III while title and prose say I–III. No formal heterogeneity test.
+  claim_id: PMC12663125.c81
+  context_id: ctx1
+- backed_by:
+  - e6
+  subject:
+    kind: measured_outcome
+    label: CRIS-4 high CRP low immune score
+  object:
+    kind: measured_outcome
+    label: relapse-free survival
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table 5
+    quote: Sensitivity analyses limited to patients with blood samples collected 2 weeks-3 months post-surgery showed significant
+      exposure-outcome associations only for RFS (Supp.
+  comparison:
+    type: survival
+    comparator:
+      label: CRIS-1 low CRP high immune score
+  reported_stats:
+    hazard_ratio: 4.24
+    ci:
+      low: 2.13
+      high: 8.43
+      level: 95
+  notes: Fine–Gray subdistribution hazard for relapse or CRC death. Restricted to 2 weeks to 3 months. Only RFS retains significance
+    after adjustment.
+  claim_id: PMC12663125.c82
+  context_id: ctx1
+- backed_by:
+  - e6
+  subject:
+    kind: measured_outcome
+    label: CRIS-4 high CRP low immune score
+  object:
+    kind: measured_outcome
+    label: relapse-free survival
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table 5
+    quote: Sensitivity analyses limited to patients with blood samples collected 2 weeks-3 months post-surgery showed significant
+      exposure-outcome associations only for RFS (Supp.
+  comparison:
+    type: survival
+    comparator:
+      label: CRIS-1 low CRP high immune score
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: TNM stage
+  reported_stats:
+    hazard_ratio: 2.57
+    ci:
+      low: 1.25
+      high: 5.28
+      level: 95
+  notes: Fine–Gray subdistribution hazard for relapse or CRC death. Restricted to 2 weeks to 3 months. Only RFS retains significance
+    after adjustment.
+  claim_id: PMC12663125.c83
+  context_id: ctx1
+- backed_by:
+  - e6
+  subject:
+    kind: measured_outcome
+    label: CRIS-3 high CRP high immune score
+  object:
+    kind: measured_outcome
+    label: relapse-free survival
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table 5
+    quote: Sensitivity analyses limited to patients with blood samples collected 2 weeks-3 months post-surgery showed significant
+      exposure-outcome associations only for RFS (Supp.
+  comparison:
+    type: survival
+    comparator:
+      label: CRIS-1 low CRP high immune score
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: TNM stage
+  reported_stats:
+    hazard_ratio: 1.92
+    ci:
+      low: 1.04
+      high: 3.54
+      level: 95
+  notes: Fine–Gray subdistribution hazard for relapse or CRC death. Early draws only.
+  claim_id: PMC12663125.c84
+  context_id: ctx1
+- backed_by:
+  - e3
+  subject:
+    kind: measured_outcome
+    label: CRIS-2 low CRP low immune score
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: 2 1.05 (0.24-4.51) 1.15 (0.31-4.35) 2.13 (0.76-5.99)
+  comparison:
+    type: survival
+    comparator:
+      label: CRIS-1 low CRP high immune score
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: TNM stage
+    - label: BMI
+  reported_stats:
+    hazard_ratio: 1.05
+    ci:
+      low: 0.24
+      high: 4.51
+      level: 95
+  notes: Cox mortality hazard. Draw before chemotherapy. Exploratory, distinct patients by time. Single measurement and no
+    complication adjustment.
+  claim_id: PMC12663125.c85
+  context_id: ctx2
+- backed_by:
+  - e4
+  subject:
+    kind: measured_outcome
+    label: CRIS-2 low CRP low immune score
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: 2 1.05 (0.24-4.51) 1.15 (0.31-4.35) 2.13 (0.76-5.99)
+  comparison:
+    type: survival
+    comparator:
+      label: CRIS-1 low CRP high immune score
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: TNM stage
+    - label: BMI
+  reported_stats:
+    hazard_ratio: 1.15
+    ci:
+      low: 0.31
+      high: 4.35
+      level: 95
+  notes: Cox mortality hazard. Draw during chemotherapy. Exploratory, distinct patients by time. Single measurement and no
+    complication adjustment.
+  claim_id: PMC12663125.c86
+  context_id: ctx2
+- backed_by:
+  - e5
+  subject:
+    kind: measured_outcome
+    label: CRIS-2 low CRP low immune score
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: 2 1.05 (0.24-4.51) 1.15 (0.31-4.35) 2.13 (0.76-5.99)
+  comparison:
+    type: survival
+    comparator:
+      label: CRIS-1 low CRP high immune score
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: TNM stage
+    - label: BMI
+  reported_stats:
+    hazard_ratio: 2.13
+    ci:
+      low: 0.76
+      high: 5.99
+      level: 95
+  notes: Cox mortality hazard. Draw after chemotherapy. Exploratory, distinct patients by time. Single measurement and no
+    complication adjustment.
+  claim_id: PMC12663125.c87
+  context_id: ctx2
+- backed_by:
+  - e3
+  subject:
+    kind: measured_outcome
+    label: CRIS-3 high CRP high immune score
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: 3 1.45 (0.58-3.67) 1.42 (0.64-3.17) 3.27 (1.27-8.41)
+  comparison:
+    type: survival
+    comparator:
+      label: CRIS-1 low CRP high immune score
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: TNM stage
+    - label: BMI
+  reported_stats:
+    hazard_ratio: 1.45
+    ci:
+      low: 0.58
+      high: 3.67
+      level: 95
+  notes: Cox mortality hazard. Draw before chemotherapy. Exploratory, distinct patients by time. Single measurement and no
+    complication adjustment.
+  claim_id: PMC12663125.c88
+  context_id: ctx2
+- backed_by:
+  - e4
+  subject:
+    kind: measured_outcome
+    label: CRIS-3 high CRP high immune score
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: 3 1.45 (0.58-3.67) 1.42 (0.64-3.17) 3.27 (1.27-8.41)
+  comparison:
+    type: survival
+    comparator:
+      label: CRIS-1 low CRP high immune score
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: TNM stage
+    - label: BMI
+  reported_stats:
+    hazard_ratio: 1.42
+    ci:
+      low: 0.64
+      high: 3.17
+      level: 95
+  notes: Cox mortality hazard. Draw during chemotherapy. Exploratory, distinct patients by time. Single measurement and no
+    complication adjustment.
+  claim_id: PMC12663125.c89
+  context_id: ctx2
+- backed_by:
+  - e5
+  subject:
+    kind: measured_outcome
+    label: CRIS-3 high CRP high immune score
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: 3 1.45 (0.58-3.67) 1.42 (0.64-3.17) 3.27 (1.27-8.41)
+  comparison:
+    type: survival
+    comparator:
+      label: CRIS-1 low CRP high immune score
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: TNM stage
+    - label: BMI
+  reported_stats:
+    hazard_ratio: 3.27
+    ci:
+      low: 1.27
+      high: 8.41
+      level: 95
+  notes: Cox mortality hazard. Draw after chemotherapy. Exploratory, distinct patients by time. Single measurement and no
+    complication adjustment.
+  claim_id: PMC12663125.c90
+  context_id: ctx2
+- backed_by:
+  - e3
+  subject:
+    kind: measured_outcome
+    label: CRIS-4 high CRP low immune score
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: 4 1.88 (0.70-5.01) 2.02 (0.63-6.49) 4.17 (1.39-12.50)
+  comparison:
+    type: survival
+    comparator:
+      label: CRIS-1 low CRP high immune score
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: TNM stage
+    - label: BMI
+  reported_stats:
+    hazard_ratio: 1.88
+    ci:
+      low: 0.7
+      high: 5.01
+      level: 95
+  notes: Cox mortality hazard. Draw before chemotherapy. Exploratory, distinct patients by time. Single measurement and no
+    complication adjustment.
+  claim_id: PMC12663125.c91
+  context_id: ctx2
+- backed_by:
+  - e4
+  subject:
+    kind: measured_outcome
+    label: CRIS-4 high CRP low immune score
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: 4 1.88 (0.70-5.01) 2.02 (0.63-6.49) 4.17 (1.39-12.50)
+  comparison:
+    type: survival
+    comparator:
+      label: CRIS-1 low CRP high immune score
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: TNM stage
+    - label: BMI
+  reported_stats:
+    hazard_ratio: 2.02
+    ci:
+      low: 0.63
+      high: 6.49
+      level: 95
+  notes: Cox mortality hazard. Draw during chemotherapy. Exploratory, distinct patients by time. Single measurement and no
+    complication adjustment.
+  claim_id: PMC12663125.c92
+  context_id: ctx2
+- backed_by:
+  - e5
+  subject:
+    kind: measured_outcome
+    label: CRIS-4 high CRP low immune score
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: 4 1.88 (0.70-5.01) 2.02 (0.63-6.49) 4.17 (1.39-12.50)
+  comparison:
+    type: survival
+    comparator:
+      label: CRIS-1 low CRP high immune score
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: TNM stage
+    - label: BMI
+  reported_stats:
+    hazard_ratio: 4.17
+    ci:
+      low: 1.39
+      high: 12.5
+      level: 95
+  notes: Cox mortality hazard. Draw after chemotherapy. Exploratory, distinct patients by time. Single measurement and no
+    complication adjustment.
+  claim_id: PMC12663125.c93
+  context_id: ctx2
+- backed_by:
+  - e3
+  subject:
+    kind: measured_outcome
+    label: CRIS-2 low CRP low immune score
+  object:
+    kind: measured_outcome
+    label: CRC-specific survival
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: 2 1.19 (0.26-5.01) 3.05 (0.72-12.98) 2.40 (0.67-8.54)
+  comparison:
+    type: survival
+    comparator:
+      label: CRIS-1 low CRP high immune score
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: TNM stage
+    - label: BMI
+  reported_stats:
+    hazard_ratio: 1.19
+    ci:
+      low: 0.26
+      high: 5.01
+      level: 95
+  notes: Fine–Gray subdistribution hazard for CRC death. Draw before chemotherapy. Exploratory, distinct patients by time.
+    Single measurement and no complication adjustment.
+  claim_id: PMC12663125.c94
+  context_id: ctx2
+- backed_by:
+  - e4
+  subject:
+    kind: measured_outcome
+    label: CRIS-2 low CRP low immune score
+  object:
+    kind: measured_outcome
+    label: CRC-specific survival
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: 2 1.19 (0.26-5.01) 3.05 (0.72-12.98) 2.40 (0.67-8.54)
+  comparison:
+    type: survival
+    comparator:
+      label: CRIS-1 low CRP high immune score
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: TNM stage
+    - label: BMI
+  reported_stats:
+    hazard_ratio: 3.05
+    ci:
+      low: 0.72
+      high: 12.98
+      level: 95
+  notes: Fine–Gray subdistribution hazard for CRC death. Draw during chemotherapy. Exploratory, distinct patients by time.
+    Single measurement and no complication adjustment.
+  claim_id: PMC12663125.c95
+  context_id: ctx2
+- backed_by:
+  - e5
+  subject:
+    kind: measured_outcome
+    label: CRIS-2 low CRP low immune score
+  object:
+    kind: measured_outcome
+    label: CRC-specific survival
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: 2 1.19 (0.26-5.01) 3.05 (0.72-12.98) 2.40 (0.67-8.54)
+  comparison:
+    type: survival
+    comparator:
+      label: CRIS-1 low CRP high immune score
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: TNM stage
+    - label: BMI
+  reported_stats:
+    hazard_ratio: 2.4
+    ci:
+      low: 0.67
+      high: 8.54
+      level: 95
+  notes: Fine–Gray subdistribution hazard for CRC death. Draw after chemotherapy. Exploratory, distinct patients by time.
+    Single measurement and no complication adjustment.
+  claim_id: PMC12663125.c96
+  context_id: ctx2
+- backed_by:
+  - e3
+  subject:
+    kind: measured_outcome
+    label: CRIS-3 high CRP high immune score
+  object:
+    kind: measured_outcome
+    label: CRC-specific survival
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: 3 1.49 (0.53-4.21) 1.85 (0.72-4.79) 5.25 (1.68-16.38)
+  comparison:
+    type: survival
+    comparator:
+      label: CRIS-1 low CRP high immune score
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: TNM stage
+    - label: BMI
+  reported_stats:
+    hazard_ratio: 1.49
+    ci:
+      low: 0.53
+      high: 4.21
+      level: 95
+  notes: Fine–Gray subdistribution hazard for CRC death. Draw before chemotherapy. Exploratory, distinct patients by time.
+    Single measurement and no complication adjustment.
+  claim_id: PMC12663125.c97
+  context_id: ctx2
+- backed_by:
+  - e4
+  subject:
+    kind: measured_outcome
+    label: CRIS-3 high CRP high immune score
+  object:
+    kind: measured_outcome
+    label: CRC-specific survival
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: 3 1.49 (0.53-4.21) 1.85 (0.72-4.79) 5.25 (1.68-16.38)
+  comparison:
+    type: survival
+    comparator:
+      label: CRIS-1 low CRP high immune score
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: TNM stage
+    - label: BMI
+  reported_stats:
+    hazard_ratio: 1.85
+    ci:
+      low: 0.72
+      high: 4.79
+      level: 95
+  notes: Fine–Gray subdistribution hazard for CRC death. Draw during chemotherapy. Exploratory, distinct patients by time.
+    Single measurement and no complication adjustment.
+  claim_id: PMC12663125.c98
+  context_id: ctx2
+- backed_by:
+  - e5
+  subject:
+    kind: measured_outcome
+    label: CRIS-3 high CRP high immune score
+  object:
+    kind: measured_outcome
+    label: CRC-specific survival
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: 3 1.49 (0.53-4.21) 1.85 (0.72-4.79) 5.25 (1.68-16.38)
+  comparison:
+    type: survival
+    comparator:
+      label: CRIS-1 low CRP high immune score
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: TNM stage
+    - label: BMI
+  reported_stats:
+    hazard_ratio: 5.25
+    ci:
+      low: 1.68
+      high: 16.38
+      level: 95
+  notes: Fine–Gray subdistribution hazard for CRC death. Draw after chemotherapy. Exploratory, distinct patients by time.
+    Single measurement and no complication adjustment.
+  claim_id: PMC12663125.c99
+  context_id: ctx2
+- backed_by:
+  - e3
+  subject:
+    kind: measured_outcome
+    label: CRIS-4 high CRP low immune score
+  object:
+    kind: measured_outcome
+    label: CRC-specific survival
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: 4 1.65 (0.54-5.08) 2.27 (0.64-8.04) 6.62 (1.84-23.79)
+  comparison:
+    type: survival
+    comparator:
+      label: CRIS-1 low CRP high immune score
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: TNM stage
+    - label: BMI
+  reported_stats:
+    hazard_ratio: 1.65
+    ci:
+      low: 0.54
+      high: 5.08
+      level: 95
+  notes: Fine–Gray subdistribution hazard for CRC death. Draw before chemotherapy. Exploratory, distinct patients by time.
+    Single measurement and no complication adjustment.
+  claim_id: PMC12663125.c100
+  context_id: ctx2
+- backed_by:
+  - e4
+  subject:
+    kind: measured_outcome
+    label: CRIS-4 high CRP low immune score
+  object:
+    kind: measured_outcome
+    label: CRC-specific survival
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: 4 1.65 (0.54-5.08) 2.27 (0.64-8.04) 6.62 (1.84-23.79)
+  comparison:
+    type: survival
+    comparator:
+      label: CRIS-1 low CRP high immune score
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: TNM stage
+    - label: BMI
+  reported_stats:
+    hazard_ratio: 2.27
+    ci:
+      low: 0.64
+      high: 8.04
+      level: 95
+  notes: Fine–Gray subdistribution hazard for CRC death. Draw during chemotherapy. Exploratory, distinct patients by time.
+    Single measurement and no complication adjustment.
+  claim_id: PMC12663125.c101
+  context_id: ctx2
+- backed_by:
+  - e5
+  subject:
+    kind: measured_outcome
+    label: CRIS-4 high CRP low immune score
+  object:
+    kind: measured_outcome
+    label: CRC-specific survival
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: 4 1.65 (0.54-5.08) 2.27 (0.64-8.04) 6.62 (1.84-23.79)
+  comparison:
+    type: survival
+    comparator:
+      label: CRIS-1 low CRP high immune score
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: TNM stage
+    - label: BMI
+  reported_stats:
+    hazard_ratio: 6.62
+    ci:
+      low: 1.84
+      high: 23.79
+      level: 95
+  notes: Fine–Gray subdistribution hazard for CRC death. Draw after chemotherapy. Exploratory, distinct patients by time.
+    Single measurement and no complication adjustment.
+  claim_id: PMC12663125.c102
+  context_id: ctx2
+- backed_by:
+  - e3
+  subject:
+    kind: measured_outcome
+    label: CRIS-2 low CRP low immune score
+  object:
+    kind: measured_outcome
+    label: relapse-free survival
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: 2 0.76 (0.20-2.90) 2.21 (0.66-7.34) 2.67 (1.06-6.73)
+  comparison:
+    type: survival
+    comparator:
+      label: CRIS-1 low CRP high immune score
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: TNM stage
+    - label: BMI
+  reported_stats:
+    hazard_ratio: 0.76
+    ci:
+      low: 0.2
+      high: 2.9
+      level: 95
+  notes: Fine–Gray subdistribution hazard for relapse or CRC death. Draw before chemotherapy. Exploratory, distinct patients
+    by time. Single measurement and no complication adjustment.
+  claim_id: PMC12663125.c103
+  context_id: ctx2
+- backed_by:
+  - e4
+  subject:
+    kind: measured_outcome
+    label: CRIS-2 low CRP low immune score
+  object:
+    kind: measured_outcome
+    label: relapse-free survival
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: 2 0.76 (0.20-2.90) 2.21 (0.66-7.34) 2.67 (1.06-6.73)
+  comparison:
+    type: survival
+    comparator:
+      label: CRIS-1 low CRP high immune score
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: TNM stage
+    - label: BMI
+  reported_stats:
+    hazard_ratio: 2.21
+    ci:
+      low: 0.66
+      high: 7.34
+      level: 95
+  notes: Fine–Gray subdistribution hazard for relapse or CRC death. Draw during chemotherapy. Exploratory, distinct patients
+    by time. Single measurement and no complication adjustment.
+  claim_id: PMC12663125.c104
+  context_id: ctx2
+- backed_by:
+  - e5
+  subject:
+    kind: measured_outcome
+    label: CRIS-2 low CRP low immune score
+  object:
+    kind: measured_outcome
+    label: relapse-free survival
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: 2 0.76 (0.20-2.90) 2.21 (0.66-7.34) 2.67 (1.06-6.73)
+  comparison:
+    type: survival
+    comparator:
+      label: CRIS-1 low CRP high immune score
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: TNM stage
+    - label: BMI
+  reported_stats:
+    hazard_ratio: 2.67
+    ci:
+      low: 1.06
+      high: 6.73
+      level: 95
+  notes: Fine–Gray subdistribution hazard for relapse or CRC death. Draw after chemotherapy. Exploratory, distinct patients
+    by time. Single measurement and no complication adjustment.
+  claim_id: PMC12663125.c105
+  context_id: ctx2
+- backed_by:
+  - e3
+  subject:
+    kind: measured_outcome
+    label: CRIS-3 high CRP high immune score
+  object:
+    kind: measured_outcome
+    label: relapse-free survival
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: 3 0.93 (0.45-1.90) 1.80 (0.81-3.99) 3.42 (1.48-7.93)
+  comparison:
+    type: survival
+    comparator:
+      label: CRIS-1 low CRP high immune score
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: TNM stage
+    - label: BMI
+  reported_stats:
+    hazard_ratio: 0.93
+    ci:
+      low: 0.45
+      high: 1.9
+      level: 95
+  notes: Fine–Gray subdistribution hazard for relapse or CRC death. Draw before chemotherapy. Exploratory, distinct patients
+    by time. Single measurement and no complication adjustment.
+  claim_id: PMC12663125.c106
+  context_id: ctx2
+- backed_by:
+  - e4
+  subject:
+    kind: measured_outcome
+    label: CRIS-3 high CRP high immune score
+  object:
+    kind: measured_outcome
+    label: relapse-free survival
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: 3 0.93 (0.45-1.90) 1.80 (0.81-3.99) 3.42 (1.48-7.93)
+  comparison:
+    type: survival
+    comparator:
+      label: CRIS-1 low CRP high immune score
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: TNM stage
+    - label: BMI
+  reported_stats:
+    hazard_ratio: 1.8
+    ci:
+      low: 0.81
+      high: 3.99
+      level: 95
+  notes: Fine–Gray subdistribution hazard for relapse or CRC death. Draw during chemotherapy. Exploratory, distinct patients
+    by time. Single measurement and no complication adjustment.
+  claim_id: PMC12663125.c107
+  context_id: ctx2
+- backed_by:
+  - e5
+  subject:
+    kind: measured_outcome
+    label: CRIS-3 high CRP high immune score
+  object:
+    kind: measured_outcome
+    label: relapse-free survival
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: 3 0.93 (0.45-1.90) 1.80 (0.81-3.99) 3.42 (1.48-7.93)
+  comparison:
+    type: survival
+    comparator:
+      label: CRIS-1 low CRP high immune score
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: TNM stage
+    - label: BMI
+  reported_stats:
+    hazard_ratio: 3.42
+    ci:
+      low: 1.48
+      high: 7.93
+      level: 95
+  notes: Fine–Gray subdistribution hazard for relapse or CRC death. Draw after chemotherapy. Exploratory, distinct patients
+    by time. Single measurement and no complication adjustment.
+  claim_id: PMC12663125.c108
+  context_id: ctx2
+- backed_by:
+  - e3
+  subject:
+    kind: measured_outcome
+    label: CRIS-4 high CRP low immune score
+  object:
+    kind: measured_outcome
+    label: relapse-free survival
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: 4 1.50 (0.69-3.28) 1.82 (0.64-5.16) 3.82 (1.37-10.72)
+  comparison:
+    type: survival
+    comparator:
+      label: CRIS-1 low CRP high immune score
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: TNM stage
+    - label: BMI
+  reported_stats:
+    hazard_ratio: 1.5
+    ci:
+      low: 0.69
+      high: 3.28
+      level: 95
+  notes: Fine–Gray subdistribution hazard for relapse or CRC death. Draw before chemotherapy. Exploratory, distinct patients
+    by time. Single measurement and no complication adjustment.
+  claim_id: PMC12663125.c109
+  context_id: ctx2
+- backed_by:
+  - e4
+  subject:
+    kind: measured_outcome
+    label: CRIS-4 high CRP low immune score
+  object:
+    kind: measured_outcome
+    label: relapse-free survival
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: 4 1.50 (0.69-3.28) 1.82 (0.64-5.16) 3.82 (1.37-10.72)
+  comparison:
+    type: survival
+    comparator:
+      label: CRIS-1 low CRP high immune score
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: TNM stage
+    - label: BMI
+  reported_stats:
+    hazard_ratio: 1.82
+    ci:
+      low: 0.64
+      high: 5.16
+      level: 95
+  notes: Fine–Gray subdistribution hazard for relapse or CRC death. Draw during chemotherapy. Exploratory, distinct patients
+    by time. Single measurement and no complication adjustment.
+  claim_id: PMC12663125.c110
+  context_id: ctx2
+- backed_by:
+  - e5
+  subject:
+    kind: measured_outcome
+    label: CRIS-4 high CRP low immune score
+  object:
+    kind: measured_outcome
+    label: relapse-free survival
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: 4 1.50 (0.69-3.28) 1.82 (0.64-5.16) 3.82 (1.37-10.72)
+  comparison:
+    type: survival
+    comparator:
+      label: CRIS-1 low CRP high immune score
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: TNM stage
+    - label: BMI
+  reported_stats:
+    hazard_ratio: 3.82
+    ci:
+      low: 1.37
+      high: 10.72
+      level: 95
+  notes: Fine–Gray subdistribution hazard for relapse or CRC death. Draw after chemotherapy. Exploratory, distinct patients
+    by time. Single measurement and no complication adjustment.
+  claim_id: PMC12663125.c111
+  context_id: ctx2
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: C-reactive protein measurement
+    id: EFO:0004458
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: predicts
+  direction: not_stated
+  claim_type: open_question
+  asserted_strength: associational
+  author_certainty: speculated
+  rests_on: text
+  locator:
+    section: Discussion
+    quote: Future studies should validate our findings, as well as establish the optimal time and cut-off for poCRP assessment
+      in non-metastatic CRC patients receiving adjuvant therapy. In addition, the prognostic value should be evaluated in
+      comparison and in combination with other established liquid biopsy-based prognostic biomarkers such as circulating tumor
+      DNA and cell-free DNA.
+  notes: What postoperative CRP timing and cutoff best inform prognosis in nonmetastatic patients receiving adjuvant treatment?
+    Authors call for validation and comparison with circulating DNA markers.
+  claim_id: PMC12663125.c112
+  context_id: ctx1
+discrepancies:
+- discrepancy_id: d1
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+      figure_or_table: Table 1
+    quote: Death Events 214 (31.5%)
+  - locator:
+      section: Results
+      figure_or_table: Table 3
+    read_from_figure: true
+    quote: Death counts 70, 22, 83 and 37 sum to 212.
+  claim_ids:
+  - PMC12663125.c01
+- discrepancy_id: d2
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: CRIS subtyping showed that CRIS-1 to 3 was largely dominated by non-metastatic patients (stage I-III), while CRIS-4
+      predominated in stage IV patients (Supp.
+  - locator:
+      section: Results
+      figure_or_table: Supplementary Figure 6
+    read_from_figure: true
+    quote: Stage IV section counts are 28, 10, 27, 21 for CRIS groups 1 to 4.
+  claim_ids:
+  - PMC12663125.c08
+- discrepancy_id: d3
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: Subgroup analyses showed even stronger associations in non-metastatic (stage I-III) compared to late-stage patients
+      (Supp.
+  - locator:
+      section: Results
+      figure_or_table: Supplementary Table 4
+    read_from_figure: true
+    quote: The comparison column heading says stage III while the title specifies I–III.
+  claim_ids:
+  - PMC12663125.c67
+  - PMC12663125.c74
+  - PMC12663125.c81

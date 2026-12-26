@@ -1,0 +1,59 @@
+schema_version: '0.4'
+paper_id: PMC9844641
+models: []
+contexts:
+- context_id: ctx1
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  model_system: human_in_vivo
+  sex: mixed
+  age_or_stage: adult
+  strain_or_population: Swedish CRCBaSe 2007–2016, curative-intent surgery for stage I–III primary CRC, age 18–85.
+    Through 2017, six-year cap unless specified. Low-dose aspirin 75 or 160 mg dispensed for ≥180 days in qualifying
+    episode, prior year for baseline. Dispensing does not establish adherence.
+  disease_state:
+    kind: disease
+    label: colorectal cancer
+    id: MONDO:0005575
+- context_id: ctx2
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  model_system: human_in_vivo
+  sex: mixed
+  age_or_stage: adult
+  strain_or_population: Swedish population comparators without CRC at index, matched on birth year and sex. Index-date
+    exposure defined as for surgical cases.
+  disease_state: null
+experiments:
+- experiment_id: e1
+  locator: Tables 1–2 and Figures 1–2, surgery onward
+  assay: UNRESOLVED:linked Swedish prescription, cancer and death registers
+  design: retrospective_cohort
+  context_id: ctx1
+  reported_n: 32195
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  datasets:
+  - use: reused
+    described_as: CRCBaSe Sweden, national registry linkage
+    source_kind: consortium
+    locatable: false
+- experiment_id: e2
+  locator: Supplementary Table 4 and Figure 1, population comparators
+  assay: UNRESOLVED:linked Swedish prescription, cancer and death registers
+  design: retrospective_cohort
+  context_id: ctx2
+  reported_n: 193165
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  datasets:
+  - use: reused
+    described_as: CRCBaSe Sweden, national registry linkage
+    source_kind: consortium
+    locatable: false

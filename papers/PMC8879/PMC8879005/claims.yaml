@@ -1,0 +1,2836 @@
+schema_version: '0.4'
+paper_id: PMC8879005
+claims:
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: alcohol use
+  object:
+    kind: exposure
+    label: prediagnostic former or current smoking
+  predicate: differs_between
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: No 13,821 (73.45) 10,817 (86.23) 3004 (47.90) <0.0001 Yes 4995 (26.55) 1727 (13.77) 3268 (52.10)
+  comparison:
+    type: two_group
+    comparator:
+      label: never smoking
+  reported_stats:
+    smoker_pct: 52.1
+    never_pct: 13.77
+    p_value:
+      value: 0.0001
+      relation: below
+  notes: Matched cohort, other listed characteristics balanced by chi-square.
+  claim_id: PMC8879005.c01
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: mortality
+    id: EFO:0004352
+  object:
+    kind: exposure
+    label: prediagnostic former or current smoking
+  predicate: differs_between
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Death, n (%) 5384 (28.61) 3495 (27.86) 1889 (30.12) 0.0012
+  comparison:
+    type: two_group
+    comparator:
+      label: never smoking
+  reported_stats:
+    numerator: 1889
+    denominator: 6272
+    reference_deaths: 3495
+    reference_total: 12544
+    p_value: 0.0012
+  notes: Observed deaths, follow-up duration not incorporated.
+  claim_id: PMC8879005.c02
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: exposure
+    label: prediagnostic former or current smoking
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2
+    quote: As illustrated in Figure 2, a significant difference was found in the mortality risk of CRC between the smoking
+      and nonsmoking groups (log-rank test p = 0.0001).
+  comparison:
+    type: survival
+    comparator:
+      label: never smoking
+  reported_stats:
+    p_value: 0.0001
+  notes: Kaplan–Meier log-rank. Former and current users combined.
+  claim_id: PMC8879005.c03
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: exposure
+    label: prediagnostic former or current smoking
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Quit/Current 6272 1889 30.12 1.11 (1.05-1.19) 0.0009 1.10 (1.03-1.18) 0.0056
+  comparison:
+    type: survival
+    comparator:
+      label: never smoking in all matched patients
+  reported_stats:
+    hazard_ratio: 1.11
+    p_value: 0.0009
+    ci:
+      low: 1.05
+      high: 1.19
+      level: 95
+  notes: Matched cohort. Abstract presents crude estimate as adjusted.
+  claim_id: PMC8879005.c04
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: exposure
+    label: 1–10 cigarettes per day
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: 1-10/day 1757 518 2948 1.03 (0.93-1.15) 0.5581 1.03 (0.92-1.15) 0.6435
+  comparison:
+    type: survival
+    comparator:
+      label: never smoking in all matched patients
+  reported_stats:
+    hazard_ratio: 1.03
+    p_value: 0.5581
+    ci:
+      low: 0.93
+      high: 1.15
+      level: 95
+  notes: Cox death hazard. Residual confounding possible.
+  claim_id: PMC8879005.c05
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: exposure
+    label: 11–20 cigarettes per day
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: 11-20/day 3297 1008 30.57 1.17 (1.08-1.27) 0.0001 1.16 (1.07-1.26) 0.0006
+  comparison:
+    type: survival
+    comparator:
+      label: never smoking in all matched patients
+  reported_stats:
+    hazard_ratio: 1.17
+    p_value: 0.0001
+    ci:
+      low: 1.08
+      high: 1.27
+      level: 95
+  notes: Cox death hazard. Residual confounding possible.
+  claim_id: PMC8879005.c06
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: exposure
+    label: over 20 cigarettes per day
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: '>20/day 1218 363 29.80 1.08 (0.95-1.23) 0.2270 1.07 (0.94-1.22) 0.3144'
+  comparison:
+    type: survival
+    comparator:
+      label: never smoking in all matched patients
+  reported_stats:
+    hazard_ratio: 1.08
+    p_value: 0.227
+    ci:
+      low: 0.95
+      high: 1.23
+      level: 95
+  notes: Cox death hazard. Residual confounding possible.
+  claim_id: PMC8879005.c07
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: exposure
+    label: smoking for 1–10 years
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: 1-10 1248 338 27.08 1.01 (0.89-1.15) 0.8435 1.01 (0.88-1.15) 0.9426
+  comparison:
+    type: survival
+    comparator:
+      label: never smoking in all matched patients
+  reported_stats:
+    hazard_ratio: 1.01
+    p_value: 0.8435
+    ci:
+      low: 0.89
+      high: 1.15
+      level: 95
+  notes: Cox death hazard. Residual confounding possible.
+  claim_id: PMC8879005.c08
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: exposure
+    label: smoking for 11–30 years
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: 11-30 2528 692 27.37 1.12 (1.02-1.23) 0.0184 1.11 (1.01-1.23) 0.0356
+  comparison:
+    type: survival
+    comparator:
+      label: never smoking in all matched patients
+  reported_stats:
+    hazard_ratio: 1.12
+    p_value: 0.0184
+    ci:
+      low: 1.02
+      high: 1.23
+      level: 95
+  notes: Cox death hazard. Residual confounding possible.
+  claim_id: PMC8879005.c09
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: exposure
+    label: smoking for over 30 years
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: '>30 2496 859 34.42 1.15 (1.06-1.26) 0.0014 1.14 (1.04-1.25) 0.0044'
+  comparison:
+    type: survival
+    comparator:
+      label: never smoking in all matched patients
+  reported_stats:
+    hazard_ratio: 1.15
+    p_value: 0.0014
+    ci:
+      low: 1.06
+      high: 1.26
+      level: 95
+  notes: Cox death hazard. Residual confounding possible.
+  claim_id: PMC8879005.c10
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: exposure
+    label: prediagnostic former or current smoking
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Quit/Current 6272 1889 30.12 1.11 (1.05-1.19) 0.0009 1.10 (1.03-1.18) 0.0056
+  comparison:
+    type: survival
+    comparator:
+      label: never smoking in all matched patients
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: alcohol
+    - label: remote residence
+    - label: site
+    - label: stage
+    - label: grade
+    - label: Charlson group
+  reported_stats:
+    hazard_ratio: 1.1
+    p_value: 0.0056
+    ci:
+      low: 1.03
+      high: 1.18
+      level: 95
+  notes: Matched cohort. Abstract presents crude estimate as adjusted.
+  claim_id: PMC8879005.c11
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: exposure
+    label: 1–10 cigarettes per day
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: 1-10/day 1757 518 2948 1.03 (0.93-1.15) 0.5581 1.03 (0.92-1.15) 0.6435
+  comparison:
+    type: survival
+    comparator:
+      label: never smoking in all matched patients
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: alcohol
+    - label: remote residence
+    - label: site
+    - label: stage
+    - label: grade
+    - label: Charlson group
+  reported_stats:
+    hazard_ratio: 1.03
+    p_value: 0.6435
+    ci:
+      low: 0.92
+      high: 1.15
+      level: 95
+  notes: Cox death hazard. Residual confounding possible.
+  claim_id: PMC8879005.c12
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: exposure
+    label: 11–20 cigarettes per day
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: 11-20/day 3297 1008 30.57 1.17 (1.08-1.27) 0.0001 1.16 (1.07-1.26) 0.0006
+  comparison:
+    type: survival
+    comparator:
+      label: never smoking in all matched patients
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: alcohol
+    - label: remote residence
+    - label: site
+    - label: stage
+    - label: grade
+    - label: Charlson group
+  reported_stats:
+    hazard_ratio: 1.16
+    p_value: 0.0006
+    ci:
+      low: 1.07
+      high: 1.26
+      level: 95
+  notes: Cox death hazard. Residual confounding possible.
+  claim_id: PMC8879005.c13
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: exposure
+    label: over 20 cigarettes per day
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: '>20/day 1218 363 29.80 1.08 (0.95-1.23) 0.2270 1.07 (0.94-1.22) 0.3144'
+  comparison:
+    type: survival
+    comparator:
+      label: never smoking in all matched patients
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: alcohol
+    - label: remote residence
+    - label: site
+    - label: stage
+    - label: grade
+    - label: Charlson group
+  reported_stats:
+    hazard_ratio: 1.07
+    p_value: 0.3144
+    ci:
+      low: 0.94
+      high: 1.22
+      level: 95
+  notes: Cox death hazard. Residual confounding possible.
+  claim_id: PMC8879005.c14
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: exposure
+    label: smoking for 1–10 years
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: 1-10 1248 338 27.08 1.01 (0.89-1.15) 0.8435 1.01 (0.88-1.15) 0.9426
+  comparison:
+    type: survival
+    comparator:
+      label: never smoking in all matched patients
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: alcohol
+    - label: remote residence
+    - label: site
+    - label: stage
+    - label: grade
+    - label: Charlson group
+  reported_stats:
+    hazard_ratio: 1.01
+    p_value: 0.9426
+    ci:
+      low: 0.88
+      high: 1.15
+      level: 95
+  notes: Cox death hazard. Residual confounding possible.
+  claim_id: PMC8879005.c15
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: exposure
+    label: smoking for 11–30 years
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: 11-30 2528 692 27.37 1.12 (1.02-1.23) 0.0184 1.11 (1.01-1.23) 0.0356
+  comparison:
+    type: survival
+    comparator:
+      label: never smoking in all matched patients
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: alcohol
+    - label: remote residence
+    - label: site
+    - label: stage
+    - label: grade
+    - label: Charlson group
+  reported_stats:
+    hazard_ratio: 1.11
+    p_value: 0.0356
+    ci:
+      low: 1.01
+      high: 1.23
+      level: 95
+  notes: Cox death hazard. Residual confounding possible.
+  claim_id: PMC8879005.c16
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: exposure
+    label: smoking for over 30 years
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: '>30 2496 859 34.42 1.15 (1.06-1.26) 0.0014 1.14 (1.04-1.25) 0.0044'
+  comparison:
+    type: survival
+    comparator:
+      label: never smoking in all matched patients
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: alcohol
+    - label: remote residence
+    - label: site
+    - label: stage
+    - label: grade
+    - label: Charlson group
+  reported_stats:
+    hazard_ratio: 1.14
+    p_value: 0.0044
+    ci:
+      low: 1.04
+      high: 1.25
+      level: 95
+  notes: Cox death hazard. Residual confounding possible.
+  claim_id: PMC8879005.c17
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: smoking intensity
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Trend test p = 0.3686
+  comparison:
+    type: survival
+    comparator:
+      label: increasing categories in all matched patients
+  reported_stats:
+    p_value: 0.3686
+  notes: Linear trend test, model adjustment not specified separately. No subgroup interaction inferred.
+  claim_id: PMC8879005.c18
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: smoking duration
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Trend test p = 0.0474
+  comparison:
+    type: survival
+    comparator:
+      label: increasing categories in all matched patients
+  reported_stats:
+    p_value: 0.0474
+  notes: Linear trend test, model adjustment not specified separately. No subgroup interaction inferred.
+  claim_id: PMC8879005.c19
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: exposure
+    label: prediagnostic former or current smoking
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Quit/Current 5673 1753 30.90 1.09 (1.02-1.18) 0.0156 599 136 22.70 1.26 (0.96-1.66) 0.1032
+  comparison:
+    type: survival
+    comparator:
+      label: never smoking in men
+    adjusted_for:
+    - label: age
+    - label: alcohol
+    - label: remote residence
+    - label: site
+    - label: stage
+    - label: grade
+    - label: Charlson group
+  reported_stats:
+    hazard_ratio: 1.09
+    p_value: 0.0156
+    ci:
+      low: 1.02
+      high: 1.18
+      level: 95
+  notes: Cox death hazard. Stratified estimates do not test effect modification.
+  claim_id: PMC8879005.c20
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: exposure
+    label: 1–10 cigarettes per day
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 1-10/day 1484 455 30.66 1.00 (0.89-1.12) 0.9766 273 63 23.08 1.35 (0.93-1.96) 0.1093
+  comparison:
+    type: survival
+    comparator:
+      label: never smoking in men
+    adjusted_for:
+    - label: age
+    - label: alcohol
+    - label: remote residence
+    - label: site
+    - label: stage
+    - label: grade
+    - label: Charlson group
+  reported_stats:
+    hazard_ratio: 1
+    p_value: 0.9766
+    ci:
+      low: 0.89
+      high: 1.12
+      level: 95
+  notes: Cox death hazard. Stratified estimates do not test effect modification.
+  claim_id: PMC8879005.c21
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: exposure
+    label: 11–20 cigarettes per day
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 11-20/day 3027 951 31.42 1.16 (1.06-1.26) 0.0011 270 57 21.11 1.17 (0.79-1.74) 0.4235
+  comparison:
+    type: survival
+    comparator:
+      label: never smoking in men
+    adjusted_for:
+    - label: age
+    - label: alcohol
+    - label: remote residence
+    - label: site
+    - label: stage
+    - label: grade
+    - label: Charlson group
+  reported_stats:
+    hazard_ratio: 1.16
+    p_value: 0.0011
+    ci:
+      low: 1.06
+      high: 1.26
+      level: 95
+  notes: Cox death hazard. Stratified estimates do not test effect modification.
+  claim_id: PMC8879005.c22
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: exposure
+    label: over 20 cigarettes per day
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: '>20/day 1162 347 29.86 1.06 (0.93-1.22) 0.3752 56 16 28.57 1.20 (0.61-2.36) 0.5938'
+  comparison:
+    type: survival
+    comparator:
+      label: never smoking in men
+    adjusted_for:
+    - label: age
+    - label: alcohol
+    - label: remote residence
+    - label: site
+    - label: stage
+    - label: grade
+    - label: Charlson group
+  reported_stats:
+    hazard_ratio: 1.06
+    p_value: 0.3752
+    ci:
+      low: 0.93
+      high: 1.22
+      level: 95
+  notes: Cox death hazard. Stratified estimates do not test effect modification.
+  claim_id: PMC8879005.c23
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: exposure
+    label: smoking for 1–10 years
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 1-10 1057 286 27.06 0.96 (0.83-1.10) 0.5430 191 52 27.23 1.59 (1.03-2.45) 0.0367
+  comparison:
+    type: survival
+    comparator:
+      label: never smoking in men
+    adjusted_for:
+    - label: age
+    - label: alcohol
+    - label: remote residence
+    - label: site
+    - label: stage
+    - label: grade
+    - label: Charlson group
+  reported_stats:
+    hazard_ratio: 0.96
+    p_value: 0.543
+    ci:
+      low: 0.83
+      high: 1.1
+      level: 95
+  notes: Cox death hazard. Stratified estimates do not test effect modification.
+  claim_id: PMC8879005.c24
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: exposure
+    label: smoking for 11–30 years
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 11-30 2242 645 28.77 1.11 (1.01-1.24) 0.0390 286 47 16.43 1.04 (0.70-1.55) 0.8407
+  comparison:
+    type: survival
+    comparator:
+      label: never smoking in men
+    adjusted_for:
+    - label: age
+    - label: alcohol
+    - label: remote residence
+    - label: site
+    - label: stage
+    - label: grade
+    - label: Charlson group
+  reported_stats:
+    hazard_ratio: 1.11
+    p_value: 0.039
+    ci:
+      low: 1.01
+      high: 1.24
+      level: 95
+  notes: Cox death hazard. Stratified estimates do not test effect modification.
+  claim_id: PMC8879005.c25
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: exposure
+    label: smoking for over 30 years
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: '>30 2374 822 34.63 1.14 (1.04-1.25) 0.0076 122 37 30.33 1.28 (0.79-2.09) 0.3108'
+  comparison:
+    type: survival
+    comparator:
+      label: never smoking in men
+    adjusted_for:
+    - label: age
+    - label: alcohol
+    - label: remote residence
+    - label: site
+    - label: stage
+    - label: grade
+    - label: Charlson group
+  reported_stats:
+    hazard_ratio: 1.14
+    p_value: 0.0076
+    ci:
+      low: 1.04
+      high: 1.25
+      level: 95
+  notes: Cox death hazard. Stratified estimates do not test effect modification.
+  claim_id: PMC8879005.c26
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: smoking intensity
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Trend test p = 0.4186 p = 0.6222
+  comparison:
+    type: survival
+    comparator:
+      label: increasing categories in men
+  reported_stats:
+    p_value: 0.4186
+  notes: Linear trend test, model adjustment not specified separately. No subgroup interaction inferred.
+  claim_id: PMC8879005.c27
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: smoking duration
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Trend test p = 0.1460 p = 0.8621
+  comparison:
+    type: survival
+    comparator:
+      label: increasing categories in men
+  reported_stats:
+    p_value: 0.146
+  notes: Linear trend test, model adjustment not specified separately. No subgroup interaction inferred.
+  claim_id: PMC8879005.c28
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: exposure
+    label: prediagnostic former or current smoking
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Quit/Current 5673 1753 30.90 1.09 (1.02-1.18) 0.0156 599 136 22.70 1.26 (0.96-1.66) 0.1032
+  comparison:
+    type: survival
+    comparator:
+      label: never smoking in women
+    adjusted_for:
+    - label: age
+    - label: alcohol
+    - label: remote residence
+    - label: site
+    - label: stage
+    - label: grade
+    - label: Charlson group
+  reported_stats:
+    hazard_ratio: 1.26
+    p_value: 0.1032
+    ci:
+      low: 0.96
+      high: 1.66
+      level: 95
+  notes: Cox death hazard. Stratified estimates do not test effect modification.
+  claim_id: PMC8879005.c29
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: exposure
+    label: 1–10 cigarettes per day
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 1-10/day 1484 455 30.66 1.00 (0.89-1.12) 0.9766 273 63 23.08 1.35 (0.93-1.96) 0.1093
+  comparison:
+    type: survival
+    comparator:
+      label: never smoking in women
+    adjusted_for:
+    - label: age
+    - label: alcohol
+    - label: remote residence
+    - label: site
+    - label: stage
+    - label: grade
+    - label: Charlson group
+  reported_stats:
+    hazard_ratio: 1.35
+    p_value: 0.1093
+    ci:
+      low: 0.93
+      high: 1.96
+      level: 95
+  notes: Cox death hazard. Stratified estimates do not test effect modification.
+  claim_id: PMC8879005.c30
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: exposure
+    label: 11–20 cigarettes per day
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 11-20/day 3027 951 31.42 1.16 (1.06-1.26) 0.0011 270 57 21.11 1.17 (0.79-1.74) 0.4235
+  comparison:
+    type: survival
+    comparator:
+      label: never smoking in women
+    adjusted_for:
+    - label: age
+    - label: alcohol
+    - label: remote residence
+    - label: site
+    - label: stage
+    - label: grade
+    - label: Charlson group
+  reported_stats:
+    hazard_ratio: 1.17
+    p_value: 0.4235
+    ci:
+      low: 0.79
+      high: 1.74
+      level: 95
+  notes: Cox death hazard. Stratified estimates do not test effect modification.
+  claim_id: PMC8879005.c31
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: exposure
+    label: over 20 cigarettes per day
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: '>20/day 1162 347 29.86 1.06 (0.93-1.22) 0.3752 56 16 28.57 1.20 (0.61-2.36) 0.5938'
+  comparison:
+    type: survival
+    comparator:
+      label: never smoking in women
+    adjusted_for:
+    - label: age
+    - label: alcohol
+    - label: remote residence
+    - label: site
+    - label: stage
+    - label: grade
+    - label: Charlson group
+  reported_stats:
+    hazard_ratio: 1.2
+    p_value: 0.5938
+    ci:
+      low: 0.61
+      high: 2.36
+      level: 95
+  notes: Cox death hazard. Stratified estimates do not test effect modification.
+  claim_id: PMC8879005.c32
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: exposure
+    label: smoking for 1–10 years
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 1-10 1057 286 27.06 0.96 (0.83-1.10) 0.5430 191 52 27.23 1.59 (1.03-2.45) 0.0367
+  comparison:
+    type: survival
+    comparator:
+      label: never smoking in women
+    adjusted_for:
+    - label: age
+    - label: alcohol
+    - label: remote residence
+    - label: site
+    - label: stage
+    - label: grade
+    - label: Charlson group
+  reported_stats:
+    hazard_ratio: 1.59
+    p_value: 0.0367
+    ci:
+      low: 1.03
+      high: 2.45
+      level: 95
+  notes: Cox death hazard. Stratified estimates do not test effect modification.
+  claim_id: PMC8879005.c33
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: exposure
+    label: smoking for 11–30 years
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 11-30 2242 645 28.77 1.11 (1.01-1.24) 0.0390 286 47 16.43 1.04 (0.70-1.55) 0.8407
+  comparison:
+    type: survival
+    comparator:
+      label: never smoking in women
+    adjusted_for:
+    - label: age
+    - label: alcohol
+    - label: remote residence
+    - label: site
+    - label: stage
+    - label: grade
+    - label: Charlson group
+  reported_stats:
+    hazard_ratio: 1.04
+    p_value: 0.8407
+    ci:
+      low: 0.7
+      high: 1.55
+      level: 95
+  notes: Cox death hazard. Stratified estimates do not test effect modification.
+  claim_id: PMC8879005.c34
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: exposure
+    label: smoking for over 30 years
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: '>30 2374 822 34.63 1.14 (1.04-1.25) 0.0076 122 37 30.33 1.28 (0.79-2.09) 0.3108'
+  comparison:
+    type: survival
+    comparator:
+      label: never smoking in women
+    adjusted_for:
+    - label: age
+    - label: alcohol
+    - label: remote residence
+    - label: site
+    - label: stage
+    - label: grade
+    - label: Charlson group
+  reported_stats:
+    hazard_ratio: 1.28
+    p_value: 0.3108
+    ci:
+      low: 0.79
+      high: 2.09
+      level: 95
+  notes: Cox death hazard. Stratified estimates do not test effect modification.
+  claim_id: PMC8879005.c35
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: smoking intensity
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Trend test p = 0.4186 p = 0.6222
+  comparison:
+    type: survival
+    comparator:
+      label: increasing categories in women
+  reported_stats:
+    p_value: 0.6222
+  notes: Linear trend test, model adjustment not specified separately. No subgroup interaction inferred.
+  claim_id: PMC8879005.c36
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: smoking duration
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Trend test p = 0.1460 p = 0.8621
+  comparison:
+    type: survival
+    comparator:
+      label: increasing categories in women
+  reported_stats:
+    p_value: 0.8621
+  notes: Linear trend test, model adjustment not specified separately. No subgroup interaction inferred.
+  claim_id: PMC8879005.c37
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: exposure
+    label: prediagnostic former or current smoking
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Quit/Current 4007 1206 30.10 1.12 (1.03-1.22) 0.0096 2265 683 30.15 1.08 (0.95-1.22) 0.2339
+  comparison:
+    type: survival
+    comparator:
+      label: never smoking in colon cases
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: alcohol
+    - label: remote residence
+    - label: stage
+    - label: grade
+    - label: Charlson group
+  reported_stats:
+    hazard_ratio: 1.12
+    p_value: 0.0096
+    ci:
+      low: 1.03
+      high: 1.22
+      level: 95
+  notes: Cox death hazard. Stratified estimates do not test effect modification.
+  claim_id: PMC8879005.c38
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: exposure
+    label: 1–10 cigarettes per day
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: 1-10/day 1134 325 28.66 1.02 (0.89-1.17) 0.7660 623 193 30.98 1.03 (0.86-1.25) 0.7316
+  comparison:
+    type: survival
+    comparator:
+      label: never smoking in colon cases
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: alcohol
+    - label: remote residence
+    - label: stage
+    - label: grade
+    - label: Charlson group
+  reported_stats:
+    hazard_ratio: 1.02
+    p_value: 0.766
+    ci:
+      low: 0.89
+      high: 1.17
+      level: 95
+  notes: Cox death hazard. Stratified estimates do not test effect modification.
+  claim_id: PMC8879005.c39
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: exposure
+    label: 11–20 cigarettes per day
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: 11-20/day 2117 647 30.56 1.15 (1.04-1.28) 0.0072 1180 361 30.59 1.17 (1.01-1.35) 0.0337
+  comparison:
+    type: survival
+    comparator:
+      label: never smoking in colon cases
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: alcohol
+    - label: remote residence
+    - label: stage
+    - label: grade
+    - label: Charlson group
+  reported_stats:
+    hazard_ratio: 1.15
+    p_value: 0.0072
+    ci:
+      low: 1.04
+      high: 1.28
+      level: 95
+  notes: Cox death hazard. Stratified estimates do not test effect modification.
+  claim_id: PMC8879005.c40
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: exposure
+    label: over 20 cigarettes per day
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: '>20/day 756 234 30.95 1.18 (1.01-1.39) 0.0376 462 129 27.92 0.88 (0.70-1.12) 0.2961'
+  comparison:
+    type: survival
+    comparator:
+      label: never smoking in colon cases
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: alcohol
+    - label: remote residence
+    - label: stage
+    - label: grade
+    - label: Charlson group
+  reported_stats:
+    hazard_ratio: 1.18
+    p_value: 0.0376
+    ci:
+      low: 1.01
+      high: 1.39
+      level: 95
+  notes: Cox death hazard. Stratified estimates do not test effect modification.
+  claim_id: PMC8879005.c41
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: exposure
+    label: smoking for 1–10 years
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: 1-10 years 823 219 26.61 0.98 (0.83-1.15) 0.8084 425 119 28.00 1.06 (0.84-1.33) 0.6220
+  comparison:
+    type: survival
+    comparator:
+      label: never smoking in colon cases
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: alcohol
+    - label: remote residence
+    - label: stage
+    - label: grade
+    - label: Charlson group
+  reported_stats:
+    hazard_ratio: 0.98
+    p_value: 0.8084
+    ci:
+      low: 0.83
+      high: 1.15
+      level: 95
+  notes: Cox death hazard. Stratified estimates do not test effect modification.
+  claim_id: PMC8879005.c42
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: exposure
+    label: smoking for 11–30 years
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: 11-30 years 1636 453 27.69 1.13 (1.00-1.28) 0.0447 892 239 26.79 1.08 (0.90-1.28) 0.4154
+  comparison:
+    type: survival
+    comparator:
+      label: never smoking in colon cases
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: alcohol
+    - label: remote residence
+    - label: stage
+    - label: grade
+    - label: Charlson group
+  reported_stats:
+    hazard_ratio: 1.13
+    p_value: 0.0447
+    ci:
+      low: 1
+      high: 1.28
+      level: 95
+  notes: Cox death hazard. Stratified estimates do not test effect modification. Rounded lower bound. P below .05.
+  claim_id: PMC8879005.c43
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: exposure
+    label: smoking for over 30 years
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: '>30 years 1548 534 34.50 1.18 (1.05-1.32) 0.0046 948 325 34.28 1.09 (0.93-1.27) 0.3092'
+  comparison:
+    type: survival
+    comparator:
+      label: never smoking in colon cases
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: alcohol
+    - label: remote residence
+    - label: stage
+    - label: grade
+    - label: Charlson group
+  reported_stats:
+    hazard_ratio: 1.18
+    p_value: 0.0046
+    ci:
+      low: 1.05
+      high: 1.32
+      level: 95
+  notes: Cox death hazard. Stratified estimates do not test effect modification.
+  claim_id: PMC8879005.c44
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: smoking intensity
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Trend test p = 0.0463 p = 0.7617
+  comparison:
+    type: survival
+    comparator:
+      label: increasing categories in colon cases
+  reported_stats:
+    p_value: 0.0463
+  notes: Linear trend test, model adjustment not specified separately. No subgroup interaction inferred.
+  claim_id: PMC8879005.c45
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: smoking duration
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Trend test p = 0.0889 p = 0.0713
+  comparison:
+    type: survival
+    comparator:
+      label: increasing categories in colon cases
+  reported_stats:
+    p_value: 0.0889
+  notes: Linear trend test, model adjustment not specified separately. No subgroup interaction inferred.
+  claim_id: PMC8879005.c46
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: exposure
+    label: prediagnostic former or current smoking
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Quit/Current 4007 1206 30.10 1.12 (1.03-1.22) 0.0096 2265 683 30.15 1.08 (0.95-1.22) 0.2339
+  comparison:
+    type: survival
+    comparator:
+      label: never smoking in rectal cases
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: alcohol
+    - label: remote residence
+    - label: stage
+    - label: grade
+    - label: Charlson group
+  reported_stats:
+    hazard_ratio: 1.08
+    p_value: 0.2339
+    ci:
+      low: 0.95
+      high: 1.22
+      level: 95
+  notes: Cox death hazard. Stratified estimates do not test effect modification.
+  claim_id: PMC8879005.c47
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: exposure
+    label: 1–10 cigarettes per day
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: 1-10/day 1134 325 28.66 1.02 (0.89-1.17) 0.7660 623 193 30.98 1.03 (0.86-1.25) 0.7316
+  comparison:
+    type: survival
+    comparator:
+      label: never smoking in rectal cases
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: alcohol
+    - label: remote residence
+    - label: stage
+    - label: grade
+    - label: Charlson group
+  reported_stats:
+    hazard_ratio: 1.03
+    p_value: 0.7316
+    ci:
+      low: 0.86
+      high: 1.25
+      level: 95
+  notes: Cox death hazard. Stratified estimates do not test effect modification.
+  claim_id: PMC8879005.c48
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: exposure
+    label: 11–20 cigarettes per day
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: 11-20/day 2117 647 30.56 1.15 (1.04-1.28) 0.0072 1180 361 30.59 1.17 (1.01-1.35) 0.0337
+  comparison:
+    type: survival
+    comparator:
+      label: never smoking in rectal cases
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: alcohol
+    - label: remote residence
+    - label: stage
+    - label: grade
+    - label: Charlson group
+  reported_stats:
+    hazard_ratio: 1.17
+    p_value: 0.0337
+    ci:
+      low: 1.01
+      high: 1.35
+      level: 95
+  notes: Cox death hazard. Stratified estimates do not test effect modification.
+  claim_id: PMC8879005.c49
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: exposure
+    label: over 20 cigarettes per day
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: '>20/day 756 234 30.95 1.18 (1.01-1.39) 0.0376 462 129 27.92 0.88 (0.70-1.12) 0.2961'
+  comparison:
+    type: survival
+    comparator:
+      label: never smoking in rectal cases
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: alcohol
+    - label: remote residence
+    - label: stage
+    - label: grade
+    - label: Charlson group
+  reported_stats:
+    hazard_ratio: 0.88
+    p_value: 0.2961
+    ci:
+      low: 0.7
+      high: 1.12
+      level: 95
+  notes: Cox death hazard. Stratified estimates do not test effect modification.
+  claim_id: PMC8879005.c50
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: exposure
+    label: smoking for 1–10 years
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: 1-10 years 823 219 26.61 0.98 (0.83-1.15) 0.8084 425 119 28.00 1.06 (0.84-1.33) 0.6220
+  comparison:
+    type: survival
+    comparator:
+      label: never smoking in rectal cases
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: alcohol
+    - label: remote residence
+    - label: stage
+    - label: grade
+    - label: Charlson group
+  reported_stats:
+    hazard_ratio: 1.06
+    p_value: 0.622
+    ci:
+      low: 0.84
+      high: 1.33
+      level: 95
+  notes: Cox death hazard. Stratified estimates do not test effect modification.
+  claim_id: PMC8879005.c51
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: exposure
+    label: smoking for 11–30 years
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: 11-30 years 1636 453 27.69 1.13 (1.00-1.28) 0.0447 892 239 26.79 1.08 (0.90-1.28) 0.4154
+  comparison:
+    type: survival
+    comparator:
+      label: never smoking in rectal cases
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: alcohol
+    - label: remote residence
+    - label: stage
+    - label: grade
+    - label: Charlson group
+  reported_stats:
+    hazard_ratio: 1.08
+    p_value: 0.4154
+    ci:
+      low: 0.9
+      high: 1.28
+      level: 95
+  notes: Cox death hazard. Stratified estimates do not test effect modification.
+  claim_id: PMC8879005.c52
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: exposure
+    label: smoking for over 30 years
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: '>30 years 1548 534 34.50 1.18 (1.05-1.32) 0.0046 948 325 34.28 1.09 (0.93-1.27) 0.3092'
+  comparison:
+    type: survival
+    comparator:
+      label: never smoking in rectal cases
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: alcohol
+    - label: remote residence
+    - label: stage
+    - label: grade
+    - label: Charlson group
+  reported_stats:
+    hazard_ratio: 1.09
+    p_value: 0.3092
+    ci:
+      low: 0.93
+      high: 1.27
+      level: 95
+  notes: Cox death hazard. Stratified estimates do not test effect modification.
+  claim_id: PMC8879005.c53
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: smoking intensity
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Trend test p = 0.0463 p = 0.7617
+  comparison:
+    type: survival
+    comparator:
+      label: increasing categories in rectal cases
+  reported_stats:
+    p_value: 0.7617
+  notes: Linear trend test, model adjustment not specified separately. No subgroup interaction inferred.
+  claim_id: PMC8879005.c54
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: smoking duration
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Trend test p = 0.0889 p = 0.0713
+  comparison:
+    type: survival
+    comparator:
+      label: increasing categories in rectal cases
+  reported_stats:
+    p_value: 0.0713
+  notes: Linear trend test, model adjustment not specified separately. No subgroup interaction inferred.
+  claim_id: PMC8879005.c55
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: exposure
+    label: prediagnostic former or current smoking
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: Quit/Current 2055 445 21.65 1.07 (0.92-1.23) 0.3971 4217 1444 34.24 1.12 (1.03-1.21) 0.0061
+  comparison:
+    type: survival
+    comparator:
+      label: never smoking in age ≤60
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: alcohol
+    - label: remote residence
+    - label: site
+    - label: stage
+    - label: grade
+    - label: Charlson group
+  reported_stats:
+    hazard_ratio: 1.07
+    p_value: 0.3971
+    ci:
+      low: 0.92
+      high: 1.23
+      level: 95
+  notes: Cox death hazard. Stratified estimates do not test effect modification. Age 60 included in younger stratum by table.
+  claim_id: PMC8879005.c56
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: exposure
+    label: 1–10 cigarettes per day
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: 1-10/day 590 125 21.19 0.97 (0.77-1.23) 0.8078 1167 393 33.68 1.05 (0.92-1.19) 0.4655
+  comparison:
+    type: survival
+    comparator:
+      label: never smoking in age ≤60
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: alcohol
+    - label: remote residence
+    - label: site
+    - label: stage
+    - label: grade
+    - label: Charlson group
+  reported_stats:
+    hazard_ratio: 0.97
+    p_value: 0.8078
+    ci:
+      low: 0.77
+      high: 1.23
+      level: 95
+  notes: Cox death hazard. Stratified estimates do not test effect modification. Age 60 included in younger stratum by table.
+  claim_id: PMC8879005.c57
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: exposure
+    label: 11–20 cigarettes per day
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: 11-20/day 1046 232 22.18 1.19 (0.99-1.42) 0.0616 2251 776 34.47 1.16 (1.05-1.27) 0.0034
+  comparison:
+    type: survival
+    comparator:
+      label: never smoking in age ≤60
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: alcohol
+    - label: remote residence
+    - label: site
+    - label: stage
+    - label: grade
+    - label: Charlson group
+  reported_stats:
+    hazard_ratio: 1.19
+    p_value: 0.0616
+    ci:
+      low: 0.99
+      high: 1.42
+      level: 95
+  notes: Cox death hazard. Stratified estimates do not test effect modification. Age 60 included in younger stratum by table.
+  claim_id: PMC8879005.c58
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: exposure
+    label: over 20 cigarettes per day
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: '>20/day 419 88 21.00 0.93 (0.71-1.21) 0.5737 799 275 34.42 1.12 (0.97-1.31) 0.1274'
+  comparison:
+    type: survival
+    comparator:
+      label: never smoking in age ≤60
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: alcohol
+    - label: remote residence
+    - label: site
+    - label: stage
+    - label: grade
+    - label: Charlson group
+  reported_stats:
+    hazard_ratio: 0.93
+    p_value: 0.5737
+    ci:
+      low: 0.71
+      high: 1.21
+      level: 95
+  notes: Cox death hazard. Stratified estimates do not test effect modification. Age 60 included in younger stratum by table.
+  claim_id: PMC8879005.c59
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: exposure
+    label: smoking for 1–10 years
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: 1-10 525 118 22.48 0.92 (0.72-1.17) 0.4871 723 220 30.43 1.04 (0.89-1.22) 0.6071
+  comparison:
+    type: survival
+    comparator:
+      label: never smoking in age ≤60
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: alcohol
+    - label: remote residence
+    - label: site
+    - label: stage
+    - label: grade
+    - label: Charlson group
+  reported_stats:
+    hazard_ratio: 0.92
+    p_value: 0.4871
+    ci:
+      low: 0.72
+      high: 1.17
+      level: 95
+  notes: Cox death hazard. Stratified estimates do not test effect modification. Age 60 included in younger stratum by table.
+  claim_id: PMC8879005.c60
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: exposure
+    label: smoking for 11–30 years
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: 11-30 1200 242 20.17 1.03 (0.86-1.24) 0.7198 1328 450 33.89 1.15 (1.02-1.30) 0.0190
+  comparison:
+    type: survival
+    comparator:
+      label: never smoking in age ≤60
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: alcohol
+    - label: remote residence
+    - label: site
+    - label: stage
+    - label: grade
+    - label: Charlson group
+  reported_stats:
+    hazard_ratio: 1.03
+    p_value: 0.7198
+    ci:
+      low: 0.86
+      high: 1.24
+      level: 95
+  notes: Cox death hazard. Stratified estimates do not test effect modification. Age 60 included in younger stratum by table.
+  claim_id: PMC8879005.c61
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: exposure
+    label: smoking for over 30 years
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: '>30 330 85 25.76 1.43 (1.10-1.87) 0.0074 2166 774 35.73 1.12 (1.02-1.24) 0.0209'
+  comparison:
+    type: survival
+    comparator:
+      label: never smoking in age ≤60
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: alcohol
+    - label: remote residence
+    - label: site
+    - label: stage
+    - label: grade
+    - label: Charlson group
+  reported_stats:
+    hazard_ratio: 1.43
+    p_value: 0.0074
+    ci:
+      low: 1.1
+      high: 1.87
+      level: 95
+  notes: Cox death hazard. Stratified estimates do not test effect modification. Age 60 included in younger stratum by table.
+  claim_id: PMC8879005.c62
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: smoking intensity
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: Trend test p = 0.9888 p = 0.1497
+  comparison:
+    type: survival
+    comparator:
+      label: increasing categories in age ≤60
+  reported_stats:
+    p_value: 0.9888
+  notes: Linear trend test, model adjustment not specified separately. No subgroup interaction inferred.
+  claim_id: PMC8879005.c63
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: smoking duration
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: Trend test p = 0.2077 p = 0.1265
+  comparison:
+    type: survival
+    comparator:
+      label: increasing categories in age ≤60
+  reported_stats:
+    p_value: 0.2077
+  notes: Linear trend test, model adjustment not specified separately. No subgroup interaction inferred.
+  claim_id: PMC8879005.c64
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: exposure
+    label: prediagnostic former or current smoking
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: Quit/Current 2055 445 21.65 1.07 (0.92-1.23) 0.3971 4217 1444 34.24 1.12 (1.03-1.21) 0.0061
+  comparison:
+    type: survival
+    comparator:
+      label: never smoking in age >60
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: alcohol
+    - label: remote residence
+    - label: site
+    - label: stage
+    - label: grade
+    - label: Charlson group
+  reported_stats:
+    hazard_ratio: 1.12
+    p_value: 0.0061
+    ci:
+      low: 1.03
+      high: 1.21
+      level: 95
+  notes: Cox death hazard. Stratified estimates do not test effect modification. Age 60 included in younger stratum by table.
+  claim_id: PMC8879005.c65
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: exposure
+    label: 1–10 cigarettes per day
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: 1-10/day 590 125 21.19 0.97 (0.77-1.23) 0.8078 1167 393 33.68 1.05 (0.92-1.19) 0.4655
+  comparison:
+    type: survival
+    comparator:
+      label: never smoking in age >60
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: alcohol
+    - label: remote residence
+    - label: site
+    - label: stage
+    - label: grade
+    - label: Charlson group
+  reported_stats:
+    hazard_ratio: 1.05
+    p_value: 0.4655
+    ci:
+      low: 0.92
+      high: 1.19
+      level: 95
+  notes: Cox death hazard. Stratified estimates do not test effect modification. Age 60 included in younger stratum by table.
+  claim_id: PMC8879005.c66
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: exposure
+    label: 11–20 cigarettes per day
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: 11-20/day 1046 232 22.18 1.19 (0.99-1.42) 0.0616 2251 776 34.47 1.16 (1.05-1.27) 0.0034
+  comparison:
+    type: survival
+    comparator:
+      label: never smoking in age >60
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: alcohol
+    - label: remote residence
+    - label: site
+    - label: stage
+    - label: grade
+    - label: Charlson group
+  reported_stats:
+    hazard_ratio: 1.16
+    p_value: 0.0034
+    ci:
+      low: 1.05
+      high: 1.27
+      level: 95
+  notes: Cox death hazard. Stratified estimates do not test effect modification. Age 60 included in younger stratum by table.
+  claim_id: PMC8879005.c67
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: exposure
+    label: over 20 cigarettes per day
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: '>20/day 419 88 21.00 0.93 (0.71-1.21) 0.5737 799 275 34.42 1.12 (0.97-1.31) 0.1274'
+  comparison:
+    type: survival
+    comparator:
+      label: never smoking in age >60
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: alcohol
+    - label: remote residence
+    - label: site
+    - label: stage
+    - label: grade
+    - label: Charlson group
+  reported_stats:
+    hazard_ratio: 1.12
+    p_value: 0.1274
+    ci:
+      low: 0.97
+      high: 1.31
+      level: 95
+  notes: Cox death hazard. Stratified estimates do not test effect modification. Age 60 included in younger stratum by table.
+  claim_id: PMC8879005.c68
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: exposure
+    label: smoking for 1–10 years
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: 1-10 525 118 22.48 0.92 (0.72-1.17) 0.4871 723 220 30.43 1.04 (0.89-1.22) 0.6071
+  comparison:
+    type: survival
+    comparator:
+      label: never smoking in age >60
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: alcohol
+    - label: remote residence
+    - label: site
+    - label: stage
+    - label: grade
+    - label: Charlson group
+  reported_stats:
+    hazard_ratio: 1.04
+    p_value: 0.6071
+    ci:
+      low: 0.89
+      high: 1.22
+      level: 95
+  notes: Cox death hazard. Stratified estimates do not test effect modification. Age 60 included in younger stratum by table.
+  claim_id: PMC8879005.c69
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: exposure
+    label: smoking for 11–30 years
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: 11-30 1200 242 20.17 1.03 (0.86-1.24) 0.7198 1328 450 33.89 1.15 (1.02-1.30) 0.0190
+  comparison:
+    type: survival
+    comparator:
+      label: never smoking in age >60
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: alcohol
+    - label: remote residence
+    - label: site
+    - label: stage
+    - label: grade
+    - label: Charlson group
+  reported_stats:
+    hazard_ratio: 1.15
+    p_value: 0.019
+    ci:
+      low: 1.02
+      high: 1.3
+      level: 95
+  notes: Cox death hazard. Stratified estimates do not test effect modification. Age 60 included in younger stratum by table.
+  claim_id: PMC8879005.c70
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: exposure
+    label: smoking for over 30 years
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: '>30 330 85 25.76 1.43 (1.10-1.87) 0.0074 2166 774 35.73 1.12 (1.02-1.24) 0.0209'
+  comparison:
+    type: survival
+    comparator:
+      label: never smoking in age >60
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: alcohol
+    - label: remote residence
+    - label: site
+    - label: stage
+    - label: grade
+    - label: Charlson group
+  reported_stats:
+    hazard_ratio: 1.12
+    p_value: 0.0209
+    ci:
+      low: 1.02
+      high: 1.24
+      level: 95
+  notes: Cox death hazard. Stratified estimates do not test effect modification. Age 60 included in younger stratum by table.
+  claim_id: PMC8879005.c71
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: smoking intensity
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: Trend test p = 0.9888 p = 0.1497
+  comparison:
+    type: survival
+    comparator:
+      label: increasing categories in age >60
+  reported_stats:
+    p_value: 0.1497
+  notes: Linear trend test, model adjustment not specified separately. No subgroup interaction inferred.
+  claim_id: PMC8879005.c72
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: smoking duration
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: Trend test p = 0.2077 p = 0.1265
+  comparison:
+    type: survival
+    comparator:
+      label: increasing categories in age >60
+  reported_stats:
+    p_value: 0.1265
+  notes: Linear trend test, model adjustment not specified separately. No subgroup interaction inferred.
+  claim_id: PMC8879005.c73
+  context_id: ctx1
+discrepancies:
+- discrepancy_id: d1
+  kind: within_paper
+  statements:
+  - locator:
+      section: Abstract
+    quote: A multivariable Cox model indicated that smoking patients had a 1.11-fold higher mortality risk (HR = 1.11, 95%
+      CI = 1.05-1.19) than nonsmoking patients did.
+  - locator:
+      section: Results
+      figure_or_table: Table 2
+    quote: Quit/Current 6272 1889 30.12 1.11 (1.05-1.19) 0.0009 1.10 (1.03-1.18) 0.0056
+  claim_ids:
+  - PMC8879005.c04
+  - PMC8879005.c11

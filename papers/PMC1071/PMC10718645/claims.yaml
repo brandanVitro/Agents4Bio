@@ -1,0 +1,1170 @@
+schema_version: '0.4'
+paper_id: PMC10718645
+claims:
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: advanced presentation
+  object:
+    kind: disease
+    label: colorectal cancer
+    id: MONDO:0005575
+  predicate: occurs_in
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: III 1,833 32.3 IV 2,239 39.5
+  reported_stats:
+    stage_three: 1833
+    stage_four: 2239
+    stage_three_pct: 32.3
+    stage_four_pct: 39.5
+  notes: Selected cases, age category counts difficult to reconcile with reported mean and SD.
+  claim_id: PMC10718645.c01
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: mortality
+    id: EFO:0004352
+  object:
+    kind: disease
+    label: colorectal cancer
+    id: MONDO:0005575
+  predicate: occurs_in
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2
+    quote: Out of 5,675 patients included, 2,055 had died, 3,534 were censored, and only 86 were alive within 5 years of CRC
+      diagnosis.
+  reported_stats:
+    numerator: 2055
+    denominator: 5675
+    censored_as_reported: 3534
+    at_risk_60_months: 86
+  notes: Authors list 86 alive separately. Survival estimates account for censoring, curves extend beyond five years.
+  claim_id: PMC10718645.c02
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  object:
+    kind: disease
+    label: colorectal cancer
+    id: MONDO:0005575
+  predicate: occurs_in
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Overall 5,675 68.5 [66.9-70.0] 34.7 [32.6-36.7] 18.4 [16.2-20.9] 24
+  reported_stats:
+    one_year_pct: 68.5
+    three_year_pct: 34.7
+    five_year_pct: 18.4
+    median_months: 24
+    ci:
+      low: 16.2
+      high: 20.9
+      level: 95
+  notes: Interval for five-year Kaplan–Meier estimate. Small risk set at five years.
+  claim_id: PMC10718645.c03
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: female sex
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Sex 0.235 Male 3,174 67.5 [65.4-69.5] 34.5 [31.8-37.2] 17.2 [14.1-20.5] 23 Female 2,501 69.6 [67.3-71.9] 34.8 [31.8-38.0]
+      20.0 [16.5-23.6] 24
+  comparison:
+    type: survival
+    comparator:
+      label: male
+  reported_stats:
+    female_5y_pct: 20
+    male_5y_pct: 17.2
+    p_value: 0.235
+  notes: Log-rank.
+  claim_id: PMC10718645.c04
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: age ≥80
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3
+    quote: Age group <0.001 <80 3,444 72.5 [70.6-74.4] 38.3 [35.6-41.0] 19.8 [16.7-23.2] 27 ≥80 2,231 62.4 [59.8-64.9] 29.5
+      [26.5-32.5] 16.4 [13.3-19.9] 20
+  comparison:
+    type: survival
+    comparator:
+      label: under 80
+  reported_stats:
+    older_5y_pct: 16.4
+    younger_5y_pct: 19.8
+    older_median_months: 20
+    younger_median_months: 27
+    p_value:
+      value: 0.001
+      relation: below
+  notes: Log-rank and precise values from Table 2.
+  claim_id: PMC10718645.c05
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  object:
+    kind: measured_outcome
+    label: ethnicity
+  predicate: differs_between
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4
+    quote: Ethnic groups <0.001 Malays 2,342 65.1 [62.6-67.4] 32.0 [29.0-35.0] 19.3 [15.8-23.2] 22 Chinese 2,685 69.6 [67.2-71.8]
+      34.2 [31.2-37.1] 14.6 [11.6-18.0] 24 Indians 349 73.4 [66.8-78.9] 40.8 [32.1-49.2] 21.8 [13.0-32.0] 27 Others 299 80.8
+      [74.2-85.9] 56.4 [45.9-65.7] 46.3 [33.5-58.1] 49
+  comparison:
+    type: multi_level
+  reported_stats:
+    malay: 19.3
+    chinese: 14.6
+    indian: 21.8
+    other: 46.3
+    p_value:
+      value: 0.001
+      relation: below
+  notes: Global log-rank. Five-year percentages from Table 2. Unadjusted, late risk sets small.
+  claim_id: PMC10718645.c06
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  object:
+    kind: measured_outcome
+    label: stage
+  predicate: differs_between
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5
+    quote: Stages at diagnosis <0.001 0 254 80.6 [73.6-85.9] 69.6 [60.9-76.7] 51.1 [37.9-62.9] 63 I 329 82.9 [76.2-87.9] 53.0
+      [40.4-64.1] 26.5 [14.2-40.5] 41 II 1,020 83.0 [79.5-86.0] 52.8 [46.6-58.6] 31.0 [23.4-38.8] 40 III 1,833 78.5 [75.8-81.0]
+      39.2 [35.2-43.2] 21.2 [16.7-26.0] 30 IV 2,239 54.5 [52.1-56.9] 21.6 [19.2-24.0] 9.0 [6.6-11.9] 14
+  comparison:
+    type: multi_level
+  reported_stats:
+    in_situ: 51.1
+    one: 26.5
+    two: 31
+    three: 21.2
+    four: 9
+    p_value:
+      value: 0.001
+      relation: below
+  notes: Global log-rank. Five-year percentages from Table 2. Unadjusted, late risk sets small.
+  claim_id: PMC10718645.c07
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  object:
+    kind: measured_outcome
+    label: primary site
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Cancer sites 0.410 Colon 2,930 68.9 [66.7-71.0] 36.0 [33.2-38.8] 18.9 [15.8-22.2] 24 Rectosigmoid 889 66.0 [61.9-69.7]
+      34.3 [29.4-39.3] 17.4 [12.2-23.4] 23 Rectum 1,856 68.9 [66.2-71.5] 32.5 [28.9-36.1] 18.3 [14.0-23.0] 23
+  comparison:
+    type: multi_level
+  reported_stats:
+    colon: 18.9
+    rectosigmoid: 17.4
+    rectum: 18.3
+    p_value: 0.41
+  notes: Global log-rank. Five-year percentages from Table 2. Unadjusted, late risk sets small.
+  claim_id: PMC10718645.c08
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  object:
+    kind: measured_outcome
+    label: treatment modality
+  predicate: differs_between
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Treatment modalities <0.001 None 1,016 59.7 [56.1-63.1] 36.3 [32.3-40.3] 24.0 [19.3-29.0] 18 Surgery 2,013 67.6
+      [64.7-70.2] 33.7 [30.1-37.4] 16.0 [12.2-20.2] 24 Chemotherapy 540 64.4 [58.8-69.4] 27.6 [21.3-34.3] 11.3 [5.4-19.7]
+      19 Radiotherapy 117 62.5 [50.3-72.5] 23.4 [12.0-37.0] 16.7 [6.9-30.3] 19 Others 221 54.6 [46.3-62.2] 21.2 [13.5-30.2]
+      9.7 [3.9-18.9] 15 Combined 1,768 78.2 [75.6-80.5] 38.0 [34.2-41.8] 19.9 [15.7-24.5] 29
+  comparison:
+    type: multi_level
+  reported_stats:
+    none: 24
+    surgery: 16
+    chemotherapy: 11.3
+    radiotherapy: 16.7
+    other: 9.7
+    combined: 19.9
+    p_value:
+      value: 0.001
+      relation: below
+  notes: Global log-rank. Five-year percentages from Table 2. Unadjusted, late risk sets small.
+  claim_id: PMC10718645.c09
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: treatment receipt
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: associated_with
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6
+    quote: Treatment status 0.003 Not received 1,016 59.7 [56.1-63.1] 36.3 [32.3-40.3] 24.0 [19.3-29.0] 18 Received 4,659
+      70.7 [68.9-72.4] 33.9 [31.6-36.2] 16.6 [14.0-19.3] 25
+  comparison:
+    type: survival
+    comparator:
+      label: untreated
+  reported_stats:
+    treated_1y_pct: 70.7
+    untreated_1y_pct: 59.7
+    treated_3y_pct: 33.9
+    untreated_3y_pct: 36.3
+    treated_5y_pct: 16.6
+    untreated_5y_pct: 24
+    p_value: 0.003
+  notes: Curves cross. Log-rank and estimates from Table 2. Early ordering reverses by three years, complicating a constant
+    hazard interpretation.
+  claim_id: PMC10718645.c10
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  object:
+    kind: measured_outcome
+    label: ethnicity within stage 0
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 0 29.9 13.8 84.2 - 0.269
+  comparison:
+    type: multi_level
+  reported_stats:
+    malay: 29.9
+    chinese: 13.8
+    indian: 84.2
+    p_value: 0.269
+  notes: Gehan–Breslow–Wilcoxon. Reported five-year percentages. Blank cells omitted.
+  claim_id: PMC10718645.c11
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  object:
+    kind: measured_outcome
+    label: ethnicity within stage I
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: I 18.5 0 69.5 - 0.100
+  comparison:
+    type: multi_level
+  reported_stats:
+    malay: 18.5
+    chinese: 0
+    indian: 69.5
+    p_value: 0.1
+  notes: Gehan–Breslow–Wilcoxon. Reported five-year percentages. Blank cells omitted.
+  claim_id: PMC10718645.c12
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  object:
+    kind: measured_outcome
+    label: ethnicity within stage II
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: II 22.4 30.0 22.6 45.5 0.505
+  comparison:
+    type: multi_level
+  reported_stats:
+    malay: 22.4
+    chinese: 30
+    indian: 22.6
+    other: 45.5
+    p_value: 0.505
+  notes: Gehan–Breslow–Wilcoxon. Reported five-year percentages. Blank cells omitted.
+  claim_id: PMC10718645.c13
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  object:
+    kind: measured_outcome
+    label: ethnicity within stage III
+  predicate: differs_between
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: III 13.0 13.4 10.1 62.2 <0.001
+  comparison:
+    type: multi_level
+  reported_stats:
+    malay: 13
+    chinese: 13.4
+    indian: 10.1
+    other: 62.2
+    p_value:
+      value: 0.001
+      relation: below
+  notes: Gehan–Breslow–Wilcoxon. Reported five-year percentages. Blank cells omitted.
+  claim_id: PMC10718645.c14
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  object:
+    kind: measured_outcome
+    label: ethnicity within stage IV
+  predicate: differs_between
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: IV 6.1 2.1 - 18.4 <0.001
+  comparison:
+    type: multi_level
+  reported_stats:
+    malay: 6.1
+    chinese: 2.1
+    other: 18.4
+    p_value:
+      value: 0.001
+      relation: below
+  notes: Gehan–Breslow–Wilcoxon. Reported five-year percentages. Blank cells omitted.
+  claim_id: PMC10718645.c15
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  object:
+    kind: measured_outcome
+    label: treatment modality within stage 0
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: 0 47.6 18.1 75.0 - - 11.3 0.147
+  comparison:
+    type: multi_level
+  reported_stats:
+    none: 47.6
+    surgery: 18.1
+    chemotherapy: 75
+    combined: 11.3
+    p_value: 0.147
+  notes: Gehan–Breslow–Wilcoxon. Five-year percentages with missing categories omitted. No pairwise inference.
+  claim_id: PMC10718645.c16
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  object:
+    kind: measured_outcome
+    label: treatment modality within stage I
+  predicate: differs_between
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: I 4.9 21.9 - - - 37.3 0.007
+  comparison:
+    type: multi_level
+  reported_stats:
+    none: 4.9
+    surgery: 21.9
+    combined: 37.3
+    p_value: 0.007
+  notes: Gehan–Breslow–Wilcoxon. Five-year percentages with missing categories omitted. No pairwise inference.
+  claim_id: PMC10718645.c17
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  object:
+    kind: measured_outcome
+    label: treatment modality within stage II
+  predicate: differs_between
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: II 38.1 26.5 - - - 30.9 <0.001
+  comparison:
+    type: multi_level
+  reported_stats:
+    none: 38.1
+    surgery: 26.5
+    combined: 30.9
+    p_value:
+      value: 0.001
+      relation: below
+  notes: Gehan–Breslow–Wilcoxon. Five-year percentages with missing categories omitted. No pairwise inference.
+  claim_id: PMC10718645.c18
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  object:
+    kind: measured_outcome
+    label: treatment modality within stage III
+  predicate: differs_between
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: III 14.8 15.6 13.2 - - 19.5 <0.001
+  comparison:
+    type: multi_level
+  reported_stats:
+    none: 14.8
+    surgery: 15.6
+    chemotherapy: 13.2
+    combined: 19.5
+    p_value:
+      value: 0.001
+      relation: below
+  notes: Gehan–Breslow–Wilcoxon. Five-year percentages with missing categories omitted. No pairwise inference.
+  claim_id: PMC10718645.c19
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  object:
+    kind: measured_outcome
+    label: treatment modality within stage IV
+  predicate: differs_between
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: IV 8.9 2.7 - - 11.2 4.5 <0.001
+  comparison:
+    type: multi_level
+  reported_stats:
+    none: 8.9
+    surgery: 2.7
+    other: 11.2
+    combined: 4.5
+    p_value:
+      value: 0.001
+      relation: below
+  notes: Gehan–Breslow–Wilcoxon. Five-year percentages with missing categories omitted. No pairwise inference.
+  claim_id: PMC10718645.c20
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: age ≥80
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: ≥80 2,231 916 1.24 (1.14-1.36) <0.001
+  comparison:
+    type: survival
+    comparator:
+      label: under 80
+    adjusted_for:
+    - label: sex
+    - label: cancer site
+  reported_stats:
+    hazard_ratio: 1.24
+    p_value:
+      value: 0.001
+      relation: below
+    ci:
+      low: 1.14
+      high: 1.36
+      level: 95
+  notes: 'Backward Cox, adjustment explicitly named in footnote. '
+  claim_id: PMC10718645.c21
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: Chinese
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: positively_associated_with
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: Chinese 2,685 965 0.85 (0.78-0.93) 0.001
+  comparison:
+    type: survival
+    comparator:
+      label: Malay
+    adjusted_for:
+    - label: sex
+    - label: cancer site
+  reported_stats:
+    hazard_ratio: 0.85
+    p_value: 0.001
+    ci:
+      low: 0.78
+      high: 0.93
+      level: 95
+  notes: Backward Cox, adjustment explicitly named in footnote. Adjusted hazard differs from crude five-year ordering.
+  claim_id: PMC10718645.c22
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: Indian
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: Indian 349 110 0.85 (0.69-1.03) 0.099
+  comparison:
+    type: survival
+    comparator:
+      label: Malay
+    adjusted_for:
+    - label: sex
+    - label: cancer site
+  reported_stats:
+    hazard_ratio: 0.85
+    p_value: 0.099
+    ci:
+      low: 0.69
+      high: 1.03
+      level: 95
+  notes: 'Backward Cox, adjustment explicitly named in footnote. '
+  claim_id: PMC10718645.c23
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: other ethnic groups
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: positively_associated_with
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: Others 299 63 0.45 (0.35-0.58) <0.001
+  comparison:
+    type: survival
+    comparator:
+      label: Malay
+    adjusted_for:
+    - label: sex
+    - label: cancer site
+  reported_stats:
+    hazard_ratio: 0.45
+    p_value:
+      value: 0.001
+      relation: below
+    ci:
+      low: 0.35
+      high: 0.58
+      level: 95
+  notes: 'Backward Cox, adjustment explicitly named in footnote. '
+  claim_id: PMC10718645.c24
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: stage I
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: I 329 61 1.51 (1.05-2.16) 0.027
+  comparison:
+    type: survival
+    comparator:
+      label: stage 0
+    adjusted_for:
+    - label: sex
+    - label: cancer site
+  reported_stats:
+    hazard_ratio: 1.51
+    p_value: 0.027
+    ci:
+      low: 1.05
+      high: 2.16
+      level: 95
+  notes: 'Backward Cox, adjustment explicitly named in footnote. '
+  claim_id: PMC10718645.c25
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: stage II
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: II 1,020 197 1.46 (1.08-1.97) 0.013
+  comparison:
+    type: survival
+    comparator:
+      label: stage 0
+    adjusted_for:
+    - label: sex
+    - label: cancer site
+  reported_stats:
+    hazard_ratio: 1.46
+    p_value: 0.013
+    ci:
+      low: 1.08
+      high: 1.97
+      level: 95
+  notes: 'Backward Cox, adjustment explicitly named in footnote. '
+  claim_id: PMC10718645.c26
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: stage III
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: III 1,833 509 2.17 (1.64-2.87) <0.001
+  comparison:
+    type: survival
+    comparator:
+      label: stage 0
+    adjusted_for:
+    - label: sex
+    - label: cancer site
+  reported_stats:
+    hazard_ratio: 2.17
+    p_value:
+      value: 0.001
+      relation: below
+    ci:
+      low: 1.64
+      high: 2.87
+      level: 95
+  notes: 'Backward Cox, adjustment explicitly named in footnote. '
+  claim_id: PMC10718645.c27
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: stage IV
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: IV 2,239 1,234 4.28 (3.26-5.62) <0.001
+  comparison:
+    type: survival
+    comparator:
+      label: stage 0
+    adjusted_for:
+    - label: sex
+    - label: cancer site
+  reported_stats:
+    hazard_ratio: 4.28
+    p_value:
+      value: 0.001
+      relation: below
+    ci:
+      low: 3.26
+      high: 5.62
+      level: 95
+  notes: 'Backward Cox, adjustment explicitly named in footnote. '
+  claim_id: PMC10718645.c28
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: treatment received
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: positively_associated_with
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: Received 4,659 1,587 0.66 (0.59-0.75) <0.001
+  comparison:
+    type: survival
+    comparator:
+      label: no treatment
+    adjusted_for:
+    - label: sex
+    - label: cancer site
+  reported_stats:
+    hazard_ratio: 0.66
+    p_value:
+      value: 0.001
+      relation: below
+    ci:
+      low: 0.59
+      high: 0.75
+      level: 95
+  notes: Backward Cox, adjustment explicitly named in footnote. Overlapping treatment variables and crossing curves, no causal
+    inference.
+  claim_id: PMC10718645.c29
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: surgery alone
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: Surgery 2,013 666 1.42 (1.27-1.59) <0.001
+  comparison:
+    type: survival
+    comparator:
+      label: combined treatment
+    adjusted_for:
+    - label: sex
+    - label: cancer site
+  reported_stats:
+    hazard_ratio: 1.42
+    p_value:
+      value: 0.001
+      relation: below
+    ci:
+      low: 1.27
+      high: 1.59
+      level: 95
+  notes: Backward Cox, adjustment explicitly named in footnote. Overlapping treatment variables and crossing curves, no causal
+    inference.
+  claim_id: PMC10718645.c30
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: chemotherapy alone
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: Chemotherapy 540 200 1.34 (1.14-1.57) <0.001
+  comparison:
+    type: survival
+    comparator:
+      label: combined treatment
+    adjusted_for:
+    - label: sex
+    - label: cancer site
+  reported_stats:
+    hazard_ratio: 1.34
+    p_value:
+      value: 0.001
+      relation: below
+    ci:
+      low: 1.14
+      high: 1.57
+      level: 95
+  notes: Backward Cox, adjustment explicitly named in footnote. Overlapping treatment variables and crossing curves, no causal
+    inference.
+  claim_id: PMC10718645.c31
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: radiotherapy alone
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: Radiotherapy 117 49 1.50 (1.12-2.00) 0.007
+  comparison:
+    type: survival
+    comparator:
+      label: combined treatment
+    adjusted_for:
+    - label: sex
+    - label: cancer site
+  reported_stats:
+    hazard_ratio: 1.5
+    p_value: 0.007
+    ci:
+      low: 1.12
+      high: 2
+      level: 95
+  notes: Backward Cox, adjustment explicitly named in footnote. Overlapping treatment variables and crossing curves, no causal
+    inference.
+  claim_id: PMC10718645.c32
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: other single treatment
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: negatively_associated_with
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: Others 221 109 1.83 (1.49-2.25) <0.001
+  comparison:
+    type: survival
+    comparator:
+      label: combined treatment
+    adjusted_for:
+    - label: sex
+    - label: cancer site
+  reported_stats:
+    hazard_ratio: 1.83
+    p_value:
+      value: 0.001
+      relation: below
+    ci:
+      low: 1.49
+      high: 2.25
+      level: 95
+  notes: Backward Cox, adjustment explicitly named in footnote. Overlapping treatment variables and crossing curves, no causal
+    inference.
+  claim_id: PMC10718645.c33
+  context_id: ctx1
+discrepancies:
+- discrepancy_id: d1
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: Furthermore, those who received a single therapy (surgery, chemotherapy, radiotherapy, or others) had a higher
+      risk of CRC death than those who received more than one treatment modality (all p < 0.001).
+  - locator:
+      section: Results
+      figure_or_table: Table 5
+    quote: Radiotherapy 117 49 1.50 (1.12-2.00) 0.007
+  claim_ids:
+  - PMC10718645.c32

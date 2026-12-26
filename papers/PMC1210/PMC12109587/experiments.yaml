@@ -1,0 +1,35 @@
+schema_version: '0.4'
+paper_id: PMC12109587
+models: []
+contexts:
+- context_id: ctx1
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  model_system: human_in_vivo
+  sex: mixed
+  age_or_stage: adult
+  strain_or_population: US SEER 22 registries, ages ≥20 with CRC diagnosed 2006–15. Five-year CRC-specific survival
+    from diagnosis, censoring other deaths by 2020. Tract persistent poverty means ≥20% below poverty for about
+    30 years. Rurality from 2010 RUCA. Area exposures may mismatch diagnosis dates. Registry group labels are social
+    categories. Lifestyle and comorbidity unavailable.
+  disease_state:
+    kind: disease
+    label: colorectal cancer
+    id: MONDO:0005575
+experiments:
+- experiment_id: e1
+  locator: Tables 1–3, Figure 1 and Supplementary Table S1
+  assay: UNRESOLVED:registry cause-specific survival with census tract linkage
+  design: retrospective_cohort
+  context_id: ctx1
+  reported_n: 532868
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  datasets:
+  - use: reused
+    described_as: SEER 22 Incidence with Census Tract Attributes, November 2022 submission
+    source_kind: consortium
+    locatable: false

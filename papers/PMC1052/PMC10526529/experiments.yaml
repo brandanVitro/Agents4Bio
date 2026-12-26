@@ -1,0 +1,63 @@
+schema_version: '0.4'
+paper_id: PMC10526529
+models: []
+contexts:
+- context_id: ctx1
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  model_system: human_in_vivo
+  sex: mixed
+  age_or_stage: under 90
+  strain_or_population: German and Danish registry cases of invasive colon C18 cancer, 2004–16, aged under 90. Excluded
+    death certificate only or incidental autopsy cases. Death from any cause through 2017. Staging and treatment
+    ascertainment differ across borders. Unknown treatment pooled with no treatment.
+  disease_state:
+    kind: disease
+    label: malignant colon neoplasm
+    id: MONDO:0021063
+- context_id: ctx2
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  model_system: human_in_vivo
+  sex: mixed
+  age_or_stage: under 90
+  strain_or_population: German and Danish registry cases of invasive rectal including rectosigmoid C19–20 cancer,
+    2004–16, aged under 90. Excluded death certificate only or incidental autopsy cases. Death from any cause through
+    2017. Staging and treatment ascertainment differ across borders. Unknown treatment pooled with no treatment.
+  disease_state:
+    kind: disease
+    label: rectal cancer
+    id: MONDO:0006519
+experiments:
+- experiment_id: e1
+  locator: Tables 1–2 and Figures 1–4
+  assay: UNRESOLVED:population registry survival analysis
+  design: retrospective_cohort
+  context_id: ctx1
+  reported_n: 32067
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  datasets:
+  - use: reused
+    described_as: Schleswig-Holstein cancer registry and Danish NORDCAN source registers
+    source_kind: consortium
+    locatable: false
+- experiment_id: e2
+  locator: Tables 1–2 and Figures 1–4
+  assay: UNRESOLVED:population registry survival analysis
+  design: retrospective_cohort
+  context_id: ctx2
+  reported_n: 17172
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  datasets:
+  - use: reused
+    described_as: Schleswig-Holstein cancer registry and Danish NORDCAN source registers
+    source_kind: consortium
+    locatable: false
