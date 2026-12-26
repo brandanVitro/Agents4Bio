@@ -1,0 +1,92 @@
+schema_version: review-0.1
+paper_id: PMC11614722
+claims_sha256: 0de6e88fd0200a5234881d6a4b7fbf73ca9e540b8288c8c19827012f3c0b8ae6
+claims_content_sha256: 7a5ac91c4747d36bc49058eef18ce624b3e8f93299273ec9db4de3321fca1571
+experiments_sha256: 5c6cb44b2f04cfe3e9391e863cfa503072079a7a76d5c2e81ef4499a8f0b6897
+provenance:
+  reviewer: brandanVitro
+  reviewer_id: 207126911
+  model: gpt-6.3-astra
+  reviewed_at: '2026-12-26'
+verdicts:
+- claim_id: PMC11614722.c62
+  verdict: agrees
+  where: GSEA and Supplementary Figure 3A–B
+  quote: For the high-expression ATF2 group, the top three upregulated pathways were epithelial-mesenchymal transition
+    (EMT), mitotic spindle, and myogenesis, while the top three downregulated pathways were oxidative phosphorylation,
+    fatty acid metabolism, and KRAS signaling DN.
+  note: High versus low ATF2 shows positive EMT enrichment. Supplement adds NES 1.33, P=.0126 and adjusted P=.042,
+    omitted by the qualitative record.
+- claim_id: PMC11614722.c15
+  verdict: agrees
+  where: Immune infiltration, Figure 3C
+  quote: Compared to normal tissue, cancerous tissue in ESCC showed increased infiltration of memory B cells, activated
+    memory CD4+ T cells, resting NK cells, M0 macrophages, M1 macrophages, resting dendritic cells, and activated
+    dendritic cells and decreased infiltration of naive B cells, CD8+ T cells, follicular helper T cells, regulatory
+    T cells, activated NK cells, monocytes, activated mast cells, and eosinophils (Figure 3C).
+  note: Memory B fractions estimated by CIBERSORT are higher in cancer than adjacent normal tissue. The graph adds
+    three stars without an exact P value.
+- claim_id: PMC11614722.c50
+  verdict: agrees
+  where: Immunoregulators, Figure 4B
+  quote: ALOXE3 was significantly positively correlated with CD40 and TNFSF14, and negatively correlated with CXCL12
+    (Figures 4B, C, all p < 0.01).
+  note: The ALOXE3 and TNFSF14 cell is red with three stars, Pearson P<.001. No numeric coefficient printed.
+- claim_id: PMC11614722.c77
+  verdict: conflicts
+  where: Immune infiltration, Figure 4A
+  quote: ALOXE3 negatively correlated with the infiltration of regulatory T cells, activated NK cells, and resting
+    mast cells, among others (Figure 4A).
+  note: The activated NK fraction has correlation −.29 with ALOXE3. The direction should be decrease to match the
+    inverse relationship. Resting NK cells are a separate positive association.
+- claim_id: PMC11614722.c13
+  verdict: agrees
+  where: Nomogram, Figure 6A
+  quote: The results showed that all three chemoradiotherapy sensitivity-related genes had a greater impact on prognosis
+    prediction than TNM staging, with SLC27A5 contributing the most (Figure 6A).
+  note: SLC27A5 has the widest point span in the three-gene plus TNM model in the Beijing data. Stages I and II
+    are combined. This is a model contribution, without independent validation.
+- claim_id: PMC11614722.c68
+  verdict: agrees
+  where: GSEA and Supplementary Figure 3A
+  quote: For the high-expression ATF2 group, the top three upregulated pathways were epithelial-mesenchymal transition
+    (EMT), mitotic spindle, and myogenesis, while the top three downregulated pathways were oxidative phosphorylation,
+    fatty acid metabolism, and KRAS signaling DN. Additionally, the p53 pathway was also downregulated (Supplementary
+    Figure 3A, B).
+  note: The high ATF2 group shows negative p53 pathway enrichment. The supplement further reports NES −1.63 and
+    adjusted P=.0031.
+- claim_id: PMC11614722.c37
+  verdict: agrees
+  where: Immunoregulators, Figure 4B
+  quote: Results indicated that ATF2 was significantly positively correlated with TNFRSF25, TNFRSF14, and ADORA2A,
+    and negatively correlated with CD40, CD70, ENTPD1, and HAVCR2.
+  note: CD70 correlates inversely with ATF2 expression. Two stars indicate Pearson P<.01, no individual effect size
+    printed.
+- claim_id: PMC11614722.c55
+  verdict: different_form
+  where: Drug sensitivity, Figure 5B
+  quote: Specifically, patients with higher ATF2 expression were significantly less responsive to erlotinib and
+    gefitinib, whereas those with increased ALOXE3 expression were significantly more sensitive to vinorelbine,
+    paclitaxel, docetaxel, fluorouracil, erlotinib, gefitinib, and lapatinib.
+  note: Higher ALOXE3 corresponds to lower predicted paclitaxel IC50 (P=.0064). A high versus low comparison is
+    shown, without a continuous slope or clinical efficacy test. Package differs between Methods and Results.
+- claim_id: PMC11614722.c44
+  verdict: agrees
+  where: Immunoregulators, Figure 4B
+  quote: SLC27A5 was significantly positively correlated with CD274, and negatively correlated with TNFRSF9 and
+    TGFBR1.
+  note: SLC27A5 and TNFRSF9 show an inverse Pearson relationship marked with two stars (P<.01). No exact coefficient
+    given.
+- claim_id: PMC11614722.c40
+  verdict: agrees
+  where: Immune infiltration, Figure 4A
+  quote: SLC27A5 negatively correlated with the infiltration of memory B cells, resting memory CD4+ T cells, and
+    M0 macrophages, among others.
+  note: The estimated memory B fraction is inversely correlated with SLC27A5, r=−.22. No cell-specific significance
+    shown.
+- claim_id: PMC11614722.c61
+  verdict: different_form
+  where: Drug sensitivity, Figure 5F
+  quote: Patients with higher SLC27A5 expression were more sensitive to oxaliplatin (Figures 5A-I, P < 0.05).
+  note: High SLC27A5 has lower modeled oxaliplatin IC50 (P=.0047). Plot contrasts two strata without demonstrating
+    a continuous response. Methods name oncoPredict while Results name pRRophetic.
