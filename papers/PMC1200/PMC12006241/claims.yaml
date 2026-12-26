@@ -1,0 +1,2117 @@
+schema_version: '0.4'
+paper_id: PMC12006241
+claims:
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Mean age at diagnosis, years (range) 45.6 (25-79) 44.5 (27-67) 0.42 45.4 (24-80) 0.43
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: age
+    id: EFO:0000246
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Mastectomy without radiotherapy
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.42
+    mean: 44.5
+    reference_mean: 45.6
+  notes: Means in years.
+  comparison:
+    type: two_group
+    comparator:
+      label: Mastectomy with radiotherapy
+  claim_id: PMC12006241.c01
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: 'Age distribution: ≥ 40 years old, No. (%) 36 (48.6) 79 (54.1) 0.29 171 (70) < 0.001'
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Age ≥40 years
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Mastectomy without radiotherapy
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.29
+    percent: 54.1
+    reference_percent: 48.6
+  notes: Percentages by patient.
+  comparison:
+    type: two_group
+    comparator:
+      label: Mastectomy with radiotherapy
+  claim_id: PMC12006241.c02
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Mutation in, No. (%) < 0.001 < 0.001 BRCA1 45 (56.3) 120 (78) 152 (60) BRCA2 34 (42.5) 33 (21.4) 94 (37.6) Both
+      BRCA1 and BRCA2 1 (0.6) 4 (1.6)
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: BRCA variant distribution
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Mastectomy without radiotherapy
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    percent: 78
+    reference_percent: 56.3
+  notes: Global comparison, BRCA1 percentages shown.
+  comparison:
+    type: two_group
+    comparator:
+      label: Mastectomy with radiotherapy
+  claim_id: PMC12006241.c03
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Awareness of genetic status before BC diagnosis 19/74 (26%) 96/154 (66%) < 0.001 80/244 (33%) < 0.001
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Genetic status known before cancer
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Mastectomy without radiotherapy
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    percent: 66
+    reference_percent: 26
+  notes: Percentages as printed, 96/154 discordant with stated 66%.
+  comparison:
+    type: two_group
+    comparator:
+      label: Mastectomy with radiotherapy
+  claim_id: PMC12006241.c04
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Performed BSO prior to BC diagnosis, No. (%) 7/74 (9.5) 39/146 (26.7) 0.002 51/244 (20.9) 0.233
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Prior bilateral salpingo-oophorectomy
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Mastectomy without radiotherapy
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.002
+    percent: 26.7
+    reference_percent: 9.5
+  notes: Percentages by patient.
+  comparison:
+    type: two_group
+    comparator:
+      label: Mastectomy with radiotherapy
+  claim_id: PMC12006241.c05
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Stage at diagnosis a DCIS, No. (%) 0 28 (18.2) < 0.001 25 (10) < 0.001 T1N0, No. (%) 3 (3.75) 91 (59.1) 89 (35.6)
+      T2-3N0, No. (%) 7 (8.75) 24 (15.6) 42 (16.8) Node-positive disease, No. (%) 67 (83.75) 8 (5.2) 91 (36.4)
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Stage at diagnosis
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Mastectomy without radiotherapy
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    percent: 5.2
+    reference_percent: 83.75
+  notes: Stage distribution, node-positive percentages. Three unknowns per group.
+  comparison:
+    type: two_group
+    comparator:
+      label: Mastectomy with radiotherapy
+  claim_id: PMC12006241.c06
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: (%) 40 (50) 77 (61.6) 0.14 128 (56.9) 0.506
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Triple-negative disease
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Mastectomy without radiotherapy
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.14
+    percent: 61.6
+    reference_percent: 50
+  notes: Invasive subset percentages.
+  comparison:
+    type: two_group
+    comparator:
+      label: Mastectomy with radiotherapy
+  claim_id: PMC12006241.c07
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: (%) 76 (95) 88 (57.1) P < 0.001 179 (71.6) P = 0.002
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Chemotherapy use
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Mastectomy without radiotherapy
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    percent: 57.1
+    reference_percent: 95
+  notes: Chemotherapy with or without anti-HER2 treatment. Endocrine therapy excluded.
+  comparison:
+    type: two_group
+    comparator:
+      label: Mastectomy with radiotherapy
+  claim_id: PMC12006241.c08
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Post-operative 18/76 (23.7) 64/88 (72.7) P < 0.001 97/179 (54.2) P < 0.001
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Postoperative chemotherapy among recipients
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Mastectomy without radiotherapy
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    percent: 72.7
+    reference_percent: 23.7
+  notes: Percentages among 88, 76 and 179 chemotherapy recipients, respectively.
+  comparison:
+    type: two_group
+    comparator:
+      label: Mastectomy with radiotherapy
+  claim_id: PMC12006241.c09
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: At a median follow-up of 75.3 months, LRR as first failure was more common in the non-PMRT group (13%; 20/154 breasts
+      versus the PMRT group (1.25%; 1/80 breasts; p = 0.003), and the BCT group (6.4%; 16/250; p = 0.024) (Table 3).
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Locoregional recurrence as first failure
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Mastectomy without radiotherapy
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.003
+    numerator: 20
+    denominator: 154
+    percent: 13
+    reference_events: 1
+    reference_n: 80
+    reference_percent: 1.25
+  notes: Per breast, median follow-up 75.3 months. No concurrent distant failure. Substantial baseline stage imbalance.
+  comparison:
+    type: two_group
+    comparator:
+      label: Mastectomy with radiotherapy
+  claim_id: PMC12006241.c10
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Distant recurrence (% of patients) 11/80 (13.8) 1/142 (0.7) P < 0.001 22/244 (9) P < 0.001
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Distant recurrence as first failure
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Mastectomy without radiotherapy
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    numerator: 1
+    denominator: 142
+    percent: 0.7
+    reference_events: 11
+    reference_n: 80
+    reference_percent: 13.8
+  notes: Per patient as tabulated. Group counts total 466 despite 464 patients in Results. No adjustment for stage.
+  comparison:
+    type: two_group
+    comparator:
+      label: Mastectomy with radiotherapy
+  claim_id: PMC12006241.c11
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Contralateral metachronous second primary (out of patients without RRM)& 3/24 (12.5%)a 0/7 NS 29/209 (13.9%) NS
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Contralateral primary without risk-reducing surgery
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Mastectomy without radiotherapy
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    percent: 0
+    reference_percent: 12.5
+  notes: Table 3 percentages. Bilateral presentations excluded.
+  comparison:
+    type: two_group
+    comparator:
+      label: Mastectomy with radiotherapy
+  claim_id: PMC12006241.c12
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Contralateral metachronous second primary (out of patients after RRM)& 1/50 (2) 1/125 (0.8) NS 0/29 NS
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Contralateral primary after risk-reducing surgery
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Mastectomy without radiotherapy
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    percent: 0.8
+    reference_percent: 2
+  notes: Table 3 percentages. Bilateral presentations excluded. Counts after prophylactic surgery conflict with pooled narrative.
+  comparison:
+    type: two_group
+    comparator:
+      label: Mastectomy with radiotherapy
+  claim_id: PMC12006241.c13
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Non-BC after BC diagnosis (% of patients) 2/80 (2.5)b 6/142 (4.2)d NS 5/244 (2)f NS
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Subsequent non-breast cancer
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Mastectomy without radiotherapy
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    percent: 4.2
+    reference_percent: 2.5
+  notes: Table 3 percentages. Patient counts differ from parent cohort.
+  comparison:
+    type: two_group
+    comparator:
+      label: Mastectomy with radiotherapy
+  claim_id: PMC12006241.c14
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Alive (all) 71 (88.75) 134 (94.4) P = 0.503 228 (93.4) P = 0.22
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Alive at last contact
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Mastectomy without radiotherapy
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.503
+    percent: 94.4
+    reference_percent: 88.75
+  notes: Table 3 percentages. Patient counts differ from parent cohort.
+  comparison:
+    type: two_group
+    comparator:
+      label: Mastectomy with radiotherapy
+  claim_id: PMC12006241.c15
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Mean age at diagnosis, years (range) 45.6 (25-79) 44.5 (27-67) 0.42 45.4 (24-80) 0.43
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: age
+    id: EFO:0000246
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Mastectomy without radiotherapy
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.43
+    mean: 44.5
+    reference_mean: 45.4
+  notes: Means in years.
+  comparison:
+    type: two_group
+    comparator:
+      label: Lumpectomy with radiotherapy
+  claim_id: PMC12006241.c16
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: 'Age distribution: ≥ 40 years old, No. (%) 36 (48.6) 79 (54.1) 0.29 171 (70) < 0.001'
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Age ≥40 years
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Mastectomy without radiotherapy
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    percent: 54.1
+    reference_percent: 70
+  notes: Percentages by patient.
+  comparison:
+    type: two_group
+    comparator:
+      label: Lumpectomy with radiotherapy
+  claim_id: PMC12006241.c17
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Mutation in, No. (%) < 0.001 < 0.001 BRCA1 45 (56.3) 120 (78) 152 (60) BRCA2 34 (42.5) 33 (21.4) 94 (37.6) Both
+      BRCA1 and BRCA2 1 (0.6) 4 (1.6)
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: BRCA variant distribution
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Mastectomy without radiotherapy
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    percent: 78
+    reference_percent: 60
+  notes: Global comparison, BRCA1 percentages shown.
+  comparison:
+    type: two_group
+    comparator:
+      label: Lumpectomy with radiotherapy
+  claim_id: PMC12006241.c18
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Awareness of genetic status before BC diagnosis 19/74 (26%) 96/154 (66%) < 0.001 80/244 (33%) < 0.001
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Genetic status known before cancer
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Mastectomy without radiotherapy
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    percent: 66
+    reference_percent: 33
+  notes: Percentages as printed, 96/154 discordant with stated 66%.
+  comparison:
+    type: two_group
+    comparator:
+      label: Lumpectomy with radiotherapy
+  claim_id: PMC12006241.c19
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Performed BSO prior to BC diagnosis, No. (%) 7/74 (9.5) 39/146 (26.7) 0.002 51/244 (20.9) 0.233
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Prior bilateral salpingo-oophorectomy
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Mastectomy without radiotherapy
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.233
+    percent: 26.7
+    reference_percent: 20.9
+  notes: Percentages by patient.
+  comparison:
+    type: two_group
+    comparator:
+      label: Lumpectomy with radiotherapy
+  claim_id: PMC12006241.c20
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Stage at diagnosis a DCIS, No. (%) 0 28 (18.2) < 0.001 25 (10) < 0.001 T1N0, No. (%) 3 (3.75) 91 (59.1) 89 (35.6)
+      T2-3N0, No. (%) 7 (8.75) 24 (15.6) 42 (16.8) Node-positive disease, No. (%) 67 (83.75) 8 (5.2) 91 (36.4)
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Stage at diagnosis
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Mastectomy without radiotherapy
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    percent: 5.2
+    reference_percent: 36.4
+  notes: Stage distribution, node-positive percentages. Three unknowns per group.
+  comparison:
+    type: two_group
+    comparator:
+      label: Lumpectomy with radiotherapy
+  claim_id: PMC12006241.c21
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: (%) 40 (50) 77 (61.6) 0.14 128 (56.9) 0.506
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Triple-negative disease
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Mastectomy without radiotherapy
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.506
+    percent: 61.6
+    reference_percent: 56.9
+  notes: Invasive subset percentages.
+  comparison:
+    type: two_group
+    comparator:
+      label: Lumpectomy with radiotherapy
+  claim_id: PMC12006241.c22
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: (%) 76 (95) 88 (57.1) P < 0.001 179 (71.6) P = 0.002
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Chemotherapy use
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Mastectomy without radiotherapy
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.002
+    percent: 57.1
+    reference_percent: 71.6
+  notes: Chemotherapy with or without anti-HER2 treatment. Endocrine therapy excluded.
+  comparison:
+    type: two_group
+    comparator:
+      label: Lumpectomy with radiotherapy
+  claim_id: PMC12006241.c23
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Post-operative 18/76 (23.7) 64/88 (72.7) P < 0.001 97/179 (54.2) P < 0.001
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Postoperative chemotherapy among recipients
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Mastectomy without radiotherapy
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    percent: 72.7
+    reference_percent: 54.2
+  notes: Percentages among 88, 76 and 179 chemotherapy recipients, respectively.
+  comparison:
+    type: two_group
+    comparator:
+      label: Lumpectomy with radiotherapy
+  claim_id: PMC12006241.c24
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: At a median follow-up of 75.3 months, LRR as first failure was more common in the non-PMRT group (13%; 20/154 breasts
+      versus the PMRT group (1.25%; 1/80 breasts; p = 0.003), and the BCT group (6.4%; 16/250; p = 0.024) (Table 3).
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Locoregional recurrence as first failure
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Mastectomy without radiotherapy
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.03
+    numerator: 20
+    denominator: 154
+    percent: 13
+    reference_events: 16
+    reference_n: 250
+    reference_percent: 6.4
+  notes: Per breast, median follow-up 75.3 months. No concurrent distant failure. Table and abstract give 0.03, Results 0.024.
+  comparison:
+    type: two_group
+    comparator:
+      label: Lumpectomy with radiotherapy
+  claim_id: PMC12006241.c25
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Distant recurrence (% of patients) 11/80 (13.8) 1/142 (0.7) P < 0.001 22/244 (9) P < 0.001
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Distant recurrence as first failure
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Mastectomy without radiotherapy
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    numerator: 1
+    denominator: 142
+    percent: 0.7
+    reference_events: 22
+    reference_n: 244
+    reference_percent: 9
+  notes: Per patient as tabulated. Group counts total 466 despite 464 patients in Results. No adjustment for stage.
+  comparison:
+    type: two_group
+    comparator:
+      label: Lumpectomy with radiotherapy
+  claim_id: PMC12006241.c26
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Contralateral metachronous second primary (out of patients without RRM)& 3/24 (12.5%)a 0/7 NS 29/209 (13.9%) NS
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Contralateral primary without risk-reducing surgery
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Mastectomy without radiotherapy
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    percent: 0
+    reference_percent: 13.9
+  notes: Table 3 percentages. Bilateral presentations excluded.
+  comparison:
+    type: two_group
+    comparator:
+      label: Lumpectomy with radiotherapy
+  claim_id: PMC12006241.c27
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Contralateral metachronous second primary (out of patients after RRM)& 1/50 (2) 1/125 (0.8) NS 0/29 NS
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Contralateral primary after risk-reducing surgery
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Mastectomy without radiotherapy
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    percent: 0.8
+    reference_percent: 0
+  notes: Table 3 percentages. Bilateral presentations excluded. Counts after prophylactic surgery conflict with pooled narrative.
+  comparison:
+    type: two_group
+    comparator:
+      label: Lumpectomy with radiotherapy
+  claim_id: PMC12006241.c28
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Non-BC after BC diagnosis (% of patients) 2/80 (2.5)b 6/142 (4.2)d NS 5/244 (2)f NS
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Subsequent non-breast cancer
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Mastectomy without radiotherapy
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    percent: 4.2
+    reference_percent: 2
+  notes: Table 3 percentages. Patient counts differ from parent cohort.
+  comparison:
+    type: two_group
+    comparator:
+      label: Lumpectomy with radiotherapy
+  claim_id: PMC12006241.c29
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Alive (all) 71 (88.75) 134 (94.4) P = 0.503 228 (93.4) P = 0.22
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Alive at last contact
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Mastectomy without radiotherapy
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.22
+    percent: 94.4
+    reference_percent: 93.4
+  notes: Table 3 percentages. Patient counts differ from parent cohort.
+  comparison:
+    type: two_group
+    comparator:
+      label: Lumpectomy with radiotherapy
+  claim_id: PMC12006241.c30
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    quote: In the non-PMRT group, 94.8% (146/154) of the patients had SSM or NSM, and 5.2% (8/154) had simple or modified
+      radical mastectomy. In the PMRT cohort, 67.5% (54/80) had SSM or NSM, 31.3% (25/80) had simple or modified radical mastectomy,
+      and in one patient information was unavailable.
+  rests_on: text
+  subject:
+    kind: measured_outcome
+    label: Skin or nipple sparing mastectomy
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Mastectomy without radiotherapy
+  direction: increase
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    percent: 94.8
+    reference_percent: 67.5
+    n: 146
+    reference_n: 54
+  notes: One procedure missing in irradiated group. Final surgical margins reported negative.
+  comparison:
+    type: two_group
+    comparator:
+      label: Mastectomy with radiotherapy
+  claim_id: PMC12006241.c31
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    quote: In the subgroup of 57 patients who underwent mastectomy following lumpectomy without RT following positive BRCA
+      testing (non-PMRT group), the median time between lumpectomy and mastectomy was 6.92 months (range 1.44-10.75).
+  rests_on: text
+  subject:
+    kind: measured_outcome
+    label: Interval to mastectomy in months
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: After lumpectomy without irradiation
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    median: 6.92
+    minimum: 1.44
+    maximum: 10.75
+    n: 57
+  claim_id: PMC12006241.c32
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Bilateral mastectomy at the time of primary surgery, No. (%) 48 (59.3) 91 (59) P = 0.948
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Initial bilateral mastectomy
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Mastectomy without radiotherapy
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.948
+    n: 91
+    reference_n: 48
+    percent: 59
+    reference_percent: 59.3
+  notes: Printed percentages, irradiated fraction differs from 48/80.
+  comparison:
+    type: two_group
+    comparator:
+      label: Mastectomy with radiotherapy
+  claim_id: PMC12006241.c33
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Subsequent contralateral RRM, No. (%) 13 (16.25) 57 (37) P < 0.001
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Subsequent contralateral risk-reducing mastectomy
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Mastectomy without radiotherapy
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    n: 57
+    reference_n: 13
+    percent: 37
+    reference_percent: 16.25
+  comparison:
+    type: two_group
+    comparator:
+      label: Mastectomy with radiotherapy
+  claim_id: PMC12006241.c34
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Subsequent bilateral mastectomy after BCT 42 (16.8) RRM 21 Following IBTR 8 Following CBC / synchronous bilateral
+      disease 13
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Subsequent bilateral mastectomy
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Lumpectomy with radiotherapy
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    numerator: 42
+    denominator: 250
+    percent: 16.8
+    risk_reduction: 21
+    following_ipsilateral_recurrence: 8
+    other_breast_events: 13
+  notes: Table count following ipsilateral recurrence differs in scope from any mastectomy in salvage narrative.
+  claim_id: PMC12006241.c35
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    quote: Twelve of the 20 (60%) recurrences in the non-PMRT group were in patients with T1N0 disease at initial presentation,
+      and one invasive recurrence was in a patient with pure DCIS at presentation.
+  rests_on: text
+  subject:
+    kind: measured_outcome
+    label: Initial T1N0 stage
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Locoregional recurrences after mastectomy alone
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    numerator: 12
+    denominator: 20
+    percent: 60
+  claim_id: PMC12006241.c36
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: DCIS 23 (23.7) 5 (8.8) 0.02
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Ductal carcinoma in situ
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Upfront mastectomy
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.02
+    n: 23
+    reference_n: 5
+    percent: 23.7
+    reference_percent: 8.8
+  notes: Without irradiation, 97 versus 57 breasts.
+  comparison:
+    type: two_group
+    comparator:
+      label: Mastectomy after lumpectomy
+  claim_id: PMC12006241.c37
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: T1N0 49 (50.5) 39 (68.4) 0.03
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: T1N0 disease
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Upfront mastectomy
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.03
+    n: 49
+    reference_n: 39
+    percent: 50.5
+    reference_percent: 68.4
+  notes: Without irradiation, 97 versus 57 breasts. T1N0 subtotal differs from Table 1.
+  comparison:
+    type: two_group
+    comparator:
+      label: Mastectomy after lumpectomy
+  claim_id: PMC12006241.c38
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Node-positive disease 6 (6.2) 2 (3.5) 0.47
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Node-positive disease
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Upfront mastectomy
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.47
+    n: 6
+    reference_n: 2
+    percent: 6.2
+    reference_percent: 3.5
+  notes: Without irradiation, 97 versus 57 breasts.
+  comparison:
+    type: two_group
+    comparator:
+      label: Mastectomy after lumpectomy
+  claim_id: PMC12006241.c39
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Triple-negative disease 48 (49.5) 31 (54.4) 0.56
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Triple-negative disease
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Upfront mastectomy
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.56
+    n: 48
+    reference_n: 31
+    percent: 49.5
+    reference_percent: 54.4
+  notes: Without irradiation, 97 versus 57 breasts.
+  comparison:
+    type: two_group
+    comparator:
+      label: Mastectomy after lumpectomy
+  claim_id: PMC12006241.c40
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Chemotherapy ± anti-Her2 therapy 46 (47.4) 42 (73.7) 0.001
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Chemotherapy
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Upfront mastectomy
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.001
+    n: 46
+    reference_n: 42
+    percent: 47.4
+    reference_percent: 73.7
+  notes: Without irradiation, 97 versus 57 breasts.
+  comparison:
+    type: two_group
+    comparator:
+      label: Mastectomy after lumpectomy
+  claim_id: PMC12006241.c41
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Breast/chest wall (% of breasts) 13 (13.4) 2 (3.5) 0.046
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Breast or chest wall recurrence
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Upfront mastectomy
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.046
+    n: 13
+    reference_n: 2
+    percent: 13.4
+    reference_percent: 3.5
+  notes: Without irradiation, 97 versus 57 breasts.
+  comparison:
+    type: two_group
+    comparator:
+      label: Mastectomy after lumpectomy
+  claim_id: PMC12006241.c42
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Axillary LN (% of breasts) 1 (1) 3 (5.2) 0.11
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Axillary recurrence
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Upfront mastectomy
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.11
+    n: 1
+    reference_n: 3
+    percent: 1
+    reference_percent: 5.2
+  notes: Without irradiation, 97 versus 57 breasts.
+  comparison:
+    type: two_group
+    comparator:
+      label: Mastectomy after lumpectomy
+  claim_id: PMC12006241.c43
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Both breast/chest wall and LN (% of breasts) 1 (1) 0 0.44
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Concurrent breast or chest wall and nodal recurrence
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Upfront mastectomy
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.44
+    n: 1
+    reference_n: 0
+    percent: 1
+    reference_percent: 0
+  notes: Without irradiation, 97 versus 57 breasts.
+  comparison:
+    type: two_group
+    comparator:
+      label: Mastectomy after lumpectomy
+  claim_id: PMC12006241.c44
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    quote: Median time to LRR was 17.5 months (range 6-100) for non-PMRT patients and 69.9 months (range 16-153.7) for BCT
+      patients.
+  rests_on: text
+  subject:
+    kind: measured_outcome
+    label: Time to locoregional recurrence in months among events
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Mastectomy without radiotherapy
+  direction: decrease
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    median: 17.5
+    minimum: 6
+    maximum: 100
+    reference_median: 69.9
+    reference_minimum: 16
+    reference_maximum: 153.7
+  notes: Median among observed failures distinct from estimated mean survival times.
+  comparison:
+    type: two_group
+    comparator:
+      label: Lumpectomy with radiotherapy
+  claim_id: PMC12006241.c45
+  context_id: ctx1
+- backed_by:
+  - e5
+  locator:
+    section: Results
+    quote: The mean time to LRR for patients in the BCT cohort was estimated to be 174.9 months (95% CI 161.5-188.4), while
+      for non-PMRT patients, the mean time to LRR was 169.2 months (95% CI 158.7-179.7).
+  rests_on: text
+  subject:
+    kind: measured_outcome
+    label: Estimated mean time to locoregional recurrence in months
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Mastectomy without radiotherapy
+  direction: decrease
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    mean: 169.2
+    ci:
+      low: 158.7
+      high: 179.7
+      level: 95
+    reference_mean: 174.9
+    reference_ci_low: 161.5
+    reference_ci_high: 188.4
+  notes: Both intervals at 95%.
+  comparison:
+    type: two_group
+    comparator:
+      label: Lumpectomy with radiotherapy
+  claim_id: PMC12006241.c46
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    quote: In 80% (16/20) of the recurrences in the non-PMRT group, and in 87.5% (14/16) of the recurrences in the BCT group,
+      the recurrent tumors exhibited the same receptor characteristics as the primary tumors.
+  rests_on: text
+  subject:
+    kind: measured_outcome
+    label: Concordant receptors in recurrence
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Mastectomy without radiotherapy
+  direction: decrease
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    percent: 80
+    reference_percent: 87.5
+    events: 16
+    reference_events: 14
+  notes: 20 and 16 recurrences respectively.
+  comparison:
+    type: two_group
+    comparator:
+      label: Lumpectomy with radiotherapy
+  claim_id: PMC12006241.c47
+  context_id: ctx1
+- backed_by:
+  - e5
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: Figure 1 shows that at the time point of ~ 130 months of follow-up, the cumulative incidence of LRR in the BCT
+      group increased and exceeded that of the non-PMRT group. Cumulative incidence rates at 5, 10, and 15 years were 14.7%,
+      16.6%, and 16.6% (95% confidence interval (CI) 11.43-20.57%) in the non-PMRT, compared to 5.1%, 10.3% and 35% (95% CI
+      30.01-41.99%) in BCT group, respectively (p = 0.081).Fig.
+  rests_on: both
+  subject:
+    kind: exposure
+    label: Mastectomy without radiotherapy
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Freedom from first locoregional recurrence
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.081
+    incidence_5y: 14.7
+    incidence_10y: 16.6
+    incidence_15y: 16.6
+    reference_5y: 5.1
+    reference_10y: 10.3
+    reference_15y: 35
+    lower_15y: 11.43
+    upper_15y: 20.57
+    reference_lower_15y: 30.01
+    reference_upper_15y: 41.99
+  notes: Cumulative incidence percentages and reported 95% limits. Curves cross near 130 months with sparse follow-up. Key
+    conflicts with risk rows and text. Competing events censored. Late second primaries possible.
+  comparison:
+    type: survival
+    comparator:
+      label: Lumpectomy with radiotherapy
+  claim_id: PMC12006241.c48
+  context_id: ctx1
+- backed_by:
+  - e5
+  locator:
+    section: Results
+    quote: Univariate analysis to evaluate factors associated with IBTR in the non-PMRT or BCT cohorts (age < 40 vs > 40,
+      BRCA1 vs. BRCA2, T0-1 vs T2-4, N0 vs N1-3, chemotherapy vs no chemotherapy) did not show any risk factor significantly
+      predicting IBTR, therefore no multivariate analysis was performed.
+  rests_on: text
+  subject:
+    kind: exposure
+    label: Age under 40
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Ipsilateral recurrence-free survival
+  direction: 'null'
+  significance: not_significant
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  notes: Univariate only in conservation and nonirradiated mastectomy groups. Results say multivariable model was not performed
+    despite Methods.
+  comparison:
+    type: survival
+    comparator:
+      label: Age over 40
+  claim_id: PMC12006241.c49
+  context_id: ctx1
+- backed_by:
+  - e5
+  locator:
+    section: Results
+    quote: Univariate analysis to evaluate factors associated with IBTR in the non-PMRT or BCT cohorts (age < 40 vs > 40,
+      BRCA1 vs. BRCA2, T0-1 vs T2-4, N0 vs N1-3, chemotherapy vs no chemotherapy) did not show any risk factor significantly
+      predicting IBTR, therefore no multivariate analysis was performed.
+  rests_on: text
+  subject:
+    kind: exposure
+    label: BRCA1
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Ipsilateral recurrence-free survival
+  direction: 'null'
+  significance: not_significant
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  notes: Univariate only in conservation and nonirradiated mastectomy groups. Results say multivariable model was not performed
+    despite Methods.
+  comparison:
+    type: survival
+    comparator:
+      label: BRCA2
+  claim_id: PMC12006241.c50
+  context_id: ctx1
+- backed_by:
+  - e5
+  locator:
+    section: Results
+    quote: Univariate analysis to evaluate factors associated with IBTR in the non-PMRT or BCT cohorts (age < 40 vs > 40,
+      BRCA1 vs. BRCA2, T0-1 vs T2-4, N0 vs N1-3, chemotherapy vs no chemotherapy) did not show any risk factor significantly
+      predicting IBTR, therefore no multivariate analysis was performed.
+  rests_on: text
+  subject:
+    kind: exposure
+    label: T0–1
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Ipsilateral recurrence-free survival
+  direction: 'null'
+  significance: not_significant
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  notes: Univariate only in conservation and nonirradiated mastectomy groups. Results say multivariable model was not performed
+    despite Methods.
+  comparison:
+    type: survival
+    comparator:
+      label: T2–4
+  claim_id: PMC12006241.c51
+  context_id: ctx1
+- backed_by:
+  - e5
+  locator:
+    section: Results
+    quote: Univariate analysis to evaluate factors associated with IBTR in the non-PMRT or BCT cohorts (age < 40 vs > 40,
+      BRCA1 vs. BRCA2, T0-1 vs T2-4, N0 vs N1-3, chemotherapy vs no chemotherapy) did not show any risk factor significantly
+      predicting IBTR, therefore no multivariate analysis was performed.
+  rests_on: text
+  subject:
+    kind: exposure
+    label: N0
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Ipsilateral recurrence-free survival
+  direction: 'null'
+  significance: not_significant
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  notes: Univariate only in conservation and nonirradiated mastectomy groups. Results say multivariable model was not performed
+    despite Methods.
+  comparison:
+    type: survival
+    comparator:
+      label: N1–3
+  claim_id: PMC12006241.c52
+  context_id: ctx1
+- backed_by:
+  - e5
+  locator:
+    section: Results
+    quote: Univariate analysis to evaluate factors associated with IBTR in the non-PMRT or BCT cohorts (age < 40 vs > 40,
+      BRCA1 vs. BRCA2, T0-1 vs T2-4, N0 vs N1-3, chemotherapy vs no chemotherapy) did not show any risk factor significantly
+      predicting IBTR, therefore no multivariate analysis was performed.
+  rests_on: text
+  subject:
+    kind: exposure
+    label: Chemotherapy
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Ipsilateral recurrence-free survival
+  direction: 'null'
+  significance: not_significant
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  notes: Univariate only in conservation and nonirradiated mastectomy groups. Results say multivariable model was not performed
+    despite Methods.
+  comparison:
+    type: survival
+    comparator:
+      label: No chemotherapy
+  claim_id: PMC12006241.c53
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    quote: In the non-PMRT group, 96% of patients underwent contralateral RRM (at the time of therapeutic mastectomy or later),
+      compared to 76.3% in the PMRT group (Table 2). In the BCT group, only 9.2% had contralateral RRM either at primary diagnosis
+      or subsequently.
+  rests_on: text
+  subject:
+    kind: measured_outcome
+    label: Contralateral risk-reducing mastectomy
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Primary or subsequent surgery
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    non_pmrt_percent: 96
+    pmrt_percent: 76.3
+    conservation_percent: 9.2
+  notes: As reported. Group denominators and pooled counts difficult to reconcile.
+  claim_id: PMC12006241.c54
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    quote: Out of 204 patients who underwent RRM in the whole cohort, only 1 (0.5%) patient presented with a triple-negative
+      T1N2 CBC, 11 years after RRM.
+  rests_on: text
+  subject:
+    kind: measured_outcome
+    label: Contralateral breast cancer
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: After risk-reducing mastectomy
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    numerator: 1
+    denominator: 204
+    percent: 0.5
+  notes: Pooled text differs from Table 3 group counts.
+  claim_id: PMC12006241.c55
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    quote: Following LRR in the non-PMRT group, pre- or postoperative chemotherapy was administered to 50% (10/20) of patients.
+      In half of the patients (5/10) with recurrent disease, this was the second exposure to chemotherapy after receiving
+      it at primary diagnosis.
+  rests_on: text
+  subject:
+    kind: measured_outcome
+    label: Salvage chemotherapy
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Locoregional recurrence following nonirradiated mastectomy
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    numerator: 10
+    denominator: 20
+    percent: 50
+    previous_chemotherapy: 5
+  claim_id: PMC12006241.c56
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    quote: All were referred to RT following local tumor excision, of which 2/20 refused.
+  rests_on: text
+  subject:
+    kind: measured_outcome
+    label: Declined salvage irradiation
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: After nonirradiated mastectomy and recurrence
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    numerator: 2
+    denominator: 20
+  claim_id: PMC12006241.c57
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    quote: Twelve (75%) of the patients with LRR in the BCT group had mastectomy following LRR.
+  rests_on: text
+  subject:
+    kind: measured_outcome
+    label: Salvage mastectomy
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Locoregional recurrence after conservation
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    numerator: 12
+    denominator: 16
+    percent: 75
+  claim_id: PMC12006241.c58
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    quote: Eight (50%) of the patients in this group received chemotherapy following recurrence, all but one after exposure
+      to chemotherapy at primary diagnosis.
+  rests_on: text
+  subject:
+    kind: measured_outcome
+    label: Salvage chemotherapy
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Conservation recurrence group in salvage section
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    n: 8
+    percent: 50
+  notes: Group implied by surrounding paragraph, which also refers to a surgical subgroup.
+  claim_id: PMC12006241.c59
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    quote: In the non-PMRT cohort, only one patient (0.7%) had distant recurrence as the first recurrence event, and 20% (4/20)
+      of patients with LRR had later metastatic recurrence at 20-37 months following LRR.
+  rests_on: text
+  subject:
+    kind: measured_outcome
+    label: Metastases after locoregional recurrence
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Mastectomy without radiotherapy
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    numerator: 4
+    denominator: 20
+    percent: 20
+    minimum_months: 20
+    maximum_months: 37
+  notes: Table footnote uses 19 as denominator.
+  claim_id: PMC12006241.c60
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    quote: In the BCT cohort, 9% (22/244 patients) had distant recurrence as first recurrence, and 19% (3/16) had later metastatic
+      recurrence at 15-28 months following LRR.
+  rests_on: text
+  subject:
+    kind: measured_outcome
+    label: Metastases after locoregional recurrence
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Lumpectomy with radiotherapy
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    numerator: 3
+    denominator: 16
+    percent: 19
+    minimum_months: 15
+    maximum_months: 28
+  notes: Footnote gives 16 months as minimum.
+  claim_id: PMC12006241.c61
+  context_id: ctx1
+- backed_by:
+  - e4
+  locator:
+    section: Results
+    figure_or_table: Figure 2
+    quote: No significant difference in overall survival was observed between the study groups (Fig.
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Three locoregional treatment groups
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.202
+    conservation_n: 244
+    non_pmrt_n: 142
+    pmrt_n: 79
+  notes: Figure initial risk sets differ from Table 3. Selection and ascertainment bias possible.
+  comparison:
+    type: multi_level
+  claim_id: PMC12006241.c62
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Breast / chest wall (% of breasts) 1 15 (9.7) 15 Axillary LN (% of breasts) 0 4 (2.6) 1 Both breast/chest wall
+      and LN (% of breasts) 0 1 (0.6) 0
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Isolated breast or chest wall site among ipsilateral failures
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Mastectomy without radiotherapy
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    numerator: 15
+    denominator: 20
+    axillary_only: 4
+    combined: 1
+  notes: Recurrence sites at first failure per affected breast.
+  claim_id: PMC12006241.c63
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Breast / chest wall (% of breasts) 1 15 (9.7) 15 Axillary LN (% of breasts) 0 4 (2.6) 1 Both breast/chest wall
+      and LN (% of breasts) 0 1 (0.6) 0
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Isolated breast or chest wall site among ipsilateral failures
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Mastectomy with radiotherapy
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    numerator: 1
+    denominator: 1
+    axillary_only: 0
+    combined: 0
+  notes: Recurrence sites at first failure per affected breast.
+  claim_id: PMC12006241.c64
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Breast / chest wall (% of breasts) 1 15 (9.7) 15 Axillary LN (% of breasts) 0 4 (2.6) 1 Both breast/chest wall
+      and LN (% of breasts) 0 1 (0.6) 0
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Isolated breast or chest wall site among ipsilateral failures
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Lumpectomy with radiotherapy
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    numerator: 15
+    denominator: 16
+    axillary_only: 1
+    combined: 0
+  notes: Recurrence sites at first failure per affected breast.
+  claim_id: PMC12006241.c65
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    quote: Distant recurrence as first failure was higher in the PMRT group (13.8%), with a median time to recurrence of 43
+      months (range 12-89), none having LRR preceding metastatic disease.
+  rests_on: text
+  subject:
+    kind: measured_outcome
+    label: Time to distant first recurrence in months
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Mastectomy with radiotherapy
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    median: 43
+    minimum: 12
+    maximum: 89
+  notes: No preceding locoregional failure in this group.
+  claim_id: PMC12006241.c66
+  context_id: ctx1
+discrepancies:
+- discrepancy_id: PMC12006241.d01
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+      figure_or_table: Table 3
+    quote: At a median follow-up of 75.3 months, LRR as first failure was more common in the non-PMRT group (13%; 20/154 breasts
+      versus the PMRT group (1.25%; 1/80 breasts; p = 0.003), and the BCT group (6.4%; 16/250; p = 0.024) (Table 3).
+  - locator:
+      section: Results
+      figure_or_table: Table 3
+    quote: Ipsilateral recurrence (% of breasts) 1 (1.25) 20 (13)c 0.003 16 (6.4)e 0.03
+  claim_ids:
+  - PMC12006241.c25
+- discrepancy_id: PMC12006241.d02
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: After excluding 16 patients with metastatic de novo disease and 1 patient not operated for medical reasons, 464
+      patients with 484 primary tumors were analyzed.
+  - locator:
+      section: Results
+      figure_or_table: Table 3
+    quote: Number of breasts (patients)* 80 (80) 154 (142) 250 (244)
+  claim_ids:
+  - PMC12006241.c11
+  - PMC12006241.c14
+  - PMC12006241.c15
+  - PMC12006241.c26
+  - PMC12006241.c29
+  - PMC12006241.c30
+- discrepancy_id: PMC12006241.d03
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+      figure_or_table: Table 1
+    quote: (%) 3 (3.75) 91 (59.1) 89 (35.6)
+  - locator:
+      section: Results
+      figure_or_table: Table 4
+    quote: T1N0 49 (50.5) 39 (68.4) 0.03
+  claim_ids:
+  - PMC12006241.c38
+- discrepancy_id: PMC12006241.d04
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+      figure_or_table: Figure 1
+    quote: Cumulative incidence rates at 5, 10, and 15 years were 14.7%, 16.6%, and 16.6% (95% confidence interval (CI) 11.43-20.57%)
+      in the non-PMRT, compared to 5.1%, 10.3% and 35% (95% CI 30.01-41.99%) in BCT group, respectively (p = 0.081).Fig.
+  - read_from_figure: true
+    quote: Legend says PMRT and BCS but risk rows identify Non-PMRT and BCT.
+    locator:
+      section: Results
+      figure_or_table: Figure 1
+  claim_ids:
+  - PMC12006241.c48
+- discrepancy_id: PMC12006241.d05
+  kind: within_paper
+  statements:
+  - locator:
+      section: Methods
+    quote: After interactions and co-linearity examinations, we analyzed hazard ratio calculations for time to LRR as the
+      first event via the multivariable Cox regression model for BCT and non-PMRT groups, between age groups, BRCA gene PVs,
+      between tumor size (T), lymph node stage (N), HER2 expression, Estrogen receptor (ER) expression, systemic therapy (chemotherapy
+      with/without anti-HER2), and type of surgery.
+  - locator:
+      section: Results
+    quote: BRCA2, T0-1 vs T2-4, N0 vs N1-3, chemotherapy vs no chemotherapy) did not show any risk factor significantly predicting
+      IBTR, therefore no multivariate analysis was performed.
+  claim_ids:
+  - PMC12006241.c49
+  - PMC12006241.c50
+  - PMC12006241.c51
+  - PMC12006241.c52
+  - PMC12006241.c53
+- discrepancy_id: PMC12006241.d06
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+      figure_or_table: Table 3
+    quote: Contralateral metachronous second primary (out of patients after RRM)& 1/50 (2) 1/125 (0.8) NS 0/29 NS
+  - locator:
+      section: Results
+    quote: Out of 204 patients who underwent RRM in the whole cohort, only 1 (0.5%) patient presented with a triple-negative
+      T1N2 CBC, 11 years after RRM.
+  claim_ids:
+  - PMC12006241.c13
+  - PMC12006241.c28
+  - PMC12006241.c55
+- discrepancy_id: PMC12006241.d07
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+      figure_or_table: Table 3
+    quote: Number of breasts (patients)* 80 (80) 154 (142) 250 (244)
+  - read_from_figure: true
+    quote: PMRT starts at 79 patients compared with 80 in Table 3.
+    locator:
+      section: Results
+      figure_or_table: Figure 2
+  claim_ids:
+  - PMC12006241.c62

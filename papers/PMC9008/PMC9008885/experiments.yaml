@@ -1,0 +1,57 @@
+schema_version: '0.4'
+paper_id: PMC9008885
+models: []
+contexts:
+- context_id: ctx1
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: breast
+    id: UBERON:0000310
+  cell_type: []
+  model_system: human_in_vivo
+  sex: female
+  age_or_stage: Adults across age strata including ≤39 and ≥80 years
+  strain_or_population: Singapore NCCS and SGH registry 2005–2015, operated DCIS and stage I–III disease, no preoperative
+    statin or first-year event
+  disease_state:
+    kind: disease
+    label: breast cancer
+    id: MONDO:0007254
+experiments:
+- experiment_id: e1
+  locator: Registry exposure and recurrence counts, Figure 1
+  assay: UNRESOLVED:Linked registry and prescription records
+  design: retrospective_cohort
+  context_id: ctx1
+  reported_n: 7858
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: e2
+  locator: Cox recurrence, Table 2
+  assay: OBI:0200194
+  design: retrospective_cohort
+  context_id: ctx1
+  reported_n: 7858
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: e3
+  locator: Competing risk disease-specific death, Table 3
+  assay: OBI:0200194
+  design: retrospective_cohort
+  context_id: ctx1
+  reported_n: 7858
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: e4
+  locator: Cox overall mortality, Table 4
+  assay: OBI:0200194
+  design: retrospective_cohort
+  context_id: ctx1
+  reported_n: 7858
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited

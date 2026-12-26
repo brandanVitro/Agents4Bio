@@ -1,0 +1,2400 @@
+schema_version: '0.4'
+paper_id: PMC10807598
+claims:
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    quote: Median follow‐up was 7.3 years (range 1.1 to 17.0 years). There were 45 recurrences in the analysed cohort.
+  rests_on: text
+  subject:
+    kind: measured_outcome
+    label: New breast cancer event
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Aromatase inhibitor cohort
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    numerator: 45
+    denominator: 353
+    median_follow_up_years: 7.3
+  notes: Includes contralateral cancers. Missing sequential scans limit generalizability.
+  claim_id: PMC10807598.c01
+  context_id: ctx1
+- backed_by:
+  - e5
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Normal 213 (61.0) 173 (49.6) Osteopenia 133 (38.1) 154 (44.1) Osteoporosis 3 (0.9) 22 (6.3)
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Lumbar spine osteoporosis prevalence
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Follow-up
+  direction: increase
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    percent: 6.3
+    reference_percent: 0.9
+    osteopenia_percent: 44.1
+    baseline_osteopenia: 38.1
+  notes: T-score categories. Denominators differ from absolute BMD analyses.
+  comparison:
+    type: two_group
+    comparator:
+      label: Baseline
+  claim_id: PMC10807598.c02
+  context_id: ctx1
+- backed_by:
+  - e7
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: LS BMD 337 0.99 (0.72-1.50) 0.95 (0.65-1.50) −0.037 −2.01
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Lumbar spine bone mineral density
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Follow-up
+  direction: decrease
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    mean: 0.95
+    reference_mean: 0.99
+    percent_change: -2.01
+  notes: Percent column as reported. Absolute hip change sign inconsistent with means. Median scan interval 1.85 years.
+  comparison:
+    type: two_group
+    comparator:
+      label: Baseline
+  claim_id: PMC10807598.c03
+  context_id: ctx1
+- backed_by:
+  - e7
+  locator:
+    section: Results
+    quote: Mean reduction in LS BMD was significantly greater for the 243 patients with an interval greater than 12 months
+      than the 89 with a repeat within 12 months (4.29 vs. 2.04%, p = 0.001).
+  rests_on: text
+  subject:
+    kind: measured_outcome
+    label: Lumbar spine total density reduction
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Later rescan
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.001
+    percent: 4.29
+    control_percent: 2.04
+    n_later: 243
+    n_earlier: 89
+  notes: Results use 12 months, Methods specify 11–13 versus later.
+  comparison:
+    type: two_group
+    comparator:
+      label: Within 12 months
+  claim_id: PMC10807598.c04
+  context_id: ctx1
+- backed_by:
+  - e7
+  locator:
+    section: Results
+    quote: There was no significant difference by independent t‐test in annual percent reduction between patients with less
+      than or more than 2.5 years between DEXA scan results for either LS (2.5 vs. 1.85%, p = 0.69) or hip (2.26 vs. 1.79%,
+      p = 0.23).
+  rests_on: text
+  subject:
+    kind: measured_outcome
+    label: Lumbar spine annual density reduction
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Less than 2.5 years between scans
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.69
+    percent: 2.5
+    control_percent: 1.85
+  comparison:
+    type: two_group
+    comparator:
+      label: More than 2.5 years
+  claim_id: PMC10807598.c05
+  context_id: ctx1
+- backed_by:
+  - e6
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Normal 263 (76.9) 228 (66.7) Osteopenia 78 (22.8) 112 (32.8) Osteoporosis 1 (0.3) 2 (0.6)
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Hip osteoporosis prevalence
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Follow-up
+  direction: increase
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    percent: 0.6
+    reference_percent: 0.3
+    osteopenia_percent: 32.8
+    baseline_osteopenia: 22.8
+  notes: T-score categories. Denominators differ from absolute BMD analyses.
+  comparison:
+    type: two_group
+    comparator:
+      label: Baseline
+  claim_id: PMC10807598.c06
+  context_id: ctx1
+- backed_by:
+  - e8
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Hip BMD 329 0.91 (0.61-1.40) 0.87 (0.61-1.30) 0.037 −2.18
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: hip bone mineral density
+    id: EFO:0007702
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Follow-up
+  direction: decrease
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    mean: 0.87
+    reference_mean: 0.91
+    percent_change: -2.18
+  notes: Percent column as reported. Absolute hip change sign inconsistent with means. Median scan interval 1.85 years.
+  comparison:
+    type: two_group
+    comparator:
+      label: Baseline
+  claim_id: PMC10807598.c07
+  context_id: ctx1
+- backed_by:
+  - e8
+  locator:
+    section: Results
+    quote: A similarly greater hip BMD reduction was seen for the 237 patients with later compared to the 87 patients with
+      and earlier rescans (4.69 vs. 1.92%, p < 0.001).
+  rests_on: text
+  subject:
+    kind: measured_outcome
+    label: Hip total density reduction
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Later rescan
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    percent: 4.69
+    control_percent: 1.92
+    n_later: 237
+    n_earlier: 87
+  notes: Results use 12 months, Methods specify 11–13 versus later.
+  comparison:
+    type: two_group
+    comparator:
+      label: Within 12 months
+  claim_id: PMC10807598.c08
+  context_id: ctx1
+- backed_by:
+  - e8
+  locator:
+    section: Results
+    quote: There was no significant difference by independent t‐test in annual percent reduction between patients with less
+      than or more than 2.5 years between DEXA scan results for either LS (2.5 vs. 1.85%, p = 0.69) or hip (2.26 vs. 1.79%,
+      p = 0.23).
+  rests_on: text
+  subject:
+    kind: measured_outcome
+    label: Hip annual density reduction
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Less than 2.5 years between scans
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.23
+    percent: 2.26
+    control_percent: 1.79
+  comparison:
+    type: two_group
+    comparator:
+      label: More than 2.5 years
+  claim_id: PMC10807598.c09
+  context_id: ctx1
+- backed_by:
+  - e7
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Age of first BMD 0.07 0.032 to 0.11 <0.001 0.061 0.023-0.99 0.002 0.012 −0.019 to 0.042 0.45 - - ‐-
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: age
+    id: EFO:0000246
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: Annual lumbar spine density change
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    coefficient: 0.07
+    ci:
+      low: 0.032
+      high: 0.11
+      level: 95
+  notes: Coefficient sign as tabulated. Simple regression.
+  comparison:
+    type: continuous
+  claim_id: PMC10807598.c10
+  context_id: ctx1
+- backed_by:
+  - e7
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Age of first BMD 0.07 0.032 to 0.11 <0.001 0.061 0.023-0.99 0.002 0.012 −0.019 to 0.042 0.45 - - ‐-
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: age
+    id: EFO:0000246
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: Annual lumbar spine density change
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.002
+    coefficient: 0.061
+    ci:
+      low: 0.023
+      high: 0.99
+      level: 95
+  notes: Coefficient sign as tabulated. Adjusted covariates based on populated columns. Menopause inclusion unclear.
+  comparison:
+    type: continuous
+    adjusted_for:
+    - label: BMI
+    - label: Baseline lumbar density
+  claim_id: PMC10807598.c11
+  context_id: ctx1
+- backed_by:
+  - e8
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Age of first BMD 0.07 0.032 to 0.11 <0.001 0.061 0.023-0.99 0.002 0.012 −0.019 to 0.042 0.45 - - ‐-
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: age
+    id: EFO:0000246
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Annual hip density change
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.45
+    coefficient: 0.012
+    ci:
+      low: -0.019
+      high: 0.042
+      level: 95
+  notes: Coefficient sign as tabulated. Hip age null conflicts with Results.
+  comparison:
+    type: continuous
+  claim_id: PMC10807598.c12
+  context_id: ctx1
+- backed_by:
+  - e7
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: BMI at baseline 0.075 0.017 to 0.13 0.011 0.087 0.028 to 0.15 0.004 −0.064 −0.11 to −0.019 0.006 0.46 0.13 to 0.79
+      0.007
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Annual lumbar spine density change
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: body mass index
+    id: EFO:0004340
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.011
+    coefficient: 0.075
+    ci:
+      low: 0.017
+      high: 0.13
+      level: 95
+  notes: Coefficient sign as tabulated. Simple regression.
+  comparison:
+    type: continuous
+  claim_id: PMC10807598.c13
+  context_id: ctx1
+- backed_by:
+  - e7
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: BMI at baseline 0.075 0.017 to 0.13 0.011 0.087 0.028 to 0.15 0.004 −0.064 −0.11 to −0.019 0.006 0.46 0.13 to 0.79
+      0.007
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Annual lumbar spine density change
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: body mass index
+    id: EFO:0004340
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.004
+    coefficient: 0.087
+    ci:
+      low: 0.028
+      high: 0.15
+      level: 95
+  notes: Coefficient sign as tabulated. Adjusted covariates based on populated columns. Menopause inclusion unclear.
+  comparison:
+    type: continuous
+    adjusted_for:
+    - label: Age
+    - label: Baseline lumbar density
+  claim_id: PMC10807598.c14
+  context_id: ctx1
+- backed_by:
+  - e8
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: BMI at baseline 0.075 0.017 to 0.13 0.011 0.087 0.028 to 0.15 0.004 −0.064 −0.11 to −0.019 0.006 0.46 0.13 to 0.79
+      0.007
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Annual hip density change
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: body mass index
+    id: EFO:0004340
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.006
+    coefficient: -0.064
+    ci:
+      low: -0.11
+      high: -0.019
+      level: 95
+  notes: Coefficient sign as tabulated. Simple regression.
+  comparison:
+    type: continuous
+  claim_id: PMC10807598.c15
+  context_id: ctx1
+- backed_by:
+  - e8
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: BMI at baseline 0.075 0.017 to 0.13 0.011 0.087 0.028 to 0.15 0.004 −0.064 −0.11 to −0.019 0.006 0.46 0.13 to 0.79
+      0.007
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Annual hip density change
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: body mass index
+    id: EFO:0004340
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.007
+    coefficient: 0.46
+    ci:
+      low: 0.13
+      high: 0.79
+      level: 95
+  notes: Coefficient sign as tabulated. Adjusted hip coefficients conditional on interaction.
+  comparison:
+    type: continuous
+    adjusted_for:
+    - label: Baseline hip density
+    - label: Smoking
+    - label: BMI by baseline hip density
+  claim_id: PMC10807598.c16
+  context_id: ctx1
+- backed_by:
+  - e7
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Baseline BMD −3.36 −6.04 to −0.67 0.014 −4.58 −7.31 to −1.86 0.001 −5.37 −7.71 to −3.03 <0.001 11.31 0.06 to 22.6
+      0.049
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Annual lumbar spine density change
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: Baseline lumbar density
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.014
+    coefficient: -3.36
+    ci:
+      low: -6.04
+      high: -0.67
+      level: 95
+  notes: Coefficient sign as tabulated. Simple regression.
+  comparison:
+    type: continuous
+  claim_id: PMC10807598.c17
+  context_id: ctx1
+- backed_by:
+  - e7
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Baseline BMD −3.36 −6.04 to −0.67 0.014 −4.58 −7.31 to −1.86 0.001 −5.37 −7.71 to −3.03 <0.001 11.31 0.06 to 22.6
+      0.049
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Annual lumbar spine density change
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: Baseline lumbar density
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.001
+    coefficient: -4.58
+    ci:
+      low: -7.31
+      high: -1.86
+      level: 95
+  notes: Coefficient sign as tabulated. Adjusted covariates based on populated columns. Menopause inclusion unclear.
+  comparison:
+    type: continuous
+    adjusted_for:
+    - label: Age
+    - label: BMI
+  claim_id: PMC10807598.c18
+  context_id: ctx1
+- backed_by:
+  - e8
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Baseline BMD −3.36 −6.04 to −0.67 0.014 −4.58 −7.31 to −1.86 0.001 −5.37 −7.71 to −3.03 <0.001 11.31 0.06 to 22.6
+      0.049
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Annual hip density change
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: hip bone mineral density
+    id: EFO:0007702
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    coefficient: -5.37
+    ci:
+      low: -7.71
+      high: -3.03
+      level: 95
+  notes: Coefficient sign as tabulated. Simple regression.
+  comparison:
+    type: continuous
+  claim_id: PMC10807598.c19
+  context_id: ctx1
+- backed_by:
+  - e8
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Baseline BMD −3.36 −6.04 to −0.67 0.014 −4.58 −7.31 to −1.86 0.001 −5.37 −7.71 to −3.03 <0.001 11.31 0.06 to 22.6
+      0.049
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Annual hip density change
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: hip bone mineral density
+    id: EFO:0007702
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.049
+    coefficient: 11.31
+    ci:
+      low: 0.06
+      high: 22.6
+      level: 95
+  notes: Coefficient sign as tabulated. Adjusted hip coefficients conditional on interaction.
+  comparison:
+    type: continuous
+    adjusted_for:
+    - label: BMI
+    - label: Smoking
+    - label: BMI by baseline hip density
+  claim_id: PMC10807598.c20
+  context_id: ctx1
+- backed_by:
+  - e7
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Pre‐menopausal −1.58 −2.88 to −0.27 0.018 - - - −0.64 −1.43 to 0.15 0.11 - - -
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Annual lumbar spine density change
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Premenopausal
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.018
+    coefficient: -1.58
+    ci:
+      low: -2.88
+      high: -0.27
+      level: 95
+  notes: Simple regression. No adjusted coefficient in Table 4 despite text.
+  comparison:
+    type: two_group
+    comparator:
+      label: Postmenopausal
+  claim_id: PMC10807598.c21
+  context_id: ctx1
+- backed_by:
+  - e7
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Yes 0.044 −1.00 to 1.09 0.935 - - - −0.86 −1.67 to −0.058 0.036 −0.98 −1.75 to 0.20 0.013
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Annual lumbar spine density change
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Current smoking
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.935
+    coefficient: 0.044
+    ci:
+      low: -1
+      high: 1.09
+      level: 95
+  notes: Simple regression.
+  comparison:
+    type: two_group
+    comparator:
+      label: Not current
+  claim_id: PMC10807598.c22
+  context_id: ctx1
+- backed_by:
+  - e8
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Yes 0.044 −1.00 to 1.09 0.935 - - - −0.86 −1.67 to −0.058 0.036 −0.98 −1.75 to 0.20 0.013
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Annual hip density change
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Current smoking
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.036
+    coefficient: -0.86
+    ci:
+      low: -1.67
+      high: -0.058
+      level: 95
+  notes: Simple regression.
+  comparison:
+    type: two_group
+    comparator:
+      label: Not current
+  claim_id: PMC10807598.c23
+  context_id: ctx1
+- backed_by:
+  - e8
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Yes 0.044 −1.00 to 1.09 0.935 - - - −0.86 −1.67 to −0.058 0.036 −0.98 −1.75 to 0.20 0.013
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Annual hip density change
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Current smoking
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.013
+    coefficient: -0.98
+    ci:
+      low: -1.75
+      high: 0.2
+      level: 95
+  notes: Adjusted hip interval spans zero despite significant P as printed.
+  comparison:
+    type: two_group
+    comparator:
+      label: Not current
+    adjusted_for:
+    - label: BMI
+    - label: Baseline hip density
+    - label: BMI by baseline hip density
+  claim_id: PMC10807598.c24
+  context_id: ctx1
+- backed_by:
+  - e8
+  locator:
+    section: Results
+    quote: Baseline hip BMD interacted significantly with baseline BMI and thus was included in the final model (p = 0.004).
+  rests_on: text
+  subject:
+    kind: measured_outcome
+    label: Annual hip density change
+  predicate: associated_with
+  object:
+    kind: measured_outcome
+    label: Baseline hip density by BMI interaction
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.004
+  notes: Kept in final multiple regression.
+  comparison:
+    type: continuous
+  claim_id: PMC10807598.c25
+  context_id: ctx1
+- backed_by:
+  - e7
+  locator:
+    section: Results
+    quote: There was only weak correlation between annual percent changes of LS and hip BMD with Pearson's correlation coefficient
+      of 0.183. In simple linear regression analysis these factors significantly associated with each other (coefficient =
+      0.141 95% CI 0.058 to 0.224, p = 0.001).
+  rests_on: text
+  subject:
+    kind: measured_outcome
+    label: Annual hip density change
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: Annual lumbar spine density change
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.001
+    pearson_r: 0.183
+    coefficient: 0.141
+    ci:
+      low: 0.058
+      high: 0.224
+      level: 95
+  notes: P refers to simple linear regression. Association persisted in both adjusted models. Number with both measures unclear.
+  comparison:
+    type: continuous
+  claim_id: PMC10807598.c26
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: '>2-<5 2.82 1.28-6.19 0.01 2.23 0.98-5.08 0.055'
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Tumor >2 to <5 cm
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: Time to a new breast cancer event
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.01
+    hazard_ratio: 2.82
+    ci:
+      low: 1.28
+      high: 6.19
+      level: 95
+  notes: 'Univariate Cox, available observations vary. '
+  comparison:
+    type: survival
+    comparator:
+      label: ≤2 cm
+  claim_id: PMC10807598.c27
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: '>2-<5 2.82 1.28-6.19 0.01 2.23 0.98-5.08 0.055'
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Tumor >2 to <5 cm
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Time to a new breast cancer event
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.055
+    hazard_ratio: 2.23
+    ci:
+      low: 0.98
+      high: 5.08
+      level: 95
+  notes: 'Adjusted Cox. '
+  comparison:
+    type: survival
+    comparator:
+      label: ≤2 cm
+    adjusted_for:
+    - label: Grade
+    - label: Alcohol intake
+    - label: Spine change quartile
+    - label: Hip change quartile
+  claim_id: PMC10807598.c28
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: '>5 5.44 2.02-14.61 0.001 8.98 3.14-25.7 <0.001'
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Tumor >5 cm
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: Time to a new breast cancer event
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.001
+    hazard_ratio: 5.44
+    ci:
+      low: 2.02
+      high: 14.61
+      level: 95
+  notes: 'Univariate Cox, available observations vary. '
+  comparison:
+    type: survival
+    comparator:
+      label: ≤2 cm
+  claim_id: PMC10807598.c29
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: '>5 5.44 2.02-14.61 0.001 8.98 3.14-25.7 <0.001'
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Tumor >5 cm
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: Time to a new breast cancer event
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    hazard_ratio: 8.98
+    ci:
+      low: 3.14
+      high: 25.7
+      level: 95
+  notes: Adjusted Cox. Category significant in table despite summary emphasizing alcohol alone.
+  comparison:
+    type: survival
+    comparator:
+      label: ≤2 cm
+    adjusted_for:
+    - label: Grade
+    - label: Alcohol intake
+    - label: Spine change quartile
+    - label: Hip change quartile
+  claim_id: PMC10807598.c30
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: 2 3.01 0.90-10.03 0.073 2.89 0.86-9.72 0.087
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Grade 2
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Time to a new breast cancer event
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.073
+    hazard_ratio: 3.01
+    ci:
+      low: 0.9
+      high: 10.03
+      level: 95
+  notes: 'Univariate Cox, available observations vary. '
+  comparison:
+    type: survival
+    comparator:
+      label: Grade 1
+  claim_id: PMC10807598.c31
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: 2 3.01 0.90-10.03 0.073 2.89 0.86-9.72 0.087
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Grade 2
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Time to a new breast cancer event
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.087
+    hazard_ratio: 2.89
+    ci:
+      low: 0.86
+      high: 9.72
+      level: 95
+  notes: 'Adjusted Cox. '
+  comparison:
+    type: survival
+    comparator:
+      label: Grade 1
+    adjusted_for:
+    - label: Tumor size
+    - label: Alcohol intake
+    - label: Spine change quartile
+    - label: Hip change quartile
+  claim_id: PMC10807598.c32
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: 3 4.33 1.19-15.7 0.001 4.36 1.14-16.7 0.031
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Grade 3
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: Time to a new breast cancer event
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.001
+    hazard_ratio: 4.33
+    ci:
+      low: 1.19
+      high: 15.7
+      level: 95
+  notes: 'Univariate Cox, available observations vary. '
+  comparison:
+    type: survival
+    comparator:
+      label: Grade 1
+  claim_id: PMC10807598.c33
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: 3 4.33 1.19-15.7 0.001 4.36 1.14-16.7 0.031
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Grade 3
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: Time to a new breast cancer event
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.031
+    hazard_ratio: 4.36
+    ci:
+      low: 1.14
+      high: 16.7
+      level: 95
+  notes: Adjusted Cox. Category significant in table despite summary emphasizing alcohol alone.
+  comparison:
+    type: survival
+    comparator:
+      label: Grade 1
+    adjusted_for:
+    - label: Tumor size
+    - label: Alcohol intake
+    - label: Spine change quartile
+    - label: Hip change quartile
+  claim_id: PMC10807598.c34
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: Yes 2.11 1.02-4.39 0.044 2.64 1.22-5.71 0.014
+  rests_on: both
+  subject:
+    kind: exposure
+    label: Alcohol intake
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: Time to a new breast cancer event
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.044
+    hazard_ratio: 2.11
+    ci:
+      low: 1.02
+      high: 4.39
+      level: 95
+  notes: 'Univariate Cox, available observations vary. '
+  comparison:
+    type: survival
+    comparator:
+      label: None
+  claim_id: PMC10807598.c35
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: Yes 2.11 1.02-4.39 0.044 2.64 1.22-5.71 0.014
+  rests_on: both
+  subject:
+    kind: exposure
+    label: Alcohol intake
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: Time to a new breast cancer event
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.014
+    hazard_ratio: 2.64
+    ci:
+      low: 1.22
+      high: 5.71
+      level: 95
+  notes: 'Adjusted Cox. '
+  comparison:
+    type: survival
+    comparator:
+      label: None
+    adjusted_for:
+    - label: Tumor size
+    - label: Grade
+    - label: Spine change quartile
+    - label: Hip change quartile
+  claim_id: PMC10807598.c36
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: LS baseline 0.75 0.07-8.54 0.81 - - -
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Baseline spine BMD
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Time to a new breast cancer event
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.81
+    hazard_ratio: 0.75
+    ci:
+      low: 0.07
+      high: 8.54
+      level: 95
+  notes: 'Univariate Cox, available observations vary. '
+  comparison:
+    type: survival
+    comparator:
+      label: Per unit
+  claim_id: PMC10807598.c37
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: Hip baseline 1.31 0.09-18.77 0.84 - - -
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Baseline hip BMD
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Time to a new breast cancer event
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.84
+    hazard_ratio: 1.31
+    ci:
+      low: 0.09
+      high: 18.77
+      level: 95
+  notes: 'Univariate Cox, available observations vary. '
+  comparison:
+    type: survival
+    comparator:
+      label: Per unit
+  claim_id: PMC10807598.c38
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: 2 1.31 0.47-3.62 0.6 1.76 0.62-5.01 0.29
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Spine Q2
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Time to a new breast cancer event
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.6
+    hazard_ratio: 1.31
+    ci:
+      low: 0.47
+      high: 3.62
+      level: 95
+  notes: Univariate Cox, available observations vary. Annual density change. Q1 greatest loss. Global quartile test nonsignificant,
+    biomarker utility unresolved.
+  comparison:
+    type: survival
+    comparator:
+      label: Spine Q1
+  claim_id: PMC10807598.c39
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: 2 1.31 0.47-3.62 0.6 1.76 0.62-5.01 0.29
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Spine Q2
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Time to a new breast cancer event
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.29
+    hazard_ratio: 1.76
+    ci:
+      low: 0.62
+      high: 5.01
+      level: 95
+  notes: Adjusted Cox. Annual density change. Q1 greatest loss. Global quartile test nonsignificant, biomarker utility unresolved.
+  comparison:
+    type: survival
+    comparator:
+      label: Spine Q1
+    adjusted_for:
+    - label: Tumor size
+    - label: Grade
+    - label: Alcohol intake
+    - label: Hip change quartile
+  claim_id: PMC10807598.c40
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: 3 2.32 0.92-5.82 0.073 3.02 1.15-7.90 0.025
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Spine Q3
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Time to a new breast cancer event
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.073
+    hazard_ratio: 2.32
+    ci:
+      low: 0.92
+      high: 5.82
+      level: 95
+  notes: Univariate Cox, available observations vary. Annual density change. Q1 greatest loss. Global quartile test nonsignificant,
+    biomarker utility unresolved.
+  comparison:
+    type: survival
+    comparator:
+      label: Spine Q1
+  claim_id: PMC10807598.c41
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: 3 2.32 0.92-5.82 0.073 3.02 1.15-7.90 0.025
+  rests_on: both
+  subject:
+    kind: exposure
+    label: Spine Q3
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: Time to a new breast cancer event
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.025
+    hazard_ratio: 3.02
+    ci:
+      low: 1.15
+      high: 7.9
+      level: 95
+  notes: Adjusted Cox. Annual density change. Q1 greatest loss. Global quartile test nonsignificant, biomarker utility unresolved.
+  comparison:
+    type: survival
+    comparator:
+      label: Spine Q1
+    adjusted_for:
+    - label: Tumor size
+    - label: Grade
+    - label: Alcohol intake
+    - label: Hip change quartile
+  claim_id: PMC10807598.c42
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: 4 1.47 0.53-4.05 0.12 1.75 0.61-5.04 0.3
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Spine Q4
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Time to a new breast cancer event
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.12
+    hazard_ratio: 1.47
+    ci:
+      low: 0.53
+      high: 4.05
+      level: 95
+  notes: Univariate Cox, available observations vary. Annual density change. Q1 greatest loss. Global quartile test nonsignificant,
+    biomarker utility unresolved.
+  comparison:
+    type: survival
+    comparator:
+      label: Spine Q1
+  claim_id: PMC10807598.c43
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: 4 1.47 0.53-4.05 0.12 1.75 0.61-5.04 0.3
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Spine Q4
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Time to a new breast cancer event
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.3
+    hazard_ratio: 1.75
+    ci:
+      low: 0.61
+      high: 5.04
+      level: 95
+  notes: Adjusted Cox. Annual density change. Q1 greatest loss. Global quartile test nonsignificant, biomarker utility unresolved.
+  comparison:
+    type: survival
+    comparator:
+      label: Spine Q1
+    adjusted_for:
+    - label: Tumor size
+    - label: Grade
+    - label: Alcohol intake
+    - label: Hip change quartile
+  claim_id: PMC10807598.c44
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: 2 1.47 0.64-3.42 0.365 1.47 0.61-3.56 0.4
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Hip Q2
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Time to a new breast cancer event
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.365
+    hazard_ratio: 1.47
+    ci:
+      low: 0.64
+      high: 3.42
+      level: 95
+  notes: Univariate Cox, available observations vary. Annual density change. Q1 greatest loss. Global quartile test nonsignificant,
+    biomarker utility unresolved.
+  comparison:
+    type: survival
+    comparator:
+      label: Hip Q1
+  claim_id: PMC10807598.c45
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: 2 1.47 0.64-3.42 0.365 1.47 0.61-3.56 0.4
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Hip Q2
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Time to a new breast cancer event
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.4
+    hazard_ratio: 1.47
+    ci:
+      low: 0.61
+      high: 3.56
+      level: 95
+  notes: Adjusted Cox. Annual density change. Q1 greatest loss. Global quartile test nonsignificant, biomarker utility unresolved.
+  comparison:
+    type: survival
+    comparator:
+      label: Hip Q1
+    adjusted_for:
+    - label: Tumor size
+    - label: Grade
+    - label: Alcohol intake
+    - label: Spine change quartile
+  claim_id: PMC10807598.c46
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: 3 0.66 0.25-1.78 0.41 0.48 0.17-1.34 0.17
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Hip Q3
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Time to a new breast cancer event
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.41
+    hazard_ratio: 0.66
+    ci:
+      low: 0.25
+      high: 1.78
+      level: 95
+  notes: Univariate Cox, available observations vary. Annual density change. Q1 greatest loss. Global quartile test nonsignificant,
+    biomarker utility unresolved.
+  comparison:
+    type: survival
+    comparator:
+      label: Hip Q1
+  claim_id: PMC10807598.c47
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: 3 0.66 0.25-1.78 0.41 0.48 0.17-1.34 0.17
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Hip Q3
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Time to a new breast cancer event
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.17
+    hazard_ratio: 0.48
+    ci:
+      low: 0.17
+      high: 1.34
+      level: 95
+  notes: Adjusted Cox. Annual density change. Q1 greatest loss. Global quartile test nonsignificant, biomarker utility unresolved.
+  comparison:
+    type: survival
+    comparator:
+      label: Hip Q1
+    adjusted_for:
+    - label: Tumor size
+    - label: Grade
+    - label: Alcohol intake
+    - label: Spine change quartile
+  claim_id: PMC10807598.c48
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: 4 0.66 0.24-1.86 0.44 0.69 0.24-2.02 0.5
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Hip Q4
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Time to a new breast cancer event
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.44
+    hazard_ratio: 0.66
+    ci:
+      low: 0.24
+      high: 1.86
+      level: 95
+  notes: Univariate Cox, available observations vary. Annual density change. Q1 greatest loss. Global quartile test nonsignificant,
+    biomarker utility unresolved.
+  comparison:
+    type: survival
+    comparator:
+      label: Hip Q1
+  claim_id: PMC10807598.c49
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: 4 0.66 0.24-1.86 0.44 0.69 0.24-2.02 0.5
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Hip Q4
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Time to a new breast cancer event
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.5
+    hazard_ratio: 0.69
+    ci:
+      low: 0.24
+      high: 2.02
+      level: 95
+  notes: Adjusted Cox. Annual density change. Q1 greatest loss. Global quartile test nonsignificant, biomarker utility unresolved.
+  comparison:
+    type: survival
+    comparator:
+      label: Hip Q1
+    adjusted_for:
+    - label: Tumor size
+    - label: Grade
+    - label: Alcohol intake
+    - label: Spine change quartile
+  claim_id: PMC10807598.c50
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: Quartile % annual BMD fall-lumbar spine 0.3 0.15
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Spine change quartile
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Time to a new breast cancer event
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.3
+  notes: Overall test. Excluding later antiresorptive use gave similar findings.
+  comparison:
+    type: survival
+  claim_id: PMC10807598.c51
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: Quartile % annual BMD fall-lumbar spine 0.3 0.15
+  rests_on: both
+  subject:
+    kind: exposure
+    label: Spine change quartile
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Time to a new breast cancer event
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.15
+  notes: Overall test. Excluding later antiresorptive use gave similar findings.
+  comparison:
+    type: survival
+    adjusted_for:
+    - label: Tumor size
+    - label: Grade
+    - label: Alcohol intake
+    - label: Hip change quartile
+  claim_id: PMC10807598.c52
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: Quartile % annual BMD fall-hip 0.23 0.1
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Hip change quartile
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Time to a new breast cancer event
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.23
+  notes: Overall test. Excluding later antiresorptive use gave similar findings.
+  comparison:
+    type: survival
+  claim_id: PMC10807598.c53
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: Quartile % annual BMD fall-hip 0.23 0.1
+  rests_on: both
+  subject:
+    kind: exposure
+    label: Hip change quartile
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Time to a new breast cancer event
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.1
+  notes: Overall test. Excluding later antiresorptive use gave similar findings.
+  comparison:
+    type: survival
+    adjusted_for:
+    - label: Tumor size
+    - label: Grade
+    - label: Alcohol intake
+    - label: Spine change quartile
+  claim_id: PMC10807598.c54
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    quote: In multivariate analysis excluding hip BMD change, the relationship between higher LS BMD change and improved outcome
+      strengthened but remained non‐significant (p = 0.09).
+  rests_on: text
+  subject:
+    kind: exposure
+    label: Spine change quartile
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Time to a new breast cancer event
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.09
+  notes: Sensitivity analysis excluding hip change. Refit n unclear.
+  comparison:
+    type: survival
+    adjusted_for:
+    - label: Tumor size
+    - label: Grade
+    - label: Alcohol intake
+  claim_id: PMC10807598.c55
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table 6
+    quote: LS BMD change 0.21 0.99 0.58
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Spine change quartile
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Time to bone metastasis
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.21
+    events: 21
+  notes: Exploratory univariate global test.
+  comparison:
+    type: survival
+  claim_id: PMC10807598.c56
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table 6
+    quote: LS BMD change 0.21 0.99 0.58
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Spine change quartile
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Breast cancer specific survival
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.99
+    events: 18
+  notes: Exploratory univariate global test.
+  comparison:
+    type: survival
+  claim_id: PMC10807598.c57
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table 6
+    quote: LS BMD change 0.21 0.99 0.58
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Spine change quartile
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.58
+    events: 43
+  notes: Exploratory univariate global test.
+  comparison:
+    type: survival
+  claim_id: PMC10807598.c58
+  context_id: ctx1
+- backed_by:
+  - e4
+  locator:
+    section: Results
+    figure_or_table: Table 6
+    quote: Hip BMD change 0.17 0.55 0.54
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Hip change quartile
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Time to bone metastasis
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.17
+    events: 20
+  notes: Exploratory univariate global test.
+  comparison:
+    type: survival
+  claim_id: PMC10807598.c59
+  context_id: ctx1
+- backed_by:
+  - e4
+  locator:
+    section: Results
+    figure_or_table: Table 6
+    quote: Hip BMD change 0.17 0.55 0.54
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Hip change quartile
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Breast cancer specific survival
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.55
+    events: 18
+  notes: Exploratory univariate global test.
+  comparison:
+    type: survival
+  claim_id: PMC10807598.c60
+  context_id: ctx1
+- backed_by:
+  - e4
+  locator:
+    section: Results
+    figure_or_table: Table 6
+    quote: Hip BMD change 0.17 0.55 0.54
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Hip change quartile
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.54
+    events: 41
+  notes: Exploratory univariate global test.
+  comparison:
+    type: survival
+  claim_id: PMC10807598.c61
+  context_id: ctx1
+- backed_by:
+  - e4
+  locator:
+    section: Results
+    figure_or_table: Table 6
+    quote: 2 8.17 1.03-64.6 p = 0.047 1.51 0.44-5.19 0.51 1 0.45-2.25 0.99
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Hip density change Q2
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: Time to bone metastasis
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.047
+    hazard_ratio: 8.17
+    ci:
+      low: 1.03
+      high: 64.6
+      level: 95
+  notes: Exploratory isolated contrast. Wide CI and nonsignificant global test.
+  comparison:
+    type: survival
+    comparator:
+      label: Q1
+  claim_id: PMC10807598.c62
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table 6
+    quote: 3 3.7 1.00-3.7 0.05 1.02 0.29-3.56 0.97 0.79 0.34-1.80 0.57
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Spine density change Q3
+  predicate: associated_with
+  object:
+    kind: measured_outcome
+    label: Time to bone metastasis
+  direction: not_stated
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.05
+    hazard_ratio: 3.7
+    ci:
+      low: 1
+      high: 3.7
+      level: 95
+  notes: As printed. Estimate equals upper bound and significance at the boundary unclear.
+  comparison:
+    type: survival
+    comparator:
+      label: Q1
+  claim_id: PMC10807598.c63
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: '>80 3.93 1.01-15.30 0.049'
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Age over 80 years
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: Time to a new breast cancer event
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.049
+    hazard_ratio: 3.93
+    ci:
+      low: 1.01
+      high: 15.3
+      level: 95
+  notes: Univariate age omnibus P=0.092. No adjusted estimate.
+  comparison:
+    type: survival
+    comparator:
+      label: Age under 50
+  claim_id: PMC10807598.c64
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: BMI (kg/m2) 0.48
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: BMI category
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Time to a new breast cancer event
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.48
+  notes: Univariate omnibus test.
+  comparison:
+    type: survival
+  claim_id: PMC10807598.c65
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: Menopausal status 0.76
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Menopausal status
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Time to a new breast cancer event
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.76
+  notes: Univariate omnibus test.
+  comparison:
+    type: survival
+  claim_id: PMC10807598.c66
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: Lymph node status 0.23
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Lymph node status
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Time to a new breast cancer event
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.23
+  notes: Univariate omnibus test.
+  comparison:
+    type: survival
+  claim_id: PMC10807598.c67
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: Tumour grade 0.084
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Grade
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Time to a new breast cancer event
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.084
+  notes: Univariate omnibus test.
+  comparison:
+    type: survival
+  claim_id: PMC10807598.c68
+  context_id: ctx1
+- backed_by:
+  - e7
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: After tamoxifen −0.71 −1.51 to 0.08 0.079 - - - −0.51 −1.13 to 0.11 0.1 - - -
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Annual lumbar spine density change
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Aromatase inhibitor after tamoxifen
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.079
+  notes: Simple regression.
+  comparison:
+    type: two_group
+    comparator:
+      label: Initial aromatase inhibitor
+  claim_id: PMC10807598.c69
+  context_id: ctx1
+- backed_by:
+  - e7
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Current 0.33 −1.47 to 0.81 0.57 - - - −0.13 −1.01 to 0.75 0.77 - - - Past 0.6 −0.42 to 1.61 0.25 - - - 0.033 −0.76
+      to 0.82 0.93 - - -
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Annual lumbar spine density change
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Hormone replacement history
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    current_p: 0.57
+    past_p: 0.25
+  notes: Simple regression, current and past use separately.
+  comparison:
+    type: two_group
+    comparator:
+      label: Never
+  claim_id: PMC10807598.c70
+  context_id: ctx1
+- backed_by:
+  - e8
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: After tamoxifen −0.71 −1.51 to 0.08 0.079 - - - −0.51 −1.13 to 0.11 0.1 - - -
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Annual hip density change
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Aromatase inhibitor after tamoxifen
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.1
+  notes: Simple regression.
+  comparison:
+    type: two_group
+    comparator:
+      label: Initial aromatase inhibitor
+  claim_id: PMC10807598.c71
+  context_id: ctx1
+- backed_by:
+  - e8
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Current 0.33 −1.47 to 0.81 0.57 - - - −0.13 −1.01 to 0.75 0.77 - - - Past 0.6 −0.42 to 1.61 0.25 - - - 0.033 −0.76
+      to 0.82 0.93 - - -
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Annual hip density change
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Hormone replacement history
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    current_p: 0.77
+    past_p: 0.93
+  notes: Simple regression, current and past use separately.
+  comparison:
+    type: two_group
+    comparator:
+      label: Never
+  claim_id: PMC10807598.c72
+  context_id: ctx1
+discrepancies:
+- discrepancy_id: PMC10807598.d01
+  kind: within_paper
+  statements:
+  - locator:
+      section: Methods
+    quote: As rate of BMD change varied over time from AI initiation to subsequent BMD testing in previous studies, 5 , 6
+      data was also compared between those with subsequent BMD performed between 11 and 13 months following initial BMD to
+      determine data for change within approximately 12 months of endocrine therapy, and those with BMD testing performed
+      at a greater than 13 months from initial BMD.
+  - locator:
+      section: Results
+    quote: Mean reduction in LS BMD was significantly greater for the 243 patients with an interval greater than 12 months
+      than the 89 with a repeat within 12 months (4.29 vs. 2.04%, p = 0.001).
+  claim_ids: []
+- discrepancy_id: PMC10807598.d02
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: In both simple and multiple linear regression age at first BMD, baseline BMI, baseline LS BMD and menopausal status
+      were significantly associated with LS BMD reduction.
+  - locator:
+      section: Discussion
+    quote: Factors associated with change in BMD on adjusted analysis for the LS were age, BMI and baseline BMD, and at the
+      hip were smoking status, BMI and baseline hip BMD.
+  claim_ids: []
+- discrepancy_id: PMC10807598.d03
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: In simple linear regression baseline hip BMD, smoking status, baseline BMI and age were significantly associated
+      with change in hip BMD, and all but age remained significant in multiple linear regression.
+  - locator:
+      section: Results
+      figure_or_table: Table 4
+    quote: Age of first BMD 0.07 0.032 to 0.11 <0.001 0.061 0.023-0.99 0.002 0.012 −0.019 to 0.042 0.45 - - ‐-
+  claim_ids:
+  - PMC10807598.c12
+- discrepancy_id: PMC10807598.d04
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: In univariate analysis, increasing tumour size, higher tumour grade and alcohol intake at time of diagnosis were
+      associated with greater risk of breast cancer recurrence, although only alcohol consumption was significant in multivariate
+      analysis.
+  - locator:
+      section: Results
+      figure_or_table: Table 5
+    quote: '>5 5.44 2.02-14.61 0.001 8.98 3.14-25.7 <0.001'
+  claim_ids:
+  - PMC10807598.c30
+- discrepancy_id: PMC10807598.d05
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: In univariate analysis, increasing tumour size, higher tumour grade and alcohol intake at time of diagnosis were
+      associated with greater risk of breast cancer recurrence, although only alcohol consumption was significant in multivariate
+      analysis.
+  - locator:
+      section: Results
+      figure_or_table: Table 5
+    quote: 3 4.33 1.19-15.7 0.001 4.36 1.14-16.7 0.031
+  claim_ids:
+  - PMC10807598.c34

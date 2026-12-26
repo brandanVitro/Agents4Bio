@@ -1,0 +1,1321 @@
+schema_version: '0.4'
+paper_id: PMC12374189
+claims:
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: The cohort included 58 198 women, of whom 6285 (10.8%) developed a postoperative complication within 30 days of
+      primary surgery.
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Postoperative complication within 30 days
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Primary breast cancer surgery
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    numerator: 6285
+    denominator: 58198
+    percent: 10.8
+  notes: Complication group older, more comorbidity and more mastectomy. BMI missing.
+  claim_id: PMC12374189.c01
+  context_id: ctx1
+- backed_by:
+  - e4
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Overall, 2923 women had T2D at breast cancer diagnosis. Of these, 483 (16.5%) developed a postoperative complication.
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Postoperative complication within 30 days
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Women with type 2 diabetes
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    numerator: 483
+    denominator: 2923
+    percent: 16.5
+  claim_id: PMC12374189.c02
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Figure 1a
+    quote: The 5-year cumulative incidence of early recurrence was 10.0% and 8.9% for women with and without complications,
+      and 10-year cumulative incidence was 16.0% and 15.3% respectively (Fig. 1a).
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Early cumulative recurrence incidence
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Postoperative complication within 30 days
+  direction: increase
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    five_year_percent: 10
+    reference_five_year_percent: 8.9
+    ten_year_percent: 16
+    reference_ten_year_percent: 15.3
+  notes: Death competing. Late time zero is 10 years after diagnosis. Recurrence rates per 1000 person-years from Table S2
+    are 19.7 versus 17.9, with 747 versus 5756 events.
+  comparison:
+    type: two_group
+    comparator:
+      label: No postoperative complication
+  claim_id: PMC12374189.c03
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Figure 1b
+    quote: The 5-year cumulative incidence (that is 15 years after primary diagnosis) was 11.5% and 12.2% for women with and
+      without complications, whereas the 10-year cumulative incidence (that is 20 years after primary diagnosis) was 18.5%
+      and 20.8% respectively (Fig. 1b).
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Late cumulative recurrence incidence
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Postoperative complication within 30 days
+  direction: decrease
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    five_year_percent: 11.5
+    reference_five_year_percent: 12.2
+    ten_year_percent: 18.5
+    reference_ten_year_percent: 20.8
+  notes: Death competing. Late time zero is 10 years after diagnosis. Recurrence rates per 1000 person-years from Table S2
+    are 23.9 versus 26, with 314 versus 3314 events.
+  comparison:
+    type: two_group
+    comparator:
+      label: No postoperative complication
+  claim_id: PMC12374189.c04
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Postoperative complication 747 37 882 1.10 (1.02-1.19) 1.04 (0.97-1.13) 314 13 119 0.92 (0.82-1.03) 0.90 (0.80-1.02)
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Postoperative complication within 30 days
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: Time to early breast cancer recurrence
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    hazard_ratio: 1.1
+    ci:
+      low: 1.02
+      high: 1.19
+      level: 95
+  notes: Early recurrence before ten years.
+  comparison:
+    type: survival
+    comparator:
+      label: No postoperative complication
+  claim_id: PMC12374189.c05
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Postoperative complication 747 37 882 1.10 (1.02-1.19) 1.04 (0.97-1.13) 314 13 119 0.92 (0.82-1.03) 0.90 (0.80-1.02)
+  rests_on: both
+  subject:
+    kind: exposure
+    label: Postoperative complication within 30 days
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Time to early breast cancer recurrence
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    hazard_ratio: 1.04
+    ci:
+      low: 0.97
+      high: 1.13
+      level: 95
+  notes: Early recurrence before ten years. Lower bound 0.97 in table, 0.96 in text.
+  comparison:
+    type: survival
+    comparator:
+      label: No postoperative complication
+    adjusted_for:
+    - label: Age
+    - label: Index year
+    - label: Comorbidity
+    - label: UICC stage
+    - label: Surgery and radiotherapy category
+    - label: Neoadjuvant systemic therapy
+    - label: Baseline lipophilic statins
+    - label: Aspirin
+    - label: SSRI
+  claim_id: PMC12374189.c06
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Postoperative complication 747 37 882 1.10 (1.02-1.19) 1.04 (0.97-1.13) 314 13 119 0.92 (0.82-1.03) 0.90 (0.80-1.02)
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Postoperative complication within 30 days
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Time to late breast cancer recurrence
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    hazard_ratio: 0.92
+    ci:
+      low: 0.82
+      high: 1.03
+      level: 95
+  notes: Late recurrence in ten-year disease-free survivors, using modified registry algorithm.
+  comparison:
+    type: survival
+    comparator:
+      label: No postoperative complication
+  claim_id: PMC12374189.c07
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Postoperative complication 747 37 882 1.10 (1.02-1.19) 1.04 (0.97-1.13) 314 13 119 0.92 (0.82-1.03) 0.90 (0.80-1.02)
+  rests_on: both
+  subject:
+    kind: exposure
+    label: Postoperative complication within 30 days
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Time to late breast cancer recurrence
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    hazard_ratio: 0.9
+    ci:
+      low: 0.8
+      high: 1.02
+      level: 95
+  notes: Late recurrence in ten-year disease-free survivors, using modified registry algorithm.
+  comparison:
+    type: survival
+    comparator:
+      label: No postoperative complication
+    adjusted_for:
+    - label: Age
+    - label: Index year
+    - label: Comorbidity
+    - label: UICC stage
+    - label: Surgery and radiotherapy category
+    - label: Neoadjuvant systemic therapy
+    - label: Baseline lipophilic statins
+    - label: Aspirin
+    - label: SSRI
+  claim_id: PMC12374189.c08
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Postoperative complication 466 25 322 1.01 (0.92-1.12) 1.02 (0.92-1.12) 189 7 425 0.97 (0.84-1.12) 0.97 (0.84-1.13)
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Complication within 14 days
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Time to early breast cancer recurrence
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    hazard_ratio: 1.01
+    ci:
+      low: 0.92
+      high: 1.12
+      level: 95
+  notes: Early recurrence before ten years. Sensitivity analysis with follow-up beginning at day 14.
+  comparison:
+    type: survival
+    comparator:
+      label: No postoperative complication
+  claim_id: PMC12374189.c09
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Postoperative complication 466 25 322 1.01 (0.92-1.12) 1.02 (0.92-1.12) 189 7 425 0.97 (0.84-1.12) 0.97 (0.84-1.13)
+  rests_on: both
+  subject:
+    kind: exposure
+    label: Complication within 14 days
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Time to early breast cancer recurrence
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    hazard_ratio: 1.02
+    ci:
+      low: 0.92
+      high: 1.12
+      level: 95
+  notes: Early recurrence before ten years. Sensitivity analysis with follow-up beginning at day 14.
+  comparison:
+    type: survival
+    comparator:
+      label: No postoperative complication
+    adjusted_for:
+    - label: Age
+    - label: Index year
+    - label: Comorbidity
+    - label: UICC stage
+    - label: Surgery and radiotherapy category
+    - label: Neoadjuvant systemic therapy
+    - label: Baseline lipophilic statins
+    - label: Aspirin
+    - label: SSRI
+  claim_id: PMC12374189.c10
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Postoperative complication 466 25 322 1.01 (0.92-1.12) 1.02 (0.92-1.12) 189 7 425 0.97 (0.84-1.12) 0.97 (0.84-1.13)
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Complication within 14 days
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Time to late breast cancer recurrence
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    hazard_ratio: 0.97
+    ci:
+      low: 0.84
+      high: 1.12
+      level: 95
+  notes: Late recurrence in ten-year disease-free survivors, using modified registry algorithm. Sensitivity analysis with
+    follow-up beginning at day 14.
+  comparison:
+    type: survival
+    comparator:
+      label: No postoperative complication
+  claim_id: PMC12374189.c11
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Postoperative complication 466 25 322 1.01 (0.92-1.12) 1.02 (0.92-1.12) 189 7 425 0.97 (0.84-1.12) 0.97 (0.84-1.13)
+  rests_on: both
+  subject:
+    kind: exposure
+    label: Complication within 14 days
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Time to late breast cancer recurrence
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    hazard_ratio: 0.97
+    ci:
+      low: 0.84
+      high: 1.13
+      level: 95
+  notes: Late recurrence in ten-year disease-free survivors, using modified registry algorithm. Sensitivity analysis with
+    follow-up beginning at day 14.
+  comparison:
+    type: survival
+    comparator:
+      label: No postoperative complication
+    adjusted_for:
+    - label: Age
+    - label: Index year
+    - label: Comorbidity
+    - label: UICC stage
+    - label: Surgery and radiotherapy category
+    - label: Neoadjuvant systemic therapy
+    - label: Baseline lipophilic statins
+    - label: Aspirin
+    - label: SSRI
+  claim_id: PMC12374189.c12
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Type 2 diabetes 53 2 435 1.08 (0.82-1.43) 1.10 (0.81-1.50) 8 366 0.86 (0.43-1.75) 0.86 (0.42-1.79)
+  rests_on: figure
+  subject:
+    kind: disease
+    label: type 2 diabetes mellitus
+    id: MONDO:0005148
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Time to early breast cancer recurrence
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    hazard_ratio: 1.08
+    ci:
+      low: 0.82
+      high: 1.43
+      level: 95
+  notes: Early recurrence before ten years. Restricted to women with complications. Only eight late recurrences with diabetes.
+    Table S2 and event counts support 21.8 per 1000 person-years with diabetes versus 24.0 without despite wording in Results.
+  comparison:
+    type: survival
+    comparator:
+      label: No diabetes among women with complications
+  claim_id: PMC12374189.c13
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Type 2 diabetes 53 2 435 1.08 (0.82-1.43) 1.10 (0.81-1.50) 8 366 0.86 (0.43-1.75) 0.86 (0.42-1.79)
+  rests_on: both
+  subject:
+    kind: disease
+    label: type 2 diabetes mellitus
+    id: MONDO:0005148
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Time to early breast cancer recurrence
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    hazard_ratio: 1.1
+    ci:
+      low: 0.81
+      high: 1.5
+      level: 95
+  notes: Early recurrence before ten years. Restricted to women with complications. Only eight late recurrences with diabetes.
+    Table S2 and event counts support 21.8 per 1000 person-years with diabetes versus 24.0 without despite wording in Results.
+  comparison:
+    type: survival
+    comparator:
+      label: No diabetes among women with complications
+    adjusted_for:
+    - label: Age
+    - label: Index year
+    - label: Comorbidity
+    - label: UICC stage
+    - label: Surgery and radiotherapy category
+    - label: Neoadjuvant systemic therapy
+    - label: Baseline lipophilic statins
+    - label: Aspirin
+    - label: SSRI
+  claim_id: PMC12374189.c14
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Type 2 diabetes 53 2 435 1.08 (0.82-1.43) 1.10 (0.81-1.50) 8 366 0.86 (0.43-1.75) 0.86 (0.42-1.79)
+  rests_on: figure
+  subject:
+    kind: disease
+    label: type 2 diabetes mellitus
+    id: MONDO:0005148
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Time to late breast cancer recurrence
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    hazard_ratio: 0.86
+    ci:
+      low: 0.43
+      high: 1.75
+      level: 95
+  notes: Late recurrence in ten-year disease-free survivors, using modified registry algorithm. Restricted to women with complications.
+    Only eight late recurrences with diabetes. Table S2 and event counts support 21.8 per 1000 person-years with diabetes
+    versus 24.0 without despite wording in Results.
+  comparison:
+    type: survival
+    comparator:
+      label: No diabetes among women with complications
+  claim_id: PMC12374189.c15
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Type 2 diabetes 53 2 435 1.08 (0.82-1.43) 1.10 (0.81-1.50) 8 366 0.86 (0.43-1.75) 0.86 (0.42-1.79)
+  rests_on: both
+  subject:
+    kind: disease
+    label: type 2 diabetes mellitus
+    id: MONDO:0005148
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Time to late breast cancer recurrence
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    hazard_ratio: 0.86
+    ci:
+      low: 0.42
+      high: 1.79
+      level: 95
+  notes: Late recurrence in ten-year disease-free survivors, using modified registry algorithm. Restricted to women with complications.
+    Only eight late recurrences with diabetes. Table S2 and event counts support 21.8 per 1000 person-years with diabetes
+    versus 24.0 without despite wording in Results.
+  comparison:
+    type: survival
+    comparator:
+      label: No diabetes among women with complications
+    adjusted_for:
+    - label: Age
+    - label: Index year
+    - label: Comorbidity
+    - label: UICC stage
+    - label: Surgery and radiotherapy category
+    - label: Neoadjuvant systemic therapy
+    - label: Baseline lipophilic statins
+    - label: Aspirin
+    - label: SSRI
+  claim_id: PMC12374189.c16
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Figure 2
+    quote: Higher HRs of death among women who developed postoperative complications were observed when compared with those
+      who did not have a complication (aHR = 1.11, 95% c.i. 1.06, 1.16) (Fig. 2).
+  rests_on: both
+  subject:
+    kind: exposure
+    label: Postoperative complication within 30 days
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    hazard_ratio: 1.11
+    ci:
+      low: 1.06
+      high: 1.16
+      level: 95
+    deaths: 2418
+    reference_deaths: 16661
+    rate: 35.8
+    reference_rate: 27.7
+  notes: Rates per 1000 person-years. Underlying health may confound the association.
+  comparison:
+    type: survival
+    comparator:
+      label: No postoperative complication
+    adjusted_for:
+    - label: Age
+    - label: Index year
+    - label: Comorbidity
+    - label: UICC stage
+    - label: Surgery and radiotherapy category
+    - label: Neoadjuvant systemic therapy
+    - label: Baseline lipophilic statins
+    - label: Aspirin
+    - label: SSRI
+  claim_id: PMC12374189.c17
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Figure 2
+    quote: The aHR associating postoperative complications with all-cause mortality among the 10-year disease-free survivors
+      was 1.05 (95% c.i. 0.95, 1.15) (Fig. 2).
+  rests_on: both
+  subject:
+    kind: exposure
+    label: Postoperative complication within 30 days
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    hazard_ratio: 1.05
+    ci:
+      low: 0.96
+      high: 1.16
+      level: 95
+    deaths: 516
+    reference_deaths: 4203
+    rate: 35.4
+    reference_rate: 29.2
+  notes: Rates per 1000 person-years. Ten-year disease-free survivors. Figure n=26,198 differs from text n=26,193. Text CI
+    0.95–1.15, figure interval used. Underlying health may confound the association.
+  comparison:
+    type: survival
+    comparator:
+      label: No postoperative complication
+    adjusted_for:
+    - label: Age
+    - label: Index year
+    - label: Comorbidity
+    - label: UICC stage
+    - label: Surgery and radiotherapy category
+    - label: Neoadjuvant systemic therapy
+    - label: Baseline lipophilic statins
+    - label: Aspirin
+    - label: SSRI
+  claim_id: PMC12374189.c18
+  context_id: ctx1
+- backed_by:
+  - e4
+  locator:
+    section: Results
+    figure_or_table: Figure 2
+    quote: Mortality rates per 1000 person-years and hazard ratios among women with or without a postoperative complication
+      within 30 days of primary breast cancer surgery during 1997-2017 and according to type 2 diabetes
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Postoperative complication in women with diabetes
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    hazard_ratio: 1.2
+    ci:
+      low: 1.05
+      high: 1.39
+      level: 95
+    deaths: 264
+    reference_deaths: 1120
+    rate: 70.1
+    reference_rate: 51
+  notes: Rates per 1000 person-years. Underlying health may confound the association.
+  comparison:
+    type: survival
+    comparator:
+      label: No complication in women with diabetes
+    adjusted_for:
+    - label: Age
+    - label: Index year
+    - label: Comorbidity
+    - label: UICC stage
+    - label: Surgery and radiotherapy category
+    - label: Neoadjuvant systemic therapy
+    - label: Baseline lipophilic statins
+    - label: Aspirin
+    - label: SSRI
+  claim_id: PMC12374189.c19
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Figure 2
+    quote: Mortality rates per 1000 person-years and hazard ratios among women with or without a postoperative complication
+      within 30 days of primary breast cancer surgery during 1997-2017 and according to type 2 diabetes
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Postoperative complication in women with diabetes
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    hazard_ratio: 1.04
+    ci:
+      low: 0.7
+      high: 1.53
+      level: 95
+    deaths: 31
+    reference_deaths: 200
+    rate: 78.1
+    reference_rate: 67
+  notes: Rates per 1000 person-years. Ten-year disease-free survivors. Figure n=26,198 differs from text n=26,193. Underlying
+    health may confound the association.
+  comparison:
+    type: survival
+    comparator:
+      label: No complication in women with diabetes
+    adjusted_for:
+    - label: Age
+    - label: Index year
+    - label: Comorbidity
+    - label: UICC stage
+    - label: Surgery and radiotherapy category
+    - label: Neoadjuvant systemic therapy
+    - label: Baseline lipophilic statins
+    - label: Aspirin
+    - label: SSRI
+  claim_id: PMC12374189.c20
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Figure 2
+    quote: Women with postoperative complications and T2D had higher risk of death compared with women without T2D (overall
+      aHR = 1.50, 95% c.i. 1.30, 1.73; and in 10-year disease-free survivors aHR = 1.52, 95% c.i. 1.03, 2.24) (Fig.
+  rests_on: both
+  subject:
+    kind: disease
+    label: type 2 diabetes mellitus
+    id: MONDO:0005148
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    hazard_ratio: 1.5
+    ci:
+      low: 1.3
+      high: 1.73
+      level: 95
+    deaths: 264
+    reference_deaths: 2154
+    rate: 70.1
+    reference_rate: 33.8
+  notes: Rates per 1000 person-years. Complications only.
+  comparison:
+    type: survival
+    comparator:
+      label: No diabetes among women with complications
+    adjusted_for:
+    - label: Age
+    - label: Index year
+    - label: Comorbidity
+    - label: UICC stage
+    - label: Surgery and radiotherapy category
+    - label: Neoadjuvant systemic therapy
+    - label: Baseline lipophilic statins
+    - label: Aspirin
+    - label: SSRI
+  claim_id: PMC12374189.c21
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Figure 2
+    quote: Women with postoperative complications and T2D had higher risk of death compared with women without T2D (overall
+      aHR = 1.50, 95% c.i. 1.30, 1.73; and in 10-year disease-free survivors aHR = 1.52, 95% c.i. 1.03, 2.24) (Fig.
+  rests_on: both
+  subject:
+    kind: disease
+    label: type 2 diabetes mellitus
+    id: MONDO:0005148
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    hazard_ratio: 1.52
+    ci:
+      low: 1.03
+      high: 2.24
+      level: 95
+    deaths: 31
+    reference_deaths: 485
+    rate: 78.1
+    reference_rate: 34.2
+  notes: Rates per 1000 person-years. Ten-year disease-free survivors. Figure n=26,198 differs from text n=26,193. Complications
+    only.
+  comparison:
+    type: survival
+    comparator:
+      label: No diabetes among survivors with complications
+    adjusted_for:
+    - label: Age
+    - label: Index year
+    - label: Comorbidity
+    - label: UICC stage
+    - label: Surgery and radiotherapy category
+    - label: Neoadjuvant systemic therapy
+    - label: Baseline lipophilic statins
+    - label: Aspirin
+    - label: SSRI
+  claim_id: PMC12374189.c22
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Figure 3
+    quote: Cumulative all-cause mortality among 58 198 women with or without a postoperative complication following primary
+      breast cancer surgery during 1996-2017
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Cumulative all-cause mortality
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Postoperative complication within 30 days
+  direction: increase
+  significance: not_tested
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  notes: Kaplan–Meier failure curve generally higher after complications. Few at risk at 25 years.
+  comparison:
+    type: two_group
+    comparator:
+      label: No postoperative complication
+  claim_id: PMC12374189.c23
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    quote: The interaction contrast was 2.5 (95% c.i. 2.2, 2.8) indicating minimal impact on the total recurrence rate of
+      11%.
+  rests_on: text
+  subject:
+    kind: measured_outcome
+    label: Early recurrence incidence rate
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Joint diabetes and complication exposure
+  direction: increase
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    interaction_contrast: 2.5
+    ci:
+      low: 2.2
+      high: 2.8
+      level: 95
+  notes: Authors interpreted the contrast as small and concluded no synergism. No late interaction calculated because of few
+    events.
+  comparison:
+    type: two_group
+    comparator:
+      label: Expected additive rate
+  claim_id: PMC12374189.c24
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Figure S1
+    quote: Systemic complications, a cancer diagnosis in the later calendar period, and age ≥75 years had a minor impact on
+      the risk of early recurrence, but overall, there was no evidence of effect modification in stratified models (Fig. S1).
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Postoperative complication within 30 days in Age ≥75 years
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: Time to early breast cancer recurrence
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    hazard_ratio: 1.31
+    ci:
+      low: 1.04
+      high: 1.66
+      level: 95
+  notes: 'Stratified estimates do not establish effect modification. Same-day complication categories overlap. '
+  comparison:
+    type: survival
+    comparator:
+      label: No postoperative complication
+    adjusted_for:
+    - label: Age
+    - label: Index year
+    - label: Comorbidity
+    - label: UICC stage
+    - label: Surgery and radiotherapy category
+    - label: Neoadjuvant systemic therapy
+    - label: Baseline lipophilic statins
+    - label: Aspirin
+    - label: SSRI
+  claim_id: PMC12374189.c25
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Figure S1
+    quote: Systemic complications, a cancer diagnosis in the later calendar period, and age ≥75 years had a minor impact on
+      the risk of early recurrence, but overall, there was no evidence of effect modification in stratified models (Fig. S1).
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Postoperative complication within 30 days in Diagnosis in 2011–2017
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: Time to early breast cancer recurrence
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    hazard_ratio: 1.23
+    ci:
+      low: 1.06
+      high: 1.43
+      level: 95
+  notes: 'Stratified estimates do not establish effect modification. Same-day complication categories overlap. '
+  comparison:
+    type: survival
+    comparator:
+      label: No postoperative complication
+    adjusted_for:
+    - label: Age
+    - label: Index year
+    - label: Comorbidity
+    - label: UICC stage
+    - label: Surgery and radiotherapy category
+    - label: Neoadjuvant systemic therapy
+    - label: Baseline lipophilic statins
+    - label: Aspirin
+    - label: SSRI
+  claim_id: PMC12374189.c26
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Figure S1
+    quote: Except for a lower risk of late recurrence in women aged 64-74 years, the findings did not vary substantially in
+      the sensitivity or stratified analyses (Table S2 and Fig. S1).
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Postoperative complication within 30 days in Age 65–74 years
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: Time to late breast cancer recurrence
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    hazard_ratio: 0.69
+    ci:
+      low: 0.52
+      high: 0.92
+      level: 95
+  notes: Stratified estimates do not establish effect modification. Same-day complication categories overlap. Text uses age
+    64–74.
+  comparison:
+    type: survival
+    comparator:
+      label: No postoperative complication
+    adjusted_for:
+    - label: Age
+    - label: Index year
+    - label: Comorbidity
+    - label: UICC stage
+    - label: Surgery and radiotherapy category
+    - label: Neoadjuvant systemic therapy
+    - label: Baseline lipophilic statins
+    - label: Aspirin
+    - label: SSRI
+  claim_id: PMC12374189.c27
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Figure S1
+    quote: Systemic complications, a cancer diagnosis in the later calendar period, and age ≥75 years had a minor impact on
+      the risk of early recurrence, but overall, there was no evidence of effect modification in stratified models (Fig. S1).
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Systemic complications
+  predicate: associated_with
+  object:
+    kind: measured_outcome
+    label: Time to early breast cancer recurrence
+  direction: not_stated
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    hazard_ratio: 1.15
+    ci:
+      low: 1
+      high: 1.33
+      level: 95
+  notes: Stratified estimates do not establish effect modification. Same-day complication categories overlap. Printed bound
+    at unity, significance unclear.
+  comparison:
+    type: survival
+    comparator:
+      label: No postoperative complication
+    adjusted_for:
+    - label: Age
+    - label: Index year
+    - label: Comorbidity
+    - label: UICC stage
+    - label: Surgery and radiotherapy category
+    - label: Neoadjuvant systemic therapy
+    - label: Baseline lipophilic statins
+    - label: Aspirin
+    - label: SSRI
+  claim_id: PMC12374189.c28
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Figure S1
+    quote: Systemic complications, a cancer diagnosis in the later calendar period, and age ≥75 years had a minor impact on
+      the risk of early recurrence, but overall, there was no evidence of effect modification in stratified models (Fig. S1).
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Surgical-site complications
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Time to early breast cancer recurrence
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    hazard_ratio: 1.02
+    ci:
+      low: 0.93
+      high: 1.11
+      level: 95
+  notes: 'Stratified estimates do not establish effect modification. Same-day complication categories overlap. '
+  comparison:
+    type: survival
+    comparator:
+      label: No postoperative complication
+    adjusted_for:
+    - label: Age
+    - label: Index year
+    - label: Comorbidity
+    - label: UICC stage
+    - label: Surgery and radiotherapy category
+    - label: Neoadjuvant systemic therapy
+    - label: Baseline lipophilic statins
+    - label: Aspirin
+    - label: SSRI
+  claim_id: PMC12374189.c29
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Figure S1
+    quote: Except for a lower risk of late recurrence in women aged 64-74 years, the findings did not vary substantially in
+      the sensitivity or stratified analyses (Table S2 and Fig. S1).
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Systemic complications
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Time to late breast cancer recurrence
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    hazard_ratio: 0.95
+    ci:
+      low: 0.75
+      high: 1.2
+      level: 95
+  notes: 'Stratified estimates do not establish effect modification. Same-day complication categories overlap. '
+  comparison:
+    type: survival
+    comparator:
+      label: No postoperative complication
+    adjusted_for:
+    - label: Age
+    - label: Index year
+    - label: Comorbidity
+    - label: UICC stage
+    - label: Surgery and radiotherapy category
+    - label: Neoadjuvant systemic therapy
+    - label: Baseline lipophilic statins
+    - label: Aspirin
+    - label: SSRI
+  claim_id: PMC12374189.c30
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Figure S1
+    quote: Except for a lower risk of late recurrence in women aged 64-74 years, the findings did not vary substantially in
+      the sensitivity or stratified analyses (Table S2 and Fig. S1).
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Surgical-site complications
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Time to late breast cancer recurrence
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    hazard_ratio: 0.9
+    ci:
+      low: 0.79
+      high: 1.03
+      level: 95
+  notes: 'Stratified estimates do not establish effect modification. Same-day complication categories overlap. '
+  comparison:
+    type: survival
+    comparator:
+      label: No postoperative complication
+    adjusted_for:
+    - label: Age
+    - label: Index year
+    - label: Comorbidity
+    - label: UICC stage
+    - label: Surgery and radiotherapy category
+    - label: Neoadjuvant systemic therapy
+    - label: Baseline lipophilic statins
+    - label: Aspirin
+    - label: SSRI
+  claim_id: PMC12374189.c31
+  context_id: ctx1
+discrepancies:
+- discrepancy_id: PMC12374189.d01
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: Findings did not support an elevated risk of early breast cancer recurrence among women with postoperative complications
+      (adjusted hazard ratio (aHR) = 1.04, 95% c.i. 0.96, 1.13).
+  - locator:
+      section: Results
+      figure_or_table: Table 2
+    quote: Postoperative complication 747 37 882 1.10 (1.02-1.19) 1.04 (0.97-1.13) 314 13 119 0.92 (0.82-1.03) 0.90 (0.80-1.02)
+  claim_ids:
+  - PMC12374189.c06
+- discrepancy_id: PMC12374189.d02
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: Among the 26 193 10-year disease-free survivors, 516 and 4203 women with and without a postoperative complication
+      died, corresponding to an all-cause mortality rate of 35.4 (95% c.i.
+  - read_from_figure: true
+    quote: Ten-year survivor heading reports 26,198 women.
+    locator:
+      section: Results
+      figure_or_table: Figure 2
+  claim_ids:
+  - PMC12374189.c18
+  - PMC12374189.c20
+  - PMC12374189.c22
+- discrepancy_id: PMC12374189.d03
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: The aHR associating postoperative complications with all-cause mortality among the 10-year disease-free survivors
+      was 1.05 (95% c.i. 0.95, 1.15) (Fig.
+  - read_from_figure: true
+    quote: Among ten-year survivors the overall adjusted hazard ratio is 1.05 with limits 0.96 and 1.16.
+    locator:
+      section: Results
+      figure_or_table: Figure 2
+  claim_ids:
+  - PMC12374189.c18
+- discrepancy_id: PMC12374189.d04
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: For late recurrence, the IRs were 24.0 (95% c.i. 21.5, 26.8) and 21.8 (95% c.i. 10.9, 43.7) respectively (interaction
+      contrast in the late recurrence analysis was not calculated due to low numbers).
+  - read_from_figure: true
+    quote: Late recurrence rate with both T2D and complications is 21.8 per 1000 person-years.
+    locator:
+      section: Results
+      figure_or_table: Table S2
+  claim_ids:
+  - PMC12374189.c15
+  - PMC12374189.c16
+- discrepancy_id: PMC12374189.d05
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: Except for a lower risk of late recurrence in women aged 64-74 years, the findings did not vary substantially in
+      the sensitivity or stratified analyses (Table S2 and Fig.
+  - read_from_figure: true
+    quote: Late recurrence HR 0.69 belongs to ages 65–74.
+    locator:
+      section: Results
+      figure_or_table: Figure S1
+  claim_ids:
+  - PMC12374189.c27
+- discrepancy_id: PMC12374189.d06
+  kind: within_paper
+  statements:
+  - locator:
+      section: Methods
+    quote: All female residents of Denmark aged at least 18 years with an incident diagnosis of early-stage, defined as stage
+      I-III, breast cancer between 1 January 1996 and 31 May 2017 registered in the nationwide DBCG clinical database were
+      included (Supplementary Methods).
+  - locator:
+      section: Results
+      figure_or_table: Figure 2
+    quote: Mortality rates per 1000 person-years and hazard ratios among women with or without a postoperative complication
+      within 30 days of primary breast cancer surgery during 1997-2017 and according to type 2 diabetes
+  claim_ids: []

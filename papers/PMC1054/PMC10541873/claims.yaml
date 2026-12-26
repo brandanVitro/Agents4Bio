@@ -1,0 +1,1671 @@
+schema_version: '0.4'
+paper_id: PMC10541873
+claims:
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    quote: The median (interquartile range [IQR]) time between the first and second RS result was 5.2 (3.1-7.1) years. In
+      41 cases (68.3%), the second BC was ipsilateral, and in 19 (31.7%), it was contralateral.
+  rests_on: text
+  subject:
+    kind: measured_outcome
+    label: Ipsilateral second breast cancer
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Repeat testers
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    numerator: 41
+    denominator: 60
+    percent: 68.3
+    contralateral_n: 19
+    median_interval_years: 5.2
+    iqr_low: 3.1
+    iqr_high: 7.1
+  notes: Local recurrence cannot be excluded. Methods and Results specify HER2 negative despite Discussion.
+  claim_id: PMC10541873.c01
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    quote: 'No statistically significant differences in the median RS result were observed: the median (IQR) RS was 17 (14-22)
+      in the study cohort vs 17 (14-22) in the 2044 general 21-gene-tested BC cohort (p = 0.80).'
+  rests_on: text
+  subject:
+    kind: measured_outcome
+    label: 21-gene Recurrence Score
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: First of paired tests
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.8
+    median: 17
+    reference_median: 17
+    n_study: 60
+    n_general: 2044
+  notes: IQR 14–22 in both. General N0 count inconsistent between Methods and Results.
+  comparison:
+    type: two_group
+    comparator:
+      label: General registry cohort
+  claim_id: PMC10541873.c02
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Median (IQR) age at testing, years 55.5 (43.3-61.0) 60.0 (52.8-66.0) 0.002 55.5 (47.8-65.3) 62.0 (53.0-67.0) 0.15
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: age
+    id: EFO:0000246
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: First of paired tests, N0
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.002
+    median: 55.5
+    reference_median: 60
+  notes: 46 against 1340 node-negative patients per Table 1.
+  comparison:
+    type: two_group
+    comparator:
+      label: General registry cohort, N0
+  claim_id: PMC10541873.c03
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Median (IQR) tumor size, cm 1.5 (1.0-2.15) 1.5 (1.1-2.0) 0.70 2.0 (1.3-2.4) 1.7 (1.3-2.3) 0.39
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Tumor size in cm
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: First of paired tests, N0
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.7
+    median: 1.5
+    reference_median: 1.5
+  notes: 46 against 1340 node-negative patients per Table 1.
+  comparison:
+    type: two_group
+    comparator:
+      label: General registry cohort, N0
+  claim_id: PMC10541873.c04
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: ≤1 cm 14 (30.4%) 290 (21.6%) 0.33 1 (7.1%) 114 (16.2%) 0.62
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Tumor size category
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: First of paired tests, N0
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.33
+  notes: 46 against 1340 node-negative patients per Table 1.
+  comparison:
+    type: two_group
+    comparator:
+      label: General registry cohort, N0
+  claim_id: PMC10541873.c05
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Grade 1 7 (15.2%) 192 (14.3%) 0.44 2 (14.3%) 101 (14.3%) 0.51
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Histologic grade
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: First of paired tests, N0
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.44
+  notes: 46 against 1340 node-negative patients per Table 1.
+  comparison:
+    type: two_group
+    comparator:
+      label: General registry cohort, N0
+  claim_id: PMC10541873.c06
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: IDC 39 (84.8%) 1082 (80.7%) 0.73 11 (78.6%) 591 (83.9%) 0.67
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Tumor histology
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: First of paired tests, N0
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.73
+  notes: 46 against 1340 node-negative patients per Table 1.
+  comparison:
+    type: two_group
+    comparator:
+      label: General registry cohort, N0
+  claim_id: PMC10541873.c07
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: Among the N0 patients, the median (IQR) RS result was 16.5 (14-22) in the study cohort and 19 (13-24) in the general
+      21-gene-tested BC cohort (p = 0.64), whereas, among the N1mi/N1 patients, the median (IQR) RS results were 17 (15-23)
+      and 17 (12-23), respectively (p = 0.83).
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: 21-gene Recurrence Score
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: First of paired tests, N0
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.64
+    median: 16.5
+    reference_median: 19
+  notes: N0 count follows Results and Figure 1.
+  comparison:
+    type: two_group
+    comparator:
+      label: General registry cohort, N0
+  claim_id: PMC10541873.c08
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    quote: In the study cohort, among N0 patients, 6 (13.0%), 32 (69.6%), and 8 (17.4%) had RS 0-10, RS 11-25, and RS 26-100,
+      respectively, vs 240 (17.9%), 836 (62.4%), and 264 (19.7%) respectively, in the general 21-gene-tested BC cohort (p
+      = 0.84).
+  rests_on: text
+  subject:
+    kind: measured_outcome
+    label: TAILORx score category
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: First of paired tests, N0
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.84
+    high_score_n: 8
+    reference_high_score_n: 264
+  notes: Distribution across 0–10, 11–25 and 26–100. Counts given for highest category.
+  comparison:
+    type: two_group
+    comparator:
+      label: General registry cohort, N0
+  claim_id: PMC10541873.c09
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Median (IQR) age at testing, years 55.5 (43.3-61.0) 60.0 (52.8-66.0) 0.002 55.5 (47.8-65.3) 62.0 (53.0-67.0) 0.15
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: age
+    id: EFO:0000246
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: First of paired tests, N1mi/N1
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.15
+    median: 55.5
+    reference_median: 62
+  notes: 14 against 704 node-positive patients.
+  comparison:
+    type: two_group
+    comparator:
+      label: General registry cohort, N1mi/N1
+  claim_id: PMC10541873.c10
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Median (IQR) tumor size, cm 1.5 (1.0-2.15) 1.5 (1.1-2.0) 0.70 2.0 (1.3-2.4) 1.7 (1.3-2.3) 0.39
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Tumor size in cm
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: First of paired tests, N1mi/N1
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.39
+    median: 2
+    reference_median: 1.7
+  notes: 14 against 704 node-positive patients.
+  comparison:
+    type: two_group
+    comparator:
+      label: General registry cohort, N1mi/N1
+  claim_id: PMC10541873.c11
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: ≤1 cm 14 (30.4%) 290 (21.6%) 0.33 1 (7.1%) 114 (16.2%) 0.62
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Tumor size category
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: First of paired tests, N1mi/N1
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.62
+  notes: 14 against 704 node-positive patients.
+  comparison:
+    type: two_group
+    comparator:
+      label: General registry cohort, N1mi/N1
+  claim_id: PMC10541873.c12
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Grade 1 7 (15.2%) 192 (14.3%) 0.44 2 (14.3%) 101 (14.3%) 0.51
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Histologic grade
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: First of paired tests, N1mi/N1
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.51
+  notes: 14 against 704 node-positive patients.
+  comparison:
+    type: two_group
+    comparator:
+      label: General registry cohort, N1mi/N1
+  claim_id: PMC10541873.c13
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: IDC 39 (84.8%) 1082 (80.7%) 0.73 11 (78.6%) 591 (83.9%) 0.67
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Tumor histology
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: First of paired tests, N1mi/N1
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.67
+  notes: 14 against 704 node-positive patients.
+  comparison:
+    type: two_group
+    comparator:
+      label: General registry cohort, N1mi/N1
+  claim_id: PMC10541873.c14
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: Among the N0 patients, the median (IQR) RS result was 16.5 (14-22) in the study cohort and 19 (13-24) in the general
+      21-gene-tested BC cohort (p = 0.64), whereas, among the N1mi/N1 patients, the median (IQR) RS results were 17 (15-23)
+      and 17 (12-23), respectively (p = 0.83).
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: 21-gene Recurrence Score
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: First of paired tests, N1mi/N1
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.83
+    median: 17
+    reference_median: 17
+  notes: First N1mi/N1 IQR given here as 15–23 but 14–24 in paired analysis.
+  comparison:
+    type: two_group
+    comparator:
+      label: General registry cohort, N1mi/N1
+  claim_id: PMC10541873.c15
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    quote: Similarly, among the N1mi/N1 patients in the study cohort, 1 (7.1%), 12 (85.7%), and 1 (7.1%) had RS 0-10, RS 11-25,
+      and RS 26-100, respectively, vs 115 (16.3%), 457 (64.9%), and 132 (18.8%) respectively, in the general 21-gene-tested
+      BC cohort (p = 0.27).Fig.
+  rests_on: text
+  subject:
+    kind: measured_outcome
+    label: TAILORx score category
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: First of paired tests, N1mi/N1
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.27
+    high_score_n: 1
+    reference_high_score_n: 132
+  notes: Distribution across 0–10, 11–25 and 26–100. Counts given for highest category.
+  comparison:
+    type: two_group
+    comparator:
+      label: General registry cohort, N1mi/N1
+  claim_id: PMC10541873.c16
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Median (IQR) age at testing, years 55.5 (44-62) 60.5 (50-67) <0.001
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: age
+    id: EFO:0000246
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Second breast cancer
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    median: 60.5
+    reference_median: 55.5
+  notes: Paired comparison.
+  comparison:
+    type: two_group
+    comparator:
+      label: First breast cancer
+  claim_id: PMC10541873.c17
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Median (IQR) tumor size, cm 1.6 (1.1-2.2) 1.4 (1.0-1.8) 0.54
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Tumor size in cm
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Second breast cancer
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.54
+    median: 1.4
+    reference_median: 1.6
+  notes: Paired comparison.
+  comparison:
+    type: two_group
+    comparator:
+      label: First breast cancer
+  claim_id: PMC10541873.c18
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Tumor size category, n (%) 0.096a
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Tumor size category
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Second breast cancer
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.096
+  notes: Supplementary Table 1 splits at ≤2 versus >2 cm in 57 pairs, unlike Table 2 footnote.
+  comparison:
+    type: two_group
+    comparator:
+      label: First breast cancer
+  claim_id: PMC10541873.c19
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Tumor grade category, n (%) 0.79b
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Tumor grade category
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Second breast cancer
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.79
+  notes: Grades 1/2 versus 3 in 46 pairs.
+  comparison:
+    type: two_group
+    comparator:
+      label: First breast cancer
+  claim_id: PMC10541873.c20
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Histology, n (%) 0.75c
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Ductal histology
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Second breast cancer
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.75
+  notes: Paired comparison.
+  comparison:
+    type: two_group
+    comparator:
+      label: First breast cancer
+  claim_id: PMC10541873.c21
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Nodal status, n (%) 0.21d
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Nodal involvement
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Second breast cancer
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.21
+  notes: N0 versus N1mi/N1 in 57 pairs. Tables 1 and 2 exchange first N1mi and N1 counts.
+  comparison:
+    type: two_group
+    comparator:
+      label: First breast cancer
+  claim_id: PMC10541873.c22
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Figure 2a
+    quote: Overall, in most patients (44 patients, 73.3%), the second RS result was higher than the first with an RS difference
+      of 1-56 units. In a quarter of the patients (15 patients, 25.0%), the second RS was lower than the first, with an RS
+      difference of 1-50 units. One patient (1.7%) had a second RS result that was the same as her first.
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Higher second score
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Paired tests
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    numerator: 44
+    denominator: 60
+    percent: 73.3
+    lower_n: 15
+    unchanged_n: 1
+    maximum_increase: 56
+    maximum_decrease_magnitude: 50
+  claim_id: PMC10541873.c23
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    quote: The median (IQR) RS result for the entire cohort in the second testing was higher at 23 (17-30) vs 17 (14-22) in
+      the first (p < 0.001), and correspondingly, in the second testing, more patients (n = 24, 40%) were in the RS 26-100
+      category compared to the first testing (n = 9, 15.0%, p = 0.0015).Fig.
+  rests_on: text
+  subject:
+    kind: measured_outcome
+    label: 21-gene Recurrence Score
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Second breast cancer
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    median: 23
+    reference_median: 17
+    iqr_low: 17
+    iqr_high: 30
+    reference_iqr_low: 14
+    reference_iqr_high: 22
+  comparison:
+    type: two_group
+    comparator:
+      label: First breast cancer
+  claim_id: PMC10541873.c24
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table 1
+    quote: The median (IQR) RS result for the entire cohort in the second testing was higher at 23 (17-30) vs 17 (14-22) in
+      the first (p < 0.001), and correspondingly, in the second testing, more patients (n = 24, 40%) were in the RS 26-100
+      category compared to the first testing (n = 9, 15.0%, p = 0.0015).Fig.
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Score 26–100
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Second breast cancer
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.0015
+    percent: 40
+    reference_percent: 15
+    n_second: 24
+    n_first: 9
+    upward_crossings: 18
+    downward_crossings: 3
+  notes: Paired McNemar comparison.
+  comparison:
+    type: two_group
+    comparator:
+      label: First breast cancer
+  claim_id: PMC10541873.c25
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Figure 2b
+    quote: Among N0 patients, the medians (IQR) were 16.5 (14-22) vs 23 (17-28) in the first and second 21-gene-testing, respectively,
+      p = 0.00134; among N1mi/N1 patients, the medians (IQR) were 17 (14-24) vs 26 (15-30), respectively, p = 0.013 (Fig.
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: 21-gene Recurrence Score
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Second breast cancer in initial N0
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.00134
+    median: 23
+    reference_median: 16.5
+  notes: Wilcoxon signed-rank test. Text precision retained. Figure gives 0.0013.
+  comparison:
+    type: two_group
+    comparator:
+      label: First breast cancer in initial N0
+  claim_id: PMC10541873.c26
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Figure 2b
+    quote: Among N0 patients, the medians (IQR) were 16.5 (14-22) vs 23 (17-28) in the first and second 21-gene-testing, respectively,
+      p = 0.00134; among N1mi/N1 patients, the medians (IQR) were 17 (14-24) vs 26 (15-30), respectively, p = 0.013 (Fig.
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: 21-gene Recurrence Score
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Second breast cancer in initial N1mi/N1
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.013
+    median: 26
+    reference_median: 17
+  notes: Wilcoxon signed-rank test. Text precision retained. Figure gives 0.0134.
+  comparison:
+    type: two_group
+    comparator:
+      label: First breast cancer in initial N1mi/N1
+  claim_id: PMC10541873.c27
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    quote: Information regarding the definitive surgery was available for 45 patients (lumpectomy, 41; mastectomy, 4).
+  rests_on: text
+  subject:
+    kind: measured_outcome
+    label: Lumpectomy
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Patients with first surgery information
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    numerator: 41
+    denominator: 45
+    mastectomy_n: 4
+  claim_id: PMC10541873.c28
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    quote: Radiation information post-surgery was available for 58 patients. Of the 58 patients, 46 (79%) received radiation
+      therapy.
+  rests_on: text
+  subject:
+    kind: measured_outcome
+    label: Radiation after surgery
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Patients with radiation records
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    numerator: 46
+    denominator: 58
+    percent: 79
+  claim_id: PMC10541873.c29
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Most patients received ET (80% after the first RS, 87% after the second RS). CT use (with or without ET) was reported
+      for 15 and 37% of patients after the first and second RS testing, respectively (Table 3).Table 3Systemic treatments
+      received by patients in the study cohort after the first and second 21-gene testing (based on the nodal status as determined
+      in the first BC).Treatments received, n (%)First BC n = 60Second BC n = 60Node-negative n = 46Node-positive n = 14All
+      first BC n = 60Node-negative n = 46Node-positive n = 14All second BC n = 60ET alone31 (67.4%)9 (64.3%)40 (66.7%)24 (52.2%)8
+      (57.1%)32 (53.3%)ET plus CT5 (10.9%)3 (21.4%)8 (13.3%)16 (34.8%)4 (28.6%)20 (33.3%)CT alone0 (0)1 (7.1%)1 (1.7%)1 (2.2%)1
+      (7.1%)2 (3.3%)No systemic treatment8 (17.4%)1 (7.1%)9 (15.0%)2 (4.3%)1 (7.1%)3 (5.0%)Not available2 (4.3%)0 (0)2 (3.3%)3
+      (6.5%)0 (0)3 (5.0%)BC breast cancer, CT chemotherapy, ET endocrine therapy.
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Endocrine therapy use
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Second breast cancer
+  direction: increase
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    percent: 87
+    reference_percent: 80
+    first_unavailable: 2
+    second_unavailable: 3
+  notes: Includes combined treatment. Percentages use full cohort and treatment availability is inconsistent.
+  comparison:
+    type: two_group
+    comparator:
+      label: First breast cancer
+  claim_id: PMC10541873.c30
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Most patients received ET (80% after the first RS, 87% after the second RS). CT use (with or without ET) was reported
+      for 15 and 37% of patients after the first and second RS testing, respectively (Table 3).Table 3Systemic treatments
+      received by patients in the study cohort after the first and second 21-gene testing (based on the nodal status as determined
+      in the first BC).Treatments received, n (%)First BC n = 60Second BC n = 60Node-negative n = 46Node-positive n = 14All
+      first BC n = 60Node-negative n = 46Node-positive n = 14All second BC n = 60ET alone31 (67.4%)9 (64.3%)40 (66.7%)24 (52.2%)8
+      (57.1%)32 (53.3%)ET plus CT5 (10.9%)3 (21.4%)8 (13.3%)16 (34.8%)4 (28.6%)20 (33.3%)CT alone0 (0)1 (7.1%)1 (1.7%)1 (2.2%)1
+      (7.1%)2 (3.3%)No systemic treatment8 (17.4%)1 (7.1%)9 (15.0%)2 (4.3%)1 (7.1%)3 (5.0%)Not available2 (4.3%)0 (0)2 (3.3%)3
+      (6.5%)0 (0)3 (5.0%)BC breast cancer, CT chemotherapy, ET endocrine therapy.
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Chemotherapy use
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Second breast cancer
+  direction: increase
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    percent: 37
+    reference_percent: 15
+    first_unavailable: 2
+    second_unavailable: 3
+  notes: Includes combined treatment. Percentages use full cohort and treatment availability is inconsistent.
+  comparison:
+    type: two_group
+    comparator:
+      label: First breast cancer
+  claim_id: PMC10541873.c31
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table 2
+    quote: The clinicopathologic variables examined were second BC location (ipsilateral vs contralateral), time between the
+      first and second RS (≤ 5, >5 years), age at first testing (≤50, >50 years), tumor size in the first BC (≤2, >2 cm),
+      grade of the first BC (1-2 vs 3 or 1 vs 2-3), nodal status in the first 21-gene testing, and the RS category in the
+      first testing (0-25, 26-100). Variables related to treatment included surgery type (lumpectomy vs mastectomy), whether
+      the patient received radiation therapy (RT) after the first RS result, whether the breast that developed the second
+      BC was irradiated after the first testing, whether the patient received ET after the first RS, whether the patient received
+      ET within 2 years of the second BC, and whether the patient received CT after the first BC. None of the examined associations
+      was found to be statistically significant (Supplementary Table 2).
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Increase in second Recurrence Score
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Ipsilateral
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.23
+  notes: 32/41 versus 12/19. Unadjusted.
+  comparison:
+    type: two_group
+    comparator:
+      label: Contralateral
+  claim_id: PMC10541873.c32
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table 2
+    quote: The clinicopathologic variables examined were second BC location (ipsilateral vs contralateral), time between the
+      first and second RS (≤ 5, >5 years), age at first testing (≤50, >50 years), tumor size in the first BC (≤2, >2 cm),
+      grade of the first BC (1-2 vs 3 or 1 vs 2-3), nodal status in the first 21-gene testing, and the RS category in the
+      first testing (0-25, 26-100). Variables related to treatment included surgery type (lumpectomy vs mastectomy), whether
+      the patient received radiation therapy (RT) after the first RS result, whether the breast that developed the second
+      BC was irradiated after the first testing, whether the patient received ET after the first RS, whether the patient received
+      ET within 2 years of the second BC, and whether the patient received CT after the first BC. None of the examined associations
+      was found to be statistically significant (Supplementary Table 2).
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Increase in second Recurrence Score
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Testing interval ≤5 years
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.4
+  notes: Text boundaries used as supplement repeats a less-than sign. Unadjusted.
+  comparison:
+    type: two_group
+    comparator:
+      label: Longer interval
+  claim_id: PMC10541873.c33
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table 2
+    quote: The clinicopathologic variables examined were second BC location (ipsilateral vs contralateral), time between the
+      first and second RS (≤ 5, >5 years), age at first testing (≤50, >50 years), tumor size in the first BC (≤2, >2 cm),
+      grade of the first BC (1-2 vs 3 or 1 vs 2-3), nodal status in the first 21-gene testing, and the RS category in the
+      first testing (0-25, 26-100). Variables related to treatment included surgery type (lumpectomy vs mastectomy), whether
+      the patient received radiation therapy (RT) after the first RS result, whether the breast that developed the second
+      BC was irradiated after the first testing, whether the patient received ET after the first RS, whether the patient received
+      ET within 2 years of the second BC, and whether the patient received CT after the first BC. None of the examined associations
+      was found to be statistically significant (Supplementary Table 2).
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Increase in second Recurrence Score
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: First age ≤50 years
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.94
+  notes: Supplement age total and labels inconsistent, test only. Unadjusted.
+  comparison:
+    type: two_group
+    comparator:
+      label: Older
+  claim_id: PMC10541873.c34
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table 2
+    quote: The clinicopathologic variables examined were second BC location (ipsilateral vs contralateral), time between the
+      first and second RS (≤ 5, >5 years), age at first testing (≤50, >50 years), tumor size in the first BC (≤2, >2 cm),
+      grade of the first BC (1-2 vs 3 or 1 vs 2-3), nodal status in the first 21-gene testing, and the RS category in the
+      first testing (0-25, 26-100). Variables related to treatment included surgery type (lumpectomy vs mastectomy), whether
+      the patient received radiation therapy (RT) after the first RS result, whether the breast that developed the second
+      BC was irradiated after the first testing, whether the patient received ET after the first RS, whether the patient received
+      ET within 2 years of the second BC, and whether the patient received CT after the first BC. None of the examined associations
+      was found to be statistically significant (Supplementary Table 2).
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Increase in second Recurrence Score
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: First tumor ≤2 cm
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.11
+  notes: Text boundaries used as supplement repeats a less-than sign. Unadjusted.
+  comparison:
+    type: two_group
+    comparator:
+      label: Larger
+  claim_id: PMC10541873.c35
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table 2
+    quote: The clinicopathologic variables examined were second BC location (ipsilateral vs contralateral), time between the
+      first and second RS (≤ 5, >5 years), age at first testing (≤50, >50 years), tumor size in the first BC (≤2, >2 cm),
+      grade of the first BC (1-2 vs 3 or 1 vs 2-3), nodal status in the first 21-gene testing, and the RS category in the
+      first testing (0-25, 26-100). Variables related to treatment included surgery type (lumpectomy vs mastectomy), whether
+      the patient received radiation therapy (RT) after the first RS result, whether the breast that developed the second
+      BC was irradiated after the first testing, whether the patient received ET after the first RS, whether the patient received
+      ET within 2 years of the second BC, and whether the patient received CT after the first BC. None of the examined associations
+      was found to be statistically significant (Supplementary Table 2).
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Increase in second Recurrence Score
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Grade 1–2
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.25
+  notes: 27/41 versus 9/10. Unadjusted.
+  comparison:
+    type: two_group
+    comparator:
+      label: Grade 3
+  claim_id: PMC10541873.c36
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table 2
+    quote: The clinicopathologic variables examined were second BC location (ipsilateral vs contralateral), time between the
+      first and second RS (≤ 5, >5 years), age at first testing (≤50, >50 years), tumor size in the first BC (≤2, >2 cm),
+      grade of the first BC (1-2 vs 3 or 1 vs 2-3), nodal status in the first 21-gene testing, and the RS category in the
+      first testing (0-25, 26-100). Variables related to treatment included surgery type (lumpectomy vs mastectomy), whether
+      the patient received radiation therapy (RT) after the first RS result, whether the breast that developed the second
+      BC was irradiated after the first testing, whether the patient received ET after the first RS, whether the patient received
+      ET within 2 years of the second BC, and whether the patient received CT after the first BC. None of the examined associations
+      was found to be statistically significant (Supplementary Table 2).
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Increase in second Recurrence Score
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Grade 1
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 1
+  notes: 6/9 versus 30/42. Unadjusted.
+  comparison:
+    type: two_group
+    comparator:
+      label: Grade 2–3
+  claim_id: PMC10541873.c37
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table 2
+    quote: The clinicopathologic variables examined were second BC location (ipsilateral vs contralateral), time between the
+      first and second RS (≤ 5, >5 years), age at first testing (≤50, >50 years), tumor size in the first BC (≤2, >2 cm),
+      grade of the first BC (1-2 vs 3 or 1 vs 2-3), nodal status in the first 21-gene testing, and the RS category in the
+      first testing (0-25, 26-100). Variables related to treatment included surgery type (lumpectomy vs mastectomy), whether
+      the patient received radiation therapy (RT) after the first RS result, whether the breast that developed the second
+      BC was irradiated after the first testing, whether the patient received ET after the first RS, whether the patient received
+      ET within 2 years of the second BC, and whether the patient received CT after the first BC. None of the examined associations
+      was found to be statistically significant (Supplementary Table 2).
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Increase in second Recurrence Score
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: First N0
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.31
+  notes: 32/46 versus 12/14. Unadjusted.
+  comparison:
+    type: two_group
+    comparator:
+      label: First node positive
+  claim_id: PMC10541873.c38
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table 2
+    quote: The clinicopathologic variables examined were second BC location (ipsilateral vs contralateral), time between the
+      first and second RS (≤ 5, >5 years), age at first testing (≤50, >50 years), tumor size in the first BC (≤2, >2 cm),
+      grade of the first BC (1-2 vs 3 or 1 vs 2-3), nodal status in the first 21-gene testing, and the RS category in the
+      first testing (0-25, 26-100). Variables related to treatment included surgery type (lumpectomy vs mastectomy), whether
+      the patient received radiation therapy (RT) after the first RS result, whether the breast that developed the second
+      BC was irradiated after the first testing, whether the patient received ET after the first RS, whether the patient received
+      ET within 2 years of the second BC, and whether the patient received CT after the first BC. None of the examined associations
+      was found to be statistically significant (Supplementary Table 2).
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Increase in second Recurrence Score
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: First score 0–25
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.23
+  notes: 39/51 versus 5/9. Unadjusted.
+  comparison:
+    type: two_group
+    comparator:
+      label: First score 26–100
+  claim_id: PMC10541873.c39
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table 2
+    quote: Variables related to treatment included surgery type (lumpectomy vs mastectomy), whether the patient received radiation
+      therapy (RT) after the first RS result, whether the breast that developed the second BC was irradiated after the first
+      testing, whether the patient received ET after the first RS, whether the patient received ET within 2 years of the second
+      BC, and whether the patient received CT after the first BC. None of the examined associations was found to be statistically
+      significant (Supplementary Table 2).
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Increase in second Recurrence Score
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Lumpectomy
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.29
+  notes: 31/41 versus 2/4. Unadjusted.
+  comparison:
+    type: two_group
+    comparator:
+      label: Mastectomy
+  claim_id: PMC10541873.c40
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table 2
+    quote: Of the 46 RT-treated patients, 36 (78.3%) had second RS that was higher than the first, whereas in 10 patients
+      (21.7%), it was the same/lower. Of the 12 RT-untreated patients, 6 (50%) had a second RS that was higher than the first
+      and the other 6 (50%) did not (p = 0.053).
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Increase in second Recurrence Score
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Prior radiotherapy
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.053
+  notes: 36/46 versus 6/12. Unadjusted.
+  comparison:
+    type: two_group
+    comparator:
+      label: No prior radiotherapy
+  claim_id: PMC10541873.c41
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table 2
+    quote: Information on whether the second BC occurred in an irradiated breast (i.e., cases where the second BC was ipsilateral
+      and the patient received RT vs all RT-untreated patients plus all contralateral cases) was available for 59 patients
+      (33 with BC in an irradiated breast, 26 with BC in a non-irradiated breast). In 27 of the 33 patients (81.8%) with second
+      BC in an irradiated breast, the RS of the second was higher than the first, and in 6 patients (18.2%) it was same/lower,
+      whereas in the 26 patients with a second BC in a non-irradiated breast 16 (61.5%) had second RS that was higher than
+      the first, and 10 (38.5%) had second RS that was the same/lower (p = 0.085) (Supplementary Table 1).
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Increase in second Recurrence Score
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Previously irradiated breast
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.085
+  notes: 27/33 versus 16/26. Text misnumbers supplement. Unadjusted.
+  comparison:
+    type: two_group
+    comparator:
+      label: Nonirradiated breast
+  claim_id: PMC10541873.c42
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table 2
+    quote: Variables related to treatment included surgery type (lumpectomy vs mastectomy), whether the patient received radiation
+      therapy (RT) after the first RS result, whether the breast that developed the second BC was irradiated after the first
+      testing, whether the patient received ET after the first RS, whether the patient received ET within 2 years of the second
+      BC, and whether the patient received CT after the first BC. None of the examined associations was found to be statistically
+      significant (Supplementary Table 2).
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Increase in second Recurrence Score
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Prior endocrine therapy
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 1
+  notes: 35/48 versus 7/10. Unadjusted.
+  comparison:
+    type: two_group
+    comparator:
+      label: No prior endocrine therapy
+  claim_id: PMC10541873.c43
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table 2
+    quote: Variables related to treatment included surgery type (lumpectomy vs mastectomy), whether the patient received radiation
+      therapy (RT) after the first RS result, whether the breast that developed the second BC was irradiated after the first
+      testing, whether the patient received ET after the first RS, whether the patient received ET within 2 years of the second
+      BC, and whether the patient received CT after the first BC. None of the examined associations was found to be statistically
+      significant (Supplementary Table 2).
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Increase in second Recurrence Score
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Endocrine therapy in two-year window
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.52
+  notes: 21/27 versus 11/16. Text anchors to second cancer, supplement to first score. Unadjusted.
+  comparison:
+    type: two_group
+    comparator:
+      label: No therapy in window
+  claim_id: PMC10541873.c44
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table 2
+    quote: Variables related to treatment included surgery type (lumpectomy vs mastectomy), whether the patient received radiation
+      therapy (RT) after the first RS result, whether the breast that developed the second BC was irradiated after the first
+      testing, whether the patient received ET after the first RS, whether the patient received ET within 2 years of the second
+      BC, and whether the patient received CT after the first BC. None of the examined associations was found to be statistically
+      significant (Supplementary Table 2).
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Increase in second Recurrence Score
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Prior chemotherapy
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.24
+  notes: 5/9 versus 37/49. Unadjusted.
+  comparison:
+    type: two_group
+    comparator:
+      label: No prior chemotherapy
+  claim_id: PMC10541873.c45
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    quote: Of the 60 patients in the study cohort, 56 had follow-up data and were included in the clinical outcome assessment.
+      With a median (IQR) follow-up of 3.5 (2-5) years from the second 21-gene testing, five distant recurrences were reported
+      in the study cohort, of whom none occurred in patients whose second RS was in the 0-11 range. Two and three distant
+      recurrences occurred in patients whose second RS was in the 11-25 and 26-100 range, respectively.
+  rests_on: text
+  subject:
+    kind: measured_outcome
+    label: Distant recurrence
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Followed after second test
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    numerator: 5
+    denominator: 56
+    median_follow_up_years: 3.5
+    score_11_to_25_events: 2
+    score_26_to_100_events: 3
+  notes: All events occurred after a score increase. Four of 60 lacked follow-up.
+  claim_id: PMC10541873.c46
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Figure 3
+    quote: Kaplan Meier (KM) analysis of freedom from distant recurrence after the second RS for the 56 cases by the RS category
+      (0-25, 26-100) of the second RS demonstrated some separation of the KM curves with seemingly better outcomes in RS 0-25
+      patients, even though the CT use in RS 0-25 patients was statistically significantly lower than that in the RS 26-100
+      patients (3/33 [9.1%] vs 18/23 [78.0%], p < 0.001). The log-rank test for comparing the KM curves was nonsignificant
+      (p = 0.236) (Fig.
+  rests_on: both
+  subject:
+    kind: exposure
+    label: Second score 0–25
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Freedom from distant recurrence
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.236
+    n_low: 33
+    n_high: 23
+    low_events: 2
+    high_events: 3
+  notes: From second testing. Sparse events and different treatment rates leave prognostic and chemotherapy predictive utility
+    unresolved.
+  comparison:
+    type: survival
+    comparator:
+      label: Second score 26–100
+  claim_id: PMC10541873.c47
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Figure 3
+    quote: Kaplan Meier (KM) analysis of freedom from distant recurrence after the second RS for the 56 cases by the RS category
+      (0-25, 26-100) of the second RS demonstrated some separation of the KM curves with seemingly better outcomes in RS 0-25
+      patients, even though the CT use in RS 0-25 patients was statistically significantly lower than that in the RS 26-100
+      patients (3/33 [9.1%] vs 18/23 [78.0%], p < 0.001).
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Chemotherapy use after second test
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Second score 0–25
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    percent: 9.1
+    reference_percent: 78
+    treated: 3
+    reference_treated: 18
+  notes: Among 33 and 23 followed patients, respectively. Treatment decisions may reflect changing thresholds.
+  comparison:
+    type: two_group
+    comparator:
+      label: Second score 26–100
+  claim_id: PMC10541873.c48
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure 1
+    quote: Similarly, KM analysis of freedom from distant recurrence for these 56 cases according to the relationship between
+      the first and second RS (40 patients whose second RS increased in the second testing vs 16 patients whose second RS
+      was stable/decreased compared to the first testing) also demonstrated some separation of the KM curves with seemingly
+      better outcomes in those whose RS was stable/decreased (the log-rank test was nonsignificant, p = 0.152) (Supplementary
+      Fig.
+  rests_on: both
+  subject:
+    kind: exposure
+    label: Increased score
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Freedom from distant recurrence
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.152
+    increased_n: 40
+    stable_or_lower_n: 16
+    increased_events: 5
+    stable_or_lower_events: 0
+  notes: Log-rank test. Chemotherapy percentages in supplementary inset appear inconsistent with Figure 3, excluded.
+  comparison:
+    type: survival
+    comparator:
+      label: Stable or decreased score
+  claim_id: PMC10541873.c49
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    quote: Similarly, KM analysis of freedom from distant recurrence for these 56 cases according to the relationship between
+      the first and second RS (40 patients whose second RS increased in the second testing vs 16 patients whose second RS
+      was stable/decreased compared to the first testing) also demonstrated some separation of the KM curves with seemingly
+      better outcomes in those whose RS was stable/decreased (the log-rank test was nonsignificant, p = 0.152) (Supplementary
+      Fig. 1). Notably, the group with the better outcomes was characterized by overall lower RS results in the second testing
+      compared to the group with poorer outcomes (median [IQR] RS results of 15 [11.3-19.4] vs 27 [22-32.5], respectively,
+      p < 0.001).Fig.
+  rests_on: text
+  subject:
+    kind: measured_outcome
+    label: Second Recurrence Score
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Stable or decreased score
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    median: 15
+    reference_median: 27
+  comparison:
+    type: two_group
+    comparator:
+      label: Increased score
+  claim_id: PMC10541873.c50
+  context_id: ctx1
+discrepancies:
+- discrepancy_id: PMC10541873.d01
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: The final study cohort included 60 N0/N1mi/N1 estrogen receptor (ER) + HER2‒ BC patients for whom two 21-gene assays
+      were performed more than a year apart.
+  - locator:
+      section: Discussion
+    quote: This is the first report evaluating the RS results in the first and second BC (local recurrence/second primary)
+      in patients with early stage ER + HER2+ disease.
+  claim_ids:
+  - PMC10541873.c01
+- discrepancy_id: PMC10541873.d02
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: The general 21-gene-tested BC cohort included 1340 N0 and 704 N1mi/N1 female patients (tested between 2006 and
+      2009 [N0] or between 2006 and 2011 [N1mi/N1]) who were described in prior reports and for which treatments received
+      and clinical outcomes were available9,11.
+  - locator:
+      section: Methods
+    quote: Male patients and those included in the current study cohort were excluded yielding a final 'general 21-gene-tested
+      BC cohort' consisting of 1240 N0 and 704 N1mi/N1 patients.
+  claim_ids:
+  - PMC10541873.c02
+  - PMC10541873.c03
+  - PMC10541873.c04
+  - PMC10541873.c05
+  - PMC10541873.c06
+  - PMC10541873.c07
+  - PMC10541873.c08
+  - PMC10541873.c09
+- discrepancy_id: PMC10541873.d03
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+      figure_or_table: Table 1
+    quote: N1mi 0 (0) 0 (0) 6 (42.9%) 294 (41.8%) 0.71 N1 0 (0) 0 (0) 8 (57.1%) 410 (58.2%)
+  - locator:
+      section: Results
+      figure_or_table: Table 2
+    quote: N1mi 8 (13.3%) 1 (1.7%) N1 6 (10.0%) 7 (11.7%)
+  claim_ids:
+  - PMC10541873.c22
+- discrepancy_id: PMC10541873.d04
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: Among the N0 patients, the median (IQR) RS result was 16.5 (14-22) in the study cohort and 19 (13-24) in the general
+      21-gene-tested BC cohort (p = 0.64), whereas, among the N1mi/N1 patients, the median (IQR) RS results were 17 (15-23)
+      and 17 (12-23), respectively (p = 0.83).
+  - locator:
+      section: Results
+      figure_or_table: Figure 2b
+    quote: Among N0 patients, the medians (IQR) were 16.5 (14-22) vs 23 (17-28) in the first and second 21-gene-testing, respectively,
+      p = 0.00134; among N1mi/N1 patients, the medians (IQR) were 17 (14-24) vs 26 (15-30), respectively, p = 0.013 (Fig.
+  claim_ids:
+  - PMC10541873.c15
+  - PMC10541873.c27
+- discrepancy_id: PMC10541873.d05
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: Information on systemic treatments received after each testing was available for 58 patients in the study cohort
+      and is presented in Table 3 overall and by nodal status.
+  - locator:
+      section: Results
+      figure_or_table: Table 3
+    quote: Not available 2 (4.3%) 0 (0) 2 (3.3%) 3 (6.5%) 0 (0) 3 (5.0%)
+  claim_ids:
+  - PMC10541873.c30
+  - PMC10541873.c31

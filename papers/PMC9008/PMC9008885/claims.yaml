@@ -1,0 +1,3787 @@
+schema_version: '0.4'
+paper_id: PMC9008885
+claims:
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: In this study, there were a total of 7858 females with breast cancer were studied, 1353 (17.2%) were statin users,
+      6505 (82.8%) were non-statin users ( Figure 1 ).
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Recurrence
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Postoperative statin users
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    numerator: 107
+    denominator: 1353
+  notes: Flow chart counts. Follow-up starts one year after surgery. Time-varying analysis lags prescription by another year
+    from initiation. Includes contralateral disease.
+  claim_id: PMC9008885.c01
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: In this study, there were a total of 7858 females with breast cancer were studied, 1353 (17.2%) were statin users,
+      6505 (82.8%) were non-statin users ( Figure 1 ).
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Recurrence
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Nonusers
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    numerator: 1158
+    denominator: 6505
+  notes: Pre-initiation recurrence classified as unexposed. Median follow-up differs between abstract, Results and Discussion.
+  claim_id: PMC9008885.c02
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: In terms of surgery, slightly more women in the statin group chose a mastectomy compared to the non-statin group
+      (65.6 vs 55.6%, p<0.001), and hence the uptake of radiotherapy (which is coupled with breast conserving surgery) was
+      lower in statin group (54.4% vs 61.5%, p<0.001).
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Mastectomy
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Postoperative statin users
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    percent: 65.6
+    reference_percent: 55.6
+  notes: Selection imbalance. Users older, more often postmenopausal and predominantly prescribed lipophilic agents.
+  comparison:
+    type: two_group
+    comparator:
+      label: Nonusers
+  claim_id: PMC9008885.c03
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: In terms of surgery, slightly more women in the statin group chose a mastectomy compared to the non-statin group
+      (65.6 vs 55.6%, p<0.001), and hence the uptake of radiotherapy (which is coupled with breast conserving surgery) was
+      lower in statin group (54.4% vs 61.5%, p<0.001).
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Radiotherapy
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Postoperative statin users
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    percent: 54.4
+    reference_percent: 61.5
+  notes: Selection imbalance. Users older, more often postmenopausal and predominantly prescribed lipophilic agents.
+  comparison:
+    type: two_group
+    comparator:
+      label: Nonusers
+  claim_id: PMC9008885.c04
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    quote: The median age in the mastectomy group was also higher (54 years, IQR 47-61), as compared to the median age in
+      breast conserving surgery group (50 years, IQR 44-57), p<0.001; also a reflection of statin users being older on average.
+  rests_on: text
+  subject:
+    kind: measured_outcome
+    label: age
+    id: EFO:0000246
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Mastectomy
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    median_years: 54
+    reference_median_years: 50
+    iqr_low: 47
+    iqr_high: 61
+    ref_low: 44
+    ref_high: 57
+  comparison:
+    type: two_group
+    comparator:
+      label: Conserving surgery
+  claim_id: PMC9008885.c05
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Statin users (1-5 years) 77 (3066) 0.90 (0.71 - 1.13) 0.361 0.98 (0.77 - 1.26) 0.898
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Postoperative statin users, all patients
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Recurrence-free survival
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.361
+    hazard_ratio: 0.9
+    ci:
+      low: 0.71
+      high: 1.13
+      level: 95
+  notes: Cox regression with one-year exposure lag. Unadjusted.
+  comparison:
+    type: survival
+    comparator:
+      label: Nonusers
+    time:
+      label: Years 1–5 from enrollment
+  claim_id: PMC9008885.c06
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Statin users (1-5 years) 77 (3066) 0.90 (0.71 - 1.13) 0.361 0.98 (0.77 - 1.26) 0.898
+  rests_on: both
+  subject:
+    kind: exposure
+    label: Postoperative statin users, all patients
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Recurrence-free survival
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.898
+    hazard_ratio: 0.98
+    ci:
+      low: 0.77
+      high: 1.26
+      level: 95
+  notes: Cox regression with one-year exposure lag. Covariates where possible per footnote.
+  comparison:
+    type: survival
+    comparator:
+      label: Nonusers
+    adjusted_for:
+    - label: Age at diagnosis
+    - label: TNM stage
+    - label: Histologic grade
+    - label: ER status
+    - label: HER2 status
+    - label: Lagged aspirin use
+    - label: Diabetes
+    - label: Hypertension
+    - label: Cardiac disease
+    - label: CNS disease
+    - label: Hyperlipidemia
+    - label: Renal disease
+    time:
+      label: Years 1–5 from enrollment
+  claim_id: PMC9008885.c07
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Statin users 67 (4216) 0.63 (0.49 - 0.81) <0.001 0.59 (0.45 - 0.78) <0.001
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Postoperative statin users, ER positive including DCIS
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: Recurrence-free survival
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    hazard_ratio: 0.63
+    ci:
+      low: 0.49
+      high: 0.81
+      level: 95
+  notes: Cox regression with one-year exposure lag. Unadjusted.
+  comparison:
+    type: survival
+    comparator:
+      label: Nonusers
+  claim_id: PMC9008885.c08
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Statin users 67 (4216) 0.63 (0.49 - 0.81) <0.001 0.59 (0.45 - 0.78) <0.001
+  rests_on: both
+  subject:
+    kind: exposure
+    label: Postoperative statin users, ER positive including DCIS
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: Recurrence-free survival
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    hazard_ratio: 0.59
+    ci:
+      low: 0.45
+      high: 0.78
+      level: 95
+  notes: Cox regression with one-year exposure lag. Covariates where possible per footnote.
+  comparison:
+    type: survival
+    comparator:
+      label: Nonusers
+    adjusted_for:
+    - label: Age at diagnosis
+    - label: Histologic grade
+    - label: HER2 status
+    - label: Lagged aspirin use
+    - label: Diabetes
+    - label: Hypertension
+    - label: Cardiac disease
+    - label: CNS disease
+    - label: Hyperlipidemia
+    - label: Renal disease
+  claim_id: PMC9008885.c09
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Statin users (1-5 years) 31 (668) 1.54 (1.06 - 2.25) 0.024 2.03 (1.37 - 3.02) <0.001
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Postoperative statin users, ER negative including DCIS
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: Recurrence-free survival
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.024
+    hazard_ratio: 1.54
+    ci:
+      low: 1.06
+      high: 2.25
+      level: 95
+  notes: Cox regression with one-year exposure lag. Unadjusted.
+  comparison:
+    type: survival
+    comparator:
+      label: Nonusers
+    time:
+      label: Years 1–5 from enrollment
+  claim_id: PMC9008885.c10
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Statin users (1-5 years) 31 (668) 1.54 (1.06 - 2.25) 0.024 2.03 (1.37 - 3.02) <0.001
+  rests_on: both
+  subject:
+    kind: exposure
+    label: Postoperative statin users, ER negative including DCIS
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: Recurrence-free survival
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    hazard_ratio: 2.03
+    ci:
+      low: 1.37
+      high: 3.02
+      level: 95
+  notes: Cox regression with one-year exposure lag. Covariates where possible per footnote.
+  comparison:
+    type: survival
+    comparator:
+      label: Nonusers
+    adjusted_for:
+    - label: Age at diagnosis
+    - label: Histologic grade
+    - label: HER2 status
+    - label: Lagged aspirin use
+    - label: Diabetes
+    - label: Hypertension
+    - label: Cardiac disease
+    - label: CNS disease
+    - label: Hyperlipidemia
+    - label: Renal disease
+    time:
+      label: Years 1–5 from enrollment
+  claim_id: PMC9008885.c11
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Statin users 14 (818) 1.30 (0.73 - 2.29) 0.371 1.24 (0.64 - 2.40) 0.525
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Postoperative statin users, DCIS
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Recurrence-free survival
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.371
+    hazard_ratio: 1.3
+    ci:
+      low: 0.73
+      high: 2.29
+      level: 95
+  notes: Cox regression with one-year exposure lag. Unadjusted. No significant association reported in either ER stratum of
+    DCIS.
+  comparison:
+    type: survival
+    comparator:
+      label: Nonusers
+  claim_id: PMC9008885.c12
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Statin users 14 (818) 1.30 (0.73 - 2.29) 0.371 1.24 (0.64 - 2.40) 0.525
+  rests_on: both
+  subject:
+    kind: exposure
+    label: Postoperative statin users, DCIS
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Recurrence-free survival
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.525
+    hazard_ratio: 1.24
+    ci:
+      low: 0.64
+      high: 2.4
+      level: 95
+  notes: Cox regression with one-year exposure lag. Covariates where possible per footnote. No significant association reported
+    in either ER stratum of DCIS.
+  comparison:
+    type: survival
+    comparator:
+      label: Nonusers
+    adjusted_for:
+    - label: Age at diagnosis
+    - label: Histologic grade
+    - label: ER status
+    - label: HER2 status
+    - label: Lagged aspirin use
+    - label: Diabetes
+    - label: Hypertension
+    - label: Cardiac disease
+    - label: CNS disease
+    - label: Hyperlipidemia
+    - label: Renal disease
+  claim_id: PMC9008885.c13
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Statin users (1-5 years) 70 (2685) 0.86 (0.67 - 1.09) 0.215 0.94 (0.72 - 1.21) 0.620
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Postoperative statin users, invasive
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Recurrence-free survival
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.215
+    hazard_ratio: 0.86
+    ci:
+      low: 0.67
+      high: 1.09
+      level: 95
+  notes: Cox regression with one-year exposure lag. Unadjusted.
+  comparison:
+    type: survival
+    comparator:
+      label: Nonusers
+    time:
+      label: Years 1–5 from enrollment
+  claim_id: PMC9008885.c14
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Statin users (1-5 years) 70 (2685) 0.86 (0.67 - 1.09) 0.215 0.94 (0.72 - 1.21) 0.620
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Postoperative statin users, invasive
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Recurrence-free survival
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.62
+    hazard_ratio: 0.94
+    ci:
+      low: 0.72
+      high: 1.21
+      level: 95
+  notes: Cox regression with one-year exposure lag. Covariates where possible per footnote.
+  comparison:
+    type: survival
+    comparator:
+      label: Nonusers
+    adjusted_for:
+    - label: Age at diagnosis
+    - label: TNM stage
+    - label: Histologic grade
+    - label: ER status
+    - label: HER2 status
+    - label: Lagged aspirin use
+    - label: Diabetes
+    - label: Hypertension
+    - label: Cardiac disease
+    - label: CNS disease
+    - label: Hyperlipidemia
+    - label: Renal disease
+    time:
+      label: Years 1–5 from enrollment
+  claim_id: PMC9008885.c15
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Statin users 59 (3706) 0.59 (0.45 - 0.76) <0.001 0.57 (0.43 - 0.76) <0.001
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Postoperative statin users, invasive ER positive
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: Recurrence-free survival
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    hazard_ratio: 0.59
+    ci:
+      low: 0.45
+      high: 0.76
+      level: 95
+  notes: Cox regression with one-year exposure lag. Unadjusted.
+  comparison:
+    type: survival
+    comparator:
+      label: Nonusers
+  claim_id: PMC9008885.c16
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Statin users 59 (3706) 0.59 (0.45 - 0.76) <0.001 0.57 (0.43 - 0.76) <0.001
+  rests_on: both
+  subject:
+    kind: exposure
+    label: Postoperative statin users, invasive ER positive
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: Recurrence-free survival
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    hazard_ratio: 0.57
+    ci:
+      low: 0.43
+      high: 0.76
+      level: 95
+  notes: Cox regression with one-year exposure lag. Covariates where possible per footnote.
+  comparison:
+    type: survival
+    comparator:
+      label: Nonusers
+    adjusted_for:
+    - label: Age at diagnosis
+    - label: TNM stage
+    - label: Histologic grade
+    - label: HER2 status
+    - label: Lagged aspirin use
+    - label: Diabetes
+    - label: Hypertension
+    - label: Cardiac disease
+    - label: CNS disease
+    - label: Hyperlipidemia
+    - label: Renal disease
+  claim_id: PMC9008885.c17
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Statin users (1-5 years) 29 (592) 1.56 (1.06 - 2.30) 0.026 1.95 (1.30 - 2.93) 0.001
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Postoperative statin users, invasive ER negative
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: Recurrence-free survival
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.026
+    hazard_ratio: 1.56
+    ci:
+      low: 1.06
+      high: 2.3
+      level: 95
+  notes: Cox regression with one-year exposure lag. Unadjusted.
+  comparison:
+    type: survival
+    comparator:
+      label: Nonusers
+    time:
+      label: Years 1–5 from enrollment
+  claim_id: PMC9008885.c18
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Statin users (1-5 years) 29 (592) 1.56 (1.06 - 2.30) 0.026 1.95 (1.30 - 2.93) 0.001
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Postoperative statin users, invasive ER negative
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: Recurrence-free survival
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.001
+    hazard_ratio: 1.95
+    ci:
+      low: 1.3
+      high: 2.93
+      level: 95
+  notes: Cox regression with one-year exposure lag. Covariates where possible per footnote.
+  comparison:
+    type: survival
+    comparator:
+      label: Nonusers
+    adjusted_for:
+    - label: Age at diagnosis
+    - label: TNM stage
+    - label: Histologic grade
+    - label: HER2 status
+    - label: Lagged aspirin use
+    - label: Diabetes
+    - label: Hypertension
+    - label: Cardiac disease
+    - label: CNS disease
+    - label: Hyperlipidemia
+    - label: Renal disease
+    time:
+      label: Years 1–5 from enrollment
+  claim_id: PMC9008885.c19
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Statin users 48 (2944) 0.60 (0.44 - 0.80) 0.001 0.59 (0.43 - 0.80) 0.001
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Postoperative statin users, invasive ER positive HER2 negative
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: Recurrence-free survival
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.001
+    hazard_ratio: 0.6
+    ci:
+      low: 0.44
+      high: 0.8
+      level: 95
+  notes: Cox regression with one-year exposure lag. Unadjusted.
+  comparison:
+    type: survival
+    comparator:
+      label: Nonusers
+  claim_id: PMC9008885.c20
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Statin users 48 (2944) 0.60 (0.44 - 0.80) 0.001 0.59 (0.43 - 0.80) 0.001
+  rests_on: both
+  subject:
+    kind: exposure
+    label: Postoperative statin users, invasive ER positive HER2 negative
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: Recurrence-free survival
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.001
+    hazard_ratio: 0.59
+    ci:
+      low: 0.43
+      high: 0.8
+      level: 95
+  notes: Cox regression with one-year exposure lag. Covariates where possible per footnote.
+  comparison:
+    type: survival
+    comparator:
+      label: Nonusers
+    adjusted_for:
+    - label: Age at diagnosis
+    - label: TNM stage
+    - label: Histologic grade
+    - label: Lagged aspirin use
+    - label: Diabetes
+    - label: Hypertension
+    - label: Cardiac disease
+    - label: CNS disease
+    - label: Hyperlipidemia
+    - label: Renal disease
+  claim_id: PMC9008885.c21
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Statin users 10 (637) 0.60 (0.31 - 1.14) 0.119 0.46 (0.22 - 0.95)@ 0.037
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Postoperative statin users, invasive ER positive HER2 positive
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Recurrence-free survival
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.119
+    hazard_ratio: 0.6
+    ci:
+      low: 0.31
+      high: 1.14
+      level: 95
+  notes: Cox regression with one-year exposure lag. Unadjusted. Nonproportionality, no later exposed events to fit interaction.
+  comparison:
+    type: survival
+    comparator:
+      label: Nonusers
+  claim_id: PMC9008885.c22
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Statin users 10 (637) 0.60 (0.31 - 1.14) 0.119 0.46 (0.22 - 0.95)@ 0.037
+  rests_on: both
+  subject:
+    kind: exposure
+    label: Postoperative statin users, invasive ER positive HER2 positive
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: Recurrence-free survival
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.037
+    hazard_ratio: 0.46
+    ci:
+      low: 0.22
+      high: 0.95
+      level: 95
+  notes: Cox regression with one-year exposure lag. Covariates where possible per footnote. Nonproportionality, no later exposed
+    events to fit interaction.
+  comparison:
+    type: survival
+    comparator:
+      label: Nonusers
+    adjusted_for:
+    - label: Age at diagnosis
+    - label: TNM stage
+    - label: Histologic grade
+    - label: Lagged aspirin use
+    - label: Diabetes
+    - label: Hypertension
+    - label: Cardiac disease
+    - label: CNS disease
+    - label: Hyperlipidemia
+    - label: Renal disease
+  claim_id: PMC9008885.c23
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Statin users (1-5 years) 14 (320) 1.68 (0.95 - 2.98) 0.073 2.00 (1.10 - 3.64) 0.023
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Postoperative statin users, invasive ER negative HER2 positive
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Recurrence-free survival
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.073
+    hazard_ratio: 1.68
+    ci:
+      low: 0.95
+      high: 2.98
+      level: 95
+  notes: Cox regression with one-year exposure lag. Unadjusted.
+  comparison:
+    type: survival
+    comparator:
+      label: Nonusers
+    time:
+      label: Years 1–5 from enrollment
+  claim_id: PMC9008885.c24
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Statin users (1-5 years) 14 (320) 1.68 (0.95 - 2.98) 0.073 2.00 (1.10 - 3.64) 0.023
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Postoperative statin users, invasive ER negative HER2 positive
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: Recurrence-free survival
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.023
+    hazard_ratio: 2
+    ci:
+      low: 1.1
+      high: 3.64
+      level: 95
+  notes: Cox regression with one-year exposure lag. Covariates where possible per footnote.
+  comparison:
+    type: survival
+    comparator:
+      label: Nonusers
+    adjusted_for:
+    - label: Age at diagnosis
+    - label: TNM stage
+    - label: Histologic grade
+    - label: Lagged aspirin use
+    - label: Diabetes
+    - label: Hypertension
+    - label: Cardiac disease
+    - label: CNS disease
+    - label: Hyperlipidemia
+    - label: Renal disease
+    time:
+      label: Years 1–5 from enrollment
+  claim_id: PMC9008885.c25
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Statin users 18 (398) 1.51 (0.92 - 2.48) 0.106 1.83 (1.07 - 3.13) 0.026
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Postoperative statin users, invasive triple negative
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Recurrence-free survival
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.106
+    hazard_ratio: 1.51
+    ci:
+      low: 0.92
+      high: 2.48
+      level: 95
+  notes: Cox regression with one-year exposure lag. Unadjusted. Subtype result cautions against generalizing an overall late
+    association.
+  comparison:
+    type: survival
+    comparator:
+      label: Nonusers
+  claim_id: PMC9008885.c26
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Statin users 18 (398) 1.51 (0.92 - 2.48) 0.106 1.83 (1.07 - 3.13) 0.026
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Postoperative statin users, invasive triple negative
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: Recurrence-free survival
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.026
+    hazard_ratio: 1.83
+    ci:
+      low: 1.07
+      high: 3.13
+      level: 95
+  notes: Cox regression with one-year exposure lag. Covariates where possible per footnote. Subtype result cautions against
+    generalizing an overall late association.
+  comparison:
+    type: survival
+    comparator:
+      label: Nonusers
+    adjusted_for:
+    - label: Age at diagnosis
+    - label: TNM stage
+    - label: Histologic grade
+    - label: Lagged aspirin use
+    - label: Diabetes
+    - label: Hypertension
+    - label: Cardiac disease
+    - label: CNS disease
+    - label: Hyperlipidemia
+    - label: Renal disease
+  claim_id: PMC9008885.c27
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Statin users (6-10 years) 30 (2771) 0.54 [0.61 (0.39 - 0.95)] [0.028] 0.48 [0.49 (0.30 - 0.80)] [0.005] Overall
+      p-value for statin users 0.002 0.002
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Postoperative statin users, all patients
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: Recurrence-free survival
+  direction: increase
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    hazard_ratio: 0.54
+    time_interaction_ratio: 0.61
+    interaction_ci_low: 0.39
+    interaction_ci_high: 0.95
+    interaction_p: 0.028
+    global_p: 0.002
+  notes: Years 6–10 from enrollment. Bracketed 95% interval and p belong to the time interaction. Global p is for statin use
+    across periods. No isolated late-period test provided.
+  comparison:
+    type: survival
+    comparator:
+      label: Nonusers
+    time:
+      label: Years 6–10 from enrollment
+  claim_id: PMC9008885.c28
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Statin users (6-10 years) 30 (2771) 0.54 [0.61 (0.39 - 0.95)] [0.028] 0.48 [0.49 (0.30 - 0.80)] [0.005] Overall
+      p-value for statin users 0.002 0.002
+  rests_on: both
+  subject:
+    kind: exposure
+    label: Postoperative statin users, all patients
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: Recurrence-free survival
+  direction: increase
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    hazard_ratio: 0.48
+    time_interaction_ratio: 0.49
+    interaction_ci_low: 0.3
+    interaction_ci_high: 0.8
+    interaction_p: 0.005
+    global_p: 0.002
+  notes: Years 6–10 from enrollment. Bracketed 95% interval and p belong to the time interaction. Global p is for statin use
+    across periods. No isolated late-period test provided.
+  comparison:
+    type: survival
+    comparator:
+      label: Nonusers
+    adjusted_for:
+    - label: Age at diagnosis
+    - label: TNM stage
+    - label: Histologic grade
+    - label: ER status
+    - label: HER2 status
+    - label: Lagged aspirin use
+    - label: Diabetes
+    - label: Hypertension
+    - label: Cardiac disease
+    - label: CNS disease
+    - label: Hyperlipidemia
+    - label: Renal disease
+    time:
+      label: Years 6–10 from enrollment
+  claim_id: PMC9008885.c29
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Statin users (6-10 years) 7 (637) 0.61 [0.40 (0.17 - 0.95)] [0.038] 0.65 [0.32 (0.12 - 0.86)] [0.025] Overall p-value
+      for statin users 0.044 0.003
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Postoperative statin users, ER negative including DCIS
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: Recurrence-free survival
+  direction: increase
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    hazard_ratio: 0.61
+    time_interaction_ratio: 0.4
+    interaction_ci_low: 0.17
+    interaction_ci_high: 0.95
+    interaction_p: 0.038
+    global_p: 0.044
+  notes: Years 6–10 from enrollment. Bracketed 95% interval and p belong to the time interaction. Global p is for statin use
+    across periods. No isolated late-period test provided.
+  comparison:
+    type: survival
+    comparator:
+      label: Nonusers
+    time:
+      label: Years 6–10 from enrollment
+  claim_id: PMC9008885.c30
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Statin users (6-10 years) 7 (637) 0.61 [0.40 (0.17 - 0.95)] [0.038] 0.65 [0.32 (0.12 - 0.86)] [0.025] Overall p-value
+      for statin users 0.044 0.003
+  rests_on: both
+  subject:
+    kind: exposure
+    label: Postoperative statin users, ER negative including DCIS
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: Recurrence-free survival
+  direction: increase
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    hazard_ratio: 0.65
+    time_interaction_ratio: 0.32
+    interaction_ci_low: 0.12
+    interaction_ci_high: 0.86
+    interaction_p: 0.025
+    global_p: 0.003
+  notes: Years 6–10 from enrollment. Bracketed 95% interval and p belong to the time interaction. Global p is for statin use
+    across periods. No isolated late-period test provided.
+  comparison:
+    type: survival
+    comparator:
+      label: Nonusers
+    adjusted_for:
+    - label: Age at diagnosis
+    - label: Histologic grade
+    - label: HER2 status
+    - label: Lagged aspirin use
+    - label: Diabetes
+    - label: Hypertension
+    - label: Cardiac disease
+    - label: CNS disease
+    - label: Hyperlipidemia
+    - label: Renal disease
+    time:
+      label: Years 6–10 from enrollment
+  claim_id: PMC9008885.c31
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Statin users (6-10 years) 23 (2334) 0.46 [0.53 (0.33 - 0.88)] [0.013] 0.48 [0.51 (0.31 - 0.84)] [0.009] Overall
+      p-value for statin users <0.001 0.002
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Postoperative statin users, invasive
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: Recurrence-free survival
+  direction: increase
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    hazard_ratio: 0.46
+    time_interaction_ratio: 0.53
+    interaction_ci_low: 0.33
+    interaction_ci_high: 0.88
+    interaction_p: 0.013
+    global_p_below: 0.001
+  notes: Years 6–10 from enrollment. Bracketed 95% interval and p belong to the time interaction. Global p is for statin use
+    across periods and is below 0.001. No isolated late-period test provided.
+  comparison:
+    type: survival
+    comparator:
+      label: Nonusers
+    time:
+      label: Years 6–10 from enrollment
+  claim_id: PMC9008885.c32
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Statin users (6-10 years) 23 (2334) 0.46 [0.53 (0.33 - 0.88)] [0.013] 0.48 [0.51 (0.31 - 0.84)] [0.009] Overall
+      p-value for statin users <0.001 0.002
+  rests_on: both
+  subject:
+    kind: exposure
+    label: Postoperative statin users, invasive
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: Recurrence-free survival
+  direction: increase
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    hazard_ratio: 0.48
+    time_interaction_ratio: 0.51
+    interaction_ci_low: 0.31
+    interaction_ci_high: 0.84
+    interaction_p: 0.009
+    global_p: 0.002
+  notes: Years 6–10 from enrollment. Bracketed 95% interval and p belong to the time interaction. Global p is for statin use
+    across periods. No isolated late-period test provided.
+  comparison:
+    type: survival
+    comparator:
+      label: Nonusers
+    adjusted_for:
+    - label: Age at diagnosis
+    - label: TNM stage
+    - label: Histologic grade
+    - label: ER status
+    - label: HER2 status
+    - label: Lagged aspirin use
+    - label: Diabetes
+    - label: Hypertension
+    - label: Cardiac disease
+    - label: CNS disease
+    - label: Hyperlipidemia
+    - label: Renal disease
+    time:
+      label: Years 6–10 from enrollment
+  claim_id: PMC9008885.c33
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Statin users (6-10 years) 5 (556) 0.51 [0.33 (0.12 - 0.89)] [0.029] 0.66 [0.34 (0.12 - 0.93)] [0.036] Overall p-value
+      for statin users 0.031 0.007
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Postoperative statin users, invasive ER negative
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: Recurrence-free survival
+  direction: increase
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    hazard_ratio: 0.51
+    time_interaction_ratio: 0.33
+    interaction_ci_low: 0.12
+    interaction_ci_high: 0.89
+    interaction_p: 0.029
+    global_p: 0.031
+  notes: Years 6–10 from enrollment. Bracketed 95% interval and p belong to the time interaction. Global p is for statin use
+    across periods. No isolated late-period test provided.
+  comparison:
+    type: survival
+    comparator:
+      label: Nonusers
+    time:
+      label: Years 6–10 from enrollment
+  claim_id: PMC9008885.c34
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Statin users (6-10 years) 5 (556) 0.51 [0.33 (0.12 - 0.89)] [0.029] 0.66 [0.34 (0.12 - 0.93)] [0.036] Overall p-value
+      for statin users 0.031 0.007
+  rests_on: both
+  subject:
+    kind: exposure
+    label: Postoperative statin users, invasive ER negative
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: Recurrence-free survival
+  direction: increase
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    hazard_ratio: 0.66
+    time_interaction_ratio: 0.34
+    interaction_ci_low: 0.12
+    interaction_ci_high: 0.93
+    interaction_p: 0.036
+    global_p: 0.007
+  notes: Years 6–10 from enrollment. Bracketed 95% interval and p belong to the time interaction. Global p is for statin use
+    across periods. No isolated late-period test provided. Abstract quotes interaction instead of late HR.
+  comparison:
+    type: survival
+    comparator:
+      label: Nonusers
+    adjusted_for:
+    - label: Age at diagnosis
+    - label: TNM stage
+    - label: Histologic grade
+    - label: HER2 status
+    - label: Lagged aspirin use
+    - label: Diabetes
+    - label: Hypertension
+    - label: Cardiac disease
+    - label: CNS disease
+    - label: Hyperlipidemia
+    - label: Renal disease
+    time:
+      label: Years 6–10 from enrollment
+  claim_id: PMC9008885.c35
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Statin users (6-10 years) 1 (305) 0.30 [0.18 (0.02 - 1.48)] [0.111] 0.37 [0.13 (0.02 - 1.12)] [0.064] Overall p-value
+      for statin users 0.094 0.031
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Postoperative statin users, invasive ER negative HER2 positive
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: Recurrence-free survival
+  direction: increase
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    hazard_ratio: 0.3
+    time_interaction_ratio: 0.18
+    interaction_ci_low: 0.02
+    interaction_ci_high: 1.48
+    interaction_p: 0.111
+    global_p: 0.094
+  notes: Years 6–10 from enrollment. Bracketed 95% interval and p belong to the time interaction. Global p is for statin use
+    across periods. No isolated late-period test provided.
+  comparison:
+    type: survival
+    comparator:
+      label: Nonusers
+    time:
+      label: Years 6–10 from enrollment
+  claim_id: PMC9008885.c36
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Statin users (6-10 years) 1 (305) 0.30 [0.18 (0.02 - 1.48)] [0.111] 0.37 [0.13 (0.02 - 1.12)] [0.064] Overall p-value
+      for statin users 0.094 0.031
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Postoperative statin users, invasive ER negative HER2 positive
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: Recurrence-free survival
+  direction: increase
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    hazard_ratio: 0.37
+    time_interaction_ratio: 0.13
+    interaction_ci_low: 0.02
+    interaction_ci_high: 1.12
+    interaction_p: 0.064
+    global_p: 0.031
+  notes: Years 6–10 from enrollment. Bracketed 95% interval and p belong to the time interaction. Global p is for statin use
+    across periods. No isolated late-period test provided.
+  comparison:
+    type: survival
+    comparator:
+      label: Nonusers
+    adjusted_for:
+    - label: Age at diagnosis
+    - label: TNM stage
+    - label: Histologic grade
+    - label: Lagged aspirin use
+    - label: Diabetes
+    - label: Hypertension
+    - label: Cardiac disease
+    - label: CNS disease
+    - label: Hyperlipidemia
+    - label: Renal disease
+    time:
+      label: Years 6–10 from enrollment
+  claim_id: PMC9008885.c37
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    quote: Although there was no risk reduction benefit of statins on the ER- and HER2+ invasive cancers in the first 6 years,
+      the risk of recurrence in both these ER- and HER2+ groups decreased significantly beyond the sixth year of diagnosis
+      (HR 0.66, p=0.007 and HR 0.10, p=0.002 respectively).There was also an overall risk reduction benefit of statin in HER2-
+      breast cancers, HR 0.74, p=0.026.
+  rests_on: text
+  subject:
+    kind: exposure
+    label: Postoperative statin users, invasive HER2 positive
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: Recurrence-free survival
+  direction: increase
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    hazard_ratio: 0.1
+    global_p: 0.002
+  notes: Late estimate beyond six years per narrative. Discussion identifies overall test. No matching isolated HER2-positive
+    row or adjustment details in Table 2.
+  comparison:
+    type: survival
+    comparator:
+      label: Nonusers
+  claim_id: PMC9008885.c38
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Abstract
+    quote: Estrogen receptor(ER) positive (HR 0.57,95%CI 0.43-0.76,p<0.001) and HER2 negative (HR 0.74,95%CI 0.57-0.96,p=0.026)
+      invasive cancers had a lower risk of recurrence in statin users.
+  rests_on: text
+  subject:
+    kind: exposure
+    label: Postoperative statin users, invasive HER2 negative
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: Recurrence-free survival
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.026
+    hazard_ratio: 0.74
+    ci:
+      low: 0.57
+      high: 0.96
+      level: 95
+  notes: Also stated in Results. Isolated HER2-negative estimate absent from Table 2. Adjustment status unclear.
+  comparison:
+    type: survival
+    comparator:
+      label: Nonusers
+  claim_id: PMC9008885.c39
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Statin users 100 (6244) 1.17 (0.94 - 1.45) 0.151 1.05 (0.83 - 1.33) 0.702
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Postoperative statin users, all patients
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Disease-specific survival
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.151
+    subhazard_ratio: 1.17
+    ci:
+      low: 0.94
+      high: 1.45
+      level: 95
+  notes: Fine–Gray subhazard for disease-specific death. Unadjusted.
+  comparison:
+    type: survival
+    comparator:
+      label: Nonusers
+  claim_id: PMC9008885.c40
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Statin users 100 (6244) 1.17 (0.94 - 1.45) 0.151 1.05 (0.83 - 1.33) 0.702
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Postoperative statin users, all patients
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Disease-specific survival
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.702
+    subhazard_ratio: 1.05
+    ci:
+      low: 0.83
+      high: 1.33
+      level: 95
+  notes: Fine–Gray subhazard for disease-specific death. Covariates where possible per footnote.
+  comparison:
+    type: survival
+    comparator:
+      label: Nonusers
+    adjusted_for:
+    - label: Age at diagnosis
+    - label: TNM stage
+    - label: Histologic grade
+    - label: ER status
+    - label: HER2 status
+    - label: Lagged aspirin use
+    - label: Diabetes
+    - label: Hypertension
+    - label: Cardiac disease
+    - label: CNS disease
+    - label: Hyperlipidemia
+    - label: Renal disease
+  claim_id: PMC9008885.c41
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Statin users 56 (4477) 0.91 (0.68 - 1.20) 0.498 0.71 (0.53 - 0.96) 0.027
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Postoperative statin users, ER positive including DCIS
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Disease-specific survival
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.498
+    subhazard_ratio: 0.91
+    ci:
+      low: 0.68
+      high: 1.2
+      level: 95
+  notes: Fine–Gray subhazard for disease-specific death. Unadjusted.
+  comparison:
+    type: survival
+    comparator:
+      label: Nonusers
+  claim_id: PMC9008885.c42
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Statin users 56 (4477) 0.91 (0.68 - 1.20) 0.498 0.71 (0.53 - 0.96) 0.027
+  rests_on: both
+  subject:
+    kind: exposure
+    label: Postoperative statin users, ER positive including DCIS
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: Disease-specific survival
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.027
+    subhazard_ratio: 0.71
+    ci:
+      low: 0.53
+      high: 0.96
+      level: 95
+  notes: Fine–Gray subhazard for disease-specific death. Covariates where possible per footnote.
+  comparison:
+    type: survival
+    comparator:
+      label: Nonusers
+    adjusted_for:
+    - label: Age at diagnosis
+    - label: Histologic grade
+    - label: HER2 status
+    - label: Lagged aspirin use
+    - label: Diabetes
+    - label: Hypertension
+    - label: Cardiac disease
+    - label: CNS disease
+    - label: Hyperlipidemia
+    - label: Renal disease
+  claim_id: PMC9008885.c43
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Statin users 41 (1445) 1.84 (1.31 - 2.59) <0.001 2.18 (1.51 - 3.15) <0.001
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Postoperative statin users, ER negative including DCIS
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: Disease-specific survival
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    subhazard_ratio: 1.84
+    ci:
+      low: 1.31
+      high: 2.59
+      level: 95
+  notes: Fine–Gray subhazard for disease-specific death. Unadjusted.
+  comparison:
+    type: survival
+    comparator:
+      label: Nonusers
+  claim_id: PMC9008885.c44
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Statin users 41 (1445) 1.84 (1.31 - 2.59) <0.001 2.18 (1.51 - 3.15) <0.001
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Postoperative statin users, ER negative including DCIS
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: Disease-specific survival
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    subhazard_ratio: 2.18
+    ci:
+      low: 1.51
+      high: 3.15
+      level: 95
+  notes: Fine–Gray subhazard for disease-specific death. Covariates where possible per footnote.
+  comparison:
+    type: survival
+    comparator:
+      label: Nonusers
+    adjusted_for:
+    - label: Age at diagnosis
+    - label: Histologic grade
+    - label: HER2 status
+    - label: Lagged aspirin use
+    - label: Diabetes
+    - label: Hypertension
+    - label: Cardiac disease
+    - label: CNS disease
+    - label: Hyperlipidemia
+    - label: Renal disease
+  claim_id: PMC9008885.c45
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Statin users 1 (889) 0.72 (0.08 -6.05) 0.759 Not estimable (no events)
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Postoperative statin users, DCIS
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Disease-specific survival
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.759
+    subhazard_ratio: 0.72
+    ci:
+      low: 0.08
+      high: 6.05
+      level: 95
+  notes: Fine–Gray subhazard for disease-specific death. Unadjusted. Adjusted DCIS model not estimable.
+  comparison:
+    type: survival
+    comparator:
+      label: Nonusers
+  claim_id: PMC9008885.c46
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Statin users 99 (5355) 1.16 (0.93 - 1.44) 0.180 1.05 (0.83 - 1.34) 0.675
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Postoperative statin users, invasive
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Disease-specific survival
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.18
+    subhazard_ratio: 1.16
+    ci:
+      low: 0.93
+      high: 1.44
+      level: 95
+  notes: Fine–Gray subhazard for disease-specific death. Unadjusted.
+  comparison:
+    type: survival
+    comparator:
+      label: Nonusers
+  claim_id: PMC9008885.c47
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Statin users 99 (5355) 1.16 (0.93 - 1.44) 0.180 1.05 (0.83 - 1.34) 0.675
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Postoperative statin users, invasive
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Disease-specific survival
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.675
+    subhazard_ratio: 1.05
+    ci:
+      low: 0.83
+      high: 1.34
+      level: 95
+  notes: Fine–Gray subhazard for disease-specific death. Covariates where possible per footnote.
+  comparison:
+    type: survival
+    comparator:
+      label: Nonusers
+    adjusted_for:
+    - label: Age at diagnosis
+    - label: TNM stage
+    - label: Histologic grade
+    - label: ER status
+    - label: HER2 status
+    - label: Lagged aspirin use
+    - label: Diabetes
+    - label: Hypertension
+    - label: Cardiac disease
+    - label: CNS disease
+    - label: Hyperlipidemia
+    - label: Renal disease
+  claim_id: PMC9008885.c48
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Statin users 56 (3927) 0.91 (0.68 - 1.21) 0.508 0.72 (0.53 - 0.97) 0.028
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Postoperative statin users, invasive ER positive
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Disease-specific survival
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.508
+    subhazard_ratio: 0.91
+    ci:
+      low: 0.68
+      high: 1.21
+      level: 95
+  notes: Fine–Gray subhazard for disease-specific death. Unadjusted.
+  comparison:
+    type: survival
+    comparator:
+      label: Nonusers
+  claim_id: PMC9008885.c49
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Statin users 56 (3927) 0.91 (0.68 - 1.21) 0.508 0.72 (0.53 - 0.97) 0.028
+  rests_on: both
+  subject:
+    kind: exposure
+    label: Postoperative statin users, invasive ER positive
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: Disease-specific survival
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.028
+    subhazard_ratio: 0.72
+    ci:
+      low: 0.53
+      high: 0.97
+      level: 95
+  notes: Fine–Gray subhazard for disease-specific death. Covariates where possible per footnote.
+  comparison:
+    type: survival
+    comparator:
+      label: Nonusers
+    adjusted_for:
+    - label: Age at diagnosis
+    - label: TNM stage
+    - label: Histologic grade
+    - label: HER2 status
+    - label: Lagged aspirin use
+    - label: Diabetes
+    - label: Hypertension
+    - label: Cardiac disease
+    - label: CNS disease
+    - label: Hyperlipidemia
+    - label: Renal disease
+  claim_id: PMC9008885.c50
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Statin users 41 (1264) 1.91 (1.36 - 2.69) <0.001 2.18 (1.51 - 3.15) <0.001
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Postoperative statin users, invasive ER negative
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: Disease-specific survival
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    subhazard_ratio: 1.91
+    ci:
+      low: 1.36
+      high: 2.69
+      level: 95
+  notes: Fine–Gray subhazard for disease-specific death. Unadjusted.
+  comparison:
+    type: survival
+    comparator:
+      label: Nonusers
+  claim_id: PMC9008885.c51
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Statin users 41 (1264) 1.91 (1.36 - 2.69) <0.001 2.18 (1.51 - 3.15) <0.001
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Postoperative statin users, invasive ER negative
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: Disease-specific survival
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    subhazard_ratio: 2.18
+    ci:
+      low: 1.51
+      high: 3.15
+      level: 95
+  notes: Fine–Gray subhazard for disease-specific death. Covariates where possible per footnote.
+  comparison:
+    type: survival
+    comparator:
+      label: Nonusers
+    adjusted_for:
+    - label: Age at diagnosis
+    - label: TNM stage
+    - label: Histologic grade
+    - label: HER2 status
+    - label: Lagged aspirin use
+    - label: Diabetes
+    - label: Hypertension
+    - label: Cardiac disease
+    - label: CNS disease
+    - label: Hyperlipidemia
+    - label: Renal disease
+  claim_id: PMC9008885.c52
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Statin users 31 (1351) 1.55 (1.04 - 2.30) 0.032 1.34 (0.86 - 2.08) 0.199
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Postoperative statin users, invasive HER2 positive
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: Disease-specific survival
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.032
+    subhazard_ratio: 1.55
+    ci:
+      low: 1.04
+      high: 2.3
+      level: 95
+  notes: Fine–Gray subhazard for disease-specific death. Unadjusted.
+  comparison:
+    type: survival
+    comparator:
+      label: Nonusers
+  claim_id: PMC9008885.c53
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Statin users 31 (1351) 1.55 (1.04 - 2.30) 0.032 1.34 (0.86 - 2.08) 0.199
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Postoperative statin users, invasive HER2 positive
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Disease-specific survival
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.199
+    subhazard_ratio: 1.34
+    ci:
+      low: 0.86
+      high: 2.08
+      level: 95
+  notes: Fine–Gray subhazard for disease-specific death. Covariates where possible per footnote.
+  comparison:
+    type: survival
+    comparator:
+      label: Nonusers
+    adjusted_for:
+    - label: Age at diagnosis
+    - label: TNM stage
+    - label: Histologic grade
+    - label: ER status
+    - label: Lagged aspirin use
+    - label: Diabetes
+    - label: Hypertension
+    - label: Cardiac disease
+    - label: CNS disease
+    - label: Hyperlipidemia
+    - label: Renal disease
+  claim_id: PMC9008885.c54
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Statin users 62 (3662) 1.03 (0.79 - 1.35) 0.819 0.97 (0.73 - 1.30) 0.861
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Postoperative statin users, invasive HER2 negative
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Disease-specific survival
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.819
+    subhazard_ratio: 1.03
+    ci:
+      low: 0.79
+      high: 1.35
+      level: 95
+  notes: Fine–Gray subhazard for disease-specific death. Unadjusted.
+  comparison:
+    type: survival
+    comparator:
+      label: Nonusers
+  claim_id: PMC9008885.c55
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Statin users 62 (3662) 1.03 (0.79 - 1.35) 0.819 0.97 (0.73 - 1.30) 0.861
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Postoperative statin users, invasive HER2 negative
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Disease-specific survival
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.861
+    subhazard_ratio: 0.97
+    ci:
+      low: 0.73
+      high: 1.3
+      level: 95
+  notes: Fine–Gray subhazard for disease-specific death. Covariates where possible per footnote.
+  comparison:
+    type: survival
+    comparator:
+      label: Nonusers
+    adjusted_for:
+    - label: Age at diagnosis
+    - label: TNM stage
+    - label: Histologic grade
+    - label: ER status
+    - label: Lagged aspirin use
+    - label: Diabetes
+    - label: Hypertension
+    - label: Cardiac disease
+    - label: CNS disease
+    - label: Hyperlipidemia
+    - label: Renal disease
+  claim_id: PMC9008885.c56
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Statin users 40 (3129) 0.82 (0.59 - 1.14) 0.233 0.69 (0.49 - 0.97) 0.035
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Postoperative statin users, invasive ER positive HER2 negative
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Disease-specific survival
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.233
+    subhazard_ratio: 0.82
+    ci:
+      low: 0.59
+      high: 1.14
+      level: 95
+  notes: Fine–Gray subhazard for disease-specific death. Unadjusted.
+  comparison:
+    type: survival
+    comparator:
+      label: Nonusers
+  claim_id: PMC9008885.c57
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Statin users 40 (3129) 0.82 (0.59 - 1.14) 0.233 0.69 (0.49 - 0.97) 0.035
+  rests_on: both
+  subject:
+    kind: exposure
+    label: Postoperative statin users, invasive ER positive HER2 negative
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: Disease-specific survival
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.035
+    subhazard_ratio: 0.69
+    ci:
+      low: 0.49
+      high: 0.97
+      level: 95
+  notes: Fine–Gray subhazard for disease-specific death. Covariates where possible per footnote.
+  comparison:
+    type: survival
+    comparator:
+      label: Nonusers
+    adjusted_for:
+    - label: Age at diagnosis
+    - label: TNM stage
+    - label: Histologic grade
+    - label: Lagged aspirin use
+    - label: Diabetes
+    - label: Hypertension
+    - label: Cardiac disease
+    - label: CNS disease
+    - label: Hyperlipidemia
+    - label: Renal disease
+  claim_id: PMC9008885.c58
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Statin users 12 (660) 1.12 (0.60 - 2.08) 0.719 0.80 (0.41 - 1.56) 0.503
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Postoperative statin users, invasive ER positive HER2 positive
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Disease-specific survival
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.719
+    subhazard_ratio: 1.12
+    ci:
+      low: 0.6
+      high: 2.08
+      level: 95
+  notes: Fine–Gray subhazard for disease-specific death. Unadjusted.
+  comparison:
+    type: survival
+    comparator:
+      label: Nonusers
+  claim_id: PMC9008885.c59
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Statin users 12 (660) 1.12 (0.60 - 2.08) 0.719 0.80 (0.41 - 1.56) 0.503
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Postoperative statin users, invasive ER positive HER2 positive
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Disease-specific survival
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.503
+    subhazard_ratio: 0.8
+    ci:
+      low: 0.41
+      high: 1.56
+      level: 95
+  notes: Fine–Gray subhazard for disease-specific death. Covariates where possible per footnote.
+  comparison:
+    type: survival
+    comparator:
+      label: Nonusers
+    adjusted_for:
+    - label: Age at diagnosis
+    - label: TNM stage
+    - label: Histologic grade
+    - label: Lagged aspirin use
+    - label: Diabetes
+    - label: Hypertension
+    - label: Cardiac disease
+    - label: CNS disease
+    - label: Hyperlipidemia
+    - label: Renal disease
+  claim_id: PMC9008885.c60
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Statin users 19 (683) 2.13 (1.26 - 3.58) 0.005 2.01 (1.11 - 3.64) 0.022
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Postoperative statin users, invasive ER negative HER2 positive
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: Disease-specific survival
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.005
+    subhazard_ratio: 2.13
+    ci:
+      low: 1.26
+      high: 3.58
+      level: 95
+  notes: Fine–Gray subhazard for disease-specific death. Unadjusted.
+  comparison:
+    type: survival
+    comparator:
+      label: Nonusers
+  claim_id: PMC9008885.c61
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Statin users 19 (683) 2.13 (1.26 - 3.58) 0.005 2.01 (1.11 - 3.64) 0.022
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Postoperative statin users, invasive ER negative HER2 positive
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: Disease-specific survival
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.022
+    subhazard_ratio: 2.01
+    ci:
+      low: 1.11
+      high: 3.64
+      level: 95
+  notes: Fine–Gray subhazard for disease-specific death. Covariates where possible per footnote.
+  comparison:
+    type: survival
+    comparator:
+      label: Nonusers
+    adjusted_for:
+    - label: Age at diagnosis
+    - label: TNM stage
+    - label: Histologic grade
+    - label: Lagged aspirin use
+    - label: Diabetes
+    - label: Hypertension
+    - label: Cardiac disease
+    - label: CNS disease
+    - label: Hyperlipidemia
+    - label: Renal disease
+  claim_id: PMC9008885.c62
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Statin users 21 (453) 2.22 (1.40 - 3.54) 0.001 2.43 (1.48 - 4.00) <0.001
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Postoperative statin users, invasive triple negative
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: Disease-specific survival
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.001
+    subhazard_ratio: 2.22
+    ci:
+      low: 1.4
+      high: 3.54
+      level: 95
+  notes: Fine–Gray subhazard for disease-specific death. Unadjusted.
+  comparison:
+    type: survival
+    comparator:
+      label: Nonusers
+  claim_id: PMC9008885.c63
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Statin users 21 (453) 2.22 (1.40 - 3.54) 0.001 2.43 (1.48 - 4.00) <0.001
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Postoperative statin users, invasive triple negative
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: Disease-specific survival
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    subhazard_ratio: 2.43
+    ci:
+      low: 1.48
+      high: 4
+      level: 95
+  notes: Fine–Gray subhazard for disease-specific death. Covariates where possible per footnote.
+  comparison:
+    type: survival
+    comparator:
+      label: Nonusers
+    adjusted_for:
+    - label: Age at diagnosis
+    - label: TNM stage
+    - label: Histologic grade
+    - label: Lagged aspirin use
+    - label: Diabetes
+    - label: Hypertension
+    - label: Cardiac disease
+    - label: CNS disease
+    - label: Hyperlipidemia
+    - label: Renal disease
+  claim_id: PMC9008885.c64
+  context_id: ctx1
+- backed_by:
+  - e4
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Statin users 172 (6254) 1.50 (1.27 - 1.77) <0.001 1.03 (0.84 - 1.25) 0.801
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Postoperative statin users, all patients
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    hazard_ratio: 1.5
+    ci:
+      low: 1.27
+      high: 1.77
+      level: 95
+  notes: Cox regression with one-year exposure lag. Unadjusted. Prescription misclassification, assumed adherence and incomplete
+    lifestyle adjustment limit inference.
+  comparison:
+    type: survival
+    comparator:
+      label: Nonusers
+  claim_id: PMC9008885.c65
+  context_id: ctx1
+- backed_by:
+  - e4
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Statin users 172 (6254) 1.50 (1.27 - 1.77) <0.001 1.03 (0.84 - 1.25) 0.801
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Postoperative statin users, all patients
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.801
+    hazard_ratio: 1.03
+    ci:
+      low: 0.84
+      high: 1.25
+      level: 95
+  notes: Cox regression with one-year exposure lag. Covariates where possible per footnote. Prescription misclassification,
+    assumed adherence and incomplete lifestyle adjustment limit inference.
+  comparison:
+    type: survival
+    comparator:
+      label: Nonusers
+    adjusted_for:
+    - label: Age at diagnosis
+    - label: TNM stage
+    - label: Histologic grade
+    - label: ER status
+    - label: HER2 status
+    - label: Lagged aspirin use
+    - label: Diabetes
+    - label: Hypertension
+    - label: Cardiac disease
+    - label: CNS disease
+    - label: Hyperlipidemia
+    - label: Renal disease
+  claim_id: PMC9008885.c66
+  context_id: ctx1
+- backed_by:
+  - e4
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Statin users 112 (4487) 1.34 (1.10 - 1.65) 0.005 0.81 (0.64 - 1.03) 0.087
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Postoperative statin users, ER positive including DCIS
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.005
+    hazard_ratio: 1.34
+    ci:
+      low: 1.1
+      high: 1.65
+      level: 95
+  notes: Cox regression with one-year exposure lag. Unadjusted.
+  comparison:
+    type: survival
+    comparator:
+      label: Nonusers
+  claim_id: PMC9008885.c67
+  context_id: ctx1
+- backed_by:
+  - e4
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Statin users 112 (4487) 1.34 (1.10 - 1.65) 0.005 0.81 (0.64 - 1.03) 0.087
+  rests_on: both
+  subject:
+    kind: exposure
+    label: Postoperative statin users, ER positive including DCIS
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.087
+    hazard_ratio: 0.81
+    ci:
+      low: 0.64
+      high: 1.03
+      level: 95
+  notes: Cox regression with one-year exposure lag. Covariates where possible per footnote.
+  comparison:
+    type: survival
+    comparator:
+      label: Nonusers
+    adjusted_for:
+    - label: Age at diagnosis
+    - label: Histologic grade
+    - label: HER2 status
+    - label: Lagged aspirin use
+    - label: Diabetes
+    - label: Hypertension
+    - label: Cardiac disease
+    - label: CNS disease
+    - label: Hyperlipidemia
+    - label: Renal disease
+  claim_id: PMC9008885.c68
+  context_id: ctx1
+- backed_by:
+  - e4
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Statin users 52 (1445) 1.80 (1.32 - 2.44) <0.001 1.71 (1.22 - 2.40) 0.002
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Postoperative statin users, ER negative including DCIS
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    hazard_ratio: 1.8
+    ci:
+      low: 1.32
+      high: 2.44
+      level: 95
+  notes: Cox regression with one-year exposure lag. Unadjusted.
+  comparison:
+    type: survival
+    comparator:
+      label: Nonusers
+  claim_id: PMC9008885.c69
+  context_id: ctx1
+- backed_by:
+  - e4
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Statin users 52 (1445) 1.80 (1.32 - 2.44) <0.001 1.71 (1.22 - 2.40) 0.002
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Postoperative statin users, ER negative including DCIS
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.002
+    hazard_ratio: 1.71
+    ci:
+      low: 1.22
+      high: 2.4
+      level: 95
+  notes: Cox regression with one-year exposure lag. Covariates where possible per footnote.
+  comparison:
+    type: survival
+    comparator:
+      label: Nonusers
+    adjusted_for:
+    - label: Age at diagnosis
+    - label: Histologic grade
+    - label: HER2 status
+    - label: Lagged aspirin use
+    - label: Diabetes
+    - label: Hypertension
+    - label: Cardiac disease
+    - label: CNS disease
+    - label: Hyperlipidemia
+    - label: Renal disease
+  claim_id: PMC9008885.c70
+  context_id: ctx1
+- backed_by:
+  - e4
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Statin users 11 (893) 2.52 (1.25 - 5.08) 0.009 1.21 (0.51 - 2.91) 0.665
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Postoperative statin users, DCIS
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.009
+    hazard_ratio: 2.52
+    ci:
+      low: 1.25
+      high: 5.08
+      level: 95
+  notes: Cox regression with one-year exposure lag. Unadjusted.
+  comparison:
+    type: survival
+    comparator:
+      label: Nonusers
+  claim_id: PMC9008885.c71
+  context_id: ctx1
+- backed_by:
+  - e4
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Statin users 11 (893) 2.52 (1.25 - 5.08) 0.009 1.21 (0.51 - 2.91) 0.665
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Postoperative statin users, DCIS
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.665
+    hazard_ratio: 1.21
+    ci:
+      low: 0.51
+      high: 2.91
+      level: 95
+  notes: Cox regression with one-year exposure lag. Covariates where possible per footnote.
+  comparison:
+    type: survival
+    comparator:
+      label: Nonusers
+    adjusted_for:
+    - label: Age at diagnosis
+    - label: Histologic grade
+    - label: ER status
+    - label: HER2 status
+    - label: Lagged aspirin use
+    - label: Diabetes
+    - label: Hypertension
+    - label: Cardiac disease
+    - label: CNS disease
+    - label: Hyperlipidemia
+    - label: Renal disease
+  claim_id: PMC9008885.c72
+  context_id: ctx1
+- backed_by:
+  - e4
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Statin users 6 (553) 2.16 (0.85 - 5.50) 0.107 1.13 (0.40 - 3.23) 0.819
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Postoperative statin users, DCIS ER positive
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.107
+    hazard_ratio: 2.16
+    ci:
+      low: 0.85
+      high: 5.5
+      level: 95
+  notes: Cox regression with one-year exposure lag. Unadjusted.
+  comparison:
+    type: survival
+    comparator:
+      label: Nonusers
+  claim_id: PMC9008885.c73
+  context_id: ctx1
+- backed_by:
+  - e4
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Statin users 6 (553) 2.16 (0.85 - 5.50) 0.107 1.13 (0.40 - 3.23) 0.819
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Postoperative statin users, DCIS ER positive
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.819
+    hazard_ratio: 1.13
+    ci:
+      low: 0.4
+      high: 3.23
+      level: 95
+  notes: Cox regression with one-year exposure lag. Covariates where possible per footnote.
+  comparison:
+    type: survival
+    comparator:
+      label: Nonusers
+    adjusted_for:
+    - label: Age at diagnosis
+    - label: Histologic grade
+    - label: HER2 status
+    - label: Lagged aspirin use
+    - label: Diabetes
+    - label: Hypertension
+    - label: Cardiac disease
+    - label: CNS disease
+    - label: Hyperlipidemia
+    - label: Renal disease
+  claim_id: PMC9008885.c74
+  context_id: ctx1
+- backed_by:
+  - e4
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Statin users 3 (182) 2.90 (0.71 - 11.90) 0.139 1.81 (0.41 - 8.06) 0.438
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Postoperative statin users, DCIS ER negative
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.139
+    hazard_ratio: 2.9
+    ci:
+      low: 0.71
+      high: 11.9
+      level: 95
+  notes: Cox regression with one-year exposure lag. Unadjusted.
+  comparison:
+    type: survival
+    comparator:
+      label: Nonusers
+  claim_id: PMC9008885.c75
+  context_id: ctx1
+- backed_by:
+  - e4
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Statin users 3 (182) 2.90 (0.71 - 11.90) 0.139 1.81 (0.41 - 8.06) 0.438
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Postoperative statin users, DCIS ER negative
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.438
+    hazard_ratio: 1.81
+    ci:
+      low: 0.41
+      high: 8.06
+      level: 95
+  notes: Cox regression with one-year exposure lag. Covariates where possible per footnote.
+  comparison:
+    type: survival
+    comparator:
+      label: Nonusers
+    adjusted_for:
+    - label: Age at diagnosis
+    - label: Histologic grade
+    - label: HER2 status
+    - label: Lagged aspirin use
+    - label: Diabetes
+    - label: Hypertension
+    - label: Cardiac disease
+    - label: CNS disease
+    - label: Hyperlipidemia
+    - label: Renal disease
+  claim_id: PMC9008885.c76
+  context_id: ctx1
+- backed_by:
+  - e4
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Statin users 161 (5362) 1.44 (1.21 - 1.71) <0.001 1.01 (0.83 - 1.23) 0.918
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Postoperative statin users, invasive
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    hazard_ratio: 1.44
+    ci:
+      low: 1.21
+      high: 1.71
+      level: 95
+  notes: Cox regression with one-year exposure lag. Unadjusted.
+  comparison:
+    type: survival
+    comparator:
+      label: Nonusers
+  claim_id: PMC9008885.c77
+  context_id: ctx1
+- backed_by:
+  - e4
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Statin users 161 (5362) 1.44 (1.21 - 1.71) <0.001 1.01 (0.83 - 1.23) 0.918
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Postoperative statin users, invasive
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.918
+    hazard_ratio: 1.01
+    ci:
+      low: 0.83
+      high: 1.23
+      level: 95
+  notes: Cox regression with one-year exposure lag. Covariates where possible per footnote.
+  comparison:
+    type: survival
+    comparator:
+      label: Nonusers
+    adjusted_for:
+    - label: Age at diagnosis
+    - label: TNM stage
+    - label: Histologic grade
+    - label: ER status
+    - label: HER2 status
+    - label: Lagged aspirin use
+    - label: Diabetes
+    - label: Hypertension
+    - label: Cardiac disease
+    - label: CNS disease
+    - label: Hyperlipidemia
+    - label: Renal disease
+  claim_id: PMC9008885.c78
+  context_id: ctx1
+- backed_by:
+  - e4
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Statin users 106 (3933) 1.30 (1.06 - 1.61) 0.014 0.79 (0.62 - 1.01) 0.061
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Postoperative statin users, invasive ER positive
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.014
+    hazard_ratio: 1.3
+    ci:
+      low: 1.06
+      high: 1.61
+      level: 95
+  notes: Cox regression with one-year exposure lag. Unadjusted.
+  comparison:
+    type: survival
+    comparator:
+      label: Nonusers
+  claim_id: PMC9008885.c79
+  context_id: ctx1
+- backed_by:
+  - e4
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Statin users 106 (3933) 1.30 (1.06 - 1.61) 0.014 0.79 (0.62 - 1.01) 0.061
+  rests_on: both
+  subject:
+    kind: exposure
+    label: Postoperative statin users, invasive ER positive
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.061
+    hazard_ratio: 0.79
+    ci:
+      low: 0.62
+      high: 1.01
+      level: 95
+  notes: Cox regression with one-year exposure lag. Covariates where possible per footnote.
+  comparison:
+    type: survival
+    comparator:
+      label: Nonusers
+    adjusted_for:
+    - label: Age at diagnosis
+    - label: TNM stage
+    - label: Histologic grade
+    - label: HER2 status
+    - label: Lagged aspirin use
+    - label: Diabetes
+    - label: Hypertension
+    - label: Cardiac disease
+    - label: CNS disease
+    - label: Hyperlipidemia
+    - label: Renal disease
+  claim_id: PMC9008885.c80
+  context_id: ctx1
+- backed_by:
+  - e4
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Statin users 49 (1264) 1.79 (1.31 - 2.44) <0.001 1.70 (1.21 - 2.40) 0.002
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Postoperative statin users, invasive ER negative
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    hazard_ratio: 1.79
+    ci:
+      low: 1.31
+      high: 2.44
+      level: 95
+  notes: Cox regression with one-year exposure lag. Unadjusted.
+  comparison:
+    type: survival
+    comparator:
+      label: Nonusers
+  claim_id: PMC9008885.c81
+  context_id: ctx1
+- backed_by:
+  - e4
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Statin users 49 (1264) 1.79 (1.31 - 2.44) <0.001 1.70 (1.21 - 2.40) 0.002
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Postoperative statin users, invasive ER negative
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.002
+    hazard_ratio: 1.7
+    ci:
+      low: 1.21
+      high: 2.4
+      level: 95
+  notes: Cox regression with one-year exposure lag. Covariates where possible per footnote.
+  comparison:
+    type: survival
+    comparator:
+      label: Nonusers
+    adjusted_for:
+    - label: Age at diagnosis
+    - label: TNM stage
+    - label: Histologic grade
+    - label: HER2 status
+    - label: Lagged aspirin use
+    - label: Diabetes
+    - label: Hypertension
+    - label: Cardiac disease
+    - label: CNS disease
+    - label: Hyperlipidemia
+    - label: Renal disease
+  claim_id: PMC9008885.c82
+  context_id: ctx1
+- backed_by:
+  - e4
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Statin users 39 (1353) 1.48 (1.04 - 2.09) 0.029 1.10 (0.75 - 1.63) 0.622
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Postoperative statin users, invasive HER2 positive
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.029
+    hazard_ratio: 1.48
+    ci:
+      low: 1.04
+      high: 2.09
+      level: 95
+  notes: Cox regression with one-year exposure lag. Unadjusted.
+  comparison:
+    type: survival
+    comparator:
+      label: Nonusers
+  claim_id: PMC9008885.c83
+  context_id: ctx1
+- backed_by:
+  - e4
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Statin users 39 (1353) 1.48 (1.04 - 2.09) 0.029 1.10 (0.75 - 1.63) 0.622
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Postoperative statin users, invasive HER2 positive
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.622
+    hazard_ratio: 1.1
+    ci:
+      low: 0.75
+      high: 1.63
+      level: 95
+  notes: Cox regression with one-year exposure lag. Covariates where possible per footnote.
+  comparison:
+    type: survival
+    comparator:
+      label: Nonusers
+    adjusted_for:
+    - label: Age at diagnosis
+    - label: TNM stage
+    - label: Histologic grade
+    - label: ER status
+    - label: Lagged aspirin use
+    - label: Diabetes
+    - label: Hypertension
+    - label: Cardiac disease
+    - label: CNS disease
+    - label: Hyperlipidemia
+    - label: Renal disease
+  claim_id: PMC9008885.c84
+  context_id: ctx1
+- backed_by:
+  - e4
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Statin users 108 (3667) 1.38 (1.12 - 1.70) 0.002 1.00 (0.79 - 1.25) 0.968
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Postoperative statin users, invasive HER2 negative
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.002
+    hazard_ratio: 1.38
+    ci:
+      low: 1.12
+      high: 1.7
+      level: 95
+  notes: Cox regression with one-year exposure lag. Unadjusted.
+  comparison:
+    type: survival
+    comparator:
+      label: Nonusers
+  claim_id: PMC9008885.c85
+  context_id: ctx1
+- backed_by:
+  - e4
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Statin users 108 (3667) 1.38 (1.12 - 1.70) 0.002 1.00 (0.79 - 1.25) 0.968
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Postoperative statin users, invasive HER2 negative
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.968
+    hazard_ratio: 1
+    ci:
+      low: 0.79
+      high: 1.25
+      level: 95
+  notes: Cox regression with one-year exposure lag. Covariates where possible per footnote.
+  comparison:
+    type: survival
+    comparator:
+      label: Nonusers
+    adjusted_for:
+    - label: Age at diagnosis
+    - label: TNM stage
+    - label: Histologic grade
+    - label: ER status
+    - label: Lagged aspirin use
+    - label: Diabetes
+    - label: Hypertension
+    - label: Cardiac disease
+    - label: CNS disease
+    - label: Hyperlipidemia
+    - label: Renal disease
+  claim_id: PMC9008885.c86
+  context_id: ctx1
+- backed_by:
+  - e4
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Statin users 81 (3134) 1.26 (0.99 - 1.60) 0.058 0.83 (0.63 - 1.08) 0.163
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Postoperative statin users, invasive ER positive HER2 negative
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.058
+    hazard_ratio: 1.26
+    ci:
+      low: 0.99
+      high: 1.6
+      level: 95
+  notes: Cox regression with one-year exposure lag. Unadjusted. Row printed as ER+HER−.
+  comparison:
+    type: survival
+    comparator:
+      label: Nonusers
+  claim_id: PMC9008885.c87
+  context_id: ctx1
+- backed_by:
+  - e4
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Statin users 81 (3134) 1.26 (0.99 - 1.60) 0.058 0.83 (0.63 - 1.08) 0.163
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Postoperative statin users, invasive ER positive HER2 negative
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.163
+    hazard_ratio: 0.83
+    ci:
+      low: 0.63
+      high: 1.08
+      level: 95
+  notes: Cox regression with one-year exposure lag. Covariates where possible per footnote. Row printed as ER+HER−.
+  comparison:
+    type: survival
+    comparator:
+      label: Nonusers
+    adjusted_for:
+    - label: Age at diagnosis
+    - label: TNM stage
+    - label: Histologic grade
+    - label: Lagged aspirin use
+    - label: Diabetes
+    - label: Hypertension
+    - label: Cardiac disease
+    - label: CNS disease
+    - label: Hyperlipidemia
+    - label: Renal disease
+  claim_id: PMC9008885.c88
+  context_id: ctx1
+- backed_by:
+  - e4
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Statin users 16 (662) 1.14 (0.67 - 1.93) 0.636 0.70 (0.38 - 1.28) 0.249
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Postoperative statin users, invasive ER positive HER2 positive
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.636
+    hazard_ratio: 1.14
+    ci:
+      low: 0.67
+      high: 1.93
+      level: 95
+  notes: Cox regression with one-year exposure lag. Unadjusted.
+  comparison:
+    type: survival
+    comparator:
+      label: Nonusers
+  claim_id: PMC9008885.c89
+  context_id: ctx1
+- backed_by:
+  - e4
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Statin users 16 (662) 1.14 (0.67 - 1.93) 0.636 0.70 (0.38 - 1.28) 0.249
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Postoperative statin users, invasive ER positive HER2 positive
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.249
+    hazard_ratio: 0.7
+    ci:
+      low: 0.38
+      high: 1.28
+      level: 95
+  notes: Cox regression with one-year exposure lag. Covariates where possible per footnote.
+  comparison:
+    type: survival
+    comparator:
+      label: Nonusers
+    adjusted_for:
+    - label: Age at diagnosis
+    - label: TNM stage
+    - label: Histologic grade
+    - label: Lagged aspirin use
+    - label: Diabetes
+    - label: Hypertension
+    - label: Cardiac disease
+    - label: CNS disease
+    - label: Hyperlipidemia
+    - label: Renal disease
+  claim_id: PMC9008885.c90
+  context_id: ctx1
+- backed_by:
+  - e4
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Statin users 23 (683) 1.94 (1.21 - 3.10) 0.006 1.70 (1.01 - 2.88) 0.048
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Postoperative statin users, invasive ER negative HER2 positive
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.006
+    hazard_ratio: 1.94
+    ci:
+      low: 1.21
+      high: 3.1
+      level: 95
+  notes: Cox regression with one-year exposure lag. Unadjusted.
+  comparison:
+    type: survival
+    comparator:
+      label: Nonusers
+  claim_id: PMC9008885.c91
+  context_id: ctx1
+- backed_by:
+  - e4
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Statin users 23 (683) 1.94 (1.21 - 3.10) 0.006 1.70 (1.01 - 2.88) 0.048
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Postoperative statin users, invasive ER negative HER2 positive
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.048
+    hazard_ratio: 1.7
+    ci:
+      low: 1.01
+      high: 2.88
+      level: 95
+  notes: Cox regression with one-year exposure lag. Covariates where possible per footnote.
+  comparison:
+    type: survival
+    comparator:
+      label: Nonusers
+    adjusted_for:
+    - label: Age at diagnosis
+    - label: TNM stage
+    - label: Histologic grade
+    - label: Lagged aspirin use
+    - label: Diabetes
+    - label: Hypertension
+    - label: Cardiac disease
+    - label: CNS disease
+    - label: Hyperlipidemia
+    - label: Renal disease
+  claim_id: PMC9008885.c92
+  context_id: ctx1
+- backed_by:
+  - e4
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Statin users 25 (453) 2.06 (1.32 - 3.19) 0.001 1.94 (1.20 - 3.16) 0.007
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Postoperative statin users, invasive triple negative
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.001
+    hazard_ratio: 2.06
+    ci:
+      low: 1.32
+      high: 3.19
+      level: 95
+  notes: Cox regression with one-year exposure lag. Unadjusted.
+  comparison:
+    type: survival
+    comparator:
+      label: Nonusers
+  claim_id: PMC9008885.c93
+  context_id: ctx1
+- backed_by:
+  - e4
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Statin users 25 (453) 2.06 (1.32 - 3.19) 0.001 1.94 (1.20 - 3.16) 0.007
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Postoperative statin users, invasive triple negative
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.007
+    hazard_ratio: 1.94
+    ci:
+      low: 1.2
+      high: 3.16
+      level: 95
+  notes: Cox regression with one-year exposure lag. Covariates where possible per footnote.
+  comparison:
+    type: survival
+    comparator:
+      label: Nonusers
+    adjusted_for:
+    - label: Age at diagnosis
+    - label: TNM stage
+    - label: Histologic grade
+    - label: Lagged aspirin use
+    - label: Diabetes
+    - label: Hypertension
+    - label: Cardiac disease
+    - label: CNS disease
+    - label: Hyperlipidemia
+    - label: Renal disease
+  claim_id: PMC9008885.c94
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    quote: There appeared to be no statistically significant influence of statin in both the ER+ and ER- DCIS cancers.
+  rests_on: text
+  subject:
+    kind: exposure
+    label: Postoperative statin users in ER positive and ER negative DCIS
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Recurrence-free survival
+  direction: 'null'
+  significance: not_significant
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  notes: Subgroup estimates not provided in Table 2. Few recurrence events limit interpretation.
+  comparison:
+    type: survival
+    comparator:
+      label: Nonusers
+  claim_id: PMC9008885.c95
+  context_id: ctx1
+discrepancies:
+- discrepancy_id: PMC9008885.d01
+  kind: within_paper
+  statements:
+  - locator:
+      section: Abstract
+    quote: A total of 7858 females with breast cancer were studied, 1353(17.2%) were statin users, 6505(82.8%) were non-statin
+      users, with a median follow-up of 8.67 years.
+  - locator:
+      section: Results
+    quote: Patients were followed up for a median of 8.74 years, with a 95% confidence interval of 8.59 to 8.88 years.
+  claim_ids:
+  - PMC9008885.c01
+  - PMC9008885.c02
+- discrepancy_id: PMC9008885.d02
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: Patients were followed up for a median of 8.74 years, with a 95% confidence interval of 8.59 to 8.88 years.
+  - locator:
+      section: Discussion
+    quote: It has a large number of patients (n=7858) with long follow-up median of 8.59 years.
+  claim_ids:
+  - PMC9008885.c01
+  - PMC9008885.c02
+- discrepancy_id: PMC9008885.d03
+  kind: within_paper
+  statements:
+  - locator:
+      section: Abstract
+    quote: Statin users trended towards a long term recurrence-risk reduction (all subtypes,HR 0.48,p=0.002; ER-, HR 0.34,p=0.036;
+      HER2+,HR 0.10,p=0.002).
+  - locator:
+      section: Results
+      figure_or_table: Table 2
+    quote: Statin users (6-10 years) 5 (556) 0.51 [0.33 (0.12 - 0.89)] [0.029] 0.66 [0.34 (0.12 - 0.93)] [0.036]
+  claim_ids:
+  - PMC9008885.c35

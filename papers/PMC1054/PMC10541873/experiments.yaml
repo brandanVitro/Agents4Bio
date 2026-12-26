@@ -1,0 +1,48 @@
+schema_version: '0.4'
+paper_id: PMC10541873
+models: []
+contexts:
+- context_id: ctx1
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: breast
+    id: UBERON:0000310
+  cell_type: []
+  model_system: human_in_vivo
+  sex: female
+  age_or_stage: Median first test age 55.5 years in paired cohort
+  strain_or_population: Israeli Clalit registry, N0 or N1mi/N1, ER positive HER2 negative per eligibility, retested
+    over a year later or earlier registry comparator
+  disease_state:
+    kind: disease
+    label: breast cancer
+    id: MONDO:0007254
+experiments:
+- experiment_id: e1
+  locator: Paired study cohort, Tables 2 and 3
+  assay: UNRESOLVED:21-gene Recurrence Score linked to registry and treatment data
+  design: retrospective_cohort
+  context_id: ctx1
+  reported_n: 60
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: e2
+  locator: General comparator cohort in Results against 60 repeat testers, Figure 1
+  assay: UNRESOLVED:21-gene Recurrence Score linked to registry and treatment data
+  design: retrospective_cohort
+  context_id: ctx1
+  reported_n: 2044
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: e3
+  locator: Outcome follow-up after second test, Figure 3
+  assay: OBI:0200194
+  design: retrospective_cohort
+  context_id: ctx1
+  reported_n: 56
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
