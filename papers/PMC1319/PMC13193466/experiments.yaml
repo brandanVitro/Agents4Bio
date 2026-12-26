@@ -1,0 +1,75 @@
+schema_version: '0.4'
+paper_id: PMC13193466
+models: []
+contexts:
+- context_id: c1
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: blood plasma
+    id: UBERON:0001969
+  cell_type: []
+  model_system: human_in_vivo
+  sex: mixed
+  age_or_stage: adult
+  strain_or_population: Five cohorts in China and US. Incident cases and controls free of cancer except nonmelanoma
+    skin cancer, paired within cohort by age, sex, site, race or ethnicity and draw date. Median lead 7.13 years
+  disease_state: null
+experiments:
+- experiment_id: e1
+  locator: Table 2
+  assay: UNRESOLVED:NanoString plasma miRNA and conditional logistic regression
+  design: case_control
+  context_id: c1
+  reported_n: 1307 pairs, 462 with lead under five years, 448 at 5–10 years and 397 beyond 10 years
+  reported_unit: donor
+  data_availability:
+    kind: deposited_accession
+    accession_or_file: GSE314577
+  datasets:
+  - dataset_id: GSE314577
+    repository: GEO
+    use: deposited
+    described_as: miRNA data per availability statement. Other data require cohort permission.
+    source_kind: repository
+    locatable: true
+- experiment_id: e2
+  locator: Table 3 and Figure 2
+  assay: UNRESOLVED:linear regression of plasma miRNA log ratios on lead time
+  design: case_control
+  context_id: c1
+  reported_n: up to ten years within 1307 pairs
+  reported_unit: donor
+  data_availability:
+    kind: deposited_accession
+    accession_or_file: GSE314577
+- experiment_id: e3
+  locator: Supplementary Table 2
+  assay: UNRESOLVED:linear mixed model for repeated miRNA ratios
+  design: case_control
+  context_id: c1
+  reported_n: 330 PLCO participants, 428 case-control sample pairs
+  reported_unit: donor
+  data_availability:
+    kind: supplementary_table
+    accession_or_file: IJC-159-526-s001.pdf
+- experiment_id: e4
+  locator: Figure 3
+  assay: UNRESOLVED:time-dependent ROC with internal bootstrap validation
+  design: case_control
+  context_id: c1
+  reported_n: 1307 matched pairs, window sizes vary
+  reported_unit: donor
+  data_availability:
+    kind: deposited_accession
+    accession_or_file: GSE314577
+- experiment_id: e5
+  locator: Supplementary Tables 3–4
+  assay: UNRESOLVED:time-dependent ROC sensitivity analyses
+  design: case_control
+  context_id: c1
+  reported_n: stage I or IIA and lead restricted subsets, sizes not specified
+  reported_unit: donor
+  data_availability:
+    kind: supplementary_table
+    accession_or_file: IJC-159-526-s001.pdf

@@ -1,0 +1,631 @@
+schema_version: '0.4'
+paper_id: PMC13808961
+claims:
+- claim_kind: method_performance
+  method:
+    kind: method
+    label: Percutaneous CT-guided large-needle biopsy
+  task:
+    label: Obtain diagnostic tissue and classify suspected pancreatic malignancy
+  metrics:
+  - name: technical success (%)
+    method_value: 100
+    higher_is_better: true
+  - name: initial diagnostic yield (%)
+    method_value: 94.4
+    higher_is_better: true
+  - name: diagnostic accuracy (%)
+    method_value: 92.3
+    higher_is_better: true
+  - name: PPV (%)
+    method_value: 100
+    higher_is_better: true
+  - name: NPV (%)
+    method_value: 43.1
+    higher_is_better: true
+  evaluation_split: authors_own_data
+  comparison_outcome: standalone
+  significance: not_tested
+  rests_on: both
+  locator:
+    section: Abstract
+    figure_or_table: Table 3
+    quote: A total of 882 patients were enrolled, and a 100% technical success rate was achieved. The overall initial diagnostic
+      yield was 94.4% (833/882).The positive predictive value (PPV), negative predictive value (NPV), and diagnostic accuracy
+      were 100% (773/773), 43.1% (47/109), and 92.3% (814/882), respectively.
+  backed_by:
+  - e1
+  notes: In 882 analyzed, yield 833/882, accuracy 814/882, PPV 773/773 and NPV 47/109. Nondiagnostic results counted negative.
+    Binary predictive-value numerators sum to 820, so exact pathology agreement may differ from binary accuracy. Composite
+    reference mostly relies on follow-up. No concurrent EUS or smaller-needle arm.
+  claim_id: PMC13808961.c01
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: malignant biopsy classification
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: pancreas disorder
+    id: MONDO:0002356
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Based on the biopsy results, 833 patients obtained a diagnostic outcome, whereas 49 patients had a non-diagnostic
+      outcome. The overall diagnostic yield was 94.4% (833/882). The diagnosed lesions comprised 773 malignant lesions and
+      60 benign lesions.
+  notes: Initial classification includes borderline tumors among malignancies. Sixty benign diagnoses include three IPMN and
+    ten MCN.
+  reported_stats:
+    numerator: 773
+    denominator: 882
+    percent: 87.6
+    benign_n: 60
+    adenocarcinoma_n: 673
+    neuroendocrine_n: 27
+    lymphoma_n: 14
+    metastatic_n: 13
+  claim_id: PMC13808961.c02
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: final malignant classification
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: pancreas disorder
+    id: MONDO:0002356
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Malignant 773 (87.6) 835 (94.7) Adenocarcinoma 673 (76.3) 728 (82.5) NETs 27 (3.1) 29 (3.3) Lymphoma 14 (1.6) 15
+      (1.7) Solid pseudopapillary tumor 11 (1.2) 14 (1.6)
+  notes: The higher neoplastic count of 846 in Table 1 also includes five IPMN and six MCN when using Table 2 categories.
+    Counts are marginal, without individual transitions.
+  reported_stats:
+    read_from_figure: true
+    numerator: 835
+    denominator: 882
+    percent: 94.7
+    benign_n: 47
+    adenocarcinoma_n: 728
+    neuroendocrine_n: 29
+    lymphoma_n: 15
+    metastatic_n: 15
+  claim_id: PMC13808961.c03
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: nondiagnostic biopsy
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: pancreas disorder
+    id: MONDO:0002356
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Among the non-diagnostic lesions, 8 cases were necrotic, 28 cases presented atypia (e.g., fibrosis and normal parenchyma),
+      and 13 cases had specimens inadequate for diagnosis.
+  notes: Includes specimens classified as atypical or inconclusive under the study definition.
+  reported_stats:
+    numerator: 49
+    denominator: 882
+    percent: 5.6
+    atypical_or_inconclusive_n: 28
+    necrosis_n: 8
+    inadequate_n: 13
+  claim_id: PMC13808961.c04
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: adenocarcinoma on final classification
+  predicate: occurs_in
+  object:
+    kind: measured_outcome
+    label: initially nondiagnostic pancreatic lesions
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: text
+  locator:
+    section: Results
+    quote: Among the 49 non-diagnostic lesions, 5 lesions were confirmed via surgical resection, 22 lesions were confirmed
+      through re-biopsy, 5 lesions were confirmed by biopsy of other sites, and 17 lesions were confirmed by clinical and
+      imaging follow-up. The final diagnoses of the 49 patients encompassed 35 cases of adenocarcinoma, 2 cases of neuroendocrine
+      tumors (NETs), 1 case of lymphoma, 2 cases of solid pseudopapillary tumor, 4 cases of metastatic carcinoma, 2 cases
+      of autoimmune pancreatitis, 1 case of intraductal papillary mucinous neoplasm, 1 case of chronic pancreatitis and 1
+      case of Langerhans cell-related condition.
+  notes: Clinical or imaging follow-up accounted for 17 confirmations. Five were surgical and the remainder were biopsy based.
+  reported_stats:
+    numerator: 35
+    denominator: 49
+    neuroendocrine_tumors: 2
+    lymphoma: 1
+    solid_pseudopapillary_tumors: 2
+    metastatic_carcinoma: 4
+    autoimmune_pancreatitis: 2
+    ipmn: 1
+    chronic_pancreatitis: 1
+    langerhans_condition: 1
+    surgery_confirmations: 5
+    repeat_biopsy_confirmations: 22
+    other_site_biopsies: 5
+    clinical_imaging_confirmations: 17
+  claim_id: PMC13808961.c05
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: initial diagnostic yield
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: solid-cystic lesion
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Image feature (%) 0.001 Solid 735 (95.5) 35 (4.5) Solid-cystic 98 (87.5) 14 (12.5)
+  notes: Unadjusted proportions among 112 solid-cystic and 770 solid lesions.
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.001
+    solid_cystic_diagnostic_n: 98
+    solid_cystic_percent: 87.5
+    solid_diagnostic_n: 735
+    solid_percent: 95.5
+  comparison:
+    type: two_group
+    comparator:
+      label: solid lesion
+  claim_id: PMC13808961.c06
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: initial diagnostic yield
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: core needle biopsy
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Forms of samples acquisition 0.000 Aspiration biopsy 414 (91.4) 39 (8.6) CNB 419 (97.7) 10 (2.3)
+  notes: Unadjusted proportions among 429 core and 453 aspiration biopsies. Printed P of 0.000 treated as below .001.
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.001
+      relation: below
+    core_diagnostic_n: 419
+    core_percent: 97.7
+    aspiration_diagnostic_n: 414
+    aspiration_percent: 91.4
+  comparison:
+    type: two_group
+    comparator:
+      label: aspiration biopsy
+  claim_id: PMC13808961.c07
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: lesion depth
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: nondiagnostic result
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Lesion depth, (mm), mean (SD) 71.4 (21.1) 83.3 (26.2) 0.000
+  notes: Depth as defined by trajectory length. Table prints P as 0.000.
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.001
+      relation: below
+    mean_mm: 83.3
+    sd_mm: 26.2
+    reference_mean_mm: 71.4
+    reference_sd_mm: 21.1
+  comparison:
+    type: two_group
+    comparator:
+      label: diagnostic result
+  claim_id: PMC13808961.c08
+  context_id: c1
+- subject:
+    kind: other
+    label: unadjusted patient and lesion factors
+    description: Sex P=.196, age .314, lesion size .790, site .191, final diagnosis .445 and access route .164.
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: nondiagnostic result
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: The diagnostic group had a higher proportion of solid lesions, more frequent use of CNB, and smaller lesion depths,
+      with all p-values < 0.05.No significant differences were found between the two groups in lesion size, lesion location,
+      access route, or final diagnosis (all p > 0.05).
+  notes: 833 diagnostic versus 49 nondiagnostic. Age and sex additionally from Table 4. Final diagnosis distinguishes neoplastic
+    from nonneoplastic.
+  reported_stats:
+    read_from_figure: true
+    age_median_years: 59
+    reference_age_median_years: 62
+    size_median_mm: 38
+    reference_size_median_mm: 37.5
+    indirect_diagnostic_percent: 92.6
+    direct_diagnostic_percent: 95.1
+  comparison:
+    type: two_group
+    comparator:
+      label: diagnostic result
+  claim_id: PMC13808961.c09
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: initial diagnostic yield
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: solid-cystic lesion
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: 'A solid-cystic presentation (OR = 0.30, 95% CI: 0.15 - 0.61, p = 0.001) and greater lesion depth (OR = 0.98, 95%
+      CI: 0.96 - 0.99, p = 0.002) were associated with a lower initial diagnostic yield.'
+  notes: Adjusted for the other variables shown in the model. No random allocation of sampling method.
+  reported_stats:
+    odds_ratio: 0.3
+    ci:
+      low: 0.15
+      high: 0.61
+      level: 95
+    p_value: 0.001
+    read_from_figure: false
+  comparison:
+    type: two_group
+    comparator:
+      label: solid lesion
+    adjusted_for:
+    - label: gender
+    - label: age
+    - label: lesion size
+    - label: site
+    - label: final diagnosis
+    - label: access route
+    - label: sample acquisition method
+    - label: lesion depth
+  claim_id: PMC13808961.c10
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: initial diagnostic yield
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: core needle biopsy
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: 'The use of CNB was associated with a higher initial diagnostic yield (OR = 3.21, 95% CI: 1.53 - 6.73, p = 0.002).'
+  notes: Adjusted for the other variables shown in the model. No random allocation of sampling method.
+  reported_stats:
+    odds_ratio: 3.21
+    ci:
+      low: 1.53
+      high: 6.73
+      level: 95
+    p_value: 0.002
+    read_from_figure: false
+  comparison:
+    type: two_group
+    comparator:
+      label: aspiration biopsy
+    adjusted_for:
+    - label: gender
+    - label: age
+    - label: lesion size
+    - label: site
+    - label: final diagnosis
+    - label: image feature
+    - label: access route
+    - label: lesion depth
+  claim_id: PMC13808961.c11
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: lesion depth
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: initial diagnostic yield
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: 'A solid-cystic presentation (OR = 0.30, 95% CI: 0.15 - 0.61, p = 0.001) and greater lesion depth (OR = 0.98, 95%
+      CI: 0.96 - 0.99, p = 0.002) were associated with a lower initial diagnostic yield.'
+  notes: Adjusted for the other variables shown in the model. Depth recorded in mm, model increment not separately specified.
+  reported_stats:
+    odds_ratio: 0.98
+    ci:
+      low: 0.96
+      high: 0.99
+      level: 95
+    p_value: 0.002
+    read_from_figure: false
+  comparison:
+    type: continuous
+    adjusted_for:
+    - label: gender
+    - label: age
+    - label: lesion size
+    - label: site
+    - label: final diagnosis
+    - label: image feature
+    - label: access route
+    - label: sample acquisition method
+  claim_id: PMC13808961.c12
+  context_id: c1
+- subject:
+    kind: other
+    label: remaining multivariable predictors
+    description: Gender OR 1.48 (0.78–2.80) P=.229, age 1.02 (0.99–1.05) .201, lesion size 1.00 (0.98–1.03) .628, site 0.71
+      (0.38–1.35) .294, final diagnosis 0.87 (0.23–3.21) .828 and access route 0.76 (0.40–1.46) .415.
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: initial diagnostic yield
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: Lesion size, site, and access route were not associated with the initial diagnostic yield (all p > 0.05), as presented
+      in Table 5.
+  notes: 95% intervals from Table 5. The table also reports the nonsignificant age, gender and final diagnosis estimates.
+    Binary reference coding is unspecified.
+  reported_stats:
+    read_from_figure: true
+    size_odds_ratio: 1.0
+    site_odds_ratio: 0.71
+    route_odds_ratio: 0.76
+  comparison:
+    type: multi_level
+    adjusted_for:
+    - label: other eight variables in Table 5 for each estimate
+  claim_id: PMC13808961.c13
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: recorded short-term complications
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: pancreatic biopsy
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: The overall complication rate was 7.3% (64/882). The most common complication was hemorrhage, which manifested
+      as perilesional or needle-track hematomas (Figure 4) in 49 patients. Other common complications included hyperamylasemia
+      and pain. Except for one major bleeding case that was treated via embolization, all the remaining cases were minor and
+      managed through observation or symptomatic treatment (such as fasting, acid suppression, inhibition of pancreatic enzymes,
+      and inhibition of pancreatic secretion).
+  notes: Through day seven or earlier discharge. One major hemorrhage required embolization. Remaining events were minor,
+    including reports of pain and hyperamylasemia without separate counts.
+  reported_stats:
+    numerator: 64
+    denominator: 882
+    percent: 7.3
+    major_bleeding_n: 1
+  claim_id: PMC13808961.c14
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: perilesional or needle-track hemorrhage
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: pancreatic biopsy
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4
+    quote: The most common complication was hemorrhage, which manifested as perilesional or needle-track hematomas (Figure
+      4) in 49 patients.
+  notes: Most frequent complication. Panels A and B illustrate the two locations. Count from narrative.
+  reported_stats:
+    hemorrhage_patients: 49
+  claim_id: PMC13808961.c15
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: short-term complications
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: indirect route
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: text
+  locator:
+    section: Results
+    quote: The complication rates of the indirect route group and the direct route group were 7.4% and 7.2%, respectively,
+      and there was no statistically significant difference between the two groups (7.4% vs 7.2%, p=0.944).
+  notes: Unadjusted comparison, limited surveillance window.
+  reported_stats:
+    indirect_percent: 7.4
+    direct_percent: 7.2
+    p_value: 0.944
+    indirect_n: 231
+    direct_n: 651
+  comparison:
+    type: two_group
+    comparator:
+      label: direct route
+  claim_id: PMC13808961.c16
+  context_id: c1
+discrepancies:
+- discrepancy_id: d1
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+      figure_or_table: Table 3
+    quote: Diagnostic accuracy 814/882 (92.3%)
+  - locator:
+      section: Results
+      figure_or_table: Table 3
+    quote: PPV 773/773 (100%) NPV 47/109 (43.1%)
+  claim_ids:
+  - PMC13808961.c01
+- discrepancy_id: d2
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+      figure_or_table: Figure 1
+    quote: The 1034 screened patients are labelled as having core biopsies.
+    read_from_figure: true
+  - locator:
+      section: Results
+    quote: Additionally, 453 (51.4%) were sampled via aspiration biopsy, and 429 (48.6%) were sampled by CNB.
+  claim_ids:
+  - PMC13808961.c01
+  - PMC13808961.c07
+  - PMC13808961.c11
+- discrepancy_id: d3
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+      figure_or_table: Table 1
+    quote: Surgery 44 (5.0) Non-surgery 738 (95.0)
+  - locator:
+      section: Results
+      figure_or_table: Table 1
+    quote: Patients demographic and clinical characteristics(N = 882).
+  claim_ids: []
+- discrepancy_id: d4
+  kind: within_paper
+  statements:
+  - locator:
+      section: Discussion
+      figure_or_table: Table 6
+    quote: (27) 420 99.3% 93.4% 8.6%
+  - locator:
+      section: Discussion
+    quote: that involved 482 patients, the overall success rate of tissue acquisition, sensitivity, specificity, and accuracy
+      of this technique were 99.3%, 93.2%, 100%, and 93.4%, respectively (27).
+  claim_ids: []

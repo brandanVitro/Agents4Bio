@@ -1,0 +1,2647 @@
+schema_version: '0.4'
+paper_id: PMC13886106
+claims:
+- subject:
+    kind: phenotype
+    label: abdominal or back pain
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: emergency presentation
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Both pain (53.5% versus 41.1%, p = 0.037) and jaundice (50.9% versus 32.9%, p = 0.002) were more common on presentation
+      in the ER, and no other differences in baseline characteristics were seen between the two settings.
+  notes: At presentation among patients who subsequently reached surgery.
+  reported_stats:
+    er: 85
+    outpatient: 65
+    er_percent: 53.5
+    outpatient_percent: 41.1
+    p_value: 0.037
+  comparison:
+    type: two_group
+    comparator:
+      kind: exposure
+      label: outpatient presentation
+  claim_id: PMC13886106.c01
+  context_id: c1
+- subject:
+    kind: phenotype
+    label: jaundice
+    id: MP:0000611
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: emergency presentation
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Both pain (53.5% versus 41.1%, p = 0.037) and jaundice (50.9% versus 32.9%, p = 0.002) were more common on presentation
+      in the ER, and no other differences in baseline characteristics were seen between the two settings.
+  notes: At presentation among patients who subsequently reached surgery.
+  reported_stats:
+    er: 81
+    outpatient: 52
+    er_percent: 50.9
+    outpatient_percent: 32.9
+    p_value: 0.002
+  comparison:
+    type: two_group
+    comparator:
+      kind: exposure
+      label: outpatient presentation
+  claim_id: PMC13886106.c02
+  context_id: c1
+- subject:
+    kind: other
+    label: social determinants at presentation
+    description: Urbanicity, insurance, area deprivation, area education and area income
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: emergency presentation
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Half initially presented in the ER; no SDoH was associated with higher odds of presentation in the ER.
+  notes: Baseline associations with setting. Other covariates are descriptive.
+  reported_stats:
+    residence_p: 1
+    insurance_p: 0.285
+    deprivation_p: 0.154
+    education_p: 0.699
+    income_p: 0.683
+  comparison:
+    type: two_group
+    comparator:
+      kind: exposure
+      label: outpatient presentation
+  claim_id: PMC13886106.c03
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: days from suspicious imaging to microscopic diagnosis
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: resected cohort
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: Among all patients, the median time from first imaging to diagnosis was 11 days (IQR 3-27 days), and from first
+      imaging to treatment 40 days (IQR 27-59 days).
+  notes: Postoperative diagnoses excluded.
+  reported_stats:
+    median: 11
+    q1: 3
+    q3: 27
+  claim_id: PMC13886106.c04
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: days from suspicious imaging to first treatment
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: resected cohort
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: Among all patients, the median time from first imaging to diagnosis was 11 days (IQR 3-27 days), and from first
+      imaging to treatment 40 days (IQR 27-59 days).
+  notes: First systemic therapy or surgery. Text estimate retained. Figure shows 41 days (IQR 28 to 61).
+  reported_stats:
+    median: 40
+    q1: 27
+    q3: 59
+  claim_id: PMC13886106.c05
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: days from suspicious imaging to microscopic diagnosis
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: outpatient presentation
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: The OUP group had slightly longer median durations of 12 days (IQR 5-28 days) from imaging to diagnosis, and 42
+      days (IQR 27-61 days) from imaging to treatment.
+  notes: Postoperative diagnoses excluded.
+  reported_stats:
+    median: 12
+    q1: 5
+    q3: 28
+  claim_id: PMC13886106.c06
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: days from suspicious imaging to first treatment
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: outpatient presentation
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: The OUP group had slightly longer median durations of 12 days (IQR 5-28 days) from imaging to diagnosis, and 42
+      days (IQR 27-61 days) from imaging to treatment.
+  notes: First systemic therapy or surgery. Text estimate retained. Figure shows 43 days (IQR 28 to 62).
+  reported_stats:
+    median: 42
+    q1: 27
+    q3: 61
+  claim_id: PMC13886106.c07
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: days from suspicious imaging to microscopic diagnosis
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: emergency presentation
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: In comparison, in the ER group, the median imaging-diagnosis interval was 9 days (IQR 2-23 days), and median imaging-treatment
+      interval 38 days (IQR 28-60 days) (Fig.
+  notes: Postoperative diagnoses excluded.
+  reported_stats:
+    median: 9
+    q1: 2
+    q3: 23
+  claim_id: PMC13886106.c08
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: days from suspicious imaging to first treatment
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: emergency presentation
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: In comparison, in the ER group, the median imaging-diagnosis interval was 9 days (IQR 2-23 days), and median imaging-treatment
+      interval 38 days (IQR 28-60 days) (Fig.
+  notes: First systemic therapy or surgery. Text estimate retained. Figure shows 39 days (IQR 28 to 61).
+  reported_stats:
+    median: 38
+    q1: 28
+    q3: 60
+  claim_id: PMC13886106.c09
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: days from imaging to diagnosis
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: outpatients by residence
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2 and Supplementary Digital Content 2
+    quote: In the outpatient setting, rural patients experienced both intervals longer compared with urban counterparts.
+  notes: Supplementary medians in order of urban, rural. No test of medians. Figure shows selected strata.
+  reported_stats:
+    read_from_figure: true
+    median_1: 10
+    median_2: 18
+  claim_id: PMC13886106.c10
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: days from imaging to treatment
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: outpatients by residence
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2 and Supplementary Digital Content 2
+    quote: In the outpatient setting, rural patients experienced both intervals longer compared with urban counterparts.
+  notes: Supplementary medians in order of urban, rural. No test of medians. Figure shows selected strata.
+  reported_stats:
+    read_from_figure: true
+    median_1: 39
+    median_2: 49
+  claim_id: PMC13886106.c11
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: days from imaging to diagnosis
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: outpatients by insurance
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2 and Supplementary Digital Content 2
+    quote: Insurance status further stratified these delays, with Medicare patients experiencing the longest imaging-to-diagnosis
+      and imaging-to-treatment.
+  notes: Supplementary medians in order of private, Medicare, Medicaid or uninsured. No test of medians. Figure shows selected
+    strata.
+  reported_stats:
+    read_from_figure: true
+    median_1: 11
+    median_2: 17
+    median_3: 12
+  claim_id: PMC13886106.c12
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: days from imaging to treatment
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: outpatients by insurance
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2 and Supplementary Digital Content 2
+    quote: Insurance status further stratified these delays, with Medicare patients experiencing the longest imaging-to-diagnosis
+      and imaging-to-treatment.
+  notes: Supplementary medians in order of private, Medicare, Medicaid or uninsured. No test of medians. Figure shows selected
+    strata.
+  reported_stats:
+    read_from_figure: true
+    median_1: 43
+    median_2: 47
+    median_3: 36
+  claim_id: PMC13886106.c13
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: days from imaging to diagnosis
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: outpatients by zip code income
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2 and Supplementary Digital Content 2
+    quote: When moving from the highest to lowest bracket for median household income, both intervals showed a general increase.
+  notes: Supplementary medians in order of above 109218 dollars, 90434–109218, 79480–90433, below 79480. No test of medians.
+    Figure shows selected strata.
+  reported_stats:
+    read_from_figure: true
+    median_1: 10.5
+    median_2: 11.5
+    median_3: 12
+    median_4: 15
+  claim_id: PMC13886106.c14
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: days from imaging to treatment
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: outpatients by zip code income
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2 and Supplementary Digital Content 2
+    quote: When moving from the highest to lowest bracket for median household income, both intervals showed a general increase.
+  notes: Supplementary medians in order of above 109218 dollars, 90434–109218, 79480–90433, below 79480. No test of medians.
+    Figure shows selected strata. Treatment labels differ from the supplement.
+  reported_stats:
+    read_from_figure: true
+    median_1: 35
+    median_2: 43
+    median_3: 37.5
+    median_4: 50
+  claim_id: PMC13886106.c15
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: days from imaging to diagnosis
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: outpatients by area college completion
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2 and Supplementary Digital Content 2
+    quote: Results using ADI and median education level were more mixed (Supplementary Digital Content 2, Fig.
+  notes: Supplementary medians in order of above 46%, 32–45%, 21–31%, below 20%. No test of medians. Figure shows selected
+    strata.
+  reported_stats:
+    read_from_figure: true
+    median_1: 11
+    median_2: 12
+    median_3: 11
+    median_4: 14
+  claim_id: PMC13886106.c16
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: days from imaging to treatment
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: outpatients by area college completion
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2 and Supplementary Digital Content 2
+    quote: Results using ADI and median education level were more mixed (Supplementary Digital Content 2, Fig.
+  notes: Supplementary medians in order of above 46%, 32–45%, 21–31%, below 20%. No test of medians. Figure shows selected
+    strata. Treatment labels differ from the supplement.
+  reported_stats:
+    read_from_figure: true
+    median_1: 36
+    median_2: 36.5
+    median_3: 45
+    median_4: 41.5
+  claim_id: PMC13886106.c17
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: days from imaging to diagnosis
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: outpatients by area deprivation index
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2 and Supplementary Digital Content 2
+    quote: Results using ADI and median education level were more mixed (Supplementary Digital Content 2, Fig.
+  notes: Supplementary medians in order of at most 44, 44–60, above 60. No test of medians. Figure shows selected strata.
+  reported_stats:
+    read_from_figure: true
+    median_1: 11
+    median_2: 17
+    median_3: 11
+  claim_id: PMC13886106.c18
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: days from imaging to treatment
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: outpatients by area deprivation index
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2 and Supplementary Digital Content 2
+    quote: Results using ADI and median education level were more mixed (Supplementary Digital Content 2, Fig.
+  notes: Supplementary medians in order of at most 44, 44–60, above 60. No test of medians. Figure shows selected strata.
+    Treatment labels differ from the supplement.
+  reported_stats:
+    read_from_figure: true
+    median_1: 38
+    median_2: 47
+    median_3: 42
+  claim_id: PMC13886106.c19
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: imaging to diagnosis interval in outpatient presentation
+  predicate: predicts
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: text
+  locator:
+    section: Results
+    quote: In the OUP group, the optimal cutoff value for imaging-to-diagnosis was 43 days (area under the curve [AUC] 0.57,
+      93% sensitivity, 24% specificity), and for imaging-to-treatment was 45 days (AUC 0.56, 61% sensitivity, 53% specificity).
+  notes: Empirical threshold for defining delay at or above this duration. Weak discrimination within the source cohort, no
+    independent validation.
+  reported_stats:
+    auc: 0.57
+    cutoff_days: 43
+    sensitivity_percent: 93
+    specificity_percent: 24
+  comparison:
+    type: continuous
+  claim_id: PMC13886106.c20
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: imaging to first treatment interval in outpatient presentation
+  predicate: predicts
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: text
+  locator:
+    section: Results
+    quote: In the OUP group, the optimal cutoff value for imaging-to-diagnosis was 43 days (area under the curve [AUC] 0.57,
+      93% sensitivity, 24% specificity), and for imaging-to-treatment was 45 days (AUC 0.56, 61% sensitivity, 53% specificity).
+  notes: Empirical threshold for defining delay at or above this duration. Weak discrimination within the source cohort, no
+    independent validation.
+  reported_stats:
+    auc: 0.56
+    cutoff_days: 45
+    sensitivity_percent: 61
+    specificity_percent: 53
+  comparison:
+    type: continuous
+  claim_id: PMC13886106.c21
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: imaging to diagnosis interval in emergency presentation
+  predicate: predicts
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: text
+  locator:
+    section: Results
+    quote: In the ER group, the optimal cutoff value for imaging-to-diagnosis was 7 days (AUC 0.57, 53% sensitivity, 62% specificity)
+      and for imaging-to-treatment was 47 days (AUC 0.57, 71% sensitivity, 48% specificity).
+  notes: Empirical threshold for defining delay at or above this duration. Weak discrimination within the source cohort, no
+    independent validation.
+  reported_stats:
+    auc: 0.57
+    cutoff_days: 7
+    sensitivity_percent: 53
+    specificity_percent: 62
+  comparison:
+    type: continuous
+  claim_id: PMC13886106.c22
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: imaging to first treatment interval in emergency presentation
+  predicate: predicts
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: text
+  locator:
+    section: Results
+    quote: In the ER group, the optimal cutoff value for imaging-to-diagnosis was 7 days (AUC 0.57, 53% sensitivity, 62% specificity)
+      and for imaging-to-treatment was 47 days (AUC 0.57, 71% sensitivity, 48% specificity).
+  notes: Empirical threshold for defining delay at or above this duration. Weak discrimination within the source cohort, no
+    independent validation.
+  reported_stats:
+    auc: 0.57
+    cutoff_days: 47
+    sensitivity_percent: 71
+    specificity_percent: 48
+  comparison:
+    type: continuous
+  claim_id: PMC13886106.c23
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: outpatient diagnosis delay of at least 43 days from imaging
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Medicare
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: 'Insurance status (reference: private) Medicare 3.39 (1.16-11.38) 3.34 (1.09-11.70)'
+  notes: Univariable. Significance assessed from reported 95% CI. Comorbidities and functional status may confound this association.
+  reported_stats:
+    odds_ratio: 3.39
+    read_from_figure: true
+    ci:
+      low: 1.16
+      high: 11.38
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: private insurance
+  claim_id: PMC13886106.c24
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: outpatient diagnosis delay of at least 43 days from imaging
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Medicare
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: 'Insurance status (reference: private) Medicare 3.39 (1.16-11.38) 3.34 (1.09-11.70)'
+  notes: Multivariable. Other terms listed in this table used as adjustment set. Significance assessed from reported 95% CI.
+    Comorbidities and functional status may confound this association.
+  reported_stats:
+    odds_ratio: 3.34
+    read_from_figure: true
+    ci:
+      low: 1.09
+      high: 11.7
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: private insurance
+    adjusted_for:
+    - label: residence
+    - label: jaundice
+    - label: nonspecific symptoms
+  claim_id: PMC13886106.c25
+  context_id: c1
+- subject:
+    kind: exposure
+    label: Medicaid or uninsured
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: outpatient diagnosis delay of at least 43 days from imaging
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Medicaid/uninsured 0.99 (0.23-3.99) 0.88 (0.20-3.70)
+  notes: Univariable. Significance assessed from reported 95% CI.
+  reported_stats:
+    odds_ratio: 0.99
+    read_from_figure: true
+    ci:
+      low: 0.23
+      high: 3.99
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: private insurance
+  claim_id: PMC13886106.c26
+  context_id: c1
+- subject:
+    kind: exposure
+    label: Medicaid or uninsured
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: outpatient diagnosis delay of at least 43 days from imaging
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Medicaid/uninsured 0.99 (0.23-3.99) 0.88 (0.20-3.70)
+  notes: Multivariable. Other terms listed in this table used as adjustment set. Significance assessed from reported 95% CI.
+  reported_stats:
+    odds_ratio: 0.88
+    read_from_figure: true
+    ci:
+      low: 0.2
+      high: 3.7
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: private insurance
+    adjusted_for:
+    - label: residence
+    - label: jaundice
+    - label: nonspecific symptoms
+  claim_id: PMC13886106.c27
+  context_id: c1
+- subject:
+    kind: exposure
+    label: rural
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: outpatient diagnosis delay of at least 43 days from imaging
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: 'Residence (reference: urban) Rural 2.15 (0.86-5.50) 1.94 (0.73-5.24)'
+  notes: Univariable. Significance assessed from reported 95% CI.
+  reported_stats:
+    odds_ratio: 2.15
+    read_from_figure: true
+    ci:
+      low: 0.86
+      high: 5.5
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: urban
+  claim_id: PMC13886106.c28
+  context_id: c1
+- subject:
+    kind: exposure
+    label: rural
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: outpatient diagnosis delay of at least 43 days from imaging
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: 'Residence (reference: urban) Rural 2.15 (0.86-5.50) 1.94 (0.73-5.24)'
+  notes: Multivariable. Other terms listed in this table used as adjustment set. Significance assessed from reported 95% CI.
+  reported_stats:
+    odds_ratio: 1.94
+    read_from_figure: true
+    ci:
+      low: 0.73
+      high: 5.24
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: urban
+    adjusted_for:
+    - label: insurance
+    - label: jaundice
+    - label: nonspecific symptoms
+  claim_id: PMC13886106.c29
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: outpatient diagnosis delay of at least 43 days from imaging
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: jaundice
+    id: MP:0000611
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: 'Symptoms (reference: absent) Jaundice 0.16 (0.03-0.59) 0.18 (0.03-0.70)'
+  notes: Univariable. Significance assessed from reported 95% CI.
+  reported_stats:
+    odds_ratio: 0.16
+    read_from_figure: true
+    ci:
+      low: 0.03
+      high: 0.59
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: absent
+  claim_id: PMC13886106.c30
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: outpatient diagnosis delay of at least 43 days from imaging
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: jaundice
+    id: MP:0000611
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: 'Symptoms (reference: absent) Jaundice 0.16 (0.03-0.59) 0.18 (0.03-0.70)'
+  notes: Multivariable. Other terms listed in this table used as adjustment set. Significance assessed from reported 95% CI.
+  reported_stats:
+    odds_ratio: 0.18
+    read_from_figure: true
+    ci:
+      low: 0.03
+      high: 0.7
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: absent
+    adjusted_for:
+    - label: insurance
+    - label: residence
+    - label: nonspecific symptoms
+  claim_id: PMC13886106.c31
+  context_id: c1
+- subject:
+    kind: phenotype
+    label: nonspecific symptoms
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: outpatient diagnosis delay of at least 43 days from imaging
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Nonspecific 0.37 (0.10-1.07) 0.51 (0.13-1.60)
+  notes: Univariable. Significance assessed from reported 95% CI.
+  reported_stats:
+    odds_ratio: 0.37
+    read_from_figure: true
+    ci:
+      low: 0.1
+      high: 1.07
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: absent
+  claim_id: PMC13886106.c32
+  context_id: c1
+- subject:
+    kind: phenotype
+    label: nonspecific symptoms
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: outpatient diagnosis delay of at least 43 days from imaging
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Nonspecific 0.37 (0.10-1.07) 0.51 (0.13-1.60)
+  notes: Multivariable. Other terms listed in this table used as adjustment set. Significance assessed from reported 95% CI.
+  reported_stats:
+    odds_ratio: 0.51
+    read_from_figure: true
+    ci:
+      low: 0.13
+      high: 1.6
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: absent
+    adjusted_for:
+    - label: insurance
+    - label: residence
+    - label: jaundice
+  claim_id: PMC13886106.c33
+  context_id: c1
+- subject:
+    kind: exposure
+    label: stage III
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: outpatient treatment delay of at least 45 days from imaging
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: 'Clinical stage (reference: I/II) III 0.35 (0.08-1.21) 0.24 (0.05-1.10)'
+  notes: Univariable. Significance assessed from reported 95% CI.
+  reported_stats:
+    odds_ratio: 0.35
+    read_from_figure: true
+    ci:
+      low: 0.08
+      high: 1.21
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: I or II
+  claim_id: PMC13886106.c34
+  context_id: c1
+- subject:
+    kind: exposure
+    label: stage III
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: outpatient treatment delay of at least 45 days from imaging
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: 'Clinical stage (reference: I/II) III 0.35 (0.08-1.21) 0.24 (0.05-1.10)'
+  notes: Multivariable. Other terms listed in this table used as adjustment set. Significance assessed from reported 95% CI.
+  reported_stats:
+    odds_ratio: 0.24
+    read_from_figure: true
+    ci:
+      low: 0.05
+      high: 1.1
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: I or II
+    adjusted_for:
+    - label: zip code median household income
+    - label: residence
+    - label: abdominal or back pain
+    - label: jaundice
+    - label: nonspecific symptoms
+  claim_id: PMC13886106.c35
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: outpatient treatment delay of at least 45 days from imaging
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: zip code median household income $79480–90433
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: 'Median household income for zip code ($) (reference: < 79,480) 79,480-90,433 0.33 (0.12-0.84) 0.17 (0.05-0.57)'
+  notes: Univariable. Area proxy only. Significance assessed from reported 95% CI.
+  reported_stats:
+    odds_ratio: 0.33
+    read_from_figure: true
+    ci:
+      low: 0.12
+      high: 0.84
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: below $79480
+  claim_id: PMC13886106.c36
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: outpatient treatment delay of at least 45 days from imaging
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: zip code median household income $79480–90433
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: 'Median household income for zip code ($) (reference: < 79,480) 79,480-90,433 0.33 (0.12-0.84) 0.17 (0.05-0.57)'
+  notes: Multivariable. Other terms listed in this table used as adjustment set. Area proxy only. Significance assessed from
+    reported 95% CI. Discussion reports up to 84% lower odds whereas adjusted OR here is 0.17.
+  reported_stats:
+    odds_ratio: 0.17
+    read_from_figure: true
+    ci:
+      low: 0.05
+      high: 0.57
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: below $79480
+    adjusted_for:
+    - label: stage
+    - label: residence
+    - label: abdominal or back pain
+    - label: jaundice
+    - label: nonspecific symptoms
+  claim_id: PMC13886106.c37
+  context_id: c1
+- subject:
+    kind: exposure
+    label: zip code median household income $90434–109218
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: outpatient treatment delay of at least 45 days from imaging
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: 90,434-109,218 0.44 (0.17-1.11) 0.32 (0.10-1.06)
+  notes: Univariable. Area proxy only. Significance assessed from reported 95% CI.
+  reported_stats:
+    odds_ratio: 0.44
+    read_from_figure: true
+    ci:
+      low: 0.17
+      high: 1.11
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: below $79480
+  claim_id: PMC13886106.c38
+  context_id: c1
+- subject:
+    kind: exposure
+    label: zip code median household income $90434–109218
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: outpatient treatment delay of at least 45 days from imaging
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: 90,434-109,218 0.44 (0.17-1.11) 0.32 (0.10-1.06)
+  notes: Multivariable. Other terms listed in this table used as adjustment set. Area proxy only. Significance assessed from
+    reported 95% CI.
+  reported_stats:
+    odds_ratio: 0.32
+    read_from_figure: true
+    ci:
+      low: 0.1
+      high: 1.06
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: below $79480
+    adjusted_for:
+    - label: stage
+    - label: residence
+    - label: abdominal or back pain
+    - label: jaundice
+    - label: nonspecific symptoms
+  claim_id: PMC13886106.c39
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: outpatient treatment delay of at least 45 days from imaging
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: zip code median household income above $109218
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: '> 109,218 0.36 (0.14-0.89) 0.25 (0.07-0.87)'
+  notes: Univariable. Area proxy only. Significance assessed from reported 95% CI.
+  reported_stats:
+    odds_ratio: 0.36
+    read_from_figure: true
+    ci:
+      low: 0.14
+      high: 0.89
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: below $79480
+  claim_id: PMC13886106.c40
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: outpatient treatment delay of at least 45 days from imaging
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: zip code median household income above $109218
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: '> 109,218 0.36 (0.14-0.89) 0.25 (0.07-0.87)'
+  notes: Multivariable. Other terms listed in this table used as adjustment set. Area proxy only. Significance assessed from
+    reported 95% CI.
+  reported_stats:
+    odds_ratio: 0.25
+    read_from_figure: true
+    ci:
+      low: 0.07
+      high: 0.87
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: below $79480
+    adjusted_for:
+    - label: stage
+    - label: residence
+    - label: abdominal or back pain
+    - label: jaundice
+    - label: nonspecific symptoms
+  claim_id: PMC13886106.c41
+  context_id: c1
+- subject:
+    kind: exposure
+    label: rural
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: outpatient treatment delay of at least 45 days from imaging
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: 'Residence (reference: urban) Rural 1.80 (0.94-3.51) 1.20 (0.44-3.26)'
+  notes: Univariable. Significance assessed from reported 95% CI.
+  reported_stats:
+    odds_ratio: 1.8
+    read_from_figure: true
+    ci:
+      low: 0.94
+      high: 3.51
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: urban
+  claim_id: PMC13886106.c42
+  context_id: c1
+- subject:
+    kind: exposure
+    label: rural
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: outpatient treatment delay of at least 45 days from imaging
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: 'Residence (reference: urban) Rural 1.80 (0.94-3.51) 1.20 (0.44-3.26)'
+  notes: Multivariable. Other terms listed in this table used as adjustment set. Significance assessed from reported 95% CI.
+  reported_stats:
+    odds_ratio: 1.2
+    read_from_figure: true
+    ci:
+      low: 0.44
+      high: 3.26
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: urban
+    adjusted_for:
+    - label: stage
+    - label: zip code median household income
+    - label: abdominal or back pain
+    - label: jaundice
+    - label: nonspecific symptoms
+  claim_id: PMC13886106.c43
+  context_id: c1
+- subject:
+    kind: phenotype
+    label: abdominal or back pain
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: outpatient treatment delay of at least 45 days from imaging
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: 'Symptoms (reference: absent) Abdominal/back pain 0.62 (0.32-1.18) 0.71 (0.30-1.67)'
+  notes: Univariable. Significance assessed from reported 95% CI.
+  reported_stats:
+    odds_ratio: 0.62
+    read_from_figure: true
+    ci:
+      low: 0.32
+      high: 1.18
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: absent
+  claim_id: PMC13886106.c44
+  context_id: c1
+- subject:
+    kind: phenotype
+    label: abdominal or back pain
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: outpatient treatment delay of at least 45 days from imaging
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: 'Symptoms (reference: absent) Abdominal/back pain 0.62 (0.32-1.18) 0.71 (0.30-1.67)'
+  notes: Multivariable. Other terms listed in this table used as adjustment set. Significance assessed from reported 95% CI.
+  reported_stats:
+    odds_ratio: 0.71
+    read_from_figure: true
+    ci:
+      low: 0.3
+      high: 1.67
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: absent
+    adjusted_for:
+    - label: stage
+    - label: zip code median household income
+    - label: residence
+    - label: jaundice
+    - label: nonspecific symptoms
+  claim_id: PMC13886106.c45
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: outpatient treatment delay of at least 45 days from imaging
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: jaundice
+    id: MP:0000611
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Jaundice 0.23 (0.11-0.48) 0.24 (0.09-0.60)
+  notes: Univariable. Significance assessed from reported 95% CI.
+  reported_stats:
+    odds_ratio: 0.23
+    read_from_figure: true
+    ci:
+      low: 0.11
+      high: 0.48
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: absent
+  claim_id: PMC13886106.c46
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: outpatient treatment delay of at least 45 days from imaging
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: jaundice
+    id: MP:0000611
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Jaundice 0.23 (0.11-0.48) 0.24 (0.09-0.60)
+  notes: Multivariable. Other terms listed in this table used as adjustment set. Significance assessed from reported 95% CI.
+  reported_stats:
+    odds_ratio: 0.24
+    read_from_figure: true
+    ci:
+      low: 0.09
+      high: 0.6
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: absent
+    adjusted_for:
+    - label: stage
+    - label: zip code median household income
+    - label: residence
+    - label: abdominal or back pain
+    - label: nonspecific symptoms
+  claim_id: PMC13886106.c47
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: outpatient treatment delay of at least 45 days from imaging
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: nonspecific symptoms
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Nonspecific 0.29 (0.14-0.60) 0.33 (0.13-0.83)
+  notes: Univariable. Significance assessed from reported 95% CI.
+  reported_stats:
+    odds_ratio: 0.29
+    read_from_figure: true
+    ci:
+      low: 0.14
+      high: 0.6
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: absent
+  claim_id: PMC13886106.c48
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: outpatient treatment delay of at least 45 days from imaging
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: nonspecific symptoms
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Nonspecific 0.29 (0.14-0.60) 0.33 (0.13-0.83)
+  notes: Multivariable. Other terms listed in this table used as adjustment set. Significance assessed from reported 95% CI.
+  reported_stats:
+    odds_ratio: 0.33
+    read_from_figure: true
+    ci:
+      low: 0.13
+      high: 0.83
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: absent
+    adjusted_for:
+    - label: stage
+    - label: zip code median household income
+    - label: residence
+    - label: abdominal or back pain
+    - label: jaundice
+  claim_id: PMC13886106.c49
+  context_id: c1
+- subject:
+    kind: exposure
+    label: stage III
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: emergency diagnosis delay of at least 7 days from imaging
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e6
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 'Clinical stage (reference: I/II) III 0.50 (0.17-1.38) 0.40 (0.11-1.36)'
+  notes: Univariable. Significance assessed from reported 95% CI.
+  reported_stats:
+    odds_ratio: 0.5
+    read_from_figure: true
+    ci:
+      low: 0.17
+      high: 1.38
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: I or II
+  claim_id: PMC13886106.c50
+  context_id: c1
+- subject:
+    kind: exposure
+    label: stage III
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: emergency diagnosis delay of at least 7 days from imaging
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e6
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 'Clinical stage (reference: I/II) III 0.50 (0.17-1.38) 0.40 (0.11-1.36)'
+  notes: Multivariable. Other terms listed in this table used as adjustment set. Significance assessed from reported 95% CI.
+  reported_stats:
+    odds_ratio: 0.4
+    read_from_figure: true
+    ci:
+      low: 0.11
+      high: 1.36
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: I or II
+    adjusted_for:
+    - label: zip code college completion
+    - label: jaundice
+    - label: weight loss
+    - label: post-ERCP hospitalization
+  claim_id: PMC13886106.c51
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: emergency diagnosis delay of at least 7 days from imaging
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: zip code college completion 22–26%
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e6
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 'Percentage likelihood of college degree or higher (reference: < 21) 22-26 0.36 (0.13-0.95) 0.27 (0.07-0.88)'
+  notes: Univariable. Area proxy only. Significance assessed from reported 95% CI.
+  reported_stats:
+    odds_ratio: 0.36
+    read_from_figure: true
+    ci:
+      low: 0.13
+      high: 0.95
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: below 21%
+  claim_id: PMC13886106.c52
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: emergency diagnosis delay of at least 7 days from imaging
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: zip code college completion 22–26%
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e6
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 'Percentage likelihood of college degree or higher (reference: < 21) 22-26 0.36 (0.13-0.95) 0.27 (0.07-0.88)'
+  notes: Multivariable. Other terms listed in this table used as adjustment set. Area proxy only. Significance assessed from
+    reported 95% CI.
+  reported_stats:
+    odds_ratio: 0.27
+    read_from_figure: true
+    ci:
+      low: 0.07
+      high: 0.88
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: below 21%
+    adjusted_for:
+    - label: stage
+    - label: jaundice
+    - label: weight loss
+    - label: post-ERCP hospitalization
+  claim_id: PMC13886106.c53
+  context_id: c1
+- subject:
+    kind: exposure
+    label: zip code college completion 27–44%
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: emergency diagnosis delay of at least 7 days from imaging
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e6
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 27-44 0.52 (0.19-1.39) 0.59 (0.17-1.94)
+  notes: Univariable. Area proxy only. Significance assessed from reported 95% CI.
+  reported_stats:
+    odds_ratio: 0.52
+    read_from_figure: true
+    ci:
+      low: 0.19
+      high: 1.39
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: below 21%
+  claim_id: PMC13886106.c54
+  context_id: c1
+- subject:
+    kind: exposure
+    label: zip code college completion 27–44%
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: emergency diagnosis delay of at least 7 days from imaging
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e6
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 27-44 0.52 (0.19-1.39) 0.59 (0.17-1.94)
+  notes: Multivariable. Other terms listed in this table used as adjustment set. Area proxy only. Significance assessed from
+    reported 95% CI.
+  reported_stats:
+    odds_ratio: 0.59
+    read_from_figure: true
+    ci:
+      low: 0.17
+      high: 1.94
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: below 21%
+    adjusted_for:
+    - label: stage
+    - label: jaundice
+    - label: weight loss
+    - label: post-ERCP hospitalization
+  claim_id: PMC13886106.c55
+  context_id: c1
+- subject:
+    kind: exposure
+    label: zip code college completion above 44%
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: emergency diagnosis delay of at least 7 days from imaging
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e6
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: '> 44 0.73 (0.26-2.01) 0.85 (0.25-2.85)'
+  notes: Univariable. Area proxy only. Significance assessed from reported 95% CI.
+  reported_stats:
+    odds_ratio: 0.73
+    read_from_figure: true
+    ci:
+      low: 0.26
+      high: 2.01
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: below 21%
+  claim_id: PMC13886106.c56
+  context_id: c1
+- subject:
+    kind: exposure
+    label: zip code college completion above 44%
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: emergency diagnosis delay of at least 7 days from imaging
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e6
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: '> 44 0.73 (0.26-2.01) 0.85 (0.25-2.85)'
+  notes: Multivariable. Other terms listed in this table used as adjustment set. Area proxy only. Significance assessed from
+    reported 95% CI.
+  reported_stats:
+    odds_ratio: 0.85
+    read_from_figure: true
+    ci:
+      low: 0.25
+      high: 2.85
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: below 21%
+    adjusted_for:
+    - label: stage
+    - label: jaundice
+    - label: weight loss
+    - label: post-ERCP hospitalization
+  claim_id: PMC13886106.c57
+  context_id: c1
+- subject:
+    kind: phenotype
+    label: jaundice
+    id: MP:0000611
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: emergency diagnosis delay of at least 7 days from imaging
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e6
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 'Symptoms (reference: absent) Jaundice 0.58 (0.30-1.12) 0.62 (0.26-1.45)'
+  notes: Univariable. Significance assessed from reported 95% CI.
+  reported_stats:
+    odds_ratio: 0.58
+    read_from_figure: true
+    ci:
+      low: 0.3
+      high: 1.12
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: absent
+  claim_id: PMC13886106.c58
+  context_id: c1
+- subject:
+    kind: phenotype
+    label: jaundice
+    id: MP:0000611
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: emergency diagnosis delay of at least 7 days from imaging
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e6
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 'Symptoms (reference: absent) Jaundice 0.58 (0.30-1.12) 0.62 (0.26-1.45)'
+  notes: Multivariable. Other terms listed in this table used as adjustment set. Significance assessed from reported 95% CI.
+  reported_stats:
+    odds_ratio: 0.62
+    read_from_figure: true
+    ci:
+      low: 0.26
+      high: 1.45
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: absent
+    adjusted_for:
+    - label: stage
+    - label: zip code college completion
+    - label: weight loss
+    - label: post-ERCP hospitalization
+  claim_id: PMC13886106.c59
+  context_id: c1
+- subject:
+    kind: phenotype
+    label: weight loss
+    id: MP:0001263
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: emergency diagnosis delay of at least 7 days from imaging
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e6
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Weight loss 0.52 (0.25-1.09) 0.37 (0.14-0.95)
+  notes: Univariable. Significance assessed from reported 95% CI.
+  reported_stats:
+    odds_ratio: 0.52
+    read_from_figure: true
+    ci:
+      low: 0.25
+      high: 1.09
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: absent
+  claim_id: PMC13886106.c60
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: emergency diagnosis delay of at least 7 days from imaging
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: weight loss
+    id: MP:0001263
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e6
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Weight loss 0.52 (0.25-1.09) 0.37 (0.14-0.95)
+  notes: Multivariable. Other terms listed in this table used as adjustment set. Significance assessed from reported 95% CI.
+  reported_stats:
+    odds_ratio: 0.37
+    read_from_figure: true
+    ci:
+      low: 0.14
+      high: 0.95
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: absent
+    adjusted_for:
+    - label: stage
+    - label: zip code college completion
+    - label: jaundice
+    - label: post-ERCP hospitalization
+  claim_id: PMC13886106.c61
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: emergency diagnosis delay of at least 7 days from imaging
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: post-ERCP hospitalization
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e6
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 'Presence of post-ERCP hospitalization (reference: no) Yes 3.74 (1.41-11.83) 10.89 (2.62 to > 20)'
+  notes: Univariable. Significance assessed from reported 95% CI.
+  reported_stats:
+    odds_ratio: 3.74
+    read_from_figure: true
+    ci:
+      low: 1.41
+      high: 11.83
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: no hospitalization
+  claim_id: PMC13886106.c62
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: emergency diagnosis delay of at least 7 days from imaging
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: post-ERCP hospitalization
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e6
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 'Presence of post-ERCP hospitalization (reference: no) Yes 3.74 (1.41-11.83) 10.89 (2.62 to > 20)'
+  notes: Multivariable. Other terms listed in this table used as adjustment set. Significance assessed from reported 95% CI.
+    Upper confidence bound reported only as greater than 20.
+  reported_stats:
+    odds_ratio: 10.89
+    read_from_figure: true
+    ci95_low: 2.62
+    ci95_upper_exceeds: 20
+  comparison:
+    type: two_group
+    comparator:
+      label: no hospitalization
+    adjusted_for:
+    - label: stage
+    - label: zip code college completion
+    - label: jaundice
+    - label: weight loss
+  claim_id: PMC13886106.c63
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: emergency treatment delay of at least 47 days from imaging
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: zip code college completion 22–26%
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e7
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 'Percentage likelihood of college degree or higher (reference: < 21) 22-26 0.34 (0.13-0.88) 0.33 (0.12-0.89)'
+  notes: Univariable. Area proxy only. Significance assessed from reported 95% CI.
+  reported_stats:
+    odds_ratio: 0.34
+    read_from_figure: true
+    ci:
+      low: 0.13
+      high: 0.88
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: below 21%
+  claim_id: PMC13886106.c64
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: emergency treatment delay of at least 47 days from imaging
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: zip code college completion 22–26%
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e7
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 'Percentage likelihood of college degree or higher (reference: < 21) 22-26 0.34 (0.13-0.88) 0.33 (0.12-0.89)'
+  notes: Multivariable. Other terms listed in this table used as adjustment set. Area proxy only. Significance assessed from
+    reported 95% CI.
+  reported_stats:
+    odds_ratio: 0.33
+    read_from_figure: true
+    ci:
+      low: 0.12
+      high: 0.89
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: below 21%
+    adjusted_for:
+    - label: weight loss
+    - label: post-ERCP hospitalization
+  claim_id: PMC13886106.c65
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: emergency treatment delay of at least 47 days from imaging
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: zip code college completion 27–44%
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e7
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 27-44 0.29 (0.10-0.75) 0.33 (0.11-0.91)
+  notes: Univariable. Area proxy only. Significance assessed from reported 95% CI.
+  reported_stats:
+    odds_ratio: 0.29
+    read_from_figure: true
+    ci:
+      low: 0.1
+      high: 0.75
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: below 21%
+  claim_id: PMC13886106.c66
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: emergency treatment delay of at least 47 days from imaging
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: zip code college completion 27–44%
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e7
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 27-44 0.29 (0.10-0.75) 0.33 (0.11-0.91)
+  notes: Multivariable. Other terms listed in this table used as adjustment set. Area proxy only. Significance assessed from
+    reported 95% CI.
+  reported_stats:
+    odds_ratio: 0.33
+    read_from_figure: true
+    ci:
+      low: 0.11
+      high: 0.91
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: below 21%
+    adjusted_for:
+    - label: weight loss
+    - label: post-ERCP hospitalization
+  claim_id: PMC13886106.c67
+  context_id: c1
+- subject:
+    kind: exposure
+    label: zip code college completion above 44%
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: emergency treatment delay of at least 47 days from imaging
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e7
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: '> 44 0.60 (0.23-1.53) 0.76 (0.28-2.02)'
+  notes: Univariable. Area proxy only. Significance assessed from reported 95% CI.
+  reported_stats:
+    odds_ratio: 0.6
+    read_from_figure: true
+    ci:
+      low: 0.23
+      high: 1.53
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: below 21%
+  claim_id: PMC13886106.c68
+  context_id: c1
+- subject:
+    kind: exposure
+    label: zip code college completion above 44%
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: emergency treatment delay of at least 47 days from imaging
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e7
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: '> 44 0.60 (0.23-1.53) 0.76 (0.28-2.02)'
+  notes: Multivariable. Other terms listed in this table used as adjustment set. Area proxy only. Significance assessed from
+    reported 95% CI.
+  reported_stats:
+    odds_ratio: 0.76
+    read_from_figure: true
+    ci:
+      low: 0.28
+      high: 2.02
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: below 21%
+    adjusted_for:
+    - label: weight loss
+    - label: post-ERCP hospitalization
+  claim_id: PMC13886106.c69
+  context_id: c1
+- subject:
+    kind: phenotype
+    label: weight loss
+    id: MP:0001263
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: emergency treatment delay of at least 47 days from imaging
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e7
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 'Symptoms (reference: absent Weight loss 0.49 (0.22-1.04) 0.57 (0.23-1.34)'
+  notes: Univariable. Significance assessed from reported 95% CI.
+  reported_stats:
+    odds_ratio: 0.49
+    read_from_figure: true
+    ci:
+      low: 0.22
+      high: 1.04
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: absent
+  claim_id: PMC13886106.c70
+  context_id: c1
+- subject:
+    kind: phenotype
+    label: weight loss
+    id: MP:0001263
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: emergency treatment delay of at least 47 days from imaging
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e7
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 'Symptoms (reference: absent Weight loss 0.49 (0.22-1.04) 0.57 (0.23-1.34)'
+  notes: Multivariable. Other terms listed in this table used as adjustment set. Significance assessed from reported 95% CI.
+  reported_stats:
+    odds_ratio: 0.57
+    read_from_figure: true
+    ci:
+      low: 0.23
+      high: 1.34
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: absent
+    adjusted_for:
+    - label: zip code college completion
+    - label: post-ERCP hospitalization
+  claim_id: PMC13886106.c71
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: emergency treatment delay of at least 47 days from imaging
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: post-ERCP hospitalization
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e7
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 'Presence of post-ERCP hospitalization (reference: no) Yes 3.85 (1.65-9.59) 4.45 (1.72-12.52)'
+  notes: Univariable. Significance assessed from reported 95% CI.
+  reported_stats:
+    odds_ratio: 3.85
+    read_from_figure: true
+    ci:
+      low: 1.65
+      high: 9.59
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: no hospitalization
+  claim_id: PMC13886106.c72
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: emergency treatment delay of at least 47 days from imaging
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: post-ERCP hospitalization
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e7
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 'Presence of post-ERCP hospitalization (reference: no) Yes 3.85 (1.65-9.59) 4.45 (1.72-12.52)'
+  notes: Multivariable. Other terms listed in this table used as adjustment set. Significance assessed from reported 95% CI.
+  reported_stats:
+    odds_ratio: 4.45
+    read_from_figure: true
+    ci:
+      low: 1.72
+      high: 12.52
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: no hospitalization
+    adjusted_for:
+    - label: zip code college completion
+    - label: weight loss
+  claim_id: PMC13886106.c73
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: outpatient treatment delay of at least 45 days from imaging
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: jaundice
+    id: MP:0000611
+  direction: decrease
+  significance: not_reported
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e8
+  rests_on: text
+  locator:
+    section: Results
+    quote: In a sensitivity analysis that included ADI in the model in place of median household income, the presence of jaundice
+      and nonspecific symptoms (versus absence) remained associated with lower odds of delayed imaging to treatment in the
+      outpatient setting (Supplementary Digital Content 3).Table 2Associations between sociodemographic and clinical characteristics
+      and time between first imaging and diagnosis and first imaging and treatment initiation for patients who first presented
+      in the outpatient setting (n = 158)VariableCategoryUnivariable OR (95% CI)Multivariable OR (95% CI)Imaging-diagnosis
+      (n = 144).
+  notes: Sensitivity model replacing income with ADI per Results. Supplementary Digital Content 3 missing from the supplied
+    DOCX. Exact estimates and tests unavailable. Multiple imputation described as broadly consistent without supporting files
+    4 and 5.
+  comparison:
+    type: two_group
+    comparator:
+      label: absent
+    adjusted_for:
+    - label: area deprivation index
+    - label: clinical stage
+    - label: residence
+    - label: abdominal or back pain
+    - label: nonspecific symptoms
+  claim_id: PMC13886106.c74
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: outpatient treatment delay of at least 45 days from imaging
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: nonspecific symptoms
+  direction: decrease
+  significance: not_reported
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e8
+  rests_on: text
+  locator:
+    section: Results
+    quote: In a sensitivity analysis that included ADI in the model in place of median household income, the presence of jaundice
+      and nonspecific symptoms (versus absence) remained associated with lower odds of delayed imaging to treatment in the
+      outpatient setting (Supplementary Digital Content 3).Table 2Associations between sociodemographic and clinical characteristics
+      and time between first imaging and diagnosis and first imaging and treatment initiation for patients who first presented
+      in the outpatient setting (n = 158)VariableCategoryUnivariable OR (95% CI)Multivariable OR (95% CI)Imaging-diagnosis
+      (n = 144).
+  notes: Sensitivity model replacing income with ADI per Results. Supplementary Digital Content 3 missing from the supplied
+    DOCX. Exact estimates and tests unavailable. Multiple imputation described as broadly consistent without supporting files
+    4 and 5.
+  comparison:
+    type: two_group
+    comparator:
+      label: absent
+    adjusted_for:
+    - label: area deprivation index
+    - label: clinical stage
+    - label: residence
+    - label: abdominal or back pain
+    - label: jaundice
+  claim_id: PMC13886106.c75
+  context_id: c1
+discrepancies:
+- discrepancy_id: d1
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: A total of 317 patients met inclusion criteria and were included in the analysis (Supplementary Digital Content
+      1).
+  - locator:
+      section: Results
+      figure_or_table: Supplementary Digital Content 1
+    quote: The diagram ends at 316 after 35 exclusions from 351.
+    read_from_figure: true
+  claim_ids: []
+- discrepancy_id: d2
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: Most patients had early stage (I/II) disease (n = 248).
+  - locator:
+      section: Results
+      figure_or_table: Table 1
+    quote: Clinical stage Stage I/II 249 (88.0) 131 (91.0) 118 (84.9) 0.158
+  claim_ids: []
+- discrepancy_id: d3
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: The median age was 67 years (IQR 61-72 years), 42.3% patients were female, and 94.9% self-identified as non-Hispanic
+      white.
+  - locator:
+      section: Results
+      figure_or_table: Table 1
+    quote: Age ≥ 65 133 (42.0) 63 (39.9) 70 (44.0) 0.525 < 65 184 (58.0) 95 (60.1) 89 (56.0)
+  claim_ids: []
+- discrepancy_id: d4
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: Among all patients, the median time from first imaging to diagnosis was 11 days (IQR 3-27 days), and from first
+      imaging to treatment 40 days (IQR 27-59 days).
+  - locator:
+      section: Results
+      figure_or_table: Figure 1
+    quote: Treatment panel for resected cohort reads 41 days (IQR 28 to 61).
+    read_from_figure: true
+  claim_ids:
+  - PMC13886106.c05
+- discrepancy_id: d5
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: The OUP group had slightly longer median durations of 12 days (IQR 5-28 days) from imaging to diagnosis, and 42
+      days (IQR 27-61 days) from imaging to treatment.
+  - locator:
+      section: Results
+      figure_or_table: Figure 1
+    quote: Treatment panel for outpatient presentation reads 43 days (IQR 28 to 62).
+    read_from_figure: true
+  claim_ids:
+  - PMC13886106.c07
+- discrepancy_id: d6
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: In comparison, in the ER group, the median imaging-diagnosis interval was 9 days (IQR 2-23 days), and median imaging-treatment
+      interval 38 days (IQR 28-60 days) (Fig.
+  - locator:
+      section: Results
+      figure_or_table: Figure 1
+    quote: Treatment panel for emergency presentation reads 39 days (IQR 28 to 61).
+    read_from_figure: true
+  claim_ids:
+  - PMC13886106.c09
+- discrepancy_id: d7
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+      figure_or_table: Figure 2
+    quote: Treatment medians at income extremes 36 and 41.5 and education extremes 39 and 49. Low ADI upper quartile 50.
+    read_from_figure: true
+  - locator:
+      section: Results
+      figure_or_table: Supplementary Digital Content 2
+    quote: Income extremes 35 and 50, education extremes 36 and 41.5. Low ADI upper quartile 52.
+    read_from_figure: true
+  claim_ids:
+  - PMC13886106.c15
+  - PMC13886106.c17
+  - PMC13886106.c19
+- discrepancy_id: d8
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+      figure_or_table: Table 2
+    quote: 'Median household income for zip code ($) (reference: < 79,480) 79,480-90,433 0.33 (0.12-0.84) 0.17 (0.05-0.57)'
+  - locator:
+      section: Discussion
+    quote: In the outpatient setting, Medicare patients were more than three times more likely to have delayed imaging-to-diagnosis
+      compared with privately insured patients, and patients with higher median income were up to 84% less likely to experience
+      delayed imaging-to-treatment compared with the lowest income quartile.
+  claim_ids:
+  - PMC13886106.c37

@@ -1,0 +1,2932 @@
+schema_version: '0.4'
+paper_id: PMC13889591
+claims:
+- subject:
+    kind: measured_outcome
+    label: death from any cause during follow-up
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: pancreatic cancer
+    id: MONDO:0009831
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: In this study, a total of 1,538 patients with pancreatic cancer and T2DM were included, of whom 691 (44.93%) were
+      female and 1,204 (78.28%) died during follow-up.
+  notes: Diagnosis to death or censoring by December 2020. Linkage includes deaths outside public hospitals. Random split
+    had differences in stroke and antihypertensive use.
+  reported_stats:
+    numerator: 1204
+    denominator: 1538
+    percent: 78.28
+    mean_observed_months: 21.58
+    sd_months: 46.8
+    training_deaths: 838
+    test_deaths: 366
+  claim_id: PMC13889591.c01
+  context_id: c1
+- subject:
+    kind: phenotype
+    label: age
+    id: EFO:0000246
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2 and Table 2
+    quote: Age at cancer diagnosis (≤ 50 years) 222.35 Age at cancer diagnosis (51-74 years) 7.41 Age at cancer diagnosis
+      (≥ 75 years) 1.11
+  notes: Global log-rank across age at diagnosis groups. The unusually long median at age ≤50 is as tabulated and the curve
+    stays above half well beyond 200 months.
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.001
+      relation: below
+    median_months_at_most_50_years: 222.35
+    median_months_51_to_74_years: 7.41
+    median_months_at_least_75_years: 1.11
+  comparison:
+    type: multi_level
+  claim_id: PMC13889591.c02
+  context_id: c1
+- subject:
+    kind: exposure
+    label: BMI ≥24 kg/m²
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2 and Table 2
+    quote: BMI (< 24 kg/m2) 5.18 BMI (≥ 24 kg/m2) 2.98
+  notes: Unadjusted medians in Table 2 with log-rank test from Figure 2. Direction describes medians, as late curves sometimes
+    cross.
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.001
+      relation: below
+    median_months: 2.98
+    reference_median_months: 5.18
+  comparison:
+    type: survival
+    comparator:
+      label: BMI <24 kg/m²
+  claim_id: PMC13889591.c03
+  context_id: c1
+- subject:
+    kind: exposure
+    label: central obesity
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2 and Table 2
+    quote: Central obesity (No) 5.15 Central obesity (Yes) 3.15
+  notes: Unadjusted medians in Table 2 with log-rank test from Figure 2. Direction describes medians, as late curves sometimes
+    cross. Central obesity defined by waist ≥90 cm in men or ≥80 cm in women.
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.002
+    median_months: 3.15
+    reference_median_months: 5.15
+  comparison:
+    type: survival
+    comparator:
+      label: No central obesity
+  claim_id: PMC13889591.c04
+  context_id: c1
+- subject:
+    kind: exposure
+    label: hypertension
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2 and Table 2
+    quote: Hypertension (No) 6.44 Hypertension (Yes) 3.31
+  notes: Unadjusted medians in Table 2 with log-rank test from Figure 2. Direction describes medians, as late curves sometimes
+    cross.
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.001
+      relation: below
+    median_months: 3.31
+    reference_median_months: 6.44
+  comparison:
+    type: survival
+    comparator:
+      label: No hypertension
+  claim_id: PMC13889591.c05
+  context_id: c1
+- subject:
+    kind: exposure
+    label: insulin use
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2 and Table 2
+    quote: Insulin use (No) 3.38 Insulin use (Yes) 10.81
+  notes: Unadjusted medians in Table 2 with log-rank test from Figure 2. Direction describes medians, as late curves sometimes
+    cross.
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.001
+      relation: below
+    median_months: 10.81
+    reference_median_months: 3.38
+  comparison:
+    type: survival
+    comparator:
+      label: No insulin
+  claim_id: PMC13889591.c06
+  context_id: c1
+- subject:
+    kind: exposure
+    label: antihypertensive medication use
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2 and Table 2
+    quote: Antihypertensive medication use (No) 7.18 Antihypertensive medication use (Yes) 3.28
+  notes: Unadjusted medians in Table 2 with log-rank test from Figure 2. Direction describes medians, as late curves sometimes
+    cross.
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.001
+      relation: below
+    median_months: 3.28
+    reference_median_months: 7.18
+  comparison:
+    type: survival
+    comparator:
+      label: No antihypertensive medication
+  claim_id: PMC13889591.c07
+  context_id: c1
+- subject:
+    kind: exposure
+    label: antidiabetic medication use
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2 and Table 2
+    quote: Antidiabetic medication use (No) 7.49 Antidiabetic medication use (Yes) 3.50
+  notes: Unadjusted medians in Table 2 with log-rank test from Figure 2. Direction describes medians, as late curves sometimes
+    cross.
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.008
+    median_months: 3.5
+    reference_median_months: 7.49
+  comparison:
+    type: survival
+    comparator:
+      label: No antidiabetic medication
+  claim_id: PMC13889591.c08
+  context_id: c1
+- subject:
+    kind: phenotype
+    label: age
+    id: EFO:0000246
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Age at cancer diagnosis (years) 1.05 (1.04, 1.06) < 0.001 1.05 (1.05, 1.06) < 0.001
+  notes: Univariable hazard of death.
+  reported_stats:
+    hazard_ratio: 1.05
+    ci:
+      low: 1.04
+      high: 1.06
+      level: 95
+    p_value:
+      value: 0.001
+      relation: below
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: one year younger at diagnosis
+  claim_id: PMC13889591.c09
+  context_id: c1
+- subject:
+    kind: phenotype
+    label: age
+    id: EFO:0000246
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Age at cancer diagnosis (years) 1.05 (1.04, 1.06) < 0.001 1.05 (1.05, 1.06) < 0.001
+  notes: Mutually adjusted as tabulated. Stage, performance status, CA19-9, histology and cancer treatment unavailable in
+    this model.
+  reported_stats:
+    hazard_ratio: 1.05
+    ci:
+      low: 1.05
+      high: 1.06
+      level: 95
+    p_value:
+      value: 0.001
+      relation: below
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: one year younger at diagnosis
+    adjusted_for:
+    - label: sex
+    - label: duration of type 2 diabetes
+    - label: family history of diabetes
+    - label: smoking
+    - label: alcohol consumption
+    - label: BMI
+    - label: central obesity
+    - label: hypertension
+    - label: coronary heart disease
+    - label: stroke
+    - label: total cholesterol
+    - label: LDL-C
+    - label: HDL-C
+    - label: triglyceride
+    - label: serum potassium
+    - label: creatinine
+    - label: HbA1c
+    - label: fasting glucose
+    - label: insulin use
+    - label: antihypertensive medication
+    - label: anti-lipid medication
+    - label: antidiabetic medication
+  claim_id: PMC13889591.c10
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: duration of type 2 diabetes
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Duration of T2DM (years) 1.07 (1.05, 1.08) < 0.001 1.04 (1.02, 1.05) < 0.001
+  notes: Univariable hazard of death.
+  reported_stats:
+    hazard_ratio: 1.07
+    ci:
+      low: 1.05
+      high: 1.08
+      level: 95
+    p_value:
+      value: 0.001
+      relation: below
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: one year less
+  claim_id: PMC13889591.c11
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: duration of type 2 diabetes
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Duration of T2DM (years) 1.07 (1.05, 1.08) < 0.001 1.04 (1.02, 1.05) < 0.001
+  notes: Mutually adjusted as tabulated. Stage, performance status, CA19-9, histology and cancer treatment unavailable in
+    this model.
+  reported_stats:
+    hazard_ratio: 1.04
+    ci:
+      low: 1.02
+      high: 1.05
+      level: 95
+    p_value:
+      value: 0.001
+      relation: below
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: one year less
+    adjusted_for:
+    - label: age at cancer diagnosis
+    - label: sex
+    - label: family history of diabetes
+    - label: smoking
+    - label: alcohol consumption
+    - label: BMI
+    - label: central obesity
+    - label: hypertension
+    - label: coronary heart disease
+    - label: stroke
+    - label: total cholesterol
+    - label: LDL-C
+    - label: HDL-C
+    - label: triglyceride
+    - label: serum potassium
+    - label: creatinine
+    - label: HbA1c
+    - label: fasting glucose
+    - label: insulin use
+    - label: antihypertensive medication
+    - label: anti-lipid medication
+    - label: antidiabetic medication
+  claim_id: PMC13889591.c12
+  context_id: c1
+- subject:
+    kind: exposure
+    label: family history of diabetes
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Family history of DM (No) 0.97 (0.87, 1.09) 0.641 1.14 (1.01, 1.28) 0.035
+  notes: Univariable hazard of death.
+  reported_stats:
+    hazard_ratio: 0.97
+    ci:
+      low: 0.87
+      high: 1.09
+      level: 95
+    p_value: 0.641
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: no family history of diabetes
+  claim_id: PMC13889591.c13
+  context_id: c1
+- subject:
+    kind: exposure
+    label: family history of diabetes
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Family history of DM (No) 0.97 (0.87, 1.09) 0.641 1.14 (1.01, 1.28) 0.035
+  notes: Mutually adjusted as tabulated. Stage, performance status, CA19-9, histology and cancer treatment unavailable in
+    this model.
+  reported_stats:
+    hazard_ratio: 1.14
+    ci:
+      low: 1.01
+      high: 1.28
+      level: 95
+    p_value: 0.035
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: no family history of diabetes
+    adjusted_for:
+    - label: age at cancer diagnosis
+    - label: sex
+    - label: duration of type 2 diabetes
+    - label: smoking
+    - label: alcohol consumption
+    - label: BMI
+    - label: central obesity
+    - label: hypertension
+    - label: coronary heart disease
+    - label: stroke
+    - label: total cholesterol
+    - label: LDL-C
+    - label: HDL-C
+    - label: triglyceride
+    - label: serum potassium
+    - label: creatinine
+    - label: HbA1c
+    - label: fasting glucose
+    - label: insulin use
+    - label: antihypertensive medication
+    - label: anti-lipid medication
+    - label: antidiabetic medication
+  claim_id: PMC13889591.c14
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: body mass index
+    id: EFO:0004340
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: BMI (kg/m2) 1.02 (1.01, 1.04) < 0.001 1.03 (1.01, 1.05) 0.003
+  notes: Univariable hazard of death.
+  reported_stats:
+    hazard_ratio: 1.02
+    ci:
+      low: 1.01
+      high: 1.04
+      level: 95
+    p_value:
+      value: 0.001
+      relation: below
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: one kg/m² less
+  claim_id: PMC13889591.c15
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: body mass index
+    id: EFO:0004340
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: BMI (kg/m2) 1.02 (1.01, 1.04) < 0.001 1.03 (1.01, 1.05) 0.003
+  notes: Mutually adjusted as tabulated. Stage, performance status, CA19-9, histology and cancer treatment unavailable in
+    this model.
+  reported_stats:
+    hazard_ratio: 1.03
+    ci:
+      low: 1.01
+      high: 1.05
+      level: 95
+    p_value: 0.003
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: one kg/m² less
+    adjusted_for:
+    - label: age at cancer diagnosis
+    - label: sex
+    - label: duration of type 2 diabetes
+    - label: family history of diabetes
+    - label: smoking
+    - label: alcohol consumption
+    - label: central obesity
+    - label: hypertension
+    - label: coronary heart disease
+    - label: stroke
+    - label: total cholesterol
+    - label: LDL-C
+    - label: HDL-C
+    - label: triglyceride
+    - label: serum potassium
+    - label: creatinine
+    - label: HbA1c
+    - label: fasting glucose
+    - label: insulin use
+    - label: antihypertensive medication
+    - label: anti-lipid medication
+    - label: antidiabetic medication
+  claim_id: PMC13889591.c16
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: HbA1c measurement
+    id: EFO:0004541
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: HbA1c (%) 1.05 (1.02, 1.09) 0.002 1.07 (1.03, 1.12) 0.001
+  notes: Univariable hazard of death.
+  reported_stats:
+    hazard_ratio: 1.05
+    ci:
+      low: 1.02
+      high: 1.09
+      level: 95
+    p_value: 0.002
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: one percentage point less
+  claim_id: PMC13889591.c17
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: HbA1c measurement
+    id: EFO:0004541
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: HbA1c (%) 1.05 (1.02, 1.09) 0.002 1.07 (1.03, 1.12) 0.001
+  notes: Mutually adjusted as tabulated. Stage, performance status, CA19-9, histology and cancer treatment unavailable in
+    this model.
+  reported_stats:
+    hazard_ratio: 1.07
+    ci:
+      low: 1.03
+      high: 1.12
+      level: 95
+    p_value: 0.001
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: one percentage point less
+    adjusted_for:
+    - label: age at cancer diagnosis
+    - label: sex
+    - label: duration of type 2 diabetes
+    - label: family history of diabetes
+    - label: smoking
+    - label: alcohol consumption
+    - label: BMI
+    - label: central obesity
+    - label: hypertension
+    - label: coronary heart disease
+    - label: stroke
+    - label: total cholesterol
+    - label: LDL-C
+    - label: HDL-C
+    - label: triglyceride
+    - label: serum potassium
+    - label: creatinine
+    - label: fasting glucose
+    - label: insulin use
+    - label: antihypertensive medication
+    - label: anti-lipid medication
+    - label: antidiabetic medication
+  claim_id: PMC13889591.c18
+  context_id: c1
+- subject:
+    kind: exposure
+    label: insulin use
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Insulin use (No) 0.65 (0.56, 0.76) < 0.001 0.68 (0.58, 0.81) < 0.001
+  notes: Univariable hazard of death. Insulin fixed at diagnosis. Timing of initiation unknown and reverse causation possible.
+  reported_stats:
+    hazard_ratio: 0.65
+    ci:
+      low: 0.56
+      high: 0.76
+      level: 95
+    p_value:
+      value: 0.001
+      relation: below
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: no insulin
+  claim_id: PMC13889591.c19
+  context_id: c1
+- subject:
+    kind: exposure
+    label: insulin use
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Insulin use (No) 0.65 (0.56, 0.76) < 0.001 0.68 (0.58, 0.81) < 0.001
+  notes: Mutually adjusted as tabulated. Stage, performance status, CA19-9, histology and cancer treatment unavailable in
+    this model. Insulin fixed at diagnosis. Timing of initiation unknown and reverse causation possible.
+  reported_stats:
+    hazard_ratio: 0.68
+    ci:
+      low: 0.58
+      high: 0.81
+      level: 95
+    p_value:
+      value: 0.001
+      relation: below
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: no insulin
+    adjusted_for:
+    - label: age at cancer diagnosis
+    - label: sex
+    - label: duration of type 2 diabetes
+    - label: family history of diabetes
+    - label: smoking
+    - label: alcohol consumption
+    - label: BMI
+    - label: central obesity
+    - label: hypertension
+    - label: coronary heart disease
+    - label: stroke
+    - label: total cholesterol
+    - label: LDL-C
+    - label: HDL-C
+    - label: triglyceride
+    - label: serum potassium
+    - label: creatinine
+    - label: HbA1c
+    - label: fasting glucose
+    - label: antihypertensive medication
+    - label: anti-lipid medication
+    - label: antidiabetic medication
+  claim_id: PMC13889591.c20
+  context_id: c1
+- subject:
+    kind: other
+    label: other adverse univariable clinical and metabolic factors
+    description: Central obesity, hypertension, total cholesterol, LDL-C, triglycerides, creatinine, antihypertensive and
+      antidiabetic medication use. The text counts 12, including age, diabetes duration, BMI and HbA1c captured separately.
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: In univariable Cox regression, 12 clinical and metabolic factors were significantly associated with increased mortality,
+      whereas insulin use was associated with lower mortality (Table 3).
+  notes: Collective univariable finding from a large table. Lipids per mmol/L. Creatinine per µmol/L rounds to 1.00 throughout,
+    with direction based only on the collective text and count. Two-sided Cox tests.
+  reported_stats:
+    read_from_figure: true
+    central_obesity_hr: 1.2
+    central_obesity_p: 0.002
+    hypertension_hr: 1.31
+    hypertension_p:
+      value: 0.001
+      relation: below
+    total_cholesterol_hr: 1.07
+    total_cholesterol_p: 0.02
+    ldl_hr: 1.06
+    ldl_p: 0.04
+    triglyceride_hr: 1.09
+    triglyceride_p: 0.009
+    creatinine_hr: 1.0
+    creatinine_p: 0.034
+    antihypertensive_hr: 1.36
+    antihypertensive_p:
+      value: 0.001
+      relation: below
+    antidiabetic_hr: 1.24
+    antidiabetic_p: 0.006
+    threshold_p: 0.05
+  comparison:
+    type: survival
+    comparator:
+      label: Absence for binary factors or one unit lower for laboratory variables
+  claim_id: PMC13889591.c21
+  context_id: c1
+- subject:
+    kind: other
+    label: remaining adjusted factors
+    description: Sex .194, smoking .092, alcohol .220, central obesity .226, hypertension .558, coronary disease .793, stroke
+      .981, cholesterol .724, LDL-C .471, HDL-C .819, triglyceride .062, potassium .061, creatinine .480, fasting glucose
+      .251, antihypertensive .475, anti-lipid .850 and antidiabetic medication .124.
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Variables(reference group) Unadjusted HR(95% CI) p value* Adjusted HR(95% CI) p value
+  notes: Individual adjusted P values in description. No stage adjustment.
+  reported_stats:
+    read_from_figure: true
+    smoking_hr: 1.13
+    fasting_glucose_hr: 1.01
+    antidiabetic_hr: 1.14
+    central_obesity_hr: 0.91
+    hypertension_hr: 1.05
+  comparison:
+    type: survival
+    comparator:
+      label: Respective Table 3 reference or per unit increase
+    adjusted_for:
+    - label: all other Table 3 covariates for each term
+  claim_id: PMC13889591.c22
+  context_id: c1
+- subject:
+    kind: exposure
+    label: chemotherapy
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table 1
+    quote: 'Surgical treatment and chemotherapy were significantly associated with lower mortality (HR = 0.29, 95% CI: 0.23-0.36,
+      p < 0.001; HR = 0.76, 95% CI: 0.65-0.90, p = 0.001, respectively).'
+  notes: Adjusted sensitivity analysis. Surgery in 341 and chemotherapy in 502. Treatment selection and stage may confound
+    estimates.
+  reported_stats:
+    hazard_ratio: 0.76
+    ci:
+      low: 0.65
+      high: 0.9
+      level: 95
+    p_value: 0.001
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: no chemotherapy
+    adjusted_for:
+    - label: age at cancer diagnosis
+    - label: sex
+    - label: duration of type 2 diabetes
+    - label: family history of diabetes
+    - label: smoking
+    - label: alcohol consumption
+    - label: BMI
+    - label: central obesity
+    - label: hypertension
+    - label: coronary heart disease
+    - label: stroke
+    - label: total cholesterol
+    - label: LDL-C
+    - label: HDL-C
+    - label: triglyceride
+    - label: serum potassium
+    - label: creatinine
+    - label: HbA1c
+    - label: fasting glucose
+    - label: insulin use
+    - label: antihypertensive medication
+    - label: anti-lipid medication
+    - label: antidiabetic medication
+    - label: surgical treatment
+  claim_id: PMC13889591.c23
+  context_id: c1
+- subject:
+    kind: exposure
+    label: surgical treatment
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table 1
+    quote: 'Surgical treatment and chemotherapy were significantly associated with lower mortality (HR = 0.29, 95% CI: 0.23-0.36,
+      p < 0.001; HR = 0.76, 95% CI: 0.65-0.90, p = 0.001, respectively).'
+  notes: Adjusted sensitivity analysis. Surgery in 341 and chemotherapy in 502. Treatment selection and stage may confound
+    estimates.
+  reported_stats:
+    hazard_ratio: 0.29
+    ci:
+      low: 0.23
+      high: 0.36
+      level: 95
+    p_value:
+      value: 0.001
+      relation: below
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: no surgical treatment
+    adjusted_for:
+    - label: age at cancer diagnosis
+    - label: sex
+    - label: duration of type 2 diabetes
+    - label: family history of diabetes
+    - label: smoking
+    - label: alcohol consumption
+    - label: BMI
+    - label: central obesity
+    - label: hypertension
+    - label: coronary heart disease
+    - label: stroke
+    - label: total cholesterol
+    - label: LDL-C
+    - label: HDL-C
+    - label: triglyceride
+    - label: serum potassium
+    - label: creatinine
+    - label: HbA1c
+    - label: fasting glucose
+    - label: insulin use
+    - label: antihypertensive medication
+    - label: anti-lipid medication
+    - label: antidiabetic medication
+    - label: chemotherapy
+  claim_id: PMC13889591.c24
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: HbA1c measurement
+    id: EFO:0004541
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table 1
+    quote: After adjustment for surgical treatment and chemotherapy, HbA1c and family history of diabetes were no longer significantly
+      associated with mortality, whereas fasting glucose and creatinine became statistically significant.
+  notes: Adjusted sensitivity analysis. Surgery in 341 and chemotherapy in 502. Treatment selection and stage may confound
+    estimates.
+  reported_stats:
+    hazard_ratio: 1.03
+    ci:
+      low: 0.99
+      high: 1.08
+      level: 95
+    p_value: 0.169
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: one percentage point less
+    adjusted_for:
+    - label: age at cancer diagnosis
+    - label: sex
+    - label: duration of type 2 diabetes
+    - label: family history of diabetes
+    - label: smoking
+    - label: alcohol consumption
+    - label: BMI
+    - label: central obesity
+    - label: hypertension
+    - label: coronary heart disease
+    - label: stroke
+    - label: total cholesterol
+    - label: LDL-C
+    - label: HDL-C
+    - label: triglyceride
+    - label: serum potassium
+    - label: creatinine
+    - label: fasting glucose
+    - label: insulin use
+    - label: antihypertensive medication
+    - label: anti-lipid medication
+    - label: antidiabetic medication
+    - label: chemotherapy
+    - label: surgical treatment
+  claim_id: PMC13889591.c25
+  context_id: c1
+- subject:
+    kind: exposure
+    label: family history of diabetes
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table 1
+    quote: After adjustment for surgical treatment and chemotherapy, HbA1c and family history of diabetes were no longer significantly
+      associated with mortality, whereas fasting glucose and creatinine became statistically significant.
+  notes: Adjusted sensitivity analysis. Surgery in 341 and chemotherapy in 502. Treatment selection and stage may confound
+    estimates.
+  reported_stats:
+    hazard_ratio: 1.1
+    ci:
+      low: 0.96
+      high: 1.28
+      level: 95
+    p_value: 0.182
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: no family history of diabetes
+    adjusted_for:
+    - label: age at cancer diagnosis
+    - label: sex
+    - label: duration of type 2 diabetes
+    - label: smoking
+    - label: alcohol consumption
+    - label: BMI
+    - label: central obesity
+    - label: hypertension
+    - label: coronary heart disease
+    - label: stroke
+    - label: total cholesterol
+    - label: LDL-C
+    - label: HDL-C
+    - label: triglyceride
+    - label: serum potassium
+    - label: creatinine
+    - label: HbA1c
+    - label: fasting glucose
+    - label: insulin use
+    - label: antihypertensive medication
+    - label: anti-lipid medication
+    - label: antidiabetic medication
+    - label: chemotherapy
+    - label: surgical treatment
+  claim_id: PMC13889591.c26
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: fasting glucose concentration
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table 1
+    quote: After adjustment for surgical treatment and chemotherapy, HbA1c and family history of diabetes were no longer significantly
+      associated with mortality, whereas fasting glucose and creatinine became statistically significant.
+  notes: Adjusted sensitivity analysis. Surgery in 341 and chemotherapy in 502. Treatment selection and stage may confound
+    estimates. A printed interval bound equals one at two decimals. Significance follows the explicit Cox P value.
+  reported_stats:
+    hazard_ratio: 1.03
+    ci:
+      low: 1.0
+      high: 1.06
+      level: 95
+    p_value: 0.033
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: one mmol/L less
+    adjusted_for:
+    - label: age at cancer diagnosis
+    - label: sex
+    - label: duration of type 2 diabetes
+    - label: family history of diabetes
+    - label: smoking
+    - label: alcohol consumption
+    - label: BMI
+    - label: central obesity
+    - label: hypertension
+    - label: coronary heart disease
+    - label: stroke
+    - label: total cholesterol
+    - label: LDL-C
+    - label: HDL-C
+    - label: triglyceride
+    - label: serum potassium
+    - label: creatinine
+    - label: HbA1c
+    - label: insulin use
+    - label: antihypertensive medication
+    - label: anti-lipid medication
+    - label: antidiabetic medication
+    - label: chemotherapy
+    - label: surgical treatment
+  claim_id: PMC13889591.c27
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: creatinine concentration
+  predicate: associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table 1
+    quote: After adjustment for surgical treatment and chemotherapy, HbA1c and family history of diabetes were no longer significantly
+      associated with mortality, whereas fasting glucose and creatinine became statistically significant.
+  notes: Adjusted sensitivity analysis. Surgery in 341 and chemotherapy in 502. Treatment selection and stage may confound
+    estimates. HR rounds to 1 and prose gives no direction. A printed interval bound equals one at two decimals. Significance
+    follows the explicit Cox P value.
+  reported_stats:
+    read_from_figure: true
+    hazard_ratio: 1.0
+    ci:
+      low: 0.99
+      high: 1.0
+      level: 95
+    p_value: 0.018
+  comparison:
+    type: survival
+    comparator:
+      label: one µmol/L less
+    adjusted_for:
+    - label: age at cancer diagnosis
+    - label: sex
+    - label: duration of type 2 diabetes
+    - label: family history of diabetes
+    - label: smoking
+    - label: alcohol consumption
+    - label: BMI
+    - label: central obesity
+    - label: hypertension
+    - label: coronary heart disease
+    - label: stroke
+    - label: total cholesterol
+    - label: LDL-C
+    - label: HDL-C
+    - label: triglyceride
+    - label: serum potassium
+    - label: HbA1c
+    - label: fasting glucose
+    - label: insulin use
+    - label: antihypertensive medication
+    - label: anti-lipid medication
+    - label: antidiabetic medication
+    - label: chemotherapy
+    - label: surgical treatment
+  claim_id: PMC13889591.c28
+  context_id: c1
+- subject:
+    kind: exposure
+    label: insulin use
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table 1
+    quote: Supplementary Table 1 presents the results of the sensitivity analysis adjusted for chemotherapy and surgical treatment.
+  notes: Adjusted sensitivity analysis. Surgery in 341 and chemotherapy in 502. Treatment selection and stage may confound
+    estimates.
+  reported_stats:
+    hazard_ratio: 0.78
+    ci:
+      low: 0.63
+      high: 0.96
+      level: 95
+    p_value: 0.022
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: no insulin
+    adjusted_for:
+    - label: age at cancer diagnosis
+    - label: sex
+    - label: duration of type 2 diabetes
+    - label: family history of diabetes
+    - label: smoking
+    - label: alcohol consumption
+    - label: BMI
+    - label: central obesity
+    - label: hypertension
+    - label: coronary heart disease
+    - label: stroke
+    - label: total cholesterol
+    - label: LDL-C
+    - label: HDL-C
+    - label: triglyceride
+    - label: serum potassium
+    - label: creatinine
+    - label: HbA1c
+    - label: fasting glucose
+    - label: antihypertensive medication
+    - label: anti-lipid medication
+    - label: antidiabetic medication
+    - label: chemotherapy
+    - label: surgical treatment
+  claim_id: PMC13889591.c29
+  context_id: c1
+- subject:
+    kind: phenotype
+    label: age
+    id: EFO:0000246
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table 2
+    quote: The significant variables identified in this model were generally consistent with those identified in the primary
+      Cox regression model, including age at cancer diagnosis, duration of T2DM, BMI, HbA1c, and the subtype of insulin use.
+  notes: Adjusted sensitivity analysis. Subtypes replace overall insulin exposure.
+  reported_stats:
+    hazard_ratio: 1.06
+    ci:
+      low: 1.05
+      high: 1.07
+      level: 95
+    p_value:
+      value: 0.001
+      relation: below
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: one year younger at diagnosis
+    adjusted_for:
+    - label: sex
+    - label: duration of type 2 diabetes
+    - label: family history of diabetes
+    - label: smoking
+    - label: alcohol consumption
+    - label: BMI
+    - label: central obesity
+    - label: hypertension
+    - label: coronary heart disease
+    - label: stroke
+    - label: total cholesterol
+    - label: LDL-C
+    - label: HDL-C
+    - label: triglyceride
+    - label: serum potassium
+    - label: creatinine
+    - label: HbA1c
+    - label: fasting glucose
+    - label: antihypertensive medication
+    - label: anti-lipid medication
+    - label: antidiabetic medication
+    - label: short-acting insulin
+    - label: long-acting insulin
+  claim_id: PMC13889591.c30
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: duration of type 2 diabetes
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table 2
+    quote: The significant variables identified in this model were generally consistent with those identified in the primary
+      Cox regression model, including age at cancer diagnosis, duration of T2DM, BMI, HbA1c, and the subtype of insulin use.
+  notes: Adjusted sensitivity analysis. Subtypes replace overall insulin exposure.
+  reported_stats:
+    hazard_ratio: 1.03
+    ci:
+      low: 1.02
+      high: 1.05
+      level: 95
+    p_value:
+      value: 0.001
+      relation: below
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: one year less
+    adjusted_for:
+    - label: age at cancer diagnosis
+    - label: sex
+    - label: family history of diabetes
+    - label: smoking
+    - label: alcohol consumption
+    - label: BMI
+    - label: central obesity
+    - label: hypertension
+    - label: coronary heart disease
+    - label: stroke
+    - label: total cholesterol
+    - label: LDL-C
+    - label: HDL-C
+    - label: triglyceride
+    - label: serum potassium
+    - label: creatinine
+    - label: HbA1c
+    - label: fasting glucose
+    - label: antihypertensive medication
+    - label: anti-lipid medication
+    - label: antidiabetic medication
+    - label: short-acting insulin
+    - label: long-acting insulin
+  claim_id: PMC13889591.c31
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: body mass index
+    id: EFO:0004340
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table 2
+    quote: The significant variables identified in this model were generally consistent with those identified in the primary
+      Cox regression model, including age at cancer diagnosis, duration of T2DM, BMI, HbA1c, and the subtype of insulin use.
+  notes: Adjusted sensitivity analysis. Subtypes replace overall insulin exposure.
+  reported_stats:
+    hazard_ratio: 1.04
+    ci:
+      low: 1.01
+      high: 1.06
+      level: 95
+    p_value: 0.002
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: one kg/m² less
+    adjusted_for:
+    - label: age at cancer diagnosis
+    - label: sex
+    - label: duration of type 2 diabetes
+    - label: family history of diabetes
+    - label: smoking
+    - label: alcohol consumption
+    - label: central obesity
+    - label: hypertension
+    - label: coronary heart disease
+    - label: stroke
+    - label: total cholesterol
+    - label: LDL-C
+    - label: HDL-C
+    - label: triglyceride
+    - label: serum potassium
+    - label: creatinine
+    - label: HbA1c
+    - label: fasting glucose
+    - label: antihypertensive medication
+    - label: anti-lipid medication
+    - label: antidiabetic medication
+    - label: short-acting insulin
+    - label: long-acting insulin
+  claim_id: PMC13889591.c32
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: HbA1c measurement
+    id: EFO:0004541
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table 2
+    quote: The significant variables identified in this model were generally consistent with those identified in the primary
+      Cox regression model, including age at cancer diagnosis, duration of T2DM, BMI, HbA1c, and the subtype of insulin use.
+  notes: Adjusted sensitivity analysis. Subtypes replace overall insulin exposure.
+  reported_stats:
+    hazard_ratio: 1.06
+    ci:
+      low: 1.01
+      high: 1.11
+      level: 95
+    p_value: 0.01
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: one percentage point less
+    adjusted_for:
+    - label: age at cancer diagnosis
+    - label: sex
+    - label: duration of type 2 diabetes
+    - label: family history of diabetes
+    - label: smoking
+    - label: alcohol consumption
+    - label: BMI
+    - label: central obesity
+    - label: hypertension
+    - label: coronary heart disease
+    - label: stroke
+    - label: total cholesterol
+    - label: LDL-C
+    - label: HDL-C
+    - label: triglyceride
+    - label: serum potassium
+    - label: creatinine
+    - label: fasting glucose
+    - label: antihypertensive medication
+    - label: anti-lipid medication
+    - label: antidiabetic medication
+    - label: short-acting insulin
+    - label: long-acting insulin
+  claim_id: PMC13889591.c33
+  context_id: c1
+- subject:
+    kind: exposure
+    label: short-acting insulin
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table 2
+    quote: The significant variables identified in this model were generally consistent with those identified in the primary
+      Cox regression model, including age at cancer diagnosis, duration of T2DM, BMI, HbA1c, and the subtype of insulin use.
+  notes: Adjusted sensitivity analysis. Subtypes replace overall insulin exposure.
+  reported_stats:
+    hazard_ratio: 0.49
+    ci:
+      low: 0.33
+      high: 0.71
+      level: 95
+    p_value:
+      value: 0.001
+      relation: below
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: no short-acting insulin
+    adjusted_for:
+    - label: age at cancer diagnosis
+    - label: sex
+    - label: duration of type 2 diabetes
+    - label: family history of diabetes
+    - label: smoking
+    - label: alcohol consumption
+    - label: BMI
+    - label: central obesity
+    - label: hypertension
+    - label: coronary heart disease
+    - label: stroke
+    - label: total cholesterol
+    - label: LDL-C
+    - label: HDL-C
+    - label: triglyceride
+    - label: serum potassium
+    - label: creatinine
+    - label: HbA1c
+    - label: fasting glucose
+    - label: antihypertensive medication
+    - label: anti-lipid medication
+    - label: antidiabetic medication
+    - label: long-acting insulin
+  claim_id: PMC13889591.c34
+  context_id: c1
+- subject:
+    kind: exposure
+    label: long-acting insulin
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table 2
+    quote: The significant variables identified in this model were generally consistent with those identified in the primary
+      Cox regression model, including age at cancer diagnosis, duration of T2DM, BMI, HbA1c, and the subtype of insulin use.
+  notes: Adjusted sensitivity analysis. Subtypes replace overall insulin exposure.
+  reported_stats:
+    hazard_ratio: 0.68
+    ci:
+      low: 0.54
+      high: 0.86
+      level: 95
+    p_value: 0.001
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: no long-acting insulin
+    adjusted_for:
+    - label: age at cancer diagnosis
+    - label: sex
+    - label: duration of type 2 diabetes
+    - label: family history of diabetes
+    - label: smoking
+    - label: alcohol consumption
+    - label: BMI
+    - label: central obesity
+    - label: hypertension
+    - label: coronary heart disease
+    - label: stroke
+    - label: total cholesterol
+    - label: LDL-C
+    - label: HDL-C
+    - label: triglyceride
+    - label: serum potassium
+    - label: creatinine
+    - label: HbA1c
+    - label: fasting glucose
+    - label: antihypertensive medication
+    - label: anti-lipid medication
+    - label: antidiabetic medication
+    - label: short-acting insulin
+  claim_id: PMC13889591.c35
+  context_id: c1
+- subject:
+    kind: exposure
+    label: family history of diabetes
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table 2
+    quote: 'The association with a family history of diabetes was no longer statistically significant, while alcohol consumption
+      was significantly associated with increased mortality (HR = 1.23, 95% CI: 1.04-1.47, p = 0.018).'
+  notes: Adjusted sensitivity analysis. Subtypes replace overall insulin exposure.
+  reported_stats:
+    hazard_ratio: 1.15
+    ci:
+      low: 1.0
+      high: 1.33
+      level: 95
+    p_value: 0.055
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: no family history of diabetes
+    adjusted_for:
+    - label: age at cancer diagnosis
+    - label: sex
+    - label: duration of type 2 diabetes
+    - label: smoking
+    - label: alcohol consumption
+    - label: BMI
+    - label: central obesity
+    - label: hypertension
+    - label: coronary heart disease
+    - label: stroke
+    - label: total cholesterol
+    - label: LDL-C
+    - label: HDL-C
+    - label: triglyceride
+    - label: serum potassium
+    - label: creatinine
+    - label: HbA1c
+    - label: fasting glucose
+    - label: antihypertensive medication
+    - label: anti-lipid medication
+    - label: antidiabetic medication
+    - label: short-acting insulin
+    - label: long-acting insulin
+  claim_id: PMC13889591.c36
+  context_id: c1
+- subject:
+    kind: exposure
+    label: alcohol consumption
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table 2
+    quote: 'The association with a family history of diabetes was no longer statistically significant, while alcohol consumption
+      was significantly associated with increased mortality (HR = 1.23, 95% CI: 1.04-1.47, p = 0.018).'
+  notes: Adjusted sensitivity analysis. Subtypes replace overall insulin exposure.
+  reported_stats:
+    hazard_ratio: 1.23
+    ci:
+      low: 1.04
+      high: 1.47
+      level: 95
+    p_value: 0.018
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: no alcohol
+    adjusted_for:
+    - label: age at cancer diagnosis
+    - label: sex
+    - label: duration of type 2 diabetes
+    - label: family history of diabetes
+    - label: smoking
+    - label: BMI
+    - label: central obesity
+    - label: hypertension
+    - label: coronary heart disease
+    - label: stroke
+    - label: total cholesterol
+    - label: LDL-C
+    - label: HDL-C
+    - label: triglyceride
+    - label: serum potassium
+    - label: creatinine
+    - label: HbA1c
+    - label: fasting glucose
+    - label: antihypertensive medication
+    - label: anti-lipid medication
+    - label: antidiabetic medication
+    - label: short-acting insulin
+    - label: long-acting insulin
+  claim_id: PMC13889591.c37
+  context_id: c1
+- subject:
+    kind: phenotype
+    label: age
+    id: EFO:0000246
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table 3
+    quote: The significant variables identified in this model were largely consistent with those identified in the primary
+      Cox regression model, including age at cancer diagnosis, duration of T2DM, family history of diabetes, BMI, HbA1c, and
+      insulin use.
+  notes: Adjusted sensitivity analysis. Anticoagulant term added to primary model.
+  reported_stats:
+    hazard_ratio: 1.06
+    ci:
+      low: 1.05
+      high: 1.07
+      level: 95
+    p_value:
+      value: 0.001
+      relation: below
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: one year younger at diagnosis
+    adjusted_for:
+    - label: sex
+    - label: duration of type 2 diabetes
+    - label: family history of diabetes
+    - label: smoking
+    - label: alcohol consumption
+    - label: BMI
+    - label: central obesity
+    - label: hypertension
+    - label: coronary heart disease
+    - label: stroke
+    - label: total cholesterol
+    - label: LDL-C
+    - label: HDL-C
+    - label: triglyceride
+    - label: serum potassium
+    - label: creatinine
+    - label: HbA1c
+    - label: fasting glucose
+    - label: insulin use
+    - label: antihypertensive medication
+    - label: anti-lipid medication
+    - label: antidiabetic medication
+    - label: anticoagulant use
+  claim_id: PMC13889591.c38
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: duration of type 2 diabetes
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table 3
+    quote: The significant variables identified in this model were largely consistent with those identified in the primary
+      Cox regression model, including age at cancer diagnosis, duration of T2DM, family history of diabetes, BMI, HbA1c, and
+      insulin use.
+  notes: Adjusted sensitivity analysis. Anticoagulant term added to primary model.
+  reported_stats:
+    hazard_ratio: 1.03
+    ci:
+      low: 1.02
+      high: 1.05
+      level: 95
+    p_value:
+      value: 0.001
+      relation: below
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: one year less
+    adjusted_for:
+    - label: age at cancer diagnosis
+    - label: sex
+    - label: family history of diabetes
+    - label: smoking
+    - label: alcohol consumption
+    - label: BMI
+    - label: central obesity
+    - label: hypertension
+    - label: coronary heart disease
+    - label: stroke
+    - label: total cholesterol
+    - label: LDL-C
+    - label: HDL-C
+    - label: triglyceride
+    - label: serum potassium
+    - label: creatinine
+    - label: HbA1c
+    - label: fasting glucose
+    - label: insulin use
+    - label: antihypertensive medication
+    - label: anti-lipid medication
+    - label: antidiabetic medication
+    - label: anticoagulant use
+  claim_id: PMC13889591.c39
+  context_id: c1
+- subject:
+    kind: exposure
+    label: family history of diabetes
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table 3
+    quote: The significant variables identified in this model were largely consistent with those identified in the primary
+      Cox regression model, including age at cancer diagnosis, duration of T2DM, family history of diabetes, BMI, HbA1c, and
+      insulin use.
+  notes: Adjusted sensitivity analysis. Anticoagulant term added to primary model. A printed interval bound equals one at
+    two decimals. Significance follows the explicit Cox P value.
+  reported_stats:
+    hazard_ratio: 1.16
+    ci:
+      low: 1.0
+      high: 1.34
+      level: 95
+    p_value: 0.045
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: no family history of diabetes
+    adjusted_for:
+    - label: age at cancer diagnosis
+    - label: sex
+    - label: duration of type 2 diabetes
+    - label: smoking
+    - label: alcohol consumption
+    - label: BMI
+    - label: central obesity
+    - label: hypertension
+    - label: coronary heart disease
+    - label: stroke
+    - label: total cholesterol
+    - label: LDL-C
+    - label: HDL-C
+    - label: triglyceride
+    - label: serum potassium
+    - label: creatinine
+    - label: HbA1c
+    - label: fasting glucose
+    - label: insulin use
+    - label: antihypertensive medication
+    - label: anti-lipid medication
+    - label: antidiabetic medication
+    - label: anticoagulant use
+  claim_id: PMC13889591.c40
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: body mass index
+    id: EFO:0004340
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table 3
+    quote: The significant variables identified in this model were largely consistent with those identified in the primary
+      Cox regression model, including age at cancer diagnosis, duration of T2DM, family history of diabetes, BMI, HbA1c, and
+      insulin use.
+  notes: Adjusted sensitivity analysis. Anticoagulant term added to primary model.
+  reported_stats:
+    hazard_ratio: 1.03
+    ci:
+      low: 1.01
+      high: 1.06
+      level: 95
+    p_value: 0.002
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: one kg/m² less
+    adjusted_for:
+    - label: age at cancer diagnosis
+    - label: sex
+    - label: duration of type 2 diabetes
+    - label: family history of diabetes
+    - label: smoking
+    - label: alcohol consumption
+    - label: central obesity
+    - label: hypertension
+    - label: coronary heart disease
+    - label: stroke
+    - label: total cholesterol
+    - label: LDL-C
+    - label: HDL-C
+    - label: triglyceride
+    - label: serum potassium
+    - label: creatinine
+    - label: HbA1c
+    - label: fasting glucose
+    - label: insulin use
+    - label: antihypertensive medication
+    - label: anti-lipid medication
+    - label: antidiabetic medication
+    - label: anticoagulant use
+  claim_id: PMC13889591.c41
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: HbA1c measurement
+    id: EFO:0004541
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table 3
+    quote: The significant variables identified in this model were largely consistent with those identified in the primary
+      Cox regression model, including age at cancer diagnosis, duration of T2DM, family history of diabetes, BMI, HbA1c, and
+      insulin use.
+  notes: Adjusted sensitivity analysis. Anticoagulant term added to primary model.
+  reported_stats:
+    hazard_ratio: 1.06
+    ci:
+      low: 1.01
+      high: 1.11
+      level: 95
+    p_value: 0.012
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: one percentage point less
+    adjusted_for:
+    - label: age at cancer diagnosis
+    - label: sex
+    - label: duration of type 2 diabetes
+    - label: family history of diabetes
+    - label: smoking
+    - label: alcohol consumption
+    - label: BMI
+    - label: central obesity
+    - label: hypertension
+    - label: coronary heart disease
+    - label: stroke
+    - label: total cholesterol
+    - label: LDL-C
+    - label: HDL-C
+    - label: triglyceride
+    - label: serum potassium
+    - label: creatinine
+    - label: fasting glucose
+    - label: insulin use
+    - label: antihypertensive medication
+    - label: anti-lipid medication
+    - label: antidiabetic medication
+    - label: anticoagulant use
+  claim_id: PMC13889591.c42
+  context_id: c1
+- subject:
+    kind: exposure
+    label: insulin use
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table 3
+    quote: The significant variables identified in this model were largely consistent with those identified in the primary
+      Cox regression model, including age at cancer diagnosis, duration of T2DM, family history of diabetes, BMI, HbA1c, and
+      insulin use.
+  notes: Adjusted sensitivity analysis. Anticoagulant term added to primary model.
+  reported_stats:
+    hazard_ratio: 0.63
+    ci:
+      low: 0.51
+      high: 0.77
+      level: 95
+    p_value:
+      value: 0.001
+      relation: below
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: no insulin
+    adjusted_for:
+    - label: age at cancer diagnosis
+    - label: sex
+    - label: duration of type 2 diabetes
+    - label: family history of diabetes
+    - label: smoking
+    - label: alcohol consumption
+    - label: BMI
+    - label: central obesity
+    - label: hypertension
+    - label: coronary heart disease
+    - label: stroke
+    - label: total cholesterol
+    - label: LDL-C
+    - label: HDL-C
+    - label: triglyceride
+    - label: serum potassium
+    - label: creatinine
+    - label: HbA1c
+    - label: fasting glucose
+    - label: antihypertensive medication
+    - label: anti-lipid medication
+    - label: antidiabetic medication
+    - label: anticoagulant use
+  claim_id: PMC13889591.c43
+  context_id: c1
+- subject:
+    kind: exposure
+    label: alcohol consumption
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table 3
+    quote: Alcohol consumption was additionally associated with mortality in this sensitivity analysis.
+  notes: Adjusted sensitivity analysis. Anticoagulant term added to primary model.
+  reported_stats:
+    hazard_ratio: 1.23
+    ci:
+      low: 1.04
+      high: 1.47
+      level: 95
+    p_value: 0.017
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: no alcohol
+    adjusted_for:
+    - label: age at cancer diagnosis
+    - label: sex
+    - label: duration of type 2 diabetes
+    - label: family history of diabetes
+    - label: smoking
+    - label: BMI
+    - label: central obesity
+    - label: hypertension
+    - label: coronary heart disease
+    - label: stroke
+    - label: total cholesterol
+    - label: LDL-C
+    - label: HDL-C
+    - label: triglyceride
+    - label: serum potassium
+    - label: creatinine
+    - label: HbA1c
+    - label: fasting glucose
+    - label: insulin use
+    - label: antihypertensive medication
+    - label: anti-lipid medication
+    - label: antidiabetic medication
+    - label: anticoagulant use
+  claim_id: PMC13889591.c44
+  context_id: c1
+- subject:
+    kind: exposure
+    label: anticoagulant use
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table 3
+    quote: Supplementary Table 3 presents the results of the sensitivity analysis that additionally included anticoagulant
+      use.
+  notes: Adjusted sensitivity analysis. Anticoagulant term added to primary model.
+  reported_stats:
+    hazard_ratio: 0.89
+    ci:
+      low: 0.75
+      high: 1.07
+      level: 95
+    p_value: 0.21
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: no anticoagulant use
+    adjusted_for:
+    - label: age at cancer diagnosis
+    - label: sex
+    - label: duration of type 2 diabetes
+    - label: family history of diabetes
+    - label: smoking
+    - label: alcohol consumption
+    - label: BMI
+    - label: central obesity
+    - label: hypertension
+    - label: coronary heart disease
+    - label: stroke
+    - label: total cholesterol
+    - label: LDL-C
+    - label: HDL-C
+    - label: triglyceride
+    - label: serum potassium
+    - label: creatinine
+    - label: HbA1c
+    - label: fasting glucose
+    - label: insulin use
+    - label: antihypertensive medication
+    - label: anti-lipid medication
+    - label: antidiabetic medication
+  claim_id: PMC13889591.c45
+  context_id: c1
+- claim_kind: method_performance
+  method:
+    kind: method
+    label: Random survival forest
+  task:
+    label: Predict survival after pancreatic cancer diagnosis with type 2 diabetes
+  metrics:
+  - name: Mean time-dependent AUC
+    method_value: 0.886
+    higher_is_better: true
+    comparator_value: 0.698
+  - name: C-index
+    method_value: 0.64
+    higher_is_better: true
+    comparator_value: 0.64
+  evaluation_split: held_out_internal
+  comparison_outcome: mixed
+  significance: not_reported
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3 and Table 4
+    quote: The RSF model achieved a mean time-dependent AUC of 0.886 in the test set and the highest training-set C-index
+      (0.76), while its test-set C-index was 0.64. It showed the highest time-dependent AUC values, especially at longer prediction
+      horizons.
+  backed_by:
+  - e6
+  notes: Descriptive test comparison only. C-index ties at displayed precision. The CoxPH mean AUC label seems low relative
+    to much of the plotted curve and is retained verbatim. One random split, no calibration or decision analysis.
+  comparator:
+    kind: method
+    label: CoxPH
+  is_authors_own_method: false
+  claim_id: PMC13889591.c46
+  context_id: c1
+- claim_kind: method_performance
+  method:
+    kind: method
+    label: Random survival forest
+  task:
+    label: Predict survival after pancreatic cancer diagnosis with type 2 diabetes
+  metrics:
+  - name: C-index
+    method_value: 0.76
+    higher_is_better: true
+    comparator_value: 0.69
+  evaluation_split: authors_own_data
+  comparison_outcome: outperforms
+  significance: not_reported
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: RSF 0.76 0.64 CoxPH 0.69 0.64
+  backed_by:
+  - e6
+  notes: Apparent training performance in 1076 patients. Differences have no reported test.
+  comparator:
+    kind: method
+    label: CoxPH
+  is_authors_own_method: false
+  claim_id: PMC13889591.c47
+  context_id: c1
+- claim_kind: method_performance
+  method:
+    kind: method
+    label: Random survival forest
+  task:
+    label: Predict survival after pancreatic cancer diagnosis with type 2 diabetes
+  metrics:
+  - name: Mean time-dependent AUC
+    method_value: 0.886
+    higher_is_better: true
+    comparator_value: 0.8
+  - name: C-index
+    method_value: 0.64
+    higher_is_better: true
+    comparator_value: 0.63
+  evaluation_split: held_out_internal
+  comparison_outcome: outperforms
+  significance: not_reported
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3 and Table 4
+    quote: The RSF model achieved a mean time-dependent AUC of 0.886 in the test set and the highest training-set C-index
+      (0.76), while its test-set C-index was 0.64. It showed the highest time-dependent AUC values, especially at longer prediction
+      horizons.
+  backed_by:
+  - e6
+  notes: Descriptive test comparison only. C-index is only 0.01 higher. One random split, no calibration or decision analysis.
+  comparator:
+    kind: method
+    label: Cox-LASSO
+  is_authors_own_method: false
+  claim_id: PMC13889591.c48
+  context_id: c1
+- claim_kind: method_performance
+  method:
+    kind: method
+    label: Random survival forest
+  task:
+    label: Predict survival after pancreatic cancer diagnosis with type 2 diabetes
+  metrics:
+  - name: C-index
+    method_value: 0.76
+    higher_is_better: true
+    comparator_value: 0.68
+  evaluation_split: authors_own_data
+  comparison_outcome: outperforms
+  significance: not_reported
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: RSF 0.76 0.64 CoxPH 0.69 0.64 Cox-LASSO 0.68 0.63
+  backed_by:
+  - e6
+  notes: Apparent training performance in 1076 patients. Differences have no reported test.
+  comparator:
+    kind: method
+    label: Cox-LASSO
+  is_authors_own_method: false
+  claim_id: PMC13889591.c49
+  context_id: c1
+- claim_kind: method_performance
+  method:
+    kind: method
+    label: Random survival forest
+  task:
+    label: Predict survival after pancreatic cancer diagnosis with type 2 diabetes
+  metrics:
+  - name: Mean time-dependent AUC
+    method_value: 0.886
+    higher_is_better: true
+    comparator_value: 0.841
+  - name: C-index
+    method_value: 0.64
+    higher_is_better: true
+    comparator_value: 0.63
+  evaluation_split: held_out_internal
+  comparison_outcome: outperforms
+  significance: not_reported
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3 and Table 4
+    quote: The RSF model achieved a mean time-dependent AUC of 0.886 in the test set and the highest training-set C-index
+      (0.76), while its test-set C-index was 0.64. It showed the highest time-dependent AUC values, especially at longer prediction
+      horizons.
+  backed_by:
+  - e6
+  notes: Descriptive test comparison only. C-index is only 0.01 higher. One random split, no calibration or decision analysis.
+  comparator:
+    kind: method
+    label: Survival tree
+  is_authors_own_method: false
+  claim_id: PMC13889591.c50
+  context_id: c1
+- claim_kind: method_performance
+  method:
+    kind: method
+    label: Random survival forest
+  task:
+    label: Predict survival after pancreatic cancer diagnosis with type 2 diabetes
+  metrics:
+  - name: C-index
+    method_value: 0.76
+    higher_is_better: true
+    comparator_value: 0.66
+  evaluation_split: authors_own_data
+  comparison_outcome: outperforms
+  significance: not_reported
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: RSF 0.76 0.64 CoxPH 0.69 0.64 Cox-LASSO 0.68 0.63 Survival Tree 0.66 0.63
+  backed_by:
+  - e6
+  notes: Apparent training performance in 1076 patients. Differences have no reported test.
+  comparator:
+    kind: method
+    label: Survival tree
+  is_authors_own_method: false
+  claim_id: PMC13889591.c51
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: leading variables by mean absolute SHAP value
+  predicate: occurs_in
+  object:
+    kind: measured_outcome
+    label: random survival forest survival prediction
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e6
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4
+    quote: The SHAP summary plot for the RSF model (Fig. 4) highlighted key variables such as age at cancer diagnosis, duration
+      of T2DM, and insulin use.Fig.
+  notes: Top five by magnitude as highlighted in Discussion. These summaries give no sign of association.
+  reported_stats:
+    read_from_figure: true
+    age_at_diagnosis: 161.31
+    diabetes_duration: 61.97
+    insulin_use: 24.85
+    ldl_cholesterol: 19.54
+    fasting_glucose: 16.72
+  claim_id: PMC13889591.c52
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: six-variable score selection
+  predicate: occurs_in
+  object:
+    kind: measured_outcome
+    label: AutoScore-Survival development
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e7
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5 and Table 5
+    quote: The parsimony plot (Fig. 5) shows that the iAUC exhibited limited additional improvement as more variables were
+      added; six variables were retained to balance predictive performance, parsimony, and clinical relevance.Fig. 5Model
+      performance versus complexity for AutoScore-Survival using five-fold cross-validation.
+  notes: Five-fold training validation. Age, diabetes duration, insulin, HbA1c, HDL-C and creatinine. Integrated AUC changes
+    little beyond two variables. Six chosen for clinical relevance and simplicity, not as a strict maximum.
+  reported_stats:
+    read_from_figure: true
+    iAUC_six_variables: 0.719
+    iAUC_age_alone: 0.69
+    approximate: true
+  claim_id: PMC13889591.c53
+  context_id: c1
+- claim_kind: method_performance
+  method:
+    kind: method
+    label: AutoScore-Survival predefined
+  task:
+    label: Predict survival after pancreatic cancer diagnosis with type 2 diabetes
+  metrics:
+  - name: C-index
+    method_value: 0.67
+    higher_is_better: true
+  - name: 1-year AUC
+    method_value: 0.742
+    higher_is_better: true
+  - name: 3-year AUC
+    method_value: 0.774
+    higher_is_better: true
+  - name: 5-year AUC
+    method_value: 0.796
+    higher_is_better: true
+  evaluation_split: authors_own_data
+  comparison_outcome: standalone
+  significance: not_reported
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 6
+    quote: Predefined Model 1 year 0.742 0.670 0.731 (0.684, 0.783) 0.635 (0.599, 0.667) 3 years 0.774 0.823 (0.765, 0.881)
+      5 years 0.796 0.850 (0.770, 0.919)
+  backed_by:
+  - e7
+  notes: Apparent training performance.
+  is_authors_own_method: true
+  claim_id: PMC13889591.c54
+  context_id: c1
+- claim_kind: method_performance
+  method:
+    kind: method
+    label: AutoScore-Survival predefined
+  task:
+    label: Predict survival after pancreatic cancer diagnosis with type 2 diabetes
+  metrics:
+  - name: C-index
+    method_value: 0.635
+    higher_is_better: true
+    uncertainty:
+      ci:
+        low: 0.599
+        high: 0.667
+        level: 95
+  - name: 1-year AUC
+    method_value: 0.731
+    higher_is_better: true
+    uncertainty:
+      ci:
+        low: 0.684
+        high: 0.783
+        level: 95
+  - name: 3-year AUC
+    method_value: 0.823
+    higher_is_better: true
+    uncertainty:
+      ci:
+        low: 0.765
+        high: 0.881
+        level: 95
+  - name: 5-year AUC
+    method_value: 0.85
+    higher_is_better: true
+    uncertainty:
+      ci:
+        low: 0.77
+        high: 0.919
+        level: 95
+  evaluation_split: held_out_internal
+  comparison_outcome: standalone
+  significance: not_reported
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 6
+    quote: Predefined Model 1 year 0.742 0.670 0.731 (0.684, 0.783) 0.635 (0.599, 0.667) 3 years 0.774 0.823 (0.765, 0.881)
+      5 years 0.796 0.850 (0.770, 0.919)
+  backed_by:
+  - e7
+  notes: Single internal test split. Tuned score has higher concordance and one-year AUC but lower three- and five-year AUCs.
+    No comparison test given.
+  is_authors_own_method: true
+  claim_id: PMC13889591.c55
+  context_id: c1
+- subject:
+    kind: exposure
+    label: predefined AutoScore-Survival ≥62
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e7
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 6
+    quote: 6Kaplan-Meier curves stratified by risk-score group for the predefined model (left) and tuned model (right) in
+      the test set. Counts below 5 are not displayed due to data sensitivity concerns. Patients were classified into lower-
+      and higher-risk groups using cut-offs of 62 for the predefined model (<62 versus ≥62) and 85 for the tuned model (<85
+      versus ≥85).
+  notes: Test set Kaplan–Meier curves. Fewer than five at risk in the upper group by 90 months. No log-rank P shown.
+  reported_stats:
+    read_from_figure: true
+    high_risk_n: 179
+    lower_risk_n: 283
+  comparison:
+    type: survival
+    comparator:
+      label: predefined score <62
+  claim_id: PMC13889591.c56
+  context_id: c1
+- claim_kind: method_performance
+  method:
+    kind: method
+    label: AutoScore-Survival tuned
+  task:
+    label: Predict survival after pancreatic cancer diagnosis with type 2 diabetes
+  metrics:
+  - name: C-index
+    method_value: 0.659
+    higher_is_better: true
+  - name: 1-year AUC
+    method_value: 0.746
+    higher_is_better: true
+  - name: 3-year AUC
+    method_value: 0.781
+    higher_is_better: true
+  - name: 5-year AUC
+    method_value: 0.795
+    higher_is_better: true
+  evaluation_split: authors_own_data
+  comparison_outcome: standalone
+  significance: not_reported
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 6
+    quote: Tuned Model 1 year 0.746 0.659 0.735 (0.672, 0.780) 0.648 (0.603, 0.680) 3 years 0.781 0.791 (0.727, 0.861) 5 years
+      0.795 0.840 (0.761, 0.914)
+  backed_by:
+  - e7
+  notes: Apparent training performance.
+  is_authors_own_method: true
+  claim_id: PMC13889591.c57
+  context_id: c1
+- claim_kind: method_performance
+  method:
+    kind: method
+    label: AutoScore-Survival tuned
+  task:
+    label: Predict survival after pancreatic cancer diagnosis with type 2 diabetes
+  metrics:
+  - name: C-index
+    method_value: 0.648
+    higher_is_better: true
+    uncertainty:
+      ci:
+        low: 0.603
+        high: 0.68
+        level: 95
+  - name: 1-year AUC
+    method_value: 0.735
+    higher_is_better: true
+    uncertainty:
+      ci:
+        low: 0.672
+        high: 0.78
+        level: 95
+  - name: 3-year AUC
+    method_value: 0.791
+    higher_is_better: true
+    uncertainty:
+      ci:
+        low: 0.727
+        high: 0.861
+        level: 95
+  - name: 5-year AUC
+    method_value: 0.84
+    higher_is_better: true
+    uncertainty:
+      ci:
+        low: 0.761
+        high: 0.914
+        level: 95
+  evaluation_split: held_out_internal
+  comparison_outcome: standalone
+  significance: not_reported
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 6
+    quote: Tuned Model 1 year 0.746 0.659 0.735 (0.672, 0.780) 0.648 (0.603, 0.680) 3 years 0.781 0.791 (0.727, 0.861) 5 years
+      0.795 0.840 (0.761, 0.914)
+  backed_by:
+  - e7
+  notes: Single internal test split. Tuned score has higher concordance and one-year AUC but lower three- and five-year AUCs.
+    No comparison test given.
+  is_authors_own_method: true
+  claim_id: PMC13889591.c58
+  context_id: c1
+- subject:
+    kind: exposure
+    label: tuned AutoScore-Survival ≥85
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e7
+  rests_on: both
+  locator:
+    section: Discussion
+    figure_or_table: Figure 6
+    quote: Using a risk-score cut-off of 85 for the tuned model, 49.4% of patients were classified into the higher-risk group
+      in the test set.
+  notes: Test set Kaplan–Meier curves. Fewer than five at risk in the upper group by 90 months. No log-rank P shown.
+  reported_stats:
+    read_from_figure: true
+    high_risk_n: 228
+    lower_risk_n: 234
+    high_risk_percent: 49.4
+  comparison:
+    type: survival
+    comparator:
+      label: tuned score <85
+  claim_id: PMC13889591.c59
+  context_id: c1
+- subject:
+    kind: chemical
+    label: hypoglycemic agent
+    id: CHEBI:35526
+  predicate: associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: not_stated
+  claim_type: open_question
+  asserted_strength: associational
+  author_certainty: speculated
+  backed_by:
+  - e2
+  rests_on: text
+  locator:
+    section: Discussion
+    quote: From a clinical perspective, antidiabetic therapies have been explored for their potential effects on cancer outcomes.
+      For instance, metformin has been shown to lower insulin levels and improve insulin sensitivity in patients with cancer.48
+      However, concerns have been raised about the cancer safety of some incretin-based therapies, although the available
+      evidence remains inconclusive.49 Further research is needed to clarify the complex relationships among antidiabetic
+      treatments, diabetes, and pancreatic cancer outcomes. It is important to note that this study focused exclusively on
+      patients with established pancreatic cancer and T2DM. Our findings identify factors associated with survival after cancer
+      diagnosis and should not be extrapolated to infer the risk of developing pancreatic cancer in the broader population
+      with T2DM.
+  notes: How antidiabetic therapy relates to outcomes including survival in people with diabetes and established pancreatic
+    cancer remains unresolved. Treatment timing and tumor characteristics were incompletely captured.
+  claim_id: PMC13889591.c60
+  context_id: c1
+- subject:
+    kind: other
+    label: other nonsignificant univariable factors
+    description: Sex .432, smoking .702, alcohol .442, coronary disease .242, stroke .353, HDL-C .583, serum potassium .190,
+      fasting glucose .283 and anti-lipid medication .059.
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Variables(reference group) Unadjusted HR(95% CI) p value* Adjusted HR(95% CI) p value
+  notes: Two-sided univariable P values in description. Family history captured separately.
+  reported_stats:
+    read_from_figure: true
+    smoking_hr: 0.98
+    fasting_glucose_hr: 1.01
+    antilipid_hr: 1.12
+  comparison:
+    type: survival
+    comparator:
+      label: Table 3 references or one unit lower for laboratory variables
+  claim_id: PMC13889591.c61
+  context_id: c1
