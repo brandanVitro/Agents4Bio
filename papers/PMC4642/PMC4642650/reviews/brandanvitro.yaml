@@ -1,0 +1,90 @@
+schema_version: review-0.1
+paper_id: PMC4642650
+claims_sha256: 63ee37ee290f56e765072c9e7dfee1b6da9dea8efe35eec3e49b3a1cd6d1e844
+claims_content_sha256: 1d5780fc7fe899a8bb576f0063f68673ceaa37a5248b989acfff3b2797625056
+experiments_sha256: b1a48f7dd1c31c77598ffaeba4b817dca57e2222949e029a549265353eed48ad
+provenance:
+  reviewer: brandanVitro
+  reviewer_id: 207126911
+  model: gpt-6.3-astra
+  reviewed_at: '2026-12-26'
+verdicts:
+- claim_id: PMC4642650.c25
+  verdict: agrees
+  where: Results and Figure 5b
+  quote: The overexpression of CIP2A increased the AP-1 transcriptional activity to at least 2.3 folds while the
+    depletion CIP2A in H838 reduced of AP-1 transcriptional activity around 30-35 % of the control group (Fig. 5b).
+  note: H838 values are roughly a third of control. Figure reports significant differences despite absent significance
+    coding.
+- claim_id: PMC4642650.c10
+  verdict: different_form
+  where: Table 4 and Results
+  quote: Histology Adenocarcinoma 11 (37.9 %) 18 (62.1 %) 0.0951 Non-adenocarcinoma 27 (60 %) 18 (40 %)
+  note: P=.0951 and null conclusion supported. The test compares low and high expression across two histology categories,
+    not a continuous trend. Histology rows sum to 74 whereas Table 3 has 72 cancers.
+- claim_id: PMC4642650.c28
+  verdict: agrees
+  where: Results and Figure 5c
+  quote: As shown in Fig. 5c, in the DMSO (0 μm) treated group, the cell proliferation of CIP2A overexpression cell
+    line was 41.6 % higher than the control group. Upon JNK inhibitor treatment, the cell proliferation of CIP2A
+    overexpressing cell lines was decreased to 27 % when treated with 5 μm inhibitor. However, the treatment of
+    CIP2A overexpressing cell line with higher concentration of 10 and 20 μm did not significantly reduce cell proliferation,
+    which is 20 % of the control cell line (Fig. 5c). This indicated that inhibition of JNK pathway only partially
+    inhibit CIP2A-induced cell proliferation.
+  note: Only partial attenuation of the relative advantage. Figure P values compare groups within exposure, without
+    a formal interaction test. Compound spellings disagree.
+- claim_id: PMC4642650.c27
+  verdict: agrees
+  where: Results and Figure 5c
+  quote: As shown in Fig. 5c, in the DMSO (0 μm) treated group, the cell proliferation of CIP2A overexpression cell
+    line was 41.6 % higher than the control group.
+  note: Vehicle comparison at 48 hours. The figure gives P=.0001. This is separate from Figure 3c.
+- claim_id: PMC4642650.c16
+  verdict: agrees
+  where: Results and Figure 3c
+  quote: Down-regulation of CIP2A in A549 and H838 cell lines impaired cell proliferation, decreasing to 52.4 and
+    to 47.3 %, respectively (Fig. 3c).
+  note: Percentage follows the text. Raw absorbance bars support the direction and show significant differences
+    but do not directly give the stated normalized percentage.
+- claim_id: PMC4642650.c06
+  verdict: agrees
+  where: Table 3 and Figure 2
+  quote: Normal human tissues 63 7 (11.1 %) Lung cancer tissues 72 61 (84.7 %) <0.001 **a
+  note: Tissue samples are the counting unit. The figure illustrates staining only.
+- claim_id: PMC4642650.c20
+  verdict: agrees
+  where: Results and Figure 4b
+  quote: Of notice, the most altered phosphorylation molecule was pan-JNK, which increased as much as 1.9 fold upon
+    the increased expression of CIP2A.Fig.
+  note: Pan-JNK measurement with matched vector control, distinct from Figure 5a.
+- claim_id: PMC4642650.c22
+  verdict: different_form
+  where: Results and Figure 5a
+  quote: In addition, the phosphorylation of upstream kinases of JNK, MKK4/MKK7, was also reduced upon CIP2A knock
+    down.
+  overclaim: true
+  note: The decrease applies to a combined MKK4/MKK7 signal. No separate MAP2K4-specific effect can be distinguished
+    in this panel.
+- claim_id: PMC4642650.c14
+  verdict: agrees
+  where: Results and Figure 3a
+  quote: Interestingly, one of the immortalized cell lines, BEAS-2B, did express CIP2A while another cell line HBEC3
+    was negative of CIP2A expression.
+  note: No detectable signal with loading control present.
+- claim_id: PMC4642650.c30
+  verdict: conflicts
+  where: Results and Figure 5c
+  quote: As shown in Fig. 5c, in the DMSO (0 μm) treated group, the cell proliferation of CIP2A overexpression cell
+    line was 41.6 % higher than the control group.
+  note: The direction field states a decrease. The paper reports an increase of 41.6% relative to control in the
+    vehicle comparison.
+- claim_id: PMC4642650.c15
+  verdict: agrees
+  where: Results and Figure 3a
+  quote: To examine the role of CIP2A in lung cancer, we first established the expression profile of CIP2A in two
+    immortalized lung cell lines (BEAS-2B and HBEC3), six lung cancer cell lines including four non-small cell lung
+    cancer cell lines (A549, H460, H1299 and H838), and two small cell lung cancer cell lines (H69 and H146). Interestingly,
+    one of the immortalized cell lines, BEAS-2B, did express CIP2A while another cell line HBEC3 was negative of
+    CIP2A expression. In contrast to the immortalized cell lines, all of these six lung cancer cell lines are expressing
+    endogenous CIP2A with distinct expression level (Fig. 3a).
+  note: All six malignant lines show a band. The two immortalized controls are separate.

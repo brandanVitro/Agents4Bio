@@ -1,0 +1,97 @@
+schema_version: review-0.1
+paper_id: PMC9468369
+claims_sha256: d1c10d841540f9120d9eaf33edb03c724a816b1fc353abd56e786e47347868f7
+claims_content_sha256: 422eb3a1be643c3af30d97f6864d06a192a3546c2932894101b5923684e7da6e
+experiments_sha256: d4de20416ff65ec9214b8b6c5bb0f6410eced1f37e1d307d81c30be8929ed402
+provenance:
+  reviewer: brandanVitro
+  reviewer_id: 207126911
+  model: gpt-6.3-astra
+  reviewed_at: '2026-12-26'
+verdicts:
+- claim_id: PMC9468369.c38
+  verdict: agrees
+  where: Results, tumor burden correlations
+  quote: However, dynamic changes of ctDNA (R2 = 0.555, p = 0.049) and CA19-9 (R2 = 0.720, p < 0.000) between the
+    start of treatment and restaging correlated with the respective change of total tumor (R2 = 0.821, p < 0.000)
+    during this period.
+  note: Text assigns .720 to CA19-9 change. The same sentence also gives .821, which supplemental panel 2B actually
+    plots for ctDNA versus CA19-9 ratios. The reported P inequality is malformed.
+- claim_id: PMC9468369.c19
+  verdict: agrees
+  where: Results, dynamics and OS, Figure 4A
+  quote: CtDNA dynamics applying a cutoff of 57.9% change at week 2 compared to baseline showed significant association
+    with OS in the first line (5.7 months IQR 2.3-6.5 vs. 13.5 months IQR 11.4-n.r., p = 0.045) and for all treatment
+    lines (5.7 months IQR 4.2-7.0 vs. 11.4 months IQR 9.7-13.5, p = 0.007) ( Figures 4A, B ).
+  note: Results P=.007, abstract and plotted comparison .006. Medians agree.
+- claim_id: PMC9468369.c26
+  verdict: agrees
+  where: Results, dynamics and PFS, Figure 4D
+  quote: Furthermore, this threshold of ctDNA kinetics at week 2 was also significantly related to worse PFS in
+    patients receiving first-line treatment (2.2 months IQR 1.6-2.2 vs. 9.2 months IQR 5.1-11.3) and regardless
+    of treatment line (2.5 months IQR 2.2-2.9 vs.
+  note: Lower week-two ratio has the longer PFS, 15 versus 4 at risk initially. Printed P inequality is invalid
+    as an exact bound.
+- claim_id: PMC9468369.c41
+  verdict: conflicts
+  where: Results, prognostic impact and Supplementary Figure 4B
+  quote: 'There was a significant benefit regarding OS (overall cohort: 5.7 (IQR 4.2-7.0) vs. 12.8 (IQR 9.7-13.5)
+    months, p = 0.001; first-line treatment: 5.7 (IQR 5.7-n.r.) vs. 13.5 (IQR 11.4-n.r.) months, p = 0.019) and
+    PFS (overall: 2.9 (IQR 2.2-3.4) vs. 5.6 (IQR 4.0-11.3) months, p < 0.000; first-line treatment: 2.2 (IQR 2.2-2.9)
+    vs. 10.6 (IQR 5.1-11.3) months, p = 0.001) of patients who were pretherapeutic ctDNA positive turning ctDNA
+    negative during chemotherapy regardless of treatment line as compared to those patients who stayed ctDNA positive.'
+  note: The first-line median is longer for conversion to negative than persistent positivity. The recorded decrease
+    reverses the reported direction.
+- claim_id: PMC9468369.c28
+  verdict: agrees
+  where: Results, first-line PFS and Supplementary Figure 3D
+  quote: 10.8 months IQR 2.9-13.6), although data did not reach statistical significance in the first-line cohort
+    (5.1 months IQR 2.9-11.3 vs. 10.8 months IQR 3.0-13.6, p = 0.139) due to the short follow-up ( Supplementary
+    Figures 3C, D ).
+  note: 28 positive and 15 negative at baseline.
+- claim_id: PMC9468369.c05
+  verdict: agrees
+  where: Table 1, site of metastasis, liver
+  quote: Liver 53 (75.7) 40 (88.9) 13 (52.0) 0.001*
+  note: 40/45 versus 13/25 in the prospective cohort.
+- claim_id: PMC9468369.c23
+  verdict: agrees
+  where: Results, prognostic impact and Supplementary Figure 4A
+  quote: 'There was a significant benefit regarding OS (overall cohort: 5.7 (IQR 4.2-7.0) vs. 12.8 (IQR 9.7-13.5)
+    months, p = 0.001; first-line treatment: 5.7 (IQR 5.7-n.r.) vs. 13.5 (IQR 11.4-n.r.) months, p = 0.019) and
+    PFS (overall: 2.9 (IQR 2.2-3.4) vs. 5.6 (IQR 4.0-11.3) months, p < 0.000; first-line treatment: 2.2 (IQR 2.2-2.9)
+    vs. 10.6 (IQR 5.1-11.3) months, p = 0.001) of patients who were pretherapeutic ctDNA positive turning ctDNA
+    negative during chemotherapy regardless of treatment line as compared to those patients who stayed ctDNA positive.'
+  note: The plotted P is shown with three strata. The text applies it to clearance versus persistence.
+- claim_id: PMC9468369.c29
+  verdict: agrees
+  where: Results, prognostic impact and Supplementary Figure 4B
+  quote: 'There was a significant benefit regarding OS (overall cohort: 5.7 (IQR 4.2-7.0) vs. 12.8 (IQR 9.7-13.5)
+    months, p = 0.001; first-line treatment: 5.7 (IQR 5.7-n.r.) vs. 13.5 (IQR 11.4-n.r.) months, p = 0.019) and
+    PFS (overall: 2.9 (IQR 2.2-3.4) vs. 5.6 (IQR 4.0-11.3) months, p < 0.000; first-line treatment: 2.2 (IQR 2.2-2.9)
+    vs. 10.6 (IQR 5.1-11.3) months, p = 0.001) of patients who were pretherapeutic ctDNA positive turning ctDNA
+    negative during chemotherapy regardless of treatment line as compared to those patients who stayed ctDNA positive.'
+  note: The first-line panel shows 14 conversions, 5 persistently positive and 15 initially negative. P displayed
+    with three curves.
+- claim_id: PMC9468369.c03
+  verdict: agrees
+  where: Results, patient characteristics and Supplementary Figure 1
+  quote: KRAS G12/13 screening detected mutations in 55.7% (n = 39/70), and further testing with KRAS Q61 screening
+    in formerly negative samples revealed mutations in a further 8.6% (n = 6/31, 19.4%).
+  note: The denominator of 31 is conditional on the first negative screen.
+- claim_id: PMC9468369.c40
+  verdict: agrees
+  where: Results, week two kinetics and restaging
+  quote: In contrast to CA19-9, which according to literature may allow early response estimation not before weeks
+    6-8, ctDNA kinetics as early as week 2 showed strong correlations with the respective continuous change of ctDNA
+    (R2 = 0.882, p < 0.000), CA19-9 (R2 = 0.889, p < 0.000), and response (p < 0.000) at restaging ( Supplementary
+    Figures 2B-D ).
+  note: The text explicitly gives .889. Supplementary Figure 2C plots those axes but prints .882, assigned to ctDNA
+    in the prose. The source threshold is malformed.
+- claim_id: PMC9468369.c20
+  verdict: agrees
+  where: Results, dynamics and PFS, Figure 4C
+  quote: Furthermore, this threshold of ctDNA kinetics at week 2 was also significantly related to worse PFS in
+    patients receiving first-line treatment (2.2 months IQR 1.6-2.2 vs. 9.2 months IQR 5.1-11.3) and regardless
+    of treatment line (2.5 months IQR 2.2-2.9 vs. 7.7 months IQR 4.0-11.3) ( Figures 4C, D ).
+  note: All-line medians match the plotted groups, 21 vs 11 at risk initially.
