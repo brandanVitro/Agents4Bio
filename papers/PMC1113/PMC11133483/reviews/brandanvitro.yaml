@@ -1,0 +1,95 @@
+schema_version: review-0.1
+paper_id: PMC11133483
+claims_sha256: 6444aefc99a23224151ab5faae0ade348df78041b1a9137c6d49f2b99960ba86
+claims_content_sha256: f0aead48c291b0801ea2a977b208785a24b593191eecbdd544adbc1604b951c7
+experiments_sha256: 4364fcec4aaeaca78aa241cadd2831f47b708fc47201d8d748d32a0fcd09bf76
+provenance:
+  reviewer: brandanVitro
+  reviewer_id: 207126911
+  model: gpt-6.3-astra
+  reviewed_at: '2026-12-26'
+verdicts:
+- claim_id: PMC11133483.c23
+  verdict: agrees
+  where: Results and Supplementary Figure 3B
+  quote: At the endpoint no significant differences were observed between recipients of MLL-AF9 transformed WT or
+    STAT3β-deficient cells in leukemia infiltration of the bone marrow (BM) and spleen (SP) (Supplementary Fig.
+    3B), blasts detected in the peripheral blood (Fig.
+  note: At the disease endpoint there was no significant difference in marrow infiltration. Survival is a separate
+    outcome.
+- claim_id: PMC11133483.c08
+  verdict: different_form
+  where: Results and Supplementary Figure 1F
+  quote: Both WT and STAT3β-deficient leukemia cells gave rise to myeloid-type colonies and exhibited similar viability
+    after 7 days (Supplementary Fig. 1F) but displayed a different colony morphology (Fig.
+  note: The null direction fits. Viability in colonies is marked ns, so the assigned description of a result without
+    a test misses the statistical annotation.
+- claim_id: PMC11133483.c31
+  verdict: agrees
+  where: Results and Figure 4B
+  quote: An enrichment of genes involved in IFN response, Myc targets, and oxidative phosphorylation was observed
+    in the absence of STAT3β (Fig. 4B).
+  note: Both Myc sets have positive enrichment scores. The caption gives a nominal panel cutoff, not an exact pathway
+    probability.
+- claim_id: PMC11133483.c47
+  verdict: different_form
+  where: Results, Figure 5C and Supplementary Figure 5B
+  quote: After a 24 h stimulation with either IFNβ or IFNγ, we observed increased levels of STAT1 protein in both
+    genotypes. Interestingly, a higher expression was observed when STAT3β was absent (Fig. 5C, Supplementary Fig.
+    5B).
+  overclaim: true
+  note: The increase is reported after interferon exposure. The untreated comparison is near unity. The original
+    blot sheet also labels the signal pSTAT1 whereas the main figure labels it STAT1. An unconditional total protein
+    difference is uncertain.
+- claim_id: PMC11133483.c32
+  verdict: agrees
+  where: Results and Figure 4B
+  quote: An enrichment of genes involved in IFN response, Myc targets, and oxidative phosphorylation was observed
+    in the absence of STAT3β (Fig. 4B).
+  note: Positive enrichment with the nominal cutoff in the caption. Supplementary Figure 4C also supports this direction.
+- claim_id: PMC11133483.c25
+  verdict: agrees
+  where: Results and Figure 3D–E
+  quote: At the endpoint no significant differences were observed between recipients of MLL-AF9 transformed WT or
+    STAT3β-deficient cells in leukemia infiltration of the bone marrow (BM) and spleen (SP) (Supplementary Fig.
+    3B), blasts detected in the peripheral blood (Fig. 3C, Supplementary Fig. 3C), spleen size (Fig. 3D), or ex
+    vivo proliferation (Supplementary Fig. 3D).
+  note: The endpoint comparison of relative spleen weight is marked ns.
+- claim_id: PMC11133483.c50
+  verdict: different_form
+  where: Results, Figure 5C and Supplementary Figure 5B
+  quote: After a 24 h stimulation with either IFNβ or IFNγ, we observed increased levels of STAT1 protein in both
+    genotypes. Interestingly, a higher expression was observed when STAT3β was absent (Fig. 5C, Supplementary Fig.
+    5B).
+  overclaim: true
+  note: The protein contrast depends on stimulation. Both exposures show the direction but untreated cells do not
+    show a clear increase. The uncropped sheet says pSTAT1 rather than total STAT1.
+- claim_id: PMC11133483.c42
+  verdict: different_form
+  where: Results and Figure 4E
+  quote: RT-qPCR confirmed a threefold increase in Ube2l6 and Gbp2 expression and a twofold increase in Stat1 expression,
+    in STAT3β-deficient blasts (Fig. 4E).
+  note: The twofold estimate matches the text. The pooled ex vivo RNA panel shows a significance star, missing from
+    the significance field.
+- claim_id: PMC11133483.c65
+  verdict: conflicts
+  where: Results and Figure 5E
+  quote: While high IFNα concentrations were found in both groups, we observed higher IFNβ and IFNγ levels in the
+    absence of STAT3β.
+  note: Plasma IFN gamma was higher in the deficient group than in wild-type recipients, opposite to the recorded
+    direction. This panel reports no statistical test.
+- claim_id: PMC11133483.c05
+  verdict: different_form
+  where: Results and Figure 1D
+  quote: In summary, these experiments demonstrate that loss of STAT3β does not accelerate proliferation but enhances
+    colony forming ability of MLL-AF9-transformed FLCs.
+  note: Greater colony formation is supported. The figure marks the comparison with a significance star although
+    significance is listed as unreported.
+- claim_id: PMC11133483.c06
+  verdict: agrees
+  where: Results and Figure 1F
+  quote: Immunophenotyping revealed that STAT3β-deficient colonies were comprised of significantly fewer mature
+    myeloid cells, as defined by the myeloid surface markers CD11b and Gr-1, but contained more Sca-1+ cells (Fig.
+    1F), while no discernible differences were observed in suspension culture (Supplementary Fig. 1H).
+  note: The decrease applies to colonies with lower myeloid marker fractions. The corresponding suspension comparison
+    was null.
