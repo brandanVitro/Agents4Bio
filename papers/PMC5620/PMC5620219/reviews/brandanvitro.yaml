@@ -1,0 +1,82 @@
+schema_version: review-0.1
+paper_id: PMC5620219
+claims_sha256: 890973b50efc280c977c6fcbb088a3e4f9e1ccca7c637bc61ed72b1644070a4b
+claims_content_sha256: 9b144ba2b3fdc42dfb6e7d627ea2011048c300c54317b2c12d2c3232aa4bedc1
+experiments_sha256: 32731ac257e78360d7539a56a53f60a871ecc096d31dde4ca43ae59b1acf3f8f
+provenance:
+  reviewer: brandanVitro
+  reviewer_id: 207126911
+  model: gpt-6.3-astra
+  reviewed_at: '2026-12-26'
+verdicts:
+- claim_id: PMC5620219.c29
+  verdict: agrees
+  where: Testing set, Figure 2B and random split in Methods
+  quote: Moreover, the time-dependent ROC analysis for survival prediction of the six-lncRNA signature achieved
+    an AUC of 0.725 at three years and 0.717 at five years (Figure 2B).
+- claim_id: PMC5620219.c52
+  verdict: agrees
+  where: Functional analysis and Figure 5, GO:0007175
+  quote: We first examined the correlation between lncRNA expression and mRNA expression in patients of training
+    dataset and identified 320 mRNAs that were positively or negatively correlated (top 1%) with that of at least
+    one of the six prognostic lncRNAs as previously described [16, 26]. Then we performed GO function enrichment
+    analysis for 320 co-expressed mRNAs and found that these 320 co-expressed mRNAs clustered most significantly
+    in five GO biological progress, including TRIF-dependent Toll-like receptor signaling pathway, negative regulation
+    of epidermal growth factor-activated receptor activity, protein ubiquitination, negative regulation of the apoptotic
+    process (Figure 5).
+- claim_id: PMC5620219.c30
+  verdict: agrees
+  where: Testing set and Table 2 univariate column
+  quote: In univariate analysis, the HR of high-risk scores versus low-risk scores for overall survival was 1.127
+    (95% CI = 1.071-1.458; p = 0.036) (Table 2), demonstrating a significant association between the six-lncRNA
+    signature and patients' overall survival.
+- claim_id: PMC5620219.c12
+  verdict: agrees
+  where: Development of signature, multivariable score and Table 1 identifier
+  quote: 'Then a six-lncRNA prognostic signature was developed by risk scoring method based on a linear combination
+    of the expression levels of six independent prognostic lncRNAs, weighted by the coefficients derived from the
+    multivariate Cox regression analysis as follows: Risk Score = ((0.5863* expression value of ENSG00000224189)
+    + (0.2741* expression value of ENSG00000227477) +(0.3469* expression value of ENSG00000237152) + (0.6762*expression
+    value of ENSG00000235314) + (0.4024* expression value of ENSG00000230838) + (0.2772* expression value of ENSG00000231249)).'
+- claim_id: PMC5620219.c09
+  verdict: agrees
+  where: Table 1, LINC00957
+  quote: 'ENSG00000235314 LINC00957 Chr 7: 44, 039, 171-44, 042, 306(+) 1.711 0.537 0.025'
+  note: The value is printed in the table, although it exceeds the stated initial screening threshold.
+- claim_id: PMC5620219.c49
+  verdict: different_form
+  where: Stratified analysis and Figure 4D
+  quote: The same analyses were conducted in different stages showed that within each stage stratum, the six-lncRNA
+    signature could further subdivide the patients into those likely to have longer survival and those likely to
+    have shorter survival (Figure 4C and Figure 4D).
+  note: The narrative describes the separation. The advanced-stage plot also shows shorter survival in the high-risk
+    group, 85 versus 63 participants and P=0.005.
+- claim_id: PMC5620219.c01
+  verdict: agrees
+  where: Training set, univariate screen
+  quote: We first performed univariate Cox regression analysis to examine the association between lncRNA expression
+    and overall survival of patients with ER-positive breast cancer in the training dataset and identified 24 lncRNAs
+    that are significantly associated with overall survival of ER-positive patients (p < 0.01).
+- claim_id: PMC5620219.c02
+  verdict: agrees
+  where: Training set, multivariable selection
+  quote: Then all these candidate prognostic lncRNAs were subjected to multivariate Cox regression analysis to consider
+    their interactive effects, and a total of six lncRNAs were found to be independently correlated with patients'
+    overall survival (Table 1).
+- claim_id: PMC5620219.c05
+  verdict: agrees
+  where: Table 1, STK4-AS1
+  quote: 'ENSG00000227477 STK4-AS1 Chr 20: 44, 963, 794-44, 966, 402(−) 1.389 0.329 0.002'
+- claim_id: PMC5620219.c25
+  verdict: agrees
+  where: Testing set and Figure 2A
+  quote: By using the same risk score model, 308 patients of the testing dataset was classified into high-risk group
+    (n = 163) and low-risk group (n = 145) using the same risk cutoff values for the training dataset.
+- claim_id: PMC5620219.c55
+  verdict: conflicts
+  where: Independence of prognostic value, Table 2 testing set
+  quote: The HR of high-risk group versus low-risk group for overall survival was 1.455 in the training dataset
+    (95% CI = 1.257-1.685; p < 0.001), 1.189 in the testing dataset (95% CI = 1.166-1.525; p = 0.017) and 1.473
+    in the entire TCGA dataset (95% CI = 1.284-1.69; p < 0.001) when controlling for other clinical variables.
+  note: Adjusted death HR above one for high versus low scores corresponds to shorter overall survival, consistent
+    with the reported test-set survival comparison.
