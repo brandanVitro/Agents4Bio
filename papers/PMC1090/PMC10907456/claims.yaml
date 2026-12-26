@@ -1,0 +1,1049 @@
+schema_version: '0.4'
+paper_id: PMC10907456
+claims:
+- subject:
+    kind: measured_outcome
+    label: first complete remission
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: diffuse large B-cell lymphoma
+    id: MONDO:0018905
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: Eventually, 564 patients were included. After first-line treatment, 413 patients obtained CR.
+  backed_by:
+  - e01
+  notes: First-line response in the eligible cohort.
+  reported_stats:
+    numerator: 413
+    denominator: 564
+    percent: 73.2
+  claim_id: PMC10907456.c01
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: relapse
+    id: EFO:0004952
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: diffuse large B-cell lymphoma
+    id: MONDO:0018905
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: 'After first-line treatment, 413 patients obtained CR. With a median follow-up of 65.1 months (range: 0.1-159.3
+      months), 59 patients relapsed: 32 patients (54.2%) relapsed within 1 year, and 27 patients (45.8%) relapsed 1 year or
+      more from CR1(Fig.'
+  backed_by:
+  - e01
+  notes: Among first complete responders at median follow-up of 65.1 months. Biopsy was optional with concordant clinical
+    and PET evidence.
+  reported_stats:
+    numerator: 59
+    denominator: 413
+    percent: 14.3
+  claim_id: PMC10907456.c02
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: relapse within one year of complete remission
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: diffuse large B-cell lymphoma
+    id: MONDO:0018905
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: 'With a median follow-up of 65.1 months (range: 0.1-159.3 months), 59 patients relapsed: 32 patients (54.2%) relapsed
+      within 1 year, and 27 patients (45.8%) relapsed 1 year or more from CR1(Fig.'
+  backed_by:
+  - e02
+  notes: Among relapses, 32 were early and 27 later. Results and Figure 1 give 45.8% later versus 46.8% in the abstract.
+  reported_stats:
+    numerator: 32
+    denominator: 59
+    percent: 54.2
+  claim_id: PMC10907456.c03
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: elevated lactate dehydrogenase
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: relapse before one year
+  direction: increase
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: 'Patients relapsing in 1 year showed an inferior risk profile at diagnosis: elevated LDH level (P = 0.002), high
+      ECOG PS (P = 0.02), and high IPI (P = 0.004).'
+  backed_by:
+  - e02
+  notes: 21 versus 7 elevated. Printed normal counts and percentages do not reconcile.
+  reported_stats:
+    p_value: 0.002
+  comparison:
+    type: two_group
+    comparator:
+      label: relapse at one year or later
+  claim_id: PMC10907456.c04
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: ECOG performance status ≥2
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: relapse before one year
+  direction: increase
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: 'Patients relapsing in 1 year showed an inferior risk profile at diagnosis: elevated LDH level (P = 0.002), high
+      ECOG PS (P = 0.02), and high IPI (P = 0.004).'
+  backed_by:
+  - e02
+  notes: 23 versus 11 cases. The printed later percentage conflicts with 11 of 27.
+  reported_stats:
+    p_value: 0.02
+  comparison:
+    type: two_group
+    comparator:
+      label: relapse at one year or later
+  claim_id: PMC10907456.c05
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: International Prognostic Index 3–5
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: relapse before one year
+  direction: increase
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: 'Patients relapsing in 1 year showed an inferior risk profile at diagnosis: elevated LDH level (P = 0.002), high
+      ECOG PS (P = 0.02), and high IPI (P = 0.004).'
+  backed_by:
+  - e02
+  notes: 24/32 versus 10/27.
+  reported_stats:
+    p_value: 0.004
+  comparison:
+    type: two_group
+    comparator:
+      label: relapse at one year or later
+  claim_id: PMC10907456.c06
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: age
+    id: EFO:0000246
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: relapse before one year
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: The difference in age and gender was non-significant between the two groups.
+  backed_by:
+  - e02
+  notes: Unadjusted comparison among relapsing patients.
+  reported_stats:
+    p_value: 0.797
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: relapse at one year or later
+  claim_id: PMC10907456.c07
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: sex distribution
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: relapse before one year
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: The difference in age and gender was non-significant between the two groups.
+  backed_by:
+  - e02
+  notes: Unadjusted comparison among relapsing patients.
+  reported_stats:
+    p_value: 0.43
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: relapse at one year or later
+  claim_id: PMC10907456.c08
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: cell of origin
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: relapse before one year
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: No significant difference was identified in cell of origin, Ann Arbor stage, extranodal involvement, bone marrow
+      involvement, β2-MG, and LMR.
+  backed_by:
+  - e02
+  notes: Unadjusted comparison among relapsing patients.
+  reported_stats:
+    p_value: 0.555
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: relapse at one year or later
+  claim_id: PMC10907456.c09
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: Ann Arbor stage
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: relapse before one year
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: No significant difference was identified in cell of origin, Ann Arbor stage, extranodal involvement, bone marrow
+      involvement, β2-MG, and LMR.
+  backed_by:
+  - e02
+  notes: Unadjusted comparison among relapsing patients.
+  reported_stats:
+    p_value: 0.084
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: relapse at one year or later
+  claim_id: PMC10907456.c10
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: extranodal involvement
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: relapse before one year
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: No significant difference was identified in cell of origin, Ann Arbor stage, extranodal involvement, bone marrow
+      involvement, β2-MG, and LMR.
+  backed_by:
+  - e02
+  notes: Unadjusted comparison among relapsing patients.
+  reported_stats:
+    p_value:
+      value: 0.999
+      relation: above
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: relapse at one year or later
+  claim_id: PMC10907456.c11
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: bone marrow involvement
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: relapse before one year
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: No significant difference was identified in cell of origin, Ann Arbor stage, extranodal involvement, bone marrow
+      involvement, β2-MG, and LMR.
+  backed_by:
+  - e02
+  notes: Unadjusted comparison among relapsing patients.
+  reported_stats:
+    p_value:
+      value: 0.999
+      relation: above
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: relapse at one year or later
+  claim_id: PMC10907456.c12
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: lymphocyte to monocyte ratio
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: relapse before one year
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: No significant difference was identified in cell of origin, Ann Arbor stage, extranodal involvement, bone marrow
+      involvement, β2-MG, and LMR.
+  backed_by:
+  - e02
+  notes: Unadjusted comparison among relapsing patients.
+  reported_stats:
+    p_value: 0.803
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: relapse at one year or later
+  claim_id: PMC10907456.c13
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: EBV DNA elevation
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: relapse before one year
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: EBV DNA was available for 37 cases. However, no distinction was detected between two groups.
+  backed_by:
+  - e02
+  notes: Unadjusted comparison among relapsing patients. Available for 37.
+  reported_stats:
+    p_value: 0.433
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: relapse at one year or later
+  claim_id: PMC10907456.c14
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: first-line autologous transplant
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: relapse before one year
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Overall, 13 patients received adjuvant radiotherapy and 8 patients received front-line autologous stem cell transplant
+      (ASCT) as consolidation. Nevertheless, no statistical difference was found.
+  backed_by:
+  - e02
+  notes: Unadjusted comparison among relapsing patients.
+  reported_stats:
+    p_value: 0.269
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: relapse at one year or later
+  claim_id: PMC10907456.c15
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: adjuvant radiotherapy
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: relapse before one year
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Overall, 13 patients received adjuvant radiotherapy and 8 patients received front-line autologous stem cell transplant
+      (ASCT) as consolidation. Nevertheless, no statistical difference was found.
+  backed_by:
+  - e02
+  notes: Unadjusted comparison among relapsing patients.
+  reported_stats:
+    p_value: 0.345
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: relapse at one year or later
+  claim_id: PMC10907456.c16
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: beta-2 microglobulin
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: relapse before one year
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: qualitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: No significant difference was identified in cell of origin, Ann Arbor stage, extranodal involvement, bone marrow
+      involvement, β2-MG, and LMR.
+  backed_by:
+  - e02
+  notes: Authors report no difference without supplying a test value.
+  comparison:
+    type: two_group
+    comparator:
+      label: relapse at one year or later
+  claim_id: PMC10907456.c17
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: reduced relative chemotherapy dose
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: relapse before one year
+  direction: increase
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Reduction in dosage was more common in patients with relapse within 1 year (46.9%). In the other group, 25.9% of
+      patients received a reduced regimen. Overall, 13 patients received adjuvant radiotherapy and 8 patients received front-line
+      autologous stem cell transplant (ASCT) as consolidation. Nevertheless, no statistical difference was found.
+  backed_by:
+  - e02
+  notes: More reductions numerically in the early group.
+  reported_stats:
+    early_percent: 46.9
+    late_percent: 25.9
+    p_value: 0.114
+  comparison:
+    type: two_group
+    comparator:
+      label: relapse at one year or later
+  claim_id: PMC10907456.c18
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: ECOG performance status
+  predicate: associated_with
+  object:
+    kind: measured_outcome
+    label: relapse before one year
+  direction: not_stated
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+  backed_by:
+  - e02
+  notes: Univariate logistic estimate among relapses. Reference coding is unspecified.
+  reported_stats:
+    odds_ratio: 0.269
+    ci:
+      low: 0.091
+      high: 0.798
+      level: 95
+    p_value: 0.018
+    read_from_figure: true
+  comparison:
+    type: multi_level
+  claim_id: PMC10907456.c19
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: International Prognostic Index
+  predicate: associated_with
+  object:
+    kind: measured_outcome
+    label: relapse before one year
+  direction: not_stated
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+  backed_by:
+  - e02
+  notes: Univariate logistic estimate among relapses. Reference coding is unspecified.
+  reported_stats:
+    odds_ratio: 0.196
+    ci:
+      low: 0.064
+      high: 0.6
+      level: 95
+    p_value: 0.004
+    read_from_figure: true
+  comparison:
+    type: multi_level
+  claim_id: PMC10907456.c20
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: lactate dehydrogenase
+  predicate: associated_with
+  object:
+    kind: measured_outcome
+    label: relapse before one year
+  direction: not_stated
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+  backed_by:
+  - e02
+  notes: Univariate logistic estimate among relapses. Reference coding is unspecified.
+  reported_stats:
+    odds_ratio: 4.364
+    ci:
+      low: 1.382
+      high: 13.772
+      level: 95
+    p_value: 0.012
+    read_from_figure: true
+  comparison:
+    type: multi_level
+  claim_id: PMC10907456.c21
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: ECOG performance status
+  predicate: associated_with
+  object:
+    kind: measured_outcome
+    label: relapse before one year
+  direction: not_stated
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Discussion
+    figure_or_table: Table 2
+    quote: In a multivariate logistic regression analysis, we found that a higher ECOG PS and IPI score were closely associated
+      with early relapses.
+  backed_by:
+  - e02
+  notes: Higher scores characterized early relapses. Odds ratio coding unspecified. Only retained terms shown, LDH also met
+    the screening threshold.
+  reported_stats:
+    odds_ratio: 0.274
+    ci:
+      low: 0.08
+      high: 0.936
+      level: 95
+    p_value: 0.039
+    read_from_figure: true
+  comparison:
+    type: multi_level
+    adjusted_for:
+    - label: International Prognostic Index
+  claim_id: PMC10907456.c22
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: International Prognostic Index
+  predicate: associated_with
+  object:
+    kind: measured_outcome
+    label: relapse before one year
+  direction: not_stated
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Discussion
+    figure_or_table: Table 2
+    quote: In a multivariate logistic regression analysis, we found that a higher ECOG PS and IPI score were closely associated
+      with early relapses.
+  backed_by:
+  - e02
+  notes: Higher scores characterized early relapses. Odds ratio coding unspecified. Only retained terms shown, LDH also met
+    the screening threshold.
+  reported_stats:
+    odds_ratio: 0.227
+    ci:
+      low: 0.066
+      high: 0.775
+      level: 95
+    p_value: 0.018
+    read_from_figure: true
+  comparison:
+    type: multi_level
+    adjusted_for:
+    - label: ECOG performance status
+  claim_id: PMC10907456.c23
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: biopsy-confirmed relapse
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: diffuse large B-cell lymphoma
+    id: MONDO:0018905
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: The relapse was biopsy-proven in 25 of 59 patients (42.4%). All of them relapsed with DLBCL histology.
+  backed_by:
+  - e02
+  notes: All sampled recurrences retained DLBCL histology.
+  reported_stats:
+    numerator: 25
+    denominator: 59
+    percent: 42.4
+  claim_id: PMC10907456.c24
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: second-line rituximab use
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: diffuse large B-cell lymphoma
+    id: MONDO:0018905
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Thirty-eight of 59 patients (64.4%) with relapse chose a rituximab-containing regimen as second-line treatment.
+  backed_by:
+  - e02
+  notes: Nineteen patients in each relapse group received it.
+  reported_stats:
+    numerator: 38
+    denominator: 59
+    percent: 64.4
+  claim_id: PMC10907456.c25
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: second-line autologous transplantation
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: diffuse large B-cell lymphoma
+    id: MONDO:0018905
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Only 4 patients in our study received second-line ASCT afterward. A considerable proportion of patients with relapse
+      lost eligibility for ASCT due to a poor response to classic salvage chemotherapy (n = 16) or a rapid decline in clinical
+      status (n = 25). Another barrier to accessing ASCT was the relevant high cost (n = 10).
+  backed_by:
+  - e02
+  notes: One early and three later cases. Reported barriers included poor response (16), clinical decline (25) and cost (10).
+    No reliable benefit estimate.
+  reported_stats:
+    numerator: 4
+    denominator: 59
+  claim_id: PMC10907456.c26
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: second complete remission after CAR T-cell therapy
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: diffuse large B-cell lymphoma
+    id: MONDO:0018905
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Discussion
+    quote: Only one person in our cohort was administered CAR-T therapy. This patient achieved CR and was still alive till
+      the last follow-up, expanding curative options for this population.
+  backed_by:
+  - e02
+  notes: The sole treated patient was alive at last contact. An isolated observation cannot establish effectiveness.
+  reported_stats:
+    numerator: 1
+    denominator: 1
+  claim_id: PMC10907456.c27
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: relapse before one year
+  direction: decrease
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2
+    quote: A trend of better five-year OS was observed in patients who relapsed after 1 year than those who relapsed within
+      1 year (median OS, 42.65, and 24.2 months, respectively; log-rank test, P = 0.04; Fig. 2).
+  backed_by:
+  - e02
+  notes: Log-rank comparison. Methods start at diagnosis while the caption starts at relapse. Legend uses >1 year whereas
+    Table 1 includes one year.
+  reported_stats:
+    early_median_months: 24.2
+    late_median_months: 42.65
+    p_value: 0.04
+  comparison:
+    type: two_group
+    comparator:
+      label: relapse at one year or later
+  claim_id: PMC10907456.c28
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: ECOG performance status
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+  backed_by:
+  - e02
+  notes: Univariate survival test. Table 4 gives only P. The text calls both scores significant, inconsistent with ECOG P=.094.
+  reported_stats:
+    p_value: 0.094
+    read_from_figure: true
+  comparison:
+    type: survival
+  claim_id: PMC10907456.c29
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: ECOG performance status
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Both ECOG PS and IPI scores failed to be statistically significant in COX regression analysis though they are significant
+      in univariate analysis.
+  backed_by:
+  - e02
+  notes: Adjusted Cox estimate, coding unspecified.
+  reported_stats:
+    hazard_ratio: 1.253
+    ci:
+      low: 0.572
+      high: 2.741
+      level: 95
+    p_value: 0.573
+    read_from_figure: true
+  comparison:
+    type: survival
+    adjusted_for:
+    - label: International Prognostic Index
+    - label: relapse timing
+  claim_id: PMC10907456.c30
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: International Prognostic Index
+  predicate: associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: not_stated
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+  backed_by:
+  - e02
+  notes: Univariate survival test. Table 4 gives only P. The text calls both scores significant, inconsistent with ECOG P=.094.
+  reported_stats:
+    p_value: 0.044
+    read_from_figure: true
+  comparison:
+    type: survival
+  claim_id: PMC10907456.c31
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: International Prognostic Index
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Both ECOG PS and IPI scores failed to be statistically significant in COX regression analysis though they are significant
+      in univariate analysis.
+  backed_by:
+  - e02
+  notes: Adjusted Cox estimate, coding unspecified.
+  reported_stats:
+    hazard_ratio: 0.957
+    ci:
+      low: 0.392
+      high: 2.333
+      level: 95
+    p_value: 0.922
+    read_from_figure: true
+  comparison:
+    type: survival
+    adjusted_for:
+    - label: ECOG performance status
+    - label: relapse timing
+  claim_id: PMC10907456.c32
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: relapse timing
+  predicate: associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: not_stated
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Multivariate analysis for OS showed that relapse within 1 year was an independent parameter for reduced overall
+      survival (HR 0.241, 95% CI 0.1-0.583, P = 0.002, Table 4).
+  backed_by:
+  - e02
+  notes: The authors describe poorer survival after early relapse. Reference coding for the reported death HR is unspecified,
+    so no orientation is assigned to the ratio.
+  reported_stats:
+    hazard_ratio: 0.241
+    ci:
+      low: 0.1
+      high: 0.583
+      level: 95
+    p_value: 0.002
+  comparison:
+    type: survival
+    adjusted_for:
+    - label: ECOG performance status
+    - label: International Prognostic Index
+  claim_id: PMC10907456.c33
+  context_id: ctx1
+discrepancies:
+- discrepancy_id: d01
+  kind: within_paper
+  claim_ids:
+  - PMC10907456.c03
+  statements:
+  - locator:
+      section: Abstract
+    quote: 'Among the 413 patients achieving a first complete remission, 59 underwent relapses: 32 patients (54.2%) relapsed
+      within 1 year, and 27 patients (46.8%) relapsed 1 year or more.'
+  - locator:
+      section: Results
+    quote: 'With a median follow-up of 65.1 months (range: 0.1-159.3 months), 59 patients relapsed: 32 patients (54.2%) relapsed
+      within 1 year, and 27 patients (45.8%) relapsed 1 year or more from CR1(Fig.'
+- discrepancy_id: d02
+  kind: within_paper
+  claim_ids:
+  - PMC10907456.c28
+  statements:
+  - locator:
+      section: Methods
+    quote: Overall survival (OS) was calculated from the date of diagnosis until the death or date of the last follow-up.
+  - locator:
+      section: Figure 2 legend
+    quote: 2Kaplan-Meier estimates of overall survival from the first relapse following a complete remission after front-line
+      treatment in patients with DLBCLTable 4Prognostic factors for patients with DLBCLVariableUnivariate analysisMultivariate
+      analysisP-valueHR(95% CI)P*-valueAge0.838Gender0.107COO0.26ECOG PS0.0941.253 (0.572-2.741)0.573Ann Arbor stage0.19IPI0.0440.957
+      (0.392-2.333)0.922Extranodal involvement0.949Bone marrow infiltration0.2211LDH0.354EBV DNA0.778Combined radiotherapy0.706ASCT0.283Relapse0.0020.241
+      (0.100-0.583)0.002*P-value calculated from COX regression analysis, differences with P < 0.05 considered statistically
+      significant
+- discrepancy_id: d03
+  kind: within_paper
+  claim_ids:
+  - PMC10907456.c29
+  statements:
+  - locator:
+      section: Results
+    quote: Both ECOG PS and IPI scores failed to be statistically significant in COX regression analysis though they are significant
+      in univariate analysis.
+  - locator:
+      section: Table 4
+    quote: ECOG PS 0.094 1.253 (0.572-2.741) 0.573

@@ -1,0 +1,1325 @@
+schema_version: '0.4'
+paper_id: PMC13359983
+claims:
+- subject:
+    kind: measured_outcome
+    label: two-minute step count
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: clinical group
+  direction: not_stated
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Patients diagnosed with multiple myeloma and follicular lymphoma also exhibited lower cardiorespiratory endurance
+      compared with the control group, H(3, N = 142) = 13.223, p = 0.0042.
+  backed_by:
+  - e01
+  notes: Kruskal-Wallis test across three outpatient diagnoses and healthy controls.
+  reported_stats:
+    h_statistic: 13.223
+    p_value: 0.0042
+    eta_squared: 0.075
+  comparison:
+    type: multi_level
+  claim_id: PMC13359983.c01
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: two-minute step count
+  predicate: not_associated_with
+  object:
+    kind: disease
+    label: chronic lymphocytic leukemia
+    id: MONDO:0004948
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3 and Table 4
+  backed_by:
+  - e01
+  notes: Table 3 medians and Table 4 Holm-corrected Dunn comparison. Right knee raises in two minutes.
+  reported_stats:
+    patient_median: 89
+    control_median: 95
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: healthy controls
+  claim_id: PMC13359983.c02
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: two-minute step count
+  predicate: differs_between
+  object:
+    kind: disease
+    label: multiple myeloma
+    id: MONDO:0009693
+  direction: decrease
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3 and Table 4
+    quote: Patients diagnosed with multiple myeloma and follicular lymphoma also exhibited lower cardiorespiratory endurance
+      compared with the control group, H(3, N = 142) = 13.223, p = 0.0042.
+  backed_by:
+  - e01
+  notes: Table 3 medians and Table 4 Holm-corrected Dunn comparison. Right knee raises in two minutes.
+  reported_stats:
+    patient_median: 83
+    control_median: 95
+    read_from_figure: true
+    p_value: 0.018
+  comparison:
+    type: two_group
+    comparator:
+      label: healthy controls
+  claim_id: PMC13359983.c03
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: two-minute step count
+  predicate: differs_between
+  object:
+    kind: disease
+    label: follicular lymphoma
+    id: MONDO:0018906
+  direction: decrease
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3 and Table 4
+    quote: Patients diagnosed with multiple myeloma and follicular lymphoma also exhibited lower cardiorespiratory endurance
+      compared with the control group, H(3, N = 142) = 13.223, p = 0.0042.
+  backed_by:
+  - e01
+  notes: Table 3 medians and Table 4 Holm-corrected Dunn comparison. Right knee raises in two minutes.
+  reported_stats:
+    patient_median: 82.5
+    control_median: 95
+    read_from_figure: true
+    p_value: 0.01
+  comparison:
+    type: two_group
+    comparator:
+      label: healthy controls
+  claim_id: PMC13359983.c04
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: 30-second chair stand repetitions
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: clinical group
+  direction: not_stated
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Patients with hematologic malignancies, regardless of diagnosis, exhibited significantly lower lower-limb strength
+      (H(3, N = 142) = 24.779, p < 0.0001) and poorer agility and dynamic balance (H(3, N = 142) = 24.993, p < 0.0001) compared
+      with the control group.
+  backed_by:
+  - e01
+  notes: Kruskal-Wallis test across three outpatient diagnoses and healthy controls.
+  reported_stats:
+    h_statistic: 24.779
+    p_value:
+      value: 0.0001
+      relation: below
+    eta_squared: 0.159
+  comparison:
+    type: multi_level
+  claim_id: PMC13359983.c05
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: 30-second chair stand repetitions
+  predicate: differs_between
+  object:
+    kind: disease
+    label: chronic lymphocytic leukemia
+    id: MONDO:0004948
+  direction: decrease
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3 and Table 4
+    quote: Patients with hematologic malignancies, regardless of diagnosis, exhibited significantly lower lower-limb strength
+      (H(3, N = 142) = 24.779, p < 0.0001) and poorer agility and dynamic balance (H(3, N = 142) = 24.993, p < 0.0001) compared
+      with the control group.
+  backed_by:
+  - e01
+  notes: Table 3 medians and Table 4 Holm-corrected Dunn comparison. Repetitions in 30 seconds.
+  reported_stats:
+    patient_median: 10
+    control_median: 13
+    read_from_figure: true
+    p_value: 0.002
+  comparison:
+    type: two_group
+    comparator:
+      label: healthy controls
+  claim_id: PMC13359983.c06
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: 30-second chair stand repetitions
+  predicate: differs_between
+  object:
+    kind: disease
+    label: multiple myeloma
+    id: MONDO:0009693
+  direction: decrease
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3 and Table 4
+    quote: Patients with hematologic malignancies, regardless of diagnosis, exhibited significantly lower lower-limb strength
+      (H(3, N = 142) = 24.779, p < 0.0001) and poorer agility and dynamic balance (H(3, N = 142) = 24.993, p < 0.0001) compared
+      with the control group.
+  backed_by:
+  - e01
+  notes: Table 3 medians and Table 4 Holm-corrected Dunn comparison. Repetitions in 30 seconds.
+  reported_stats:
+    patient_median: 9
+    control_median: 13
+    read_from_figure: true
+    p_value:
+      value: 0.0001
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: healthy controls
+  claim_id: PMC13359983.c07
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: 30-second chair stand repetitions
+  predicate: differs_between
+  object:
+    kind: disease
+    label: follicular lymphoma
+    id: MONDO:0018906
+  direction: decrease
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3 and Table 4
+    quote: Patients with hematologic malignancies, regardless of diagnosis, exhibited significantly lower lower-limb strength
+      (H(3, N = 142) = 24.779, p < 0.0001) and poorer agility and dynamic balance (H(3, N = 142) = 24.993, p < 0.0001) compared
+      with the control group.
+  backed_by:
+  - e01
+  notes: Table 3 medians and Table 4 Holm-corrected Dunn comparison. Repetitions in 30 seconds.
+  reported_stats:
+    patient_median: 11
+    control_median: 13
+    read_from_figure: true
+    p_value: 0.018
+  comparison:
+    type: two_group
+    comparator:
+      label: healthy controls
+  claim_id: PMC13359983.c08
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: Timed Up and Go duration
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: clinical group
+  direction: not_stated
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Patients with hematologic malignancies, regardless of diagnosis, exhibited significantly lower lower-limb strength
+      (H(3, N = 142) = 24.779, p < 0.0001) and poorer agility and dynamic balance (H(3, N = 142) = 24.993, p < 0.0001) compared
+      with the control group.
+  backed_by:
+  - e01
+  notes: Kruskal-Wallis test across three outpatient diagnoses and healthy controls.
+  reported_stats:
+    h_statistic: 24.993
+    p_value:
+      value: 0.0001
+      relation: below
+    eta_squared: 0.161
+  comparison:
+    type: multi_level
+  claim_id: PMC13359983.c09
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: Timed Up and Go duration
+  predicate: differs_between
+  object:
+    kind: disease
+    label: chronic lymphocytic leukemia
+    id: MONDO:0004948
+  direction: increase
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3 and Table 4
+    quote: Patients with hematologic malignancies, regardless of diagnosis, exhibited significantly lower lower-limb strength
+      (H(3, N = 142) = 24.779, p < 0.0001) and poorer agility and dynamic balance (H(3, N = 142) = 24.993, p < 0.0001) compared
+      with the control group.
+  backed_by:
+  - e01
+  notes: Table 3 medians and Table 4 Holm-corrected Dunn comparison. Longer time in seconds indicates worse function. Use
+    the table median despite the discussion wording.
+  reported_stats:
+    patient_median: 8.1
+    control_median: 6.84
+    read_from_figure: true
+    p_value: 0.032
+  comparison:
+    type: two_group
+    comparator:
+      label: healthy controls
+  claim_id: PMC13359983.c10
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: Timed Up and Go duration
+  predicate: differs_between
+  object:
+    kind: disease
+    label: multiple myeloma
+    id: MONDO:0009693
+  direction: increase
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3 and Table 4
+    quote: Patients with hematologic malignancies, regardless of diagnosis, exhibited significantly lower lower-limb strength
+      (H(3, N = 142) = 24.779, p < 0.0001) and poorer agility and dynamic balance (H(3, N = 142) = 24.993, p < 0.0001) compared
+      with the control group.
+  backed_by:
+  - e01
+  notes: Table 3 medians and Table 4 Holm-corrected Dunn comparison. Longer time in seconds indicates worse function. Use
+    the table median despite the discussion wording.
+  reported_stats:
+    patient_median: 9.45
+    control_median: 6.84
+    read_from_figure: true
+    p_value:
+      value: 0.0001
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: healthy controls
+  claim_id: PMC13359983.c11
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: Timed Up and Go duration
+  predicate: differs_between
+  object:
+    kind: disease
+    label: follicular lymphoma
+    id: MONDO:0018906
+  direction: increase
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3 and Table 4
+    quote: Patients with hematologic malignancies, regardless of diagnosis, exhibited significantly lower lower-limb strength
+      (H(3, N = 142) = 24.779, p < 0.0001) and poorer agility and dynamic balance (H(3, N = 142) = 24.993, p < 0.0001) compared
+      with the control group.
+  backed_by:
+  - e01
+  notes: Table 3 medians and Table 4 Holm-corrected Dunn comparison. Longer time in seconds indicates worse function. Use
+    the table median despite the discussion wording.
+  reported_stats:
+    patient_median: 8.45
+    control_median: 6.84
+    read_from_figure: true
+    p_value: 0.015
+  comparison:
+    type: two_group
+    comparator:
+      label: healthy controls
+  claim_id: PMC13359983.c12
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: composite functional performance index
+  predicate: differs_between
+  object:
+    kind: disease
+    label: chronic lymphocytic leukemia
+    id: MONDO:0004948
+  direction: decrease
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: In an analysis treating diagnosis as a categorical variable, with the control group as the reference category,
+      patients with leukemia, (β = −0.49; 95% CI [−0.80, −0.17], p = 0.003), myeloma, β = −0.79; 95% CI [−1.11, −0.48], p
+      < 0.001, and lymphoma, β = −0.57; 95% CI [−0.88, −0.27], p < 0.001) achieved significantly lower physical fitness scores
+      than the control group.
+  backed_by:
+  - e01
+  notes: All participants. Composite averages standardized tests with mobility time reversed. Model R² 0.452.
+  reported_stats:
+    beta: -0.485
+    ci:
+      low: -0.799
+      high: -0.171
+      level: 95
+    p_value: 0.003
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: healthy controls
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: body mass index
+  claim_id: PMC13359983.c13
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: composite functional performance index
+  predicate: differs_between
+  object:
+    kind: disease
+    label: multiple myeloma
+    id: MONDO:0009693
+  direction: decrease
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: In an analysis treating diagnosis as a categorical variable, with the control group as the reference category,
+      patients with leukemia, (β = −0.49; 95% CI [−0.80, −0.17], p = 0.003), myeloma, β = −0.79; 95% CI [−1.11, −0.48], p
+      < 0.001, and lymphoma, β = −0.57; 95% CI [−0.88, −0.27], p < 0.001) achieved significantly lower physical fitness scores
+      than the control group.
+  backed_by:
+  - e01
+  notes: All participants. Composite averages standardized tests with mobility time reversed. Model R² 0.452.
+  reported_stats:
+    beta: -0.794
+    ci:
+      low: -1.109
+      high: -0.478
+      level: 95
+    p_value:
+      value: 0.001
+      relation: below
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: healthy controls
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: body mass index
+  claim_id: PMC13359983.c14
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: composite functional performance index
+  predicate: differs_between
+  object:
+    kind: disease
+    label: follicular lymphoma
+    id: MONDO:0018906
+  direction: decrease
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: In an analysis treating diagnosis as a categorical variable, with the control group as the reference category,
+      patients with leukemia, (β = −0.49; 95% CI [−0.80, −0.17], p = 0.003), myeloma, β = −0.79; 95% CI [−1.11, −0.48], p
+      < 0.001, and lymphoma, β = −0.57; 95% CI [−0.88, −0.27], p < 0.001) achieved significantly lower physical fitness scores
+      than the control group.
+  backed_by:
+  - e01
+  notes: All participants. Composite averages standardized tests with mobility time reversed. Model R² 0.452.
+  reported_stats:
+    beta: -0.572
+    ci:
+      low: -0.875
+      high: -0.269
+      level: 95
+    p_value:
+      value: 0.001
+      relation: below
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: healthy controls
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: body mass index
+  claim_id: PMC13359983.c15
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: age
+    id: EFO:0000246
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: composite functional performance index
+  direction: decrease
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: Age was a significant predictor of physical fitness (β = −0.028, 95% CI [−0.035, −0.020], p < 0.001), with a very
+      large effect size (partial η2 = 0.27).
+  backed_by:
+  - e01
+  notes: All participants. Composite averages standardized tests with mobility time reversed. Model R² 0.452.
+  reported_stats:
+    beta: -0.028
+    ci:
+      low: -0.035
+      high: -0.02
+      level: 95
+    p_value:
+      value: 0.001
+      relation: below
+    read_from_figure: true
+  comparison:
+    type: continuous
+    adjusted_for:
+    - label: diagnosis
+    - label: sex
+    - label: body mass index
+  claim_id: PMC13359983.c16
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: composite functional performance index
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: female sex
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: Sex, β = 0.20; 95% CI [−0.02, 0.42], p = 0.078, and BMI, β = −0.022; 95% CI [−0.046, 0.002], p = 0.067, were not
+      statistically significant predictors of physical fitness; however, non-significant trends toward higher fitness in women
+      and lower fitness with increasing BMI were observed.
+  backed_by:
+  - e01
+  notes: All participants. Composite averages standardized tests with mobility time reversed. Model R² 0.452.
+  reported_stats:
+    beta: 0.198
+    ci:
+      low: -0.023
+      high: 0.419
+      level: 95
+    p_value: 0.078
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: male sex
+    adjusted_for:
+    - label: diagnosis
+    - label: age
+    - label: body mass index
+  claim_id: PMC13359983.c17
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: body mass index
+    id: EFO:0004340
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: composite functional performance index
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: Sex, β = 0.20; 95% CI [−0.02, 0.42], p = 0.078, and BMI, β = −0.022; 95% CI [−0.046, 0.002], p = 0.067, were not
+      statistically significant predictors of physical fitness; however, non-significant trends toward higher fitness in women
+      and lower fitness with increasing BMI were observed.
+  backed_by:
+  - e01
+  notes: All participants. Composite averages standardized tests with mobility time reversed. Model R² 0.452.
+  reported_stats:
+    beta: -0.022
+    ci:
+      low: -0.046
+      high: 0.002
+      level: 95
+    p_value: 0.067
+    read_from_figure: true
+  comparison:
+    type: continuous
+    adjusted_for:
+    - label: diagnosis
+    - label: age
+    - label: sex
+  claim_id: PMC13359983.c18
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: composite functional performance index
+  predicate: differs_between
+  object:
+    kind: disease
+    label: multiple myeloma
+    id: MONDO:0009693
+  direction: decrease
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 6
+    quote: The comparison of Myeloma vs. Leukemia showed a negative association with functional status; however, this effect
+      did not reach statistical significance (β = −0.3183, p = 0.091).
+  backed_by:
+  - e02
+  notes: Cases only with robust standard errors. Model R² 0.393.
+  reported_stats:
+    beta: -0.318
+    ci:
+      low: -0.688
+      high: 0.051
+      level: 95
+    p_value: 0.091
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: chronic lymphocytic leukemia
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: body mass index
+    - label: education
+    - label: log2 treatment duration
+    - label: Fatigue Severity Scale score
+    - label: comorbidities
+  claim_id: PMC13359983.c19
+  context_id: ctx2
+- subject:
+    kind: measured_outcome
+    label: composite functional performance index
+  predicate: not_associated_with
+  object:
+    kind: disease
+    label: follicular lymphoma
+    id: MONDO:0018906
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 6
+  backed_by:
+  - e02
+  notes: Cases only with robust standard errors. Model R² 0.393.
+  reported_stats:
+    beta: -0.119
+    ci:
+      low: -0.417
+      high: 0.177
+      level: 95
+    p_value: 0.425
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: chronic lymphocytic leukemia
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: body mass index
+    - label: education
+    - label: log2 treatment duration
+    - label: Fatigue Severity Scale score
+    - label: comorbidities
+  claim_id: PMC13359983.c20
+  context_id: ctx2
+- subject:
+    kind: measured_outcome
+    label: age
+    id: EFO:0000246
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: composite functional performance index
+  direction: decrease
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 6
+    quote: After adjustment for the additional covariates, age emerged as the only significant independent predictor of functional
+      status (β = −0.0277, p < 0.001).
+  backed_by:
+  - e02
+  notes: Cases only with robust standard errors. Model R² 0.393. Age coefficient per year is −0.0277 in text and −0.027 in
+    the table.
+  reported_stats:
+    beta: -0.0277
+    ci:
+      low: -0.039
+      high: -0.016
+      level: 95
+    p_value:
+      value: 0.001
+      relation: below
+    read_from_figure: true
+  comparison:
+    type: continuous
+    adjusted_for:
+    - label: diagnosis
+    - label: sex
+    - label: body mass index
+    - label: education
+    - label: log2 treatment duration
+    - label: Fatigue Severity Scale score
+    - label: comorbidities
+  claim_id: PMC13359983.c21
+  context_id: ctx2
+- subject:
+    kind: measured_outcome
+    label: composite functional performance index
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: female sex
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 6
+    quote: None of the remaining variables included in the extended model-sex, BMI, educational attainment, log2-transformed
+      treatment duration, FSS score, and the presence of comorbidities-were significant independent predictors of functional
+      status in the multivariable analysis (Table 6).
+  backed_by:
+  - e02
+  notes: Cases only with robust standard errors. Model R² 0.393.
+  reported_stats:
+    beta: 0.119
+    ci:
+      low: -0.177
+      high: 0.416
+      level: 95
+    p_value: 0.426
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: male sex
+    adjusted_for:
+    - label: diagnosis
+    - label: age
+    - label: body mass index
+    - label: education
+    - label: log2 treatment duration
+    - label: Fatigue Severity Scale score
+    - label: comorbidities
+  claim_id: PMC13359983.c22
+  context_id: ctx2
+- subject:
+    kind: measured_outcome
+    label: body mass index
+    id: EFO:0004340
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: composite functional performance index
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 6
+    quote: None of the remaining variables included in the extended model-sex, BMI, educational attainment, log2-transformed
+      treatment duration, FSS score, and the presence of comorbidities-were significant independent predictors of functional
+      status in the multivariable analysis (Table 6).
+  backed_by:
+  - e02
+  notes: Cases only with robust standard errors. Model R² 0.393.
+  reported_stats:
+    beta: -0.003
+    ci:
+      low: -0.038
+      high: 0.031
+      level: 95
+    p_value: 0.848
+    read_from_figure: true
+  comparison:
+    type: continuous
+    adjusted_for:
+    - label: diagnosis
+    - label: age
+    - label: sex
+    - label: education
+    - label: log2 treatment duration
+    - label: Fatigue Severity Scale score
+    - label: comorbidities
+  claim_id: PMC13359983.c23
+  context_id: ctx2
+- subject:
+    kind: measured_outcome
+    label: education
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: composite functional performance index
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 6
+    quote: None of the remaining variables included in the extended model-sex, BMI, educational attainment, log2-transformed
+      treatment duration, FSS score, and the presence of comorbidities-were significant independent predictors of functional
+      status in the multivariable analysis (Table 6).
+  backed_by:
+  - e02
+  notes: Cases only with robust standard errors. Model R² 0.393.
+  reported_stats:
+    beta: 0.087
+    ci:
+      low: -0.072
+      high: 0.247
+      level: 95
+    p_value: 0.281
+    read_from_figure: true
+  comparison:
+    type: continuous
+    adjusted_for:
+    - label: diagnosis
+    - label: age
+    - label: sex
+    - label: body mass index
+    - label: log2 treatment duration
+    - label: Fatigue Severity Scale score
+    - label: comorbidities
+  claim_id: PMC13359983.c24
+  context_id: ctx2
+- subject:
+    kind: measured_outcome
+    label: log2 treatment duration
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: composite functional performance index
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 6
+    quote: None of the remaining variables included in the extended model-sex, BMI, educational attainment, log2-transformed
+      treatment duration, FSS score, and the presence of comorbidities-were significant independent predictors of functional
+      status in the multivariable analysis (Table 6).
+  backed_by:
+  - e02
+  notes: Cases only with robust standard errors. Model R² 0.393.
+  reported_stats:
+    beta: 0.005
+    ci:
+      low: -0.079
+      high: 0.089
+      level: 95
+    p_value: 0.904
+    read_from_figure: true
+  comparison:
+    type: continuous
+    adjusted_for:
+    - label: diagnosis
+    - label: age
+    - label: sex
+    - label: body mass index
+    - label: education
+    - label: Fatigue Severity Scale score
+    - label: comorbidities
+  claim_id: PMC13359983.c25
+  context_id: ctx2
+- subject:
+    kind: measured_outcome
+    label: Fatigue Severity Scale score
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: composite functional performance index
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 6
+    quote: None of the remaining variables included in the extended model-sex, BMI, educational attainment, log2-transformed
+      treatment duration, FSS score, and the presence of comorbidities-were significant independent predictors of functional
+      status in the multivariable analysis (Table 6).
+  backed_by:
+  - e02
+  notes: Cases only with robust standard errors. Model R² 0.393.
+  reported_stats:
+    beta: -0.004
+    ci:
+      low: -0.012
+      high: 0.004
+      level: 95
+    p_value: 0.355
+    read_from_figure: true
+  comparison:
+    type: continuous
+    adjusted_for:
+    - label: diagnosis
+    - label: age
+    - label: sex
+    - label: body mass index
+    - label: education
+    - label: log2 treatment duration
+    - label: comorbidities
+  claim_id: PMC13359983.c26
+  context_id: ctx2
+- subject:
+    kind: measured_outcome
+    label: comorbidities
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: composite functional performance index
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 6
+    quote: None of the remaining variables included in the extended model-sex, BMI, educational attainment, log2-transformed
+      treatment duration, FSS score, and the presence of comorbidities-were significant independent predictors of functional
+      status in the multivariable analysis (Table 6).
+  backed_by:
+  - e02
+  notes: Cases only with robust standard errors. Model R² 0.393.
+  reported_stats:
+    beta: -0.081
+    ci:
+      low: -0.254
+      high: 0.091
+      level: 95
+    p_value: 0.353
+    read_from_figure: true
+  comparison:
+    type: continuous
+    adjusted_for:
+    - label: diagnosis
+    - label: age
+    - label: sex
+    - label: body mass index
+    - label: education
+    - label: log2 treatment duration
+    - label: Fatigue Severity Scale score
+  claim_id: PMC13359983.c27
+  context_id: ctx2
+- subject:
+    kind: measured_outcome
+    label: age
+    id: EFO:0000246
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: clinical group
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: No significant differences in age or body mass index (BMI) were observed among the study participants.
+  backed_by:
+  - e01
+  notes: Baseline omnibus comparison across CLL, myeloma and follicular lymphoma and healthy controls. Median ages 61, 66.5,
+    64.5 and 58 years.
+  reported_stats:
+    p_value: 0.06
+    read_from_figure: true
+  comparison:
+    type: multi_level
+  claim_id: PMC13359983.c28
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: body mass index
+    id: EFO:0004340
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: clinical group
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: No significant differences in age or body mass index (BMI) were observed among the study participants.
+  backed_by:
+  - e01
+  notes: Baseline omnibus comparison across CLL, myeloma and follicular lymphoma and healthy controls. Medians 25.83, 25.89,
+    26.76 and 27.53 kg/m².
+  reported_stats:
+    p_value: 0.1
+    read_from_figure: true
+  comparison:
+    type: multi_level
+  claim_id: PMC13359983.c29
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: educational attainment
+    id: EFO:0011015
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: clinical group
+  direction: not_stated
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: However, significant differences were found in education level and employment status.
+  backed_by:
+  - e01
+  notes: Baseline omnibus comparison across CLL, myeloma and follicular lymphoma and healthy controls. Higher education was
+    most frequent in controls at 58.14%.
+  reported_stats:
+    p_value: 0.03
+    read_from_figure: true
+  comparison:
+    type: multi_level
+  claim_id: PMC13359983.c30
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: employment status
+    id: EFO:0005241
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: clinical group
+  direction: not_stated
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: However, significant differences were found in education level and employment status.
+  backed_by:
+  - e01
+  notes: Baseline omnibus comparison across CLL, myeloma and follicular lymphoma and healthy controls. Employment percentages
+    42.42, 18.75, 35.29 and 67.44.
+  reported_stats:
+    p_value: 0.0003
+    read_from_figure: true
+  comparison:
+    type: multi_level
+  claim_id: PMC13359983.c31
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: treatment regimen
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: clinical group
+  direction: not_stated
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Except for disease-specific treatment regimens, no significant differences were observed in the clinical characteristics
+      of the identified patient groups.
+  backed_by:
+  - e03
+  notes: Baseline omnibus comparison across CLL, myeloma and follicular lymphoma. Disease-specific regimens included observation
+    in 30.30% of the CLL group.
+  reported_stats:
+    p_value:
+      value: 0.0001
+      relation: below
+    read_from_figure: true
+  comparison:
+    type: multi_level
+  claim_id: PMC13359983.c32
+  context_id: ctx2
+- subject:
+    kind: measured_outcome
+    label: treatment duration
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: clinical group
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Except for disease-specific treatment regimens, no significant differences were observed in the clinical characteristics
+      of the identified patient groups.
+  backed_by:
+  - e03
+  notes: Baseline omnibus comparison across CLL, myeloma and follicular lymphoma. Medians were 3, 8 and 5.5 months.
+  reported_stats:
+    p_value: 0.19
+    read_from_figure: true
+  comparison:
+    type: multi_level
+  claim_id: PMC13359983.c33
+  context_id: ctx2
+- subject:
+    kind: measured_outcome
+    label: ECOG performance status
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: clinical group
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Except for disease-specific treatment regimens, no significant differences were observed in the clinical characteristics
+      of the identified patient groups.
+  backed_by:
+  - e03
+  notes: Baseline omnibus comparison across CLL, myeloma and follicular lymphoma. Clinical case mix among the three diagnoses.
+  reported_stats:
+    p_value: 0.08
+    read_from_figure: true
+  comparison:
+    type: multi_level
+  claim_id: PMC13359983.c34
+  context_id: ctx2
+- subject:
+    kind: measured_outcome
+    label: comorbidity profile
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: clinical group
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Except for disease-specific treatment regimens, no significant differences were observed in the clinical characteristics
+      of the identified patient groups.
+  backed_by:
+  - e03
+  notes: Baseline omnibus comparison across CLL, myeloma and follicular lymphoma. Clinical case mix among the three diagnoses.
+  reported_stats:
+    p_value: 0.25
+    read_from_figure: true
+  comparison:
+    type: multi_level
+  claim_id: PMC13359983.c35
+  context_id: ctx2
+- subject:
+    kind: measured_outcome
+    label: Fatigue Severity Scale score
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: clinical group
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Except for disease-specific treatment regimens, no significant differences were observed in the clinical characteristics
+      of the identified patient groups.
+  backed_by:
+  - e03
+  notes: Baseline omnibus comparison across CLL, myeloma and follicular lymphoma. Medians were 32, 37 and 30.5.
+  reported_stats:
+    p_value: 0.35
+    read_from_figure: true
+  comparison:
+    type: multi_level
+  claim_id: PMC13359983.c36
+  context_id: ctx2
+discrepancies:
+- discrepancy_id: d01
+  kind: within_paper
+  claim_ids:
+  - PMC13359983.c10
+  - PMC13359983.c11
+  - PMC13359983.c12
+  statements:
+  - locator:
+      section: Table 3
+    quote: 'TUG 8.10 (3.13) 9.45 (5.76) 8.45 (2.58) 6.84 (3.06) Notes: Values are presented as median (IQR).'
+  - locator:
+      section: Discussion
+    quote: Although the mean Timed Up and Go values (8.10-9.45 s) remained below commonly accepted thresholds associated with
+      an increased risk of falls, the poorer performance observed among patients with hematologic malignancies may nevertheless
+      reflect reduced mobility.
+- discrepancy_id: d02
+  kind: within_paper
+  claim_ids:
+  - PMC13359983.c21
+  statements:
+  - locator:
+      section: Results
+    quote: After adjustment for the additional covariates, age emerged as the only significant independent predictor of functional
+      status (β = −0.0277, p < 0.001).
+  - locator:
+      section: Table 6
+    quote: Age, years −0.027 0.005 −4.723 <0.001 * [−0.039; −0.016]

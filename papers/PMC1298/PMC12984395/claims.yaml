@@ -1,0 +1,785 @@
+schema_version: '0.4'
+paper_id: PMC12984395
+claims:
+- subject:
+    kind: measured_outcome
+    label: disease recurrence
+    id: EFO:0004952
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: Hodgkins lymphoma
+    id: MONDO:0004952
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: Among 270 patients who remained in CR1 for >20 years from first-line treatment initiation, 9 patients eventually
+      relapsed.
+  backed_by:
+  - e01
+  notes: Relapse after 20 years of first complete remission. Death during remission was a competing event in 22 cases.
+  reported_stats:
+    numerator: 9
+    denominator: 270
+  claim_id: PMC12984395.c01
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: disease recurrence
+    id: EFO:0004952
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: Hodgkins lymphoma
+    id: MONDO:0004952
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: The CumInc (±standard error) of EXLR at 25, 30 and 35.05 years for the patient population was 2.23 ± 0.99%, 4.80
+      ± 1.80% and 7.87 ± 3.48%, respectively. At 35 years, it remained at 4.80 ± 1.80% (Figure 1).
+  backed_by:
+  - e01
+  notes: Cumulative incidence at years from initial therapy with standard errors in percentage points. The final step occurred
+    just after 35 years. The graph also reports the plateau at 40 years.
+  reported_stats:
+    year25_percent: 2.23
+    se25: 0.99
+    year30_percent: 4.8
+    se30: 1.8
+    year35_percent: 4.8
+    se35: 1.8
+    year35_05_percent: 7.87
+    se35_05: 3.48
+    year40_percent: 7.87
+  claim_id: PMC12984395.c02
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: anemia at diagnosis
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: relapse ≥20 years after treatment began
+  direction: decrease
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Compared to the 61 patients with VLRs who had relapsed >5 but <20 years from initial treatment initiation, the
+      9 patients with EXLRs had very similar characteristics at the initial diagnosis, with the exception of a lower incidence
+      of anemia and a higher incidence of marked lymphocytopenia (p = 0.11 for both, Table 2).
+  backed_by:
+  - e02
+  notes: 1/9 vs 23/60. Small groups and variable completeness.
+  reported_stats:
+    extremely_late_percent: 11.1
+    earlier_percent: 38.3
+    p_value: 0.11
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: relapse after 5 but before 20 years
+  claim_id: PMC12984395.c03
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: marked lymphocytopenia at diagnosis
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: relapse ≥20 years after treatment began
+  direction: increase
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Compared to the 61 patients with VLRs who had relapsed >5 but <20 years from initial treatment initiation, the
+      9 patients with EXLRs had very similar characteristics at the initial diagnosis, with the exception of a lower incidence
+      of anemia and a higher incidence of marked lymphocytopenia (p = 0.11 for both, Table 2).
+  backed_by:
+  - e02
+  notes: 1/8 vs 1/55. Small groups and variable completeness.
+  reported_stats:
+    extremely_late_percent: 12.5
+    earlier_percent: 1.8
+    p_value: 0.11
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: relapse after 5 but before 20 years
+  claim_id: PMC12984395.c04
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: age ≥65 at relapse
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: relapse ≥20 years after treatment began
+  direction: increase
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Regarding characteristics at relapse, patients with EXLRs expectedly had older age at relapse (≥65 years old 44.4%
+      vs 18.0%, p = 0.071), but also had more favorable characteristics, especially an absence of extranodal disease (0% vs.
+  backed_by:
+  - e02
+  notes: 4/9 vs 11/61. Small groups and variable completeness.
+  reported_stats:
+    extremely_late_percent: 44.4
+    earlier_percent: 18
+    p_value: 0.071
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: relapse after 5 but before 20 years
+  claim_id: PMC12984395.c05
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: extranodal disease at relapse
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: relapse ≥20 years after treatment began
+  direction: decrease
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Regarding characteristics at relapse, patients with EXLRs expectedly had older age at relapse (≥65 years old 44.4%
+      vs 18.0%, p = 0.071), but also had more favorable characteristics, especially an absence of extranodal disease (0% vs.
+      27.6%, p = 0.088) and also more frequent reinduction (37.5% vs 13.1%, p = 0.076) and no intention of undergoing second-line
+      autologous stem cell transplantation (0% vs.
+  backed_by:
+  - e02
+  notes: 0/8 vs 16/58. Small groups and variable completeness.
+  reported_stats:
+    extremely_late_percent: 0
+    earlier_percent: 27.6
+    p_value: 0.088
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: relapse after 5 but before 20 years
+  claim_id: PMC12984395.c06
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: salvage reinduction
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: relapse ≥20 years after treatment began
+  direction: increase
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: 27.6%, p = 0.088) and also more frequent reinduction (37.5% vs 13.1%, p = 0.076) and no intention of undergoing
+      second-line autologous stem cell transplantation (0% vs. 23.0%, p = 0.108), as shown in Table 2.
+  backed_by:
+  - e02
+  notes: 3/8 vs 8/61. Table P=.071 and narrative P=.076. Small groups and variable completeness.
+  reported_stats:
+    extremely_late_percent: 37.5
+    earlier_percent: 13.1
+    p_value: 0.071
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: relapse after 5 but before 20 years
+  claim_id: PMC12984395.c07
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: planned autologous transplant
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: relapse ≥20 years after treatment began
+  direction: decrease
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: 27.6%, p = 0.088) and also more frequent reinduction (37.5% vs 13.1%, p = 0.076) and no intention of undergoing
+      second-line autologous stem cell transplantation (0% vs. 23.0%, p = 0.108), as shown in Table 2.
+  backed_by:
+  - e02
+  notes: 0/9 vs 14/61. Small groups and variable completeness.
+  reported_stats:
+    extremely_late_percent: 0
+    earlier_percent: 23
+    p_value: 0.108
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: relapse after 5 but before 20 years
+  claim_id: PMC12984395.c08
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: anemia at relapse
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: relapse ≥20 years after treatment began
+  direction: decrease
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Discussion
+    figure_or_table: Table 2
+    quote: In particular, patients with EXLRs tended to be older at relapse and were less likely to have extranodal and advanced-stage
+      disease and anemia.
+  backed_by:
+  - e02
+  notes: 1/8 vs 21/57. Small groups and variable completeness.
+  reported_stats:
+    extremely_late_percent: 12.5
+    earlier_percent: 36.8
+    p_value: 0.173
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: relapse after 5 but before 20 years
+  claim_id: PMC12984395.c09
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: stage III or IV at relapse
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: relapse ≥20 years after treatment began
+  direction: decrease
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Discussion
+    figure_or_table: Table 2
+    quote: In particular, patients with EXLRs tended to be older at relapse and were less likely to have extranodal and advanced-stage
+      disease and anemia.
+  backed_by:
+  - e02
+  notes: 2/8 vs 27/59. Small groups and variable completeness.
+  reported_stats:
+    extremely_late_percent: 25
+    earlier_percent: 45.8
+    p_value: 0.266
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: relapse after 5 but before 20 years
+  claim_id: PMC12984395.c10
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: B symptoms at relapse
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: relapse ≥20 years after treatment began
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+  backed_by:
+  - e02
+  notes: 2/8 vs 17/59. Small groups and variable completeness.
+  reported_stats:
+    extremely_late_percent: 25
+    earlier_percent: 28.8
+    p_value: 0.82
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: relapse after 5 but before 20 years
+  claim_id: PMC12984395.c11
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: histologic concordance at recurrence
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: Hodgkins lymphoma
+    id: MONDO:0004952
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Discussion
+    figure_or_table: Table 1
+    quote: Regarding histology, only 3/8 cases both with available baseline and EXLR data had full concordance, with 1 case
+      of MC, NS and NLP each.
+  backed_by:
+  - e03
+  notes: Only three paired diagnoses matched fully. Historical classification and incomplete tissue review limit inference.
+    Whether very late events are clonally separate new lymphomas remains untested.
+  reported_stats:
+    numerator: 3
+    denominator: 8
+  claim_id: PMC12984395.c12
+  context_id: ctx1
+- subject:
+    kind: exposure
+    label: baseline anemia
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: disease recurrence
+    id: EFO:0004952
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: In univariate analysis, age ≥ 45, gender, stage, B-symptoms, anemia, elevated ESR ≥ 50 mm/h, leukocytosis, marked
+      lymphocytopenia and low serum albumin did not hold any prognostic significance, albeit the hazard ratios on competing
+      risk analysis were 0.28 (95% CI 0.03-2.23, p = 0.23) for the presence of anemia (protective), 0.38 (95% CI 0.08-1.91,
+      p = 0.24) for the presence of elevated ESR ≥ 50 mm/h (protective) and only 1.62 (95% CI 0.34-7.71, p = 0.54) for age
+      ≥ 45.
+  backed_by:
+  - e01
+  notes: Univariate hazard of extremely late relapse with only nine events. No adjusted analysis.
+  reported_stats:
+    hazard_ratio: 0.28
+    ci:
+      low: 0.03
+      high: 2.23
+      level: 95
+    p_value: 0.23
+  comparison:
+    type: survival
+  claim_id: PMC12984395.c13
+  context_id: ctx1
+- subject:
+    kind: exposure
+    label: erythrocyte sedimentation rate ≥50 mm/h
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: disease recurrence
+    id: EFO:0004952
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: In univariate analysis, age ≥ 45, gender, stage, B-symptoms, anemia, elevated ESR ≥ 50 mm/h, leukocytosis, marked
+      lymphocytopenia and low serum albumin did not hold any prognostic significance, albeit the hazard ratios on competing
+      risk analysis were 0.28 (95% CI 0.03-2.23, p = 0.23) for the presence of anemia (protective), 0.38 (95% CI 0.08-1.91,
+      p = 0.24) for the presence of elevated ESR ≥ 50 mm/h (protective) and only 1.62 (95% CI 0.34-7.71, p = 0.54) for age
+      ≥ 45.
+  backed_by:
+  - e01
+  notes: Univariate hazard of extremely late relapse with only nine events. No adjusted analysis.
+  reported_stats:
+    hazard_ratio: 0.38
+    ci:
+      low: 0.08
+      high: 1.91
+      level: 95
+    p_value: 0.24
+  comparison:
+    type: survival
+  claim_id: PMC12984395.c14
+  context_id: ctx1
+- subject:
+    kind: exposure
+    label: age ≥45 years
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: disease recurrence
+    id: EFO:0004952
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: In univariate analysis, age ≥ 45, gender, stage, B-symptoms, anemia, elevated ESR ≥ 50 mm/h, leukocytosis, marked
+      lymphocytopenia and low serum albumin did not hold any prognostic significance, albeit the hazard ratios on competing
+      risk analysis were 0.28 (95% CI 0.03-2.23, p = 0.23) for the presence of anemia (protective), 0.38 (95% CI 0.08-1.91,
+      p = 0.24) for the presence of elevated ESR ≥ 50 mm/h (protective) and only 1.62 (95% CI 0.34-7.71, p = 0.54) for age
+      ≥ 45.
+  backed_by:
+  - e01
+  notes: Univariate hazard of extremely late relapse with only nine events. No adjusted analysis.
+  reported_stats:
+    hazard_ratio: 1.62
+    ci:
+      low: 0.34
+      high: 7.71
+      level: 95
+    p_value: 0.54
+  comparison:
+    type: survival
+  claim_id: PMC12984395.c15
+  context_id: ctx1
+- subject:
+    kind: exposure
+    label: receipt of first-line radiation
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: disease recurrence
+    id: EFO:0004952
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: However, the omission of RT at initial treatment and the histologic subtype of MC were associated with a higher
+      probability of EXLR, with hazard ratios on competing risk analysis of 3.46 (95% CI 0.95-12.70, p = 0.061) and 0.317
+      (for receipt of RT, 95% CI 0.09-1.15, p = 0.08), respectively.
+  backed_by:
+  - e01
+  notes: Univariate hazard of extremely late relapse with only nine events. No adjusted analysis. The parenthesis specifies
+    receipt, despite the ordering of factors in prose.
+  reported_stats:
+    hazard_ratio: 0.317
+    ci:
+      low: 0.09
+      high: 1.15
+      level: 95
+    p_value: 0.08
+  comparison:
+    type: survival
+  claim_id: PMC12984395.c16
+  context_id: ctx1
+- subject:
+    kind: exposure
+    label: mixed cellularity histology
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: disease recurrence
+    id: EFO:0004952
+  direction: increase
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: qualitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Discussion
+    quote: Due to the low number of events, we were not able to identify statistically significant prognostic factors for
+      the appearance of EXLR. Notably, MC histology and the absence of RT in the initial treatment, which had been identified
+      as risk factors for VLRs [18], were of marginal significance, with hazard ratios in the order of 3 in the prediction
+      of EXLRs.
+  backed_by:
+  - e01
+  notes: Numerical trend only. The Results list HR 3.46 (95% CI 0.95–12.70, P=.061) alongside an explicitly labeled radiation
+    HR, with ambiguous ordering. No specific ratio assigned.
+  comparison:
+    type: survival
+  claim_id: PMC12984395.c17
+  context_id: ctx1
+- subject:
+    kind: exposure
+    label: sex, stage, B symptoms, leukocytosis, marked lymphocytopenia or low albumin
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: disease recurrence
+    id: EFO:0004952
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: qualitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: In univariate analysis, age ≥ 45, gender, stage, B-symptoms, anemia, elevated ESR ≥ 50 mm/h, leukocytosis, marked
+      lymphocytopenia and low serum albumin did not hold any prognostic significance, albeit the hazard ratios on competing
+      risk analysis were 0.28 (95% CI 0.03-2.23, p = 0.23) for the presence of anemia (protective), 0.38 (95% CI 0.08-1.91,
+      p = 0.24) for the presence of elevated ESR ≥ 50 mm/h (protective) and only 1.62 (95% CI 0.34-7.71, p = 0.54) for age
+      ≥ 45.
+  backed_by:
+  - e01
+  notes: Separate univariate screens for extremely late relapse. Numerical estimates were not supplied for these predictors.
+  comparison:
+    type: multi_level
+  claim_id: PMC12984395.c18
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: disease recurrence
+    id: EFO:0004952
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: previously published risk score strata
+  direction: not_stated
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: According to our previously published risk score (age ≥ 45 years old, no RT, MC histology and ESR < 50 mm/h), 215/270
+      patients had full data at diagnosis and 8/215 developed EXLRs (3.7%). The frequency of EXLR was 0/51 for patients with
+      no risk factors, 4/102 (3.9%) and 1/44 (2.3%) for those with 1 or 2 risk factors, respectively, and 3/18 (16.7%) for
+      patients with 3-4 factors (2/16 and 1/2 for 3 and 4 factors) (p < 0.001).
+  backed_by:
+  - e01
+  notes: Complete baseline data in 215. Frequencies by zero, one, two and three to four risk factors were 0/51, 4/102, 1/44
+    and 3/18. The score used age, radiation omission, histology and ESR.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    numerator: 8
+    denominator: 215
+    highest_group_percent: 16.7
+  comparison:
+    type: multi_level
+  claim_id: PMC12984395.c19
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: second complete remission
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: Hodgkins lymphoma
+    id: MONDO:0004952
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: All the eight remaining patients received conventional chemotherapy with curative intent with or without RT and
+      achieved a complete second remission (CR2), as shown in Table 1.
+  backed_by:
+  - e03
+  notes: All eight treated recurrences responded. One of nine patients died rapidly without salvage. Seven survived in second
+    remission with median duration 84.6 months, and one died of gastric cancer in remission.
+  reported_stats:
+    numerator: 8
+    denominator: 8
+  claim_id: PMC12984395.c20
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: freedom from second treatment failure
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: relapse ≥20 years after treatment began
+  direction: increase
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: Compared with the 61 patients with VLR but not EXLR, the nine patients with EXLRs had a 10-year TT2F of 88.9% versus
+      47.4% (p = 0.07), a 10-year O2S of 77.8% versus 54.9% (p = 0.57) and a 10-year DSS of 88.9% versus 70.9% (p = 0.49).
+  backed_by:
+  - e02
+  notes: Ten-year estimates after salvage initiation. Nine extremely late recurrences limit precision. Deaths in second remission
+    censored.
+  reported_stats:
+    extremely_late_percent: 88.9
+    earlier_percent: 47.4
+    p_value: 0.07
+  comparison:
+    type: two_group
+    comparator:
+      label: relapse after 5 but before 20 years
+  claim_id: PMC12984395.c21
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: relapse ≥20 years after treatment began
+  direction: increase
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: Compared with the 61 patients with VLR but not EXLR, the nine patients with EXLRs had a 10-year TT2F of 88.9% versus
+      47.4% (p = 0.07), a 10-year O2S of 77.8% versus 54.9% (p = 0.57) and a 10-year DSS of 88.9% versus 70.9% (p = 0.49).
+  backed_by:
+  - e02
+  notes: Ten-year estimates after salvage initiation. Nine extremely late recurrences limit precision.
+  reported_stats:
+    extremely_late_percent: 77.8
+    earlier_percent: 54.9
+    p_value: 0.57
+  comparison:
+    type: two_group
+    comparator:
+      label: relapse after 5 but before 20 years
+  claim_id: PMC12984395.c22
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: disease-specific survival
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: relapse ≥20 years after treatment began
+  direction: increase
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: Compared with the 61 patients with VLR but not EXLR, the nine patients with EXLRs had a 10-year TT2F of 88.9% versus
+      47.4% (p = 0.07), a 10-year O2S of 77.8% versus 54.9% (p = 0.57) and a 10-year DSS of 88.9% versus 70.9% (p = 0.49).
+  backed_by:
+  - e02
+  notes: Ten-year estimates after salvage initiation. Nine extremely late recurrences limit precision.
+  reported_stats:
+    extremely_late_percent: 88.9
+    earlier_percent: 70.9
+    p_value: 0.49
+  comparison:
+    type: two_group
+    comparator:
+      label: relapse after 5 but before 20 years
+  claim_id: PMC12984395.c23
+  context_id: ctx1
+discrepancies:
+- discrepancy_id: d01
+  kind: within_paper
+  claim_ids:
+  - PMC12984395.c02
+  statements:
+  - locator:
+      section: Abstract
+    quote: The CumInc of EXLR at 25, 30 and 35.2 years was 2.23%, 4.80% and 7.87%, respectively.
+  - locator:
+      section: Results
+    quote: The CumInc (±standard error) of EXLR at 25, 30 and 35.05 years for the patient population was 2.23 ± 0.99%, 4.80
+      ± 1.80% and 7.87 ± 3.48%, respectively.
+- discrepancy_id: d02
+  kind: within_paper
+  claim_ids:
+  - PMC12984395.c02
+  statements:
+  - locator:
+      section: Results
+    quote: The CumInc (±standard error) of EXLR at 25, 30 and 35.05 years for the patient population was 2.23 ± 0.99%, 4.80
+      ± 1.80% and 7.87 ± 3.48%, respectively.
+  - locator:
+      section: Discussion
+    quote: This competing risk analysis demonstrated a 2.2%, 4.8% and 7.9% mortality at 25, 30 and roughly 35 years in patients
+      who were in CR at 20 years, with 9 EXLRs and 22 unrelated deaths.
+- discrepancy_id: d03
+  kind: within_paper
+  claim_ids:
+  - PMC12984395.c07
+  statements:
+  - locator:
+      section: Results
+    quote: 27.6%, p = 0.088) and also more frequent reinduction (37.5% vs 13.1%, p = 0.076) and no intention of undergoing
+      second-line autologous stem cell transplantation (0% vs.
+  - locator:
+      section: Table 2
+    quote: Reinduction 8/61 13.1% 3/8 37.5% 0.071
+- discrepancy_id: d04
+  kind: within_paper
+  claim_ids:
+  - PMC12984395.c12
+  statements:
+  - locator:
+      section: Results
+    quote: Among the two latter patients, histology review was possible both at diagnosis and EXLR, and indeed, there was
+      discordance with the transition from MC to NS, pointing to the possibility of the development of a new, unrelated HL.
+  - locator:
+      section: Discussion
+    quote: In one case, there was a confirmed transition from MC to NS. Another similar case could not be verified in the
+      absence of available baseline tissue.

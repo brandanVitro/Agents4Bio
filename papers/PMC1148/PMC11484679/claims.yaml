@@ -1,0 +1,954 @@
+schema_version: '0.4'
+paper_id: PMC11484679
+claims:
+- subject:
+    kind: measured_outcome
+    label: first relapse
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: Hodgkins lymphoma
+    id: MONDO:0004952
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Abstract
+    figure_or_table: Figure 1
+    quote: A total of 742 patients were diagnosed with HL at Indus Hospital & Health Network. Of these, 48 (6.5%) patients
+      presented with relapse and 35 (4.7%) with refractory disease after initial chemotherapy.
+  backed_by:
+  - e01
+  notes: Biopsy-confirmed recurrence after remission.
+  reported_stats:
+    numerator: 48
+    denominator: 742
+    percent: 6.5
+  claim_id: PMC11484679.c01
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: primary refractory disease
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: Hodgkins lymphoma
+    id: MONDO:0004952
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Abstract
+    figure_or_table: Figure 1
+    quote: A total of 742 patients were diagnosed with HL at Indus Hospital & Health Network. Of these, 48 (6.5%) patients
+      presented with relapse and 35 (4.7%) with refractory disease after initial chemotherapy.
+  backed_by:
+  - e01
+  notes: The figure and Results also show 35 but give 47% within the 83 cases, inconsistent with the count. Used all diagnoses
+    as denominator.
+  reported_stats:
+    numerator: 35
+    denominator: 742
+    percent: 4.7
+  claim_id: PMC11484679.c02
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: time to first relapse
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: Hodgkins lymphoma
+    id: MONDO:0004952
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: B symptoms were found in 29 (34.9%) patients with a first-time relapse and a time to relapse of 3-12 months following
+      diagnosis was seen in 31% and >12 months in 69% of patients, with a median time to relapse of 18 months with an interquartile
+      range of 19.3 months.
+  backed_by:
+  - e03
+  notes: The authors give 31% at 3–12 months and 69% later. Methods measure from end of therapy, Results say diagnosis.
+  reported_stats:
+    median_months: 18
+    iqr_months: 19.3
+  claim_id: PMC11484679.c03
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: age distribution
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: relapsed disease
+  direction: not_stated
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Risk factors at initial diagnosis were compared with patients that relapsed or became refractory; Age at relapse
+      (p = 0.009), response to treatment on interim assessment (p < 0.001), radiation received (p < 0.001) and status at end
+      of treatment (p < 0.001) all showed highly significant values on comparison between relapse and refractory HL (Table
+      1).
+  backed_by:
+  - e02
+  notes: Ages 6–10 were most frequent with relapse, 11–15 with refractory disease. The table refers to diagnosis, text to
+    relapse.
+  reported_stats:
+    p_value: 0.009
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: refractory disease
+  claim_id: PMC11484679.c04
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: interim response
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: relapsed disease
+  direction: not_stated
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Risk factors at initial diagnosis were compared with patients that relapsed or became refractory; Age at relapse
+      (p = 0.009), response to treatment on interim assessment (p < 0.001), radiation received (p < 0.001) and status at end
+      of treatment (p < 0.001) all showed highly significant values on comparison between relapse and refractory HL (Table
+      1).
+  backed_by:
+  - e02
+  notes: Adequate in 37/48 versus 1/35. Interim assessment timings differ in Methods.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: refractory disease
+  claim_id: PMC11484679.c05
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: initial radiation
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: relapsed disease
+  direction: not_stated
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Risk factors at initial diagnosis were compared with patients that relapsed or became refractory; Age at relapse
+      (p = 0.009), response to treatment on interim assessment (p < 0.001), radiation received (p < 0.001) and status at end
+      of treatment (p < 0.001) all showed highly significant values on comparison between relapse and refractory HL (Table
+      1).
+  backed_by:
+  - e02
+  notes: 5/48 versus 21/35. Two patients received repeat radiation.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: refractory disease
+  claim_id: PMC11484679.c06
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: end of treatment status
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: relapsed disease
+  direction: not_stated
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Risk factors at initial diagnosis were compared with patients that relapsed or became refractory; Age at relapse
+      (p = 0.009), response to treatment on interim assessment (p < 0.001), radiation received (p < 0.001) and status at end
+      of treatment (p < 0.001) all showed highly significant values on comparison between relapse and refractory HL (Table
+      1).
+  backed_by:
+  - e02
+  notes: 42/48 versus 6/31 in complete remission. Four refractory cases outside this table row.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: refractory disease
+  claim_id: PMC11484679.c07
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: final outcome
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: relapsed disease
+  direction: not_stated
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 1
+  backed_by:
+  - e02
+  notes: Alive off therapy 27/48 vs 9/35, died 5 vs 8, left treatment 3 vs 5 and palliative 13 vs 13. Some printed percentages
+    differ from counts.
+  reported_stats:
+    p_value: 0.039
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: refractory disease
+  claim_id: PMC11484679.c08
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: interim response
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: time to recurrence category
+  direction: not_stated
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: This was also observed in time to relapse, with significant differences in interim assessment (p = 0.016), inclusion
+      of radiation (p < 0.001) and treatment outcome (p < 0.001) among patients with either first or second relapse (Table
+      2).
+  backed_by:
+  - e04
+  notes: Timing groups <3, 3–12 and >12 months include repeat episodes. Independence is unclear. Adequate in 1/7, 10/17 and
+    27/35.
+  reported_stats:
+    p_value: 0.016
+    read_from_figure: true
+  comparison:
+    type: multi_level
+  claim_id: PMC11484679.c09
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: radiotherapy receipt
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: time to recurrence category
+  direction: not_stated
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: This was also observed in time to relapse, with significant differences in interim assessment (p = 0.016), inclusion
+      of radiation (p < 0.001) and treatment outcome (p < 0.001) among patients with either first or second relapse (Table
+      2).
+  backed_by:
+  - e04
+  notes: Timing groups <3, 3–12 and >12 months include repeat episodes. Independence is unclear. 6/7, 3/17 and 5/35.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    read_from_figure: true
+  comparison:
+    type: multi_level
+  claim_id: PMC11484679.c10
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: end of treatment status
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: time to recurrence category
+  direction: not_stated
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: This was also observed in time to relapse, with significant differences in interim assessment (p = 0.016), inclusion
+      of radiation (p < 0.001) and treatment outcome (p < 0.001) among patients with either first or second relapse (Table
+      2).
+  backed_by:
+  - e04
+  notes: Timing groups <3, 3–12 and >12 months include repeat episodes. Independence is unclear. Complete response 1/7, 11/17
+    and 31/35.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    read_from_figure: true
+  comparison:
+    type: multi_level
+  claim_id: PMC11484679.c11
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: final outcome
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: time to recurrence category
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+  backed_by:
+  - e04
+  notes: Timing groups <3, 3–12 and >12 months include repeat episodes. Independence is unclear. Off treatment in 2/7, 8/17
+    and 19/35.
+  reported_stats:
+    p_value: 0.411
+    read_from_figure: true
+  comparison:
+    type: multi_level
+  claim_id: PMC11484679.c12
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: stage distribution
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: time to recurrence category
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+  backed_by:
+  - e04
+  notes: Timing groups <3, 3–12 and >12 months include repeat episodes. Independence is unclear. No significant stage difference.
+  reported_stats:
+    p_value: 0.495
+    read_from_figure: true
+  comparison:
+    type: multi_level
+  claim_id: PMC11484679.c13
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: sex distribution
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: time to recurrence category
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+  backed_by:
+  - e04
+  notes: Timing groups <3, 3–12 and >12 months include repeat episodes. Independence is unclear. No significant sex difference.
+  reported_stats:
+    p_value: 0.566
+    read_from_figure: true
+  comparison:
+    type: multi_level
+  claim_id: PMC11484679.c14
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: complete remission after second-line therapy
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: Hodgkins lymphoma
+    id: MONDO:0004952
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: After receiving second-line treatment, CR was achieved by 34 (70.8%) patients, PR or no change was seen in 5 (10.4%),
+      disease progression in 5 (10.4%), 3 (6.3%) patients left during treatment and 1 (2.1%) was treatment-related mortality.
+  backed_by:
+  - e03
+  notes: Among 48 relapsed cases. The discussion lists a different response breakdown.
+  reported_stats:
+    numerator: 34
+    denominator: 48
+    percent: 70.8
+  claim_id: PMC11484679.c15
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: partial response or stable disease after salvage
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: Hodgkins lymphoma
+    id: MONDO:0004952
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: After receiving second-line treatment, CR was achieved by 34 (70.8%) patients, PR or no change was seen in 5 (10.4%),
+      disease progression in 5 (10.4%), 3 (6.3%) patients left during treatment and 1 (2.1%) was treatment-related mortality.
+  backed_by:
+  - e03
+  notes: Results combine partial response with no change, whereas the abstract calls these partial responses.
+  reported_stats:
+    numerator: 5
+    denominator: 48
+    percent: 10.4
+  claim_id: PMC11484679.c16
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: progression during salvage
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: Hodgkins lymphoma
+    id: MONDO:0004952
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: After receiving second-line treatment, CR was achieved by 34 (70.8%) patients, PR or no change was seen in 5 (10.4%),
+      disease progression in 5 (10.4%), 3 (6.3%) patients left during treatment and 1 (2.1%) was treatment-related mortality.
+  backed_by:
+  - e03
+  notes: Three additional patients left treatment and one died of treatment-related causes. Discussion reports a different
+    progression count.
+  reported_stats:
+    numerator: 5
+    denominator: 48
+    percent: 10.4
+  claim_id: PMC11484679.c17
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: remission after salvage in refractory cases
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: Hodgkins lymphoma
+    id: MONDO:0004952
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+  backed_by:
+  - e02
+  notes: Figure uses 35 refractory cases. Thirteen progressed and four left treatment or died.
+  reported_stats:
+    numerator: 18
+    denominator: 35
+    percent: 51.43
+    read_from_figure: true
+  claim_id: PMC11484679.c18
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: second relapse
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: Hodgkins lymphoma
+    id: MONDO:0004952
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: Second relapse was seen in 11 (28.2%) of 39 complete and partial remission (PR) patients.
+  backed_by:
+  - e03
+  notes: Restricted to the 39 first-relapse patients classified as responders.
+  reported_stats:
+    numerator: 11
+    denominator: 39
+    percent: 28.2
+  claim_id: PMC11484679.c19
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: alive off therapy after relapse
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: Hodgkins lymphoma
+    id: MONDO:0004952
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Discussion
+    figure_or_table: Figure 2
+    quote: Among relapsed patients, 56% successfully discontinued therapy, while only 25% of refractory cases achieved the
+      same outcome.
+  backed_by:
+  - e03
+  notes: Figure 2 shows 56% off treatment, 27% palliative, 6% leaving treatment and 11% deceased versus 10% for deaths in
+    Table 1.
+  reported_stats:
+    percent: 56
+  claim_id: PMC11484679.c20
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: repeat relapse
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: GEM/VINO
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: We compared the outcomes of relapsed patients with second-line chemotherapy GEM/VINO and EPIC treatment; however,
+      no significant association was found with recurrence of relapse (p-value of 0.093) nor with the status end of treatment
+      (p-value of 0.123).
+  backed_by:
+  - e03
+  notes: Nonrandom assignment depended on drug access and finances. No equivalence inference.
+  reported_stats:
+    p_value: 0.093
+  comparison:
+    type: two_group
+    comparator:
+      label: EPIC
+  claim_id: PMC11484679.c21
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: end of treatment status
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: GEM/VINO
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: We compared the outcomes of relapsed patients with second-line chemotherapy GEM/VINO and EPIC treatment; however,
+      no significant association was found with recurrence of relapse (p-value of 0.093) nor with the status end of treatment
+      (p-value of 0.123).
+  backed_by:
+  - e03
+  notes: Nonrandom assignment depended on drug access and finances. No equivalence inference.
+  reported_stats:
+    p_value: 0.123
+  comparison:
+    type: two_group
+    comparator:
+      label: EPIC
+  claim_id: PMC11484679.c22
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: sex
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: second relapse
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+  backed_by:
+  - e03
+  notes: Table 3 uses all 48, including 37 without repeat relapse.
+  reported_stats:
+    p_value: 0.174
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: no second relapse
+  claim_id: PMC11484679.c23
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: histology
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: second relapse
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+  backed_by:
+  - e03
+  notes: Table 3 uses all 48, including 37 without repeat relapse.
+  reported_stats:
+    p_value: 0.95
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: no second relapse
+  claim_id: PMC11484679.c24
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: stage
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: second relapse
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+  backed_by:
+  - e03
+  notes: Table 3 uses all 48, including 37 without repeat relapse.
+  reported_stats:
+    p_value: 0.622
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: no second relapse
+  claim_id: PMC11484679.c25
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: end of treatment status
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: second relapse
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+  backed_by:
+  - e03
+  notes: Table 3 uses all 48, including 37 without repeat relapse.
+  reported_stats:
+    p_value: 0.697
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: no second relapse
+  claim_id: PMC11484679.c26
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: final outcome
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: second relapse
+  direction: not_stated
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+  backed_by:
+  - e03
+  notes: Table 3 uses all 48, including 37 without repeat relapse. Palliative care in 10/11 versus 6/37. Disposition categories
+    differ from Table 1.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: no second relapse
+  claim_id: PMC11484679.c27
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: progression-free survival
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: Hodgkins lymphoma
+    id: MONDO:0004952
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: The average PFS, measured from the first relapse to the second relapse or death, was 10.5 ± 6.75 months.
+  backed_by:
+  - e03
+  notes: First relapse to death or second relapse, reported mean and accompanying spread. Exact evaluable denominator unspecified.
+  reported_stats:
+    mean_months: 10.5
+    reported_spread_months: 6.75
+  claim_id: PMC11484679.c28
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: Hodgkins lymphoma
+    id: MONDO:0004952
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: The average OS rate, from the date of relapse to death, was 51.2 ± 28.2 months.
+  backed_by:
+  - e03
+  notes: Mean from relapse, accompanying spread as reported. Exact evaluable denominator unclear.
+  reported_stats:
+    mean_months: 51.2
+    reported_spread_months: 28.2
+  claim_id: PMC11484679.c29
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: Hodgkins lymphoma
+    id: MONDO:0004952
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3
+    quote: A Kaplan-Meier survival graph (Figure 3) was plotted for the event of death. The estimated median survival time
+      was 1,540 days.
+  backed_by:
+  - e03
+  notes: Kaplan-Meier median from relapse. The final curve height appears closer to the stated death probability than its
+    complement. No reliable terminal mortality inferred.
+  reported_stats:
+    median_days: 1540
+  claim_id: PMC11484679.c30
+  context_id: ctx1
+discrepancies:
+- discrepancy_id: d01
+  kind: within_paper
+  claim_ids:
+  - PMC11484679.c03
+  statements:
+  - locator:
+      section: Methods
+    quote: The time to first relapse was calculated from the date of the end of primary treatment to relapse.
+  - locator:
+      section: Results
+    quote: B symptoms were found in 29 (34.9%) patients with a first-time relapse and a time to relapse of 3-12 months following
+      diagnosis was seen in 31% and >12 months in 69% of patients, with a median time to relapse of 18 months with an interquartile
+      range of 19.3 months.
+- discrepancy_id: d02
+  kind: within_paper
+  claim_ids:
+  - PMC11484679.c05
+  statements:
+  - locator:
+      section: Methods
+    quote: Interim assessment was done after four cycles of chemotherapy in each patient across the 10-year period.
+  - locator:
+      section: Methods
+    quote: Response assessment was done by positron emission tomography-computed tomography (PET CT) scan with interim assessment
+      being done after two cycles of second-line chemotherapy.
+- discrepancy_id: d03
+  kind: within_paper
+  claim_ids:
+  - PMC11484679.c04
+  statements:
+  - locator:
+      section: Abstract
+    quote: The most common age group was 6-10 years, 45.8%.
+  - locator:
+      section: Table 1
+    quote: 6-10 31 (65) 10 (29)
+- discrepancy_id: d04
+  kind: within_paper
+  claim_ids:
+  - PMC11484679.c04
+  statements:
+  - locator:
+      section: Abstract
+    quote: In HL relapse patients, 57% were stage IV at initial diagnosis with the most common pathology being nodular sclerosis
+      constituting 42.9% of patients.
+  - locator:
+      section: Table 1
+    quote: IV 23 (48) 12 (34)
+- discrepancy_id: d05
+  kind: within_paper
+  claim_ids:
+  - PMC11484679.c15
+  statements:
+  - locator:
+      section: Results
+    quote: After receiving second-line treatment, CR was achieved by 34 (70.8%) patients, PR or no change was seen in 5 (10.4%),
+      disease progression in 5 (10.4%), 3 (6.3%) patients left during treatment and 1 (2.1%) was treatment-related mortality.
+  - locator:
+      section: Discussion
+    quote: In our study, there was a CR rate of 58% and a PR of 22%.
+- discrepancy_id: d06
+  kind: within_paper
+  claim_ids:
+  - PMC11484679.c17
+  statements:
+  - locator:
+      section: Results
+    quote: After receiving second-line treatment, CR was achieved by 34 (70.8%) patients, PR or no change was seen in 5 (10.4%),
+      disease progression in 5 (10.4%), 3 (6.3%) patients left during treatment and 1 (2.1%) was treatment-related mortality.
+  - locator:
+      section: Discussion
+    quote: However, 13 (27%) patients exhibited progressive illness despite treatment.
+- discrepancy_id: d07
+  kind: within_paper
+  claim_ids:
+  - PMC11484679.c30
+  statements:
+  - locator:
+      section: Results
+    quote: The probability of a death event in relapse patients at the end of the study period was approximately 0.3125 or
+      30%.
+  - locator:
+      section: Results
+      figure_or_table: Figure 3
+    quote: The survival curve ends near 0.30, whereas the text assigns approximately this value to death.
+    read_from_figure: true

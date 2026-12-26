@@ -1,0 +1,644 @@
+schema_version: '0.4'
+paper_id: PMC13712484
+claims:
+- subject:
+    kind: measured_outcome
+    label: ECOG performance status ≥2
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: baseline SF-36 vitality ≤50
+  direction: increase
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: 'Low vitality was strongly associated with poorer ECOG performance status (ECOG ≥ 2: 36% vs. 3.2%, p = 0.001).'
+  backed_by:
+  - e01
+  notes: Poor performance was more prevalent in the low group, 9/25 versus 1/31.
+  reported_stats:
+    low_percent: 36
+    high_percent: 3.2
+    p_value: 0.001
+  comparison:
+    type: two_group
+    comparator:
+      label: baseline SF-36 vitality >50
+  claim_id: PMC13712484.c01
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: distribution of malignancy subtypes
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: baseline SF-36 vitality ≤50
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: The distribution of hematologic malignancy subtypes did not differ significantly between patients with high and
+      low vitality (p = 0.384).
+  backed_by:
+  - e01
+  notes: The four diagnoses showed no significant imbalance across groups.
+  reported_stats:
+    chi_square: 3.05
+    p_value: 0.384
+  comparison:
+    type: two_group
+    comparator:
+      label: baseline SF-36 vitality >50
+  claim_id: PMC13712484.c02
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: mortality
+    id: EFO:0004352
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: baseline SF-36 vitality ≤50
+  direction: increase
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: During follow-up, 24 deaths occurred. Mortality was significantly higher in the low-vitality group (60% vs. 29%,
+      p = 0.040).
+  backed_by:
+  - e01
+  notes: Crude deaths during follow-up, 15/25 versus 9/31. The survival test accounts for time separately.
+  reported_stats:
+    low_percent: 60
+    high_percent: 29
+    p_value: 0.04
+  comparison:
+    type: two_group
+    comparator:
+      label: baseline SF-36 vitality >50
+  claim_id: PMC13712484.c03
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: baseline SF-36 vitality ≤50
+  direction: decrease
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: The median OS was 16 months in the low-vitality group versus not reached in the high-vitality group (log-rank p
+      = 0.064).
+  backed_by:
+  - e01
+  notes: Log-rank comparison from last rescue therapy. Low median 16 months, high reported unreached. The plotted high curve
+    appears to reach 50% late.
+  reported_stats:
+    median_low_months: 16
+    p_value: 0.064
+  comparison:
+    type: two_group
+    comparator:
+      label: baseline SF-36 vitality >50
+  claim_id: PMC13712484.c04
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: baseline SF-36 vitality ≤50
+  direction: decrease
+  significance: not_reported
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: At one year, survival was approximately 19 percentage points higher among patients with high vitality (77.0% vs.
+      58.2%). This survival advantage persisted over time, with differences remaining evident at both 24 and 36 months.
+  backed_by:
+  - e01
+  notes: Table estimates at 12, 24 and 36 months. No tests for individual landmarks were provided.
+  reported_stats:
+    low_12_percent: 58.2
+    high_12_percent: 77
+    low_24_percent: 48.5
+    high_24_percent: 66.2
+    low_36_percent: 41.6
+    high_36_percent: 56.7
+  comparison:
+    type: two_group
+    comparator:
+      label: baseline SF-36 vitality >50
+  claim_id: PMC13712484.c05
+  context_id: ctx1
+- subject:
+    kind: exposure
+    label: baseline SF-36 vitality ≤50
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 'A multivariable Cox proportional hazards model was constructed to evaluate the independent association between
+      vitality and OS after adjustment for age, sex, and ECOG performance status. Low vitality was associated with a 2.46-fold
+      increased risk of death compared with high vitality (HR: 2.46; 95% CI: 0.94-6.48; p = 0.068). Although this association
+      did not reach conventional statistical significance, the magnitude of the effect suggests a clinically meaningful relationship
+      between reduced vitality and mortality.'
+  backed_by:
+  - e01
+  notes: Death hazard in the primary multivariable model. The interval includes unity and the sample contains only 24 deaths.
+  reported_stats:
+    hazard_ratio: 2.46
+    ci:
+      low: 0.94
+      high: 6.48
+      level: 95
+    p_value: 0.068
+  comparison:
+    type: survival
+    comparator:
+      label: baseline SF-36 vitality >50
+    adjusted_for:
+    - label: age per year
+    - label: male sex
+    - label: ECOG ≥2
+  claim_id: PMC13712484.c06
+  context_id: ctx1
+- subject:
+    kind: exposure
+    label: age per year
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 'Age was not significantly associated with mortality (HR: 1.02 per year; 95% CI: 0.99-1.05; p = 0.273).'
+  backed_by:
+  - e01
+  notes: Death hazard in the primary multivariable model. The interval includes unity and the sample contains only 24 deaths.
+  reported_stats:
+    hazard_ratio: 1.02
+    ci:
+      low: 0.99
+      high: 1.05
+      level: 95
+    p_value: 0.273
+  comparison:
+    type: survival
+    comparator:
+      label: one year younger
+    adjusted_for:
+    - label: baseline SF-36 vitality ≤50
+    - label: male sex
+    - label: ECOG ≥2
+  claim_id: PMC13712484.c07
+  context_id: ctx1
+- subject:
+    kind: exposure
+    label: male sex
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 'Male sex showed a trend toward increased mortality risk (HR: 2.22; 95% CI: 0.87-5.63; p = 0.093), whereas ECOG
+      performance status was not independently associated with survival in the adjusted model (HR: 0.94; 95% CI: 0.32-2.81;
+      p = 0.912) (Table 3).'
+  backed_by:
+  - e01
+  notes: Death hazard in the primary multivariable model. The interval includes unity and the sample contains only 24 deaths.
+  reported_stats:
+    hazard_ratio: 2.22
+    ci:
+      low: 0.87
+      high: 5.63
+      level: 95
+    p_value: 0.093
+  comparison:
+    type: survival
+    comparator:
+      label: female sex
+    adjusted_for:
+    - label: baseline SF-36 vitality ≤50
+    - label: age per year
+    - label: ECOG ≥2
+  claim_id: PMC13712484.c08
+  context_id: ctx1
+- subject:
+    kind: exposure
+    label: ECOG ≥2
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 'Male sex showed a trend toward increased mortality risk (HR: 2.22; 95% CI: 0.87-5.63; p = 0.093), whereas ECOG
+      performance status was not independently associated with survival in the adjusted model (HR: 0.94; 95% CI: 0.32-2.81;
+      p = 0.912) (Table 3).'
+  backed_by:
+  - e01
+  notes: Death hazard in the primary multivariable model. The interval includes unity and the sample contains only 24 deaths.
+  reported_stats:
+    hazard_ratio: 0.94
+    ci:
+      low: 0.32
+      high: 2.81
+      level: 95
+    p_value: 0.912
+  comparison:
+    type: survival
+    comparator:
+      label: ECOG 0–1
+    adjusted_for:
+    - label: baseline SF-36 vitality ≤50
+    - label: age per year
+    - label: male sex
+  claim_id: PMC13712484.c09
+  context_id: ctx1
+- subject:
+    kind: exposure
+    label: baseline SF-36 vitality ≤50
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: After adjustment for the Karnofsky score, low vitality remained associated with a higher risk of death, but the
+      association was attenuated and was not statistically significant (Table 4).
+  backed_by:
+  - e01
+  notes: Table 4 gives 1.66 while the narrative reports an 89% excess hazard. Only Karnofsky and vitality appear in the table.
+    Further adjustment is unclear.
+  reported_stats:
+    hazard_ratio: 1.66
+    ci:
+      low: 0.65
+      high: 4.24
+      level: 95
+    p_value: 0.285
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: baseline SF-36 vitality >50
+    adjusted_for:
+    - label: Karnofsky score
+  claim_id: PMC13712484.c10
+  context_id: ctx1
+- subject:
+    kind: exposure
+    label: Karnofsky score
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+  backed_by:
+  - e01
+  notes: No clear independent association in the model shown with low vitality.
+  reported_stats:
+    hazard_ratio: 0.98
+    ci:
+      low: 0.96
+      high: 1.01
+      level: 95
+    p_value: 0.187
+    read_from_figure: true
+  comparison:
+    type: survival
+    adjusted_for:
+    - label: baseline SF-36 vitality ≤50
+  claim_id: PMC13712484.c11
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: progression-free survival
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: baseline SF-36 vitality ≤50
+  direction: decrease
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: Patients reporting low vitality experienced earlier progression and relapse, with a median PFS nearly three times
+      shorter than that observed among patients with high vitality (10 vs. 28 months). The survival curves separated early
+      and remained consistently divergent throughout follow-up, suggesting that vitality may reflect underlying biological
+      vulnerability, treatment tolerance, inflammatory burden, or disease-related symptomatology not captured by conventional
+      clinical variables. Importantly, unlike the OS analysis (log-rank χ² = 3.43; p = 0.064), the association between vitality
+      and PFS reached statistical significance (log-rank χ² = 4.18; p = 0.041), indicating that vitality may be particularly
+      useful for identifying patients at increased risk of disease progression (Table 5).
+  backed_by:
+  - e01
+  notes: Log-rank comparison for progression, relapse or death.
+  reported_stats:
+    low_median_months: 10
+    high_median_months: 28
+    p_value: 0.041
+    chi_square: 4.18
+  comparison:
+    type: two_group
+    comparator:
+      label: baseline SF-36 vitality >50
+  claim_id: PMC13712484.c12
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: progression events
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: baseline SF-36 vitality ≤50
+  direction: increase
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 5
+  backed_by:
+  - e01
+  notes: Reported event counts were 16/25 and 11/31, separate from the log-rank comparison.
+  reported_stats:
+    low_percent: 64
+    high_percent: 35.5
+    p_value: 0.031
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: baseline SF-36 vitality >50
+  claim_id: PMC13712484.c13
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: progression-free survival
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: baseline SF-36 vitality ≤50
+  direction: decrease
+  significance: not_reported
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 5
+  backed_by:
+  - e01
+  notes: Landmark estimates without separate time-specific tests.
+  reported_stats:
+    low_12_percent: 46.8
+    high_12_percent: 71.2
+    low_24_percent: 33.5
+    high_24_percent: 58.4
+    low_36_percent: 24.7
+    high_36_percent: 47.6
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: baseline SF-36 vitality >50
+  claim_id: PMC13712484.c14
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: SF-36 vitality score
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: increase
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 6
+    quote: 'For each one-point increase in vitality score, the risk of death decreased by approximately 1.8% (HR: 0.982; 95%
+      CI: 0.966-0.998; p = 0.032). When expressed in clinically meaningful units, each 10-point increase in vitality was associated
+      with a 17% reduction in mortality risk (HR: 0.83; 95% CI: 0.71-0.97; p = 0.032).'
+  backed_by:
+  - e01
+  notes: Death hazard per ten points. The same model per point gives HR 0.982 (95% CI 0.966–0.998). No adjustment set specified
+    for this analysis.
+  reported_stats:
+    hazard_ratio: 0.83
+    ci:
+      low: 0.71
+      high: 0.97
+      level: 95
+    p_value: 0.032
+  comparison:
+    type: survival
+  claim_id: PMC13712484.c15
+  context_id: ctx1
+- subject:
+    kind: exposure
+    label: baseline SF-36 vitality ≤50
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2
+    quote: In all evaluated subgroups, low vitality was associated with an increased risk of death, with hazard ratios ranging
+      from approximately 1.7 to 2.9. The strongest associations were observed among male patients and individuals aged 50
+      years or older. Importantly, the direction of effect remained unchanged regardless of transplantation status or baseline
+      functional performance. No subgroup showed evidence of a protective effect of low vitality, suggesting that the prognostic
+      impact of vitality is broadly applicable across different patient profiles. The absence of significant interaction effects
+      supports the hypothesis that vitality captures prognostic information that is independent of traditional clinical risk
+      factors (Figure 2).
+  backed_by:
+  - e01
+  notes: All subgroup death HRs exceeded one with intervals spanning one. No significant interactions. Direction follows the
+    stated death contrast despite the favor labels below the axis.
+  reported_stats:
+    minimum_hr: 1.73
+    maximum_hr: 2.94
+    interaction_p_age: 0.71
+    interaction_p_sex: 0.49
+    interaction_p_ecog: 0.88
+    interaction_p_transplant: 0.68
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: baseline SF-36 vitality >50
+  claim_id: PMC13712484.c16
+  context_id: ctx1
+- claim_kind: method_performance
+  method:
+    kind: method
+    label: Age, sex, ECOG and vitality survival model
+  task:
+    label: Discrimination for overall survival
+  comparison_outcome: outperforms
+  comparator:
+    kind: method
+    label: Age, sex and ECOG model
+  metrics:
+  - name: C-index
+    higher_is_better: true
+    method_value: 0.71
+    delta: 0.08
+  significance: not_reported
+  evaluation_split: authors_own_data
+  context_id: ctx1
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 7
+    quote: 'The baseline clinical model incorporating age, sex, and ECOG performance status demonstrated modest discriminative
+      ability (C-index: 0.63). The addition of vitality substantially improved model performance, increasing the C-index to
+      0.71; this improvement of 0.08 suggests that vitality contributes meaningful prognostic information beyond traditional
+      clinical variables and enhances the ability to identify patients at increased risk of mortality (Table 7).'
+  notes: Apparent C-index rose from 0.63 in a single small cohort. No validation set described.
+  claim_id: PMC13712484.c17
+discrepancies:
+- discrepancy_id: d01
+  kind: within_paper
+  claim_ids:
+  - PMC13712484.c10
+  statements:
+  - locator:
+      section: Results
+    quote: In the fully adjusted model, patients with low vitality had an estimated 89% higher hazard of death compared with
+      patients with high vitality, although with wide CIs due to the small sample size; this suggests that part of the prognostic
+      effect of low vitality may overlap with functional status, but the direction of association remained clinically consistent
+      (Table 4).
+  - locator:
+      section: Results
+    quote: Low vitality 1.66 0.65-4.24 1.14 0.285
+- discrepancy_id: d02
+  kind: within_paper
+  claim_ids:
+  - PMC13712484.c04
+  statements:
+  - locator:
+      section: Results
+    quote: Median overall survival was not reached in the high-vitality group, whereas patients with low vitality had a median
+      overall survival of 16 months.
+  - locator:
+      section: Results
+      figure_or_table: Figure 1
+    read_from_figure: true
+    quote: The blue high-vitality curve reaches the 50% guide and ends below it despite the unreached median label.
+- discrepancy_id: d03
+  kind: within_paper
+  claim_ids:
+  - PMC13712484.c16
+  statements:
+  - locator:
+      section: Results
+    quote: HRs represent the relative hazard of death associated with low vitality compared with high vitality.
+  - locator:
+      section: Results
+      figure_or_table: Figure 2
+    read_from_figure: true
+    quote: The right side above a death HR of one is labeled as favoring low vitality.

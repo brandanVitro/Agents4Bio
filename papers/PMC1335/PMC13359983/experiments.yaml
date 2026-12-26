@@ -1,0 +1,54 @@
+schema_version: '0.4'
+paper_id: PMC13359983
+models: []
+contexts:
+- context_id: ctx1
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  model_system: human_in_vivo
+  sex: mixed
+  age_or_stage: adults over 18
+  disease_state: null
+  strain_or_population: Wrocław outpatients with chronic lymphocytic leukemia (33), multiple myeloma (32), follicular
+    lymphoma (34) and healthy controls (43).
+- context_id: ctx2
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  model_system: human_in_vivo
+  sex: mixed
+  age_or_stage: adults over 18
+  disease_state:
+    kind: disease
+    label: lymphoid neoplasm
+    id: MONDO:0005157
+  strain_or_population: 99 ambulatory cases only. Treatment varied and some CLL cases were under observation.
+experiments:
+- experiment_id: e01
+  design: case_control
+  reported_n: 142
+  reported_unit: patient
+  assay: UNRESOLVED:functional assessment and multivariable linear regression
+  locator: Tables 1, 3–5
+  context_id: ctx1
+  data_availability:
+    kind: not_deposited
+- experiment_id: e02
+  design: cross_sectional
+  reported_n: 99
+  reported_unit: patient
+  assay: UNRESOLVED:HC3 linear regression within patients
+  locator: Table 6
+  context_id: ctx2
+  data_availability:
+    kind: not_deposited
+- experiment_id: e03
+  design: cross_sectional
+  reported_n: 99
+  reported_unit: patient
+  assay: UNRESOLVED:clinical characteristics by diagnosis
+  locator: Table 2
+  context_id: ctx2
+  data_availability:
+    kind: not_deposited
