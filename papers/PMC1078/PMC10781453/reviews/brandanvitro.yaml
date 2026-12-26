@@ -1,0 +1,82 @@
+schema_version: review-0.1
+paper_id: PMC10781453
+claims_sha256: c3b2ac3af0aec472102c686bc4d3b1f9afee149f3aed3efb25652ece5a4d6e36
+claims_content_sha256: bd9dcebe1846d1be5a98fa9b4b3ba012566ee463efe12524aa701bb182bfaa6e
+experiments_sha256: 948e404a9e899527715fa6fb2d561f73a77b9f7367771b7d73ab994e1d100c14
+provenance:
+  reviewer: brandanVitro
+  reviewer_id: 207126911
+  model: gpt-6.3-astra
+  reviewed_at: '2026-12-26'
+verdicts:
+- claim_id: PMC10781453.c70
+  verdict: agrees
+  where: Results, Figure 2, TNFA signaling via NFKB
+  quote: We found TNFA signaling via NFKB, reactive oxygen species pathway, PI3K/AKT/MTOR signaling, P53 pathway, oxidative phosphorylation,
+    MTORC1 signaling, glycolysis, fatty acid metabolism, hypoxia and apoptosis were totally positively enriched in HOXC10 for whole
+    cancers.
+  note: General positive trend only. The enrichment plot includes negative cells and does not give a single pooled significance test.
+- claim_id: PMC10781453.c12
+  verdict: agrees
+  where: Results, Figure 1A, STAD
+  quote: We first evaluated the expression levels of HOXC10 between normal and tumor pan-cancer tissues. The result indicated that HOXC10
+    was significantly up-regulated in most cancers including BRCA, CESC, DLBC, ESCA, GBM, KIRC, KIRP, LUAD, LUSC, PAAD, SARC, STAD,
+    and THYM (Figure 1A).
+- claim_id: PMC10781453.c215
+  verdict: agrees
+  where: Results, Figure 6B, STAD
+  quote: Our results suggested that chemokines and their receptors were positively associated with HOXC10 expression in LGG, THYM, PRAAD,
+    CHOL, LIHC, READ, KICH, DLBC, and TGCT but were remarkably negatively associated with HOXC10 expression in ACC, SKCM, CESC, STAD,
+    KIRP (Figure 6A, 6B).
+  note: Receptor family tendency only. Individual rows have varying signs.
+- claim_id: PMC10781453.c57
+  verdict: agrees
+  where: Results, Figure 1E, LGG and Supplementary Figure 4
+  quote: Results for PFI indicated that elevated-HOXC10 was associated with poor PFI in LGG, ACC, COAD, THYM, GBM, CESC, BLCA, STAD,
+    OV, LUAD, MESO, LIHC, and HNSC but was favorable for DSS in KIRC, KIRP, SKCM, PCPG, and SARC (Figure 1E).
+  note: Panel E is labelled PFI. Its HR of 4.360 with P < 0.001 supports worse PFI. Significance is available in the panel.
+- claim_id: PMC10781453.c134
+  verdict: agrees
+  where: Results, Figure 3D, KIRP
+  quote: For stromal score, negative associations between HOXC10 expression and stromal score were found in KIRP, PCPG, PAAD, STAD,
+    LUAD, BRCA while HOXC10 presented positive connections with stromal score for TGCT, COAD, LGG, KIRC, and PRAD.
+  note: Negative correlation with a significance marker in the plot.
+- claim_id: PMC10781453.c35
+  verdict: agrees
+  where: Results and Supplementary Figure 1, UCS
+  quote: The Kaplan-Meier survival curve also shown same trends, and indicated high-expressed HOXC10 was associated with poor OS in
+    PRAD and UCS (Supplementary Figure 1).
+  note: High group has worse survival in the Kaplan–Meier panel (P = 0.044). Figure 1B instead gives P = 0.056 for Cox regression.
+- claim_id: PMC10781453.ccc34
+  verdict: conflicts
+  where: Results, Figure 1A, PAAD
+  quote: We first evaluated the expression levels of HOXC10 between normal and tumor pan-cancer tissues. The result indicated that HOXC10
+    was significantly up-regulated in most cancers including BRCA, CESC, DLBC, ESCA, GBM, KIRC, KIRP, LUAD, LUSC, PAAD, SARC, STAD,
+    and THYM (Figure 1A).
+  note: The authors list PAAD as upregulated relative to normal tissue and the tumor median is higher in the panel.
+- claim_id: PMC10781453.c233
+  verdict: agrees
+  where: Results, Figure 6B, TGCT
+  quote: Our results suggested that chemokines and their receptors were positively associated with HOXC10 expression in LGG, THYM, PRAAD,
+    CHOL, LIHC, READ, KICH, DLBC, and TGCT but were remarkably negatively associated with HOXC10 expression in ACC, SKCM, CESC, STAD,
+    KIRP (Figure 6A, 6B).
+  note: The reported family-level trend allows mixed individual receptor correlations.
+- claim_id: PMC10781453.c202
+  verdict: agrees
+  where: Results, Figure 5B, CD274 row, ESCA
+  quote: For immune-inhibited genes, HOXC10 was positively associated with these genes such as CD274 in PCPG, LGG, COAD, PRAD but showed
+    negative with CD274 in CESC, STAD, SKCM, GBM, KIRP, ESCA, and LUAD (Figure 5A, 5B).
+  note: Negative cell with a significance mark. The statement describes the direction only.
+- claim_id: PMC10781453.c184
+  verdict: agrees
+  where: Results, Figure 5A, LUAD
+  quote: Immune-activated genes were positively associated with HOXC10 expression in THYM, LGG, KICH, LIHC, COAD, THCA, DLBC, CHOL,
+    and PRAD. However, HOXC10 seems to inhibit these immune genes expression in ACC, KIRP, STAD, SKCM, CESC, SARC, MESO, GBM, LUAD,
+    LUSC, KIRCT, TGCT, and UCS.
+  note: Interpreted as the general correlation pattern across genes. The heatmap includes exceptions.
+- claim_id: PMC10781453.c255
+  verdict: agrees
+  where: Table 2, univariate DMFS model, age 60 or older versus younger
+  quote: '## Univariate and multivariate Cox analysis of clinical parameters associated with DMFS in 408 LUAD patients. Parameters Hazard
+    ratio (95%CI) P-values Univariate Gender (male versus female) 0.818 (0.488-1.371) 0.446 Age (≥60 versus <60) 1.234 (0.707-2.152)
+    0.459'

@@ -1,0 +1,93 @@
+schema_version: review-0.1
+paper_id: PMC12371915
+claims_sha256: 38437ed59acf2de42cd1aed3c1709a50d96accd89edd83c4f611c186dc23edf0
+claims_content_sha256: 362e7f59e8a5944b6b4af7639d88a55559120d8e402311051476b118c35cf03a
+experiments_sha256: 15974bab9cc4884fb3d4a0534b6604f688a5a9ef816de92a903e48de95331dbc
+provenance:
+  reviewer: brandanVitro
+  reviewer_id: 207126911
+  model: gpt-6.3-astra
+  reviewed_at: '2026-12-26'
+verdicts:
+- claim_id: PMC12371915.c03
+  verdict: agrees
+  where: Discussion and Figure 1F–G
+  quote: The mean DNA methylation level of the analyzed MIR10B region in all groups was 26.8%, for the LEP gene,
+    it was 39.8%, and for the APOE gene, 95.8%.
+- claim_id: PMC12371915.c56
+  verdict: agrees
+  where: Results 2.3.1, Table S8 GSE1767
+  quote: HD patients showed statistically significant-with correction for multiple comparisons-reduced expression
+    of SETDB1 (padj = 0.019), SP1 (padj = 0.003), BCL11B (padj = 0.0000007), HTT (padj = 0.033), and APOE (padj
+    = 0.030) and upregulation of PSEN1 (padj = 0.003), APOE (padj = 0.001), and MLH1 (padj = 0.001) (Table S8).
+  note: LogFC is expressed as control versus disease.
+- claim_id: PMC12371915.c46
+  verdict: different_form
+  where: Results 2.4 and Figure 7D, pooled comparison
+  quote: We noted lower methylation levels of CpG sites in heterozygotes than in carriers of the ancestral allele
+    (Figure 7), consistent with the data of other researchers [55]. The differences were not statistically significant
+    among all examined sites. Nevertheless, in the CON group, the differences were significant for CpG_7 (p = 0.04),
+    and in the HD group, for sites CpG_2 (p = 0.03), CpG_6 (p = 0.02), and CpG_8 (p = 0.03). When the groups were
+    combined, the differences were more distinct for sites CpG_2 (p = 0.004), CpG_7 (p = 0.01), CpG_8 (p = 0.05),
+    and CpG_9 (p = 0.02).
+  overclaim: true
+  note: The narrative describes heterozygotes and gives pooled P=.05. The starred panel actually groups GA+AA vs
+    GG. With the stated P<.05 criterion the rounded value alone does not establish significance for heterozygotes
+    separately.
+- claim_id: PMC12371915.c24
+  verdict: agrees
+  where: Results 2.2, Figure 2A and Table S7
+  quote: 'For 20 CpG sites in eight genes, there were significant differences between the HD and LC groups (Table
+    S7). When the two diseases were compared, the methylation levels of 15 CpG sites changed in the opposite direction
+    compared to the control group. The most interesting genes were those that manifested statistically significant
+    bidirectional changes in methylation level: SETDB1 (CpG_3 and CpG_15), TWIST1 (CpG_24 and CpG_25), HDAC1 (CpG_6),
+    SP1 (CpG_4), and GRIA2 (CpG_2, CpG_5, CpG_6, CpG_7, CpG_15, and CpG_16) (Table S7).'
+  note: CpG 3 and 15 have opposite shifts. S7 gives three-group FDR, not separate tests of both shifts vs controls.
+- claim_id: PMC12371915.c83
+  verdict: conflicts
+  where: Results 2.3.1, Table S8 GSE1751
+  quote: A statistically significant decrease in expression was recorded only for the LEP gene (padj = 0.049) (in
+    the dataset GSE1751), but the other two datasets for the same probe (207092_at) showed overexpression of this
+    gene (Table S8).
+  note: The adjusted .049 result is lower expression in HD. Increases were in other datasets. The table uses control
+    minus disease.
+- claim_id: PMC12371915.c81
+  verdict: agrees
+  where: Discussion and supplementary Figure S2C
+  quote: Comparing methylation in the cortex and blood cells yielded correlation coefficients of 0.63-0.96 in HD
+    patients and 0.59-0.97 in healthy individuals (Figure S2C,D).
+  note: The text reports .63–.96. Heatmap prints .627 to .968 for the cortex row. This is a methylation comparison
+    across studies, distinct from expression.
+- claim_id: PMC12371915.c54
+  verdict: agrees
+  where: Results 2.3.1, Figure 4A and Table S8
+  quote: HD patients showed statistically significant-with correction for multiple comparisons-reduced expression
+    of SETDB1 (padj = 0.019), SP1 (padj = 0.003), BCL11B (padj = 0.0000007), HTT (padj = 0.033), and APOE (padj
+    = 0.030) and upregulation of PSEN1 (padj = 0.003), APOE (padj = 0.001), and MLH1 (padj = 0.001) (Table S8).
+- claim_id: PMC12371915.c22
+  verdict: agrees
+  where: Results 2.2, Table S7
+  quote: Conversely, patients with LC exhibited methylation levels similar to those of the controls (CON), with
+    statistically significant differences between the CON and LC groups for seven CpG sites (Table S7).
+  note: Seven reported for LC versus controls, distinct from overall differential count.
+- claim_id: PMC12371915.c53
+  verdict: agrees
+  where: Results 2.3.1, Table S8 GSE1767
+  quote: HD patients showed statistically significant-with correction for multiple comparisons-reduced expression
+    of SETDB1 (padj = 0.019), SP1 (padj = 0.003), BCL11B (padj = 0.0000007), HTT (padj = 0.033), and APOE (padj
+    = 0.030) and upregulation of PSEN1 (padj = 0.003), APOE (padj = 0.001), and MLH1 (padj = 0.001) (Table S8).
+- claim_id: PMC12371915.c37
+  verdict: agrees
+  where: Results 2.3.3, MLH1-p1
+  quote: Normally, it is demethylated, whereas its methylation at 94-100% completely turns off MLH1 expression,
+    thereby leading to microsatellite instability, Lynch syndrome, and hereditary predisposition to colorectal,
+    uterine, and genitourinary cancers (CpG_11-CpG_18 are the most crucial) [40,41]. Our work did not reveal any
+    significant increase in DNA methylation in this region in patients with either disease relative to the controls
+    (Table S4).
+  note: No significant increase as specified in the note, distinct from the p2 region.
+- claim_id: PMC12371915.c60
+  verdict: agrees
+  where: Results 2.3.1, Figure 4B and Table S8
+  quote: HD patients showed statistically significant-with correction for multiple comparisons-reduced expression
+    of SETDB1 (padj = 0.019), SP1 (padj = 0.003), BCL11B (padj = 0.0000007), HTT (padj = 0.033), and APOE (padj
+    = 0.030) and upregulation of PSEN1 (padj = 0.003), APOE (padj = 0.001), and MLH1 (padj = 0.001) (Table S8).
