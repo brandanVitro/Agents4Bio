@@ -1,0 +1,88 @@
+schema_version: review-0.1
+paper_id: PMC10718145
+claims_sha256: 518ca0b5c26981048ca375dfb38c9e1413b17814953c897310aae61391f5966a
+claims_content_sha256: a52c25905690439906abd50b6c5517cb688030a928f2a2c0409705fd5c7cd413
+experiments_sha256: 1fc46df3733236ad913ef980cc7463d4fd51ae7900c129d68fafa3b5994b5cf9
+provenance:
+  reviewer: brandanVitro
+  reviewer_id: 207126911
+  model: gpt-6.3-astra
+  reviewed_at: '2026-12-26'
+verdicts:
+- claim_id: PMC10718145.c03
+  verdict: agrees
+  where: Results, Figure 2B
+  quote: Univariate Cox regression analysis confirmed that 17 genes were associated with OS in BC patients (Figure
+    2A). Using multivariate Cox regression, we found that CS, CASP9, G6PD, DPP4, TIRAP, TP53 and IL‐18 independently
+    predicted the prognosis of patients with BC (Figure 2B).
+  note: The TCGA multivariable panel also shows a hazard ratio below one for CASP9.
+- claim_id: PMC10718145.c45
+  verdict: agrees
+  where: Results, Figure 9C
+  quote: In addition, further analysis found a higher stroma score and ESTIMATE Score in the C2 cluster relative
+    to the C1 cluster, and a higher Purity in the C2 cluster relative to the C3 cluster (Figure 9C).
+  note: The direction follows the text. The plot orders clusters C1, C3, C2 and supplies a pairwise p value on the
+    outer bracket, absent from the prose.
+- claim_id: PMC10718145.c31
+  verdict: agrees
+  where: Results, Figure 6B
+  quote: Correlation analysis found that the Stroma Score, Immune Score and ESTIMATE Score presented a negative
+    relationship with the risk Score, while the Canine Purity presented a positive relationship (Figure 6A,B).
+  note: The plotted coefficient is −0.20 with four stars. The prose gives direction only.
+- claim_id: PMC10718145.c38
+  verdict: agrees
+  where: Results, Figure 8A–B
+  quote: Seventeen gene matrices related to ferroptosis and pyroptosis were screened by survival analysis. We then
+    performed NMF analysis to classify the BC samples into three distinct clusters (C1, C2 and C3), which aimed
+    to decompose the original matrix into two nonnegative matrices to identify the potential characteristics exhibited
+    by the gene expression profiles.
+  note: Three NMF clusters are distinct from the median risk split.
+- claim_id: PMC10718145.c10
+  verdict: agrees
+  where: Results, Figure 3A–B
+  quote: LASSO regression analysis was used to develop a novel feature, considering the 17 prognostic genes described
+    above, 13 genes were identified as the best variables. CS, EMC2, TP53, ACSF2, G6PD, FADS2, DPP4, HSBP1 and FDFT1
+    are ferroptosis genes, and the other four genes (TIRAP, GSDMC, CASP9 and IL18) are pyroptosis genes.
+  note: The feature list agrees. The adjacent formula is typographically ambiguous.
+- claim_id: PMC10718145.c20
+  verdict: agrees
+  where: Results, Figure 5A
+  quote: The risk score was most strongly correlated with CD274, CD27, CD48, PDCD1, TMIGD2 and TNFRSF25.
+  note: The prose lists TMIGD2 among the strongest correlations. The matrix adds a negative coefficient of −0.21
+    and significance marks.
+- claim_id: PMC10718145.c09
+  verdict: agrees
+  where: Results, Figure 2C–D
+  quote: We obtained a nomogram combining clinical data and risk scores, predicting the three‐ and five‐year OS
+    using a synthesis of seven ferroptosis‐related genetic signatures. In addition, the calculated C‐index was 0.643
+    (Figure 2C,D).
+  note: The reported C-index refers to this nomogram.
+- claim_id: PMC10718145.c13
+  verdict: agrees
+  where: Results, Figure 3E
+  quote: MRS was used as a cutoff to divide the BC samples into two groups, with 381 high‐risk cases and 365 low‐risk
+    cases in the TCGA dataset (Figure 3A-C). Subsequently, the Kaplan-Meier analysis revealed worse OS in the high‐risk
+    group (Figure 3E). The AUC of the one‐, three‐ and five‐year ROC were 0.63, 0.66 and 0.70, respectively (Figure
+    3E).
+  note: TCGA development results, separate from the GEO analysis in Figure 4.
+- claim_id: PMC10718145.c05
+  verdict: agrees
+  where: Results, Figure 2B
+  quote: Univariate Cox regression analysis confirmed that 17 genes were associated with OS in BC patients (Figure
+    2A). Using multivariate Cox regression, we found that CS, CASP9, G6PD, DPP4, TIRAP, TP53 and IL‐18 independently
+    predicted the prognosis of patients with BC (Figure 2B).
+  note: The multivariable plot also supplies a hazard ratio above one for DPP4.
+- claim_id: PMC10718145.c48
+  verdict: conflicts
+  where: Results, Figure 6A
+  quote: We also calculated the number of BC immune cells and immune scores using the ESTIMATE algorithm. The results
+    revealed a significantly lower Stroma Score, Immune Score and ESTIMATE Score but higher purity in the high‐risk
+    group than in the low‐risk group.
+  note: The authors report higher purity in the high-risk group. The other three ESTIMATE quantities were lower.
+- claim_id: PMC10718145.c37
+  verdict: agrees
+  where: Results, Figure 7C
+  quote: This study focused on analysing the association between the risk score and TMB and found differences in
+    somatic TMB between the two groups (Figure 7A). The high‐risk group exhibited a higher TMB than the low‐risk
+    group (Figure 7B). Correlation analysis revealed a positive association (Figure 7C).
+  note: The scatterplot supplies additional detail beyond the text, Spearman r = 0.150 and p < 0.001.

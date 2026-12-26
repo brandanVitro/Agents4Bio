@@ -1,0 +1,82 @@
+schema_version: review-0.1
+paper_id: PMC10495808
+claims_sha256: 3072cc0a8ca12b56d4c9e6ab4b739297115ed0fa0998f657a95f414d747c605a
+claims_content_sha256: ce89e7601896b016ab3b41eeef0056a889a69aa0e947bc16c8639aef7f8e95d3
+experiments_sha256: 36fba5e70992cbc284ccf28ce6dde057a9bbe67c4be9c20f6a7032e7b4f0f84f
+provenance:
+  reviewer: brandanVitro
+  reviewer_id: 207126911
+  model: gpt-6.3-astra
+  reviewed_at: '2026-12-26'
+verdicts:
+- claim_id: PMC10495808.c48
+  verdict: conflicts
+  where: Results and Table 3, vascular invasion
+  quote: By using SPSS software, evaluating the association between CASC2 gene expression and various clinicopathological
+    features of patients showed a significant increase in CASC2 gene expression in tumors with smaller size, lower
+    grade, lower stage, estrogen receptor positivity, and absence of lymphatic and vascular invasion (p < 0.05).
+  note: The text reports an increase without invasion. CASC2 medians are 0.26 without and 0.11 with vascular invasion,
+    p=0.01.
+- claim_id: PMC10495808.c25
+  verdict: agrees
+  where: Table 3, grade
+  quote: Grade I 0.000 12.55 0.38 7.12 0.67 1.00 0.44 0.99 0.73 0.04 0.09 0.00 II 23.02 10.14 9.32 0.27 0.96 0.05
+    0.01 0.00 0.00 III 22.25 8.90 1.33 0.09 0.30 0.05
+  note: NEAT1 is the middle column with an omnibus p of 0.38.
+- claim_id: PMC10495808.c44
+  verdict: agrees
+  where: Table 5, P53
+  quote: 1.00 0.00 P53 Positive 0.30 15.13 0.75 0.00 Negative 14.69 4.23 0.00 Necrosis
+  note: The test p is 0.30 despite different medians.
+- claim_id: PMC10495808.c42
+  verdict: agrees
+  where: Table 5, stage
+  quote: 1.00 0.00 Stage I-II 0.93 15.13 1.00 0.00 III 16.21 1.00 0.00 IV 1.00 1.00 1.00 ER receptor
+  note: Overall p=0.93 across the three categories.
+- claim_id: PMC10495808.c35
+  verdict: agrees
+  where: Table 3, stage
+  quote: Stage I-II 0.002 23.01 0.60 10.14 0.59 9.32 0.21 0.99 0.07 0.00 0.00 0.00 III 0.99 6.99 1.92 0.06 0.19
+    0.05 0.01 0.00 0.00 IV 0.11 1.36 0.02 0.09 0.68 0.01
+  note: LINC00299 is the last column, p=0.59.
+- claim_id: PMC10495808.c01
+  verdict: agrees
+  where: Results and Figure 1A
+  quote: 'By using GraphPad Prism, data from QPCR indicated that the CASC2 gene expression was increased 1.5‐fold
+    in the malignant breast tissues compared to their adjacent nonmalignant tissue (95% confidence interval [CI]:
+    (−0.55) to (−0.17); p < 0.001, Figure 1A).'
+  note: The malignant bar is higher. Specimens were paired surgical tissues from the cross-sectional cohort.
+- claim_id: PMC10495808.c11
+  verdict: agrees
+  where: Results and Table 5, PR
+  quote: The data analysis showed that there was a significant increase in the XBP1 splicing rate in tumors with
+    progesterone receptor‐positive and larger size compared to tumors with progesterone receptor‐negative and smaller
+    size (p < 0.05).
+  note: The text specifies the direction. Both displayed medians are 1.00 and the printed p is 0.03.
+- claim_id: PMC10495808.c23
+  verdict: agrees
+  where: Table 3, necrosis
+  quote: Necrosis Yes 0.12 12.55 0.39 10.14 0.20 9.32 0.13 0.80 0.03 0.00 0.00 0.00 No 23.01 7.12 1.92 0.21 0.72
+    0.13
+  note: CASC2 p=0.12.
+- claim_id: PMC10495808.c24
+  verdict: agrees
+  where: Table 3, size
+  quote: Tumor size (cm) <5 0.001 22.25 0.80 8.90 0.13 1.64 0.21 0.80 0.09 0.00 0.00 0.00 ≥5 23.01 10.14 9.32 0.07
+    0.80 0.02
+  note: The NEAT1 comparison uses the 5 cm boundary and p=0.80.
+- claim_id: PMC10495808.c09
+  verdict: agrees
+  where: Results and Table 3, ER
+  quote: In addition, the relationship between LINC00299 gene expression and various clinicopathological parameters
+    of patients showed that there was a significant increase in LINC00299 gene expression in estrogen receptor‐positive
+    tumors compared to estrogen receptor‐negative tumors (p < 0.05).
+  note: The text explicitly states this direction and the table gives p=0.04. The displayed medians, 0.32 positive
+    versus 0.36 negative, do not show that ordering.
+- claim_id: PMC10495808.c17
+  verdict: agrees
+  where: Table 4, NEAT1 ROC row
+  quote: Genes Sensitivity (%) Specificity (%) AUC Cut‐off 95% confidence interval CASC2 85 90 8.5 0.88 0.8004-0.9658
+    NEAT1 72 82 4.1 0.78 0.4735-0.7246
+  note: Sensitivity, specificity and interval match the printed row. AUC is outside its allowable range in this
+    table. No external prediction cohort is described.
