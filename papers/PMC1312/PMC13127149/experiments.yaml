@@ -1,0 +1,81 @@
+schema_version: '0.4'
+paper_id: PMC13127149
+models: []
+contexts:
+- context_id: c1
+  taxon: NCBITaxon:9606
+  model_system: human_in_vivo
+  anatomy:
+  - kind: anatomy
+    label: lung
+    id: UBERON:0002048
+  cell_type: []
+  sex: mixed
+  age_or_stage: adult
+  strain_or_population: LungReal, 26 Chinese urban tertiary hospitals, 2014–2021. Asymptomatic by admission history,
+    resected primary lung malignancy. USPSTF 2021 classification uses 50–80 years, ≥20 pack-years and if former
+    smoker quit ≤15 years. Self-report error and surgical selection possible.
+  disease_state:
+    kind: disease
+    label: lung cancer
+    id: MONDO:0008903
+- context_id: c2
+  taxon: NCBITaxon:9606
+  model_system: human_in_vivo
+  anatomy:
+  - kind: anatomy
+    label: lung
+    id: UBERON:0002048
+  cell_type: []
+  sex: mixed
+  age_or_stage: adult
+  strain_or_population: Separate prospective national screening cohort, registry-linked in five Chinese cities.
+    Asymptomatic at entry, incident lung cancers studied.
+experiments:
+- experiment_id: e1
+  locator: Tables 1–3, retrospective surgical records. Eligibility classifiable in 102,555. Variable-specific denominators.
+    Data by request.
+  assay: UNRESOLVED:clinical record review
+  design: retrospective_cohort
+  context_id: c1
+  reported_n: 106266
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: e2
+  locator: Figure 1. Cochran-Armitage trends and joinpoint average annual changes, 2014–2021. Parent cohort.
+  assay: UNRESOLVED:joinpoint regression
+  design: retrospective_cohort
+  context_id: c1
+  reported_n: 106266
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: e3
+  locator: Figures 3–4, Kaplan-Meier and adjusted Cox models. All-cause death from surgery, administrative censoring
+    December 31, 2021. Parent cohort, subsets by available data.
+  assay: OBI:0200194
+  design: retrospective_cohort
+  context_id: c1
+  reported_n: 106266
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: e4
+  locator: Supplemental survival analyses. Parent cohort, model subsets vary, no adjustment for adjuvant treatment.
+  assay: OBI:0200194
+  design: retrospective_cohort
+  context_id: c1
+  reported_n: 106266
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: e5
+  locator: Tables S10–11, NLCS incidence and stage in five selected cities.
+  assay: UNRESOLVED:clinical record review
+  design: prospective_cohort
+  context_id: c2
+  reported_n: 353179
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited

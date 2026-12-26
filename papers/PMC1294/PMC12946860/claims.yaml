@@ -1,0 +1,575 @@
+schema_version: '0.4'
+paper_id: PMC12946860
+claims:
+- subject:
+    kind: measured_outcome
+    label: questionnaire completion
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: invited women
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1, Figure 1
+    quote: Between September 1, 2022, and October 23, 2024, 34,580 invitations were sent to randomly selected women aged 54-74
+      years in Southern Stockholm. Overall, 11,607 (33.4%) completed the questionnaire; 1,106 (10%) met inclusion criteria
+      and were invited.
+  notes: Text and flowchart count used. The reported response percentage does not exactly match the counts and the Table 1
+    invitation header differs.
+  reported_stats:
+    numerator: 11607
+    denominator: 34580
+    percent: 33.4
+  claim_id: PMC12946860.c01
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: screening eligibility
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: respondents
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: Overall, 11,607 (33.4%) completed the questionnaire; 1,106 (10%) met inclusion criteria and were invited.
+  notes: Swedish web questionnaire may limit participation. Smoking cessation uptake not recorded.
+  reported_stats:
+    numerator: 1106
+    denominator: 11607
+    percent: 10
+  claim_id: PMC12946860.c02
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: baseline CT attendance
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: eligible respondents
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: Of these, 990 underwent baseline LDCT (90% adherence).
+  notes: The ratio is printed in reverse order in Table 3.
+  reported_stats:
+    numerator: 990
+    denominator: 1106
+    percent: 90
+  claim_id: PMC12946860.c03
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: baseline scan classification
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: women undergoing baseline screening
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1, Table 2
+    quote: At baseline LDCT, 783 (79%) were negative/benign (code 1), 152 (15%) intermediate (code 2), and 55 (6%) positive
+      (code 5).
+  notes: Used Results and flow diagram. Table 3 instead gives 144 intermediate scans. Intermediate nodules 6 to under 8 mm,
+    positive at least 8 mm.
+  reported_stats:
+    negative: 783
+    intermediate: 152
+    positive: 55
+  claim_id: PMC12946860.c04
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: follow-up classification at 6–12 months
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: baseline intermediate scans
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1, Table 2
+    quote: 'Among intermediate cases, 148 had completed 6-12 month follow-up by April 1, 2025: 99 (67%) were benign (code
+      3), 41 (28%) continued yearly follow-up (code 4), and eight (5%) became positive (code 5) due to growth to ≥8 mm.'
+  notes: Eight grew to the positive size threshold. Four had yet to attend by censoring.
+  reported_stats:
+    completed: 148
+    pending: 4
+    benign: 99
+    continued_follow_up: 41
+    positive: 8
+  claim_id: PMC12946860.c05
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: diagnostic referral
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: women undergoing baseline screening
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1, Table 3
+    quote: By April 1, 2025, 63 individuals were classified as positive (code 5) at baseline or follow-up LDCT and referred
+      for diagnostic work-up.
+  notes: 55 baseline and eight follow-up positives. Percentage as printed.
+  reported_stats:
+    numerator: 63
+    denominator: 990
+    percent: 6.3
+  claim_id: PMC12946860.c06
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: invasive diagnostic procedures
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: screen-positive referrals
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: text
+  locator:
+    section: Results
+    quote: 'Twenty-three underwent invasive procedures: 15 CT-guided fine needle aspiration, four bronchoscopy, and four both.'
+  notes: Among 63 referrals.
+  reported_stats:
+    any: 23
+    aspiration_only: 15
+    bronchoscopy_only: 4
+    both: 4
+  claim_id: PMC12946860.c07
+  context_id: c1
+- subject:
+    kind: disease
+    label: lung cancer
+    id: MONDO:0008903
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: women undergoing baseline screening
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3, Figure 1
+    quote: 'Fifteen individuals with code 5 lesions were diagnosed with lung cancer: 13 at baseline (1.3%) and 2 at follow-up,
+      yielding a detection rate of 1.5%.'
+  notes: Thirteen detected at baseline and two at follow-up. Single screening round with incomplete verification.
+  reported_stats:
+    numerator: 15
+    denominator: 990
+    percent: 1.5
+  claim_id: PMC12946860.c08
+  context_id: c1
+- claim_kind: method_performance
+  method:
+    kind: method
+    label: Stockholm PLUS diameter-based screening
+  task:
+    label: Lung cancer detection by censoring
+  comparison_outcome: standalone
+  metrics:
+  - name: positive predictive value
+    method_value: 0.24
+    higher_is_better: true
+  - name: number needed to screen
+    method_value: 66
+    higher_is_better: false
+  significance: not_tested
+  evaluation_split: authors_own_data
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: PPV for screen-positive findings before the censor date was 0.24, and the number needed to screen was 66.
+  notes: Fifteen diagnoses among 63 positive findings. No mortality comparison.
+  claim_id: PMC12946860.c09
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: stage distribution
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: screen-detected lung cancers
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Most tumors were stage IA (13/15); one was stage IIB, and all received curative-intent surgery or SBRT. One patient
+      had stage IVa disease and was treated with chemotherapy and checkpoint inhibitors (Table 4).
+  notes: TNM ninth edition. Early-stage fraction does not establish benefit.
+  reported_stats:
+    IA: 13
+    IIB: 1
+    IVA: 1
+  claim_id: PMC12946860.c10
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: tumor profile
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: screen-detected lung cancers
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Tumor size in mmMeanMedian (range) 18.415 (9-45) HistologyAdenocarcinomaAdenosquamousPulmonary carcinoid 13 (87%)1
+      (7%)1 (7%) Radiological appearanceSubsolidSemisolidSolidCystic 09 (60%)5 (33%)1 (7%)
+  notes: Reported size range 9–45 mm.
+  reported_stats:
+    median_mm: 15
+    mean_mm: 18.4
+    adenocarcinoma: 13
+    adenosquamous: 1
+    carcinoid: 1
+    semisolid: 9
+    solid: 5
+    cystic: 1
+  claim_id: PMC12946860.c11
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: treatment distribution
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: screen-detected lung cancers
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: TreatmentSublobar surgeryLobar surgerySBRTCRTSystemic therapy (chemo-immunotherapy) 10 (67%)3 (20%)1 (7%)01 (7%)
+  notes: Curative intent for nonmetastatic disease.
+  reported_stats:
+    sublobar: 10
+    lobar: 3
+    stereotactic_radiotherapy: 1
+    systemic: 1
+  claim_id: PMC12946860.c12
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: potentially actionable alterations
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: screen-detected lung cancers
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: 'Targetable mutations were identified in 4/15 cases (27%): two KRAS-G12C, one EGFR L858R, and one ALK mutation.'
+  notes: Two KRAS G12C, one EGFR L858R and one uncertain ALK finding. Table reports a variant of uncertain significance and
+    Discussion calls it a fusion. Actionability unresolved.
+  reported_stats:
+    numerator: 4
+    denominator: 15
+    percent: 27
+  claim_id: PMC12946860.c13
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: status of referrals without confirmed lung cancer
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: screen-positive referrals
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: Additionally, 14 code five cases remained undiagnosed/untreated by the censor date, mainly due to small ground-glass
+      lesions. Of the remaining 34 code five cases, 15 were benign and 19 continued radiological follow-up (Figure 1).
+  notes: Pending and suspected lesions cannot all be counted as false positives.
+  reported_stats:
+    too_frail: 2
+    suspected_precancer: 12
+    continued_surveillance: 19
+    benign: 15
+  claim_id: PMC12946860.c14
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: resection without lung cancer
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: women undergoing baseline screening
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: There were two cases in which surgery was performed on non-lung cancer findings. In one case, a CT-guided biopsy
+      raised suspicion of inflammatory lung disease, prompting a diagnostic wedge resection that revealed lymphoid interstitial
+      pneumonia. In another case, CT-guided biopsy and bronchoscopy were inconclusive; the patient subsequently underwent
+      lobectomy, with histopathologic examination showing fibrosis. This final case was classified as a false positive.
+  notes: One inflammatory diagnosis and one fibrosis. Only the latter was classified false positive. Discussion reports 1/16
+    benign among curative-intent surgeries, a denominator not directly reconstructed from Table 4.
+  reported_stats:
+    resections: 2
+    classified_false_positive: 1
+  claim_id: PMC12946860.c15
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: grade 3 screening-related adverse events
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: women undergoing baseline screening
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: text
+  locator:
+    section: Results
+    quote: 'Three cases of grade 3 screening-related adverse events were found, all among individuals diagnosed with lung
+      cancer: one surgery induced atrial fibrillation and one post-op air leakage that required a re-operation. Furthermore,
+      there were one grade 3 immuno-chemotherapy induced episode of neutropenic sepsis, in the patient diagnosed with stage
+      IVa disease.'
+  notes: Includes downstream treatment events, all in diagnosed cases.
+  reported_stats:
+    events: 3
+    atrial_fibrillation: 1
+    air_leak_requiring_reoperation: 1
+    neutropenic_sepsis: 1
+  claim_id: PMC12946860.c16
+  context_id: c1
+- claim_kind: method_performance
+  method:
+    kind: method
+    label: AI-Rad Companion Chest CT
+  task:
+    label: Diameter-based triage of intermediate or positive nodules
+  comparison_outcome: standalone
+  metrics:
+  - name: sensitivity
+    method_value: 0.86
+    higher_is_better: true
+  - name: false-negative rate
+    method_value: 0.14
+    higher_is_better: false
+  significance: not_tested
+  evaluation_split: authors_own_data
+  backed_by:
+  - e4
+  rests_on: text
+  locator:
+    section: Results
+    quote: The AI failed to detect lesions classified as positive (code 5) or intermediate (code 2) in 23 cases and assigned
+      a lower risk category than the ground truth in an additional six cases. This corresponded to a false-negative rate of
+      14% and an overall sensitivity of 86%.
+  notes: 23 missed and six underclassified scans. Ground truth was imaging classification. AI targeted solid components. No
+    cancer treated by censoring was missed or downgraded.
+  claim_id: PMC12946860.c17
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: negative retrospective ESTI 2025 classification
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: AI discrepancies under diameter criteria
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: text
+  locator:
+    section: Results
+    quote: All 29 discrepant cases were retrospectively reclassified according to the ESTI 2025 criteria and were ultimately
+      considered negative.
+  notes: All deemed negative with the alternate definition, without pathological verification of all scans.
+  reported_stats:
+    numerator: 29
+    denominator: 29
+  claim_id: PMC12946860.c18
+  context_id: c1
+- claim_kind: method_performance
+  method:
+    kind: method
+    label: AI-Rad Companion Chest CT
+  task:
+    label: Potential reduction of baseline reading workload
+  comparison_outcome: standalone
+  metrics:
+  - name: correctly negative scans
+    method_value: 489
+    higher_is_better: true
+  - name: potential workload reduction percent
+    method_value: 49
+    higher_is_better: true
+  significance: not_tested
+  evaluation_split: authors_own_data
+  backed_by:
+  - e4
+  rests_on: text
+  locator:
+    section: Results
+    quote: The AI classification was true negative in 489 cases, corresponding to a potential 49% reduction in workload, under
+      the same maximum-diameter-based criteria applied in this study.
+  notes: Based on 990 baseline scans. No observed time saving measured.
+  claim_id: PMC12946860.c19
+  context_id: c1
+discrepancies:
+- discrepancy_id: PMC12946860.d01
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: Between September 1, 2022, and October 23, 2024, 34,580 invitations were sent to randomly selected women aged 54-74
+      years in Southern Stockholm.
+  - locator:
+      section: Methods
+    quote: Characteristics Invited individuals N = 34,850 Responding individuals N = 11,607 Total screening group invited
+      N = 1,106 Lung cancer cases N = 15
+  claim_ids:
+  - PMC12946860.c01
+- discrepancy_id: PMC12946860.d02
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: Of these, 990 underwent baseline LDCT (90% adherence).
+  - locator:
+      section: Results
+    quote: 1,106/990 (90%) 144/990 (14.5%) 55/990 (5.5%) 8/990 (0.8%) 63/990 (6.3%) 15/990 (1.5%) 0.24
+  claim_ids:
+  - PMC12946860.c03
+- discrepancy_id: PMC12946860.d03
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: At baseline LDCT, 783 (79%) were negative/benign (code 1), 152 (15%) intermediate (code 2), and 55 (6%) positive
+      (code 5).
+  - locator:
+      section: Results
+    quote: 1,106/990 (90%) 144/990 (14.5%) 55/990 (5.5%) 8/990 (0.8%) 63/990 (6.3%) 15/990 (1.5%) 0.24
+  claim_ids:
+  - PMC12946860.c04
+- discrepancy_id: PMC12946860.d04
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: Possible actionable genetic alteration, allKRAS G12cEGFR exon 21ALK-mutation VUS 4 (27%)2 (13%)1 (7%)1 (7%)
+  - locator:
+      section: Discussion
+    quote: 'Targetable oncogenic mutations were found in four of 15 cases (27%): two KRAS-G12C, one EGFR L858R, and one rare
+      ALK fusion.'
+  claim_ids:
+  - PMC12946860.c13

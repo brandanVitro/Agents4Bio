@@ -1,0 +1,65 @@
+schema_version: '0.4'
+paper_id: PMC12836813
+models: []
+contexts:
+- context_id: c1
+  taxon: NCBITaxon:9606
+  model_system: human_in_vivo
+  anatomy:
+  - kind: anatomy
+    label: lung
+    id: UBERON:0002048
+  cell_type: []
+  sex: mixed
+  age_or_stage: adult
+  strain_or_population: VA Boston lung screening, August 2023–April 2024, first 5–10 reports per day sampled. Earliest
+    scan per patient retained. Lung-RADS 3/4 and other suspicious nodules excluded. Mean age 69 years, 94.4% male,
+    largely White. Single centralized system.
+experiments:
+- experiment_id: e1
+  locator: Tables 1–4 and Figure 1. LDCT reports linked to records. 500 reports from 495 people, 51 suspicious exclusions.
+    Deidentified data may be requested.
+  assay: OBI:0002986
+  design: cross_sectional
+  context_id: c1
+  reported_n: 444
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: e2
+  locator: Additional Table 3. Complete case multiple linear regression of incidental finding count.
+  assay: OBI:0200103
+  design: cross_sectional
+  context_id: c1
+  reported_n: 397
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: e3
+  locator: Additional Table 4. Logistic model N as printed, inconsistent with complete cases given only 411 pack-year
+    records and 431 race records.
+  assay: STATO:0000149
+  design: cross_sectional
+  context_id: c1
+  reported_n: 442
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: e4
+  locator: Additional Table 4, univariable logistic regression for pack-years.
+  assay: STATO:0000149
+  design: cross_sectional
+  context_id: c1
+  reported_n: 411
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: e5
+  locator: Additional Table 3, univariable linear regression for smoking.
+  assay: STATO:0000108
+  design: cross_sectional
+  context_id: c1
+  reported_n: 444
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited

@@ -1,0 +1,130 @@
+schema_version: '0.4'
+paper_id: PMC13681281
+claims:
+- subject:
+    kind: measured_outcome
+    label: documented screening LDCT or standard chest CT completion
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: eligible patients
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Overall, 130 patients (42.6%) completed LDCT screening.
+  notes: 175 lacked documented completion. Outside scans may be missed. Diagnostic CT could count. Nodule findings and explicit
+    refusals unavailable.
+  reported_stats:
+    numerator: 130
+    denominator: 305
+    percent: 42.6
+  claim_id: PMC13681281.c01
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: recorded CT completion by sex
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: eligible clinic population
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: text
+  locator:
+    section: Results
+    quote: Of the 148 female patients, 66 (44.6%) completed screening, compared to 64 (40.8%) of 157 male patients.
+  notes: No sex comparison test reported.
+  reported_stats:
+    female_count: 66
+    female_total: 148
+    female_percent: 44.6
+    male_count: 64
+    male_total: 157
+    male_percent: 40.8
+  claim_id: PMC13681281.c02
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: presence of lung screening health maintenance topic by completion status
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: eligible clinic population
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1, Table 2
+    quote: Among screened patients, 96 (73.8%) had an LCS health maintenance topic added in the EHR. In contrast, among the
+      175 (57.4%) patients who had not completed screening, 86 (49.1%) had the LCS health maintenance topic added, as shown
+      in Table 1.
+  notes: Figure 1 shows topic presence and absence among completers (73.8% and 26.2%). These percentages condition on completion.
+  reported_stats:
+    screened_with_topic: 96
+    screened_total: 130
+    screened_percent: 73.8
+    unscreened_with_topic: 86
+    unscreened_total: 175
+    unscreened_percent: 49.1
+  claim_id: PMC13681281.c03
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: documented screening LDCT or standard chest CT completion
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: screening topic manually added to record
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: 'Having the LCS health maintenance topic added was significantly associated with higher rates of LDCT screening
+      completion (χ²=18.06, p<0.001). Patients with the LCS health maintenance topic added had nearly three times higher odds
+      of completing LDCT screening compared with those without the topic added (odds ratio (OR)=2.92, 95% CI: 1.77-4.82; Phi
+      [Φ]=0.24, indicating a moderate effect size).'
+  notes: 96/182 completed with topic vs 34/123 without. Unadjusted. Topic may have been added after imaging. Provider engagement
+    and visit frequency unmeasured.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    odds_ratio: 2.92
+    ci:
+      low: 1.77
+      high: 4.82
+      level: 95
+    chi_square: 18.06
+    phi: 0.24
+  comparison:
+    type: two_group
+    comparator:
+      label: screening topic absent
+  claim_id: PMC13681281.c04
+  context_id: c1

@@ -1,0 +1,3946 @@
+schema_version: '0.4'
+paper_id: PMC13127149
+claims:
+- subject:
+    kind: measured_outcome
+    label: meeting all applicable USPSTF 2021 criteria
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: classifiable asymptomatic surgical cases
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1, Figure S1
+    quote: Among the 102,555 patients with complete age and smoking information, 8.8% (8985/102,555) met the USPSTF 2021 eligibility
+      criteria for lung cancer screening.
+  notes: Use conjunctive rule in S89 and table footnotes. S97 also mentions any criterion. Missingness varies by variable.
+    Counts are case coverage, not population sensitivity.
+  reported_stats:
+    numerator: 8985
+    denominator: 102555
+    percent: 8.8
+  claim_id: PMC13127149.c01
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: age and smoking profile
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: USPSTF 2021 ineligible
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: 'Screening-ineligible patients were younger [median age: 58 years (IQR 49−65) vs. 63 (IQR 58−68), P<0.001] and
+      predominantly never-smokers [94.9% (88,162/92,902)], with 4.1% (3766/92,902) having a <20 pack-year smoking history.'
+  notes: Smoking denominator 92,902. Median age difference P<0.001. Ineligible group 66.1% female.
+  reported_stats:
+    median_age: 58
+    eligible_median_age: 63
+    never_smokers: 88162
+    never_smoking_percent: 94.9
+    under_20_pack_year_smokers: 3766
+  claim_id: PMC13127149.c02
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: any comorbidity
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: USPSTF 2021 eligible
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Any comorbidity <0.001 No 86,211 (81.1) 78,126 (83.5) 5471 (60.9) Yes 20,055 (18.9) 15,444 (16.5) 3514 (39.1)
+  notes: Unadjusted, available records. Comorbidity includes chronic respiratory disease, hypertension, diabetes or coronary
+    disease.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    eligible_percent: 39.1
+    ineligible_percent: 16.5
+  comparison:
+    type: two_group
+    comparator:
+      label: USPSTF 2021 ineligible
+  claim_id: PMC13127149.c03
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: insurance coverage
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: USPSTF 2021 eligible
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Medical insurance status [n(%)] <0.001 No medical insurance 27,980 (31.0) 26,682 (33.5) 1069 (14.1) Have medical
+      insurance 62,211 (69.0) 53,063 (66.5) 6512 (85.9)
+  notes: Unadjusted, available records. Comorbidity includes chronic respiratory disease, hypertension, diabetes or coronary
+    disease.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    eligible_percent: 85.9
+    ineligible_percent: 66.5
+  comparison:
+    type: two_group
+    comparator:
+      label: USPSTF 2021 ineligible
+  claim_id: PMC13127149.c04
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: first-degree lung cancer history
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: USPSTF 2021 eligible
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Family history of lung cancer in first-degree relatives [n(%)] <0.001 No 100,436 (94.5) 88,731 (94.8) 8141 (90.6)
+      Yes 5830 (5.5) 4839 (5.2) 844 (9.4)
+  notes: Unadjusted, available records. Comorbidity includes chronic respiratory disease, hypertension, diabetes or coronary
+    disease.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    eligible_percent: 9.4
+    ineligible_percent: 5.2
+  comparison:
+    type: two_group
+    comparator:
+      label: USPSTF 2021 ineligible
+  claim_id: PMC13127149.c05
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: eligibility by guideline
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: classifiable LungReal cases
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table S2, Figure S2
+    quote: The proportion of lung cancer cases that fulfilled the USPSTF 2021 criteria, including all three rules, age, and
+      smoking pack-years increased by 2.5% (8.8 vs. 6.3), 13.7% (77.0 vs. 63.3), and 2.1% (9.9 vs.
+  notes: 103,065 vs 102,555 classifiable. T1 and S5 place 763 former smokers at ≤15 years whereas S2 places 3,133 there. No
+    pooled quit-year count inferred.
+  reported_stats:
+    USPSTF_2013: 6483
+    USPSTF_2013_percent: 6.3
+    USPSTF_2021: 8985
+    USPSTF_2021_percent: 8.8
+    age_old_percent: 63.3
+    age_new_percent: 77
+    pack_old_percent: 7.8
+    pack_new_percent: 9.9
+  claim_id: PMC13127149.c06
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: overall eligibility
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: later diagnosis years
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1a, Table S3
+    quote: The eligible patients meeting the USPSTF 2021 criteria declined over time from 21.6% (350/1617) in 2014 to 6.1%
+      (1737/28,582) in 2021 (P for trend <0.001) (Fig.
+  notes: Joinpoint AAPC in percent and 95% CI. P where shown is the separate trend test. S200 reports 350/1617 as 21.6%, plotted
+    as 21.7%. Segment changes −12.2% then −19.4% after 2016.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    start_percent: 21.6
+    end_percent: 6.1
+    AAPC: -17.4
+    ci:
+      low: -19.1
+      high: -15.9
+      level: 95
+  comparison:
+    type: time_course
+    comparator:
+      label: earlier diagnosis years
+    time:
+      label: 2014–2021
+  claim_id: PMC13127149.c07
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: age criterion met
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: later diagnosis years
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1b, Table S3
+    quote: 'Specifically, the proportion decreased from 84.0% (1475/1757) in 2014 to 74.9% (21,518/28,729) in 2021 (P for
+      trend <0.001) (AAPC=−1.6%, 95% CI −1.9 to −1.4) for the age criteria (aged 50−80 years), from 24.9% (398/1600) to 6.9%
+      (1956/28,518) for smoking criteria (P for trend <0.001) (AAPC=−18.2%, 95% CI −21.6 to −14.7), and from 83.6% (148/177)
+      to 80.7% (498/617) for quit-year criteria (P for trend =0.296) (AAPC=−0.3%, 95% CI −1.5 to 0.9), respectively (Additional
+      file 2: Table S3; Fig.'
+  notes: Joinpoint AAPC in percent and 95% CI. P where shown is the separate trend test.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    start_percent: 84
+    end_percent: 74.9
+    AAPC: -1.6
+    ci:
+      low: -1.9
+      high: -1.4
+      level: 95
+  comparison:
+    type: time_course
+    comparator:
+      label: earlier diagnosis years
+    time:
+      label: 2014–2021
+  claim_id: PMC13127149.c08
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: pack-year criterion met
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: later diagnosis years
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1c, Table S3
+    quote: 'Specifically, the proportion decreased from 84.0% (1475/1757) in 2014 to 74.9% (21,518/28,729) in 2021 (P for
+      trend <0.001) (AAPC=−1.6%, 95% CI −1.9 to −1.4) for the age criteria (aged 50−80 years), from 24.9% (398/1600) to 6.9%
+      (1956/28,518) for smoking criteria (P for trend <0.001) (AAPC=−18.2%, 95% CI −21.6 to −14.7), and from 83.6% (148/177)
+      to 80.7% (498/617) for quit-year criteria (P for trend =0.296) (AAPC=−0.3%, 95% CI −1.5 to 0.9), respectively (Additional
+      file 2: Table S3; Fig.'
+  notes: Joinpoint AAPC in percent and 95% CI. P where shown is the separate trend test.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    start_percent: 24.9
+    end_percent: 6.9
+    AAPC: -18.2
+    ci:
+      low: -21.6
+      high: -14.7
+      level: 95
+  comparison:
+    type: time_course
+    comparator:
+      label: earlier diagnosis years
+    time:
+      label: 2014–2021
+  claim_id: PMC13127149.c09
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: cessation criterion met among former smokers
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: later diagnosis years
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1d, Table S3
+    quote: 'Specifically, the proportion decreased from 84.0% (1475/1757) in 2014 to 74.9% (21,518/28,729) in 2021 (P for
+      trend <0.001) (AAPC=−1.6%, 95% CI −1.9 to −1.4) for the age criteria (aged 50−80 years), from 24.9% (398/1600) to 6.9%
+      (1956/28,518) for smoking criteria (P for trend <0.001) (AAPC=−18.2%, 95% CI −21.6 to −14.7), and from 83.6% (148/177)
+      to 80.7% (498/617) for quit-year criteria (P for trend =0.296) (AAPC=−0.3%, 95% CI −1.5 to 0.9), respectively (Additional
+      file 2: Table S3; Fig.'
+  notes: Joinpoint AAPC in percent and 95% CI. P where shown is the separate trend test.
+  reported_stats:
+    p_value: 0.296
+    start_percent: 83.6
+    end_percent: 80.7
+    AAPC: -0.3
+    ci:
+      low: -1.5
+      high: 0.9
+      level: 95
+  comparison:
+    type: time_course
+    comparator:
+      label: earlier diagnosis years
+    time:
+      label: 2014–2021
+  claim_id: PMC13127149.c10
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: eligibility in men
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: later diagnosis years
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure S3a, Table S3
+    quote: 'S3), from 41.8% (335/801) in 2014 to 16.1% (1693/10,523) in 2021 in males (AAPC=−13.6%, 95% CI −16.0 to −11.6),
+      and from 1.8% (15/816) to 0.2% (44/18,059) in females (AAPC=−28.8%, 95% CI −33.3 to −24.1) (Additional file 2: Table
+      S3).'
+  notes: Joinpoint AAPC in percent and 95% CI. P where shown is the separate trend test.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    start_percent: 41.8
+    end_percent: 16.1
+    AAPC: -13.6
+    ci:
+      low: -16
+      high: -11.6
+      level: 95
+  comparison:
+    type: time_course
+    comparator:
+      label: earlier diagnosis years
+    time:
+      label: 2014–2021
+  claim_id: PMC13127149.c11
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: eligibility in women
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: later diagnosis years
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure S3b, Table S3
+    quote: 'S3), from 41.8% (335/801) in 2014 to 16.1% (1693/10,523) in 2021 in males (AAPC=−13.6%, 95% CI −16.0 to −11.6),
+      and from 1.8% (15/816) to 0.2% (44/18,059) in females (AAPC=−28.8%, 95% CI −33.3 to −24.1) (Additional file 2: Table
+      S3).'
+  notes: Joinpoint AAPC in percent and 95% CI. P where shown is the separate trend test.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    start_percent: 1.8
+    end_percent: 0.2
+    AAPC: -28.8
+    ci:
+      low: -33.3
+      high: -24.1
+      level: 95
+  comparison:
+    type: time_course
+    comparator:
+      label: earlier diagnosis years
+    time:
+      label: 2014–2021
+  claim_id: PMC13127149.c12
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: eligibility in current smokers
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: later diagnosis years
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure S4a, Table S3
+    quote: 'S4), with Joinpoint analysis showing no significant change over time for both current (AAPC=−0.7%, 95% CI −2.0
+      to 0.6) and former smokers (AAPC=−1.5%, 95% CI −4.5 to 1.7) (Additional file 2: Table S3).'
+  notes: Joinpoint AAPC in percent and 95% CI. P where shown is the separate trend test. Trend test P=.028 for current smokers,
+    .106 for former smokers. Neither joinpoint interval excludes zero.
+  reported_stats:
+    start_percent: 68.6
+    end_percent: 67.1
+    AAPC: -0.7
+    ci:
+      low: -2
+      high: 0.6
+      level: 95
+  comparison:
+    type: time_course
+    comparator:
+      label: earlier diagnosis years
+    time:
+      label: 2014–2021
+  claim_id: PMC13127149.c13
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: eligibility in former smokers
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: later diagnosis years
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure S4b, Table S3
+    quote: 'S4), with Joinpoint analysis showing no significant change over time for both current (AAPC=−0.7%, 95% CI −2.0
+      to 0.6) and former smokers (AAPC=−1.5%, 95% CI −4.5 to 1.7) (Additional file 2: Table S3).'
+  notes: Joinpoint AAPC in percent and 95% CI. P where shown is the separate trend test. Trend test P=.028 for current smokers,
+    .106 for former smokers. Neither joinpoint interval excludes zero.
+  reported_stats:
+    start_percent: 57.7
+    end_percent: 49.8
+    AAPC: -1.5
+    ci:
+      low: -4.5
+      high: 1.7
+      level: 95
+  comparison:
+    type: time_course
+    comparator:
+      label: earlier diagnosis years
+    time:
+      label: 2014–2021
+  claim_id: PMC13127149.c14
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: eligibility among current smokers
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: later diagnosis years
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure S4a
+    quote: 'Current smokers consistently exhibited a higher eligibility than former smokers (P for trend=0.028 for current
+      smokers and 0.106 for former smokers) (Additional file 2: Fig.'
+  notes: Cochran-Armitage trend test. Joinpoint AAPC not significant. Current smoker proportions above former smokers each
+    year.
+  reported_stats:
+    p_value: 0.028
+    start_percent: 68.6
+    end_percent: 67.1
+  comparison:
+    type: time_course
+    comparator:
+      label: earlier diagnosis years
+    time:
+      label: 2014–2021
+  claim_id: PMC13127149.c15
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: never smoking among ineligible cases
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: ineligible with smoking information
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table S4
+    quote: 'The leading cause of screening ineligibility was non-smoking, in both males [86.3% (27,014/31,288)] and females
+      [99.2% (61,148/61,614)] (Additional file 2: Table S4).'
+  notes: 27,014/31,288 men and 61,148/61,614 women.
+  reported_stats:
+    men_percent: 86.3
+    women_percent: 99.2
+  claim_id: PMC13127149.c16
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: share of eligible cases
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: eastern region
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure S5
+    quote: 'From 2014 to 2021, the proportion of screening-eligible asymptomatic patients from eastern regions was higher
+      than that from central and western regions (in 2014: 92.3% vs. 7.7%, P<0.001; in 2021: 89.8% vs. 10.2%, P<0.001).'
+  notes: Both endpoint comparisons reported P<0.001. Composition of eligible cases, not region-specific uptake.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    percent_2014: 92.3
+    percent_2021: 89.8
+  comparison:
+    type: two_group
+    comparator:
+      label: central and western regions
+  claim_id: PMC13127149.c17
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: share of eligible cases
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: high surgical volume hospitals
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure S6
+    quote: 'The proportion was also higher in high surgical-volume hospitals than in lower-volume hospitals (in 2014: 99.4%
+      vs. 0.6%, P<0.001; in 2021: 77.1% vs. 22.9%, P<0.001) among screening-eligible asymptomatic patients (Additional file
+      2: Figs.'
+  notes: Both endpoint comparisons reported P<0.001. Composition of eligible cases, not region-specific uptake.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    percent_2014: 99.4
+    percent_2021: 77.1
+  comparison:
+    type: two_group
+    comparator:
+      label: lower volume hospitals
+  claim_id: PMC13127149.c18
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: USPSTF 2021 eligibility
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: cases with screening proxy
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Among 3700 asymptomatic lung cancer patients with recorded screening utilization, 290 (7.8%) met eligibility criteria.
+  notes: CT over six months before surgery, indication unknown. Also 3,410 ineligible with proxy. Missing CT data preclude
+    interpreting this as population utilization.
+  reported_stats:
+    numerator: 290
+    denominator: 3700
+    percent: 7.8
+  claim_id: PMC13127149.c19
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: eastern region representation
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: USPSTF 2021 eligible with prior CT proxy
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Residence [n(%)] <0.001 0.009 Eastern regions 17,664 (88.1) 3087 (90.5) 1499 (75.0) 238 (82.1) Central and western
+      regions 2390 (11.9) 323 (9.5) 499 (25.0) 52 (17.9)
+  notes: Region shares conditional on scan proxy and eligibility. Insurance comparisons use available records only.
+  reported_stats:
+    p_value: 0.009
+    proxy_percent: 82.1
+    without_percent: 75
+  comparison:
+    type: two_group
+    comparator:
+      label: USPSTF 2021 eligible without proxy
+  claim_id: PMC13127149.c20
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: medical insurance
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: USPSTF 2021 eligible with prior CT proxy
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Medical insurance status [n(%)] <0.001 0.363 No medical insurance 2683 (17.2) 542 (21.2) 227 (14.4) 28 (12.1) Have
+      medical insurance 12,947 (82.8) 2012 (78.8) 1355 (85.7) 203 (87.9)
+  notes: Region shares conditional on scan proxy and eligibility. Insurance comparisons use available records only.
+  reported_stats:
+    p_value: 0.363
+    proxy_percent: 87.9
+    without_percent: 85.7
+  comparison:
+    type: two_group
+    comparator:
+      label: USPSTF 2021 eligible without proxy
+  claim_id: PMC13127149.c21
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: eastern region representation
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: USPSTF 2021 ineligible with prior CT proxy
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Residence [n(%)] <0.001 0.009 Eastern regions 17,664 (88.1) 3087 (90.5) 1499 (75.0) 238 (82.1) Central and western
+      regions 2390 (11.9) 323 (9.5) 499 (25.0) 52 (17.9)
+  notes: Region shares conditional on scan proxy and eligibility. Insurance comparisons use available records only.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    proxy_percent: 90.5
+    without_percent: 88.1
+  comparison:
+    type: two_group
+    comparator:
+      label: USPSTF 2021 ineligible without proxy
+  claim_id: PMC13127149.c22
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: medical insurance
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: USPSTF 2021 ineligible with prior CT proxy
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Medical insurance status [n(%)] <0.001 0.363 No medical insurance 2683 (17.2) 542 (21.2) 227 (14.4) 28 (12.1) Have
+      medical insurance 12,947 (82.8) 2012 (78.8) 1355 (85.7) 203 (87.9)
+  notes: Region shares conditional on scan proxy and eligibility. Insurance comparisons use available records only.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    proxy_percent: 78.8
+    without_percent: 82.8
+  comparison:
+    type: two_group
+    comparator:
+      label: USPSTF 2021 ineligible without proxy
+  claim_id: PMC13127149.c23
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: median age in years
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: USPSTF 2021 ineligible with screening proxy
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Age [years, median (IQR)] 57 (49, 65) 59 (51, 66) <0.001 63 (57, 68) 63 (58, 68) 0.885
+  notes: Eligible medians both 63 (P=.885).
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    with_proxy: 59
+    without_proxy: 57
+  comparison:
+    type: two_group
+    comparator:
+      label: USPSTF 2021 ineligible without proxy
+  claim_id: PMC13127149.c24
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: smoking category distribution
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: USPSTF 2021 ineligible with screening proxy
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Smoking status [n(%)] 0.001 0.764
+  notes: Omnibus test. Eligible smoking categories P=.764. Quit years among ineligible former smokers P=.053.
+  reported_stats:
+    p_value: 0.001
+    never_percent: 95.9
+    reference_never_percent: 94.6
+  comparison:
+    type: two_group
+    comparator:
+      label: USPSTF 2021 ineligible without proxy
+  claim_id: PMC13127149.c25
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: sex, family history and comorbidity distributions
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: USPSTF 2021 eligible with screening proxy
+  direction: 'null'
+  significance: not_significant
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Sex [n(%)] 0.111 0.672 Male 6567 (32.8) 1164 (34.1) 1941 (97.2) 283 (97.6) Female 13,487 (67.3) 2246 (65.9) 57
+      (2.9) 7 (2.4) Residence [n(%)] <0.001 0.009 Eastern regions 17,664 (88.1) 3087 (90.5) 1499 (75.0) 238 (82.1) Central
+      and western regions 2390 (11.9) 323 (9.5) 499 (25.0) 52 (17.9) Family history of lung cancer in first-degree relatives
+      [n(%)] 0.131 0.115 No 18,895 (94.2) 3235 (94.9) 1851 (92.6) 261 (90.0) Yes 1159 (5.8) 175 (5.1) 147 (7.4) 29 (10.0)
+      Comorbidity [n(%)] Any comorbidity 0.371 0.137 No 16,227 (80.9) 2737 (80.3) 1342 (67.2) 182 (62.8) Yes 3827 (19.1) 673
+      (19.7) 656 (32.8) 108 (37.2) Chronic respiratory diseases 0.218 0.386 No 19,752 (98.5) 3368 (98.8) 1955 (97.9) 286 (98.6)
+      Yes 302 (1.5) 42 (1.2) 43 (2.2) 4 (1.4) Hypertension 0.208 0.352 No 17,109 (85.3) 2881 (84.5) 1531 (76.6) 215 (74.1)
+      Yes 2945 (14.7) 529 (15.5) 467 (23.4) 75 (25.9) Diabetes 0.292 0.446 No 18,882 (94.2) 3195 (93.7) 1754 (87.8) 250 (86.2)
+      Yes 1172 (5.8) 215 (6.3) 244 (12.2) 40 (13.8) Coronary heart disease 0.053 0.444 No 19,549 (97.5) 3343 (98.0) 1849 (92.5)
+      272 (93.8) Yes 505 (2.5) 67 (2.0) 149 (7.5) 18 (6.2)
+  notes: Grouped nonsignificant tests, including individual comorbidities. No equivalence test.
+  comparison:
+    type: two_group
+    comparator:
+      label: USPSTF 2021 eligible without proxy
+  claim_id: PMC13127149.c26
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: sex, family history and comorbidity distributions
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: USPSTF 2021 ineligible with screening proxy
+  direction: 'null'
+  significance: not_significant
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Sex [n(%)] 0.111 0.672 Male 6567 (32.8) 1164 (34.1) 1941 (97.2) 283 (97.6) Female 13,487 (67.3) 2246 (65.9) 57
+      (2.9) 7 (2.4) Residence [n(%)] <0.001 0.009 Eastern regions 17,664 (88.1) 3087 (90.5) 1499 (75.0) 238 (82.1) Central
+      and western regions 2390 (11.9) 323 (9.5) 499 (25.0) 52 (17.9) Family history of lung cancer in first-degree relatives
+      [n(%)] 0.131 0.115 No 18,895 (94.2) 3235 (94.9) 1851 (92.6) 261 (90.0) Yes 1159 (5.8) 175 (5.1) 147 (7.4) 29 (10.0)
+      Comorbidity [n(%)] Any comorbidity 0.371 0.137 No 16,227 (80.9) 2737 (80.3) 1342 (67.2) 182 (62.8) Yes 3827 (19.1) 673
+      (19.7) 656 (32.8) 108 (37.2) Chronic respiratory diseases 0.218 0.386 No 19,752 (98.5) 3368 (98.8) 1955 (97.9) 286 (98.6)
+      Yes 302 (1.5) 42 (1.2) 43 (2.2) 4 (1.4) Hypertension 0.208 0.352 No 17,109 (85.3) 2881 (84.5) 1531 (76.6) 215 (74.1)
+      Yes 2945 (14.7) 529 (15.5) 467 (23.4) 75 (25.9) Diabetes 0.292 0.446 No 18,882 (94.2) 3195 (93.7) 1754 (87.8) 250 (86.2)
+      Yes 1172 (5.8) 215 (6.3) 244 (12.2) 40 (13.8) Coronary heart disease 0.053 0.444 No 19,549 (97.5) 3343 (98.0) 1849 (92.5)
+      272 (93.8) Yes 505 (2.5) 67 (2.0) 149 (7.5) 18 (6.2)
+  notes: Grouped nonsignificant tests, including individual comorbidities. No equivalence test.
+  comparison:
+    type: two_group
+    comparator:
+      label: USPSTF 2021 ineligible without proxy
+  claim_id: PMC13127149.c27
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: stage IA at diagnosis
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: cases with staging by eligibility
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Patients' ineligible for screening under USPSTF 2021 criteria [73.7% (47,018/63,790)] were more likely to be diagnosed
+      at stage Ia compared with those eligible [61.0% (4105/6731)] (Table 3).
+  notes: 63,790 vs 6,731 with staging. Includes in situ in distribution, unlike Figure 2.
+  reported_stats:
+    ineligible_percent: 73.7
+    eligible_percent: 61
+    ineligible_cases: 47018
+    eligible_cases: 4105
+  claim_id: PMC13127149.c28
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: stage IA proportion
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: USPSTF 2021 eligible with CT proxy
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2
+    quote: There was a higher proportion of stage Ia among the screened group compared to non-screened patients, both for
+      eligible [86.7% (143/165) vs. 69.1% (1007/1458), P<0.001] or ineligible [89.6% (1569/1751) vs. 83.3% (11,698/14,036),
+      P<0.001] patients (Fig. 2).
+  notes: Stage distribution in plotted groups. CT indication unknown. No randomized screening comparison.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    prior_CT_percent: 86.7
+    comparison_percent: 69.1
+    prior_CT_total: 165
+    comparison_total: 1458
+  comparison:
+    type: two_group
+    comparator:
+      label: USPSTF 2021 eligible without CT proxy
+  claim_id: PMC13127149.c29
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: stage IA proportion
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: USPSTF 2021 ineligible with CT proxy
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2
+    quote: There was a higher proportion of stage Ia among the screened group compared to non-screened patients, both for
+      eligible [86.7% (143/165) vs. 69.1% (1007/1458), P<0.001] or ineligible [89.6% (1569/1751) vs. 83.3% (11,698/14,036),
+      P<0.001] patients (Fig. 2).
+  notes: Stage distribution in plotted groups. CT indication unknown. No randomized screening comparison.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    prior_CT_percent: 89.6
+    comparison_percent: 83.3
+    prior_CT_total: 1751
+    comparison_total: 14036
+  comparison:
+    type: two_group
+    comparator:
+      label: USPSTF 2021 ineligible without CT proxy
+  claim_id: PMC13127149.c30
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: histology and in situ diagnoses by eligibility
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: available records
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 'Adenocarcinoma was more common in screening-ineligible patients [71.4% (57,240/80,143)] than in those screening-eligible
+      [63.5% (4942/7787)]. The distribution of pathological type varied by age criteria: patients <50 years [59.9% (12,094/20,188)]
+      had a lower proportion of adenocarcinoma than age-eligible patients [73.5% (51,550/70,150)]. Carcinoma in situ was more
+      frequently diagnosed in screening-ineligible patients [9.0% (5722/63,790)] than in eligible ones [1.7% (111/6731)] (Table
+      3).'
+  notes: Histology and stage have different denominators. Minimally invasive adenocarcinoma tabulated separately.
+  reported_stats:
+    adenocarcinoma_ineligible_percent: 71.4
+    adenocarcinoma_eligible_percent: 63.5
+    in_situ_ineligible_percent: 9
+    in_situ_eligible_percent: 1.7
+    adenocarcinoma_under50_percent: 59.9
+    adenocarcinoma_50_to_80_percent: 73.5
+  claim_id: PMC13127149.c31
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: stage distribution and crude mortality
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: former smokers quit over 15 years
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: There were no significant statistical differences (P>0.05) in distributions of stage at diagnosis and mortality
+      between former-smokers with ≤15 quit years and those >15 quit years.
+  notes: Unadjusted distributions, distinct from time-to-event analyses.
+  reported_stats:
+    p_value:
+      value: 0.05
+      relation: above
+  comparison:
+    type: two_group
+    comparator:
+      label: quit at most 15 years
+  claim_id: PMC13127149.c32
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: stage IA
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: ineligible women
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table S4
+    quote: Female patients' ineligible for screening exhibited a higher proportion of stage Ia [76.3% (32,343/42,417) vs.
+      68.7% (14,675/21,373), P<0.001] and adenocarcinoma [72.5% (38,739/53,421) vs.
+  notes: P refers to the corresponding distribution across categories. Missing stage and histology data.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    female_percent: 76.3
+    male_percent: 68.7
+  comparison:
+    type: two_group
+    comparator:
+      label: ineligible men
+  claim_id: PMC13127149.c33
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: adenocarcinoma
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: ineligible women
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table S4
+    quote: Female patients' ineligible for screening exhibited a higher proportion of stage Ia [76.3% (32,343/42,417) vs.
+      68.7% (14,675/21,373), P<0.001] and adenocarcinoma [72.5% (38,739/53,421) vs.
+  notes: P refers to the corresponding distribution across categories. Missing stage and histology data.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    female_percent: 72.5
+    male_percent: 69.2
+  comparison:
+    type: two_group
+    comparator:
+      label: ineligible men
+  claim_id: PMC13127149.c34
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: all-cause death
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: ineligible women
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table S4
+    quote: Female patients' ineligible for screening exhibited a higher proportion of stage Ia [76.3% (32,343/42,417) vs.
+      68.7% (14,675/21,373), P<0.001] and adenocarcinoma [72.5% (38,739/53,421) vs.
+  notes: P refers to the corresponding distribution across categories. Missing stage and histology data.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    female_percent: 2.3
+    male_percent: 5.5
+  comparison:
+    type: two_group
+    comparator:
+      label: ineligible men
+  claim_id: PMC13127149.c35
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: stage IA share among overall ineligible
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: later diagnosis years
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure S7a, Table S3
+    quote: 'From 2014 to 2021, stage Ia diagnoses increased among screening-ineligible patients [66.4% (619/932) to 84.3%
+      (12,347/14,642); AAPC=3.2%, 95% CI 1.6−4.6] (Additional file 2: Table S3 and Fig.'
+  notes: Joinpoint average annual change in percent. Over 80 excluded from this trend analysis.
+  reported_stats:
+    p_value:
+      value: 0.05
+      relation: below
+    start_percent: 66.4
+    end_percent: 84.3
+    AAPC: 3.2
+    ci:
+      low: 1.6
+      high: 4.6
+      level: 95
+  comparison:
+    type: time_course
+    comparator:
+      label: earlier years
+    time:
+      label: 2014–2021
+  claim_id: PMC13127149.c36
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: stage IA share among younger than 50
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: later diagnosis years
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure S7b, Table S3
+    quote: 'Among patients <50 years, stage Ia increased from 62.4% to 91.3% (AAPC=5.5%, 95% CI 3.7−7.0) (Additional file
+      2: Table S3 and Fig.'
+  notes: Joinpoint average annual change in percent. Over 80 excluded from this trend analysis.
+  reported_stats:
+    p_value:
+      value: 0.05
+      relation: below
+    start_percent: 62.4
+    end_percent: 91.3
+    AAPC: 5.5
+    ci:
+      low: 3.7
+      high: 7
+      level: 95
+  comparison:
+    type: time_course
+    comparator:
+      label: earlier years
+    time:
+      label: 2014–2021
+  claim_id: PMC13127149.c37
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: stage IA share among never smoked or under 20 pack-years
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: later diagnosis years
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure S7c, Table S3
+    quote: 'Never-smokers and those with <20 pack-years also showed an increasing stage Ia detection [67.4% (595/883) to 84.4%
+      (12,214/14,475); AAPC=3.0%, 95% CI 1.2−4.5] (Additional file 2: Table S3 and Fig.'
+  notes: Joinpoint average annual change in percent. Over 80 excluded from this trend analysis.
+  reported_stats:
+    p_value:
+      value: 0.05
+      relation: below
+    start_percent: 67.4
+    end_percent: 84.4
+    AAPC: 3
+    ci:
+      low: 1.2
+      high: 4.5
+      level: 95
+  comparison:
+    type: time_course
+    comparator:
+      label: earlier years
+    time:
+      label: 2014–2021
+  claim_id: PMC13127149.c38
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: stage IA share among quit over 15 years
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: later diagnosis years
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure S7d, Table S3
+    quote: 'S7c), as did former smokers who had quit for >15 years [52.4% (11/21) to 76.9% (60/78); AAPC=5.1%, 95% CI 2.0−8.4]
+      (Additional file 2: Table S3 and Fig.'
+  notes: Joinpoint average annual change in percent. Over 80 excluded from this trend analysis.
+  reported_stats:
+    p_value:
+      value: 0.05
+      relation: below
+    start_percent: 52.4
+    end_percent: 76.9
+    AAPC: 5.1
+    ci:
+      low: 2
+      high: 8.4
+      level: 95
+  comparison:
+    type: time_course
+    comparator:
+      label: earlier years
+    time:
+      label: 2014–2021
+  claim_id: PMC13127149.c39
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: crude deaths by eligibility
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: LungReal classifiable surgical cases
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: There were 1146 (12.7%, 1146/8985) all-cause deaths in the screening-eligible group and 3145 (3.4%, 3145/93,570)
+      among ineligible patients (Table 3).
+  notes: 93,570 vs 8,985. Remaining category combines alive and lost to follow-up.
+  reported_stats:
+    ineligible: 3145
+    ineligible_percent: 3.4
+    eligible: 1146
+    eligible_percent: 12.7
+  claim_id: PMC13127149.c40
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: USPSTF 2021 ineligible in stage I
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3a
+    quote: Stage I patients who were screening-ineligible (94.3%, 95% CI 93.8−94.7) had a higher 5-year OS rate than those
+      eligible (87.2%, 95% CI 85.5−88.8), with a pattern consistent across age [96.3% (95% CI 95.3−97.1) vs.
+  notes: Kaplan-Meier, P from log-rank over follow-up.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    percent: 94.3
+    lower95: 93.8
+    upper95: 94.7
+    reference_percent: 87.2
+    reference_lower95: 85.5
+    reference_upper95: 88.8
+  comparison:
+    type: survival
+    comparator:
+      label: USPSTF 2021 eligible in stage I
+    time:
+      label: five years from surgery
+  claim_id: PMC13127149.c41
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: under 50 years in stage I
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3b
+    quote: Stage I patients who were screening-ineligible (94.3%, 95% CI 93.8−94.7) had a higher 5-year OS rate than those
+      eligible (87.2%, 95% CI 85.5−88.8), with a pattern consistent across age [96.3% (95% CI 95.3−97.1) vs.
+  notes: Kaplan-Meier, P from log-rank over follow-up.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    percent: 96.3
+    lower95: 95.3
+    upper95: 97.1
+    reference_percent: 92.5
+    reference_lower95: 92
+    reference_upper95: 93.1
+  comparison:
+    type: survival
+    comparator:
+      label: age 50–80 in stage I
+    time:
+      label: five years from surgery
+  claim_id: PMC13127149.c42
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: never or under 20 pack-years in stage I
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3c
+    quote: 92.5% (95% CI 92.0−93.1)], smoking history [94.4% (95% CI 93.9−94.9) vs.
+  notes: Kaplan-Meier, P from log-rank over follow-up.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    percent: 94.4
+    lower95: 93.9
+    upper95: 94.9
+    reference_percent: 87.3
+    reference_lower95: 85.6
+    reference_upper95: 88.7
+  comparison:
+    type: survival
+    comparator:
+      label: at least 20 pack-years in stage I
+    time:
+      label: five years from surgery
+  claim_id: PMC13127149.c43
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: former smoker quit over 15 years in stage I
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3d
+    quote: d Screening criteria on smoking quit years for former smokers.
+  notes: Kaplan-Meier, P from log-rank over follow-up. Sparse former smoker deaths.
+  reported_stats:
+    p_value:
+      value: 0.05
+      relation: below
+    percent: 86.4
+    lower95: 80.8
+    upper95: 90.4
+    reference_percent: 90.6
+    reference_lower95: 88.3
+    reference_upper95: 92.5
+  comparison:
+    type: survival
+    comparator:
+      label: quit at most 15 years in stage I
+    time:
+      label: five years from surgery
+  claim_id: PMC13127149.c44
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: USPSTF 2021 ineligible in stage I men
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure S8a
+    quote: '87.3% (95% CI 85.6−88.7)], and sex [Males: 91.1% (95% CI 90.0−92.1) vs.'
+  notes: Kaplan-Meier, P from log-rank over follow-up. Identical risk rows printed for both sexes in S8, rely on labelled
+    survival estimates.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    percent: 91.1
+    lower95: 90
+    upper95: 92.1
+    reference_percent: 86.9
+    reference_lower95: 85
+    reference_upper95: 88.5
+  comparison:
+    type: survival
+    comparator:
+      label: USPSTF 2021 eligible in stage I men
+    time:
+      label: five years from surgery
+  claim_id: PMC13127149.c45
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: USPSTF 2021 ineligible in stage I women
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure S8b
+    quote: '86.9% (95% CI 85.0−88.5); Females: 95.7% (95% CI 95.2−96.2) vs.'
+  notes: Kaplan-Meier, P from log-rank over follow-up. Identical risk rows printed for both sexes in S8, rely on labelled
+    survival estimates.
+  reported_stats:
+    p_value:
+      value: 0.05
+      relation: below
+    percent: 95.7
+    lower95: 95.2
+    upper95: 96.2
+    reference_percent: 88.1
+    reference_lower95: 69.4
+    reference_upper95: 95.7
+  comparison:
+    type: survival
+    comparator:
+      label: USPSTF 2021 eligible in stage I women
+    time:
+      label: five years from surgery
+  claim_id: PMC13127149.c46
+  context_id: c1
+- subject:
+    kind: exposure
+    label: USPSTF 2021 ineligible (all stages)
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4a
+    quote: 4Mortality risk between asymptomatic patients eligible and ineligible to lung cancer screening according to the
+      US Preventive Services Task Force (USPSTF) 2021 criteria. a Total number of asymptomatic patients. b Stage I. c Stage
+      II. d Stage III. Hazard ratios (HRs) were adjusted for sex, comorbidity, family history of lung cancer in first-degree
+      relatives, insurance coverage status, and residence.
+  notes: Adjusted death hazard from surgery. Cox model restricted to surgical patients. Eligibility and screening receipt
+    are distinct.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    hazard_ratio: 0.6
+    ci:
+      low: 0.55
+      high: 0.66
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: USPSTF 2021 eligible
+    adjusted_for:
+    - label: sex
+    - label: comorbidity
+    - label: first-degree family history of lung cancer
+    - label: insurance
+    - label: residence
+  claim_id: PMC13127149.c47
+  context_id: c1
+- subject:
+    kind: exposure
+    label: under 50 years (all stages)
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4a
+    quote: 4Mortality risk between asymptomatic patients eligible and ineligible to lung cancer screening according to the
+      US Preventive Services Task Force (USPSTF) 2021 criteria. a Total number of asymptomatic patients. b Stage I. c Stage
+      II. d Stage III. Hazard ratios (HRs) were adjusted for sex, comorbidity, family history of lung cancer in first-degree
+      relatives, insurance coverage status, and residence.
+  notes: Adjusted death hazard from surgery. Cox model restricted to surgical patients. Eligibility and screening receipt
+    are distinct.
+  reported_stats:
+    p_value: 0.007
+    hazard_ratio: 0.45
+    ci:
+      low: 0.25
+      high: 0.8
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: age 50–80
+    adjusted_for:
+    - label: sex
+    - label: comorbidity
+    - label: first-degree family history of lung cancer
+    - label: insurance
+    - label: residence
+  claim_id: PMC13127149.c48
+  context_id: c1
+- subject:
+    kind: exposure
+    label: over 80 years (all stages)
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4a
+    quote: 4Mortality risk between asymptomatic patients eligible and ineligible to lung cancer screening according to the
+      US Preventive Services Task Force (USPSTF) 2021 criteria. a Total number of asymptomatic patients. b Stage I. c Stage
+      II. d Stage III. Hazard ratios (HRs) were adjusted for sex, comorbidity, family history of lung cancer in first-degree
+      relatives, insurance coverage status, and residence.
+  notes: Adjusted death hazard from surgery. Cox model restricted to surgical patients. Over 80 estimates imprecise, stage
+    III not estimable.
+  reported_stats:
+    p_value: 0.4
+    hazard_ratio: 1.53
+    ci:
+      low: 0.57
+      high: 4.15
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: age 50–80
+    adjusted_for:
+    - label: sex
+    - label: comorbidity
+    - label: first-degree family history of lung cancer
+    - label: insurance
+    - label: residence
+  claim_id: PMC13127149.c49
+  context_id: c1
+- subject:
+    kind: exposure
+    label: never or under 20 pack-years (all stages)
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4a
+    quote: 4Mortality risk between asymptomatic patients eligible and ineligible to lung cancer screening according to the
+      US Preventive Services Task Force (USPSTF) 2021 criteria. a Total number of asymptomatic patients. b Stage I. c Stage
+      II. d Stage III. Hazard ratios (HRs) were adjusted for sex, comorbidity, family history of lung cancer in first-degree
+      relatives, insurance coverage status, and residence.
+  notes: Adjusted death hazard from surgery. Cox model restricted to surgical patients. Eligibility and screening receipt
+    are distinct.
+  reported_stats:
+    p_value: 0.002
+    hazard_ratio: 0.7
+    ci:
+      low: 0.55
+      high: 0.88
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: at least 20 pack-years
+    adjusted_for:
+    - label: sex
+    - label: comorbidity
+    - label: first-degree family history of lung cancer
+    - label: insurance
+    - label: residence
+  claim_id: PMC13127149.c50
+  context_id: c1
+- subject:
+    kind: exposure
+    label: former smoker quit over 15 years (all stages)
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4a
+    quote: 4Mortality risk between asymptomatic patients eligible and ineligible to lung cancer screening according to the
+      US Preventive Services Task Force (USPSTF) 2021 criteria. a Total number of asymptomatic patients. b Stage I. c Stage
+      II. d Stage III. Hazard ratios (HRs) were adjusted for sex, comorbidity, family history of lung cancer in first-degree
+      relatives, insurance coverage status, and residence.
+  notes: Adjusted death hazard from surgery. Cox model restricted to surgical patients. Former smoker comparisons have limited
+    events and discordant quit-year totals.
+  reported_stats:
+    p_value: 0.115
+    hazard_ratio: 1.23
+    ci:
+      low: 0.95
+      high: 1.59
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: quit at most 15 years
+    adjusted_for:
+    - label: sex
+    - label: comorbidity
+    - label: first-degree family history of lung cancer
+    - label: insurance
+    - label: residence
+  claim_id: PMC13127149.c51
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: all-cause mortality association with eligibility
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: interaction with smoking status
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4a
+    quote: Interaction term represents screening eligibility (ineligible or eligible) and smoking status (non-smokers or smokers).
+  notes: All stages adjusted interaction term, no coding direction inferred.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    interaction_estimate: 1.65
+    ci:
+      low: 1.52
+      high: 1.8
+      level: 95
+  comparison:
+    type: multi_level
+    adjusted_for:
+    - label: sex
+    - label: comorbidity
+    - label: first-degree family history of lung cancer
+    - label: insurance
+    - label: residence
+  claim_id: PMC13127149.c52
+  context_id: c1
+- subject:
+    kind: exposure
+    label: USPSTF 2021 ineligible (stage I)
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4b
+    quote: 4Mortality risk between asymptomatic patients eligible and ineligible to lung cancer screening according to the
+      US Preventive Services Task Force (USPSTF) 2021 criteria. a Total number of asymptomatic patients. b Stage I. c Stage
+      II. d Stage III. Hazard ratios (HRs) were adjusted for sex, comorbidity, family history of lung cancer in first-degree
+      relatives, insurance coverage status, and residence.
+  notes: Adjusted death hazard from surgery. Cox model restricted to surgical patients. Eligibility and screening receipt
+    are distinct.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    hazard_ratio: 0.63
+    ci:
+      low: 0.54
+      high: 0.74
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: USPSTF 2021 eligible
+    adjusted_for:
+    - label: sex
+    - label: comorbidity
+    - label: first-degree family history of lung cancer
+    - label: insurance
+    - label: residence
+  claim_id: PMC13127149.c53
+  context_id: c1
+- subject:
+    kind: exposure
+    label: under 50 years (stage I)
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4b
+    quote: 4Mortality risk between asymptomatic patients eligible and ineligible to lung cancer screening according to the
+      US Preventive Services Task Force (USPSTF) 2021 criteria. a Total number of asymptomatic patients. b Stage I. c Stage
+      II. d Stage III. Hazard ratios (HRs) were adjusted for sex, comorbidity, family history of lung cancer in first-degree
+      relatives, insurance coverage status, and residence.
+  notes: Adjusted death hazard from surgery. Cox model restricted to surgical patients. Eligibility and screening receipt
+    are distinct.
+  reported_stats:
+    p_value: 0.305
+    hazard_ratio: 0.59
+    ci:
+      low: 0.21
+      high: 1.62
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: age 50–80
+    adjusted_for:
+    - label: sex
+    - label: comorbidity
+    - label: first-degree family history of lung cancer
+    - label: insurance
+    - label: residence
+  claim_id: PMC13127149.c54
+  context_id: c1
+- subject:
+    kind: exposure
+    label: over 80 years (stage I)
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4b
+    quote: 4Mortality risk between asymptomatic patients eligible and ineligible to lung cancer screening according to the
+      US Preventive Services Task Force (USPSTF) 2021 criteria. a Total number of asymptomatic patients. b Stage I. c Stage
+      II. d Stage III. Hazard ratios (HRs) were adjusted for sex, comorbidity, family history of lung cancer in first-degree
+      relatives, insurance coverage status, and residence.
+  notes: Adjusted death hazard from surgery. Cox model restricted to surgical patients. Over 80 estimates imprecise, stage
+    III not estimable.
+  reported_stats:
+    p_value: 0.351
+    hazard_ratio: 1.97
+    ci:
+      low: 0.47
+      high: 8.2
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: age 50–80
+    adjusted_for:
+    - label: sex
+    - label: comorbidity
+    - label: first-degree family history of lung cancer
+    - label: insurance
+    - label: residence
+  claim_id: PMC13127149.c55
+  context_id: c1
+- subject:
+    kind: exposure
+    label: never or under 20 pack-years (stage I)
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4b
+    quote: 4Mortality risk between asymptomatic patients eligible and ineligible to lung cancer screening according to the
+      US Preventive Services Task Force (USPSTF) 2021 criteria. a Total number of asymptomatic patients. b Stage I. c Stage
+      II. d Stage III. Hazard ratios (HRs) were adjusted for sex, comorbidity, family history of lung cancer in first-degree
+      relatives, insurance coverage status, and residence.
+  notes: Adjusted death hazard from surgery. Cox model restricted to surgical patients. Eligibility and screening receipt
+    are distinct.
+  reported_stats:
+    p_value: 0.003
+    hazard_ratio: 0.51
+    ci:
+      low: 0.32
+      high: 0.79
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: at least 20 pack-years
+    adjusted_for:
+    - label: sex
+    - label: comorbidity
+    - label: first-degree family history of lung cancer
+    - label: insurance
+    - label: residence
+  claim_id: PMC13127149.c56
+  context_id: c1
+- subject:
+    kind: exposure
+    label: former smoker quit over 15 years (stage I)
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4b
+    quote: 4Mortality risk between asymptomatic patients eligible and ineligible to lung cancer screening according to the
+      US Preventive Services Task Force (USPSTF) 2021 criteria. a Total number of asymptomatic patients. b Stage I. c Stage
+      II. d Stage III. Hazard ratios (HRs) were adjusted for sex, comorbidity, family history of lung cancer in first-degree
+      relatives, insurance coverage status, and residence.
+  notes: Adjusted death hazard from surgery. Cox model restricted to surgical patients. Former smoker comparisons have limited
+    events and discordant quit-year totals.
+  reported_stats:
+    p_value: 0.003
+    hazard_ratio: 1.9
+    ci:
+      low: 1.25
+      high: 2.9
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: quit at most 15 years
+    adjusted_for:
+    - label: sex
+    - label: comorbidity
+    - label: first-degree family history of lung cancer
+    - label: insurance
+    - label: residence
+  claim_id: PMC13127149.c57
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: all-cause mortality association with eligibility
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: interaction with smoking status
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4b
+    quote: Interaction term represents screening eligibility (ineligible or eligible) and smoking status (non-smokers or smokers).
+  notes: Stage I adjusted interaction term, no coding direction inferred.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    interaction_estimate: 1.58
+    ci:
+      low: 1.35
+      high: 1.84
+      level: 95
+  comparison:
+    type: multi_level
+    adjusted_for:
+    - label: sex
+    - label: comorbidity
+    - label: first-degree family history of lung cancer
+    - label: insurance
+    - label: residence
+  claim_id: PMC13127149.c58
+  context_id: c1
+- subject:
+    kind: exposure
+    label: USPSTF 2021 ineligible (stage II)
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4c
+    quote: 4Mortality risk between asymptomatic patients eligible and ineligible to lung cancer screening according to the
+      US Preventive Services Task Force (USPSTF) 2021 criteria. a Total number of asymptomatic patients. b Stage I. c Stage
+      II. d Stage III. Hazard ratios (HRs) were adjusted for sex, comorbidity, family history of lung cancer in first-degree
+      relatives, insurance coverage status, and residence.
+  notes: Adjusted death hazard from surgery. Cox model restricted to surgical patients. Eligibility and screening receipt
+    are distinct.
+  reported_stats:
+    p_value: 0.703
+    hazard_ratio: 1.04
+    ci:
+      low: 0.84
+      high: 1.29
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: USPSTF 2021 eligible
+    adjusted_for:
+    - label: sex
+    - label: comorbidity
+    - label: first-degree family history of lung cancer
+    - label: insurance
+    - label: residence
+  claim_id: PMC13127149.c59
+  context_id: c1
+- subject:
+    kind: exposure
+    label: under 50 years (stage II)
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4c
+    quote: 4Mortality risk between asymptomatic patients eligible and ineligible to lung cancer screening according to the
+      US Preventive Services Task Force (USPSTF) 2021 criteria. a Total number of asymptomatic patients. b Stage I. c Stage
+      II. d Stage III. Hazard ratios (HRs) were adjusted for sex, comorbidity, family history of lung cancer in first-degree
+      relatives, insurance coverage status, and residence.
+  notes: Adjusted death hazard from surgery. Cox model restricted to surgical patients. Eligibility and screening receipt
+    are distinct.
+  reported_stats:
+    p_value: 0.832
+    hazard_ratio: 0.86
+    ci:
+      low: 0.2
+      high: 3.63
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: age 50–80
+    adjusted_for:
+    - label: sex
+    - label: comorbidity
+    - label: first-degree family history of lung cancer
+    - label: insurance
+    - label: residence
+  claim_id: PMC13127149.c60
+  context_id: c1
+- subject:
+    kind: exposure
+    label: over 80 years (stage II)
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4c
+    quote: 4Mortality risk between asymptomatic patients eligible and ineligible to lung cancer screening according to the
+      US Preventive Services Task Force (USPSTF) 2021 criteria. a Total number of asymptomatic patients. b Stage I. c Stage
+      II. d Stage III. Hazard ratios (HRs) were adjusted for sex, comorbidity, family history of lung cancer in first-degree
+      relatives, insurance coverage status, and residence.
+  notes: Adjusted death hazard from surgery. Cox model restricted to surgical patients. Over 80 estimates imprecise, stage
+    III not estimable.
+  reported_stats:
+    p_value: 0.021
+    hazard_ratio: 27.59
+    ci:
+      low: 1.65
+      high: 462.81
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: age 50–80
+    adjusted_for:
+    - label: sex
+    - label: comorbidity
+    - label: first-degree family history of lung cancer
+    - label: insurance
+    - label: residence
+  claim_id: PMC13127149.c61
+  context_id: c1
+- subject:
+    kind: exposure
+    label: never or under 20 pack-years (stage II)
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4c
+    quote: 4Mortality risk between asymptomatic patients eligible and ineligible to lung cancer screening according to the
+      US Preventive Services Task Force (USPSTF) 2021 criteria. a Total number of asymptomatic patients. b Stage I. c Stage
+      II. d Stage III. Hazard ratios (HRs) were adjusted for sex, comorbidity, family history of lung cancer in first-degree
+      relatives, insurance coverage status, and residence.
+  notes: Adjusted death hazard from surgery. Cox model restricted to surgical patients. Eligibility and screening receipt
+    are distinct.
+  reported_stats:
+    p_value: 0.673
+    hazard_ratio: 1.13
+    ci:
+      low: 0.64
+      high: 2.01
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: at least 20 pack-years
+    adjusted_for:
+    - label: sex
+    - label: comorbidity
+    - label: first-degree family history of lung cancer
+    - label: insurance
+    - label: residence
+  claim_id: PMC13127149.c62
+  context_id: c1
+- subject:
+    kind: exposure
+    label: former smoker quit over 15 years (stage II)
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4c
+    quote: 4Mortality risk between asymptomatic patients eligible and ineligible to lung cancer screening according to the
+      US Preventive Services Task Force (USPSTF) 2021 criteria. a Total number of asymptomatic patients. b Stage I. c Stage
+      II. d Stage III. Hazard ratios (HRs) were adjusted for sex, comorbidity, family history of lung cancer in first-degree
+      relatives, insurance coverage status, and residence.
+  notes: Adjusted death hazard from surgery. Cox model restricted to surgical patients. Former smoker comparisons have limited
+    events and discordant quit-year totals.
+  reported_stats:
+    p_value: 0.526
+    hazard_ratio: 1.23
+    ci:
+      low: 0.65
+      high: 2.36
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: quit at most 15 years
+    adjusted_for:
+    - label: sex
+    - label: comorbidity
+    - label: first-degree family history of lung cancer
+    - label: insurance
+    - label: residence
+  claim_id: PMC13127149.c63
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: all-cause mortality association with eligibility
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: interaction with smoking status
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4c
+    quote: Interaction term represents screening eligibility (ineligible or eligible) and smoking status (non-smokers or smokers).
+  notes: Stage II adjusted interaction term, no coding direction inferred.
+  reported_stats:
+    p_value: 0.696
+    interaction_estimate: 0.96
+    ci:
+      low: 0.77
+      high: 1.19
+      level: 95
+  comparison:
+    type: multi_level
+    adjusted_for:
+    - label: sex
+    - label: comorbidity
+    - label: first-degree family history of lung cancer
+    - label: insurance
+    - label: residence
+  claim_id: PMC13127149.c64
+  context_id: c1
+- subject:
+    kind: exposure
+    label: USPSTF 2021 ineligible (stage III)
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4d
+    quote: 4Mortality risk between asymptomatic patients eligible and ineligible to lung cancer screening according to the
+      US Preventive Services Task Force (USPSTF) 2021 criteria. a Total number of asymptomatic patients. b Stage I. c Stage
+      II. d Stage III. Hazard ratios (HRs) were adjusted for sex, comorbidity, family history of lung cancer in first-degree
+      relatives, insurance coverage status, and residence.
+  notes: Adjusted death hazard from surgery. Cox model restricted to surgical patients. Eligibility and screening receipt
+    are distinct.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    hazard_ratio: 0.76
+    ci:
+      low: 0.64
+      high: 0.9
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: USPSTF 2021 eligible
+    adjusted_for:
+    - label: sex
+    - label: comorbidity
+    - label: first-degree family history of lung cancer
+    - label: insurance
+    - label: residence
+  claim_id: PMC13127149.c65
+  context_id: c1
+- subject:
+    kind: exposure
+    label: under 50 years (stage III)
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4d
+    quote: 4Mortality risk between asymptomatic patients eligible and ineligible to lung cancer screening according to the
+      US Preventive Services Task Force (USPSTF) 2021 criteria. a Total number of asymptomatic patients. b Stage I. c Stage
+      II. d Stage III. Hazard ratios (HRs) were adjusted for sex, comorbidity, family history of lung cancer in first-degree
+      relatives, insurance coverage status, and residence.
+  notes: Adjusted death hazard from surgery. Cox model restricted to surgical patients. Eligibility and screening receipt
+    are distinct.
+  reported_stats:
+    p_value: 0.218
+    hazard_ratio: 0.47
+    ci:
+      low: 0.15
+      high: 1.55
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: age 50–80
+    adjusted_for:
+    - label: sex
+    - label: comorbidity
+    - label: first-degree family history of lung cancer
+    - label: insurance
+    - label: residence
+  claim_id: PMC13127149.c66
+  context_id: c1
+- subject:
+    kind: exposure
+    label: never or under 20 pack-years (stage III)
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4d
+    quote: 4Mortality risk between asymptomatic patients eligible and ineligible to lung cancer screening according to the
+      US Preventive Services Task Force (USPSTF) 2021 criteria. a Total number of asymptomatic patients. b Stage I. c Stage
+      II. d Stage III. Hazard ratios (HRs) were adjusted for sex, comorbidity, family history of lung cancer in first-degree
+      relatives, insurance coverage status, and residence.
+  notes: Adjusted death hazard from surgery. Cox model restricted to surgical patients. Eligibility and screening receipt
+    are distinct.
+  reported_stats:
+    p_value: 0.044
+    hazard_ratio: 0.59
+    ci:
+      low: 0.36
+      high: 0.99
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: at least 20 pack-years
+    adjusted_for:
+    - label: sex
+    - label: comorbidity
+    - label: first-degree family history of lung cancer
+    - label: insurance
+    - label: residence
+  claim_id: PMC13127149.c67
+  context_id: c1
+- subject:
+    kind: exposure
+    label: former smoker quit over 15 years (stage III)
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4d
+    quote: 4Mortality risk between asymptomatic patients eligible and ineligible to lung cancer screening according to the
+      US Preventive Services Task Force (USPSTF) 2021 criteria. a Total number of asymptomatic patients. b Stage I. c Stage
+      II. d Stage III. Hazard ratios (HRs) were adjusted for sex, comorbidity, family history of lung cancer in first-degree
+      relatives, insurance coverage status, and residence.
+  notes: Adjusted death hazard from surgery. Cox model restricted to surgical patients. Former smoker comparisons have limited
+    events and discordant quit-year totals.
+  reported_stats:
+    p_value: 0.709
+    hazard_ratio: 1.11
+    ci:
+      low: 0.64
+      high: 1.91
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: quit at most 15 years
+    adjusted_for:
+    - label: sex
+    - label: comorbidity
+    - label: first-degree family history of lung cancer
+    - label: insurance
+    - label: residence
+  claim_id: PMC13127149.c68
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: all-cause mortality association with eligibility
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: interaction with smoking status
+  direction: not_stated
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4d
+    quote: Interaction term represents screening eligibility (ineligible or eligible) and smoking status (non-smokers or smokers).
+  notes: Stage III adjusted interaction term, no coding direction inferred. CI excludes one but printed P=.601. Inference
+    unresolved.
+  reported_stats:
+    p_value: 0.601
+    interaction_estimate: 1.32
+    ci:
+      low: 1.11
+      high: 1.57
+      level: 95
+  comparison:
+    type: multi_level
+    adjusted_for:
+    - label: sex
+    - label: comorbidity
+    - label: first-degree family history of lung cancer
+    - label: insurance
+    - label: residence
+  claim_id: PMC13127149.c69
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: eligibility trends by alternate guidelines
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: asymptomatic surgical cases
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure S9
+    quote: 'Temporal trends in the proportion of screening eligibility showed a consistent decrease across all guidelines
+      (USPSTF 2021: from 21.7% to 6.1%; NCCN 2022: from 22.7% to 6.2%; USPSTF 2013: from 15.4% to 4.5%) (Additional file 2:
+      Fig.'
+  notes: Percentages from 2014 to 2021. NCCN 2022 includes 9,330/102,448 (9.1%) overall.
+  reported_stats:
+    NCCN_2022_start: 22.7
+    NCCN_2022_end: 6.2
+    USPSTF_2013_start: 15.4
+    USPSTF_2013_end: 4.5
+  claim_id: PMC13127149.c70
+  context_id: c1
+- subject:
+    kind: exposure
+    label: USPSTF 2021 ineligible (all stages)
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure S10a
+    quote: 'Mortality risk remained lower among ineligible patients compared with eligible individuals after imputing missing
+      variables (Additional file 2: Table S5 and Fig.'
+  notes: Adjusted death hazard from surgery. After multiple imputation.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    hazard_ratio: 0.62
+    ci:
+      low: 0.58
+      high: 0.66
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: USPSTF 2021 eligible
+    adjusted_for:
+    - label: sex
+    - label: comorbidity
+    - label: first-degree family history of lung cancer
+    - label: insurance
+    - label: residence
+  claim_id: PMC13127149.c71
+  context_id: c1
+- subject:
+    kind: exposure
+    label: USPSTF 2021 ineligible (stage I)
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure S10b
+    quote: 'Mortality risk remained lower among ineligible patients compared with eligible individuals after imputing missing
+      variables (Additional file 2: Table S5 and Fig.'
+  notes: Adjusted death hazard from surgery. After multiple imputation.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    hazard_ratio: 0.7
+    ci:
+      low: 0.61
+      high: 0.8
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: USPSTF 2021 eligible
+    adjusted_for:
+    - label: sex
+    - label: comorbidity
+    - label: first-degree family history of lung cancer
+    - label: insurance
+    - label: residence
+  claim_id: PMC13127149.c72
+  context_id: c1
+- subject:
+    kind: exposure
+    label: USPSTF 2021 ineligible (stage II)
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure S10c
+    quote: 'Mortality risk remained lower among ineligible patients compared with eligible individuals after imputing missing
+      variables (Additional file 2: Table S5 and Fig.'
+  notes: Adjusted death hazard from surgery. After multiple imputation.
+  reported_stats:
+    p_value: 0.934
+    hazard_ratio: 1.01
+    ci:
+      low: 0.84
+      high: 1.21
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: USPSTF 2021 eligible
+    adjusted_for:
+    - label: sex
+    - label: comorbidity
+    - label: first-degree family history of lung cancer
+    - label: insurance
+    - label: residence
+  claim_id: PMC13127149.c73
+  context_id: c1
+- subject:
+    kind: exposure
+    label: USPSTF 2021 ineligible (stage III)
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure S10d
+    quote: 'Mortality risk remained lower among ineligible patients compared with eligible individuals after imputing missing
+      variables (Additional file 2: Table S5 and Fig.'
+  notes: Adjusted death hazard from surgery. After multiple imputation.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    hazard_ratio: 0.73
+    ci:
+      low: 0.62
+      high: 0.84
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: USPSTF 2021 eligible
+    adjusted_for:
+    - label: sex
+    - label: comorbidity
+    - label: first-degree family history of lung cancer
+    - label: insurance
+    - label: residence
+  claim_id: PMC13127149.c74
+  context_id: c1
+- subject:
+    kind: exposure
+    label: over 80 years (all stages)
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure S10a
+    quote: 'Mortality risk remained lower among ineligible patients compared with eligible individuals after imputing missing
+      variables (Additional file 2: Table S5 and Fig.'
+  notes: Adjusted death hazard from surgery. After imputation, unlike the inconclusive primary estimate.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    hazard_ratio: 3.02
+    ci:
+      low: 1.65
+      high: 5.54
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: age 50–80
+    adjusted_for:
+    - label: sex
+    - label: comorbidity
+    - label: first-degree family history of lung cancer
+    - label: insurance
+    - label: residence
+  claim_id: PMC13127149.c75
+  context_id: c1
+- subject:
+    kind: exposure
+    label: USPSTF 2021 ineligible (all stages)
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table S6
+    quote: 'Using eligible non-screened patients as the reference, decreased mortality risks persisted among both screening-ineligible
+      patients overall (adjusted HR=0.62, 95% CI 0.49−0.77) and at stage I (adjusted HR=0.68, 95% CI 0.47−1.00) (Additional
+      file 2: Table S6).'
+  notes: Adjusted death hazard from surgery. Prior CT over six months.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    hazard_ratio: 0.62
+    ci:
+      low: 0.49
+      high: 0.77
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: eligible without CT proxy
+    adjusted_for:
+    - label: sex
+    - label: comorbidity
+    - label: first-degree family history of lung cancer
+    - label: insurance
+  claim_id: PMC13127149.c76
+  context_id: c1
+- subject:
+    kind: exposure
+    label: USPSTF 2021 ineligible (stage I)
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table S6
+    quote: 'Using eligible non-screened patients as the reference, decreased mortality risks persisted among both screening-ineligible
+      patients overall (adjusted HR=0.62, 95% CI 0.49−0.77) and at stage I (adjusted HR=0.68, 95% CI 0.47−1.00) (Additional
+      file 2: Table S6).'
+  notes: Adjusted death hazard from surgery. Prior CT over six months. Rounded upper CI=1, P=.047.
+  reported_stats:
+    p_value: 0.047
+    hazard_ratio: 0.68
+    ci:
+      low: 0.47
+      high: 1
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: eligible without CT proxy
+    adjusted_for:
+    - label: sex
+    - label: comorbidity
+    - label: first-degree family history of lung cancer
+    - label: insurance
+  claim_id: PMC13127149.c77
+  context_id: c1
+- subject:
+    kind: exposure
+    label: USPSTF 2021 ineligible (stage II)
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table S6
+    quote: 'Using eligible non-screened patients as the reference, decreased mortality risks persisted among both screening-ineligible
+      patients overall (adjusted HR=0.62, 95% CI 0.49−0.77) and at stage I (adjusted HR=0.68, 95% CI 0.47−1.00) (Additional
+      file 2: Table S6).'
+  notes: Adjusted death hazard from surgery. Prior CT over six months.
+  reported_stats:
+    p_value: 0.638
+    hazard_ratio: 0.85
+    ci:
+      low: 0.44
+      high: 1.66
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: eligible without CT proxy
+    adjusted_for:
+    - label: sex
+    - label: comorbidity
+    - label: first-degree family history of lung cancer
+    - label: insurance
+  claim_id: PMC13127149.c78
+  context_id: c1
+- subject:
+    kind: exposure
+    label: USPSTF 2021 ineligible (stage III)
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table S6
+    quote: 'Using eligible non-screened patients as the reference, decreased mortality risks persisted among both screening-ineligible
+      patients overall (adjusted HR=0.62, 95% CI 0.49−0.77) and at stage I (adjusted HR=0.68, 95% CI 0.47−1.00) (Additional
+      file 2: Table S6).'
+  notes: Adjusted death hazard from surgery. Prior CT over six months.
+  reported_stats:
+    p_value: 0.787
+    hazard_ratio: 0.93
+    ci:
+      low: 0.57
+      high: 1.54
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: eligible without CT proxy
+    adjusted_for:
+    - label: sex
+    - label: comorbidity
+    - label: first-degree family history of lung cancer
+    - label: insurance
+  claim_id: PMC13127149.c79
+  context_id: c1
+- subject:
+    kind: exposure
+    label: eligible with CT proxy (all stages)
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table S6
+    quote: 'Using eligible non-screened patients as the reference, decreased mortality risks persisted among both screening-ineligible
+      patients overall (adjusted HR=0.62, 95% CI 0.49−0.77) and at stage I (adjusted HR=0.68, 95% CI 0.47−1.00) (Additional
+      file 2: Table S6).'
+  notes: Adjusted death hazard from surgery. Prior CT over six months. Stages II and III not reliably estimable.
+  reported_stats:
+    p_value: 0.122
+    hazard_ratio: 0.58
+    ci:
+      low: 0.3
+      high: 1.16
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: eligible without CT proxy
+    adjusted_for:
+    - label: sex
+    - label: comorbidity
+    - label: first-degree family history of lung cancer
+    - label: insurance
+  claim_id: PMC13127149.c80
+  context_id: c1
+- subject:
+    kind: exposure
+    label: eligible with CT proxy (stage I)
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table S6
+    quote: 'Using eligible non-screened patients as the reference, decreased mortality risks persisted among both screening-ineligible
+      patients overall (adjusted HR=0.62, 95% CI 0.49−0.77) and at stage I (adjusted HR=0.68, 95% CI 0.47−1.00) (Additional
+      file 2: Table S6).'
+  notes: Adjusted death hazard from surgery. Prior CT over six months. Stages II and III not reliably estimable.
+  reported_stats:
+    p_value: 0.596
+    hazard_ratio: 0.76
+    ci:
+      low: 0.27
+      high: 2.13
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: eligible without CT proxy
+    adjusted_for:
+    - label: sex
+    - label: comorbidity
+    - label: first-degree family history of lung cancer
+    - label: insurance
+  claim_id: PMC13127149.c81
+  context_id: c1
+- subject:
+    kind: exposure
+    label: USPSTF 2021 ineligible (all stages)
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table S7
+    quote: 'These associations remained consistent when applying a screening definition of having chest CT over 12 months
+      before surgery (patients overall: adjusted HR=0.63, 95% CI 0.51−0.79; at stage I: adjusted HR=0.69, 95% CI 0.48−1.00)
+      (Additional file 2: Table S7), and excluding those with pre-existing chronic respiratory diseases (patients overall:
+      adjusted HR=0.63, 95% CI 0.50−0.78; at stage I: adjusted HR=0.67, 95% CI 0.46−0.98) (Additional file 2: Table S8).'
+  notes: Adjusted death hazard from surgery. Prior CT over twelve months.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    hazard_ratio: 0.63
+    ci:
+      low: 0.51
+      high: 0.79
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: eligible without CT proxy
+    adjusted_for:
+    - label: sex
+    - label: comorbidity
+    - label: first-degree family history of lung cancer
+    - label: insurance
+  claim_id: PMC13127149.c82
+  context_id: c1
+- subject:
+    kind: exposure
+    label: USPSTF 2021 ineligible (stage I)
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table S7
+    quote: 'These associations remained consistent when applying a screening definition of having chest CT over 12 months
+      before surgery (patients overall: adjusted HR=0.63, 95% CI 0.51−0.79; at stage I: adjusted HR=0.69, 95% CI 0.48−1.00)
+      (Additional file 2: Table S7), and excluding those with pre-existing chronic respiratory diseases (patients overall:
+      adjusted HR=0.63, 95% CI 0.50−0.78; at stage I: adjusted HR=0.67, 95% CI 0.46−0.98) (Additional file 2: Table S8).'
+  notes: Adjusted death hazard from surgery. Prior CT over twelve months. P=.050, classified conservatively at the boundary.
+  reported_stats:
+    p_value: 0.05
+    hazard_ratio: 0.69
+    ci:
+      low: 0.48
+      high: 1
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: eligible without CT proxy
+    adjusted_for:
+    - label: sex
+    - label: comorbidity
+    - label: first-degree family history of lung cancer
+    - label: insurance
+  claim_id: PMC13127149.c83
+  context_id: c1
+- subject:
+    kind: exposure
+    label: USPSTF 2021 ineligible (stage II)
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table S7
+    quote: 'These associations remained consistent when applying a screening definition of having chest CT over 12 months
+      before surgery (patients overall: adjusted HR=0.63, 95% CI 0.51−0.79; at stage I: adjusted HR=0.69, 95% CI 0.48−1.00)
+      (Additional file 2: Table S7), and excluding those with pre-existing chronic respiratory diseases (patients overall:
+      adjusted HR=0.63, 95% CI 0.50−0.78; at stage I: adjusted HR=0.67, 95% CI 0.46−0.98) (Additional file 2: Table S8).'
+  notes: Adjusted death hazard from surgery. Prior CT over twelve months.
+  reported_stats:
+    p_value: 0.714
+    hazard_ratio: 0.88
+    ci:
+      low: 0.45
+      high: 1.72
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: eligible without CT proxy
+    adjusted_for:
+    - label: sex
+    - label: comorbidity
+    - label: first-degree family history of lung cancer
+    - label: insurance
+  claim_id: PMC13127149.c84
+  context_id: c1
+- subject:
+    kind: exposure
+    label: USPSTF 2021 ineligible (stage III)
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table S7
+    quote: 'These associations remained consistent when applying a screening definition of having chest CT over 12 months
+      before surgery (patients overall: adjusted HR=0.63, 95% CI 0.51−0.79; at stage I: adjusted HR=0.69, 95% CI 0.48−1.00)
+      (Additional file 2: Table S7), and excluding those with pre-existing chronic respiratory diseases (patients overall:
+      adjusted HR=0.63, 95% CI 0.50−0.78; at stage I: adjusted HR=0.67, 95% CI 0.46−0.98) (Additional file 2: Table S8).'
+  notes: Adjusted death hazard from surgery. Prior CT over twelve months.
+  reported_stats:
+    p_value: 0.858
+    hazard_ratio: 0.96
+    ci:
+      low: 0.58
+      high: 1.58
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: eligible without CT proxy
+    adjusted_for:
+    - label: sex
+    - label: comorbidity
+    - label: first-degree family history of lung cancer
+    - label: insurance
+  claim_id: PMC13127149.c85
+  context_id: c1
+- subject:
+    kind: exposure
+    label: eligible with CT proxy (all stages)
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table S7
+    quote: 'These associations remained consistent when applying a screening definition of having chest CT over 12 months
+      before surgery (patients overall: adjusted HR=0.63, 95% CI 0.51−0.79; at stage I: adjusted HR=0.69, 95% CI 0.48−1.00)
+      (Additional file 2: Table S7), and excluding those with pre-existing chronic respiratory diseases (patients overall:
+      adjusted HR=0.63, 95% CI 0.50−0.78; at stage I: adjusted HR=0.67, 95% CI 0.46−0.98) (Additional file 2: Table S8).'
+  notes: Adjusted death hazard from surgery. Prior CT over twelve months. Stages II and III not reliably estimable.
+  reported_stats:
+    p_value: 0.352
+    hazard_ratio: 0.68
+    ci:
+      low: 0.3
+      high: 1.54
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: eligible without CT proxy
+    adjusted_for:
+    - label: sex
+    - label: comorbidity
+    - label: first-degree family history of lung cancer
+    - label: insurance
+  claim_id: PMC13127149.c86
+  context_id: c1
+- subject:
+    kind: exposure
+    label: eligible with CT proxy (stage I)
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table S7
+    quote: 'These associations remained consistent when applying a screening definition of having chest CT over 12 months
+      before surgery (patients overall: adjusted HR=0.63, 95% CI 0.51−0.79; at stage I: adjusted HR=0.69, 95% CI 0.48−1.00)
+      (Additional file 2: Table S7), and excluding those with pre-existing chronic respiratory diseases (patients overall:
+      adjusted HR=0.63, 95% CI 0.50−0.78; at stage I: adjusted HR=0.67, 95% CI 0.46−0.98) (Additional file 2: Table S8).'
+  notes: Adjusted death hazard from surgery. Prior CT over twelve months. Stages II and III not reliably estimable.
+  reported_stats:
+    p_value: 0.663
+    hazard_ratio: 0.73
+    ci:
+      low: 0.18
+      high: 3.03
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: eligible without CT proxy
+    adjusted_for:
+    - label: sex
+    - label: comorbidity
+    - label: first-degree family history of lung cancer
+    - label: insurance
+  claim_id: PMC13127149.c87
+  context_id: c1
+- subject:
+    kind: exposure
+    label: USPSTF 2021 ineligible (all stages)
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table S8
+    quote: 'These associations remained consistent when applying a screening definition of having chest CT over 12 months
+      before surgery (patients overall: adjusted HR=0.63, 95% CI 0.51−0.79; at stage I: adjusted HR=0.69, 95% CI 0.48−1.00)
+      (Additional file 2: Table S7), and excluding those with pre-existing chronic respiratory diseases (patients overall:
+      adjusted HR=0.63, 95% CI 0.50−0.78; at stage I: adjusted HR=0.67, 95% CI 0.46−0.98) (Additional file 2: Table S8).'
+  notes: Adjusted death hazard from surgery. Chronic respiratory disease excluded.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    hazard_ratio: 0.63
+    ci:
+      low: 0.5
+      high: 0.78
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: eligible without CT proxy
+    adjusted_for:
+    - label: age group
+    - label: first-degree family history of lung cancer
+    - label: insurance
+  claim_id: PMC13127149.c88
+  context_id: c1
+- subject:
+    kind: exposure
+    label: USPSTF 2021 ineligible (stage I)
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table S8
+    quote: 'These associations remained consistent when applying a screening definition of having chest CT over 12 months
+      before surgery (patients overall: adjusted HR=0.63, 95% CI 0.51−0.79; at stage I: adjusted HR=0.69, 95% CI 0.48−1.00)
+      (Additional file 2: Table S7), and excluding those with pre-existing chronic respiratory diseases (patients overall:
+      adjusted HR=0.63, 95% CI 0.50−0.78; at stage I: adjusted HR=0.67, 95% CI 0.46−0.98) (Additional file 2: Table S8).'
+  notes: Adjusted death hazard from surgery. Chronic respiratory disease excluded.
+  reported_stats:
+    p_value: 0.041
+    hazard_ratio: 0.67
+    ci:
+      low: 0.46
+      high: 0.98
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: eligible without CT proxy
+    adjusted_for:
+    - label: age group
+    - label: first-degree family history of lung cancer
+    - label: insurance
+  claim_id: PMC13127149.c89
+  context_id: c1
+- subject:
+    kind: exposure
+    label: USPSTF 2021 ineligible (stage II)
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table S8
+    quote: 'These associations remained consistent when applying a screening definition of having chest CT over 12 months
+      before surgery (patients overall: adjusted HR=0.63, 95% CI 0.51−0.79; at stage I: adjusted HR=0.69, 95% CI 0.48−1.00)
+      (Additional file 2: Table S7), and excluding those with pre-existing chronic respiratory diseases (patients overall:
+      adjusted HR=0.63, 95% CI 0.50−0.78; at stage I: adjusted HR=0.67, 95% CI 0.46−0.98) (Additional file 2: Table S8).'
+  notes: Adjusted death hazard from surgery. Chronic respiratory disease excluded.
+  reported_stats:
+    p_value: 0.795
+    hazard_ratio: 0.92
+    ci:
+      low: 0.47
+      high: 1.79
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: eligible without CT proxy
+    adjusted_for:
+    - label: age group
+    - label: first-degree family history of lung cancer
+    - label: insurance
+  claim_id: PMC13127149.c90
+  context_id: c1
+- subject:
+    kind: exposure
+    label: USPSTF 2021 ineligible (stage III)
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table S8
+    quote: 'These associations remained consistent when applying a screening definition of having chest CT over 12 months
+      before surgery (patients overall: adjusted HR=0.63, 95% CI 0.51−0.79; at stage I: adjusted HR=0.69, 95% CI 0.48−1.00)
+      (Additional file 2: Table S7), and excluding those with pre-existing chronic respiratory diseases (patients overall:
+      adjusted HR=0.63, 95% CI 0.50−0.78; at stage I: adjusted HR=0.67, 95% CI 0.46−0.98) (Additional file 2: Table S8).'
+  notes: Adjusted death hazard from surgery. Chronic respiratory disease excluded.
+  reported_stats:
+    p_value: 0.886
+    hazard_ratio: 0.96
+    ci:
+      low: 0.57
+      high: 1.62
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: eligible without CT proxy
+    adjusted_for:
+    - label: age group
+    - label: first-degree family history of lung cancer
+    - label: insurance
+  claim_id: PMC13127149.c91
+  context_id: c1
+- subject:
+    kind: exposure
+    label: eligible with CT proxy (all stages)
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table S8
+    quote: 'These associations remained consistent when applying a screening definition of having chest CT over 12 months
+      before surgery (patients overall: adjusted HR=0.63, 95% CI 0.51−0.79; at stage I: adjusted HR=0.69, 95% CI 0.48−1.00)
+      (Additional file 2: Table S7), and excluding those with pre-existing chronic respiratory diseases (patients overall:
+      adjusted HR=0.63, 95% CI 0.50−0.78; at stage I: adjusted HR=0.67, 95% CI 0.46−0.98) (Additional file 2: Table S8).'
+  notes: Adjusted death hazard from surgery. Chronic respiratory disease excluded. Stages II and III not reliably estimable.
+  reported_stats:
+    p_value: 0.083
+    hazard_ratio: 0.53
+    ci:
+      low: 0.26
+      high: 1.09
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: eligible without CT proxy
+    adjusted_for:
+    - label: age group
+    - label: first-degree family history of lung cancer
+    - label: insurance
+  claim_id: PMC13127149.c92
+  context_id: c1
+- subject:
+    kind: exposure
+    label: eligible with CT proxy (stage I)
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table S8
+    quote: 'These associations remained consistent when applying a screening definition of having chest CT over 12 months
+      before surgery (patients overall: adjusted HR=0.63, 95% CI 0.51−0.79; at stage I: adjusted HR=0.69, 95% CI 0.48−1.00)
+      (Additional file 2: Table S7), and excluding those with pre-existing chronic respiratory diseases (patients overall:
+      adjusted HR=0.63, 95% CI 0.50−0.78; at stage I: adjusted HR=0.67, 95% CI 0.46−0.98) (Additional file 2: Table S8).'
+  notes: Adjusted death hazard from surgery. Chronic respiratory disease excluded. Stages II and III not reliably estimable.
+  reported_stats:
+    p_value: 0.354
+    hazard_ratio: 0.57
+    ci:
+      low: 0.18
+      high: 1.86
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: eligible without CT proxy
+    adjusted_for:
+    - label: age group
+    - label: first-degree family history of lung cancer
+    - label: insurance
+  claim_id: PMC13127149.c93
+  context_id: c1
+- subject:
+    kind: exposure
+    label: USPSTF 2021 ineligible (all stages)
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: freedom from lung cancer death
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table S9
+    quote: 'Moreover, screening-ineligible patients showed a lower risk of lung cancer mortality (patients overall: adjusted
+      HR=0.58, 95% CI 0.52−0.65; at stage I: adjusted HR=0.56, 95% CI 0.46−0.69) after accounting for competing risk (Additional
+      file 2: Table S9).'
+  notes: Adjusted death hazard from surgery. Fine-Gray subdistribution hazard for lung cancer death with other causes competing.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    hazard_ratio: 0.58
+    ci:
+      low: 0.52
+      high: 0.65
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: USPSTF 2021 eligible
+    adjusted_for:
+    - label: sex
+    - label: comorbidity
+    - label: first-degree family history of lung cancer
+    - label: insurance
+    - label: residence
+  claim_id: PMC13127149.c94
+  context_id: c1
+- subject:
+    kind: exposure
+    label: USPSTF 2021 ineligible (stage I)
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: freedom from lung cancer death
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table S9
+    quote: 'Moreover, screening-ineligible patients showed a lower risk of lung cancer mortality (patients overall: adjusted
+      HR=0.58, 95% CI 0.52−0.65; at stage I: adjusted HR=0.56, 95% CI 0.46−0.69) after accounting for competing risk (Additional
+      file 2: Table S9).'
+  notes: Adjusted death hazard from surgery. Fine-Gray subdistribution hazard for lung cancer death with other causes competing.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    hazard_ratio: 0.56
+    ci:
+      low: 0.46
+      high: 0.69
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: USPSTF 2021 eligible
+    adjusted_for:
+    - label: sex
+    - label: comorbidity
+    - label: first-degree family history of lung cancer
+    - label: insurance
+    - label: residence
+  claim_id: PMC13127149.c95
+  context_id: c1
+- subject:
+    kind: exposure
+    label: USPSTF 2021 ineligible (stage II)
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: freedom from lung cancer death
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table S9
+    quote: 'Moreover, screening-ineligible patients showed a lower risk of lung cancer mortality (patients overall: adjusted
+      HR=0.58, 95% CI 0.52−0.65; at stage I: adjusted HR=0.56, 95% CI 0.46−0.69) after accounting for competing risk (Additional
+      file 2: Table S9).'
+  notes: Adjusted death hazard from surgery. Fine-Gray subdistribution hazard for lung cancer death with other causes competing.
+  reported_stats:
+    p_value: 0.162
+    hazard_ratio: 1.2
+    ci:
+      low: 0.93
+      high: 1.56
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: USPSTF 2021 eligible
+    adjusted_for:
+    - label: sex
+    - label: comorbidity
+    - label: first-degree family history of lung cancer
+    - label: insurance
+    - label: residence
+  claim_id: PMC13127149.c96
+  context_id: c1
+- subject:
+    kind: exposure
+    label: USPSTF 2021 ineligible (stage III)
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: freedom from lung cancer death
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table S9
+    quote: 'Moreover, screening-ineligible patients showed a lower risk of lung cancer mortality (patients overall: adjusted
+      HR=0.58, 95% CI 0.52−0.65; at stage I: adjusted HR=0.56, 95% CI 0.46−0.69) after accounting for competing risk (Additional
+      file 2: Table S9).'
+  notes: Adjusted death hazard from surgery. Fine-Gray subdistribution hazard for lung cancer death with other causes competing.
+  reported_stats:
+    p_value: 0.059
+    hazard_ratio: 0.82
+    ci:
+      low: 0.67
+      high: 1.01
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: USPSTF 2021 eligible
+    adjusted_for:
+    - label: sex
+    - label: comorbidity
+    - label: first-degree family history of lung cancer
+    - label: insurance
+    - label: residence
+  claim_id: PMC13127149.c97
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: incident lung cancer in five NLCS cities
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: participating residents
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Tables S10–S11
+    quote: Population-based complementary analysis showed that differences in epidemiological and clinical profiles between
+      screening-eligible and -ineligible populations from 5 cities in the NLCS cohort were also broadly consistent with those
+      observed in the main analysis.
+  notes: Reported 0.5% vs 1.1%. Follow-up duration not specified here. S10 former smoker eligibility row conflicts with the
+    stated quit-year criterion.
+  reported_stats:
+    ineligible_cases: 1409
+    ineligible_population: 314208
+    eligible_cases: 441
+    eligible_population: 38971
+  claim_id: PMC13127149.c98
+  context_id: c2
+- subject:
+    kind: measured_outcome
+    label: stage 0–I share of staged NLCS cancers
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: incident cases with staging
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table S11
+    quote: 'Under USPSTF 2021 criteria, patients who were ineligible for screening [68.0% (732/1076)] were more likely to
+      be diagnosed at stage Ia compared with those were eligible [45.4% (143/315)]. When stratified by individual eligibility
+      criteria, higher proportions of stage Ia diagnosis were consistently observed among patients who not meeting age criteria
+      [83.2% (89/107)] and those not meeting pack-year criteria (68.3%) (725/1062), compared with their corresponding screening-eligible
+      counterparts [61.2% (786/1284) and 45.6% (150/329), respectively] (Additional file 2: Tables.'
+  notes: 732/1,076 vs 143/315. Prose calls this IA, supplement combines 0–I. No narrower endpoint inferred.
+  reported_stats:
+    ineligible_percent: 68
+    eligible_percent: 45.4
+    under50_percent: 83.2
+    age_eligible_percent: 61.2
+    below_pack_criterion_percent: 68.3
+    pack_eligible_percent: 45.6
+  claim_id: PMC13127149.c99
+  context_id: c2
+- subject:
+    kind: measured_outcome
+    label: stage distribution in NLCS
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: former smokers quit over 15 years
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table S11
+    quote: 'When stratified by individual eligibility criteria, higher proportions of stage Ia diagnosis were consistently
+      observed among patients who not meeting age criteria [83.2% (89/107)] and those not meeting pack-year criteria (68.3%)
+      (725/1062), compared with their corresponding screening-eligible counterparts [61.2% (786/1284) and 45.6% (150/329),
+      respectively] (Additional file 2: Tables.'
+  notes: Supplementary footnote. Interpret cautiously given quit-year labeling in S10.
+  reported_stats:
+    p_value:
+      value: 0.05
+      relation: above
+  comparison:
+    type: two_group
+    comparator:
+      label: quit at most 15 years
+  claim_id: PMC13127149.c100
+  context_id: c2
+discrepancies:
+- discrepancy_id: PMC13127149.d01
+  kind: within_paper
+  statements:
+  - locator:
+      section: Methods
+    quote: 'According to the USPSTF 2021 recommendation [13], LDCT screening eligibility is advised for asymptomatic individuals
+      at high risk who fulfill all of the following criteria: 1) age criteria: aged 50−80 years; 2) smoking pack-year criteria:
+      a smoking history of ≥20 pack-years for current or former smokers; 3) quit-year criteria: cessation ≤15 years for former
+      smokers.'
+  - locator:
+      section: Methods
+    quote: 'When applying the USPSTF recommendations, focusing primarily on these criteria, patients were classified as: 1)
+      screening-eligible if they met all 3 criteria (age, smoking pack-year, or quit-year criteria) or at least 1 of the 3
+      criteria, and 2) screening-ineligible if they did not meet any of the 3 criteria [37].'
+  claim_ids:
+  - PMC13127149.c01
+- discrepancy_id: PMC13127149.d02
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: ≤15 763 (19.6) 1032 (57.5) 1798 (100.0)
+  - locator:
+      section: Results
+      figure_or_table: Table S2
+    read_from_figure: true
+    quote: Quit-year eligibility at most 15 years 3,133 (80.4%), over 15 years 763 (19.6%).
+  claim_ids:
+  - PMC13127149.c06
+- discrepancy_id: PMC13127149.d03
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: The eligible patients meeting the USPSTF 2021 criteria declined over time from 21.6% (350/1617) in 2014 to 6.1%
+      (1737/28,582) in 2021 (P for trend <0.001) (Fig.
+  - locator:
+      section: Results
+    quote: 'Temporal trends in the proportion of screening eligibility showed a consistent decrease across all guidelines
+      (USPSTF 2021: from 21.7% to 6.1%; NCCN 2022: from 22.7% to 6.2%; USPSTF 2013: from 15.4% to 4.5%) (Additional file 2:
+      Fig.'
+  claim_ids:
+  - PMC13127149.c07
+- discrepancy_id: PMC13127149.d04
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: The significant interaction effects indicated that the association between screening eligibility and mortality
+      risk differed across smoking status (Fig.
+  - locator:
+      section: Results
+      figure_or_table: Figure 4d
+    read_from_figure: true
+    quote: Eligibility by smoking 1.32 (1.11–1.57), P=0.601.
+  claim_ids:
+  - PMC13127149.c69
+- discrepancy_id: PMC13127149.d05
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: Under USPSTF 2021 criteria, patients who were ineligible for screening [68.0% (732/1076)] were more likely to be
+      diagnosed at stage Ia compared with those were eligible [45.4% (143/315)].
+  - locator:
+      section: Results
+      figure_or_table: Table S11
+    read_from_figure: true
+    quote: Stage 0–I, 732 (68.0) vs 143 (45.4).
+  claim_ids:
+  - PMC13127149.c99

@@ -1,0 +1,2024 @@
+schema_version: '0.4'
+paper_id: PMC13122494
+claims:
+- subject:
+    kind: measured_outcome
+    label: lung cancer screening eligibility
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: US adults aged 50–80 in 2024
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: text
+  locator:
+    section: Results
+    quote: Our sample included 26 104 respondents who met USPSTF eligibility criteria, representing 12.3% of US adults aged
+      50 to 80 years.
+  notes: Table distinguishes 29,789 eligible from 26,104 complete cases.
+  reported_stats:
+    weighted_percent: 12.3
+  claim_id: PMC13122494.c01
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: up-to-date lung cancer screening prevalence
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: eligible adults in 2024
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table
+    quote: Of the eligible respondents, 12 735 (45.6%) were female and 13 369 (54.4%) were male. Nationally, 24.49% (n = 6903)
+      of eligible respondents were UTD on their screenings in 2024 (Table).
+  notes: Self-reported CT for lung cancer within a year. Corrected coding of missing CT data affected 2,187 respondents per
+    eMethods. Weighted prevalence cannot be recovered by dividing the raw counts. Age categories end at 79 despite eligibility
+    through 80.
+  reported_stats:
+    respondents_up_to_date: 6903
+    complete_cases: 26104
+    weighted_percent: 24.49
+    ci:
+      low: 23.37
+      high: 25.65
+      level: 95
+  claim_id: PMC13122494.c02
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: up-to-date lung cancer screening prevalence
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: 2024, eligible adults aged 50–79
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table
+    quote: UTD screening prevalence increased 6.00 percentage points since 2022, with significant gains across most subgroups
+      and no declines.
+  notes: Adjusted survey difference. Not longitudinal follow-up of individuals.
+  reported_stats:
+    percentage_points: 6
+    ci:
+      low: 4.54
+      high: 7.44
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: 2022, eligible adults aged 50–79
+    adjusted_for:
+    - label: sex
+    - label: age
+    - label: race and ethnicity
+    - label: education
+    - label: insurance
+    - label: urbanicity
+  claim_id: PMC13122494.c03
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: up-to-date lung cancer screening prevalence
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: female
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table
+    quote: Female 12 735 (45.6) 24.78 (23.21-26.39) 1.01 (0.93-1.11) 6.57 (4.48-8.66)
+  notes: Survey-weighted logistic marginal predictions. Inference from reported 95% CI.
+  reported_stats:
+    prevalence_ratio: 1.01
+    ci:
+      low: 0.93
+      high: 1.11
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: male
+    adjusted_for:
+    - label: sex
+    - label: age
+    - label: race and ethnicity
+    - label: education
+    - label: insurance
+    - label: urbanicity
+    time:
+      label: '2024'
+  claim_id: PMC13122494.c04
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: up-to-date lung cancer screening prevalence
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: 2024, female
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table
+    quote: Female 12 735 (45.6) 24.78 (23.21-26.39) 1.01 (0.93-1.11) 6.57 (4.48-8.66)
+  notes: Adjusted difference for ages 50–79 only. Separate weighted 2024 prevalence 24.78% (95% CI 23.21 to 26.39%).
+  reported_stats:
+    percentage_points: 6.57
+    ci:
+      low: 4.48
+      high: 8.66
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: 2022, female
+    adjusted_for:
+    - label: sex
+    - label: age
+    - label: race and ethnicity
+    - label: education
+    - label: insurance
+    - label: urbanicity
+  claim_id: PMC13122494.c05
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: up-to-date lung cancer screening prevalence
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: 2024, male
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table
+    quote: Male 13 369 (54.4) 24.26 (22.66-25.91) 1 [Reference] 5.39 (3.42-7.36)
+  notes: Adjusted difference for ages 50–79 only. Separate weighted 2024 prevalence 24.26% (95% CI 22.66 to 25.91%).
+  reported_stats:
+    percentage_points: 5.39
+    ci:
+      low: 3.42
+      high: 7.36
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: 2022, male
+    adjusted_for:
+    - label: sex
+    - label: age
+    - label: race and ethnicity
+    - label: education
+    - label: insurance
+    - label: urbanicity
+  claim_id: PMC13122494.c06
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: up-to-date lung cancer screening prevalence
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: 50–54 years
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table
+    quote: 50-54 3236 (16.8) 11.32 (8.81-14.26) 0.47 (0.36-0.61) 4.52 (1.69-7.35)
+  notes: Survey-weighted logistic marginal predictions. Inference from reported 95% CI.
+  reported_stats:
+    prevalence_ratio: 0.47
+    ci:
+      low: 0.36
+      high: 0.61
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: 75–79 years
+    adjusted_for:
+    - label: sex
+    - label: age
+    - label: race and ethnicity
+    - label: education
+    - label: insurance
+    - label: urbanicity
+    time:
+      label: '2024'
+  claim_id: PMC13122494.c07
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: up-to-date lung cancer screening prevalence
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: 2024, 50–54 years
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table
+    quote: UTD prevalence increased by 4.52 percentage points among adults aged 50 through 54 years, who were first made eligible
+      for screening in 2021, and by 15.69 percentage points among individuals with military-related insurance.
+  notes: Adjusted difference for ages 50–79 only. Separate weighted 2024 prevalence 11.32% (95% CI 8.81 to 14.26%).
+  reported_stats:
+    percentage_points: 4.52
+    ci:
+      low: 1.69
+      high: 7.35
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: 2022, 50–54 years
+    adjusted_for:
+    - label: sex
+    - label: age
+    - label: race and ethnicity
+    - label: education
+    - label: insurance
+    - label: urbanicity
+  claim_id: PMC13122494.c08
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: up-to-date lung cancer screening prevalence
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: 55–59 years
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table
+    quote: 55-59 4136 (17.7) 19.45 (17.09-21.99) 0.76 (0.63-0.91) 6.44 (3.63-9.25)
+  notes: Survey-weighted logistic marginal predictions. Inference from reported 95% CI.
+  reported_stats:
+    prevalence_ratio: 0.76
+    ci:
+      low: 0.63
+      high: 0.91
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: 75–79 years
+    adjusted_for:
+    - label: sex
+    - label: age
+    - label: race and ethnicity
+    - label: education
+    - label: insurance
+    - label: urbanicity
+    time:
+      label: '2024'
+  claim_id: PMC13122494.c09
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: up-to-date lung cancer screening prevalence
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: 2024, 55–59 years
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table
+    quote: 55-59 4136 (17.7) 19.45 (17.09-21.99) 0.76 (0.63-0.91) 6.44 (3.63-9.25)
+  notes: Adjusted difference for ages 50–79 only. Separate weighted 2024 prevalence 19.45% (95% CI 17.09 to 21.99%).
+  reported_stats:
+    percentage_points: 6.44
+    ci:
+      low: 3.63
+      high: 9.25
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: 2022, 55–59 years
+    adjusted_for:
+    - label: sex
+    - label: age
+    - label: race and ethnicity
+    - label: education
+    - label: insurance
+    - label: urbanicity
+  claim_id: PMC13122494.c10
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: up-to-date lung cancer screening prevalence
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: 60–64 years
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table
+    quote: 60-64 5732 (24.6) 23.99 (21.86-26.22) 0.93 (0.79-1.09) 5.40 (2.44-8.35)
+  notes: Survey-weighted logistic marginal predictions. Inference from reported 95% CI.
+  reported_stats:
+    prevalence_ratio: 0.93
+    ci:
+      low: 0.79
+      high: 1.09
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: 75–79 years
+    adjusted_for:
+    - label: sex
+    - label: age
+    - label: race and ethnicity
+    - label: education
+    - label: insurance
+    - label: urbanicity
+    time:
+      label: '2024'
+  claim_id: PMC13122494.c11
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: up-to-date lung cancer screening prevalence
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: 2024, 60–64 years
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table
+    quote: 60-64 5732 (24.6) 23.99 (21.86-26.22) 0.93 (0.79-1.09) 5.40 (2.44-8.35)
+  notes: Adjusted difference for ages 50–79 only. Separate weighted 2024 prevalence 23.99% (95% CI 21.86 to 26.22%).
+  reported_stats:
+    percentage_points: 5.4
+    ci:
+      low: 2.44
+      high: 8.35
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: 2022, 60–64 years
+    adjusted_for:
+    - label: sex
+    - label: age
+    - label: race and ethnicity
+    - label: education
+    - label: insurance
+    - label: urbanicity
+  claim_id: PMC13122494.c12
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: up-to-date lung cancer screening prevalence
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: 65–69 years
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table
+    quote: 65-69 5798 (19.2) 32.78 (29.85-35.81) 1.09 (0.94-1.26) 9.09 (5.55-12.63)
+  notes: Survey-weighted logistic marginal predictions. Inference from reported 95% CI.
+  reported_stats:
+    prevalence_ratio: 1.09
+    ci:
+      low: 0.94
+      high: 1.26
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: 75–79 years
+    adjusted_for:
+    - label: sex
+    - label: age
+    - label: race and ethnicity
+    - label: education
+    - label: insurance
+    - label: urbanicity
+    time:
+      label: '2024'
+  claim_id: PMC13122494.c13
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: up-to-date lung cancer screening prevalence
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: 2024, 65–69 years
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table
+    quote: 65-69 5798 (19.2) 32.78 (29.85-35.81) 1.09 (0.94-1.26) 9.09 (5.55-12.63)
+  notes: Adjusted difference for ages 50–79 only. Separate weighted 2024 prevalence 32.78% (95% CI 29.85 to 35.81%).
+  reported_stats:
+    percentage_points: 9.09
+    ci:
+      low: 5.55
+      high: 12.63
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: 2022, 65–69 years
+    adjusted_for:
+    - label: sex
+    - label: age
+    - label: race and ethnicity
+    - label: education
+    - label: insurance
+    - label: urbanicity
+  claim_id: PMC13122494.c14
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: up-to-date lung cancer screening prevalence
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: 70–74 years
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table
+    quote: 70-74 4335 (13.3) 32.58 (29.55-35.72) 1.06 (0.90-1.23) 6.77 (3.11-10.43)
+  notes: Survey-weighted logistic marginal predictions. Inference from reported 95% CI.
+  reported_stats:
+    prevalence_ratio: 1.06
+    ci:
+      low: 0.9
+      high: 1.23
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: 75–79 years
+    adjusted_for:
+    - label: sex
+    - label: age
+    - label: race and ethnicity
+    - label: education
+    - label: insurance
+    - label: urbanicity
+    time:
+      label: '2024'
+  claim_id: PMC13122494.c15
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: up-to-date lung cancer screening prevalence
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: 2024, 70–74 years
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table
+    quote: 70-74 4335 (13.3) 32.58 (29.55-35.72) 1.06 (0.90-1.23) 6.77 (3.11-10.43)
+  notes: Adjusted difference for ages 50–79 only. Separate weighted 2024 prevalence 32.58% (95% CI 29.55 to 35.72%).
+  reported_stats:
+    percentage_points: 6.77
+    ci:
+      low: 3.11
+      high: 10.43
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: 2022, 70–74 years
+    adjusted_for:
+    - label: sex
+    - label: age
+    - label: race and ethnicity
+    - label: education
+    - label: insurance
+    - label: urbanicity
+  claim_id: PMC13122494.c16
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: up-to-date lung cancer screening prevalence
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: 2024, 75–79 years
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table
+    quote: From 2022, no change in prevalence was observed among uninsured individuals, the oldest eligible age group, or
+      Hispanic ethnicity or non-Hispanic Asian or non-Hispanic Black individuals.
+  notes: Adjusted difference for ages 50–79 only. Separate weighted 2024 prevalence 31.2% (95% CI 27.41 to 35.19%). No clear
+    change, not evidence of equality.
+  reported_stats:
+    percentage_points: 1.63
+    ci:
+      low: -4.38
+      high: 7.64
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: 2022, 75–79 years
+    adjusted_for:
+    - label: sex
+    - label: age
+    - label: race and ethnicity
+    - label: education
+    - label: insurance
+    - label: urbanicity
+  claim_id: PMC13122494.c17
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: up-to-date lung cancer screening prevalence
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: non-Hispanic American Indian or Alaska Native
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table
+    quote: American Indian/Alaska native 539 (1.9) 30.80 (20.51-42.72) 1.24 (0.90-1.71) 12.06 (3.01-21.11)
+  notes: Survey-weighted logistic marginal predictions. Inference from reported 95% CI.
+  reported_stats:
+    prevalence_ratio: 1.24
+    ci:
+      low: 0.9
+      high: 1.71
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: non-Hispanic White
+    adjusted_for:
+    - label: sex
+    - label: age
+    - label: race and ethnicity
+    - label: education
+    - label: insurance
+    - label: urbanicity
+    time:
+      label: '2024'
+  claim_id: PMC13122494.c18
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: up-to-date lung cancer screening prevalence
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: 2024, non-Hispanic American Indian or Alaska Native
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table
+    quote: American Indian/Alaska native 539 (1.9) 30.80 (20.51-42.72) 1.24 (0.90-1.71) 12.06 (3.01-21.11)
+  notes: Adjusted difference for ages 50–79 only. Separate weighted 2024 prevalence 30.8% (95% CI 20.51 to 42.72%).
+  reported_stats:
+    percentage_points: 12.06
+    ci:
+      low: 3.01
+      high: 21.11
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: 2022, non-Hispanic American Indian or Alaska Native
+    adjusted_for:
+    - label: sex
+    - label: age
+    - label: race and ethnicity
+    - label: education
+    - label: insurance
+    - label: urbanicity
+  claim_id: PMC13122494.c19
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: up-to-date lung cancer screening prevalence
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: non-Hispanic Asian
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table
+    quote: Asian 146 (2.2) 19.78 (7.38-38.76) 0.81 (0.41-1.58) 1.83 (−11.41 to 15.06)
+  notes: Survey-weighted logistic marginal predictions. Inference from reported 95% CI.
+  reported_stats:
+    prevalence_ratio: 0.81
+    ci:
+      low: 0.41
+      high: 1.58
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: non-Hispanic White
+    adjusted_for:
+    - label: sex
+    - label: age
+    - label: race and ethnicity
+    - label: education
+    - label: insurance
+    - label: urbanicity
+    time:
+      label: '2024'
+  claim_id: PMC13122494.c20
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: up-to-date lung cancer screening prevalence
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: 2024, non-Hispanic Asian
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table
+    quote: From 2022, no change in prevalence was observed among uninsured individuals, the oldest eligible age group, or
+      Hispanic ethnicity or non-Hispanic Asian or non-Hispanic Black individuals.
+  notes: Adjusted difference for ages 50–79 only. Separate weighted 2024 prevalence 19.78% (95% CI 7.38 to 38.76%). No clear
+    change, not evidence of equality.
+  reported_stats:
+    percentage_points: 1.83
+    ci:
+      low: -11.41
+      high: 15.06
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: 2022, non-Hispanic Asian
+    adjusted_for:
+    - label: sex
+    - label: age
+    - label: race and ethnicity
+    - label: education
+    - label: insurance
+    - label: urbanicity
+  claim_id: PMC13122494.c21
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: up-to-date lung cancer screening prevalence
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: non-Hispanic Black
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table
+    quote: Black 1146 (7.3) 23.98 (19.9-28.46) 0.90 (0.75-1.08) 3.59 (−1.79 to 8.98)
+  notes: Survey-weighted logistic marginal predictions. Inference from reported 95% CI.
+  reported_stats:
+    prevalence_ratio: 0.9
+    ci:
+      low: 0.75
+      high: 1.08
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: non-Hispanic White
+    adjusted_for:
+    - label: sex
+    - label: age
+    - label: race and ethnicity
+    - label: education
+    - label: insurance
+    - label: urbanicity
+    time:
+      label: '2024'
+  claim_id: PMC13122494.c22
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: up-to-date lung cancer screening prevalence
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: 2024, non-Hispanic Black
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table
+    quote: From 2022, no change in prevalence was observed among uninsured individuals, the oldest eligible age group, or
+      Hispanic ethnicity or non-Hispanic Asian or non-Hispanic Black individuals.
+  notes: Adjusted difference for ages 50–79 only. Separate weighted 2024 prevalence 23.98% (95% CI 19.9 to 28.46%). No clear
+    change, not evidence of equality.
+  reported_stats:
+    percentage_points: 3.59
+    ci:
+      low: -1.79
+      high: 8.98
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: 2022, non-Hispanic Black
+    adjusted_for:
+    - label: sex
+    - label: age
+    - label: race and ethnicity
+    - label: education
+    - label: insurance
+    - label: urbanicity
+  claim_id: PMC13122494.c23
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: up-to-date lung cancer screening prevalence
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: 2024, non-Hispanic White
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table
+    quote: White 22 649 (78.0) 25.03 (23.89-26.19) 1 [Reference] 6.17 (4.68-7.66)
+  notes: Adjusted difference for ages 50–79 only. Separate weighted 2024 prevalence 25.03% (95% CI 23.89 to 26.19%).
+  reported_stats:
+    percentage_points: 6.17
+    ci:
+      low: 4.68
+      high: 7.66
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: 2022, non-Hispanic White
+    adjusted_for:
+    - label: sex
+    - label: age
+    - label: race and ethnicity
+    - label: education
+    - label: insurance
+    - label: urbanicity
+  claim_id: PMC13122494.c24
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: up-to-date lung cancer screening prevalence
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: non-Hispanic other race
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table
+    quote: Other race 898 (4.2) 20.66 (15.52-26.60) 0.87 (0.67-1.14) 9.58 (4.05-15.12)
+  notes: Survey-weighted logistic marginal predictions. Inference from reported 95% CI.
+  reported_stats:
+    prevalence_ratio: 0.87
+    ci:
+      low: 0.67
+      high: 1.14
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: non-Hispanic White
+    adjusted_for:
+    - label: sex
+    - label: age
+    - label: race and ethnicity
+    - label: education
+    - label: insurance
+    - label: urbanicity
+    time:
+      label: '2024'
+  claim_id: PMC13122494.c25
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: up-to-date lung cancer screening prevalence
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: 2024, non-Hispanic other race
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table
+    quote: Other race 898 (4.2) 20.66 (15.52-26.60) 0.87 (0.67-1.14) 9.58 (4.05-15.12)
+  notes: Adjusted difference for ages 50–79 only. Separate weighted 2024 prevalence 20.66% (95% CI 15.52 to 26.6%).
+  reported_stats:
+    percentage_points: 9.58
+    ci:
+      low: 4.05
+      high: 15.12
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: 2022, non-Hispanic other race
+    adjusted_for:
+    - label: sex
+    - label: age
+    - label: race and ethnicity
+    - label: education
+    - label: insurance
+    - label: urbanicity
+  claim_id: PMC13122494.c26
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: up-to-date lung cancer screening prevalence
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Hispanic
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table
+    quote: Hispanic 726 (6.5) 20.85 (14.4-28.60) 0.97 (0.72-1.30) 3.50 (−4.69 to 11.68)
+  notes: Survey-weighted logistic marginal predictions. Inference from reported 95% CI.
+  reported_stats:
+    prevalence_ratio: 0.97
+    ci:
+      low: 0.72
+      high: 1.3
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: non-Hispanic White
+    adjusted_for:
+    - label: sex
+    - label: age
+    - label: race and ethnicity
+    - label: education
+    - label: insurance
+    - label: urbanicity
+    time:
+      label: '2024'
+  claim_id: PMC13122494.c27
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: up-to-date lung cancer screening prevalence
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: 2024, Hispanic
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table
+    quote: From 2022, no change in prevalence was observed among uninsured individuals, the oldest eligible age group, or
+      Hispanic ethnicity or non-Hispanic Asian or non-Hispanic Black individuals.
+  notes: Adjusted difference for ages 50–79 only. Separate weighted 2024 prevalence 20.85% (95% CI 14.4 to 28.6%). No clear
+    change, not evidence of equality.
+  reported_stats:
+    percentage_points: 3.5
+    ci:
+      low: -4.69
+      high: 11.68
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: 2022, Hispanic
+    adjusted_for:
+    - label: sex
+    - label: age
+    - label: race and ethnicity
+    - label: education
+    - label: insurance
+    - label: urbanicity
+  claim_id: PMC13122494.c28
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: up-to-date lung cancer screening prevalence
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: less than high school
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table
+    quote: <High school 2496 (15.2) 20.36 (17.69-23.24) 0.80 (0.68-0.95) 4.62 (1.20-8.04)
+  notes: Survey-weighted logistic marginal predictions. Inference from reported 95% CI.
+  reported_stats:
+    prevalence_ratio: 0.8
+    ci:
+      low: 0.68
+      high: 0.95
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: college graduate
+    adjusted_for:
+    - label: sex
+    - label: age
+    - label: race and ethnicity
+    - label: education
+    - label: insurance
+    - label: urbanicity
+    time:
+      label: '2024'
+  claim_id: PMC13122494.c29
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: up-to-date lung cancer screening prevalence
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: 2024, less than high school
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table
+    quote: <High school 2496 (15.2) 20.36 (17.69-23.24) 0.80 (0.68-0.95) 4.62 (1.20-8.04)
+  notes: Adjusted difference for ages 50–79 only. Separate weighted 2024 prevalence 20.36% (95% CI 17.69 to 23.24%).
+  reported_stats:
+    percentage_points: 4.62
+    ci:
+      low: 1.2
+      high: 8.04
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: 2022, less than high school
+    adjusted_for:
+    - label: sex
+    - label: age
+    - label: race and ethnicity
+    - label: education
+    - label: insurance
+    - label: urbanicity
+  claim_id: PMC13122494.c30
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: up-to-date lung cancer screening prevalence
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: high school or GED
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table
+    quote: High school or GED 9490 (33.9) 25.07 (23.23-26.98) 0.94 (0.83-1.06) 5.86 (3.46-8.27)
+  notes: Survey-weighted logistic marginal predictions. Inference from reported 95% CI.
+  reported_stats:
+    prevalence_ratio: 0.94
+    ci:
+      low: 0.83
+      high: 1.06
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: college graduate
+    adjusted_for:
+    - label: sex
+    - label: age
+    - label: race and ethnicity
+    - label: education
+    - label: insurance
+    - label: urbanicity
+    time:
+      label: '2024'
+  claim_id: PMC13122494.c31
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: up-to-date lung cancer screening prevalence
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: 2024, high school or GED
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table
+    quote: High school or GED 9490 (33.9) 25.07 (23.23-26.98) 0.94 (0.83-1.06) 5.86 (3.46-8.27)
+  notes: Adjusted difference for ages 50–79 only. Separate weighted 2024 prevalence 25.07% (95% CI 23.23 to 26.98%).
+  reported_stats:
+    percentage_points: 5.86
+    ci:
+      low: 3.46
+      high: 8.27
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: 2022, high school or GED
+    adjusted_for:
+    - label: sex
+    - label: age
+    - label: race and ethnicity
+    - label: education
+    - label: insurance
+    - label: urbanicity
+  claim_id: PMC13122494.c32
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: up-to-date lung cancer screening prevalence
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: some college
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table
+    quote: Some college 8831 (36.3) 24.69 (22.67-26.79) 0.91 (0.81-1.02) 5.84 (3.28-8.40)
+  notes: Survey-weighted logistic marginal predictions. Inference from reported 95% CI.
+  reported_stats:
+    prevalence_ratio: 0.91
+    ci:
+      low: 0.81
+      high: 1.02
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: college graduate
+    adjusted_for:
+    - label: sex
+    - label: age
+    - label: race and ethnicity
+    - label: education
+    - label: insurance
+    - label: urbanicity
+    time:
+      label: '2024'
+  claim_id: PMC13122494.c33
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: up-to-date lung cancer screening prevalence
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: 2024, some college
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table
+    quote: Some college 8831 (36.3) 24.69 (22.67-26.79) 0.91 (0.81-1.02) 5.84 (3.28-8.40)
+  notes: Adjusted difference for ages 50–79 only. Separate weighted 2024 prevalence 24.69% (95% CI 22.67 to 26.79%).
+  reported_stats:
+    percentage_points: 5.84
+    ci:
+      low: 3.28
+      high: 8.4
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: 2022, some college
+    adjusted_for:
+    - label: sex
+    - label: age
+    - label: race and ethnicity
+    - label: education
+    - label: insurance
+    - label: urbanicity
+  claim_id: PMC13122494.c34
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: up-to-date lung cancer screening prevalence
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: 2024, college graduate
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table
+    quote: College graduate 5287 (14.6) 26.98 (24.22-29.88) 1 [Reference] 8.56 (5.14-11.98)
+  notes: Adjusted difference for ages 50–79 only. Separate weighted 2024 prevalence 26.98% (95% CI 24.22 to 29.88%).
+  reported_stats:
+    percentage_points: 8.56
+    ci:
+      low: 5.14
+      high: 11.98
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: 2022, college graduate
+    adjusted_for:
+    - label: sex
+    - label: age
+    - label: race and ethnicity
+    - label: education
+    - label: insurance
+    - label: urbanicity
+  claim_id: PMC13122494.c35
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: up-to-date lung cancer screening prevalence
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: metropolitan county
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table
+    quote: Metropolitan county 16 479 (77.7) 24.69 (23.34-26.08) 1.07 (0.98-1.17) 5.74 (4.00-7.48)
+  notes: Survey-weighted logistic marginal predictions. Inference from reported 95% CI.
+  reported_stats:
+    prevalence_ratio: 1.07
+    ci:
+      low: 0.98
+      high: 1.17
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: nonmetropolitan county
+    adjusted_for:
+    - label: sex
+    - label: age
+    - label: race and ethnicity
+    - label: education
+    - label: insurance
+    - label: urbanicity
+    time:
+      label: '2024'
+  claim_id: PMC13122494.c36
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: up-to-date lung cancer screening prevalence
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: 2024, metropolitan county
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table
+    quote: Metropolitan county 16 479 (77.7) 24.69 (23.34-26.08) 1.07 (0.98-1.17) 5.74 (4.00-7.48)
+  notes: Adjusted difference for ages 50–79 only. Separate weighted 2024 prevalence 24.69% (95% CI 23.34 to 26.08%).
+  reported_stats:
+    percentage_points: 5.74
+    ci:
+      low: 4
+      high: 7.48
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: 2022, metropolitan county
+    adjusted_for:
+    - label: sex
+    - label: age
+    - label: race and ethnicity
+    - label: education
+    - label: insurance
+    - label: urbanicity
+  claim_id: PMC13122494.c37
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: up-to-date lung cancer screening prevalence
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: 2024, nonmetropolitan county
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table
+    quote: Nonmetropolitan county 9625 (22.3) 23.80 (21.96-25.71) 1 [Reference] 6.96 (4.70-9.22)
+  notes: Adjusted difference for ages 50–79 only. Separate weighted 2024 prevalence 23.8% (95% CI 21.96 to 25.71%).
+  reported_stats:
+    percentage_points: 6.96
+    ci:
+      low: 4.7
+      high: 9.22
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: 2022, nonmetropolitan county
+    adjusted_for:
+    - label: sex
+    - label: age
+    - label: race and ethnicity
+    - label: education
+    - label: insurance
+    - label: urbanicity
+  claim_id: PMC13122494.c38
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: up-to-date lung cancer screening prevalence
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: 2024, private insurance
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table
+    quote: Private 7159 (32.4) 18.98 (17.18-20.88) 1 [Reference] 4.64 (2.23-7.05)
+  notes: Adjusted difference for ages 50–79 only. Separate weighted 2024 prevalence 18.98% (95% CI 17.18 to 20.88%).
+  reported_stats:
+    percentage_points: 4.64
+    ci:
+      low: 2.23
+      high: 7.05
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: 2022, private insurance
+    adjusted_for:
+    - label: sex
+    - label: age
+    - label: race and ethnicity
+    - label: education
+    - label: insurance
+    - label: urbanicity
+  claim_id: PMC13122494.c39
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: up-to-date lung cancer screening prevalence
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Medicare
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table
+    quote: Compared with those with private insurance, UTD prevalence was significantly higher among individuals with military-related
+      coverage (aPR, 1.83; 95% CI, 1.52-2.20), Medicare (aPR, 1.28; 95% CI, 1.12-1.45), and Medicaid (aPR, 1.23; 95% CI, 1.04-1.46),
+      and significantly lower among those without insurance (aPR, 0.37; 95% CI, 0.21-0.64).
+  notes: Survey-weighted logistic marginal predictions. Inference from reported 95% CI.
+  reported_stats:
+    prevalence_ratio: 1.28
+    ci:
+      low: 1.12
+      high: 1.45
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: private insurance
+    adjusted_for:
+    - label: sex
+    - label: age
+    - label: race and ethnicity
+    - label: education
+    - label: insurance
+    - label: urbanicity
+    time:
+      label: '2024'
+  claim_id: PMC13122494.c40
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: up-to-date lung cancer screening prevalence
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: 2024, Medicare
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table
+    quote: Medicare 12 047 (40.1) 30.63 (28.79-32.52) 1.28 (1.12-1.45) 6.52 (4.04-9.00)
+  notes: Adjusted difference for ages 50–79 only. Separate weighted 2024 prevalence 30.63% (95% CI 28.79 to 32.52%).
+  reported_stats:
+    percentage_points: 6.52
+    ci:
+      low: 4.04
+      high: 9
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: 2022, Medicare
+    adjusted_for:
+    - label: sex
+    - label: age
+    - label: race and ethnicity
+    - label: education
+    - label: insurance
+    - label: urbanicity
+  claim_id: PMC13122494.c41
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: up-to-date lung cancer screening prevalence
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Medicaid
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table
+    quote: Compared with those with private insurance, UTD prevalence was significantly higher among individuals with military-related
+      coverage (aPR, 1.83; 95% CI, 1.52-2.20), Medicare (aPR, 1.28; 95% CI, 1.12-1.45), and Medicaid (aPR, 1.23; 95% CI, 1.04-1.46),
+      and significantly lower among those without insurance (aPR, 0.37; 95% CI, 0.21-0.64).
+  notes: Survey-weighted logistic marginal predictions. Inference from reported 95% CI.
+  reported_stats:
+    prevalence_ratio: 1.23
+    ci:
+      low: 1.04
+      high: 1.46
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: private insurance
+    adjusted_for:
+    - label: sex
+    - label: age
+    - label: race and ethnicity
+    - label: education
+    - label: insurance
+    - label: urbanicity
+    time:
+      label: '2024'
+  claim_id: PMC13122494.c42
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: up-to-date lung cancer screening prevalence
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: 2024, Medicaid
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table
+    quote: Medicaid 2589 (9.9) 23.64 (20.08-27.50) 1.23 (1.04-1.46) 6.76 (2.72-10.80)
+  notes: Adjusted difference for ages 50–79 only. Separate weighted 2024 prevalence 23.64% (95% CI 20.08 to 27.5%).
+  reported_stats:
+    percentage_points: 6.76
+    ci:
+      low: 2.72
+      high: 10.8
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: 2022, Medicaid
+    adjusted_for:
+    - label: sex
+    - label: age
+    - label: race and ethnicity
+    - label: education
+    - label: insurance
+    - label: urbanicity
+  claim_id: PMC13122494.c43
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: up-to-date lung cancer screening prevalence
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: military-related insurance
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table
+    quote: Compared with those with private insurance, UTD prevalence was significantly higher among individuals with military-related
+      coverage (aPR, 1.83; 95% CI, 1.52-2.20), Medicare (aPR, 1.28; 95% CI, 1.12-1.45), and Medicaid (aPR, 1.23; 95% CI, 1.04-1.46),
+      and significantly lower among those without insurance (aPR, 0.37; 95% CI, 0.21-0.64).
+  notes: Survey-weighted logistic marginal predictions. Inference from reported 95% CI.
+  reported_stats:
+    prevalence_ratio: 1.83
+    ci:
+      low: 1.52
+      high: 2.2
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: private insurance
+    adjusted_for:
+    - label: sex
+    - label: age
+    - label: race and ethnicity
+    - label: education
+    - label: insurance
+    - label: urbanicity
+    time:
+      label: '2024'
+  claim_id: PMC13122494.c44
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: up-to-date lung cancer screening prevalence
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: 2024, military-related insurance
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table
+    quote: UTD prevalence increased by 4.52 percentage points among adults aged 50 through 54 years, who were first made eligible
+      for screening in 2021, and by 15.69 percentage points among individuals with military-related insurance.
+  notes: Adjusted difference for ages 50–79 only. Separate weighted 2024 prevalence 39.05% (95% CI 33.54 to 44.77%).
+  reported_stats:
+    percentage_points: 15.69
+    ci:
+      low: 9.35
+      high: 22.04
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: 2022, military-related insurance
+    adjusted_for:
+    - label: sex
+    - label: age
+    - label: race and ethnicity
+    - label: education
+    - label: insurance
+    - label: urbanicity
+  claim_id: PMC13122494.c45
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: up-to-date lung cancer screening prevalence
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: other public insurance
+  direction: decrease
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table
+    quote: Other public 1574 (6.2) 15.90 (13.06-19.07) 0.82 (0.67-1.00) 1.46 (−2.62 to 5.54)
+  notes: Survey-weighted logistic marginal predictions. Rounded upper bound 1.00, significance uncertain.
+  reported_stats:
+    prevalence_ratio: 0.82
+    ci:
+      low: 0.67
+      high: 1.0
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: private insurance
+    adjusted_for:
+    - label: sex
+    - label: age
+    - label: race and ethnicity
+    - label: education
+    - label: insurance
+    - label: urbanicity
+    time:
+      label: '2024'
+  claim_id: PMC13122494.c46
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: up-to-date lung cancer screening prevalence
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: 2024, other public insurance
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table
+    quote: Other public 1574 (6.2) 15.90 (13.06-19.07) 0.82 (0.67-1.00) 1.46 (−2.62 to 5.54)
+  notes: Adjusted difference for ages 50–79 only. Separate weighted 2024 prevalence 15.9% (95% CI 13.06 to 19.07%). No clear
+    change, not evidence of equality.
+  reported_stats:
+    percentage_points: 1.46
+    ci:
+      low: -2.62
+      high: 5.54
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: 2022, other public insurance
+    adjusted_for:
+    - label: sex
+    - label: age
+    - label: race and ethnicity
+    - label: education
+    - label: insurance
+    - label: urbanicity
+  claim_id: PMC13122494.c47
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: up-to-date lung cancer screening prevalence
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: uninsured
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table
+    quote: Compared with those with private insurance, UTD prevalence was significantly higher among individuals with military-related
+      coverage (aPR, 1.83; 95% CI, 1.52-2.20), Medicare (aPR, 1.28; 95% CI, 1.12-1.45), and Medicaid (aPR, 1.23; 95% CI, 1.04-1.46),
+      and significantly lower among those without insurance (aPR, 0.37; 95% CI, 0.21-0.64).
+  notes: Survey-weighted logistic marginal predictions. Inference from reported 95% CI.
+  reported_stats:
+    prevalence_ratio: 0.37
+    ci:
+      low: 0.21
+      high: 0.64
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: private insurance
+    adjusted_for:
+    - label: sex
+    - label: age
+    - label: race and ethnicity
+    - label: education
+    - label: insurance
+    - label: urbanicity
+    time:
+      label: '2024'
+  claim_id: PMC13122494.c48
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: up-to-date lung cancer screening prevalence
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: 2024, uninsured
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table
+    quote: From 2022, no change in prevalence was observed among uninsured individuals, the oldest eligible age group, or
+      Hispanic ethnicity or non-Hispanic Asian or non-Hispanic Black individuals.
+  notes: Adjusted difference for ages 50–79 only. Separate weighted 2024 prevalence 6.07% (95% CI 3.01 to 10.73%). No clear
+    change, not evidence of equality.
+  reported_stats:
+    percentage_points: 2.35
+    ci:
+      low: -0.29
+      high: 5
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: 2022, uninsured
+    adjusted_for:
+    - label: sex
+    - label: age
+    - label: race and ethnicity
+    - label: education
+    - label: insurance
+    - label: urbanicity
+  claim_id: PMC13122494.c49
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: up-to-date lung cancer screening prevalence
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: state estimates in 2024
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure, panel A
+    quote: State-level UTD prevalence in 2024 ranged from 13.43% in South Dakota to 38.36% in Massachusetts, with the highest
+      prevalences clustered in the Northeast region (Figure).
+  notes: South Dakota lowest and Massachusetts highest. Northeast cluster visible in categorical map. Exact values from text.
+  reported_stats:
+    minimum_percent: 13.43
+    maximum_percent: 38.36
+  claim_id: PMC13122494.c50
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: significant adjusted change in up-to-date screening since 2022
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: US states reporting comparable survey data
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure, panel B
+    quote: Twenty-one states had significant increases since 2022, spread evenly across regions. No state had significant
+      declines.
+  notes: Ages 50–79. Forest plot shows gains in five Western, five Midwestern, six Southern and five Northeastern states.
+    Whiskers are 95% CIs. No individual point estimates inferred from dot positions.
+  reported_stats:
+    significant_increases: 21
+    significant_decreases: 0
+  claim_id: PMC13122494.c51
+  context_id: c1
+discrepancies:
+- discrepancy_id: PMC13122494.d01
+  kind: within_paper
+  statements:
+  - locator:
+      section: Methods
+    quote: We calculated UTD screening prevalence in 2024 (self-report of computed tomography to "scan or check for lung cancer"
+      within the past year) among eligible individuals who (1) were aged 50 to 80 years, (2) were current smokers or have
+      quit within 15 years, and (3) had a smoking history of 20 or more pack-years (eMethods in the Supplement 1).
+  - locator:
+      section: Results
+      figure_or_table: Table
+    read_from_figure: true
+    quote: The six age bands end at 75–79 and account for all 26,104 complete cases. No separate value for age 80.
+  claim_ids:
+  - PMC13122494.c02

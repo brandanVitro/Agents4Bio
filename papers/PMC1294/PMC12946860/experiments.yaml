@@ -1,0 +1,55 @@
+schema_version: '0.4'
+paper_id: PMC12946860
+models: []
+contexts:
+- context_id: c1
+  taxon: NCBITaxon:9606
+  model_system: human_in_vivo
+  anatomy:
+  - kind: anatomy
+    label: lung
+    id: UBERON:0002048
+  cell_type: []
+  sex: female
+  age_or_stage: 54–74 years at invitation
+  strain_or_population: Stockholm PLUS, single-centre single-arm screening pilot. Random invitations, 2022–2024.
+    At least 15 pack-years with duration and intensity criteria and a ten-year cessation window. Boundary wording
+    differs between questionnaire and Methods. No annual rescreening.
+experiments:
+- experiment_id: e1
+  locator: Table 1 and Figure 1, web eligibility questionnaire.
+  assay: OBI:0003725
+  design: prospective_cohort
+  context_id: c1
+  reported_n: 34580
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+- experiment_id: e2
+  locator: Tables 2–4 and Figure 1. Baseline low-dose CT, two readers with AI available, intermediate findings followed
+    at 6–12 months, censoring April 1, 2025.
+  assay: OBI:0002986
+  design: prospective_cohort
+  context_id: c1
+  reported_n: 990
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: e3
+  locator: Table 4. Screen-positive cases with lung cancer including carcinoid by censoring.
+  assay: UNRESOLVED:clinical record review
+  design: prospective_cohort
+  context_id: c1
+  reported_n: 15
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: e4
+  locator: Baseline AI triage versus reader classification by maximum diameter, ignoring prior benign diagnoses.
+  assay: OBI:0002986
+  design: prospective_cohort
+  context_id: c1
+  reported_n: 990
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
