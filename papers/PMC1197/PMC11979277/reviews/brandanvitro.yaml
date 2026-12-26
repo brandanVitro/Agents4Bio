@@ -1,0 +1,94 @@
+schema_version: review-0.1
+paper_id: PMC11979277
+claims_sha256: 61662ce5e7af655c12c91c725feb98490c92f433a5a3b2033cedd951a8b1e818
+claims_content_sha256: 4875bb6f5a5f32adb1969c47d2a9dd4d2c999fa3f2fe6739e67c7d8d62f26c5e
+experiments_sha256: 3d4ac15ee235a5fc9ed98e8309cab2a0299423f872882a1374f5ed86ac1f43e2
+provenance:
+  reviewer: brandanVitro
+  reviewer_id: 207126911
+  model: gpt-6.3-astra
+  reviewed_at: '2026-12-26'
+verdicts:
+- claim_id: PMC11979277.c79
+  verdict: agrees
+  where: Results, Figure 3F
+  quote: It is worth noting that the DPS also performed well on disease-specific survival, progression-free survival,
+    and disease-free survival (all p-values < 0.05, Figure 3F ).
+  note: TCGA disease-specific survival is lower for high DPS, log-rank P = 0.0022.
+- claim_id: PMC11979277.c44
+  verdict: agrees
+  where: Results, Figure 6C
+  quote: Then, we utilized the CIBERSORT algorithm to evaluate the infiltrating degrees of 22 kinds of leukocytes.
+    Agreeing with our previous results, immune cells such as naïve B cells, CD8+ T cells, CD4+ memory resting T
+    cells, monocytes, and M1 macrophages were significantly lower in the H-DPS groups compared to the L-DPS group
+    ( Figure 6C ; Supplementary Table S9 ).
+  note: The CD8 estimate is lower in the high group. The panel and narrative agree despite the supplement numbering.
+- claim_id: PMC11979277.c77
+  verdict: agrees
+  where: Results, Figure 3E
+  quote: To validate the risk stratification capability of the DPS on OS, we introduced three external PDAC cohorts
+    including TCGA-PAAD, ICGC-CA, and ICGC-AU. As expected, the DPS successfully discriminated patients with favorable
+    and poor survival (all p-values < 0.05, Figure 3E ).
+  note: ICGC-CA has 121 high and 65 low at entry, with worse OS in the high group and P < 0.0001.
+- claim_id: PMC11979277.c97
+  verdict: conflicts
+  where: Results, Figure 8B
+  quote: Then, the DPS of each patient was calculated using the established formula above. We observed a significant
+    positive correlation between the DPS and the expression levels of the two myCAF markers and no obvious relationship
+    between DPS and the two iCAF markers ( Figure 8B ), agreeing with the hypothesis that myCAFs instead of iCAFs
+    play a crucial role in fostering the development of pancreatic tumor cells.
+  note: The direction field says decrease. COL10A1 increases with score in the fitted plot and Pearson R is positive
+    at 0.48.
+- claim_id: PMC11979277.c58
+  verdict: agrees
+  where: Results, Figure 6H
+  quote: Signaling patterns between myCAFs and cancer cells showed that myCAFs were the predominant signal senders
+    and ductal2 tumor cells manifested as a primary signal receiver ( Figure 6H ).
+  note: The incoming signaling panel supports the reported prediction for ductal2.
+- claim_id: PMC11979277.c84
+  verdict: agrees
+  where: Results, Figure 4B
+  quote: Multivariate Cox regression analysis of the DPS and clinicopathological characteristics based on the CPTAC-PDAC
+    cohort revealed that the DPS stood out as the sole independent risk factor for the OS (p-value = 0.008, Figure
+    4B ).
+  note: In the PDF the adjusted estimate reads 2.92, compatible with the approximation. Only the score is significant
+    in the displayed seven-variable model.
+- claim_id: PMC11979277.c51
+  verdict: agrees
+  where: Results, Supplementary Figure S4B
+  quote: Utilizing the scissor algorithm with a binomial model, we identified 1,985 H-DPS-associated cells and 2,804
+    L-DPS-related cells ( Figure 6D ). Expression analysis demonstrated higher expression of the eight genes constituting
+    the disulfidptosis-related prognostic model in the H-DPS-associated cells compared to the L-DPS-related cells
+    ( Supplementary Figure S4B ), affirming the accuracy of the screened DPS-related cells.
+  note: Average expression is higher across all eight rows in H-DPS, without individual significance tests here.
+- claim_id: PMC11979277.c02
+  verdict: agrees
+  where: Results, Figure 2E
+  quote: Consequently, 3.29% (350/10,643) of tumor cells with a relatively high disulfidptosis-promoting score,
+    low disulfidptosis-suppressing score, and SLC7A11 expression were identified as more likely to undergo or be
+    experiencing disulfidptosis ( Figure 2E ).
+  note: The numerator and denominator are transcript-defined cells.
+- claim_id: PMC11979277.c63
+  verdict: agrees
+  where: Results, Figure 8A
+  quote: Hence, we collected a total of 20 pairs of PDAC samples and adjacent normal tissues from Shanghai East
+    Hospital Biobank. The expression of eight genes in the signature, two myCAF markers (ACTA2 and COL10A1), and
+    two iCAF markers (APOD and PTGDS) were determined by qRT-PCR. As a result, compared to the adjacent normal tissues,
+    the expression levels of genes that constitute the disulfidptosis-related signature were significantly higher
+    in PDAC samples ( Figure 8A , all P < 0.05).
+  note: The tumor signal is higher in the paired comparison. The panel gives a stronger threshold than the general
+    text.
+- claim_id: PMC11979277.c70
+  verdict: agrees
+  where: Results, Figure 8B
+  quote: Then, the DPS of each patient was calculated using the established formula above. We observed a significant
+    positive correlation between the DPS and the expression levels of the two myCAF markers and no obvious relationship
+    between DPS and the two iCAF markers ( Figure 8B ), agreeing with the hypothesis that myCAFs instead of iCAFs
+    play a crucial role in fostering the development of pancreatic tumor cells.
+  note: The COL10A1 plot shows R = 0.48 with P < 0.05 and a positive slope.
+- claim_id: PMC11979277.c81
+  verdict: agrees
+  where: Results, Figure 3F
+  quote: It is worth noting that the DPS also performed well on disease-specific survival, progression-free survival,
+    and disease-free survival (all p-values < 0.05, Figure 3F ).
+  note: ICGC-CA DFS is shorter at high DPS, P < 0.0001, with 88 versus 66 initially at risk.

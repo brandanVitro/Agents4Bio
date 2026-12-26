@@ -1,0 +1,90 @@
+schema_version: review-0.1
+paper_id: PMC6382451
+claims_sha256: dc5d734ac9728fda800d4ff1d2048281c67d4cefe1bcf17828242ee3d80a9ae0
+claims_content_sha256: d83b39193ad2e4a274f47cd6da1b1d1c25441ea6c09836c3fbcff24a24102953
+experiments_sha256: 038bd28605f1925ad8c39dd10cb11c8d81ecd29a06b2025354ca61d1d64d4a28
+provenance:
+  reviewer: brandanVitro
+  reviewer_id: 207126911
+  model: gpt-6.3-astra
+  reviewed_at: '2026-12-26'
+verdicts:
+- claim_id: PMC6382451.c04
+  verdict: conflicts
+  where: Results, family examination and Table 2
+  quote: In this family, among 14 members, four individuals were reported with FAP. Proband (III‐1) has been suffering
+    from FAP, and another three individuals died due to CRC (I‐2, II‐2, and II‐3; Figure 1). Another 10 individuals
+    are unaffected.
+  note: The pedigree count is supported, but a documented sequence from classic FAP to colorectal cancer in all
+    four is not. Table 2 has no onset ages for the three deceased relatives and lists only intestinal cancer for
+    I-2. The proband presented with both conditions.
+- claim_id: PMC6382451.c07
+  verdict: agrees
+  where: Results, Figure 4b
+  quote: 'Pathology of the proband (III‐1): (a) The pathology showed moderately differentiated adenocarcinoma. (b)
+    Chronic mucosal inflammation'
+  note: The caption identifies the proband and reports the mucosal finding despite the inconsistent earlier label.
+- claim_id: PMC6382451.c05
+  verdict: agrees
+  where: Results, Figure 3a–c
+  quote: 'Colonoscopy of the proband (III‐1): (a) The colonoscopy showed about a thousand polyps and local bulge
+    type tumor in the colon; the maximum diameter was about 3 cm. The center of the tumor showed ulcer, considered
+    familial adenomatous polyposis and carcinogenesis. (b) Normal Colon from unaffected individual (II‐5). (c) After
+    total colorectal resection, the colon showed about a thousand polyps. The maximum diameter was about 3 cm hard'
+  note: This is a clinical comparison of two relatives. The approximate burden and size come from the written descriptions.
+- claim_id: PMC6382451.c03
+  verdict: different_form
+  where: Discussion, predicted APC truncation
+  quote: Here, we identified a heterozygous novel mutation [c.3992_3993insA; p.Thr1332Asnfs*10] in exon 16 of the
+    APC gene in the proband (III‐1) in this three generation Chinese family (Figure 5). This heterozygous novel
+    insertion of APC gene leads to frameshift by a premature stop codon which finally results in the formation of
+    a truncated APC protein of 1,342 amino acids, almost half a length compared with the wild type APC protein consisting
+    of 2,417 amino acid. Therefore, this mutation is a loss‐of‐function mutation causing disease following the haploinsufficiency.
+  note: The paper makes the direction explicit as shortening to 1342 residues. The interpretation and notes capture
+    this despite an unspecified direction field, and both original-length values are indeed printed.
+- claim_id: PMC6382451.c01
+  verdict: agrees
+  where: Methods, Table 1 and Figure 1
+  quote: Raw reads (mapped to hg19) 9,149,918 Raw data yield (Mb) 823.49 Reads mapped to target region 5,820,840;
+    63.62% Reads mapped to flanked 100 bp region 6,064,484; 66.28% Data mapped to target region (Mb) 457.79; 55.59%
+    Data mapped to flanked 100 bp region (Mb) 476.72; 57.89% Length of target region 838,543 Length of flanked 100
+    bp region 993,609 Number of covered bases on target region 830,733 Coverage of target region 99.07% Number of
+    covered bases on flanked 100 bp region 983,414 Coverage of flanked 100 bp region 98.97% Average sequencing depth
+    of target region 545.94 Average sequencing depth of flanked 100 bp region 479.79
+  note: All listed performance values match the table including the target and flanking depth and coverage series.
+    Separate prose figures differ as acknowledged. This is sample quality reporting, with no diagnostic validation
+    cohort.
+- claim_id: PMC6382451.c02
+  verdict: agrees
+  where: Results, variant characterization and Figure 5
+  quote: A novel heterozygous germline insertion; [c.3992_3993insA; p.Thr1332Asnfs*10] in exon 16 of APC gene [NCBI
+    Reference sequence NM_000038.3] in the proband (III‐1) was identified. Sanger sequencing confirmed that this
+    mutation is cosegregated well with the FAP phenotype among all the affected family members but not found in
+    unaffected family members as well as in the normal control (Figure 4).
+  note: The authors assert segregation and absence in unaffected relatives and controls. The traces are illustrative
+    and only one genotype is explicitly filled in Table 2, as the entry notes.
+- claim_id: PMC6382451.c09
+  verdict: conflicts
+  where: Results, variant characterization and Figure 5
+  quote: A novel heterozygous germline insertion; [c.3992_3993insA; p.Thr1332Asnfs*10] in exon 16 of APC gene [NCBI
+    Reference sequence NM_000038.3] in the proband (III‐1) was identified. Sanger sequencing confirmed that this
+    mutation is cosegregated well with the FAP phenotype among all the affected family members but not found in
+    unaffected family members as well as in the normal control (Figure 4).
+  note: The reported insertion is present in affected relatives and absent in the unaffected comparators, opposite
+    to a decrease in the affected group.
+- claim_id: PMC6382451.c06
+  verdict: agrees
+  where: Results, Figure 4a
+  quote: 'Pathology of the proband (III‐1): (a) The pathology showed moderately differentiated adenocarcinoma.'
+  note: The caption identifies III-1 and the grade. The pathology text and account of resection agree on the diagnosis.
+- claim_id: PMC6382451.c08
+  verdict: different_form
+  where: Results, colonoscopy and Figure 3
+  quote: The colonoscopy of the proband (III‐1) showed that approximately 1,000 polyps and local bulge type tumor
+    in the colon, the maximum diameter was about 3 cm (Figure 2a). The center of the tumor showed ulcer and considered
+    FAP and carcinogenesis (Figure 2a). The colonoscopy of the unaffected individual (II‐5) showed no abnormality
+    (Figure 2b). After total colorectal resection, the colon showed about a thousand polyps. The maximum diameter
+    was about 3 cm, hard (Figure 2c).
+  overclaim: true
+  note: A roughly 3 cm tumor is described in the proband. The other relative had a normal examination, so this is
+    a contrast in lesion presence. There is no second tumor size for a size comparison.
