@@ -1,0 +1,108 @@
+schema_version: review-0.1
+paper_id: PMC11559054
+claims_sha256: 3b05679d71fb00bdc1e776fe5f96257543252fd5cfebb044a8ec5b0f013415d4
+claims_content_sha256: 28ed2593dc15205f68b34fd54617a9f6e97d1ab747ca1bbe7914718f2511fcf2
+experiments_sha256: ff9a8fe49c3e05a9dbe1ba2eb8f41a743129fe31b91c53180e6317b0b1fc303d
+provenance:
+  reviewer: brandanVitro
+  reviewer_id: 207126911
+  model: gpt-6.3-astra
+  reviewed_at: '2026-12-26'
+verdicts:
+- claim_id: PMC11559054.c07
+  verdict: agrees
+  where: KM Plotter, Figure 1G and Supplemental Table 1
+  quote: carnitine palmitoyltransferase 1A (CPT1A), phytanoyl-CoA 2-hydroxylase (PHYH),
+    translocase of inner mitochondrial membrane 9 (TIMM9), cytochrome c oxidase subunit
+    7A2 (COX7A2), cytochrome c oxidase copper chaperone (COX11), cytochrome B5 reductase
+    3 (CYB5R3) and voltage dependent anion channel 2 (VDAC2) were significantly associated
+    with poor OS in AML patients (log-rank P value < 0.05 and FDR = 1%)
+  note: In the 734-patient screen the high CPT1A curve lies below low expression.
+    HR 1.36 (1.20–1.53), log-rank P=4.2e−7 with optimized cutoff and 120-month limit.
+    The 1% FDR refers to the screen.
+- claim_id: PMC11559054.c40
+  verdict: agrees
+  where: BeatAML, Table 2
+  quote: NDUFA6 1.26 (1.01-1.58) 0.04
+  note: NDUFA6 associates with shorter survival, HR 1.26 with bounds 1.01–1.58 and
+    log-rank P=.04 at an optimized cutoff over 120 months. Interval level is not explicitly
+    printed here.
+- claim_id: PMC11559054.c52
+  verdict: agrees
+  where: BeatAML, Supplementary Figure S1C
+  quote: The AUC values of SDHA were 0.58, 0.56 and 0.56 whereas those of SLC25A12
+    were 0.50, 0.49 and 0.55 at 12,24 and 48 months respectively (Figure.S1B-C).
+  note: The red 12-month ROC for SLC25A12 has AUC .50, indicating chance-level discrimination.
+    No significance shown.
+- claim_id: PMC11559054.c135
+  verdict: agrees
+  where: DepMap analysis, Figure 7D
+  quote: Notably, OCIAML2 and OCIAML3 AML cell lines were preferentially responsive
+    to the genetic ablation of GPX4.
+  note: The two named human AML cell lines have the most negative GPX4 Chronos scores,
+    approximately −2.7 and −2.4. Descriptive comparison only. No formal subgroup test
+    or causal mutation inference.
+- claim_id: PMC11559054.c33
+  verdict: agrees
+  where: GEPIA, Figure 1H
+  quote: GEPIA survival analysis confirmed that increased expression of NDUFA6, NDUFC1,
+    SDHA, CYB5A, SLC25A12, ETFB and CPT1A significantly correlated with shorter OS
+    of AML patients (Fig.
+  note: For NDUFC1 the median-split GEPIA hazard ratio is above one, log-rank P=.012.
+    This differs from the optimized KM Plotter analysis in panel B.
+- claim_id: PMC11559054.c48
+  verdict: agrees
+  where: BeatAML, Supplementary Figure S1A
+  quote: In addition, time-dependent ROC and area under time dependent ROC curve (AUC)
+    analysis revealed that the AUC values of NDUFA6 were 0.56, 0.54 and 0.72 at 12,
+    48 and 100 months respectively (Figure.S1A).
+  note: The dotted 100-month NDUFA6 curve is labeled .72. This is a time-dependent
+    AUC with no uncertainty estimates.
+- claim_id: PMC11559054.c98
+  verdict: agrees
+  where: Mutation frequencies, Figure 4A
+  quote: Intriguingly, NPM1 and serine/arginine-rich splicing factor 2 (SRSF2) mutations
+    were higher in SDHAlow and CPT1Alow AML cohorts respectively (Fig.
+  note: The high SDHA group has fewer NPM1 mutations, about 19% versus 53% using the
+    extreme expression groups. The graph adds adjusted P≤.05 via a star.
+- claim_id: PMC11559054.c128
+  verdict: agrees
+  where: GO enrichment, Figure 5E
+  quote: GO enrichment analysis of CPT1A co-expressed genes revealed the enrichment
+    of BP as positive regulation of protein localization to chromosome, telomeric
+    region, nucleosome disassembly, tRNA aminoacylation for protein translation, regulation
+    of nucleotide-excision repair, regulation of mitotic metaphase/anaphase transition
+    and chromatin organization (Fig.
+  note: Regulation of nucleotide-excision repair is present in the CPT1A list, plotted
+    P=2.40e−7. Spearman and adjusted P thresholds select input genes.
+- claim_id: PMC11559054.c106
+  verdict: agrees
+  where: GO enrichment, Figure 5A
+  quote: Gene Ontology (GO) enrichment analysis of NDUFA6 co-expressing genes showed
+    the enrichment of distinct biological processes (BP) as mitochondrial ATP synthesis
+    coupled electron transport, cellular respiration, oxidative phosphorylation, positive
+    regulation of cell migration by vascular endothelial growth factor signalling
+    pathway, positive regulation of vascular endothelial growth factor signalling
+    pathway and mitochondrial respirasome assembly (Fig.
+  note: The VEGF signaling term for positive regulation of cell migration appears
+    with plotted P=.00419. This reports term enrichment among selected coexpressed
+    genes.
+- claim_id: PMC11559054.c111
+  verdict: agrees
+  where: GO enrichment, Figure 5B
+  quote: GO BP analysis of SDHA co-expressing genes highlighted the enrichment of
+    isoleucine metabolic process, purine nucleibase biosynthetic process, ketone body
+    metabolic process and positive regulation of protein sumoylation (Fig.
+  note: Ketone body metabolism is among the SDHA terms, plotted P=.0018. The adjusted
+    threshold describes input selection.
+- claim_id: PMC11559054.cda6d
+  verdict: conflicts
+  where: KM Plotter, Figure 1F and Supplemental Table 1
+  quote: electron transfer flavoprotein subunit beta (ETFB), carnitine palmitoyltransferase
+    1A (CPT1A), phytanoyl-CoA 2-hydroxylase (PHYH), translocase of inner mitochondrial
+    membrane 9 (TIMM9), cytochrome c oxidase subunit 7A2 (COX7A2), cytochrome c oxidase
+    copper chaperone (COX11), cytochrome B5 reductase 3 (CYB5R3) and voltage dependent
+    anion channel 2 (VDAC2) were significantly associated with poor OS in AML patients
+    (log-rank P value < 0.05 and FDR = 1%)
+  note: High ETFB expression is linked to decreased survival. The high curve lies
+    below the low curve and the death HR is 1.43 (1.26–1.62), log-rank P=4.2e−8.
