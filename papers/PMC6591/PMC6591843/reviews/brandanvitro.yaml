@@ -1,0 +1,94 @@
+schema_version: review-0.1
+paper_id: PMC6591843
+claims_sha256: 7a5dd5c62fb23b2aa183a831e033da7e9bd301655699648a528789fdd23a9c07
+claims_content_sha256: fd778f3bd37256f674b94e227fd6994db641c8a5f49f3618ffb164eeaea1f506
+experiments_sha256: 4fdbd0e12ea201b3b675e58da026b5e2ee75722f3f37310684f94a0f6d956205
+provenance:
+  reviewer: brandanVitro
+  reviewer_id: 207126911
+  model: gpt-6.3-astra
+  reviewed_at: '2026-12-26'
+verdicts:
+- claim_id: PMC6591843.c65
+  verdict: conflicts
+  where: Results, Table 1 univariate expression row and Figure 4a
+  quote: With a median follow-up time of 88.1 months, the AML patients with higher HOXB-AS3 expressions had shorter
+    OS and RFS than those with lower HOXB-AS3 expressions (Fig. 4a and b; median OS, 17.7 months versus not reached,
+    P value < 0.0001; median RFS, 12.9 months versus not reached, P value 0.0070, respectively).
+  note: The univariate HR 2.3003 (1.5530–3.4072) applies to death. The higher expression group has shorter survival,
+    so an increase in survival contradicts the outcome direction.
+- claim_id: PMC6591843.c23
+  verdict: different_form
+  where: Results, Supplementary Figure S9
+  quote: 'We validated a set of HOXB-AS3 regulated genes by RT-qPCR and confirmed that several genes involved in
+    the cell cycle progression (CDK1, CCNB2, and CDC25A), DNA replication (PCNA), and assembly of pre-replicative
+    complex (CDC6, MCM4, MCM6) were indeed downregulated when HOXB-AS3 was knocked down (Fig. 3d). Conversely, these
+    genes were upregulated when HOXB-AS3 was overexpressed (Additional file 1: Figure S9).'
+  note: TF-1 MCM6 expression increases versus control. The supplementary comparison is starred and its caption explicitly
+    defines P below 0.05, information absent from the qualitative entry.
+- claim_id: PMC6591843.c32
+  verdict: agrees
+  where: Results, Figure 3e
+  quote: Our analysis demonstrated that the majority of HOXB-AS3 was located at the cytoplasm, different from the
+    nuclear-residing MALAT1 and NEAT1 (Fig. 3e) [44, 45].
+  note: The OCI/AML3 fraction plot shows NEAT1 predominantly in the nucleus.
+- claim_id: PMC6591843.c26
+  verdict: agrees
+  where: Results, Figure 3b–c and Supplementary Figure S4
+  quote: 'Instead, we identified 147 genes and 790 transcript clusters differentially expressed when HOXB-AS3 was
+    knocked down in OCI/AML3 cells (Fig. 3b; the criteria were that the fold change of average log2-transformed
+    gene expressions was more than 1.5, and that ANOVA P value was less than 0.05. The analysis was computed by
+    BRB array tool.). GSEA analysis revealed that these differentially expressed genes were involved in several
+    pathways associated with cell cycle progression and DNA replication (Fig. 3c and Additional file 1: Figure S4).'
+  note: The affected gene set implicates cell cycle progression. Specific KEGG and Reactome sets have individual
+    GSEA statistics, with no single combined test for this broad descriptor.
+- claim_id: PMC6591843.c37
+  verdict: agrees
+  where: Results, Figure 4a
+  quote: With a median follow-up time of 88.1 months, the AML patients with higher HOXB-AS3 expressions had shorter
+    OS and RFS than those with lower HOXB-AS3 expressions (Fig. 4a and b; median OS, 17.7 months versus not reached,
+    P value < 0.0001; median RFS, 12.9 months versus not reached, P value 0.0070, respectively).
+  note: 193 NTUH cases. Higher vs lower expression gave median 17.7 months vs unreached. Plot HR 2.2729 (1.5351–3.3655),
+    distinct from the Cox table.
+- claim_id: PMC6591843.c14
+  verdict: different_form
+  where: Results, Figure 3d and legend
+  quote: We validated a set of HOXB-AS3 regulated genes by RT-qPCR and confirmed that several genes involved in
+    the cell cycle progression (CDK1, CCNB2, and CDC25A), DNA replication (PCNA), and assembly of pre-replicative
+    complex (CDC6, MCM4, MCM6) were indeed downregulated when HOXB-AS3 was knocked down (Fig. 3d).
+  note: Both OCI/AML3 CDC6 bars fall relative to control. Each comparison carries a star defined as P below 0.05,
+    so the significance is available in the figure.
+- claim_id: PMC6591843.c62
+  verdict: agrees
+  where: Table 2, IPSS row
+  quote: IPSS 3.4616 1.9730 to 6.0735 < 0.0001* 2.5755 1.4292 to 4.6412 0.0016*
+  note: The univariate MDS estimate 3.4616 (1.9730–6.0735) with P below .0001 implies worse survival, separately
+    from the adjusted model.
+- claim_id: PMC6591843.c38
+  verdict: agrees
+  where: Results, Figure 4b
+  quote: With a median follow-up time of 88.1 months, the AML patients with higher HOXB-AS3 expressions had shorter
+    OS and RFS than those with lower HOXB-AS3 expressions (Fig. 4a and b; median OS, 17.7 months versus not reached,
+    P value < 0.0001; median RFS, 12.9 months versus not reached, P value 0.0070, respectively).
+  note: 154 patients in remission. Median 12.9 months versus unreached, HR 1.8061 (1.1597–2.8126), P .007. Relapse
+    and death count as events.
+- claim_id: PMC6591843.c02
+  verdict: agrees
+  where: Results, noncoding assessment
+  quote: By using PhyloCSF pipeline, HOXB-AS3 is predicted to be a noncoding RNA (Fig. 1c), and the coding probability
+    is low (0.126) by Coding Potential Assessment Tool (CPAT) [41].
+  note: 0.126 is the CPAT estimate. The separate Figure 1c tracks concern PhyloCSF.
+- claim_id: PMC6591843.c40
+  verdict: different_form
+  where: Results, Supplementary Figure S13a
+  quote: 'We further analyzed the patients with AML other than acute promyelocytic leukemia (non-APL), and stratified
+    them according to the median expression of HOXB-AS3 (Additional file 1: Figure S12). Patients with higher HOXB-AS3
+    expression still had shorter OS than those with lower HOXB-AS3 expression (Additional file 1: Figure S13a).'
+  note: Non-APL subset split 87 per arm. Survival is shorter at higher expression as stated, with medians 19.13
+    vs 109.7 months and a reported P of .0045 in the supplement.
+- claim_id: PMC6591843.c54
+  verdict: agrees
+  where: Abstract and Figure 5b
+  quote: In MDS, patients with higher HOXB-AS3 expression also had adverse prognosis compared with those with lower
+    HOXB-AS3 expression (median OS, 14.6 months versus 42.4 months, P = 0.0018).
+  note: Training cohort highest group (39) versus remaining 118. Median 14.6 vs 42.4 months with P .0018.

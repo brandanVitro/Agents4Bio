@@ -1,0 +1,87 @@
+schema_version: review-0.1
+paper_id: PMC13685402
+claims_sha256: 4e4b236cac4d720d33db6eaba0378c23bcba17a5b03633b457551f2c7256dd5b
+claims_content_sha256: 9add8dfac834ef9d356b3b56a40f6e9f304982d2c996328f0bc074946ec157a0
+experiments_sha256: 30401b14f17dff7f45430a592d6d916d2c18b53fed80f49ac9e0a9b98d9771b3
+provenance:
+  reviewer: brandanVitro
+  reviewer_id: 207126911
+  model: gpt-6.3-astra
+  reviewed_at: '2026-12-26'
+verdicts:
+- claim_id: PMC13685402.c44
+  verdict: agrees
+  where: Results and Figure 5C, RPMI-8226
+  quote: Consistent with the temporal hypusination response, RPMI‐8226 cells displayed minimal UPR activation upon
+    GC7 treatment, with a modest increase of CHOP protein levels at 24 h of GC7 treatment.
+  note: A modest CHOP increase is described and visible at 24 hours relative to baseline. Representative blot, no
+    statistical annotation.
+- claim_id: PMC13685402.c06
+  verdict: different_form
+  where: Results and Supplementary Figure S2B
+  quote: Notably, a second CRISPR‐Cas9 screen performed in thapsigargin‐treated JeKo‐1 cells, also showed enrichment
+    of EIF5A KO cells in the treatment arm (Fig. S2A,B), although not statistically significant.
+  note: The authors describe enrichment in JeKo-1 that did not meet significance. The null captures the test result
+    but loses the stated trend and does not establish no effect.
+- claim_id: PMC13685402.c45
+  verdict: agrees
+  where: Results and Figure 5C, LP-1
+  quote: In contrast, LP‐1 cells showed a strong upregulation of CHOP at both 24 and 48 h and a slight increase
+    in ATF4 at 24 h.
+  note: CHOP bands are stronger at both time points than baseline. The panel is a representative blot.
+- claim_id: PMC13685402.c51
+  verdict: agrees
+  where: Results and Figure 5F
+  quote: Thapsigargin specifically reduced eIF5A hypusination in RPMI‐8226 cells, whereas bortezomib did not have
+    an effect (Fig. 5F,G).
+  note: The hypusinated to total protein ratio falls across the plotted series in RPMI-8226. The separate LP-1 panel
+    does not show the same pattern.
+- claim_id: PMC13685402.c02
+  verdict: agrees
+  where: Results and Figure 1C
+  quote: We looked for gRNAs that were enriched in the treated sample in order to find gene KOs that result in enhanced
+    survival or proliferation under thapsigargin treatment (Fig. 1C). Among the top hits were XBP1, ERN1 (IRE1),
+    CALR (calreticulin), and EIF5A (eIF5A).
+  note: XBP1 is on the positive side and marked among enriched hits at the stated threshold. This measures guide
+    representation, a proxy for relative fitness.
+- claim_id: PMC13685402.c61
+  verdict: different_form
+  where: Results and Figure 6D, DHPS
+  quote: Thapsigargin treatment did not reduce transcription of DHPS and DOHH (Fig. 6D) in mock cells, though it
+    did lower transcription in EIF5A KO cells.
+  note: The plotted P=.0893 bracket indeed joins the two treated groups, comparing genotypes. That contrast differs
+    from the treatment effect within knockout cells described in the prose. It does not establish the significance
+    of the within-genotype change.
+- claim_id: PMC13685402.c60
+  verdict: agrees
+  where: Results and Figure 6D, DOHH
+  quote: Thapsigargin treatment did not reduce transcription of DHPS and DOHH (Fig. 6D) in mock cells, though it
+    did lower transcription in EIF5A KO cells.
+  note: The one-star bracket compares the two knockout bars. The treated group has lower RNA expression.
+- claim_id: PMC13685402.c15
+  verdict: agrees
+  where: Results and Figure 2B
+  quote: When EIF5A KO cells were mixed with WT cells, EIF5A KO cells were outcompeted under basal culture conditions
+    in all three cell lines, confirming the essentiality of the gene for cell growth.
+  note: The middle LP-1 time series shows a declining knockout share versus wild type under basal conditions through
+    the last measurement.
+- claim_id: PMC13685402.c12
+  verdict: conflicts
+  where: Results and Figure 1E, rightmost plot
+  quote: Loss of eIF5A specifically conferred increased resistance to thapsigargin‐induced cell death, while resulting
+    in sensitization to bortezomib and brefeldin A, and had no effect on tunicamycin‐induced cell death (Fig. 1E).
+  note: The authors describe sensitization, without a marked significance test on that curve. The stated lower bound
+    0.0625 is not the printed 0.625. The axis is out of order and the intended bound cannot be verified.
+- claim_id: PMC13685402.c64
+  verdict: conflicts
+  where: Results, LP-1 response and Figure 5C
+  quote: In contrast, LP‐1 cells showed a strong upregulation of CHOP at both 24 and 48 h and a slight increase
+    in ATF4 at 24 h.
+  note: The text reports a slight ATF4 increase, opposing the stated decrease. The displayed panel does not have
+    a separate labeled ATF4 row.
+- claim_id: PMC13685402.c01
+  verdict: agrees
+  where: Figure 1B, viability
+  quote: (B) Viability of CRISPR‐Cas9 screen treatment arms after 10 days untreated (UT) or with thapsigargin (TG,
+    1 nm), N = 3.
+  note: Treated viability falls over ten days as untreated viability rises. No comparison P value is marked.
