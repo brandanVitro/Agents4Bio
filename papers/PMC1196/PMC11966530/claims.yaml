@@ -1,0 +1,4396 @@
+schema_version: '0.4'
+paper_id: PMC11966530
+claims:
+- subject:
+    kind: measured_outcome
+    label: availability of composite CXR rates
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: English practices
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: Data on 192 631 individuals diagnosed with lung cancer in the period 2014-2018 were obtained from NCRAS, and CXR
+      rates for the period 2013-2017 were obtained for 7409 general practices (Figure 1 and Supplementary Figure S1).
+  notes: OSF practice file has 7,409 nonempty composite natural-frequency entries and 7,269 nonempty adjusted entries. Some
+    adjusted entries fractional. No reconstruction of quintiles. Figure footnote says at least three CXRs versus five in Methods.
+  reported_stats:
+    practices: 7409
+    adjustable: 7269
+    excluded: 140
+  claim_id: PMC11966530.c01
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: stage distribution
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: cases available for adjusted-practice stage model
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Stage at diagnosis, n (%) I 31 623 (19.4) 31 563 (18.3) 32 009 (19.4) 31 779 (18.3) II 13 402 (8.2) 13 380 (7.8)
+      13 540 (8.2) 13 470 (7.8) III 34 572 (21.2) 34 495 (20.0) 34 932 (21.1) 34 745 (20.0) IV 83 660 (51.2) 83 385 (48.3)
+      84 759 (51.3) 84 014 (48.3)
+  notes: 163,257 of 192,631 patients. Survival analysis allowed unknown stage but excluded invalid or missing events.
+  reported_stats:
+    stage_I: 31623
+    stage_II: 13402
+    stage_III: 34572
+    stage_IV: 83660
+  claim_id: PMC11966530.c02
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: stage III or IV versus I or II at diagnosis
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: adjusted CXR quintile 2
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: 2 1.017 0.511 0.968 to 1.068
+  notes: Patient-adjusted logistic model with practice-clustered errors.
+  reported_stats:
+    p_value: 0.511
+    odds_ratio: 1.017
+    ci:
+      low: 0.968
+      high: 1.068
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: adjusted CXR quintile 1
+    adjusted_for:
+    - label: sex
+    - label: age group
+    - label: ethnicity
+    - label: Charlson score
+    - label: individual deprivation quintile
+  claim_id: PMC11966530.c03
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: stage III or IV versus I or II at diagnosis
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: adjusted CXR quintile 3
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: 3 0.993 0.781 0.947 to 1.042
+  notes: Patient-adjusted logistic model with practice-clustered errors.
+  reported_stats:
+    p_value: 0.781
+    odds_ratio: 0.993
+    ci:
+      low: 0.947
+      high: 1.042
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: adjusted CXR quintile 1
+    adjusted_for:
+    - label: sex
+    - label: age group
+    - label: ethnicity
+    - label: Charlson score
+    - label: individual deprivation quintile
+  claim_id: PMC11966530.c04
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: stage III or IV versus I or II at diagnosis
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: adjusted CXR quintile 4
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: 4 0.932 0.004 0.888 to 0.978
+  notes: Patient-adjusted logistic model with practice-clustered errors.
+  reported_stats:
+    p_value: 0.004
+    odds_ratio: 0.932
+    ci:
+      low: 0.888
+      high: 0.978
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: adjusted CXR quintile 1
+    adjusted_for:
+    - label: sex
+    - label: age group
+    - label: ethnicity
+    - label: Charlson score
+    - label: individual deprivation quintile
+  claim_id: PMC11966530.c05
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: stage III or IV versus I or II at diagnosis
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: adjusted CXR quintile 5
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: 5 (highest use) 0.874 <0.001 0.828 to 0.922
+  notes: Patient-adjusted logistic model with practice-clustered errors.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    odds_ratio: 0.874
+    ci:
+      low: 0.828
+      high: 0.922
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: adjusted CXR quintile 1
+    adjusted_for:
+    - label: sex
+    - label: age group
+    - label: ethnicity
+    - label: Charlson score
+    - label: individual deprivation quintile
+  claim_id: PMC11966530.c06
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: stage III or IV versus I or II at diagnosis
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: female
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Female 0.781 <0.001 0.764 to 0.798
+  notes: Patient-adjusted logistic model with practice-clustered errors.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    odds_ratio: 0.781
+    ci:
+      low: 0.764
+      high: 0.798
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: male
+    adjusted_for:
+    - label: practice CXR quintile
+    - label: age group
+    - label: ethnicity
+    - label: Charlson score
+    - label: individual deprivation quintile
+  claim_id: PMC11966530.c07
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: stage III or IV versus I or II at diagnosis
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Mixed ethnic group
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Mixed 1.227 0.066 0.986 to 1.527
+  notes: Patient-adjusted logistic model with practice-clustered errors.
+  reported_stats:
+    p_value: 0.066
+    odds_ratio: 1.227
+    ci:
+      low: 0.986
+      high: 1.527
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: White
+    adjusted_for:
+    - label: practice CXR quintile
+    - label: sex
+    - label: age group
+    - label: Charlson score
+    - label: individual deprivation quintile
+  claim_id: PMC11966530.c08
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: stage III or IV versus I or II at diagnosis
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Asian ethnic group
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Asian 0.955 0.342 0.870 to 1.050
+  notes: Patient-adjusted logistic model with practice-clustered errors.
+  reported_stats:
+    p_value: 0.342
+    odds_ratio: 0.955
+    ci:
+      low: 0.87
+      high: 1.05
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: White
+    adjusted_for:
+    - label: practice CXR quintile
+    - label: sex
+    - label: age group
+    - label: Charlson score
+    - label: individual deprivation quintile
+  claim_id: PMC11966530.c09
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: stage III or IV versus I or II at diagnosis
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Black ethnic group
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Black 1.010 0.854 0.906 to 1.126
+  notes: Patient-adjusted logistic model with practice-clustered errors.
+  reported_stats:
+    p_value: 0.854
+    odds_ratio: 1.01
+    ci:
+      low: 0.906
+      high: 1.126
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: White
+    adjusted_for:
+    - label: practice CXR quintile
+    - label: sex
+    - label: age group
+    - label: Charlson score
+    - label: individual deprivation quintile
+  claim_id: PMC11966530.c10
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: stage III or IV versus I or II at diagnosis
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Chinese ethnic group
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Chinese 0.894 0.317 0.717 to 1.114
+  notes: Patient-adjusted logistic model with practice-clustered errors.
+  reported_stats:
+    p_value: 0.317
+    odds_ratio: 0.894
+    ci:
+      low: 0.717
+      high: 1.114
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: White
+    adjusted_for:
+    - label: practice CXR quintile
+    - label: sex
+    - label: age group
+    - label: Charlson score
+    - label: individual deprivation quintile
+  claim_id: PMC11966530.c11
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: stage III or IV versus I or II at diagnosis
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Other ethnic group
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Other 1.155 0.019 1.024 to 1.302
+  notes: Patient-adjusted logistic model with practice-clustered errors. Text summarizes no ethnicity association, but this
+    single category differs. No omnibus P stated.
+  reported_stats:
+    p_value: 0.019
+    odds_ratio: 1.155
+    ci:
+      low: 1.024
+      high: 1.302
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: White
+    adjusted_for:
+    - label: practice CXR quintile
+    - label: sex
+    - label: age group
+    - label: Charlson score
+    - label: individual deprivation quintile
+  claim_id: PMC11966530.c12
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: stage III or IV versus I or II at diagnosis
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Charlson one
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: 1 0.985 0.346 0.954 to 1.017
+  notes: Patient-adjusted logistic model with practice-clustered errors.
+  reported_stats:
+    p_value: 0.346
+    odds_ratio: 0.985
+    ci:
+      low: 0.954
+      high: 1.017
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: Charlson zero
+    adjusted_for:
+    - label: practice CXR quintile
+    - label: sex
+    - label: age group
+    - label: ethnicity
+    - label: individual deprivation quintile
+  claim_id: PMC11966530.c13
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: stage III or IV versus I or II at diagnosis
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Charlson at least two
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: ≥2 1.017 0.258 0.988 to 1.046
+  notes: Patient-adjusted logistic model with practice-clustered errors.
+  reported_stats:
+    p_value: 0.258
+    odds_ratio: 1.017
+    ci:
+      low: 0.988
+      high: 1.046
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: Charlson zero
+    adjusted_for:
+    - label: practice CXR quintile
+    - label: sex
+    - label: age group
+    - label: ethnicity
+    - label: individual deprivation quintile
+  claim_id: PMC11966530.c14
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: stage III or IV versus I or II at diagnosis
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: IMD quintile 2
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: 2 0.961 0.044 0.925 to 0.999
+  notes: Patient-adjusted logistic model with practice-clustered errors.
+  reported_stats:
+    p_value: 0.044
+    odds_ratio: 0.961
+    ci:
+      low: 0.925
+      high: 0.999
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: least deprived quintile
+    adjusted_for:
+    - label: practice CXR quintile
+    - label: sex
+    - label: age group
+    - label: ethnicity
+    - label: Charlson score
+  claim_id: PMC11966530.c15
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: stage III or IV versus I or II at diagnosis
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: IMD quintile 3
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: 3 0.961 0.035 0.925 to 0.997
+  notes: Patient-adjusted logistic model with practice-clustered errors.
+  reported_stats:
+    p_value: 0.035
+    odds_ratio: 0.961
+    ci:
+      low: 0.925
+      high: 0.997
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: least deprived quintile
+    adjusted_for:
+    - label: practice CXR quintile
+    - label: sex
+    - label: age group
+    - label: ethnicity
+    - label: Charlson score
+  claim_id: PMC11966530.c16
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: stage III or IV versus I or II at diagnosis
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: IMD quintile 4
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: 4 0.990 0.602 0.954 to 1.028
+  notes: Patient-adjusted logistic model with practice-clustered errors.
+  reported_stats:
+    p_value: 0.602
+    odds_ratio: 0.99
+    ci:
+      low: 0.954
+      high: 1.028
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: least deprived quintile
+    adjusted_for:
+    - label: practice CXR quintile
+    - label: sex
+    - label: age group
+    - label: ethnicity
+    - label: Charlson score
+  claim_id: PMC11966530.c17
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: stage III or IV versus I or II at diagnosis
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: IMD quintile 5
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: 5 (most deprivation) 1.004 0.831 0.969 to 1.040
+  notes: Patient-adjusted logistic model with practice-clustered errors.
+  reported_stats:
+    p_value: 0.831
+    odds_ratio: 1.004
+    ci:
+      low: 0.969
+      high: 1.04
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: least deprived quintile
+    adjusted_for:
+    - label: practice CXR quintile
+    - label: sex
+    - label: age group
+    - label: ethnicity
+    - label: Charlson score
+  claim_id: PMC11966530.c18
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: stage III or IV versus I or II at diagnosis
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: 18–24 years
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: 18-24 0.166 <0.001 0.086 to 0.322
+  notes: Patient-adjusted logistic model with practice-clustered errors.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    odds_ratio: 0.166
+    ci:
+      low: 0.086
+      high: 0.322
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: 65–69 years
+    adjusted_for:
+    - label: practice CXR quintile
+    - label: sex
+    - label: ethnicity
+    - label: Charlson score
+    - label: individual deprivation quintile
+  claim_id: PMC11966530.c19
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: stage III or IV versus I or II at diagnosis
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: 25–29 years
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: 25-29 0.367 <0.001 0.241 to 0.558
+  notes: Patient-adjusted logistic model with practice-clustered errors.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    odds_ratio: 0.367
+    ci:
+      low: 0.241
+      high: 0.558
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: 65–69 years
+    adjusted_for:
+    - label: practice CXR quintile
+    - label: sex
+    - label: ethnicity
+    - label: Charlson score
+    - label: individual deprivation quintile
+  claim_id: PMC11966530.c20
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: stage III or IV versus I or II at diagnosis
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: 30–34 years
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: 30-34 0.592 0.001 0.432 to 0.812
+  notes: Patient-adjusted logistic model with practice-clustered errors.
+  reported_stats:
+    p_value: 0.001
+    odds_ratio: 0.592
+    ci:
+      low: 0.432
+      high: 0.812
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: 65–69 years
+    adjusted_for:
+    - label: practice CXR quintile
+    - label: sex
+    - label: ethnicity
+    - label: Charlson score
+    - label: individual deprivation quintile
+  claim_id: PMC11966530.c21
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: stage III or IV versus I or II at diagnosis
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: 35–39 years
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: 35-39 1.058 0.699 0.826 to 1.329
+  notes: Patient-adjusted logistic model with practice-clustered errors.
+  reported_stats:
+    p_value: 0.699
+    odds_ratio: 1.058
+    ci:
+      low: 0.826
+      high: 1.329
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: 65–69 years
+    adjusted_for:
+    - label: practice CXR quintile
+    - label: sex
+    - label: ethnicity
+    - label: Charlson score
+    - label: individual deprivation quintile
+  claim_id: PMC11966530.c22
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: stage III or IV versus I or II at diagnosis
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: 40–44 years
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: 40-44 1.473 <0.001 1.246 to 1.742
+  notes: Patient-adjusted logistic model with practice-clustered errors.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    odds_ratio: 1.473
+    ci:
+      low: 1.246
+      high: 1.742
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: 65–69 years
+    adjusted_for:
+    - label: practice CXR quintile
+    - label: sex
+    - label: ethnicity
+    - label: Charlson score
+    - label: individual deprivation quintile
+  claim_id: PMC11966530.c23
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: stage III or IV versus I or II at diagnosis
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: 45–49 years
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: 45-49 1.568 <0.001 1.416 to 1.737
+  notes: Patient-adjusted logistic model with practice-clustered errors.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    odds_ratio: 1.568
+    ci:
+      low: 1.416
+      high: 1.737
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: 65–69 years
+    adjusted_for:
+    - label: practice CXR quintile
+    - label: sex
+    - label: ethnicity
+    - label: Charlson score
+    - label: individual deprivation quintile
+  claim_id: PMC11966530.c24
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: stage III or IV versus I or II at diagnosis
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: 50–54 years
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: 50-54 1.403 <0.001 1.306 to 1.508
+  notes: Patient-adjusted logistic model with practice-clustered errors.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    odds_ratio: 1.403
+    ci:
+      low: 1.306
+      high: 1.508
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: 65–69 years
+    adjusted_for:
+    - label: practice CXR quintile
+    - label: sex
+    - label: ethnicity
+    - label: Charlson score
+    - label: individual deprivation quintile
+  claim_id: PMC11966530.c25
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: stage III or IV versus I or II at diagnosis
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: 55–59 years
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: 55-59 1.212 <0.001 1.147 to 1.280
+  notes: Patient-adjusted logistic model with practice-clustered errors.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    odds_ratio: 1.212
+    ci:
+      low: 1.147
+      high: 1.28
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: 65–69 years
+    adjusted_for:
+    - label: practice CXR quintile
+    - label: sex
+    - label: ethnicity
+    - label: Charlson score
+    - label: individual deprivation quintile
+  claim_id: PMC11966530.c26
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: stage III or IV versus I or II at diagnosis
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: 60–64 years
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: 60-64 1.068 0.004 1.021 to 1.116
+  notes: Patient-adjusted logistic model with practice-clustered errors.
+  reported_stats:
+    p_value: 0.004
+    odds_ratio: 1.068
+    ci:
+      low: 1.021
+      high: 1.116
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: 65–69 years
+    adjusted_for:
+    - label: practice CXR quintile
+    - label: sex
+    - label: ethnicity
+    - label: Charlson score
+    - label: individual deprivation quintile
+  claim_id: PMC11966530.c27
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: stage III or IV versus I or II at diagnosis
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: 70–74 years
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: 70-74 0.905 <0.001 0.873 to 0.939
+  notes: Patient-adjusted logistic model with practice-clustered errors.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    odds_ratio: 0.905
+    ci:
+      low: 0.873
+      high: 0.939
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: 65–69 years
+    adjusted_for:
+    - label: practice CXR quintile
+    - label: sex
+    - label: ethnicity
+    - label: Charlson score
+    - label: individual deprivation quintile
+  claim_id: PMC11966530.c28
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: stage III or IV versus I or II at diagnosis
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: 75–79 years
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: 75-79 0.853 <0.001 0.822 to 0.885
+  notes: Patient-adjusted logistic model with practice-clustered errors.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    odds_ratio: 0.853
+    ci:
+      low: 0.822
+      high: 0.885
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: 65–69 years
+    adjusted_for:
+    - label: practice CXR quintile
+    - label: sex
+    - label: ethnicity
+    - label: Charlson score
+    - label: individual deprivation quintile
+  claim_id: PMC11966530.c29
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: stage III or IV versus I or II at diagnosis
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: 80–84 years
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: 80-84 0.876 <0.001 0.842 to 0.912
+  notes: Patient-adjusted logistic model with practice-clustered errors.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    odds_ratio: 0.876
+    ci:
+      low: 0.842
+      high: 0.912
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: 65–69 years
+    adjusted_for:
+    - label: practice CXR quintile
+    - label: sex
+    - label: ethnicity
+    - label: Charlson score
+    - label: individual deprivation quintile
+  claim_id: PMC11966530.c30
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: stage III or IV versus I or II at diagnosis
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: 85–89 years
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: 85-89 0.951 0.033 0.908 to 0.996
+  notes: Patient-adjusted logistic model with practice-clustered errors.
+  reported_stats:
+    p_value: 0.033
+    odds_ratio: 0.951
+    ci:
+      low: 0.908
+      high: 0.996
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: 65–69 years
+    adjusted_for:
+    - label: practice CXR quintile
+    - label: sex
+    - label: ethnicity
+    - label: Charlson score
+    - label: individual deprivation quintile
+  claim_id: PMC11966530.c31
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: stage III or IV versus I or II at diagnosis
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: 90–94 years
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: 90-94 1.137 <0.001 1.058 to 1.222
+  notes: Patient-adjusted logistic model with practice-clustered errors.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    odds_ratio: 1.137
+    ci:
+      low: 1.058
+      high: 1.222
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: 65–69 years
+    adjusted_for:
+    - label: practice CXR quintile
+    - label: sex
+    - label: ethnicity
+    - label: Charlson score
+    - label: individual deprivation quintile
+  claim_id: PMC11966530.c32
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: stage III or IV versus I or II at diagnosis
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: 95–99 years
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: 95-99 1.293 0.004 1.087 to 1.537
+  notes: Patient-adjusted logistic model with practice-clustered errors.
+  reported_stats:
+    p_value: 0.004
+    odds_ratio: 1.293
+    ci:
+      low: 1.087
+      high: 1.537
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: 65–69 years
+    adjusted_for:
+    - label: practice CXR quintile
+    - label: sex
+    - label: ethnicity
+    - label: Charlson score
+    - label: individual deprivation quintile
+  claim_id: PMC11966530.c33
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: stage III or IV versus I or II at diagnosis
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: ≥100 years
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: ≥100 2.487 0.059 0.965 to 6.408
+  notes: Patient-adjusted logistic model with practice-clustered errors.
+  reported_stats:
+    p_value: 0.059
+    odds_ratio: 2.487
+    ci:
+      low: 0.965
+      high: 6.408
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: 65–69 years
+    adjusted_for:
+    - label: practice CXR quintile
+    - label: sex
+    - label: ethnicity
+    - label: Charlson score
+    - label: individual deprivation quintile
+  claim_id: PMC11966530.c34
+  context_id: c1
+- subject:
+    kind: exposure
+    label: adjusted CXR quintile 2
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 2 1.005 0.678 0.980 to 1.031
+  notes: All-cause death hazard. No stage adjustment. First year from diagnosis.
+  reported_stats:
+    p_value: 0.678
+    hazard_ratio: 1.005
+    ci:
+      low: 0.98
+      high: 1.031
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: adjusted CXR quintile 1
+    adjusted_for:
+    - label: sex
+    - label: age group
+    - label: ethnicity
+    - label: Charlson score
+    - label: individual deprivation quintile
+    time:
+      label: year 1
+  claim_id: PMC11966530.c35
+  context_id: c1
+- subject:
+    kind: exposure
+    label: adjusted CXR quintile 3
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 3 0.979 0.095 0.955 to 1.004
+  notes: All-cause death hazard. No stage adjustment. First year from diagnosis.
+  reported_stats:
+    p_value: 0.095
+    hazard_ratio: 0.979
+    ci:
+      low: 0.955
+      high: 1.004
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: adjusted CXR quintile 1
+    adjusted_for:
+    - label: sex
+    - label: age group
+    - label: ethnicity
+    - label: Charlson score
+    - label: individual deprivation quintile
+    time:
+      label: year 1
+  claim_id: PMC11966530.c36
+  context_id: c1
+- subject:
+    kind: exposure
+    label: adjusted CXR quintile 4
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 4 0.956 <0.001 0.932 to 0.980
+  notes: All-cause death hazard. No stage adjustment. First year from diagnosis.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    hazard_ratio: 0.956
+    ci:
+      low: 0.932
+      high: 0.98
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: adjusted CXR quintile 1
+    adjusted_for:
+    - label: sex
+    - label: age group
+    - label: ethnicity
+    - label: Charlson score
+    - label: individual deprivation quintile
+    time:
+      label: year 1
+  claim_id: PMC11966530.c37
+  context_id: c1
+- subject:
+    kind: exposure
+    label: adjusted CXR quintile 5
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3, Figure 2
+    quote: 5 (highest use) 0.923 <0.001 0.898 to 0.949
+  notes: All-cause death hazard. No stage adjustment. First year from diagnosis. KM curves favor quintile 5. Lead-time bias
+    and residual confounding possible.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    hazard_ratio: 0.923
+    ci:
+      low: 0.898
+      high: 0.949
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: adjusted CXR quintile 1
+    adjusted_for:
+    - label: sex
+    - label: age group
+    - label: ethnicity
+    - label: Charlson score
+    - label: individual deprivation quintile
+    time:
+      label: year 1
+  claim_id: PMC11966530.c38
+  context_id: c1
+- subject:
+    kind: exposure
+    label: female
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Female 0.814 <0.001 0.804 to 0.824
+  notes: All-cause death hazard. No stage adjustment. First year from diagnosis.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    hazard_ratio: 0.814
+    ci:
+      low: 0.804
+      high: 0.824
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: male
+    adjusted_for:
+    - label: practice CXR quintile
+    - label: age group
+    - label: ethnicity
+    - label: Charlson score
+    - label: individual deprivation quintile
+    time:
+      label: year 1
+  claim_id: PMC11966530.c39
+  context_id: c1
+- subject:
+    kind: exposure
+    label: Mixed ethnic group
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Mixed 0.891 0.049 0.795 to 1.000
+  notes: All-cause death hazard. No stage adjustment. First year from diagnosis. Upper bound rounded to one. Used reported
+    P.
+  reported_stats:
+    p_value: 0.049
+    hazard_ratio: 0.891
+    ci:
+      low: 0.795
+      high: 1
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: White
+    adjusted_for:
+    - label: practice CXR quintile
+    - label: sex
+    - label: age group
+    - label: Charlson score
+    - label: individual deprivation quintile
+    time:
+      label: year 1
+  claim_id: PMC11966530.c40
+  context_id: c1
+- subject:
+    kind: exposure
+    label: Asian ethnic group
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Asian 0.779 <0.001 0.739 to 0.821
+  notes: All-cause death hazard. No stage adjustment. First year from diagnosis.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    hazard_ratio: 0.779
+    ci:
+      low: 0.739
+      high: 0.821
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: White
+    adjusted_for:
+    - label: practice CXR quintile
+    - label: sex
+    - label: age group
+    - label: Charlson score
+    - label: individual deprivation quintile
+    time:
+      label: year 1
+  claim_id: PMC11966530.c41
+  context_id: c1
+- subject:
+    kind: exposure
+    label: Black ethnic group
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Black 0.840 <0.001 0.789 to 0.894
+  notes: All-cause death hazard. No stage adjustment. First year from diagnosis.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    hazard_ratio: 0.84
+    ci:
+      low: 0.789
+      high: 0.894
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: White
+    adjusted_for:
+    - label: practice CXR quintile
+    - label: sex
+    - label: age group
+    - label: Charlson score
+    - label: individual deprivation quintile
+    time:
+      label: year 1
+  claim_id: PMC11966530.c42
+  context_id: c1
+- subject:
+    kind: exposure
+    label: Chinese ethnic group
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Chinese 0.565 <0.001 0.483 to 0.660
+  notes: All-cause death hazard. No stage adjustment. First year from diagnosis.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    hazard_ratio: 0.565
+    ci:
+      low: 0.483
+      high: 0.66
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: White
+    adjusted_for:
+    - label: practice CXR quintile
+    - label: sex
+    - label: age group
+    - label: Charlson score
+    - label: individual deprivation quintile
+    time:
+      label: year 1
+  claim_id: PMC11966530.c43
+  context_id: c1
+- subject:
+    kind: exposure
+    label: Other ethnic group
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Other 0.899 0.001 0.843 to 0.959
+  notes: All-cause death hazard. No stage adjustment. First year from diagnosis.
+  reported_stats:
+    p_value: 0.001
+    hazard_ratio: 0.899
+    ci:
+      low: 0.843
+      high: 0.959
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: White
+    adjusted_for:
+    - label: practice CXR quintile
+    - label: sex
+    - label: age group
+    - label: Charlson score
+    - label: individual deprivation quintile
+    time:
+      label: year 1
+  claim_id: PMC11966530.c44
+  context_id: c1
+- subject:
+    kind: exposure
+    label: Charlson one
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 1 0.995 0.595 0.977 to 1.013
+  notes: All-cause death hazard. No stage adjustment. First year from diagnosis.
+  reported_stats:
+    p_value: 0.595
+    hazard_ratio: 0.995
+    ci:
+      low: 0.977
+      high: 1.013
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: Charlson zero
+    adjusted_for:
+    - label: practice CXR quintile
+    - label: sex
+    - label: age group
+    - label: ethnicity
+    - label: individual deprivation quintile
+    time:
+      label: year 1
+  claim_id: PMC11966530.c45
+  context_id: c1
+- subject:
+    kind: exposure
+    label: Charlson at least two
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: ≥2 1.000 0.997 0.984 to 1.016
+  notes: All-cause death hazard. No stage adjustment. First year from diagnosis.
+  reported_stats:
+    p_value: 0.997
+    hazard_ratio: 1
+    ci:
+      low: 0.984
+      high: 1.016
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: Charlson zero
+    adjusted_for:
+    - label: practice CXR quintile
+    - label: sex
+    - label: age group
+    - label: ethnicity
+    - label: individual deprivation quintile
+    time:
+      label: year 1
+  claim_id: PMC11966530.c46
+  context_id: c1
+- subject:
+    kind: exposure
+    label: IMD quintile 2
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 2 0.962 <0.001 0.941 to 0.982
+  notes: All-cause death hazard. No stage adjustment. First year from diagnosis. Narrative upper bound 9.98 inconsistent with
+    Table 3.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    hazard_ratio: 0.962
+    ci:
+      low: 0.941
+      high: 0.982
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: least deprived quintile
+    adjusted_for:
+    - label: practice CXR quintile
+    - label: sex
+    - label: age group
+    - label: ethnicity
+    - label: Charlson score
+    time:
+      label: year 1
+  claim_id: PMC11966530.c47
+  context_id: c1
+- subject:
+    kind: exposure
+    label: IMD quintile 3
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 3 0.967 0.002 0.947 to 0.988
+  notes: All-cause death hazard. No stage adjustment. First year from diagnosis.
+  reported_stats:
+    p_value: 0.002
+    hazard_ratio: 0.967
+    ci:
+      low: 0.947
+      high: 0.988
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: least deprived quintile
+    adjusted_for:
+    - label: practice CXR quintile
+    - label: sex
+    - label: age group
+    - label: ethnicity
+    - label: Charlson score
+    time:
+      label: year 1
+  claim_id: PMC11966530.c48
+  context_id: c1
+- subject:
+    kind: exposure
+    label: IMD quintile 4
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 4 0.982 0.077 0.962 to 1.002
+  notes: All-cause death hazard. No stage adjustment. First year from diagnosis.
+  reported_stats:
+    p_value: 0.077
+    hazard_ratio: 0.982
+    ci:
+      low: 0.962
+      high: 1.002
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: least deprived quintile
+    adjusted_for:
+    - label: practice CXR quintile
+    - label: sex
+    - label: age group
+    - label: ethnicity
+    - label: Charlson score
+    time:
+      label: year 1
+  claim_id: PMC11966530.c49
+  context_id: c1
+- subject:
+    kind: exposure
+    label: IMD quintile 5
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 5 (most deprivation) 0.979 0.035 0.960 to 0.998
+  notes: All-cause death hazard. No stage adjustment. First year from diagnosis.
+  reported_stats:
+    p_value: 0.035
+    hazard_ratio: 0.979
+    ci:
+      low: 0.96
+      high: 0.998
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: least deprived quintile
+    adjusted_for:
+    - label: practice CXR quintile
+    - label: sex
+    - label: age group
+    - label: ethnicity
+    - label: Charlson score
+    time:
+      label: year 1
+  claim_id: PMC11966530.c50
+  context_id: c1
+- subject:
+    kind: exposure
+    label: 18–24 years
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 18-24 0.158 <0.001 0.072 to 0.345
+  notes: All-cause death hazard. No stage adjustment. First year from diagnosis.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    hazard_ratio: 0.158
+    ci:
+      low: 0.072
+      high: 0.345
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: 65–69 years
+    adjusted_for:
+    - label: practice CXR quintile
+    - label: sex
+    - label: ethnicity
+    - label: Charlson score
+    - label: individual deprivation quintile
+    time:
+      label: year 1
+  claim_id: PMC11966530.c51
+  context_id: c1
+- subject:
+    kind: exposure
+    label: 25–29 years
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 25-29 0.304 <0.001 0.200 to 0.462
+  notes: All-cause death hazard. No stage adjustment. First year from diagnosis.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    hazard_ratio: 0.304
+    ci:
+      low: 0.2
+      high: 0.462
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: 65–69 years
+    adjusted_for:
+    - label: practice CXR quintile
+    - label: sex
+    - label: ethnicity
+    - label: Charlson score
+    - label: individual deprivation quintile
+    time:
+      label: year 1
+  claim_id: PMC11966530.c52
+  context_id: c1
+- subject:
+    kind: exposure
+    label: 30–34 years
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 30-34 0.509 <0.001 0.394 to 0.659
+  notes: All-cause death hazard. No stage adjustment. First year from diagnosis.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    hazard_ratio: 0.509
+    ci:
+      low: 0.394
+      high: 0.659
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: 65–69 years
+    adjusted_for:
+    - label: practice CXR quintile
+    - label: sex
+    - label: ethnicity
+    - label: Charlson score
+    - label: individual deprivation quintile
+    time:
+      label: year 1
+  claim_id: PMC11966530.c53
+  context_id: c1
+- subject:
+    kind: exposure
+    label: 35–39 years
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 35-39 0.639 <0.001 0.547 to 0.748
+  notes: All-cause death hazard. No stage adjustment. First year from diagnosis.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    hazard_ratio: 0.639
+    ci:
+      low: 0.547
+      high: 0.748
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: 65–69 years
+    adjusted_for:
+    - label: practice CXR quintile
+    - label: sex
+    - label: ethnicity
+    - label: Charlson score
+    - label: individual deprivation quintile
+    time:
+      label: year 1
+  claim_id: PMC11966530.c54
+  context_id: c1
+- subject:
+    kind: exposure
+    label: 40–44 years
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 40-44 0.827 <0.001 0.756 to 0.905
+  notes: All-cause death hazard. No stage adjustment. First year from diagnosis.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    hazard_ratio: 0.827
+    ci:
+      low: 0.756
+      high: 0.905
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: 65–69 years
+    adjusted_for:
+    - label: practice CXR quintile
+    - label: sex
+    - label: ethnicity
+    - label: Charlson score
+    - label: individual deprivation quintile
+    time:
+      label: year 1
+  claim_id: PMC11966530.c55
+  context_id: c1
+- subject:
+    kind: exposure
+    label: 45–49 years
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 45-49 0.892 <0.001 0.845 to 0.942
+  notes: All-cause death hazard. No stage adjustment. First year from diagnosis.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    hazard_ratio: 0.892
+    ci:
+      low: 0.845
+      high: 0.942
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: 65–69 years
+    adjusted_for:
+    - label: practice CXR quintile
+    - label: sex
+    - label: ethnicity
+    - label: Charlson score
+    - label: individual deprivation quintile
+    time:
+      label: year 1
+  claim_id: PMC11966530.c56
+  context_id: c1
+- subject:
+    kind: exposure
+    label: 50–54 years
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 50-54 0.907 <0.001 0.872 to 0.944
+  notes: All-cause death hazard. No stage adjustment. First year from diagnosis.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    hazard_ratio: 0.907
+    ci:
+      low: 0.872
+      high: 0.944
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: 65–69 years
+    adjusted_for:
+    - label: practice CXR quintile
+    - label: sex
+    - label: ethnicity
+    - label: Charlson score
+    - label: individual deprivation quintile
+    time:
+      label: year 1
+  claim_id: PMC11966530.c57
+  context_id: c1
+- subject:
+    kind: exposure
+    label: 55–59 years
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 55-59 0.917 <0.001 0.889 to 0.946
+  notes: All-cause death hazard. No stage adjustment. First year from diagnosis.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    hazard_ratio: 0.917
+    ci:
+      low: 0.889
+      high: 0.946
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: 65–69 years
+    adjusted_for:
+    - label: practice CXR quintile
+    - label: sex
+    - label: ethnicity
+    - label: Charlson score
+    - label: individual deprivation quintile
+    time:
+      label: year 1
+  claim_id: PMC11966530.c58
+  context_id: c1
+- subject:
+    kind: exposure
+    label: 60–64 years
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 60-64 0.942 <0.001 0.918 to 0.966
+  notes: All-cause death hazard. No stage adjustment. First year from diagnosis.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    hazard_ratio: 0.942
+    ci:
+      low: 0.918
+      high: 0.966
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: 65–69 years
+    adjusted_for:
+    - label: practice CXR quintile
+    - label: sex
+    - label: ethnicity
+    - label: Charlson score
+    - label: individual deprivation quintile
+    time:
+      label: year 1
+  claim_id: PMC11966530.c59
+  context_id: c1
+- subject:
+    kind: exposure
+    label: 70–74 years
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 70-74 1.064 <0.001 1.041 to 1.087
+  notes: All-cause death hazard. No stage adjustment. First year from diagnosis.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    hazard_ratio: 1.064
+    ci:
+      low: 1.041
+      high: 1.087
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: 65–69 years
+    adjusted_for:
+    - label: practice CXR quintile
+    - label: sex
+    - label: ethnicity
+    - label: Charlson score
+    - label: individual deprivation quintile
+    time:
+      label: year 1
+  claim_id: PMC11966530.c60
+  context_id: c1
+- subject:
+    kind: exposure
+    label: 75–79 years
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 75-79 1.204 <0.001 1.178 to 1.230
+  notes: All-cause death hazard. No stage adjustment. First year from diagnosis.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    hazard_ratio: 1.204
+    ci:
+      low: 1.178
+      high: 1.23
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: 65–69 years
+    adjusted_for:
+    - label: practice CXR quintile
+    - label: sex
+    - label: ethnicity
+    - label: Charlson score
+    - label: individual deprivation quintile
+    time:
+      label: year 1
+  claim_id: PMC11966530.c61
+  context_id: c1
+- subject:
+    kind: exposure
+    label: 80–84 years
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 80-84 1.413 <0.001 1.382 to 1.446
+  notes: All-cause death hazard. No stage adjustment. First year from diagnosis.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    hazard_ratio: 1.413
+    ci:
+      low: 1.382
+      high: 1.446
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: 65–69 years
+    adjusted_for:
+    - label: practice CXR quintile
+    - label: sex
+    - label: ethnicity
+    - label: Charlson score
+    - label: individual deprivation quintile
+    time:
+      label: year 1
+  claim_id: PMC11966530.c62
+  context_id: c1
+- subject:
+    kind: exposure
+    label: 85–89 years
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 85-89 1.704 <0.001 1.661 to 1.747
+  notes: All-cause death hazard. No stage adjustment. First year from diagnosis.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    hazard_ratio: 1.704
+    ci:
+      low: 1.661
+      high: 1.747
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: 65–69 years
+    adjusted_for:
+    - label: practice CXR quintile
+    - label: sex
+    - label: ethnicity
+    - label: Charlson score
+    - label: individual deprivation quintile
+    time:
+      label: year 1
+  claim_id: PMC11966530.c63
+  context_id: c1
+- subject:
+    kind: exposure
+    label: 90–94 years
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 90-94 2.185 <0.001 2.112 to 2.260
+  notes: All-cause death hazard. No stage adjustment. First year from diagnosis.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    hazard_ratio: 2.185
+    ci:
+      low: 2.112
+      high: 2.26
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: 65–69 years
+    adjusted_for:
+    - label: practice CXR quintile
+    - label: sex
+    - label: ethnicity
+    - label: Charlson score
+    - label: individual deprivation quintile
+    time:
+      label: year 1
+  claim_id: PMC11966530.c64
+  context_id: c1
+- subject:
+    kind: exposure
+    label: 95–99 years
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 95-99 2.689 <0.001 2.498 to 2.895
+  notes: All-cause death hazard. No stage adjustment. First year from diagnosis.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    hazard_ratio: 2.689
+    ci:
+      low: 2.498
+      high: 2.895
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: 65–69 years
+    adjusted_for:
+    - label: practice CXR quintile
+    - label: sex
+    - label: ethnicity
+    - label: Charlson score
+    - label: individual deprivation quintile
+    time:
+      label: year 1
+  claim_id: PMC11966530.c65
+  context_id: c1
+- subject:
+    kind: exposure
+    label: ≥100 years
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: ≥100 3.447 <0.001 2.586 to 4.594
+  notes: All-cause death hazard. No stage adjustment. First year from diagnosis.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    hazard_ratio: 3.447
+    ci:
+      low: 2.586
+      high: 4.594
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: 65–69 years
+    adjusted_for:
+    - label: practice CXR quintile
+    - label: sex
+    - label: ethnicity
+    - label: Charlson score
+    - label: individual deprivation quintile
+    time:
+      label: year 1
+  claim_id: PMC11966530.c66
+  context_id: c1
+- subject:
+    kind: exposure
+    label: adjusted CXR quintile 2
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: 2 0.994 0.756 0.957 to 1.032
+  notes: All-cause death hazard. No stage adjustment. Conditional on one-year survival.
+  reported_stats:
+    p_value: 0.756
+    hazard_ratio: 0.994
+    ci:
+      low: 0.957
+      high: 1.032
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: adjusted CXR quintile 1
+    adjusted_for:
+    - label: sex
+    - label: age group
+    - label: ethnicity
+    - label: Charlson score
+    - label: individual deprivation quintile
+    time:
+      label: years 1–5
+  claim_id: PMC11966530.c67
+  context_id: c1
+- subject:
+    kind: exposure
+    label: adjusted CXR quintile 3
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: 3 0.978 0.249 0.943 to 1.015
+  notes: All-cause death hazard. No stage adjustment. Conditional on one-year survival.
+  reported_stats:
+    p_value: 0.249
+    hazard_ratio: 0.978
+    ci:
+      low: 0.943
+      high: 1.015
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: adjusted CXR quintile 1
+    adjusted_for:
+    - label: sex
+    - label: age group
+    - label: ethnicity
+    - label: Charlson score
+    - label: individual deprivation quintile
+    time:
+      label: years 1–5
+  claim_id: PMC11966530.c68
+  context_id: c1
+- subject:
+    kind: exposure
+    label: adjusted CXR quintile 4
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: 4 0.965 0.064 0.930 to 1.002
+  notes: All-cause death hazard. No stage adjustment. Conditional on one-year survival.
+  reported_stats:
+    p_value: 0.064
+    hazard_ratio: 0.965
+    ci:
+      low: 0.93
+      high: 1.002
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: adjusted CXR quintile 1
+    adjusted_for:
+    - label: sex
+    - label: age group
+    - label: ethnicity
+    - label: Charlson score
+    - label: individual deprivation quintile
+    time:
+      label: years 1–5
+  claim_id: PMC11966530.c69
+  context_id: c1
+- subject:
+    kind: exposure
+    label: adjusted CXR quintile 5
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: 5 (highest use) 0.953 0.023 0.914 to 0.993
+  notes: All-cause death hazard. No stage adjustment. Conditional on one-year survival.
+  reported_stats:
+    p_value: 0.023
+    hazard_ratio: 0.953
+    ci:
+      low: 0.914
+      high: 0.993
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: adjusted CXR quintile 1
+    adjusted_for:
+    - label: sex
+    - label: age group
+    - label: ethnicity
+    - label: Charlson score
+    - label: individual deprivation quintile
+    time:
+      label: years 1–5
+  claim_id: PMC11966530.c70
+  context_id: c1
+- subject:
+    kind: exposure
+    label: female
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Female 0.792 <0.001 0.777 to 0.808
+  notes: All-cause death hazard. No stage adjustment. Conditional on one-year survival.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    hazard_ratio: 0.792
+    ci:
+      low: 0.777
+      high: 0.808
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: male
+    adjusted_for:
+    - label: practice CXR quintile
+    - label: age group
+    - label: ethnicity
+    - label: Charlson score
+    - label: individual deprivation quintile
+    time:
+      label: years 1–5
+  claim_id: PMC11966530.c71
+  context_id: c1
+- subject:
+    kind: exposure
+    label: Mixed ethnic group
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Mixed 1.024 0.792 0.860 to 1.218
+  notes: All-cause death hazard. No stage adjustment. Conditional on one-year survival.
+  reported_stats:
+    p_value: 0.792
+    hazard_ratio: 1.024
+    ci:
+      low: 0.86
+      high: 1.218
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: White
+    adjusted_for:
+    - label: practice CXR quintile
+    - label: sex
+    - label: age group
+    - label: Charlson score
+    - label: individual deprivation quintile
+    time:
+      label: years 1–5
+  claim_id: PMC11966530.c72
+  context_id: c1
+- subject:
+    kind: exposure
+    label: Asian ethnic group
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Asian 0.879 0.001 0.814 to 0.950
+  notes: All-cause death hazard. No stage adjustment. Conditional on one-year survival.
+  reported_stats:
+    p_value: 0.001
+    hazard_ratio: 0.879
+    ci:
+      low: 0.814
+      high: 0.95
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: White
+    adjusted_for:
+    - label: practice CXR quintile
+    - label: sex
+    - label: age group
+    - label: Charlson score
+    - label: individual deprivation quintile
+    time:
+      label: years 1–5
+  claim_id: PMC11966530.c73
+  context_id: c1
+- subject:
+    kind: exposure
+    label: Black ethnic group
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Black 0.893 0.015 0.815 to 0.979
+  notes: All-cause death hazard. No stage adjustment. Conditional on one-year survival.
+  reported_stats:
+    p_value: 0.015
+    hazard_ratio: 0.893
+    ci:
+      low: 0.815
+      high: 0.979
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: White
+    adjusted_for:
+    - label: practice CXR quintile
+    - label: sex
+    - label: age group
+    - label: Charlson score
+    - label: individual deprivation quintile
+    time:
+      label: years 1–5
+  claim_id: PMC11966530.c74
+  context_id: c1
+- subject:
+    kind: exposure
+    label: Chinese ethnic group
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Chinese 0.749 0.001 0.629 to 0.893
+  notes: All-cause death hazard. No stage adjustment. Conditional on one-year survival.
+  reported_stats:
+    p_value: 0.001
+    hazard_ratio: 0.749
+    ci:
+      low: 0.629
+      high: 0.893
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: White
+    adjusted_for:
+    - label: practice CXR quintile
+    - label: sex
+    - label: age group
+    - label: Charlson score
+    - label: individual deprivation quintile
+    time:
+      label: years 1–5
+  claim_id: PMC11966530.c75
+  context_id: c1
+- subject:
+    kind: exposure
+    label: Other ethnic group
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Other 0.817 <0.001 0.736 to 0.908
+  notes: All-cause death hazard. No stage adjustment. Conditional on one-year survival.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    hazard_ratio: 0.817
+    ci:
+      low: 0.736
+      high: 0.908
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: White
+    adjusted_for:
+    - label: practice CXR quintile
+    - label: sex
+    - label: age group
+    - label: Charlson score
+    - label: individual deprivation quintile
+    time:
+      label: years 1–5
+  claim_id: PMC11966530.c76
+  context_id: c1
+- subject:
+    kind: exposure
+    label: Charlson one
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: 1 1.009 0.542 0.981 to 1.038
+  notes: All-cause death hazard. No stage adjustment. Conditional on one-year survival.
+  reported_stats:
+    p_value: 0.542
+    hazard_ratio: 1.009
+    ci:
+      low: 0.981
+      high: 1.038
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: Charlson zero
+    adjusted_for:
+    - label: practice CXR quintile
+    - label: sex
+    - label: age group
+    - label: ethnicity
+    - label: individual deprivation quintile
+    time:
+      label: years 1–5
+  claim_id: PMC11966530.c77
+  context_id: c1
+- subject:
+    kind: exposure
+    label: Charlson at least two
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: ≥2 1.022 0.083 0.997 to 1.048
+  notes: All-cause death hazard. No stage adjustment. Conditional on one-year survival.
+  reported_stats:
+    p_value: 0.083
+    hazard_ratio: 1.022
+    ci:
+      low: 0.997
+      high: 1.048
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: Charlson zero
+    adjusted_for:
+    - label: practice CXR quintile
+    - label: sex
+    - label: age group
+    - label: ethnicity
+    - label: individual deprivation quintile
+    time:
+      label: years 1–5
+  claim_id: PMC11966530.c78
+  context_id: c1
+- subject:
+    kind: exposure
+    label: IMD quintile 2
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: 2 1.020 0.260 0.985 to 1.056
+  notes: All-cause death hazard. No stage adjustment. Conditional on one-year survival.
+  reported_stats:
+    p_value: 0.26
+    hazard_ratio: 1.02
+    ci:
+      low: 0.985
+      high: 1.056
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: least deprived quintile
+    adjusted_for:
+    - label: practice CXR quintile
+    - label: sex
+    - label: age group
+    - label: ethnicity
+    - label: Charlson score
+    time:
+      label: years 1–5
+  claim_id: PMC11966530.c79
+  context_id: c1
+- subject:
+    kind: exposure
+    label: IMD quintile 3
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: 3 1.014 0.415 0.980 to 1.050
+  notes: All-cause death hazard. No stage adjustment. Conditional on one-year survival.
+  reported_stats:
+    p_value: 0.415
+    hazard_ratio: 1.014
+    ci:
+      low: 0.98
+      high: 1.05
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: least deprived quintile
+    adjusted_for:
+    - label: practice CXR quintile
+    - label: sex
+    - label: age group
+    - label: ethnicity
+    - label: Charlson score
+    time:
+      label: years 1–5
+  claim_id: PMC11966530.c80
+  context_id: c1
+- subject:
+    kind: exposure
+    label: IMD quintile 4
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: 4 1.017 0.332 0.983 to 1.052
+  notes: All-cause death hazard. No stage adjustment. Conditional on one-year survival.
+  reported_stats:
+    p_value: 0.332
+    hazard_ratio: 1.017
+    ci:
+      low: 0.983
+      high: 1.052
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: least deprived quintile
+    adjusted_for:
+    - label: practice CXR quintile
+    - label: sex
+    - label: age group
+    - label: ethnicity
+    - label: Charlson score
+    time:
+      label: years 1–5
+  claim_id: PMC11966530.c81
+  context_id: c1
+- subject:
+    kind: exposure
+    label: IMD quintile 5
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: 5 (most deprivation) 1.033 0.044 1.001 to 1.067
+  notes: All-cause death hazard. No stage adjustment. Conditional on one-year survival.
+  reported_stats:
+    p_value: 0.044
+    hazard_ratio: 1.033
+    ci:
+      low: 1.001
+      high: 1.067
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: least deprived quintile
+    adjusted_for:
+    - label: practice CXR quintile
+    - label: sex
+    - label: age group
+    - label: ethnicity
+    - label: Charlson score
+    time:
+      label: years 1–5
+  claim_id: PMC11966530.c82
+  context_id: c1
+- subject:
+    kind: exposure
+    label: 18–24 years
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: 18-24 0.113 <0.001 0.042 to 0.309
+  notes: All-cause death hazard. No stage adjustment. Conditional on one-year survival.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    hazard_ratio: 0.113
+    ci:
+      low: 0.042
+      high: 0.309
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: 65–69 years
+    adjusted_for:
+    - label: practice CXR quintile
+    - label: sex
+    - label: ethnicity
+    - label: Charlson score
+    - label: individual deprivation quintile
+    time:
+      label: years 1–5
+  claim_id: PMC11966530.c83
+  context_id: c1
+- subject:
+    kind: exposure
+    label: 25–29 years
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: 25-29 0.197 <0.001 0.107 to 0.362
+  notes: All-cause death hazard. No stage adjustment. Conditional on one-year survival.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    hazard_ratio: 0.197
+    ci:
+      low: 0.107
+      high: 0.362
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: 65–69 years
+    adjusted_for:
+    - label: practice CXR quintile
+    - label: sex
+    - label: ethnicity
+    - label: Charlson score
+    - label: individual deprivation quintile
+    time:
+      label: years 1–5
+  claim_id: PMC11966530.c84
+  context_id: c1
+- subject:
+    kind: exposure
+    label: 30–34 years
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: 30-34 0.459 <0.001 0.331 to 0.638
+  notes: All-cause death hazard. No stage adjustment. Conditional on one-year survival.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    hazard_ratio: 0.459
+    ci:
+      low: 0.331
+      high: 0.638
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: 65–69 years
+    adjusted_for:
+    - label: practice CXR quintile
+    - label: sex
+    - label: ethnicity
+    - label: Charlson score
+    - label: individual deprivation quintile
+    time:
+      label: years 1–5
+  claim_id: PMC11966530.c85
+  context_id: c1
+- subject:
+    kind: exposure
+    label: 35–39 years
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: 35-39 0.588 <0.001 0.477 to 0.724
+  notes: All-cause death hazard. No stage adjustment. Conditional on one-year survival.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    hazard_ratio: 0.588
+    ci:
+      low: 0.477
+      high: 0.724
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: 65–69 years
+    adjusted_for:
+    - label: practice CXR quintile
+    - label: sex
+    - label: ethnicity
+    - label: Charlson score
+    - label: individual deprivation quintile
+    time:
+      label: years 1–5
+  claim_id: PMC11966530.c86
+  context_id: c1
+- subject:
+    kind: exposure
+    label: 40–44 years
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: 40-44 0.725 <0.001 0.627 to 0.838
+  notes: All-cause death hazard. No stage adjustment. Conditional on one-year survival.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    hazard_ratio: 0.725
+    ci:
+      low: 0.627
+      high: 0.838
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: 65–69 years
+    adjusted_for:
+    - label: practice CXR quintile
+    - label: sex
+    - label: ethnicity
+    - label: Charlson score
+    - label: individual deprivation quintile
+    time:
+      label: years 1–5
+  claim_id: PMC11966530.c87
+  context_id: c1
+- subject:
+    kind: exposure
+    label: 45–49 years
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: 45-49 0.858 <0.001 0.787 to 0.935
+  notes: All-cause death hazard. No stage adjustment. Conditional on one-year survival.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    hazard_ratio: 0.858
+    ci:
+      low: 0.787
+      high: 0.935
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: 65–69 years
+    adjusted_for:
+    - label: practice CXR quintile
+    - label: sex
+    - label: ethnicity
+    - label: Charlson score
+    - label: individual deprivation quintile
+    time:
+      label: years 1–5
+  claim_id: PMC11966530.c88
+  context_id: c1
+- subject:
+    kind: exposure
+    label: 50–54 years
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: 50-54 0.927 0.016 0.872 to 0.986
+  notes: All-cause death hazard. No stage adjustment. Conditional on one-year survival.
+  reported_stats:
+    p_value: 0.016
+    hazard_ratio: 0.927
+    ci:
+      low: 0.872
+      high: 0.986
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: 65–69 years
+    adjusted_for:
+    - label: practice CXR quintile
+    - label: sex
+    - label: ethnicity
+    - label: Charlson score
+    - label: individual deprivation quintile
+    time:
+      label: years 1–5
+  claim_id: PMC11966530.c89
+  context_id: c1
+- subject:
+    kind: exposure
+    label: 55–59 years
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: 55-59 0.901 <0.001 0.859 to 0.946
+  notes: All-cause death hazard. No stage adjustment. Conditional on one-year survival.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    hazard_ratio: 0.901
+    ci:
+      low: 0.859
+      high: 0.946
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: 65–69 years
+    adjusted_for:
+    - label: practice CXR quintile
+    - label: sex
+    - label: ethnicity
+    - label: Charlson score
+    - label: individual deprivation quintile
+    time:
+      label: years 1–5
+  claim_id: PMC11966530.c90
+  context_id: c1
+- subject:
+    kind: exposure
+    label: 60–64 years
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: 60-64 0.940 0.002 0.903 to 0.978
+  notes: All-cause death hazard. No stage adjustment. Conditional on one-year survival.
+  reported_stats:
+    p_value: 0.002
+    hazard_ratio: 0.94
+    ci:
+      low: 0.903
+      high: 0.978
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: 65–69 years
+    adjusted_for:
+    - label: practice CXR quintile
+    - label: sex
+    - label: ethnicity
+    - label: Charlson score
+    - label: individual deprivation quintile
+    time:
+      label: years 1–5
+  claim_id: PMC11966530.c91
+  context_id: c1
+- subject:
+    kind: exposure
+    label: 70–74 years
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: 70-74 1.085 <0.001 1.050 to 1.122
+  notes: All-cause death hazard. No stage adjustment. Conditional on one-year survival.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    hazard_ratio: 1.085
+    ci:
+      low: 1.05
+      high: 1.122
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: 65–69 years
+    adjusted_for:
+    - label: practice CXR quintile
+    - label: sex
+    - label: ethnicity
+    - label: Charlson score
+    - label: individual deprivation quintile
+    time:
+      label: years 1–5
+  claim_id: PMC11966530.c92
+  context_id: c1
+- subject:
+    kind: exposure
+    label: 75–79 years
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: 75-79 1.236 <0.001 1.196 to 1.278
+  notes: All-cause death hazard. No stage adjustment. Conditional on one-year survival.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    hazard_ratio: 1.236
+    ci:
+      low: 1.196
+      high: 1.278
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: 65–69 years
+    adjusted_for:
+    - label: practice CXR quintile
+    - label: sex
+    - label: ethnicity
+    - label: Charlson score
+    - label: individual deprivation quintile
+    time:
+      label: years 1–5
+  claim_id: PMC11966530.c93
+  context_id: c1
+- subject:
+    kind: exposure
+    label: 80–84 years
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: 80-84 1.463 <0.001 1.412 to 1.515
+  notes: All-cause death hazard. No stage adjustment. Conditional on one-year survival.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    hazard_ratio: 1.463
+    ci:
+      low: 1.412
+      high: 1.515
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: 65–69 years
+    adjusted_for:
+    - label: practice CXR quintile
+    - label: sex
+    - label: ethnicity
+    - label: Charlson score
+    - label: individual deprivation quintile
+    time:
+      label: years 1–5
+  claim_id: PMC11966530.c94
+  context_id: c1
+- subject:
+    kind: exposure
+    label: 85–89 years
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: 85-89 1.837 <0.001 1.765 to 1.911
+  notes: All-cause death hazard. No stage adjustment. Conditional on one-year survival.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    hazard_ratio: 1.837
+    ci:
+      low: 1.765
+      high: 1.911
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: 65–69 years
+    adjusted_for:
+    - label: practice CXR quintile
+    - label: sex
+    - label: ethnicity
+    - label: Charlson score
+    - label: individual deprivation quintile
+    time:
+      label: years 1–5
+  claim_id: PMC11966530.c95
+  context_id: c1
+- subject:
+    kind: exposure
+    label: 90–94 years
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: 90-94 2.345 <0.001 2.204 to 2.496
+  notes: All-cause death hazard. No stage adjustment. Conditional on one-year survival.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    hazard_ratio: 2.345
+    ci:
+      low: 2.204
+      high: 2.496
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: 65–69 years
+    adjusted_for:
+    - label: practice CXR quintile
+    - label: sex
+    - label: ethnicity
+    - label: Charlson score
+    - label: individual deprivation quintile
+    time:
+      label: years 1–5
+  claim_id: PMC11966530.c96
+  context_id: c1
+- subject:
+    kind: exposure
+    label: 95–99 years
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: 95-99 2.843 <0.001 2.471 to 3.271
+  notes: All-cause death hazard. No stage adjustment. Conditional on one-year survival.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    hazard_ratio: 2.843
+    ci:
+      low: 2.471
+      high: 3.271
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: 65–69 years
+    adjusted_for:
+    - label: practice CXR quintile
+    - label: sex
+    - label: ethnicity
+    - label: Charlson score
+    - label: individual deprivation quintile
+    time:
+      label: years 1–5
+  claim_id: PMC11966530.c97
+  context_id: c1
+- subject:
+    kind: exposure
+    label: ≥100 years
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: ≥100 2.089 0.003 1.284 to 3.397
+  notes: All-cause death hazard. No stage adjustment. Conditional on one-year survival.
+  reported_stats:
+    p_value: 0.003
+    hazard_ratio: 2.089
+    ci:
+      low: 1.284
+      high: 3.397
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: 65–69 years
+    adjusted_for:
+    - label: practice CXR quintile
+    - label: sex
+    - label: ethnicity
+    - label: Charlson score
+    - label: individual deprivation quintile
+    time:
+      label: years 1–5
+  claim_id: PMC11966530.c98
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: stage III or IV versus I or II at diagnosis
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: at least 40 CXRs per 1,000 registered patients
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: text
+  locator:
+    section: Results
+    quote: Similarly, patients registered at practices categorised in the high unadjusted general practice CXR rate category
+      (≥40 CXRs/1000 patients) were less likely to be diagnosed at late stage than patients at practices in the low category
+      (OR 0.94, 95% CI = 0.91 to 0.97, P<0.001) (see Supplementary Table S2).
+  notes: Unadjusted practice categorization with patient-level covariates. Direction matches adjusted practice analysis.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    odds_ratio: 0.94
+    ci:
+      low: 0.91
+      high: 0.97
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: under 30 CXRs per 1,000 registered patients
+    adjusted_for:
+    - label: sex
+    - label: age group
+    - label: ethnicity
+    - label: Charlson score
+    - label: individual deprivation quintile
+  claim_id: PMC11966530.c99
+  context_id: c1
+- subject:
+    kind: exposure
+    label: at least 40 CXRs per 1,000 registered patients
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e6
+  rests_on: text
+  locator:
+    section: Results
+    quote: The HR for patients in the 'high' group (≥40 CXRs/1000 patients) compared with the 'low' group (≤30 CXRs/1000 patients)
+      was 0.98 (95% CI = 0.96 to 0.99, P = 0.004) (see Supplementary Table S4), but this was not maintained at 5 years when
+      those who did not survive to 1 year were excluded (HR 0.99, 95% CI = 0.96 to 1.01, P = 0.338) (see Supplementary Table
+      S5).
+  notes: Death hazard with unadjusted practice categories. Used Methods cutoff confirmed in OSF workbook.
+  reported_stats:
+    p_value: 0.004
+    hazard_ratio: 0.98
+    ci:
+      low: 0.96
+      high: 0.99
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: under 30 CXRs per 1,000 registered patients
+    adjusted_for:
+    - label: sex
+    - label: age group
+    - label: ethnicity
+    - label: Charlson score
+    - label: individual deprivation quintile
+    time:
+      label: year 1
+  claim_id: PMC11966530.c100
+  context_id: c1
+- subject:
+    kind: exposure
+    label: at least 40 CXRs per 1,000 registered patients
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e6
+  rests_on: text
+  locator:
+    section: Results
+    quote: The HR for patients in the 'high' group (≥40 CXRs/1000 patients) compared with the 'low' group (≤30 CXRs/1000 patients)
+      was 0.98 (95% CI = 0.96 to 0.99, P = 0.004) (see Supplementary Table S4), but this was not maintained at 5 years when
+      those who did not survive to 1 year were excluded (HR 0.99, 95% CI = 0.96 to 1.01, P = 0.338) (see Supplementary Table
+      S5).
+  notes: All-cause death hazard conditional on survival to one year.
+  reported_stats:
+    p_value: 0.338
+    hazard_ratio: 0.99
+    ci:
+      low: 0.96
+      high: 1.01
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: under 30 CXRs per 1,000 registered patients
+    adjusted_for:
+    - label: sex
+    - label: age group
+    - label: ethnicity
+    - label: Charlson score
+    - label: individual deprivation quintile
+    time:
+      label: years 1–5
+  claim_id: PMC11966530.c101
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: stage and survival associations with CXR rate
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: age and exposure sensitivity analyses
+  direction: not_stated
+  significance: not_reported
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e7
+  rests_on: text
+  locator:
+    section: Results
+    quote: The results of the sensitivity analyses and exploratory analyses are presented in Supplementary Tables S7-S48 and
+      Supplementary Figures S3 and S4. The sensitivity analyses yielded results that were consistent with those reported in
+      the primary analyses.
+  notes: Reported consistent for age restrictions, continuous age and prior-year practice categories. No numerical estimates
+    in article body.
+  comparison:
+    type: multi_level
+  claim_id: PMC11966530.c102
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: stage III or IV versus I or II at diagnosis
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: seasonal variation in imaging and emergency diagnosis
+  direction: 'null'
+  significance: not_reported
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e7
+  rests_on: text
+  locator:
+    section: Results
+    quote: With respect to exploratory analyses, no evidence was found for a seasonal effect for cancer stage at diagnosis
+      that was attributable to variations in CXR rate and emergency diagnosis through the year.
+  notes: No evidence of a seasonal effect attributed to these variations. No numeric test in main text.
+  comparison:
+    type: multi_level
+  claim_id: PMC11966530.c103
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: stage III or IV versus I or II at diagnosis
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: highest third of prior personal CXR frequency
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e7
+  rests_on: text
+  locator:
+    section: Results
+    quote: 'Evidence was found that patients who had higher numbers of CXRs in the 5 years prior to diagnosis, excluding the
+      first year, were more likely to be diagnosed with early-stage disease: patients in the highest third of the CXR rates
+      in that period had an OR of 0.82 with respect to late-stage diagnosis (95% CI = 0.76 to 0.87, P<0.001) (see Supplementary
+      Table S41).'
+  notes: Exploratory individual exposure. Plan specifies days 365–1825 before diagnosis and patients diagnosed in 2018. Reference
+    not explicit in main text.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    odds_ratio: 0.82
+    ci:
+      low: 0.76
+      high: 0.87
+      level: 95
+  comparison:
+    type: multi_level
+  claim_id: PMC11966530.c104
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: overdiagnosis signal
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: higher CXR use practices
+  direction: 'null'
+  significance: not_reported
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: suggested
+  backed_by:
+  - e7
+  rests_on: text
+  locator:
+    section: Results
+    quote: In order to explore the possibility of overdiagnosis, an exploratory analysis was undertaken (see Supplementary
+      Table S48) to understand whether more cancers were found in practices with higher CXR use. Although this did not suggest
+      overdiagnosis, that possibility cannot be entirely dismissed.
+  notes: Exploratory cancer frequency comparison did not suggest overdiagnosis. Authors could not exclude it.
+  comparison:
+    type: two_group
+    comparator:
+      label: lower use
+  claim_id: PMC11966530.c105
+  context_id: c1
+discrepancies:
+- discrepancy_id: PMC11966530.d01
+  kind: within_paper
+  statements:
+  - locator:
+      section: Method
+    quote: On the advice of DID staff, practice CXR total counts of <5 for any single year were excluded as such low volumes
+      were likely to be erroneous.
+  - locator:
+      section: Results
+    quote: aGeneral practices with ≥1000 patients for which ≥3 CXRs were performed for at least 3 individual years in 2013-2017.
+  claim_ids:
+  - PMC11966530.c01
+- discrepancy_id: PMC11966530.d02
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: No association was demonstrated between Charlson Comorbidity Index score or ethnicity and early-stage diagnosis.
+  - locator:
+      section: Results
+    quote: Other 1.155 0.019 1.024 to 1.302
+  claim_ids:
+  - PMC11966530.c12
+- discrepancy_id: PMC11966530.d03
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: IMD quintiles 2 and 3 had favourable survival compared with IMD quintile 1 (least deprivation) at 1 year, with
+      HRs of 0.96 (95% CI = 0.94 to 9.98, P<0.001) and 0.97 (95% CI = 0.95 to 0.99, P = 0.002), respectively (Table 3); at
+      5 years, however, this association was not evident (Table 4).
+  - locator:
+      section: Results
+    quote: 2 0.962 <0.001 0.941 to 0.982
+  claim_ids:
+  - PMC11966530.c47
+- discrepancy_id: PMC11966530.d04
+  kind: within_paper
+  statements:
+  - locator:
+      section: Method
+    quote: 'These three categories were: low - <30 CXRs per 1000 patients;typical - 30-39 CXRs per 1000 patients; andhigh
+      - ≥40 CXRs per 1000 patients.'
+  - locator:
+      section: Results
+    quote: The HR for patients in the 'high' group (≥40 CXRs/1000 patients) compared with the 'low' group (≤30 CXRs/1000 patients)
+      was 0.98 (95% CI = 0.96 to 0.99, P = 0.004) (see Supplementary Table S4), but this was not maintained at 5 years when
+      those who did not survive to 1 year were excluded (HR 0.99, 95% CI = 0.96 to 1.01, P = 0.338) (see Supplementary Table
+      S5).
+  claim_ids:
+  - PMC11966530.c100
+  - PMC11966530.c101

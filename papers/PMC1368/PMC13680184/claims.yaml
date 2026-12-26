@@ -1,0 +1,2487 @@
+schema_version: '0.4'
+paper_id: PMC13680184
+claims:
+- subject:
+    kind: measured_outcome
+    label: tumor morphology
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: all incident registry cases
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure S1
+    quote: Among the 11,162 new cases recorded overall during the 2010-2023 period, adenocarcinomas represented the most common
+      morphological category (39.0%), followed by other/unspecified (33.8%), squamous cell carcinomas (15.5%), neuroendocrine
+      tumors (11.6%), and sarcomas (0.1%). The Pareto chart identified adenocarcinoma and the "other/unspecified" category
+      as the two main components of the morphological distribution, together accounting for 72.8% of the recorded cases.
+  notes: Adenocarcinoma and other or unspecified combined 72.8%. Incomplete characterization possible.
+  reported_stats:
+    adenocarcinomas: 4355
+    other_unspecified: 3769
+    squamous_cell: 1728
+    neuroendocrine: 1294
+    sarcomas: 16
+  claim_id: PMC13680184.c01
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: deaths during follow-up
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: primary analytical cohort
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table S15
+    quote: Among the 8,514 deaths recorded in the final analytical cohort, 6,990 were classified as lung-cancer-specific deaths
+      according to the predefined coding algorithm and 1,524 were classified as deaths from other causes and treated as competing
+      events in the Fine-Gray analysis.
+  notes: ICD-10 C33–34 or fallback ICD-9 162. Uncertain causes treated as other. Ten districts.
+  reported_stats:
+    deaths: 8514
+    cause_specific: 6990
+    other: 1524
+    person_months: 207600
+  claim_id: PMC13680184.c02
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: age
+    id: EFO:0000246
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: IDISE Q5 most deprived
+  direction: decrease
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Patients in Q1 were older on average than those in the other quintiles (mean age 71.4 years in Q1 vs. 68.0 years
+      in Q5) and had a lower proportion of males (58.9% vs. 68.4% in Q5).
+  notes: Mean years. Crude comparison, 2,584 in Q1 and 1,417 in Q5.
+  reported_stats:
+    Q1: 71.4
+    Q5: 68
+  comparison:
+    type: two_group
+    comparator:
+      label: IDISE Q1 least deprived
+  claim_id: PMC13680184.c03
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: male proportion
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: IDISE Q5 most deprived
+  direction: increase
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: 68.0 years in Q5) and had a lower proportion of males (58.9% vs. 68.4% in Q5).
+  notes: Percent. Crude comparison, 2,584 in Q1 and 1,417 in Q5.
+  reported_stats:
+    Q1: 58.9
+    Q5: 68.4
+  comparison:
+    type: two_group
+    comparator:
+      label: IDISE Q1 least deprived
+  claim_id: PMC13680184.c04
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: cause-specific death proportion
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: IDISE Q5 most deprived
+  direction: increase
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: The proportion of cause-specific deaths increased modestly from 68.0% in Q1 to 71.3% in Q5.
+  notes: Percent. Counts Q1 through Q5 were 1756, 1542, 1160, 1522, 1010. Crude comparison, 2,584 in Q1 and 1,417 in Q5.
+  reported_stats:
+    Q1: 68
+    Q5: 71.3
+  comparison:
+    type: two_group
+    comparator:
+      label: IDISE Q1 least deprived
+  claim_id: PMC13680184.c05
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: contextual smoking prevalence
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: IDISE Q5 most deprived
+  direction: increase
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Contextual smoking prevalence was lowest in Q1 (mean 22.8%) and highest in Q5 (33.1%).
+  notes: Mean percent across assigned strata. Individual smoking unknown. Crude comparison, 2,584 in Q1 and 1,417 in Q5.
+  reported_stats:
+    Q1: 22.8
+    Q5: 33.1
+  comparison:
+    type: two_group
+    comparator:
+      label: IDISE Q1 least deprived
+  claim_id: PMC13680184.c06
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: case mix across deprivation quintiles
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: analytical cohort
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2, Supplementary Table S3
+    quote: Diagnosis-period distributions were relatively similar across quintiles, while morphology, topography, and CCI/data-availability
+      categories showed only modest variation.
+  notes: Modest variation in morphology, site, Charlson categories and diagnosis period. Unknown linkage is a data category.
+  reported_stats:
+    Q1_adenocarcinoma_percent: 43.2
+    Q5_adenocarcinoma_percent: 39.2
+    Q1_unspecified_site_percent: 43.7
+    Q5_unspecified_site_percent: 44.6
+  claim_id: PMC13680184.c07
+  context_id: c1
+- subject:
+    kind: exposure
+    label: IDISE Q2
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: cause-specific survival after tracheal, bronchial or lung cancer
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1, Table 3
+    quote: 'Compared with Q1, the HRs were 1.07 for Q2 (95% CI: 1.01-1.13; p = 0.020), 1.10 for Q3 (95% CI: 1.03-1.16; p =
+      0.002), 1.11 for Q4 (95% CI: 1.03-1.18; p = 0.005), and 1.11 for Q5 (95% CI: 1.05-1.18; p < 0.001).'
+  notes: Hazard of cause-specific death. Primary district-clustered Cox. Curves separate modestly. No stage or treatment data.
+    Global proportionality test P<0.001, no individual IDISE violation (S16).
+  reported_stats:
+    p_value: 0.02
+    hazard_ratio: 1.07
+    ci:
+      low: 1.011
+      high: 1.133
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: IDISE Q1
+    adjusted_for:
+    - label: sex
+    - label: age
+    - label: morphology
+    - label: topography
+    - label: Charlson index or missing linkage
+  claim_id: PMC13680184.c08
+  context_id: c1
+- subject:
+    kind: exposure
+    label: IDISE Q3
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: cause-specific survival after tracheal, bronchial or lung cancer
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1, Table 3
+    quote: 'Compared with Q1, the HRs were 1.07 for Q2 (95% CI: 1.01-1.13; p = 0.020), 1.10 for Q3 (95% CI: 1.03-1.16; p =
+      0.002), 1.11 for Q4 (95% CI: 1.03-1.18; p = 0.005), and 1.11 for Q5 (95% CI: 1.05-1.18; p < 0.001).'
+  notes: Hazard of cause-specific death. Primary district-clustered Cox. Curves separate modestly. No stage or treatment data.
+    Global proportionality test P<0.001, no individual IDISE violation (S16).
+  reported_stats:
+    p_value: 0.002
+    hazard_ratio: 1.096
+    ci:
+      low: 1.034
+      high: 1.161
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: IDISE Q1
+    adjusted_for:
+    - label: sex
+    - label: age
+    - label: morphology
+    - label: topography
+    - label: Charlson index or missing linkage
+  claim_id: PMC13680184.c09
+  context_id: c1
+- subject:
+    kind: exposure
+    label: IDISE Q4
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: cause-specific survival after tracheal, bronchial or lung cancer
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1, Table 3
+    quote: 'Compared with Q1, the HRs were 1.07 for Q2 (95% CI: 1.01-1.13; p = 0.020), 1.10 for Q3 (95% CI: 1.03-1.16; p =
+      0.002), 1.11 for Q4 (95% CI: 1.03-1.18; p = 0.005), and 1.11 for Q5 (95% CI: 1.05-1.18; p < 0.001).'
+  notes: Hazard of cause-specific death. Primary district-clustered Cox. Curves separate modestly. No stage or treatment data.
+    Global proportionality test P<0.001, no individual IDISE violation (S16).
+  reported_stats:
+    p_value: 0.005
+    hazard_ratio: 1.105
+    ci:
+      low: 1.031
+      high: 1.185
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: IDISE Q1
+    adjusted_for:
+    - label: sex
+    - label: age
+    - label: morphology
+    - label: topography
+    - label: Charlson index or missing linkage
+  claim_id: PMC13680184.c10
+  context_id: c1
+- subject:
+    kind: exposure
+    label: IDISE Q5
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: cause-specific survival after tracheal, bronchial or lung cancer
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1, Table 3
+    quote: 'Compared with Q1, the HRs were 1.07 for Q2 (95% CI: 1.01-1.13; p = 0.020), 1.10 for Q3 (95% CI: 1.03-1.16; p =
+      0.002), 1.11 for Q4 (95% CI: 1.03-1.18; p = 0.005), and 1.11 for Q5 (95% CI: 1.05-1.18; p < 0.001).'
+  notes: Hazard of cause-specific death. Primary district-clustered Cox. Curves separate modestly. No stage or treatment data.
+    Global proportionality test P<0.001, no individual IDISE violation (S16).
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    hazard_ratio: 1.112
+    ci:
+      low: 1.05
+      high: 1.179
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: IDISE Q1
+    adjusted_for:
+    - label: sex
+    - label: age
+    - label: morphology
+    - label: topography
+    - label: Charlson index or missing linkage
+  claim_id: PMC13680184.c11
+  context_id: c1
+- subject:
+    kind: exposure
+    label: IDISE Q2
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: cause-specific survival after tracheal, bronchial or lung cancer
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 'When contextual PASSI smoking prevalence was added as a secondary sensitivity adjustment, the deprivation estimates
+      were modestly attenuated: HR 1.05 for Q2 (95% CI: 0.98-1.13; p = 0.175), 1.07 for Q3 (95% CI: 0.98-1.16; p = 0.110),
+      1.08 for Q4 (95% CI: 0.99-1.19; p = 0.090), and 1.09 for Q5 (95% CI: 0.99-1.19; p = 0.069).'
+  notes: Hazard of cause-specific death. Context-adjusted Cox. Attenuation cannot establish mediation.
+  reported_stats:
+    p_value: 0.175
+    hazard_ratio: 1.05
+    ci:
+      low: 0.978
+      high: 1.127
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: IDISE Q1
+    adjusted_for:
+    - label: sex
+    - label: age
+    - label: morphology
+    - label: topography
+    - label: Charlson index or missing linkage
+    - label: contextual smoking prevalence
+  claim_id: PMC13680184.c12
+  context_id: c1
+- subject:
+    kind: exposure
+    label: IDISE Q3
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: cause-specific survival after tracheal, bronchial or lung cancer
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 'When contextual PASSI smoking prevalence was added as a secondary sensitivity adjustment, the deprivation estimates
+      were modestly attenuated: HR 1.05 for Q2 (95% CI: 0.98-1.13; p = 0.175), 1.07 for Q3 (95% CI: 0.98-1.16; p = 0.110),
+      1.08 for Q4 (95% CI: 0.99-1.19; p = 0.090), and 1.09 for Q5 (95% CI: 0.99-1.19; p = 0.069).'
+  notes: Hazard of cause-specific death. Context-adjusted Cox. Attenuation cannot establish mediation.
+  reported_stats:
+    p_value: 0.11
+    hazard_ratio: 1.07
+    ci:
+      low: 0.985
+      high: 1.161
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: IDISE Q1
+    adjusted_for:
+    - label: sex
+    - label: age
+    - label: morphology
+    - label: topography
+    - label: Charlson index or missing linkage
+    - label: contextual smoking prevalence
+  claim_id: PMC13680184.c13
+  context_id: c1
+- subject:
+    kind: exposure
+    label: IDISE Q4
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: cause-specific survival after tracheal, bronchial or lung cancer
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 'When contextual PASSI smoking prevalence was added as a secondary sensitivity adjustment, the deprivation estimates
+      were modestly attenuated: HR 1.05 for Q2 (95% CI: 0.98-1.13; p = 0.175), 1.07 for Q3 (95% CI: 0.98-1.16; p = 0.110),
+      1.08 for Q4 (95% CI: 0.99-1.19; p = 0.090), and 1.09 for Q5 (95% CI: 0.99-1.19; p = 0.069).'
+  notes: Hazard of cause-specific death. Context-adjusted Cox. Attenuation cannot establish mediation.
+  reported_stats:
+    p_value: 0.09
+    hazard_ratio: 1.085
+    ci:
+      low: 0.987
+      high: 1.191
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: IDISE Q1
+    adjusted_for:
+    - label: sex
+    - label: age
+    - label: morphology
+    - label: topography
+    - label: Charlson index or missing linkage
+    - label: contextual smoking prevalence
+  claim_id: PMC13680184.c14
+  context_id: c1
+- subject:
+    kind: exposure
+    label: IDISE Q5
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: cause-specific survival after tracheal, bronchial or lung cancer
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 'When contextual PASSI smoking prevalence was added as a secondary sensitivity adjustment, the deprivation estimates
+      were modestly attenuated: HR 1.05 for Q2 (95% CI: 0.98-1.13; p = 0.175), 1.07 for Q3 (95% CI: 0.98-1.16; p = 0.110),
+      1.08 for Q4 (95% CI: 0.99-1.19; p = 0.090), and 1.09 for Q5 (95% CI: 0.99-1.19; p = 0.069).'
+  notes: Hazard of cause-specific death. Context-adjusted Cox. Attenuation cannot establish mediation.
+  reported_stats:
+    p_value: 0.069
+    hazard_ratio: 1.086
+    ci:
+      low: 0.994
+      high: 1.186
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: IDISE Q1
+    adjusted_for:
+    - label: sex
+    - label: age
+    - label: morphology
+    - label: topography
+    - label: Charlson index or missing linkage
+    - label: contextual smoking prevalence
+  claim_id: PMC13680184.c15
+  context_id: c1
+- subject:
+    kind: exposure
+    label: IDISE Q2
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: cause-specific survival after tracheal, bronchial or lung cancer
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table S11
+    quote: 'After adjustment for diagnostic period (2010-2014 reference; 2015-2019 and 2020-2023 indicators), the deprivation
+      estimates were essentially unchanged: Q2 HR 1.071 (95% CI 1.012-1.135; p = 0.018), Q3 HR 1.091 (95% CI 1.034-1.151;
+      p = 0.002), Q4 HR 1.103 (95% CI 1.027-1.184; p = 0.007), and Q5 HR 1.117 (95% CI 1.051-1.187; p < 0.001).'
+  notes: Hazard of cause-specific death. Three periods, reference 2010–14.
+  reported_stats:
+    p_value: 0.018
+    hazard_ratio: 1.071
+    ci:
+      low: 1.012
+      high: 1.135
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: IDISE Q1
+    adjusted_for:
+    - label: sex
+    - label: age
+    - label: morphology
+    - label: topography
+    - label: Charlson index or missing linkage
+    - label: diagnosis period
+  claim_id: PMC13680184.c16
+  context_id: c1
+- subject:
+    kind: exposure
+    label: IDISE Q3
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: cause-specific survival after tracheal, bronchial or lung cancer
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table S11
+    quote: 'After adjustment for diagnostic period (2010-2014 reference; 2015-2019 and 2020-2023 indicators), the deprivation
+      estimates were essentially unchanged: Q2 HR 1.071 (95% CI 1.012-1.135; p = 0.018), Q3 HR 1.091 (95% CI 1.034-1.151;
+      p = 0.002), Q4 HR 1.103 (95% CI 1.027-1.184; p = 0.007), and Q5 HR 1.117 (95% CI 1.051-1.187; p < 0.001).'
+  notes: Hazard of cause-specific death. Three periods, reference 2010–14.
+  reported_stats:
+    p_value: 0.002
+    hazard_ratio: 1.091
+    ci:
+      low: 1.034
+      high: 1.151
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: IDISE Q1
+    adjusted_for:
+    - label: sex
+    - label: age
+    - label: morphology
+    - label: topography
+    - label: Charlson index or missing linkage
+    - label: diagnosis period
+  claim_id: PMC13680184.c17
+  context_id: c1
+- subject:
+    kind: exposure
+    label: IDISE Q4
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: cause-specific survival after tracheal, bronchial or lung cancer
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table S11
+    quote: 'After adjustment for diagnostic period (2010-2014 reference; 2015-2019 and 2020-2023 indicators), the deprivation
+      estimates were essentially unchanged: Q2 HR 1.071 (95% CI 1.012-1.135; p = 0.018), Q3 HR 1.091 (95% CI 1.034-1.151;
+      p = 0.002), Q4 HR 1.103 (95% CI 1.027-1.184; p = 0.007), and Q5 HR 1.117 (95% CI 1.051-1.187; p < 0.001).'
+  notes: Hazard of cause-specific death. Three periods, reference 2010–14.
+  reported_stats:
+    p_value: 0.007
+    hazard_ratio: 1.103
+    ci:
+      low: 1.027
+      high: 1.184
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: IDISE Q1
+    adjusted_for:
+    - label: sex
+    - label: age
+    - label: morphology
+    - label: topography
+    - label: Charlson index or missing linkage
+    - label: diagnosis period
+  claim_id: PMC13680184.c18
+  context_id: c1
+- subject:
+    kind: exposure
+    label: IDISE Q5
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: cause-specific survival after tracheal, bronchial or lung cancer
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table S11
+    quote: 'After adjustment for diagnostic period (2010-2014 reference; 2015-2019 and 2020-2023 indicators), the deprivation
+      estimates were essentially unchanged: Q2 HR 1.071 (95% CI 1.012-1.135; p = 0.018), Q3 HR 1.091 (95% CI 1.034-1.151;
+      p = 0.002), Q4 HR 1.103 (95% CI 1.027-1.184; p = 0.007), and Q5 HR 1.117 (95% CI 1.051-1.187; p < 0.001).'
+  notes: Hazard of cause-specific death. Three periods, reference 2010–14.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    hazard_ratio: 1.117
+    ci:
+      low: 1.051
+      high: 1.187
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: IDISE Q1
+    adjusted_for:
+    - label: sex
+    - label: age
+    - label: morphology
+    - label: topography
+    - label: Charlson index or missing linkage
+    - label: diagnosis period
+  claim_id: PMC13680184.c19
+  context_id: c1
+- subject:
+    kind: exposure
+    label: IDISE Q2
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: cause-specific survival after tracheal, bronchial or lung cancer
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table S12
+    quote: 'In the analysis restricted to diagnoses in 2019-2023 (n = 3,940; 2,297 cause-specific deaths), point estimates
+      remained above unity, although precision was lower: Q2 HR 1.087 (95% CI 0.914-1.293; p = 0.345), Q3 HR 1.224 (95% CI
+      1.046-1.432; p = 0.012), Q4 HR 1.237 (95% CI 1.031-1.483; p = 0.022), and Q5 HR 1.124 (95% CI 0.970-1.303; p = 0.121).'
+  notes: Hazard of cause-specific death. Restricted to 2019–23.
+  reported_stats:
+    p_value: 0.345
+    hazard_ratio: 1.087
+    ci:
+      low: 0.914
+      high: 1.293
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: IDISE Q1
+    adjusted_for:
+    - label: sex
+    - label: age
+    - label: morphology
+    - label: topography
+    - label: Charlson index or missing linkage
+  claim_id: PMC13680184.c20
+  context_id: c1
+- subject:
+    kind: exposure
+    label: IDISE Q3
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: cause-specific survival after tracheal, bronchial or lung cancer
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table S12
+    quote: 'In the analysis restricted to diagnoses in 2019-2023 (n = 3,940; 2,297 cause-specific deaths), point estimates
+      remained above unity, although precision was lower: Q2 HR 1.087 (95% CI 0.914-1.293; p = 0.345), Q3 HR 1.224 (95% CI
+      1.046-1.432; p = 0.012), Q4 HR 1.237 (95% CI 1.031-1.483; p = 0.022), and Q5 HR 1.124 (95% CI 0.970-1.303; p = 0.121).'
+  notes: Hazard of cause-specific death. Restricted to 2019–23.
+  reported_stats:
+    p_value: 0.012
+    hazard_ratio: 1.224
+    ci:
+      low: 1.046
+      high: 1.432
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: IDISE Q1
+    adjusted_for:
+    - label: sex
+    - label: age
+    - label: morphology
+    - label: topography
+    - label: Charlson index or missing linkage
+  claim_id: PMC13680184.c21
+  context_id: c1
+- subject:
+    kind: exposure
+    label: IDISE Q4
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: cause-specific survival after tracheal, bronchial or lung cancer
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table S12
+    quote: 'In the analysis restricted to diagnoses in 2019-2023 (n = 3,940; 2,297 cause-specific deaths), point estimates
+      remained above unity, although precision was lower: Q2 HR 1.087 (95% CI 0.914-1.293; p = 0.345), Q3 HR 1.224 (95% CI
+      1.046-1.432; p = 0.012), Q4 HR 1.237 (95% CI 1.031-1.483; p = 0.022), and Q5 HR 1.124 (95% CI 0.970-1.303; p = 0.121).'
+  notes: Hazard of cause-specific death. Restricted to 2019–23.
+  reported_stats:
+    p_value: 0.022
+    hazard_ratio: 1.237
+    ci:
+      low: 1.031
+      high: 1.483
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: IDISE Q1
+    adjusted_for:
+    - label: sex
+    - label: age
+    - label: morphology
+    - label: topography
+    - label: Charlson index or missing linkage
+  claim_id: PMC13680184.c22
+  context_id: c1
+- subject:
+    kind: exposure
+    label: IDISE Q5
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: cause-specific survival after tracheal, bronchial or lung cancer
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table S12
+    quote: 'In the analysis restricted to diagnoses in 2019-2023 (n = 3,940; 2,297 cause-specific deaths), point estimates
+      remained above unity, although precision was lower: Q2 HR 1.087 (95% CI 0.914-1.293; p = 0.345), Q3 HR 1.224 (95% CI
+      1.046-1.432; p = 0.012), Q4 HR 1.237 (95% CI 1.031-1.483; p = 0.022), and Q5 HR 1.124 (95% CI 0.970-1.303; p = 0.121).'
+  notes: Hazard of cause-specific death. Restricted to 2019–23.
+  reported_stats:
+    p_value: 0.121
+    hazard_ratio: 1.124
+    ci:
+      low: 0.97
+      high: 1.303
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: IDISE Q1
+    adjusted_for:
+    - label: sex
+    - label: age
+    - label: morphology
+    - label: topography
+    - label: Charlson index or missing linkage
+  claim_id: PMC13680184.c23
+  context_id: c1
+- subject:
+    kind: exposure
+    label: IDISE Q2
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: cause-specific survival after tracheal, bronchial or lung cancer
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table S13
+    quote: A model omitting CCI produced closely comparable deprivation estimates (Q5 vs. Q1 HR 1.106; 95% CI 1.054-1.161;
+      p < 0.001), indicating that the main deprivation association was not dependent on CCI adjustment.
+  notes: Hazard of cause-specific death. Excludes administrative comorbidity.
+  reported_stats:
+    p_value: 0.034
+    hazard_ratio: 1.06
+    ci:
+      low: 1.004
+      high: 1.118
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: IDISE Q1
+    adjusted_for:
+    - label: sex
+    - label: age
+    - label: morphology
+    - label: topography
+  claim_id: PMC13680184.c24
+  context_id: c1
+- subject:
+    kind: exposure
+    label: IDISE Q3
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: cause-specific survival after tracheal, bronchial or lung cancer
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table S13
+    quote: A model omitting CCI produced closely comparable deprivation estimates (Q5 vs. Q1 HR 1.106; 95% CI 1.054-1.161;
+      p < 0.001), indicating that the main deprivation association was not dependent on CCI adjustment.
+  notes: Hazard of cause-specific death. Excludes administrative comorbidity.
+  reported_stats:
+    p_value: 0.009
+    hazard_ratio: 1.093
+    ci:
+      low: 1.022
+      high: 1.168
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: IDISE Q1
+    adjusted_for:
+    - label: sex
+    - label: age
+    - label: morphology
+    - label: topography
+  claim_id: PMC13680184.c25
+  context_id: c1
+- subject:
+    kind: exposure
+    label: IDISE Q4
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: cause-specific survival after tracheal, bronchial or lung cancer
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table S13
+    quote: A model omitting CCI produced closely comparable deprivation estimates (Q5 vs. Q1 HR 1.106; 95% CI 1.054-1.161;
+      p < 0.001), indicating that the main deprivation association was not dependent on CCI adjustment.
+  notes: Hazard of cause-specific death. Excludes administrative comorbidity.
+  reported_stats:
+    p_value: 0.002
+    hazard_ratio: 1.11
+    ci:
+      low: 1.041
+      high: 1.185
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: IDISE Q1
+    adjusted_for:
+    - label: sex
+    - label: age
+    - label: morphology
+    - label: topography
+  claim_id: PMC13680184.c26
+  context_id: c1
+- subject:
+    kind: exposure
+    label: IDISE Q5
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: cause-specific survival after tracheal, bronchial or lung cancer
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table S13
+    quote: A model omitting CCI produced closely comparable deprivation estimates (Q5 vs. Q1 HR 1.106; 95% CI 1.054-1.161;
+      p < 0.001), indicating that the main deprivation association was not dependent on CCI adjustment.
+  notes: Hazard of cause-specific death. Excludes administrative comorbidity.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    hazard_ratio: 1.106
+    ci:
+      low: 1.054
+      high: 1.161
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: IDISE Q1
+    adjusted_for:
+    - label: sex
+    - label: age
+    - label: morphology
+    - label: topography
+  claim_id: PMC13680184.c27
+  context_id: c1
+- subject:
+    kind: exposure
+    label: IDISE Q2
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: cause-specific survival after tracheal, bronchial or lung cancer
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table S14
+    quote: With finite-sample correction of the DSB-clustered covariance and t-based inference with 9 degrees of freedom,
+      the corresponding estimates remained statistically significant for Q2-Q5; for Q5 vs. Q1, HR 1.112 (95% CI 1.040-1.189;
+      p = 0.006).
+  notes: Hazard of cause-specific death. Finite sample correction, t inference on nine df.
+  reported_stats:
+    p_value: 0.045
+    hazard_ratio: 1.07
+    ci:
+      low: 1.002
+      high: 1.144
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: IDISE Q1
+    adjusted_for:
+    - label: sex
+    - label: age
+    - label: morphology
+    - label: topography
+    - label: Charlson index or missing linkage
+  claim_id: PMC13680184.c28
+  context_id: c1
+- subject:
+    kind: exposure
+    label: IDISE Q3
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: cause-specific survival after tracheal, bronchial or lung cancer
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table S14
+    quote: With finite-sample correction of the DSB-clustered covariance and t-based inference with 9 degrees of freedom,
+      the corresponding estimates remained statistically significant for Q2-Q5; for Q5 vs. Q1, HR 1.112 (95% CI 1.040-1.189;
+      p = 0.006).
+  notes: Hazard of cause-specific death. Finite sample correction, t inference on nine df.
+  reported_stats:
+    p_value: 0.013
+    hazard_ratio: 1.096
+    ci:
+      low: 1.025
+      high: 1.171
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: IDISE Q1
+    adjusted_for:
+    - label: sex
+    - label: age
+    - label: morphology
+    - label: topography
+    - label: Charlson index or missing linkage
+  claim_id: PMC13680184.c29
+  context_id: c1
+- subject:
+    kind: exposure
+    label: IDISE Q4
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: cause-specific survival after tracheal, bronchial or lung cancer
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table S14
+    quote: With finite-sample correction of the DSB-clustered covariance and t-based inference with 9 degrees of freedom,
+      the corresponding estimates remained statistically significant for Q2-Q5; for Q5 vs. Q1, HR 1.112 (95% CI 1.040-1.189;
+      p = 0.006).
+  notes: Hazard of cause-specific death. Finite sample correction, t inference on nine df.
+  reported_stats:
+    p_value: 0.02
+    hazard_ratio: 1.105
+    ci:
+      low: 1.02
+      high: 1.198
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: IDISE Q1
+    adjusted_for:
+    - label: sex
+    - label: age
+    - label: morphology
+    - label: topography
+    - label: Charlson index or missing linkage
+  claim_id: PMC13680184.c30
+  context_id: c1
+- subject:
+    kind: exposure
+    label: IDISE Q5
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: cause-specific survival after tracheal, bronchial or lung cancer
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table S14
+    quote: With finite-sample correction of the DSB-clustered covariance and t-based inference with 9 degrees of freedom,
+      the corresponding estimates remained statistically significant for Q2-Q5; for Q5 vs. Q1, HR 1.112 (95% CI 1.040-1.189;
+      p = 0.006).
+  notes: Hazard of cause-specific death. Finite sample correction, t inference on nine df.
+  reported_stats:
+    p_value: 0.006
+    hazard_ratio: 1.112
+    ci:
+      low: 1.04
+      high: 1.189
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: IDISE Q1
+    adjusted_for:
+    - label: sex
+    - label: age
+    - label: morphology
+    - label: topography
+    - label: Charlson index or missing linkage
+  claim_id: PMC13680184.c31
+  context_id: c1
+- subject:
+    kind: exposure
+    label: IDISE Q2
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: cause-specific survival after tracheal, bronchial or lung cancer
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: text
+  locator:
+    section: Results
+    quote: 'Without cluster-robust variance, the HRs for Q2-Q5 vs. Q1 were 1.07 (95% CI: 1.00-1.15; p = 0.053), 1.10 (95%
+      CI: 1.02-1.18; p = 0.017), 1.11 (95% CI: 1.03-1.18; p = 0.005), and 1.11 (95% CI: 1.03-1.20; p = 0.008), respectively.'
+  notes: Hazard of cause-specific death. Conventional variance without clustering. Q2 inference sensitive to variance choice.
+  reported_stats:
+    p_value: 0.053
+    hazard_ratio: 1.07
+    ci:
+      low: 1
+      high: 1.15
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: IDISE Q1
+    adjusted_for:
+    - label: sex
+    - label: age
+    - label: morphology
+    - label: topography
+    - label: Charlson index or missing linkage
+  claim_id: PMC13680184.c32
+  context_id: c1
+- subject:
+    kind: exposure
+    label: IDISE Q3
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: cause-specific survival after tracheal, bronchial or lung cancer
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: text
+  locator:
+    section: Results
+    quote: 'Without cluster-robust variance, the HRs for Q2-Q5 vs. Q1 were 1.07 (95% CI: 1.00-1.15; p = 0.053), 1.10 (95%
+      CI: 1.02-1.18; p = 0.017), 1.11 (95% CI: 1.03-1.18; p = 0.005), and 1.11 (95% CI: 1.03-1.20; p = 0.008), respectively.'
+  notes: Hazard of cause-specific death. Conventional variance without clustering. Q2 inference sensitive to variance choice.
+  reported_stats:
+    p_value: 0.017
+    hazard_ratio: 1.1
+    ci:
+      low: 1.02
+      high: 1.18
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: IDISE Q1
+    adjusted_for:
+    - label: sex
+    - label: age
+    - label: morphology
+    - label: topography
+    - label: Charlson index or missing linkage
+  claim_id: PMC13680184.c33
+  context_id: c1
+- subject:
+    kind: exposure
+    label: IDISE Q4
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: cause-specific survival after tracheal, bronchial or lung cancer
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: text
+  locator:
+    section: Results
+    quote: 'Without cluster-robust variance, the HRs for Q2-Q5 vs. Q1 were 1.07 (95% CI: 1.00-1.15; p = 0.053), 1.10 (95%
+      CI: 1.02-1.18; p = 0.017), 1.11 (95% CI: 1.03-1.18; p = 0.005), and 1.11 (95% CI: 1.03-1.20; p = 0.008), respectively.'
+  notes: Hazard of cause-specific death. Conventional variance without clustering. Q2 inference sensitive to variance choice.
+  reported_stats:
+    p_value: 0.005
+    hazard_ratio: 1.11
+    ci:
+      low: 1.03
+      high: 1.18
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: IDISE Q1
+    adjusted_for:
+    - label: sex
+    - label: age
+    - label: morphology
+    - label: topography
+    - label: Charlson index or missing linkage
+  claim_id: PMC13680184.c34
+  context_id: c1
+- subject:
+    kind: exposure
+    label: IDISE Q5
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: cause-specific survival after tracheal, bronchial or lung cancer
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: text
+  locator:
+    section: Results
+    quote: 'Without cluster-robust variance, the HRs for Q2-Q5 vs. Q1 were 1.07 (95% CI: 1.00-1.15; p = 0.053), 1.10 (95%
+      CI: 1.02-1.18; p = 0.017), 1.11 (95% CI: 1.03-1.18; p = 0.005), and 1.11 (95% CI: 1.03-1.20; p = 0.008), respectively.'
+  notes: Hazard of cause-specific death. Conventional variance without clustering. Q2 inference sensitive to variance choice.
+  reported_stats:
+    p_value: 0.008
+    hazard_ratio: 1.11
+    ci:
+      low: 1.03
+      high: 1.2
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: IDISE Q1
+    adjusted_for:
+    - label: sex
+    - label: age
+    - label: morphology
+    - label: topography
+    - label: Charlson index or missing linkage
+  claim_id: PMC13680184.c35
+  context_id: c1
+- subject:
+    kind: exposure
+    label: IDISE Q2
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: cause-specific survival after tracheal, bronchial or lung cancer
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: text
+  locator:
+    section: Results
+    quote: 'The deprivation estimates remained similar to those observed in the primary analysis: HR 1.083 for Q2 vs. Q1 (95%
+      CI: 1.033-1.135; p = 0.001), 1.099 for Q3 (95% CI: 1.035-1.167; p = 0.002), 1.115 for Q4 (95% CI: 1.024-1.214; p = 0.013),
+      and 1.117 for Q5 (95% CI: 1.057-1.180; p < 0.001).'
+  notes: Hazard of cause-specific death. Retention of nonpositive survival times.
+  reported_stats:
+    p_value: 0.001
+    hazard_ratio: 1.083
+    ci:
+      low: 1.033
+      high: 1.135
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: IDISE Q1
+    adjusted_for:
+    - label: sex
+    - label: age
+    - label: morphology
+    - label: topography
+    - label: Charlson index or missing linkage
+  claim_id: PMC13680184.c36
+  context_id: c1
+- subject:
+    kind: exposure
+    label: IDISE Q3
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: cause-specific survival after tracheal, bronchial or lung cancer
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: text
+  locator:
+    section: Results
+    quote: 'The deprivation estimates remained similar to those observed in the primary analysis: HR 1.083 for Q2 vs. Q1 (95%
+      CI: 1.033-1.135; p = 0.001), 1.099 for Q3 (95% CI: 1.035-1.167; p = 0.002), 1.115 for Q4 (95% CI: 1.024-1.214; p = 0.013),
+      and 1.117 for Q5 (95% CI: 1.057-1.180; p < 0.001).'
+  notes: Hazard of cause-specific death. Retention of nonpositive survival times.
+  reported_stats:
+    p_value: 0.002
+    hazard_ratio: 1.099
+    ci:
+      low: 1.035
+      high: 1.167
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: IDISE Q1
+    adjusted_for:
+    - label: sex
+    - label: age
+    - label: morphology
+    - label: topography
+    - label: Charlson index or missing linkage
+  claim_id: PMC13680184.c37
+  context_id: c1
+- subject:
+    kind: exposure
+    label: IDISE Q4
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: cause-specific survival after tracheal, bronchial or lung cancer
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: text
+  locator:
+    section: Results
+    quote: 'The deprivation estimates remained similar to those observed in the primary analysis: HR 1.083 for Q2 vs. Q1 (95%
+      CI: 1.033-1.135; p = 0.001), 1.099 for Q3 (95% CI: 1.035-1.167; p = 0.002), 1.115 for Q4 (95% CI: 1.024-1.214; p = 0.013),
+      and 1.117 for Q5 (95% CI: 1.057-1.180; p < 0.001).'
+  notes: Hazard of cause-specific death. Retention of nonpositive survival times.
+  reported_stats:
+    p_value: 0.013
+    hazard_ratio: 1.115
+    ci:
+      low: 1.024
+      high: 1.214
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: IDISE Q1
+    adjusted_for:
+    - label: sex
+    - label: age
+    - label: morphology
+    - label: topography
+    - label: Charlson index or missing linkage
+  claim_id: PMC13680184.c38
+  context_id: c1
+- subject:
+    kind: exposure
+    label: IDISE Q5
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: cause-specific survival after tracheal, bronchial or lung cancer
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: text
+  locator:
+    section: Results
+    quote: 'The deprivation estimates remained similar to those observed in the primary analysis: HR 1.083 for Q2 vs. Q1 (95%
+      CI: 1.033-1.135; p = 0.001), 1.099 for Q3 (95% CI: 1.035-1.167; p = 0.002), 1.115 for Q4 (95% CI: 1.024-1.214; p = 0.013),
+      and 1.117 for Q5 (95% CI: 1.057-1.180; p < 0.001).'
+  notes: Hazard of cause-specific death. Retention of nonpositive survival times.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    hazard_ratio: 1.117
+    ci:
+      low: 1.057
+      high: 1.18
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: IDISE Q1
+    adjusted_for:
+    - label: sex
+    - label: age
+    - label: morphology
+    - label: topography
+    - label: Charlson index or missing linkage
+  claim_id: PMC13680184.c39
+  context_id: c1
+- subject:
+    kind: exposure
+    label: district and sex smoking prevalence, one percentage point higher
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: cause-specific survival after tracheal, bronchial or lung cancer
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 'Contextual smoking prevalence itself was not statistically associated with cause-specific mortality (HR 1.002
+      per one-percentage-point increase; 95% CI: 0.998-1.007; p = 0.274).'
+  notes: Ecological smoking measure only. Timing differs from diagnosis.
+  reported_stats:
+    p_value: 0.274
+    hazard_ratio: 1.002
+    ci:
+      low: 0.998
+      high: 1.007
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: one percentage point lower
+    adjusted_for:
+    - label: sex
+    - label: age
+    - label: morphology
+    - label: topography
+    - label: Charlson index or missing linkage
+    - label: IDISE quintile
+  claim_id: PMC13680184.c40
+  context_id: c1
+- subject:
+    kind: exposure
+    label: male
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: cause-specific survival after tracheal, bronchial or lung cancer
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4, Figure 2
+    quote: Male sex was associated with an approximately 20% higher cause-specific mortality hazard compared with female sex.
+  notes: Primary Cox death hazard. No adjustment for stage or treatment.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    hazard_ratio: 1.204
+    ci:
+      low: 1.152
+      high: 1.258
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: female
+    adjusted_for:
+    - label: age
+    - label: morphology
+    - label: topography
+    - label: Charlson index or missing linkage
+    - label: IDISE quintile
+  claim_id: PMC13680184.c41
+  context_id: c1
+- subject:
+    kind: exposure
+    label: one year older at diagnosis
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: cause-specific survival after tracheal, bronchial or lung cancer
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4, Figure 2
+    quote: Age was associated with an approximately 1.2% increase in hazard per additional year.
+  notes: Primary Cox death hazard. No adjustment for stage or treatment.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    hazard_ratio: 1.012
+    ci:
+      low: 1.008
+      high: 1.017
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: one year younger
+    adjusted_for:
+    - label: sex
+    - label: morphology
+    - label: topography
+    - label: Charlson index or missing linkage
+    - label: IDISE quintile
+  claim_id: PMC13680184.c42
+  context_id: c1
+- subject:
+    kind: disease
+    label: adenocarcinoma
+    id: MONDO:0004970
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: cause-specific survival after tracheal, bronchial or lung cancer
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4, Figure 2
+    quote: Compared with squamous cell carcinomas, adenocarcinomas had a comparable risk, while neuroendocrine tumors and
+      the "other/unspecified" category had a worse prognosis.
+  notes: Primary Cox death hazard. No adjustment for stage or treatment.
+  reported_stats:
+    p_value: 0.208
+    hazard_ratio: 0.959
+    ci:
+      low: 0.9
+      high: 1.023
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: squamous cell carcinoma
+    adjusted_for:
+    - label: sex
+    - label: age
+    - label: topography
+    - label: Charlson index or missing linkage
+    - label: IDISE quintile
+  claim_id: PMC13680184.c43
+  context_id: c1
+- subject:
+    kind: disease
+    label: neuroendocrine tumor
+    id: MONDO:0019496
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: cause-specific survival after tracheal, bronchial or lung cancer
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4, Figure 2
+    quote: Compared with squamous cell carcinomas, adenocarcinomas had a comparable risk, while neuroendocrine tumors and
+      the "other/unspecified" category had a worse prognosis.
+  notes: Primary Cox death hazard. No adjustment for stage or treatment.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    hazard_ratio: 1.443
+    ci:
+      low: 1.354
+      high: 1.539
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: squamous cell carcinoma
+    adjusted_for:
+    - label: sex
+    - label: age
+    - label: topography
+    - label: Charlson index or missing linkage
+    - label: IDISE quintile
+  claim_id: PMC13680184.c44
+  context_id: c1
+- subject:
+    kind: disease
+    label: sarcoma
+    id: MONDO:0005089
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: cause-specific survival after tracheal, bronchial or lung cancer
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4, Figure 2
+    quote: Sarcomas showed an estimated risk greater than one but not statistically significant, likely due to the extremely
+      small sample size.
+  notes: Primary Cox death hazard. Very few cases.
+  reported_stats:
+    p_value: 0.338
+    hazard_ratio: 1.369
+    ci:
+      low: 0.72
+      high: 2.606
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: squamous cell carcinoma
+    adjusted_for:
+    - label: sex
+    - label: age
+    - label: topography
+    - label: Charlson index or missing linkage
+    - label: IDISE quintile
+  claim_id: PMC13680184.c45
+  context_id: c1
+- subject:
+    kind: exposure
+    label: other or unspecified morphology
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: cause-specific survival after tracheal, bronchial or lung cancer
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4, Figure 2
+    quote: Compared with squamous cell carcinomas, adenocarcinomas had a comparable risk, while neuroendocrine tumors and
+      the "other/unspecified" category had a worse prognosis.
+  notes: Primary Cox death hazard. No adjustment for stage or treatment.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    hazard_ratio: 1.731
+    ci:
+      low: 1.563
+      high: 1.917
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: squamous cell carcinoma
+    adjusted_for:
+    - label: sex
+    - label: age
+    - label: topography
+    - label: Charlson index or missing linkage
+    - label: IDISE quintile
+  claim_id: PMC13680184.c46
+  context_id: c1
+- subject:
+    kind: exposure
+    label: upper lobe
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: cause-specific survival after tracheal, bronchial or lung cancer
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4, Figure 2
+    quote: 'Compared with the trachea and main bronchi, known lobar sites were associated with a more favorable prognosis:
+      a risk reduction of between approximately 37% and 49%.'
+  notes: Primary Cox death hazard. No adjustment for stage or treatment.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    hazard_ratio: 0.559
+    ci:
+      low: 0.501
+      high: 0.622
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: trachea or main bronchi
+    adjusted_for:
+    - label: sex
+    - label: age
+    - label: morphology
+    - label: Charlson index or missing linkage
+    - label: IDISE quintile
+  claim_id: PMC13680184.c47
+  context_id: c1
+- subject:
+    kind: exposure
+    label: middle lobe
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: cause-specific survival after tracheal, bronchial or lung cancer
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4, Figure 2
+    quote: 'Compared with the trachea and main bronchi, known lobar sites were associated with a more favorable prognosis:
+      a risk reduction of between approximately 37% and 49%.'
+  notes: Primary Cox death hazard. No adjustment for stage or treatment.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    hazard_ratio: 0.628
+    ci:
+      low: 0.56
+      high: 0.704
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: trachea or main bronchi
+    adjusted_for:
+    - label: sex
+    - label: age
+    - label: morphology
+    - label: Charlson index or missing linkage
+    - label: IDISE quintile
+  claim_id: PMC13680184.c48
+  context_id: c1
+- subject:
+    kind: exposure
+    label: lower lobe
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: cause-specific survival after tracheal, bronchial or lung cancer
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4, Figure 2
+    quote: 'Compared with the trachea and main bronchi, known lobar sites were associated with a more favorable prognosis:
+      a risk reduction of between approximately 37% and 49%.'
+  notes: Primary Cox death hazard. No adjustment for stage or treatment.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    hazard_ratio: 0.51
+    ci:
+      low: 0.473
+      high: 0.551
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: trachea or main bronchi
+    adjusted_for:
+    - label: sex
+    - label: age
+    - label: morphology
+    - label: Charlson index or missing linkage
+    - label: IDISE quintile
+  claim_id: PMC13680184.c49
+  context_id: c1
+- subject:
+    kind: exposure
+    label: overlapping lesion
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: cause-specific survival after tracheal, bronchial or lung cancer
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4, Figure 2
+    quote: Overlapping lesions and unspecified sites also showed HRs below 1, although the magnitude of the association was
+      less pronounced than for known lobar sites.
+  notes: Primary Cox death hazard. No adjustment for stage or treatment.
+  reported_stats:
+    p_value: 0.01
+    hazard_ratio: 0.815
+    ci:
+      low: 0.697
+      high: 0.953
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: trachea or main bronchi
+    adjusted_for:
+    - label: sex
+    - label: age
+    - label: morphology
+    - label: Charlson index or missing linkage
+    - label: IDISE quintile
+  claim_id: PMC13680184.c50
+  context_id: c1
+- subject:
+    kind: exposure
+    label: unspecified site
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: cause-specific survival after tracheal, bronchial or lung cancer
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4, Figure 2
+    quote: Overlapping lesions and unspecified sites also showed HRs below 1, although the magnitude of the association was
+      less pronounced than for known lobar sites.
+  notes: Primary Cox death hazard. No adjustment for stage or treatment.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    hazard_ratio: 0.839
+    ci:
+      low: 0.764
+      high: 0.921
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: trachea or main bronchi
+    adjusted_for:
+    - label: sex
+    - label: age
+    - label: morphology
+    - label: Charlson index or missing linkage
+    - label: IDISE quintile
+  claim_id: PMC13680184.c51
+  context_id: c1
+- subject:
+    kind: exposure
+    label: Charlson index one
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: cause-specific survival after tracheal, bronchial or lung cancer
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4, Figure 2
+    quote: CCI 1 was not significantly associated with the outcome, whereas CCI 2+ was associated with a modest increase in
+      cause-specific mortality.
+  notes: Primary Cox death hazard. Charlson ascertainment window uncertain.
+  reported_stats:
+    p_value: 0.229
+    hazard_ratio: 0.908
+    ci:
+      low: 0.775
+      high: 1.063
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: Charlson index zero
+    adjusted_for:
+    - label: sex
+    - label: age
+    - label: morphology
+    - label: topography
+    - label: IDISE quintile
+  claim_id: PMC13680184.c52
+  context_id: c1
+- subject:
+    kind: exposure
+    label: Charlson index at least two
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: cause-specific survival after tracheal, bronchial or lung cancer
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4, Figure 2
+    quote: CCI 1 was not significantly associated with the outcome, whereas CCI 2+ was associated with a modest increase in
+      cause-specific mortality.
+  notes: Primary Cox death hazard. Charlson ascertainment window uncertain.
+  reported_stats:
+    p_value: 0.023
+    hazard_ratio: 1.096
+    ci:
+      low: 1.013
+      high: 1.185
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: Charlson index zero
+    adjusted_for:
+    - label: sex
+    - label: age
+    - label: morphology
+    - label: topography
+    - label: IDISE quintile
+  claim_id: PMC13680184.c53
+  context_id: c1
+- subject:
+    kind: exposure
+    label: unlinked Charlson record
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: cause-specific survival after tracheal, bronchial or lung cancer
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4, Figure 2
+    quote: The "No linked CCI record/unknown" category showed the largest positive association among the CCI/data-availability
+      categories (HR 1.77).
+  notes: Primary Cox death hazard. Linkage status has no defined clinical meaning.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    hazard_ratio: 1.77
+    ci:
+      low: 1.56
+      high: 2.008
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: Charlson index zero
+    adjusted_for:
+    - label: sex
+    - label: age
+    - label: morphology
+    - label: topography
+    - label: IDISE quintile
+  claim_id: PMC13680184.c54
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: cumulative incidence of cause-specific death
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: IDISE Q2
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table S10
+    quote: 'Compared with Q1, the sHRs were 1.072 for Q2 (95% CI: 1.016-1.131; p = 0.011), 1.022 for Q3 (95% CI: 0.960-1.089;
+      p = 0.491), 1.084 for Q4 (95% CI: 1.016-1.156; p = 0.015), and 1.097 for Q5 (95% CI: 1.048-1.148; p < 0.001).'
+  notes: Fine–Gray accounting for 1,524 competing deaths. Full adjustment set not restated in S10. Distinct from cause-specific
+    Cox hazard.
+  reported_stats:
+    p_value: 0.011
+    subdistribution_hazard_ratio: 1.072
+    ci:
+      low: 1.016
+      high: 1.131
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: IDISE Q1
+  claim_id: PMC13680184.c55
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: cumulative incidence of cause-specific death
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: IDISE Q3
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table S10
+    quote: 'Compared with Q1, the sHRs were 1.072 for Q2 (95% CI: 1.016-1.131; p = 0.011), 1.022 for Q3 (95% CI: 0.960-1.089;
+      p = 0.491), 1.084 for Q4 (95% CI: 1.016-1.156; p = 0.015), and 1.097 for Q5 (95% CI: 1.048-1.148; p < 0.001).'
+  notes: Fine–Gray accounting for 1,524 competing deaths. Full adjustment set not restated in S10. Distinct from cause-specific
+    Cox hazard.
+  reported_stats:
+    p_value: 0.491
+    subdistribution_hazard_ratio: 1.022
+    ci:
+      low: 0.96
+      high: 1.089
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: IDISE Q1
+  claim_id: PMC13680184.c56
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: cumulative incidence of cause-specific death
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: IDISE Q4
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table S10
+    quote: 'Compared with Q1, the sHRs were 1.072 for Q2 (95% CI: 1.016-1.131; p = 0.011), 1.022 for Q3 (95% CI: 0.960-1.089;
+      p = 0.491), 1.084 for Q4 (95% CI: 1.016-1.156; p = 0.015), and 1.097 for Q5 (95% CI: 1.048-1.148; p < 0.001).'
+  notes: Fine–Gray accounting for 1,524 competing deaths. Full adjustment set not restated in S10. Distinct from cause-specific
+    Cox hazard.
+  reported_stats:
+    p_value: 0.015
+    subdistribution_hazard_ratio: 1.084
+    ci:
+      low: 1.016
+      high: 1.156
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: IDISE Q1
+  claim_id: PMC13680184.c57
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: cumulative incidence of cause-specific death
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: IDISE Q5
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3, Supplementary Table S10
+    quote: 'Compared with Q1, the sHRs were 1.072 for Q2 (95% CI: 1.016-1.131; p = 0.011), 1.022 for Q3 (95% CI: 0.960-1.089;
+      p = 0.491), 1.084 for Q4 (95% CI: 1.016-1.156; p = 0.015), and 1.097 for Q5 (95% CI: 1.048-1.148; p < 0.001).'
+  notes: Fine–Gray accounting for 1,524 competing deaths. Full adjustment set not restated in S10. Distinct from cause-specific
+    Cox hazard.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    subdistribution_hazard_ratio: 1.097
+    ci:
+      low: 1.048
+      high: 1.148
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: IDISE Q1
+  claim_id: PMC13680184.c58
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: deprivation hazard ratio for cause-specific death, Q2 versus Q1
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: male
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: text
+  locator:
+    section: Results
+    quote: 'With female sex and Q1 as the reference categories, the interaction coefficients on the log-hazard scale were
+      β = −0.018 for Q2 × male, β = −0.070 for Q3 × male, β = 0.034 for Q4 × male, and β = 0.014 for Q5 × male. These corresponded
+      to interaction HRs of 0.982 for Q2 × male (95% CI: 0.869-1.111; p = 0.774), 0.933 for Q3 × male (95% CI: 0.760-1.145;
+      p = 0.505), 1.034 for Q4 × male (95% CI: 0.915-1.169; p = 0.592), and 1.014 for Q5 × male (95% CI: 0.840-1.225; p =
+      0.883).'
+  notes: Exploratory product term, ratio of hazard ratios. Log coefficient -0.018.
+  reported_stats:
+    p_value: 0.774
+    interaction_hazard_ratio: 0.982
+    ci:
+      low: 0.869
+      high: 1.111
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: female
+    adjusted_for:
+    - label: sex
+    - label: age
+    - label: morphology
+    - label: topography
+    - label: Charlson index or missing linkage
+    - label: IDISE quintile
+  claim_id: PMC13680184.c59
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: deprivation hazard ratio for cause-specific death, Q3 versus Q1
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: male
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: text
+  locator:
+    section: Results
+    quote: 'With female sex and Q1 as the reference categories, the interaction coefficients on the log-hazard scale were
+      β = −0.018 for Q2 × male, β = −0.070 for Q3 × male, β = 0.034 for Q4 × male, and β = 0.014 for Q5 × male. These corresponded
+      to interaction HRs of 0.982 for Q2 × male (95% CI: 0.869-1.111; p = 0.774), 0.933 for Q3 × male (95% CI: 0.760-1.145;
+      p = 0.505), 1.034 for Q4 × male (95% CI: 0.915-1.169; p = 0.592), and 1.014 for Q5 × male (95% CI: 0.840-1.225; p =
+      0.883).'
+  notes: Exploratory product term, ratio of hazard ratios. Log coefficient -0.07.
+  reported_stats:
+    p_value: 0.505
+    interaction_hazard_ratio: 0.933
+    ci:
+      low: 0.76
+      high: 1.145
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: female
+    adjusted_for:
+    - label: sex
+    - label: age
+    - label: morphology
+    - label: topography
+    - label: Charlson index or missing linkage
+    - label: IDISE quintile
+  claim_id: PMC13680184.c60
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: deprivation hazard ratio for cause-specific death, Q4 versus Q1
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: male
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: text
+  locator:
+    section: Results
+    quote: 'With female sex and Q1 as the reference categories, the interaction coefficients on the log-hazard scale were
+      β = −0.018 for Q2 × male, β = −0.070 for Q3 × male, β = 0.034 for Q4 × male, and β = 0.014 for Q5 × male. These corresponded
+      to interaction HRs of 0.982 for Q2 × male (95% CI: 0.869-1.111; p = 0.774), 0.933 for Q3 × male (95% CI: 0.760-1.145;
+      p = 0.505), 1.034 for Q4 × male (95% CI: 0.915-1.169; p = 0.592), and 1.014 for Q5 × male (95% CI: 0.840-1.225; p =
+      0.883).'
+  notes: Exploratory product term, ratio of hazard ratios. Log coefficient 0.034.
+  reported_stats:
+    p_value: 0.592
+    interaction_hazard_ratio: 1.034
+    ci:
+      low: 0.915
+      high: 1.169
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: female
+    adjusted_for:
+    - label: sex
+    - label: age
+    - label: morphology
+    - label: topography
+    - label: Charlson index or missing linkage
+    - label: IDISE quintile
+  claim_id: PMC13680184.c61
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: deprivation hazard ratio for cause-specific death, Q5 versus Q1
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: male
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: text
+  locator:
+    section: Results
+    quote: 'With female sex and Q1 as the reference categories, the interaction coefficients on the log-hazard scale were
+      β = −0.018 for Q2 × male, β = −0.070 for Q3 × male, β = 0.034 for Q4 × male, and β = 0.014 for Q5 × male. These corresponded
+      to interaction HRs of 0.982 for Q2 × male (95% CI: 0.869-1.111; p = 0.774), 0.933 for Q3 × male (95% CI: 0.760-1.145;
+      p = 0.505), 1.034 for Q4 × male (95% CI: 0.915-1.169; p = 0.592), and 1.014 for Q5 × male (95% CI: 0.840-1.225; p =
+      0.883).'
+  notes: Exploratory product term, ratio of hazard ratios. Log coefficient 0.014.
+  reported_stats:
+    p_value: 0.883
+    interaction_hazard_ratio: 1.014
+    ci:
+      low: 0.84
+      high: 1.225
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: female
+    adjusted_for:
+    - label: sex
+    - label: age
+    - label: morphology
+    - label: topography
+    - label: Charlson index or missing linkage
+    - label: IDISE quintile
+  claim_id: PMC13680184.c62
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: deprivation association with cause-specific mortality
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: four sex by deprivation interactions
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: text
+  locator:
+    section: Results
+    quote: A joint omnibus Wald test of the four interaction terms was also non-significant (χ2 = 2.45, 4 df ; p = 0.653).
+      Thus, neither the individual product terms nor the global test provided evidence of effect modification by sex; the
+      interaction analysis remains exploratory.
+  notes: Joint Wald test, exploratory.
+  reported_stats:
+    p_value: 0.653
+    chi_square: 2.45
+    df: 4
+  comparison:
+    type: multi_level
+    adjusted_for:
+    - label: sex
+    - label: age
+    - label: morphology
+    - label: topography
+    - label: Charlson index or missing linkage
+    - label: IDISE quintile
+  claim_id: PMC13680184.c63
+  context_id: c1

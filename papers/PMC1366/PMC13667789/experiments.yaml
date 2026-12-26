@@ -1,0 +1,56 @@
+schema_version: '0.4'
+paper_id: PMC13667789
+models: []
+contexts:
+- context_id: c1
+  taxon: NCBITaxon:9606
+  model_system: human_in_vivo
+  anatomy:
+  - kind: anatomy
+    label: lung
+    id: UBERON:0002048
+  cell_type: []
+  sex: not_reported
+  age_or_stage: not reported
+  strain_or_population: Three US nodule clinics, new patients with incidental CT nodules. Retrospective baseline
+    and prospective Virtual Nodule Clinic (VNC) periods, matched months one year apart. No concurrent control. Manufacturer
+    involved in design and analysis.
+experiments:
+- experiment_id: e1
+  locator: Ambispective before-after cohort. 12.5 paired months across sites, Wilcoxon signed-rank tests on monthly
+    volumes, no case-mix adjustment. Patient records restricted. Code includes synthetic examples only.
+  assay: UNRESOLVED:clinical record review
+  design: retrospective_cohort
+  context_id: c1
+  reported_n: 370
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: e2
+  locator: CT to histologic diagnosis. 37 before and 45 after, excluding >730 days and censoring outside matched
+    window. Mann-Whitney test.
+  assay: OBI:0002986
+  design: retrospective_cohort
+  context_id: c1
+  reported_n: 82
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: e3
+  locator: Sensitivity including long intervals and exploratory procedures per confirmed cancer.
+  assay: UNRESOLVED:clinical record review
+  design: retrospective_cohort
+  context_id: c1
+  reported_n: 85
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: e4
+  locator: Patients with at least one invasive procedure in matched windows. Fisher test of benign final diagnoses.
+  assay: UNRESOLVED:clinical record review
+  design: retrospective_cohort
+  context_id: c1
+  reported_n: 161
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited

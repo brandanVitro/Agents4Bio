@@ -1,0 +1,191 @@
+schema_version: '0.4'
+paper_id: PMC13781314
+models: []
+contexts:
+- context_id: c1
+  taxon: NCBITaxon:9606
+  model_system: human_in_vivo
+  anatomy:
+  - kind: anatomy
+    label: lung
+    id: UBERON:0002048
+  cell_type: []
+  sex: mixed
+  age_or_stage: 55–74 years at eligibility
+  strain_or_population: NLST low-dose CT arm. Current or former smokers with ≥30 pack-years, quit within 15 years.
+    Shared 26,038 controls free of diagnosed lung cancer through original follow-up. Post hoc analyses.
+- context_id: c2
+  taxon: NCBITaxon:9606
+  model_system: human_in_vivo
+  anatomy:
+  - kind: anatomy
+    label: lung
+    id: UBERON:0002048
+  cell_type: []
+  sex: mixed
+  age_or_stage: 55–74 at eligibility
+  strain_or_population: NLST low-dose CT arm lung cancer cases across three screens and intervening intervals.
+  disease_state:
+    kind: disease
+    label: lung cancer
+    id: MONDO:0008903
+experiments:
+- experiment_id: e1
+  locator: Table 1, Figure 1, supplementary Tables S1 and S3. Shared controls, complete cases by variable.
+  assay: OBI:0002986
+  design: case_control
+  context_id: c1
+  reported_n: 26722
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+  datasets:
+  - repository: NCI CDAS
+    use: reused
+    described_as: NLST trial data, controlled access by application. No participant records shared.
+    source_kind: repository
+    locatable: false
+- experiment_id: e2
+  locator: 'screen-detected lung cancer after positive baseline. Table 2 and S2/S4. Complete cases before sparse
+    category exclusion. 48 candidates screened, backward selection, bootstrap validation. '
+  assay: STATO:0000149
+  design: case_control
+  context_id: c1
+  reported_n: 26175
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+  datasets:
+  - repository: NCI CDAS
+    use: reused
+    described_as: NLST trial data, controlled access by application. No participant records shared.
+    source_kind: repository
+    locatable: false
+- experiment_id: e6
+  locator: screen-detected lung cancer after positive baseline. S6 conditional logistic, 4:1 matched on age and
+    screening round. Informative sets only.
+  assay: STATO:0000149
+  design: case_control
+  context_id: c1
+  reported_n: 1030
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+  datasets:
+  - repository: NCI CDAS
+    use: reused
+    described_as: NLST trial data, controlled access by application. No participant records shared.
+    source_kind: repository
+    locatable: false
+- experiment_id: e3
+  locator: 'screen-detected lung cancer after negative baseline. Table 2 and S2/S4. Complete cases before sparse
+    category exclusion. 48 candidates screened, backward selection, bootstrap validation. '
+  assay: STATO:0000149
+  design: case_control
+  context_id: c1
+  reported_n: 26133
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+  datasets:
+  - repository: NCI CDAS
+    use: reused
+    described_as: NLST trial data, controlled access by application. No participant records shared.
+    source_kind: repository
+    locatable: false
+- experiment_id: e7
+  locator: screen-detected lung cancer after negative baseline. S6 conditional logistic, 4:1 matched on age and
+    screening round. Informative sets only.
+  assay: STATO:0000149
+  design: case_control
+  context_id: c1
+  reported_n: 820
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+  datasets:
+  - repository: NCI CDAS
+    use: reused
+    described_as: NLST trial data, controlled access by application. No participant records shared.
+    source_kind: repository
+    locatable: false
+- experiment_id: e4
+  locator: 'prevalent lung cancer after first screen. Table 2 and S2/S4. Complete cases before sparse category exclusion.
+    48 candidates screened, backward selection, bootstrap validation. '
+  assay: STATO:0000149
+  design: case_control
+  context_id: c1
+  reported_n: 16940
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+  datasets:
+  - repository: NCI CDAS
+    use: reused
+    described_as: NLST trial data, controlled access by application. No participant records shared.
+    source_kind: repository
+    locatable: false
+- experiment_id: e8
+  locator: prevalent lung cancer after first screen. S6 conditional logistic, 4:1 matched on age and screening round.
+    Informative sets only.
+  assay: STATO:0000149
+  design: case_control
+  context_id: c1
+  reported_n: 565
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+  datasets:
+  - repository: NCI CDAS
+    use: reused
+    described_as: NLST trial data, controlled access by application. No participant records shared.
+    source_kind: repository
+    locatable: false
+- experiment_id: e5
+  locator: interval lung cancer after negative screen. Table 2 and S2/S4. Complete cases before sparse category
+    exclusion. 48 candidates screened, backward selection, bootstrap validation. S7 fitted interval n=24,714 after
+    dropping never married.
+  assay: STATO:0000149
+  design: case_control
+  context_id: c1
+  reported_n: 25941
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+  datasets:
+  - repository: NCI CDAS
+    use: reused
+    described_as: NLST trial data, controlled access by application. No participant records shared.
+    source_kind: repository
+    locatable: false
+- experiment_id: e9
+  locator: interval lung cancer after negative screen. S6 conditional logistic, 4:1 matched on age and screening
+    round. Informative sets only.
+  assay: STATO:0000149
+  design: case_control
+  context_id: c1
+  reported_n: 215
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+  datasets:
+  - repository: NCI CDAS
+    use: reused
+    described_as: NLST trial data, controlled access by application. No participant records shared.
+    source_kind: repository
+    locatable: false
+- experiment_id: e10
+  locator: Overall survival from diagnosis, all-cause death or censored last follow-up, Figure 3.
+  assay: OBI:0200194
+  design: retrospective_cohort
+  context_id: c2
+  reported_n: 684
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+  datasets:
+  - repository: NCI CDAS
+    use: reused
+    described_as: NLST trial data, controlled access by application. No participant records shared.
+    source_kind: repository
+    locatable: false

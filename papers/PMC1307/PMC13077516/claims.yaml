@@ -1,0 +1,3871 @@
+schema_version: '0.4'
+paper_id: PMC13077516
+claims:
+- subject:
+    kind: measured_outcome
+    label: enrollment in screening
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: all DELUGE participants
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1A, Table 1
+    quote: Among 40 612 patients who met the inclusion criteria (Figure 1), 15 754 (38.8%) were enrolled in the LCS cohort
+      (median [IQR] age, 65 [59-69] years; 7763 female [49.3%] and 7990 male [50.7%]; 3313 identifying as African American
+      or Black [21.0%], 12 040 as White [76.4%], and 401 as other [2.6%] race; 6100 living rurally [38.7%]; 231 uninsured
+      [1.5%]), and 24 858 (61.2%) participated in the IPN program (median [IQR] age, 64 [52-74] years; 13 919 female [56.0%]
+      and 10 936 male [44.0%]; 7107 identifying as African American or Black [28.6%], 16 738 as White [67.3%], and 1013 as
+      other [4.1%] race; 6340 living rurally [25.5%]; 1813 uninsured [7.3%]) (Table 1).
+  notes: Median age 65 versus 64 IPN. Table 1 and narrative reverse LCS sex counts. Self-insured or unknown is called uninsured
+    in prose.
+  reported_stats:
+    numerator: 15754
+    denominator: 40612
+    percent: 38.8
+  claim_id: PMC13077516.c01
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: enrollment via incidental detection
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: all DELUGE participants
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1B
+    quote: Among 40 612 patients who met the inclusion criteria (Figure 1), 15 754 (38.8%) were enrolled in the LCS cohort
+      (median [IQR] age, 65 [59-69] years; 7763 female [49.3%] and 7990 male [50.7%]; 3313 identifying as African American
+      or Black [21.0%], 12 040 as White [76.4%], and 401 as other [2.6%] race; 6100 living rurally [38.7%]; 231 uninsured
+      [1.5%]), and 24 858 (61.2%) participated in the IPN program (median [IQR] age, 64 [52-74] years; 13 919 female [56.0%]
+      and 10 936 male [44.0%]; 7107 identifying as African American or Black [28.6%], 16 738 as White [67.3%], and 1013 as
+      other [4.1%] race; 6340 living rurally [25.5%]; 1813 uninsured [7.3%]) (Table 1).
+  notes: Excluded >30 mm lesions and referrals from the other program. Intermediate IPN cancer totals do not reconcile with
+    final 1139. Used consistent final and subgroup totals.
+  reported_stats:
+    numerator: 24858
+    denominator: 40612
+    percent: 61.2
+  claim_id: PMC13077516.c02
+  context_id: c1
+- subject:
+    kind: disease
+    label: lung cancer
+    id: MONDO:0008903
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: unknown baseline Lung-RADS
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 1A
+    quote: Among patients in the LCS cohort, 13 517 (85.8%), 994 (6.3%), 559 (3.5%), 284 (1.8%), and 179 (1.1%) had Lung-RADS
+      1 or 2, 3, 4A, 4B, and 4X, respectively.
+  notes: Missing score stratum from flow diagram accounts for difference between classified groups and total.
+  reported_stats:
+    numerator: 20
+    denominator: 221
+  claim_id: PMC13077516.c03
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: smoking status
+    id: EFO:0006527
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: LCS
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: In the LCS cohort, 10 758 patients (68.3%) smoked compared with 6774 (27.3%) in the IPN cohort (Cramer V = 0.50;
+      P < .001) (Table 1).
+  notes: Active smoking, 10758 vs 6774. LCS versus IPN. Categorical test.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    Cramer_V: 0.5
+    LCS_percent: 68.3
+    IPN_percent: 27.3
+  comparison:
+    type: two_group
+    comparator:
+      label: IPN
+  claim_id: PMC13077516.c04
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: never smoked
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: IPN
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: text
+  locator:
+    section: Results
+    quote: In the IPN cohort, 10 253 (41.3%) never smoked; 6899 (27.8%) quit smoking; and among those who smoked, 5445 of
+      13 673 (39.8%) smoked less than 20 pack-years.
+  notes: Reported status with incomplete smoking histories. Eligibility also depends on age.
+  reported_stats:
+    numerator: 10253
+    denominator: 24858
+    percent: 41.3
+  claim_id: PMC13077516.c05
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: former smoking
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: IPN
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: text
+  locator:
+    section: Results
+    quote: In the IPN cohort, 10 253 (41.3%) never smoked; 6899 (27.8%) quit smoking; and among those who smoked, 5445 of
+      13 673 (39.8%) smoked less than 20 pack-years.
+  notes: Reported status with incomplete smoking histories. Eligibility also depends on age.
+  reported_stats:
+    numerator: 6899
+    denominator: 24858
+    percent: 27.8
+  claim_id: PMC13077516.c06
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: under 20 pack-years
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: IPN ever smokers
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: text
+  locator:
+    section: Results
+    quote: In the IPN cohort, 10 253 (41.3%) never smoked; 6899 (27.8%) quit smoking; and among those who smoked, 5445 of
+      13 673 (39.8%) smoked less than 20 pack-years.
+  notes: Reported status with incomplete smoking histories. Eligibility also depends on age.
+  reported_stats:
+    numerator: 5445
+    denominator: 13673
+    percent: 39.8
+  claim_id: PMC13077516.c07
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: quit over 15 years ago
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: IPN former smokers
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: text
+  locator:
+    section: Results
+    quote: Among patients who quit smoking in the IPN cohort, 2786 (40.4%) had quit for more than 15 years.
+  notes: Reported status with incomplete smoking histories. Eligibility also depends on age.
+  reported_stats:
+    numerator: 2786
+    denominator: 6899
+    percent: 40.4
+  claim_id: PMC13077516.c08
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: meets USPSTF 2021 smoking criteria
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: IPN
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: text
+  locator:
+    section: Results
+    quote: Only 3786 patients (15.2%) in the IPN cohort would have met USPSTF 2021 smoking history criteria, and 3192 (12.8%)
+      were eligible for LCS.
+  notes: Reported status with incomplete smoking histories. Eligibility also depends on age.
+  reported_stats:
+    numerator: 3786
+    denominator: 24858
+    percent: 15.2
+  claim_id: PMC13077516.c09
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: eligible for USPSTF 2021 screening
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: IPN
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: text
+  locator:
+    section: Results
+    quote: Only 3786 patients (15.2%) in the IPN cohort would have met USPSTF 2021 smoking history criteria, and 3192 (12.8%)
+      were eligible for LCS.
+  notes: Reported status with incomplete smoking histories. Eligibility also depends on age.
+  reported_stats:
+    numerator: 3192
+    denominator: 24858
+    percent: 12.8
+  claim_id: PMC13077516.c10
+  context_id: c1
+- subject:
+    kind: disease
+    label: chronic obstructive pulmonary disease
+    id: MONDO:0005002
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: LCS
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: In the LCS cohort, COPD was more common compared with the IPN cohort (5886 [37.4%] vs 4295 [17.3%]; Cramer V =
+      0.23; P < .001), as were a family history of cancer (7887 [50.1%] vs 9556 [38.4%]; Cramer V = 0.11; P < .001) and lung
+      cancer (1778 [11.3%] vs 1883 [7.6%]; Cramer V = 0.04; P < .001).
+  notes: 5886 vs 4295. LCS versus IPN. Categorical test.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    Cramer_V: 0.23
+    LCS_percent: 37.4
+    IPN_percent: 17.3
+  comparison:
+    type: two_group
+    comparator:
+      label: IPN
+  claim_id: PMC13077516.c11
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: family history of any cancer
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: LCS
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: In the LCS cohort, COPD was more common compared with the IPN cohort (5886 [37.4%] vs 4295 [17.3%]; Cramer V =
+      0.23; P < .001), as were a family history of cancer (7887 [50.1%] vs 9556 [38.4%]; Cramer V = 0.11; P < .001) and lung
+      cancer (1778 [11.3%] vs 1883 [7.6%]; Cramer V = 0.04; P < .001).
+  notes: 7887 vs 9556. Family history unknown for 23.3% vs 28.5%. LCS versus IPN. Categorical test.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    Cramer_V: 0.11
+    LCS_percent: 50.1
+    IPN_percent: 38.4
+  comparison:
+    type: two_group
+    comparator:
+      label: IPN
+  claim_id: PMC13077516.c12
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: family history of lung cancer
+    id: EFO:0006953
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: LCS
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: In the LCS cohort, COPD was more common compared with the IPN cohort (5886 [37.4%] vs 4295 [17.3%]; Cramer V =
+      0.23; P < .001), as were a family history of cancer (7887 [50.1%] vs 9556 [38.4%]; Cramer V = 0.11; P < .001) and lung
+      cancer (1778 [11.3%] vs 1883 [7.6%]; Cramer V = 0.04; P < .001).
+  notes: 1778 vs 1883. LCS versus IPN. Categorical test.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    Cramer_V: 0.04
+    LCS_percent: 11.3
+    IPN_percent: 7.6
+  comparison:
+    type: two_group
+    comparator:
+      label: IPN
+  claim_id: PMC13077516.c13
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: largest baseline nodule size in mm
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: LCS
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: The LCS cohort compared with the IPN cohort had smaller nodules (median [IQR], 4 [2-6] mm vs 7 [5-10] mm; r = 0.35;
+      P < .001) and was less likely to have a solitary nodule (3331 [21.1%] vs 16 715 [67.2%]; Cramer V = 0.61; P < .001).
+  notes: IQR 2–6 vs 5–10. Among those with lesions. T1 upper range 707 mm uncertain.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    rank_biserial_r: 0.35
+    LCS_median: 4
+    IPN_median: 7
+  comparison:
+    type: two_group
+    comparator:
+      label: IPN
+  claim_id: PMC13077516.c14
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: solitary nodule
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: LCS
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: The LCS cohort compared with the IPN cohort had smaller nodules (median [IQR], 4 [2-6] mm vs 7 [5-10] mm; r = 0.35;
+      P < .001) and was less likely to have a solitary nodule (3331 [21.1%] vs 16 715 [67.2%]; Cramer V = 0.61; P < .001).
+  notes: 3331 vs 16715. Test for distribution. LCS versus IPN. Categorical test.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    Cramer_V: 0.61
+    LCS_percent: 21.1
+    IPN_percent: 67.2
+  comparison:
+    type: two_group
+    comparator:
+      label: IPN
+  claim_id: PMC13077516.c15
+  context_id: c1
+- subject:
+    kind: disease
+    label: lung cancer
+    id: MONDO:0008903
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: LCS
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Overall, 607 (3.9%) and 1139 (4.6%) patients were diagnosed with lung cancer in the LCS and IPN cohorts, respectively
+      (Table 1).
+  notes: Crude observed count across available follow-up. Separate cumulative incidence estimates.
+  reported_stats:
+    numerator: 607
+    denominator: 15754
+    percent: 3.9
+  claim_id: PMC13077516.c16
+  context_id: c1
+- subject:
+    kind: disease
+    label: lung cancer
+    id: MONDO:0008903
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: IPN
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Overall, 607 (3.9%) and 1139 (4.6%) patients were diagnosed with lung cancer in the LCS and IPN cohorts, respectively
+      (Table 1).
+  notes: Crude observed count across available follow-up. Separate cumulative incidence estimates.
+  reported_stats:
+    numerator: 1139
+    denominator: 24858
+    percent: 4.6
+  claim_id: PMC13077516.c17
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: age
+    id: EFO:0000246
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: LCS
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Among these patients, the LCS cohort was younger than the IPN cohort (median [IQR] age, 68 [64-72] years vs 70
+      [63-76] years; r = 0.12; P < .001) and less often of African American or Black race (109 [8.0%] vs 262 [23.0%]; Cramer
+      V = 0.06; P = .01).
+  notes: Age at enrollment in years, IQR 64–72 vs 63–76, later diagnosed.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    rank_biserial_r: 0.12
+    LCS_median: 68
+    IPN_median: 70
+  comparison:
+    type: two_group
+    comparator:
+      label: IPN
+  claim_id: PMC13077516.c18
+  context_id: c2
+- subject:
+    kind: measured_outcome
+    label: African American or Black self-identification among cases
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: LCS
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Among these patients, the LCS cohort was younger than the IPN cohort (median [IQR] age, 68 [64-72] years vs 70
+      [63-76] years; r = 0.12; P < .001) and less often of African American or Black race (109 [8.0%] vs 262 [23.0%]; Cramer
+      V = 0.06; P = .01).
+  notes: 109/607 is 18.0% in Table 1. Prose prints 8.0%. IPN 262/1139. LCS versus IPN. Categorical test.
+  reported_stats:
+    p_value: 0.01
+    Cramer_V: 0.06
+    LCS_percent: 18
+    IPN_percent: 23
+  comparison:
+    type: two_group
+    comparator:
+      label: IPN
+  claim_id: PMC13077516.c19
+  context_id: c2
+- subject:
+    kind: measured_outcome
+    label: USPSTF 2021 eligibility
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: IPN cases
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Among patients in the IPN cohort who were diagnosed with lung cancer, only 548 (48.1%) met USPSTF 2021 smoking
+      history criteria for LCS eligibility.
+  notes: Results mention smoking criteria. Table and discussion describe full eligibility, with 591 ineligible.
+  reported_stats:
+    numerator: 548
+    denominator: 1139
+    percent: 48.1
+  claim_id: PMC13077516.c20
+  context_id: c2
+- subject:
+    kind: measured_outcome
+    label: smoking status
+    id: EFO:0006527
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: LCS
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: The LCS cohort compared with the IPN cohort had proportionately more people who currently smoked and fewer who
+      had quit smoking (439 [72.3%] vs 567 [49.8%]; 168 [27.7%] vs 446 [39.2%]; Cramer V = 0.25; P < .001); 118 patients (10.4%)
+      in the IPN cohort had never smoked.
+  notes: Active among cases 439 vs 567. Former 168 (27.7%) vs 446 (39.2%). Overall distribution test. LCS versus IPN. Categorical
+    test.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    Cramer_V: 0.25
+    LCS_percent: 72.3
+    IPN_percent: 49.8
+  comparison:
+    type: two_group
+    comparator:
+      label: IPN
+  claim_id: PMC13077516.c21
+  context_id: c2
+- subject:
+    kind: measured_outcome
+    label: never smoked
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: IPN cases
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: The LCS cohort compared with the IPN cohort had proportionately more people who currently smoked and fewer who
+      had quit smoking (439 [72.3%] vs 567 [49.8%]; 168 [27.7%] vs 446 [39.2%]; Cramer V = 0.25; P < .001); 118 patients (10.4%)
+      in the IPN cohort had never smoked.
+  notes: No never smokers among LCS cases.
+  reported_stats:
+    numerator: 118
+    denominator: 1139
+    percent: 10.4
+  claim_id: PMC13077516.c22
+  context_id: c2
+- subject:
+    kind: measured_outcome
+    label: comorbidity count distribution
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: LCS
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Although there was no difference in the distribution of comorbidities (Cramer V = 0.15; P = .15), COPD was more
+      prevalent in the LCS cohort compared with the IPN cohort (325 [53.5%] vs 496 [43.6%]; Cramer V = 0.10; P < .001).
+  notes: Two comorbidities shown, P applies to full distribution. V and P as printed. LCS versus IPN. Categorical test.
+  reported_stats:
+    p_value: 0.15
+    Cramer_V: 0.15
+    LCS_percent: 33.1
+    IPN_percent: 34.9
+  comparison:
+    type: two_group
+    comparator:
+      label: IPN
+  claim_id: PMC13077516.c23
+  context_id: c2
+- subject:
+    kind: disease
+    label: chronic obstructive pulmonary disease
+    id: MONDO:0005002
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: LCS
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Although there was no difference in the distribution of comorbidities (Cramer V = 0.15; P = .15), COPD was more
+      prevalent in the LCS cohort compared with the IPN cohort (325 [53.5%] vs 496 [43.6%]; Cramer V = 0.10; P < .001).
+  notes: 325 vs 496 cases. LCS versus IPN. Categorical test.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    Cramer_V: 0.1
+    LCS_percent: 53.5
+    IPN_percent: 43.6
+  comparison:
+    type: two_group
+    comparator:
+      label: IPN
+  claim_id: PMC13077516.c24
+  context_id: c2
+- subject:
+    kind: measured_outcome
+    label: baseline nodule size in mm among cases
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: LCS
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: The nodule size was similar between the LCS and IPN cohorts (median [IQR], 13 [6-24] mm vs 15 [10-20] mm, respectively;
+      r = 0.05, P = .07).
+  notes: IQR 6–24 vs approximately 10–20, n=491 and 1139.
+  reported_stats:
+    p_value: 0.07
+    rank_biserial_r: 0.05
+    LCS_median: 13
+    IPN_median: 15
+  comparison:
+    type: two_group
+    comparator:
+      label: IPN
+  claim_id: PMC13077516.c25
+  context_id: c2
+- subject:
+    kind: measured_outcome
+    label: multiple nodules
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: LCS
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: The LCS cohort compared with the IPN cohort more often had multiple nodules (303 [49.9%] vs 351 [30.8%]; Cramer
+      V = 0.45; P < .001).
+  notes: 303 vs 351 cases. Test for distribution. LCS versus IPN. Categorical test.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    Cramer_V: 0.45
+    LCS_percent: 49.9
+    IPN_percent: 30.8
+  comparison:
+    type: two_group
+    comparator:
+      label: IPN
+  claim_id: PMC13077516.c26
+  context_id: c2
+- subject:
+    kind: measured_outcome
+    label: histology distribution
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: LCS
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: text
+  locator:
+    section: Results
+    quote: The distribution of histologic type differed between the LCS and IPN cohorts (Cramer V = 0.16; P < .001) (eTable
+      1 in Supplement 1) mostly because of differences in the proportions with adenocarcinoma (239 [39.4%] vs 612 [53.7%])
+      and squamous cell carcinoma (212 [34.9%] vs 254 [22.3%]).
+  notes: LCS vs IPN, adenocarcinoma 239 vs 612, squamous 212 vs 254. eTable 1 LCS counts 178 and 129 from a different denominator.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    Cramer_V: 0.16
+    LCS_adenocarcinoma_pct: 39.4
+    IPN_adenocarcinoma_pct: 53.7
+    LCS_squamous_pct: 34.9
+    IPN_squamous_pct: 22.3
+  comparison:
+    type: two_group
+    comparator:
+      label: IPN
+  claim_id: PMC13077516.c27
+  context_id: c2
+- subject:
+    kind: measured_outcome
+    label: tumor size
+    id: EFO:0004134
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: LCS
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: text
+  locator:
+    section: Results
+    quote: Although tumor size did not differ in the LCS cohort compared with the IPN cohort (median [IQR], 2.2 [1.4-3.4]
+      cm vs 2.1 [1.5-3.0] cm; r = .02; P = .48), the distribution of clinical stage differed (Cramer V = 0.08; P = .03).
+  notes: Primary tumor cm. IQR 1.4–3.4 vs 1.5–3.0. LCS median 1.9 for eTable 1 sample.
+  reported_stats:
+    p_value: 0.48
+    rank_biserial_r: 0.02
+    LCS_median: 2.2
+    IPN_median: 2.1
+  comparison:
+    type: two_group
+    comparator:
+      label: IPN
+  claim_id: PMC13077516.c28
+  context_id: c2
+- subject:
+    kind: measured_outcome
+    label: clinical stage distribution
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: LCS
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: text
+  locator:
+    section: Results
+    quote: Although tumor size did not differ in the LCS cohort compared with the IPN cohort (median [IQR], 2.2 [1.4-3.4]
+      cm vs 2.1 [1.5-3.0] cm; r = .02; P = .48), the distribution of clinical stage differed (Cramer V = 0.08; P = .03). Similar
+      proportions of patients in the LCS and IPN cohorts were diagnosed with stage I (330 [54.4%] vs 594 [52.1%], respectively)
+      and fewer with stage IV (105 [17.3%] vs 236 [20.7%], respectively).
+  notes: Earlier skew among LCS. Stage I 330 vs 594, IV 105 vs 236. Supplemental sample differs, IPN stage I 595 there.
+  reported_stats:
+    p_value: 0.03
+    Cramer_V: 0.08
+    LCS_I_pct: 54.4
+    IPN_I_pct: 52.1
+    LCS_IV_pct: 17.3
+    IPN_IV_pct: 20.7
+  comparison:
+    type: two_group
+    comparator:
+      label: IPN
+  claim_id: PMC13077516.c29
+  context_id: c2
+- subject:
+    kind: measured_outcome
+    label: distribution of treatments
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: LCS
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: text
+  locator:
+    section: Results
+    quote: While the distribution of treatment modalities did not differ between cohorts (Cramer V = 0.07; P = .30), 315 (51.9%)
+      in the LCS cohort vs 530 (46.5%) in the IPN cohort received definitive curative-intent local treatment (defined as surgery
+      or stereotactic body radiation therapy).
+  notes: Surgery or stereotactic radiation 315 vs 530, percentages shown for local curative-intent treatment only. No separate
+    test for this subset.
+  reported_stats:
+    p_value: 0.3
+    Cramer_V: 0.07
+    LCS_local_pct: 51.9
+    IPN_local_pct: 46.5
+  comparison:
+    type: two_group
+    comparator:
+      label: IPN
+  claim_id: PMC13077516.c30
+  context_id: c2
+- subject:
+    kind: measured_outcome
+    label: lung cancer diagnosis incidence rate
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: LCS
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2, Figure 1
+    quote: of patients with lung cancer 607 221 57 80 105 124 1139 89 549 233 268 Cumulative incidence of lung cancer diagnosis,
+      per 1000 person-years 13.0 5.4 18.8 53.0 189.1 684.3 13.1 2.8 11.7 45.5 80.0
+  notes: Rate based on person-time. eFigure 1 visually supports a gradient across strata but bars not digitized.
+  reported_stats:
+    rate_per_1000_person_years: 13
+    diagnoses: 607
+    participants: 15754
+  claim_id: PMC13077516.c31
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: cumulative lung cancer diagnosis incidence from baseline CT
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: LCS
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: 0-6 mo 1.6 (1.4-1.8) 0.1 (0.05-0.1) 0.3 (0.1-0.9) 6.3 (4.5-8.6) 30.8 (25.4-36.3) 62.6 (55.0-69.4) 2.8 (2.6-3.0)
+      0.3 (0.2-0.4) 2.1 (1.9-2.4) 11.3 (9.7-12.9) 18.2 (16.1-20.5) 0-12 mo 2.0 (1.8-2.2) 0.1 (0.1-0.2) 1.8 (1.1-2.8) 9.0 (6.8-11.6)
+      32.6 (27.2-38.2) 66.7 (59.1-73.2) 3.2 (3.0-3.5) 0.4 (0.3-0.6) 2.6 (2.3-2.8) 13 .0 (11.4-14.8) 19.4 (17.2-21.7) 0-18
+      mo 2.4 (2.2-2.6) 0.5 (0.4-0.6) 2.7 (1.8-3.9) 10.0 (7.6-12.7) 33.5 (28.0-39.1) 68.0 (60.4-74.4) 3.6 (3.4-3.9) 0.6 (0.4-0.8)
+      3.1 (2.8-3.4) 13.8 (12.1-15.5) 20.0 (17.7-22.3) 0-24 mo 2.8 (2.5-3.1) 0.8 (0.6-1.0) 4.1 (2.9-5.6) 10.7 (8.2-13.6) 35.0
+      (29.3-40.7) 68.0 (60.4-74.4) 3.9 (3.7-4.2) 0.7 (0.5-0.9) 3.3 (3.0-3.6) 14.2 (12.5-16.0) 21.2 (18.8-23.6) 0-30 mo 3.4
+      (3.1-3.7) 1.2 (1.0-1.5) 5.2 (3.8-6.9) 12.9 (10.0-16.2) 35.6 (29.9-41.4) 69.6 (62.0-76.0) 4.1 (3.9-4.4) 0.7 (0.6-0.9)
+      3.6 (3.3-3.9) 14.7 (13.0-16.5) 21.8 (19.4-24.2) 0-36 mo 3.9 (3.4-4.1) 1.6 (1.3-1.8) 5.8 (4.2-7.6) 14.4 (11.2-17.9) 36.3
+      (30.4-42.2) 69.6 (62.0-76.0) 4.3 (4.1-4.6) 0.8 (0.6-1.0) 3.9 (3.6-4.3) 14.9 (13.1-16.8) 22.2 (19.8-24.6)
+  notes: Competing risk estimates in percent with 95% intervals. Main text and abstract give 3.8% at month 36 versus 3.9%
+    in T2 with the same interval.
+  reported_stats:
+    month6_pct: 1.6
+    month6_lower95: 1.4
+    month6_upper95: 1.8
+    month12_pct: 2
+    month12_lower95: 1.8
+    month12_upper95: 2.2
+    month18_pct: 2.4
+    month18_lower95: 2.2
+    month18_upper95: 2.6
+    month24_pct: 2.8
+    month24_lower95: 2.5
+    month24_upper95: 3.1
+    month30_pct: 3.4
+    month30_lower95: 3.1
+    month30_upper95: 3.7
+    month36_pct: 3.9
+    month36_lower95: 3.4
+    month36_upper95: 4.1
+  claim_id: PMC13077516.c32
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: lung cancer diagnosis incidence rate
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: LCS Lung-RADS 1–2
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2, Figure 1
+    quote: of patients with lung cancer 607 221 57 80 105 124 1139 89 549 233 268 Cumulative incidence of lung cancer diagnosis,
+      per 1000 person-years 13.0 5.4 18.8 53.0 189.1 684.3 13.1 2.8 11.7 45.5 80.0
+  notes: Rate based on person-time. eFigure 1 visually supports a gradient across strata but bars not digitized.
+  reported_stats:
+    rate_per_1000_person_years: 5.4
+    diagnoses: 221
+    participants: 13517
+  claim_id: PMC13077516.c33
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: cumulative lung cancer diagnosis incidence from baseline CT
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: LCS Lung-RADS 1–2
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: 0-6 mo 1.6 (1.4-1.8) 0.1 (0.05-0.1) 0.3 (0.1-0.9) 6.3 (4.5-8.6) 30.8 (25.4-36.3) 62.6 (55.0-69.4) 2.8 (2.6-3.0)
+      0.3 (0.2-0.4) 2.1 (1.9-2.4) 11.3 (9.7-12.9) 18.2 (16.1-20.5) 0-12 mo 2.0 (1.8-2.2) 0.1 (0.1-0.2) 1.8 (1.1-2.8) 9.0 (6.8-11.6)
+      32.6 (27.2-38.2) 66.7 (59.1-73.2) 3.2 (3.0-3.5) 0.4 (0.3-0.6) 2.6 (2.3-2.8) 13 .0 (11.4-14.8) 19.4 (17.2-21.7) 0-18
+      mo 2.4 (2.2-2.6) 0.5 (0.4-0.6) 2.7 (1.8-3.9) 10.0 (7.6-12.7) 33.5 (28.0-39.1) 68.0 (60.4-74.4) 3.6 (3.4-3.9) 0.6 (0.4-0.8)
+      3.1 (2.8-3.4) 13.8 (12.1-15.5) 20.0 (17.7-22.3) 0-24 mo 2.8 (2.5-3.1) 0.8 (0.6-1.0) 4.1 (2.9-5.6) 10.7 (8.2-13.6) 35.0
+      (29.3-40.7) 68.0 (60.4-74.4) 3.9 (3.7-4.2) 0.7 (0.5-0.9) 3.3 (3.0-3.6) 14.2 (12.5-16.0) 21.2 (18.8-23.6) 0-30 mo 3.4
+      (3.1-3.7) 1.2 (1.0-1.5) 5.2 (3.8-6.9) 12.9 (10.0-16.2) 35.6 (29.9-41.4) 69.6 (62.0-76.0) 4.1 (3.9-4.4) 0.7 (0.6-0.9)
+      3.6 (3.3-3.9) 14.7 (13.0-16.5) 21.8 (19.4-24.2) 0-36 mo 3.9 (3.4-4.1) 1.6 (1.3-1.8) 5.8 (4.2-7.6) 14.4 (11.2-17.9) 36.3
+      (30.4-42.2) 69.6 (62.0-76.0) 4.3 (4.1-4.6) 0.8 (0.6-1.0) 3.9 (3.6-4.3) 14.9 (13.1-16.8) 22.2 (19.8-24.6)
+  notes: Competing risk estimates in percent with 95% intervals.
+  reported_stats:
+    month6_pct: 0.1
+    month6_lower95: 0.05
+    month6_upper95: 0.1
+    month12_pct: 0.1
+    month12_lower95: 0.1
+    month12_upper95: 0.2
+    month18_pct: 0.5
+    month18_lower95: 0.4
+    month18_upper95: 0.6
+    month24_pct: 0.8
+    month24_lower95: 0.6
+    month24_upper95: 1
+    month30_pct: 1.2
+    month30_lower95: 1
+    month30_upper95: 1.5
+    month36_pct: 1.6
+    month36_lower95: 1.3
+    month36_upper95: 1.8
+  claim_id: PMC13077516.c34
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: lung cancer diagnosis incidence rate
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: LCS Lung-RADS 3
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2, Figure 1
+    quote: of patients with lung cancer 607 221 57 80 105 124 1139 89 549 233 268 Cumulative incidence of lung cancer diagnosis,
+      per 1000 person-years 13.0 5.4 18.8 53.0 189.1 684.3 13.1 2.8 11.7 45.5 80.0
+  notes: Rate based on person-time. eFigure 1 visually supports a gradient across strata but bars not digitized.
+  reported_stats:
+    rate_per_1000_person_years: 18.8
+    diagnoses: 57
+    participants: 994
+  claim_id: PMC13077516.c35
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: cumulative lung cancer diagnosis incidence from baseline CT
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: LCS Lung-RADS 3
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: 0-6 mo 1.6 (1.4-1.8) 0.1 (0.05-0.1) 0.3 (0.1-0.9) 6.3 (4.5-8.6) 30.8 (25.4-36.3) 62.6 (55.0-69.4) 2.8 (2.6-3.0)
+      0.3 (0.2-0.4) 2.1 (1.9-2.4) 11.3 (9.7-12.9) 18.2 (16.1-20.5) 0-12 mo 2.0 (1.8-2.2) 0.1 (0.1-0.2) 1.8 (1.1-2.8) 9.0 (6.8-11.6)
+      32.6 (27.2-38.2) 66.7 (59.1-73.2) 3.2 (3.0-3.5) 0.4 (0.3-0.6) 2.6 (2.3-2.8) 13 .0 (11.4-14.8) 19.4 (17.2-21.7) 0-18
+      mo 2.4 (2.2-2.6) 0.5 (0.4-0.6) 2.7 (1.8-3.9) 10.0 (7.6-12.7) 33.5 (28.0-39.1) 68.0 (60.4-74.4) 3.6 (3.4-3.9) 0.6 (0.4-0.8)
+      3.1 (2.8-3.4) 13.8 (12.1-15.5) 20.0 (17.7-22.3) 0-24 mo 2.8 (2.5-3.1) 0.8 (0.6-1.0) 4.1 (2.9-5.6) 10.7 (8.2-13.6) 35.0
+      (29.3-40.7) 68.0 (60.4-74.4) 3.9 (3.7-4.2) 0.7 (0.5-0.9) 3.3 (3.0-3.6) 14.2 (12.5-16.0) 21.2 (18.8-23.6) 0-30 mo 3.4
+      (3.1-3.7) 1.2 (1.0-1.5) 5.2 (3.8-6.9) 12.9 (10.0-16.2) 35.6 (29.9-41.4) 69.6 (62.0-76.0) 4.1 (3.9-4.4) 0.7 (0.6-0.9)
+      3.6 (3.3-3.9) 14.7 (13.0-16.5) 21.8 (19.4-24.2) 0-36 mo 3.9 (3.4-4.1) 1.6 (1.3-1.8) 5.8 (4.2-7.6) 14.4 (11.2-17.9) 36.3
+      (30.4-42.2) 69.6 (62.0-76.0) 4.3 (4.1-4.6) 0.8 (0.6-1.0) 3.9 (3.6-4.3) 14.9 (13.1-16.8) 22.2 (19.8-24.6)
+  notes: Competing risk estimates in percent with 95% intervals.
+  reported_stats:
+    month6_pct: 0.3
+    month6_lower95: 0.1
+    month6_upper95: 0.9
+    month12_pct: 1.8
+    month12_lower95: 1.1
+    month12_upper95: 2.8
+    month18_pct: 2.7
+    month18_lower95: 1.8
+    month18_upper95: 3.9
+    month24_pct: 4.1
+    month24_lower95: 2.9
+    month24_upper95: 5.6
+    month30_pct: 5.2
+    month30_lower95: 3.8
+    month30_upper95: 6.9
+    month36_pct: 5.8
+    month36_lower95: 4.2
+    month36_upper95: 7.6
+  claim_id: PMC13077516.c36
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: lung cancer diagnosis incidence rate
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: LCS Lung-RADS 4A
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2, Figure 1
+    quote: of patients with lung cancer 607 221 57 80 105 124 1139 89 549 233 268 Cumulative incidence of lung cancer diagnosis,
+      per 1000 person-years 13.0 5.4 18.8 53.0 189.1 684.3 13.1 2.8 11.7 45.5 80.0
+  notes: Rate based on person-time. eFigure 1 visually supports a gradient across strata but bars not digitized.
+  reported_stats:
+    rate_per_1000_person_years: 53
+    diagnoses: 80
+    participants: 559
+  claim_id: PMC13077516.c37
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: cumulative lung cancer diagnosis incidence from baseline CT
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: LCS Lung-RADS 4A
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: 0-6 mo 1.6 (1.4-1.8) 0.1 (0.05-0.1) 0.3 (0.1-0.9) 6.3 (4.5-8.6) 30.8 (25.4-36.3) 62.6 (55.0-69.4) 2.8 (2.6-3.0)
+      0.3 (0.2-0.4) 2.1 (1.9-2.4) 11.3 (9.7-12.9) 18.2 (16.1-20.5) 0-12 mo 2.0 (1.8-2.2) 0.1 (0.1-0.2) 1.8 (1.1-2.8) 9.0 (6.8-11.6)
+      32.6 (27.2-38.2) 66.7 (59.1-73.2) 3.2 (3.0-3.5) 0.4 (0.3-0.6) 2.6 (2.3-2.8) 13 .0 (11.4-14.8) 19.4 (17.2-21.7) 0-18
+      mo 2.4 (2.2-2.6) 0.5 (0.4-0.6) 2.7 (1.8-3.9) 10.0 (7.6-12.7) 33.5 (28.0-39.1) 68.0 (60.4-74.4) 3.6 (3.4-3.9) 0.6 (0.4-0.8)
+      3.1 (2.8-3.4) 13.8 (12.1-15.5) 20.0 (17.7-22.3) 0-24 mo 2.8 (2.5-3.1) 0.8 (0.6-1.0) 4.1 (2.9-5.6) 10.7 (8.2-13.6) 35.0
+      (29.3-40.7) 68.0 (60.4-74.4) 3.9 (3.7-4.2) 0.7 (0.5-0.9) 3.3 (3.0-3.6) 14.2 (12.5-16.0) 21.2 (18.8-23.6) 0-30 mo 3.4
+      (3.1-3.7) 1.2 (1.0-1.5) 5.2 (3.8-6.9) 12.9 (10.0-16.2) 35.6 (29.9-41.4) 69.6 (62.0-76.0) 4.1 (3.9-4.4) 0.7 (0.6-0.9)
+      3.6 (3.3-3.9) 14.7 (13.0-16.5) 21.8 (19.4-24.2) 0-36 mo 3.9 (3.4-4.1) 1.6 (1.3-1.8) 5.8 (4.2-7.6) 14.4 (11.2-17.9) 36.3
+      (30.4-42.2) 69.6 (62.0-76.0) 4.3 (4.1-4.6) 0.8 (0.6-1.0) 3.9 (3.6-4.3) 14.9 (13.1-16.8) 22.2 (19.8-24.6)
+  notes: Competing risk estimates in percent with 95% intervals.
+  reported_stats:
+    month6_pct: 6.3
+    month6_lower95: 4.5
+    month6_upper95: 8.6
+    month12_pct: 9
+    month12_lower95: 6.8
+    month12_upper95: 11.6
+    month18_pct: 10
+    month18_lower95: 7.6
+    month18_upper95: 12.7
+    month24_pct: 10.7
+    month24_lower95: 8.2
+    month24_upper95: 13.6
+    month30_pct: 12.9
+    month30_lower95: 10
+    month30_upper95: 16.2
+    month36_pct: 14.4
+    month36_lower95: 11.2
+    month36_upper95: 17.9
+  claim_id: PMC13077516.c38
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: lung cancer diagnosis incidence rate
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: LCS Lung-RADS 4B
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2, Figure 1
+    quote: of patients with lung cancer 607 221 57 80 105 124 1139 89 549 233 268 Cumulative incidence of lung cancer diagnosis,
+      per 1000 person-years 13.0 5.4 18.8 53.0 189.1 684.3 13.1 2.8 11.7 45.5 80.0
+  notes: Rate based on person-time. eFigure 1 visually supports a gradient across strata but bars not digitized.
+  reported_stats:
+    rate_per_1000_person_years: 189.1
+    diagnoses: 105
+    participants: 284
+  claim_id: PMC13077516.c39
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: cumulative lung cancer diagnosis incidence from baseline CT
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: LCS Lung-RADS 4B
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: 0-6 mo 1.6 (1.4-1.8) 0.1 (0.05-0.1) 0.3 (0.1-0.9) 6.3 (4.5-8.6) 30.8 (25.4-36.3) 62.6 (55.0-69.4) 2.8 (2.6-3.0)
+      0.3 (0.2-0.4) 2.1 (1.9-2.4) 11.3 (9.7-12.9) 18.2 (16.1-20.5) 0-12 mo 2.0 (1.8-2.2) 0.1 (0.1-0.2) 1.8 (1.1-2.8) 9.0 (6.8-11.6)
+      32.6 (27.2-38.2) 66.7 (59.1-73.2) 3.2 (3.0-3.5) 0.4 (0.3-0.6) 2.6 (2.3-2.8) 13 .0 (11.4-14.8) 19.4 (17.2-21.7) 0-18
+      mo 2.4 (2.2-2.6) 0.5 (0.4-0.6) 2.7 (1.8-3.9) 10.0 (7.6-12.7) 33.5 (28.0-39.1) 68.0 (60.4-74.4) 3.6 (3.4-3.9) 0.6 (0.4-0.8)
+      3.1 (2.8-3.4) 13.8 (12.1-15.5) 20.0 (17.7-22.3) 0-24 mo 2.8 (2.5-3.1) 0.8 (0.6-1.0) 4.1 (2.9-5.6) 10.7 (8.2-13.6) 35.0
+      (29.3-40.7) 68.0 (60.4-74.4) 3.9 (3.7-4.2) 0.7 (0.5-0.9) 3.3 (3.0-3.6) 14.2 (12.5-16.0) 21.2 (18.8-23.6) 0-30 mo 3.4
+      (3.1-3.7) 1.2 (1.0-1.5) 5.2 (3.8-6.9) 12.9 (10.0-16.2) 35.6 (29.9-41.4) 69.6 (62.0-76.0) 4.1 (3.9-4.4) 0.7 (0.6-0.9)
+      3.6 (3.3-3.9) 14.7 (13.0-16.5) 21.8 (19.4-24.2) 0-36 mo 3.9 (3.4-4.1) 1.6 (1.3-1.8) 5.8 (4.2-7.6) 14.4 (11.2-17.9) 36.3
+      (30.4-42.2) 69.6 (62.0-76.0) 4.3 (4.1-4.6) 0.8 (0.6-1.0) 3.9 (3.6-4.3) 14.9 (13.1-16.8) 22.2 (19.8-24.6)
+  notes: Competing risk estimates in percent with 95% intervals.
+  reported_stats:
+    month6_pct: 30.8
+    month6_lower95: 25.4
+    month6_upper95: 36.3
+    month12_pct: 32.6
+    month12_lower95: 27.2
+    month12_upper95: 38.2
+    month18_pct: 33.5
+    month18_lower95: 28
+    month18_upper95: 39.1
+    month24_pct: 35
+    month24_lower95: 29.3
+    month24_upper95: 40.7
+    month30_pct: 35.6
+    month30_lower95: 29.9
+    month30_upper95: 41.4
+    month36_pct: 36.3
+    month36_lower95: 30.4
+    month36_upper95: 42.2
+  claim_id: PMC13077516.c40
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: lung cancer diagnosis incidence rate
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: LCS Lung-RADS 4X
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2, Figure 1
+    quote: of patients with lung cancer 607 221 57 80 105 124 1139 89 549 233 268 Cumulative incidence of lung cancer diagnosis,
+      per 1000 person-years 13.0 5.4 18.8 53.0 189.1 684.3 13.1 2.8 11.7 45.5 80.0
+  notes: Rate based on person-time. eFigure 1 visually supports a gradient across strata but bars not digitized.
+  reported_stats:
+    rate_per_1000_person_years: 684.3
+    diagnoses: 124
+    participants: 179
+  claim_id: PMC13077516.c41
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: cumulative lung cancer diagnosis incidence from baseline CT
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: LCS Lung-RADS 4X
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: 0-6 mo 1.6 (1.4-1.8) 0.1 (0.05-0.1) 0.3 (0.1-0.9) 6.3 (4.5-8.6) 30.8 (25.4-36.3) 62.6 (55.0-69.4) 2.8 (2.6-3.0)
+      0.3 (0.2-0.4) 2.1 (1.9-2.4) 11.3 (9.7-12.9) 18.2 (16.1-20.5) 0-12 mo 2.0 (1.8-2.2) 0.1 (0.1-0.2) 1.8 (1.1-2.8) 9.0 (6.8-11.6)
+      32.6 (27.2-38.2) 66.7 (59.1-73.2) 3.2 (3.0-3.5) 0.4 (0.3-0.6) 2.6 (2.3-2.8) 13 .0 (11.4-14.8) 19.4 (17.2-21.7) 0-18
+      mo 2.4 (2.2-2.6) 0.5 (0.4-0.6) 2.7 (1.8-3.9) 10.0 (7.6-12.7) 33.5 (28.0-39.1) 68.0 (60.4-74.4) 3.6 (3.4-3.9) 0.6 (0.4-0.8)
+      3.1 (2.8-3.4) 13.8 (12.1-15.5) 20.0 (17.7-22.3) 0-24 mo 2.8 (2.5-3.1) 0.8 (0.6-1.0) 4.1 (2.9-5.6) 10.7 (8.2-13.6) 35.0
+      (29.3-40.7) 68.0 (60.4-74.4) 3.9 (3.7-4.2) 0.7 (0.5-0.9) 3.3 (3.0-3.6) 14.2 (12.5-16.0) 21.2 (18.8-23.6) 0-30 mo 3.4
+      (3.1-3.7) 1.2 (1.0-1.5) 5.2 (3.8-6.9) 12.9 (10.0-16.2) 35.6 (29.9-41.4) 69.6 (62.0-76.0) 4.1 (3.9-4.4) 0.7 (0.6-0.9)
+      3.6 (3.3-3.9) 14.7 (13.0-16.5) 21.8 (19.4-24.2) 0-36 mo 3.9 (3.4-4.1) 1.6 (1.3-1.8) 5.8 (4.2-7.6) 14.4 (11.2-17.9) 36.3
+      (30.4-42.2) 69.6 (62.0-76.0) 4.3 (4.1-4.6) 0.8 (0.6-1.0) 3.9 (3.6-4.3) 14.9 (13.1-16.8) 22.2 (19.8-24.6)
+  notes: Competing risk estimates in percent with 95% intervals.
+  reported_stats:
+    month6_pct: 62.6
+    month6_lower95: 55
+    month6_upper95: 69.4
+    month12_pct: 66.7
+    month12_lower95: 59.1
+    month12_upper95: 73.2
+    month18_pct: 68
+    month18_lower95: 60.4
+    month18_upper95: 74.4
+    month24_pct: 68
+    month24_lower95: 60.4
+    month24_upper95: 74.4
+    month30_pct: 69.6
+    month30_lower95: 62
+    month30_upper95: 76
+    month36_pct: 69.6
+    month36_lower95: 62
+    month36_upper95: 76
+  claim_id: PMC13077516.c42
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: lung cancer diagnosis incidence rate
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: IPN
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2, Figure 1
+    quote: of patients with lung cancer 607 221 57 80 105 124 1139 89 549 233 268 Cumulative incidence of lung cancer diagnosis,
+      per 1000 person-years 13.0 5.4 18.8 53.0 189.1 684.3 13.1 2.8 11.7 45.5 80.0
+  notes: Rate based on person-time. eFigure 1 visually supports a gradient across strata but bars not digitized.
+  reported_stats:
+    rate_per_1000_person_years: 13.1
+    diagnoses: 1139
+    participants: 24858
+  claim_id: PMC13077516.c43
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: cumulative lung cancer diagnosis incidence from baseline CT
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: IPN
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: 0-6 mo 1.6 (1.4-1.8) 0.1 (0.05-0.1) 0.3 (0.1-0.9) 6.3 (4.5-8.6) 30.8 (25.4-36.3) 62.6 (55.0-69.4) 2.8 (2.6-3.0)
+      0.3 (0.2-0.4) 2.1 (1.9-2.4) 11.3 (9.7-12.9) 18.2 (16.1-20.5) 0-12 mo 2.0 (1.8-2.2) 0.1 (0.1-0.2) 1.8 (1.1-2.8) 9.0 (6.8-11.6)
+      32.6 (27.2-38.2) 66.7 (59.1-73.2) 3.2 (3.0-3.5) 0.4 (0.3-0.6) 2.6 (2.3-2.8) 13 .0 (11.4-14.8) 19.4 (17.2-21.7) 0-18
+      mo 2.4 (2.2-2.6) 0.5 (0.4-0.6) 2.7 (1.8-3.9) 10.0 (7.6-12.7) 33.5 (28.0-39.1) 68.0 (60.4-74.4) 3.6 (3.4-3.9) 0.6 (0.4-0.8)
+      3.1 (2.8-3.4) 13.8 (12.1-15.5) 20.0 (17.7-22.3) 0-24 mo 2.8 (2.5-3.1) 0.8 (0.6-1.0) 4.1 (2.9-5.6) 10.7 (8.2-13.6) 35.0
+      (29.3-40.7) 68.0 (60.4-74.4) 3.9 (3.7-4.2) 0.7 (0.5-0.9) 3.3 (3.0-3.6) 14.2 (12.5-16.0) 21.2 (18.8-23.6) 0-30 mo 3.4
+      (3.1-3.7) 1.2 (1.0-1.5) 5.2 (3.8-6.9) 12.9 (10.0-16.2) 35.6 (29.9-41.4) 69.6 (62.0-76.0) 4.1 (3.9-4.4) 0.7 (0.6-0.9)
+      3.6 (3.3-3.9) 14.7 (13.0-16.5) 21.8 (19.4-24.2) 0-36 mo 3.9 (3.4-4.1) 1.6 (1.3-1.8) 5.8 (4.2-7.6) 14.4 (11.2-17.9) 36.3
+      (30.4-42.2) 69.6 (62.0-76.0) 4.3 (4.1-4.6) 0.8 (0.6-1.0) 3.9 (3.6-4.3) 14.9 (13.1-16.8) 22.2 (19.8-24.6)
+  notes: Competing risk estimates in percent with 95% intervals.
+  reported_stats:
+    month6_pct: 2.8
+    month6_lower95: 2.6
+    month6_upper95: 3
+    month12_pct: 3.2
+    month12_lower95: 3
+    month12_upper95: 3.5
+    month18_pct: 3.6
+    month18_lower95: 3.4
+    month18_upper95: 3.9
+    month24_pct: 3.9
+    month24_lower95: 3.7
+    month24_upper95: 4.2
+    month30_pct: 4.1
+    month30_lower95: 3.9
+    month30_upper95: 4.4
+    month36_pct: 4.3
+    month36_lower95: 4.1
+    month36_upper95: 4.6
+  claim_id: PMC13077516.c44
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: lung cancer diagnosis incidence rate
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: IPN <6 mm
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2, Figure 1
+    quote: of patients with lung cancer 607 221 57 80 105 124 1139 89 549 233 268 Cumulative incidence of lung cancer diagnosis,
+      per 1000 person-years 13.0 5.4 18.8 53.0 189.1 684.3 13.1 2.8 11.7 45.5 80.0
+  notes: Rate based on person-time. eFigure 1 visually supports a gradient across strata but bars not digitized.
+  reported_stats:
+    rate_per_1000_person_years: 2.8
+    diagnoses: 89
+    participants: 9204
+  claim_id: PMC13077516.c45
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: cumulative lung cancer diagnosis incidence from baseline CT
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: IPN <6 mm
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: 0-6 mo 1.6 (1.4-1.8) 0.1 (0.05-0.1) 0.3 (0.1-0.9) 6.3 (4.5-8.6) 30.8 (25.4-36.3) 62.6 (55.0-69.4) 2.8 (2.6-3.0)
+      0.3 (0.2-0.4) 2.1 (1.9-2.4) 11.3 (9.7-12.9) 18.2 (16.1-20.5) 0-12 mo 2.0 (1.8-2.2) 0.1 (0.1-0.2) 1.8 (1.1-2.8) 9.0 (6.8-11.6)
+      32.6 (27.2-38.2) 66.7 (59.1-73.2) 3.2 (3.0-3.5) 0.4 (0.3-0.6) 2.6 (2.3-2.8) 13 .0 (11.4-14.8) 19.4 (17.2-21.7) 0-18
+      mo 2.4 (2.2-2.6) 0.5 (0.4-0.6) 2.7 (1.8-3.9) 10.0 (7.6-12.7) 33.5 (28.0-39.1) 68.0 (60.4-74.4) 3.6 (3.4-3.9) 0.6 (0.4-0.8)
+      3.1 (2.8-3.4) 13.8 (12.1-15.5) 20.0 (17.7-22.3) 0-24 mo 2.8 (2.5-3.1) 0.8 (0.6-1.0) 4.1 (2.9-5.6) 10.7 (8.2-13.6) 35.0
+      (29.3-40.7) 68.0 (60.4-74.4) 3.9 (3.7-4.2) 0.7 (0.5-0.9) 3.3 (3.0-3.6) 14.2 (12.5-16.0) 21.2 (18.8-23.6) 0-30 mo 3.4
+      (3.1-3.7) 1.2 (1.0-1.5) 5.2 (3.8-6.9) 12.9 (10.0-16.2) 35.6 (29.9-41.4) 69.6 (62.0-76.0) 4.1 (3.9-4.4) 0.7 (0.6-0.9)
+      3.6 (3.3-3.9) 14.7 (13.0-16.5) 21.8 (19.4-24.2) 0-36 mo 3.9 (3.4-4.1) 1.6 (1.3-1.8) 5.8 (4.2-7.6) 14.4 (11.2-17.9) 36.3
+      (30.4-42.2) 69.6 (62.0-76.0) 4.3 (4.1-4.6) 0.8 (0.6-1.0) 3.9 (3.6-4.3) 14.9 (13.1-16.8) 22.2 (19.8-24.6)
+  notes: Competing risk estimates in percent with 95% intervals.
+  reported_stats:
+    month6_pct: 0.3
+    month6_lower95: 0.2
+    month6_upper95: 0.4
+    month12_pct: 0.4
+    month12_lower95: 0.3
+    month12_upper95: 0.6
+    month18_pct: 0.6
+    month18_lower95: 0.4
+    month18_upper95: 0.8
+    month24_pct: 0.7
+    month24_lower95: 0.5
+    month24_upper95: 0.9
+    month30_pct: 0.7
+    month30_lower95: 0.6
+    month30_upper95: 0.9
+    month36_pct: 0.8
+    month36_lower95: 0.6
+    month36_upper95: 1
+  claim_id: PMC13077516.c46
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: lung cancer diagnosis incidence rate
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: IPN 6–15 mm
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2, Figure 1
+    quote: of patients with lung cancer 607 221 57 80 105 124 1139 89 549 233 268 Cumulative incidence of lung cancer diagnosis,
+      per 1000 person-years 13.0 5.4 18.8 53.0 189.1 684.3 13.1 2.8 11.7 45.5 80.0
+  notes: Rate based on person-time. eFigure 1 visually supports a gradient across strata but bars not digitized.
+  reported_stats:
+    rate_per_1000_person_years: 11.7
+    diagnoses: 549
+    participants: 12872
+  claim_id: PMC13077516.c47
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: cumulative lung cancer diagnosis incidence from baseline CT
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: IPN 6–15 mm
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: 0-6 mo 1.6 (1.4-1.8) 0.1 (0.05-0.1) 0.3 (0.1-0.9) 6.3 (4.5-8.6) 30.8 (25.4-36.3) 62.6 (55.0-69.4) 2.8 (2.6-3.0)
+      0.3 (0.2-0.4) 2.1 (1.9-2.4) 11.3 (9.7-12.9) 18.2 (16.1-20.5) 0-12 mo 2.0 (1.8-2.2) 0.1 (0.1-0.2) 1.8 (1.1-2.8) 9.0 (6.8-11.6)
+      32.6 (27.2-38.2) 66.7 (59.1-73.2) 3.2 (3.0-3.5) 0.4 (0.3-0.6) 2.6 (2.3-2.8) 13 .0 (11.4-14.8) 19.4 (17.2-21.7) 0-18
+      mo 2.4 (2.2-2.6) 0.5 (0.4-0.6) 2.7 (1.8-3.9) 10.0 (7.6-12.7) 33.5 (28.0-39.1) 68.0 (60.4-74.4) 3.6 (3.4-3.9) 0.6 (0.4-0.8)
+      3.1 (2.8-3.4) 13.8 (12.1-15.5) 20.0 (17.7-22.3) 0-24 mo 2.8 (2.5-3.1) 0.8 (0.6-1.0) 4.1 (2.9-5.6) 10.7 (8.2-13.6) 35.0
+      (29.3-40.7) 68.0 (60.4-74.4) 3.9 (3.7-4.2) 0.7 (0.5-0.9) 3.3 (3.0-3.6) 14.2 (12.5-16.0) 21.2 (18.8-23.6) 0-30 mo 3.4
+      (3.1-3.7) 1.2 (1.0-1.5) 5.2 (3.8-6.9) 12.9 (10.0-16.2) 35.6 (29.9-41.4) 69.6 (62.0-76.0) 4.1 (3.9-4.4) 0.7 (0.6-0.9)
+      3.6 (3.3-3.9) 14.7 (13.0-16.5) 21.8 (19.4-24.2) 0-36 mo 3.9 (3.4-4.1) 1.6 (1.3-1.8) 5.8 (4.2-7.6) 14.4 (11.2-17.9) 36.3
+      (30.4-42.2) 69.6 (62.0-76.0) 4.3 (4.1-4.6) 0.8 (0.6-1.0) 3.9 (3.6-4.3) 14.9 (13.1-16.8) 22.2 (19.8-24.6)
+  notes: Competing risk estimates in percent with 95% intervals.
+  reported_stats:
+    month6_pct: 2.1
+    month6_lower95: 1.9
+    month6_upper95: 2.4
+    month12_pct: 2.6
+    month12_lower95: 2.3
+    month12_upper95: 2.8
+    month18_pct: 3.1
+    month18_lower95: 2.8
+    month18_upper95: 3.4
+    month24_pct: 3.3
+    month24_lower95: 3
+    month24_upper95: 3.6
+    month30_pct: 3.6
+    month30_lower95: 3.3
+    month30_upper95: 3.9
+    month36_pct: 3.9
+    month36_lower95: 3.6
+    month36_upper95: 4.3
+  claim_id: PMC13077516.c48
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: lung cancer diagnosis incidence rate
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: IPN >15–20 mm
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2, Figure 1
+    quote: of patients with lung cancer 607 221 57 80 105 124 1139 89 549 233 268 Cumulative incidence of lung cancer diagnosis,
+      per 1000 person-years 13.0 5.4 18.8 53.0 189.1 684.3 13.1 2.8 11.7 45.5 80.0
+  notes: Rate based on person-time. eFigure 1 visually supports a gradient across strata but bars not digitized.
+  reported_stats:
+    rate_per_1000_person_years: 45.5
+    diagnoses: 233
+    participants: 1570
+  claim_id: PMC13077516.c49
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: cumulative lung cancer diagnosis incidence from baseline CT
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: IPN >15–20 mm
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: 0-6 mo 1.6 (1.4-1.8) 0.1 (0.05-0.1) 0.3 (0.1-0.9) 6.3 (4.5-8.6) 30.8 (25.4-36.3) 62.6 (55.0-69.4) 2.8 (2.6-3.0)
+      0.3 (0.2-0.4) 2.1 (1.9-2.4) 11.3 (9.7-12.9) 18.2 (16.1-20.5) 0-12 mo 2.0 (1.8-2.2) 0.1 (0.1-0.2) 1.8 (1.1-2.8) 9.0 (6.8-11.6)
+      32.6 (27.2-38.2) 66.7 (59.1-73.2) 3.2 (3.0-3.5) 0.4 (0.3-0.6) 2.6 (2.3-2.8) 13 .0 (11.4-14.8) 19.4 (17.2-21.7) 0-18
+      mo 2.4 (2.2-2.6) 0.5 (0.4-0.6) 2.7 (1.8-3.9) 10.0 (7.6-12.7) 33.5 (28.0-39.1) 68.0 (60.4-74.4) 3.6 (3.4-3.9) 0.6 (0.4-0.8)
+      3.1 (2.8-3.4) 13.8 (12.1-15.5) 20.0 (17.7-22.3) 0-24 mo 2.8 (2.5-3.1) 0.8 (0.6-1.0) 4.1 (2.9-5.6) 10.7 (8.2-13.6) 35.0
+      (29.3-40.7) 68.0 (60.4-74.4) 3.9 (3.7-4.2) 0.7 (0.5-0.9) 3.3 (3.0-3.6) 14.2 (12.5-16.0) 21.2 (18.8-23.6) 0-30 mo 3.4
+      (3.1-3.7) 1.2 (1.0-1.5) 5.2 (3.8-6.9) 12.9 (10.0-16.2) 35.6 (29.9-41.4) 69.6 (62.0-76.0) 4.1 (3.9-4.4) 0.7 (0.6-0.9)
+      3.6 (3.3-3.9) 14.7 (13.0-16.5) 21.8 (19.4-24.2) 0-36 mo 3.9 (3.4-4.1) 1.6 (1.3-1.8) 5.8 (4.2-7.6) 14.4 (11.2-17.9) 36.3
+      (30.4-42.2) 69.6 (62.0-76.0) 4.3 (4.1-4.6) 0.8 (0.6-1.0) 3.9 (3.6-4.3) 14.9 (13.1-16.8) 22.2 (19.8-24.6)
+  notes: Competing risk estimates in percent with 95% intervals.
+  reported_stats:
+    month6_pct: 11.3
+    month6_lower95: 9.7
+    month6_upper95: 12.9
+    month12_pct: 13
+    month12_lower95: 11.4
+    month12_upper95: 14.8
+    month18_pct: 13.8
+    month18_lower95: 12.1
+    month18_upper95: 15.5
+    month24_pct: 14.2
+    month24_lower95: 12.5
+    month24_upper95: 16
+    month30_pct: 14.7
+    month30_lower95: 13
+    month30_upper95: 16.5
+    month36_pct: 14.9
+    month36_lower95: 13.1
+    month36_upper95: 16.8
+  claim_id: PMC13077516.c50
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: lung cancer diagnosis incidence rate
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: IPN >20–30 mm
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2, Figure 1
+    quote: of patients with lung cancer 607 221 57 80 105 124 1139 89 549 233 268 Cumulative incidence of lung cancer diagnosis,
+      per 1000 person-years 13.0 5.4 18.8 53.0 189.1 684.3 13.1 2.8 11.7 45.5 80.0
+  notes: Rate based on person-time. eFigure 1 visually supports a gradient across strata but bars not digitized.
+  reported_stats:
+    rate_per_1000_person_years: 80
+    diagnoses: 268
+    participants: 1212
+  claim_id: PMC13077516.c51
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: cumulative lung cancer diagnosis incidence from baseline CT
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: IPN >20–30 mm
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: 0-6 mo 1.6 (1.4-1.8) 0.1 (0.05-0.1) 0.3 (0.1-0.9) 6.3 (4.5-8.6) 30.8 (25.4-36.3) 62.6 (55.0-69.4) 2.8 (2.6-3.0)
+      0.3 (0.2-0.4) 2.1 (1.9-2.4) 11.3 (9.7-12.9) 18.2 (16.1-20.5) 0-12 mo 2.0 (1.8-2.2) 0.1 (0.1-0.2) 1.8 (1.1-2.8) 9.0 (6.8-11.6)
+      32.6 (27.2-38.2) 66.7 (59.1-73.2) 3.2 (3.0-3.5) 0.4 (0.3-0.6) 2.6 (2.3-2.8) 13 .0 (11.4-14.8) 19.4 (17.2-21.7) 0-18
+      mo 2.4 (2.2-2.6) 0.5 (0.4-0.6) 2.7 (1.8-3.9) 10.0 (7.6-12.7) 33.5 (28.0-39.1) 68.0 (60.4-74.4) 3.6 (3.4-3.9) 0.6 (0.4-0.8)
+      3.1 (2.8-3.4) 13.8 (12.1-15.5) 20.0 (17.7-22.3) 0-24 mo 2.8 (2.5-3.1) 0.8 (0.6-1.0) 4.1 (2.9-5.6) 10.7 (8.2-13.6) 35.0
+      (29.3-40.7) 68.0 (60.4-74.4) 3.9 (3.7-4.2) 0.7 (0.5-0.9) 3.3 (3.0-3.6) 14.2 (12.5-16.0) 21.2 (18.8-23.6) 0-30 mo 3.4
+      (3.1-3.7) 1.2 (1.0-1.5) 5.2 (3.8-6.9) 12.9 (10.0-16.2) 35.6 (29.9-41.4) 69.6 (62.0-76.0) 4.1 (3.9-4.4) 0.7 (0.6-0.9)
+      3.6 (3.3-3.9) 14.7 (13.0-16.5) 21.8 (19.4-24.2) 0-36 mo 3.9 (3.4-4.1) 1.6 (1.3-1.8) 5.8 (4.2-7.6) 14.4 (11.2-17.9) 36.3
+      (30.4-42.2) 69.6 (62.0-76.0) 4.3 (4.1-4.6) 0.8 (0.6-1.0) 3.9 (3.6-4.3) 14.9 (13.1-16.8) 22.2 (19.8-24.6)
+  notes: Competing risk estimates in percent with 95% intervals.
+  reported_stats:
+    month6_pct: 18.2
+    month6_lower95: 16.1
+    month6_upper95: 20.5
+    month12_pct: 19.4
+    month12_lower95: 17.2
+    month12_upper95: 21.7
+    month18_pct: 20
+    month18_lower95: 17.7
+    month18_upper95: 22.3
+    month24_pct: 21.2
+    month24_lower95: 18.8
+    month24_upper95: 23.6
+    month30_pct: 21.8
+    month30_lower95: 19.4
+    month30_upper95: 24.2
+    month36_pct: 22.2
+    month36_lower95: 19.8
+    month36_upper95: 24.6
+  claim_id: PMC13077516.c52
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: cumulative incidence of lung cancer
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: IPN
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 2A
+    quote: Differences in cumulative incidence were assessed using the Fine-Gray test.
+  notes: Fine-Gray comparison per caption. Higher IPN initially, curves cross after four years.
+  reported_stats:
+    p_value: 0.04
+    chi_square: 4.3
+  comparison:
+    type: two_group
+    comparator:
+      label: LCS
+  claim_id: PMC13077516.c53
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: cumulative incidence of lung cancer
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: baseline Lung-RADS categories
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 2B
+    quote: Differences in cumulative incidence were assessed using the Fine-Gray test.
+  notes: Fine-Gray comparison per caption. Higher categories show earlier and more diagnoses.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    chi_square: 3381
+  comparison:
+    type: multi_level
+  claim_id: PMC13077516.c54
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: cumulative incidence of lung cancer
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: baseline IPN size groups
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 2C
+    quote: Differences in cumulative incidence were assessed using the Fine-Gray test.
+  notes: Fine-Gray comparison per caption. Cumulative diagnosis highest for >20–30 mm.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    chi_square: 1519
+  comparison:
+    type: multi_level
+  claim_id: PMC13077516.c55
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: follow-up from diagnosis in days
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: LCS
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: text
+  locator:
+    section: Results
+    quote: After a median duration of follow-up from diagnosis of 546 days (IQR, 237-996 days) in the LCS cohort and 647 days
+      (248-1279 days) (r = .06; P = .01) in the IPN cohort, the median overall survival was not reached vs 4.09 years (95%
+      CI, 3.42-5.30 years) (Figure 3; eTable 1 in Supplement 1).
+  notes: IQR 237–996 vs 248–1279. eTable 1 gives LCS median 569.
+  reported_stats:
+    p_value: 0.01
+    rank_biserial_r: 0.06
+    LCS_median: 546
+    IPN_median: 647
+  comparison:
+    type: two_group
+    comparator:
+      label: IPN
+  claim_id: PMC13077516.c56
+  context_id: c2
+- subject:
+    kind: measured_outcome
+    label: median overall survival in years
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: IPN
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3
+    quote: After a median duration of follow-up from diagnosis of 546 days (IQR, 237-996 days) in the LCS cohort and 647 days
+      (248-1279 days) (r = .06; P = .01) in the IPN cohort, the median overall survival was not reached vs 4.09 years (95%
+      CI, 3.42-5.30 years) (Figure 3; eTable 1 in Supplement 1).
+  notes: Not reached for LCS.
+  reported_stats:
+    median: 4.09
+    ci:
+      low: 3.42
+      high: 5.3
+      level: 95
+  claim_id: PMC13077516.c57
+  context_id: c2
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: LCS
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3
+    quote: The aggregate 5-year overall survival was 58% (95% CI, 52%-65%) and 46% (95% CI, 43%-50%) in the respective cohorts
+      (P < .001).
+  notes: KM estimates with 95% intervals. Overall log-rank comparison, not adjusted. Baseline risk sets smaller than case
+    counts.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    LCS_pct: 58
+    LCS_low: 52
+    LCS_high: 65
+    IPN_pct: 46
+    IPN_low: 43
+    IPN_high: 50
+    chi_square: 13.96
+  comparison:
+    type: two_group
+    comparator:
+      label: IPN
+    time:
+      label: 5 years from diagnosis
+  claim_id: PMC13077516.c58
+  context_id: c2
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: LCS supplemental cohort
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e6
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Supplement 1 eTable 1
+    quote: After a median duration of follow-up from diagnosis of 546 days (IQR, 237-996 days) in the LCS cohort and 647 days
+      (248-1279 days) (r = .06; P = .01) in the IPN cohort, the median overall survival was not reached vs 4.09 years (95%
+      CI, 3.42-5.30 years) (Figure 3; eTable 1 in Supplement 1).
+  notes: One, three and five years. LCS denominator 401 in supplement. Do not pool with main Figure 3.
+  reported_stats:
+    y1_pct: 82
+    y1_low95: 78
+    y1_high95: 86
+    y3_pct: 69
+    y3_low95: 64
+    y3_high95: 75
+    y5_pct: 63
+    y5_low95: 56
+    y5_high95: 71
+  claim_id: PMC13077516.c59
+  context_id: c2
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: IPN supplemental cohort
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e6
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Supplement 1 eTable 1
+    quote: After a median duration of follow-up from diagnosis of 546 days (IQR, 237-996 days) in the LCS cohort and 647 days
+      (248-1279 days) (r = .06; P = .01) in the IPN cohort, the median overall survival was not reached vs 4.09 years (95%
+      CI, 3.42-5.30 years) (Figure 3; eTable 1 in Supplement 1).
+  notes: One, three and five years. LCS denominator 401 in supplement. Do not pool with main Figure 3.
+  reported_stats:
+    y1_pct: 73
+    y1_low95: 70
+    y1_high95: 76
+    y3_pct: 56
+    y3_low95: 53
+    y3_high95: 59
+    y5_pct: 46
+    y5_low95: 43
+    y5_high95: 50
+  claim_id: PMC13077516.c60
+  context_id: c2
+- subject:
+    kind: measured_outcome
+    label: enrollment to diagnosis in days
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: LCS Lung-RADS
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e7
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Supplement 1 eTable 2
+    quote: Within-cohort overall survival estimates seemed similar across baseline Lung-RADS score or nodule size based on
+      adjusted analyses (eFigure 2 and eTables 2 and 3 in Supplement 1).
+  notes: Medians by group. 114/54/77/79/68 in 1–2, 3, 4A, 4B, 4X.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    median_group_1: 875
+    median_group_2: 995
+    median_group_3: 813
+    median_group_4: 574
+    median_group_5: 172
+  comparison:
+    type: multi_level
+  claim_id: PMC13077516.c61
+  context_id: c2
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: LCS Lung-RADS groups overall
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e7
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Supplement 1 eTable 2 and eFigure 2
+    quote: Within-cohort overall survival estimates seemed similar across baseline Lung-RADS score or nodule size based on
+      adjusted analyses (eFigure 2 and eTables 2 and 3 in Supplement 1).
+  notes: Crude log-rank comparison. Five-year estimates shown in order of 114/54/77/79/68 in 1–2, 3, 4A, 4B, 4X. Main text
+    calls analysis adjusted, supplement labels crude. Sparse strata and wide intervals. No pairwise inference.
+  reported_stats:
+    p_value: 0.9
+    y5_pct_group_1: 60
+    y5_pct_group_2: 69
+    y5_pct_group_3: 64
+    y5_pct_group_4: 58
+    y5_pct_group_5: 69
+  comparison:
+    type: multi_level
+  claim_id: PMC13077516.c62
+  context_id: c2
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: LCS Lung-RADS groups stage I
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e7
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Supplement 1 eTable 2
+    quote: Within-cohort overall survival estimates seemed similar across baseline Lung-RADS score or nodule size based on
+      adjusted analyses (eFigure 2 and eTables 2 and 3 in Supplement 1).
+  notes: Crude log-rank comparison. Five-year estimates shown in order of 114/54/77/79/68 in 1–2, 3, 4A, 4B, 4X. Main text
+    calls analysis adjusted, supplement labels crude. Sparse strata and wide intervals. No pairwise inference.
+  reported_stats:
+    p_value: 0.68
+    y5_pct_group_1: 75
+    y5_pct_group_2: 87
+    y5_pct_group_3: 78
+    y5_pct_group_4: 65
+    y5_pct_group_5: 78
+  comparison:
+    type: multi_level
+  claim_id: PMC13077516.c63
+  context_id: c2
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: LCS Lung-RADS groups stage II
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e7
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Supplement 1 eTable 2
+    quote: Within-cohort overall survival estimates seemed similar across baseline Lung-RADS score or nodule size based on
+      adjusted analyses (eFigure 2 and eTables 2 and 3 in Supplement 1).
+  notes: Crude log-rank comparison. Five-year estimates shown in order of 114/54/77/79/68 in 1–2, 3, 4A, 4B, 4X. Main text
+    calls analysis adjusted, supplement labels crude. Sparse strata and wide intervals. No pairwise inference.
+  reported_stats:
+    p_value: 0.16
+    y5_pct_group_1: 100
+    y5_pct_group_2: 0
+    y5_pct_group_3: 80
+    y5_pct_group_4: 52
+    y5_pct_group_5: 100
+  comparison:
+    type: multi_level
+  claim_id: PMC13077516.c64
+  context_id: c2
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: LCS Lung-RADS groups stage III
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e7
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Supplement 1 eTable 2
+    quote: Within-cohort overall survival estimates seemed similar across baseline Lung-RADS score or nodule size based on
+      adjusted analyses (eFigure 2 and eTables 2 and 3 in Supplement 1).
+  notes: Crude log-rank comparison. Five-year estimates shown in order of 114/54/77/79/68 in 1–2, 3, 4A, 4B, 4X. Main text
+    calls analysis adjusted, supplement labels crude. Sparse strata and wide intervals. No pairwise inference.
+  reported_stats:
+    p_value: 0.81
+    y5_pct_group_1: 58
+    y5_pct_group_2: 43
+    y5_pct_group_3: 50
+    y5_pct_group_4: 86
+    y5_pct_group_5: 61
+  comparison:
+    type: multi_level
+  claim_id: PMC13077516.c65
+  context_id: c2
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: LCS Lung-RADS groups stage IV
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e7
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Supplement 1 eTable 2
+    quote: Within-cohort overall survival estimates seemed similar across baseline Lung-RADS score or nodule size based on
+      adjusted analyses (eFigure 2 and eTables 2 and 3 in Supplement 1).
+  notes: Crude log-rank comparison. Five-year estimates shown in order of 114/54/77/79/68 in 1–2, 3, 4A, 4B, 4X. Main text
+    calls analysis adjusted, supplement labels crude. Sparse strata and wide intervals. No pairwise inference.
+  reported_stats:
+    p_value: 0.13
+    y5_pct_group_1: 0
+    y5_pct_group_2: 46
+    y5_pct_group_3: 0
+    y5_pct_group_4: 0
+    y5_pct_group_5: 50
+  comparison:
+    type: multi_level
+  claim_id: PMC13077516.c66
+  context_id: c2
+- subject:
+    kind: measured_outcome
+    label: enrollment to diagnosis in days
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: IPN size
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e8
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Supplement 1 eTable 3
+    quote: Within-cohort overall survival estimates seemed similar across baseline Lung-RADS score or nodule size based on
+      adjusted analyses (eFigure 2 and eTables 2 and 3 in Supplement 1).
+  notes: Medians by group. 89/549/233/268 in <6, 6–15, >15–20, >20–30 mm.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    median_group_1: 1079
+    median_group_2: 1155
+    median_group_3: 1014
+    median_group_4: 797
+  comparison:
+    type: multi_level
+  claim_id: PMC13077516.c67
+  context_id: c2
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: IPN size groups overall
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e8
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Supplement 1 eTable 3 and eFigure 2
+    quote: Within-cohort overall survival estimates seemed similar across baseline Lung-RADS score or nodule size based on
+      adjusted analyses (eFigure 2 and eTables 2 and 3 in Supplement 1).
+  notes: Crude log-rank comparison. Five-year estimates shown in order of 89/549/233/268 in <6, 6–15, >15–20, >20–30 mm. Main
+    text calls analysis adjusted, supplement labels crude. Sparse strata and wide intervals. No pairwise inference.
+  reported_stats:
+    p_value: 0.19
+    y5_pct_group_1: 50
+    y5_pct_group_2: 47
+    y5_pct_group_3: 50
+    y5_pct_group_4: 42
+  comparison:
+    type: multi_level
+  claim_id: PMC13077516.c68
+  context_id: c2
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: IPN size groups stage I
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e8
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Supplement 1 eTable 3
+    quote: Within-cohort overall survival estimates seemed similar across baseline Lung-RADS score or nodule size based on
+      adjusted analyses (eFigure 2 and eTables 2 and 3 in Supplement 1).
+  notes: Crude log-rank comparison. Five-year estimates shown in order of 89/549/233/268 in <6, 6–15, >15–20, >20–30 mm. Main
+    text calls analysis adjusted, supplement labels crude. Sparse strata and wide intervals. No pairwise inference.
+  reported_stats:
+    p_value: 0.41
+    y5_pct_group_1: 63
+    y5_pct_group_2: 64
+    y5_pct_group_3: 59
+    y5_pct_group_4: 55
+  comparison:
+    type: multi_level
+  claim_id: PMC13077516.c69
+  context_id: c2
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: IPN size groups stage II
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e8
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Supplement 1 eTable 3
+    quote: Within-cohort overall survival estimates seemed similar across baseline Lung-RADS score or nodule size based on
+      adjusted analyses (eFigure 2 and eTables 2 and 3 in Supplement 1).
+  notes: Crude log-rank comparison. Five-year estimates shown in order of 89/549/233/268 in <6, 6–15, >15–20, >20–30 mm. Main
+    text calls analysis adjusted, supplement labels crude. Sparse strata and wide intervals. No pairwise inference.
+  reported_stats:
+    p_value: 0.17
+    y5_pct_group_1: 50
+    y5_pct_group_2: 42
+    y5_pct_group_3: 88
+    y5_pct_group_4: 32
+  comparison:
+    type: multi_level
+  claim_id: PMC13077516.c70
+  context_id: c2
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: IPN size groups stage III
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e8
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Supplement 1 eTable 3
+    quote: Within-cohort overall survival estimates seemed similar across baseline Lung-RADS score or nodule size based on
+      adjusted analyses (eFigure 2 and eTables 2 and 3 in Supplement 1).
+  notes: Crude log-rank comparison. Five-year estimates shown in order of 89/549/233/268 in <6, 6–15, >15–20, >20–30 mm. Main
+    text calls analysis adjusted, supplement labels crude. Sparse strata and wide intervals. No pairwise inference.
+  reported_stats:
+    p_value: 0.02
+    y5_pct_group_1: 55
+    y5_pct_group_2: 20
+    y5_pct_group_3: 47
+    y5_pct_group_4: 28
+  comparison:
+    type: multi_level
+  claim_id: PMC13077516.c71
+  context_id: c2
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: IPN size groups stage IV
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e8
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Supplement 1 eTable 3
+    quote: Within-cohort overall survival estimates seemed similar across baseline Lung-RADS score or nodule size based on
+      adjusted analyses (eFigure 2 and eTables 2 and 3 in Supplement 1).
+  notes: Crude log-rank comparison. Five-year estimates shown in order of 89/549/233/268 in <6, 6–15, >15–20, >20–30 mm. Main
+    text calls analysis adjusted, supplement labels crude. Sparse strata and wide intervals. No pairwise inference.
+  reported_stats:
+    p_value: 0.94
+    y5_pct_group_1: 35
+    y5_pct_group_2: 26
+    y5_pct_group_3: 19
+    y5_pct_group_4: 20
+  comparison:
+    type: multi_level
+  claim_id: PMC13077516.c72
+  context_id: c2
+- subject:
+    kind: exposure
+    label: LCS Lung-RADS 3
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: time to lung cancer diagnosis hazard
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Aggregatea NA 1 [Reference] 3.60 (2.64-4.90) 8.13 (6.04-10.93) 29.34 (22.47-38.37) 113.17 (88.09-145.38) NA 0.22
+      (0.17-0.28) 1 [Reference] 4.02 (3.39-4.76) 6.33 (5.37-7.46) P valueb NA NA <.001 <.001 <.001 <.001 NA <.001 NA <.001
+      <.001
+  notes: Diagnosis hazard. Wald test. Lung-RADS 1–2 reference.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    hazard_ratio: 3.6
+    ci:
+      low: 2.64
+      high: 4.9
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: LCS Lung-RADS 1–2
+  claim_id: PMC13077516.c73
+  context_id: c1
+- subject:
+    kind: exposure
+    label: LCS Lung-RADS 4A
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: time to lung cancer diagnosis hazard
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Aggregatea NA 1 [Reference] 3.60 (2.64-4.90) 8.13 (6.04-10.93) 29.34 (22.47-38.37) 113.17 (88.09-145.38) NA 0.22
+      (0.17-0.28) 1 [Reference] 4.02 (3.39-4.76) 6.33 (5.37-7.46) P valueb NA NA <.001 <.001 <.001 <.001 NA <.001 NA <.001
+      <.001
+  notes: Diagnosis hazard. Wald test. Lung-RADS 1–2 reference.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    hazard_ratio: 8.13
+    ci:
+      low: 6.04
+      high: 10.93
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: LCS Lung-RADS 1–2
+  claim_id: PMC13077516.c74
+  context_id: c1
+- subject:
+    kind: exposure
+    label: LCS Lung-RADS 4B
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: time to lung cancer diagnosis hazard
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Aggregatea NA 1 [Reference] 3.60 (2.64-4.90) 8.13 (6.04-10.93) 29.34 (22.47-38.37) 113.17 (88.09-145.38) NA 0.22
+      (0.17-0.28) 1 [Reference] 4.02 (3.39-4.76) 6.33 (5.37-7.46) P valueb NA NA <.001 <.001 <.001 <.001 NA <.001 NA <.001
+      <.001
+  notes: Diagnosis hazard. Wald test. Lung-RADS 1–2 reference. Row c gives 29.37 for crude and S297 gives 25.45 for adjusted.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    hazard_ratio: 29.34
+    ci:
+      low: 22.47
+      high: 38.37
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: LCS Lung-RADS 1–2
+  claim_id: PMC13077516.c75
+  context_id: c1
+- subject:
+    kind: exposure
+    label: LCS Lung-RADS 4X
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: time to lung cancer diagnosis hazard
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Aggregatea NA 1 [Reference] 3.60 (2.64-4.90) 8.13 (6.04-10.93) 29.34 (22.47-38.37) 113.17 (88.09-145.38) NA 0.22
+      (0.17-0.28) 1 [Reference] 4.02 (3.39-4.76) 6.33 (5.37-7.46) P valueb NA NA <.001 <.001 <.001 <.001 NA <.001 NA <.001
+      <.001
+  notes: Diagnosis hazard. Wald test. Lung-RADS 1–2 reference.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    hazard_ratio: 113.17
+    ci:
+      low: 88.09
+      high: 145.38
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: LCS Lung-RADS 1–2
+  claim_id: PMC13077516.c76
+  context_id: c1
+- subject:
+    kind: exposure
+    label: IPN <6 mm
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: time to lung cancer diagnosis hazard
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Aggregatea NA 1 [Reference] 3.60 (2.64-4.90) 8.13 (6.04-10.93) 29.34 (22.47-38.37) 113.17 (88.09-145.38) NA 0.22
+      (0.17-0.28) 1 [Reference] 4.02 (3.39-4.76) 6.33 (5.37-7.46) P valueb NA NA <.001 <.001 <.001 <.001 NA <.001 NA <.001
+      <.001
+  notes: Diagnosis hazard. Wald test. Within IPN. Reference row and S298 used despite 16–15 footnote.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    hazard_ratio: 0.22
+    ci:
+      low: 0.17
+      high: 0.28
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: IPN 6–15 mm
+  claim_id: PMC13077516.c77
+  context_id: c1
+- subject:
+    kind: exposure
+    label: IPN >15–20 mm
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: time to lung cancer diagnosis hazard
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Aggregatea NA 1 [Reference] 3.60 (2.64-4.90) 8.13 (6.04-10.93) 29.34 (22.47-38.37) 113.17 (88.09-145.38) NA 0.22
+      (0.17-0.28) 1 [Reference] 4.02 (3.39-4.76) 6.33 (5.37-7.46) P valueb NA NA <.001 <.001 <.001 <.001 NA <.001 NA <.001
+      <.001
+  notes: Diagnosis hazard. Wald test. Within IPN. Reference row and S298 used despite 16–15 footnote.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    hazard_ratio: 4.02
+    ci:
+      low: 3.39
+      high: 4.76
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: IPN 6–15 mm
+  claim_id: PMC13077516.c78
+  context_id: c1
+- subject:
+    kind: exposure
+    label: IPN >20–30 mm
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: time to lung cancer diagnosis hazard
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Aggregatea NA 1 [Reference] 3.60 (2.64-4.90) 8.13 (6.04-10.93) 29.34 (22.47-38.37) 113.17 (88.09-145.38) NA 0.22
+      (0.17-0.28) 1 [Reference] 4.02 (3.39-4.76) 6.33 (5.37-7.46) P valueb NA NA <.001 <.001 <.001 <.001 NA <.001 NA <.001
+      <.001
+  notes: Diagnosis hazard. Wald test. Within IPN. Reference row and S298 used despite 16–15 footnote.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    hazard_ratio: 6.33
+    ci:
+      low: 5.37
+      high: 7.46
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: IPN 6–15 mm
+  claim_id: PMC13077516.c79
+  context_id: c1
+- subject:
+    kind: exposure
+    label: IPN <6 mm
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: time to lung cancer diagnosis hazard
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Aggregatec NA 1 [Reference] 3.60 (2.64-4.90) 8.13 (6.04-10.93) 29.37 (22.47-38.37) 113.17 (88.09-145.38) 2.90 (2.48-3.40)
+      0.52 (0.39-0.69) 2.52 (2.12-3.00) 10.12 (8.28-12.37) 16.43 (13.50-19.98) P valueb NA NA <.001 <.001 <.001 <.001 <.001
+      <.001 <.001 <.001 <.001
+  notes: Diagnosis hazard. Wald test. Lung-RADS 1–2 reference.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    hazard_ratio: 0.52
+    ci:
+      low: 0.39
+      high: 0.69
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: LCS Lung-RADS 1–2
+  claim_id: PMC13077516.c80
+  context_id: c1
+- subject:
+    kind: exposure
+    label: IPN 6–15 mm
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: time to lung cancer diagnosis hazard
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Aggregatec NA 1 [Reference] 3.60 (2.64-4.90) 8.13 (6.04-10.93) 29.37 (22.47-38.37) 113.17 (88.09-145.38) 2.90 (2.48-3.40)
+      0.52 (0.39-0.69) 2.52 (2.12-3.00) 10.12 (8.28-12.37) 16.43 (13.50-19.98) P valueb NA NA <.001 <.001 <.001 <.001 <.001
+      <.001 <.001 <.001 <.001
+  notes: Diagnosis hazard. Wald test. Lung-RADS 1–2 reference.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    hazard_ratio: 2.52
+    ci:
+      low: 2.12
+      high: 3
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: LCS Lung-RADS 1–2
+  claim_id: PMC13077516.c81
+  context_id: c1
+- subject:
+    kind: exposure
+    label: IPN >15–20 mm
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: time to lung cancer diagnosis hazard
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Aggregatec NA 1 [Reference] 3.60 (2.64-4.90) 8.13 (6.04-10.93) 29.37 (22.47-38.37) 113.17 (88.09-145.38) 2.90 (2.48-3.40)
+      0.52 (0.39-0.69) 2.52 (2.12-3.00) 10.12 (8.28-12.37) 16.43 (13.50-19.98) P valueb NA NA <.001 <.001 <.001 <.001 <.001
+      <.001 <.001 <.001 <.001
+  notes: Diagnosis hazard. Wald test. Lung-RADS 1–2 reference.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    hazard_ratio: 10.12
+    ci:
+      low: 8.28
+      high: 12.37
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: LCS Lung-RADS 1–2
+  claim_id: PMC13077516.c82
+  context_id: c1
+- subject:
+    kind: exposure
+    label: IPN >20–30 mm
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: time to lung cancer diagnosis hazard
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Aggregatec NA 1 [Reference] 3.60 (2.64-4.90) 8.13 (6.04-10.93) 29.37 (22.47-38.37) 113.17 (88.09-145.38) 2.90 (2.48-3.40)
+      0.52 (0.39-0.69) 2.52 (2.12-3.00) 10.12 (8.28-12.37) 16.43 (13.50-19.98) P valueb NA NA <.001 <.001 <.001 <.001 <.001
+      <.001 <.001 <.001 <.001
+  notes: Diagnosis hazard. Wald test. Lung-RADS 1–2 reference.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    hazard_ratio: 16.43
+    ci:
+      low: 13.5
+      high: 19.98
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: LCS Lung-RADS 1–2
+  claim_id: PMC13077516.c83
+  context_id: c1
+- subject:
+    kind: exposure
+    label: LCS Lung-RADS 3
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: time to lung cancer diagnosis hazard
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Aggregatea 1 [Reference] 1 [Reference] 3.38 (2.48-4.62) 7.41 (5.49-49.10) 25.46 (19.36-33.47) 107.22 (82.76-138.19)
+      NA 0.23 (0.18-0.30) 1 [Reference] 3.87 (3.27-4.58) 5.80 (4.92-6.85) P valueb NA NA <.001 <.001 <.001 <.001 NA <.001
+      NA <.001 <.001
+  notes: Diagnosis hazard. Wald test. Lung-RADS 1–2 reference.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    hazard_ratio: 3.38
+    ci:
+      low: 2.48
+      high: 4.62
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: LCS Lung-RADS 1–2
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: race
+    - label: insurance
+    - label: rurality
+    - label: comorbidities
+    - label: personal history of non-lung cancer
+    - label: family history of lung cancer
+  claim_id: PMC13077516.c84
+  context_id: c1
+- subject:
+    kind: exposure
+    label: LCS Lung-RADS 4A
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: time to lung cancer diagnosis hazard
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Aggregatea 1 [Reference] 1 [Reference] 3.38 (2.48-4.62) 7.41 (5.49-49.10) 25.46 (19.36-33.47) 107.22 (82.76-138.19)
+      NA 0.23 (0.18-0.30) 1 [Reference] 3.87 (3.27-4.58) 5.80 (4.92-6.85) P valueb NA NA <.001 <.001 <.001 <.001 NA <.001
+      NA <.001 <.001
+  notes: Diagnosis hazard. Wald test. Lung-RADS 1–2 reference. Unusual upper bound 49.10 retained as printed in text and Table
+    2.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    hazard_ratio: 7.41
+    ci:
+      low: 5.49
+      high: 49.1
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: LCS Lung-RADS 1–2
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: race
+    - label: insurance
+    - label: rurality
+    - label: comorbidities
+    - label: personal history of non-lung cancer
+    - label: family history of lung cancer
+  claim_id: PMC13077516.c85
+  context_id: c1
+- subject:
+    kind: exposure
+    label: LCS Lung-RADS 4B
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: time to lung cancer diagnosis hazard
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Aggregatea 1 [Reference] 1 [Reference] 3.38 (2.48-4.62) 7.41 (5.49-49.10) 25.46 (19.36-33.47) 107.22 (82.76-138.19)
+      NA 0.23 (0.18-0.30) 1 [Reference] 3.87 (3.27-4.58) 5.80 (4.92-6.85) P valueb NA NA <.001 <.001 <.001 <.001 NA <.001
+      NA <.001 <.001
+  notes: Diagnosis hazard. Wald test. Lung-RADS 1–2 reference. Row c gives 29.37 for crude and S297 gives 25.45 for adjusted.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    hazard_ratio: 25.46
+    ci:
+      low: 19.36
+      high: 33.47
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: LCS Lung-RADS 1–2
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: race
+    - label: insurance
+    - label: rurality
+    - label: comorbidities
+    - label: personal history of non-lung cancer
+    - label: family history of lung cancer
+  claim_id: PMC13077516.c86
+  context_id: c1
+- subject:
+    kind: exposure
+    label: LCS Lung-RADS 4X
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: time to lung cancer diagnosis hazard
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Aggregatea 1 [Reference] 1 [Reference] 3.38 (2.48-4.62) 7.41 (5.49-49.10) 25.46 (19.36-33.47) 107.22 (82.76-138.19)
+      NA 0.23 (0.18-0.30) 1 [Reference] 3.87 (3.27-4.58) 5.80 (4.92-6.85) P valueb NA NA <.001 <.001 <.001 <.001 NA <.001
+      NA <.001 <.001
+  notes: Diagnosis hazard. Wald test. Lung-RADS 1–2 reference.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    hazard_ratio: 107.22
+    ci:
+      low: 82.76
+      high: 138.19
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: LCS Lung-RADS 1–2
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: race
+    - label: insurance
+    - label: rurality
+    - label: comorbidities
+    - label: personal history of non-lung cancer
+    - label: family history of lung cancer
+  claim_id: PMC13077516.c87
+  context_id: c1
+- subject:
+    kind: exposure
+    label: IPN <6 mm
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: time to lung cancer diagnosis hazard
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Aggregatea 1 [Reference] 1 [Reference] 3.38 (2.48-4.62) 7.41 (5.49-49.10) 25.46 (19.36-33.47) 107.22 (82.76-138.19)
+      NA 0.23 (0.18-0.30) 1 [Reference] 3.87 (3.27-4.58) 5.80 (4.92-6.85) P valueb NA NA <.001 <.001 <.001 <.001 NA <.001
+      NA <.001 <.001
+  notes: Diagnosis hazard. Wald test. Within IPN. Reference row and S298 used despite 16–15 footnote.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    hazard_ratio: 0.23
+    ci:
+      low: 0.18
+      high: 0.3
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: IPN 6–15 mm
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: race
+    - label: insurance
+    - label: rurality
+    - label: comorbidities
+    - label: personal history of non-lung cancer
+    - label: family history of lung cancer
+  claim_id: PMC13077516.c88
+  context_id: c1
+- subject:
+    kind: exposure
+    label: IPN >15–20 mm
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: time to lung cancer diagnosis hazard
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Aggregatea 1 [Reference] 1 [Reference] 3.38 (2.48-4.62) 7.41 (5.49-49.10) 25.46 (19.36-33.47) 107.22 (82.76-138.19)
+      NA 0.23 (0.18-0.30) 1 [Reference] 3.87 (3.27-4.58) 5.80 (4.92-6.85) P valueb NA NA <.001 <.001 <.001 <.001 NA <.001
+      NA <.001 <.001
+  notes: Diagnosis hazard. Wald test. Within IPN. Reference row and S298 used despite 16–15 footnote.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    hazard_ratio: 3.87
+    ci:
+      low: 3.27
+      high: 4.58
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: IPN 6–15 mm
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: race
+    - label: insurance
+    - label: rurality
+    - label: comorbidities
+    - label: personal history of non-lung cancer
+    - label: family history of lung cancer
+  claim_id: PMC13077516.c89
+  context_id: c1
+- subject:
+    kind: exposure
+    label: IPN >20–30 mm
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: time to lung cancer diagnosis hazard
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Aggregatea 1 [Reference] 1 [Reference] 3.38 (2.48-4.62) 7.41 (5.49-49.10) 25.46 (19.36-33.47) 107.22 (82.76-138.19)
+      NA 0.23 (0.18-0.30) 1 [Reference] 3.87 (3.27-4.58) 5.80 (4.92-6.85) P valueb NA NA <.001 <.001 <.001 <.001 NA <.001
+      NA <.001 <.001
+  notes: Diagnosis hazard. Wald test. Within IPN. Reference row and S298 used despite 16–15 footnote.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    hazard_ratio: 5.8
+    ci:
+      low: 4.92
+      high: 6.85
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: IPN 6–15 mm
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: race
+    - label: insurance
+    - label: rurality
+    - label: comorbidities
+    - label: personal history of non-lung cancer
+    - label: family history of lung cancer
+  claim_id: PMC13077516.c90
+  context_id: c1
+- subject:
+    kind: exposure
+    label: IPN <6 mm
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: time to lung cancer diagnosis hazard
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Aggregatec NA 1 [Reference] 3.38 (2.48-4.62) 7.41 (5.49-49.10) 25.46 (19.36-33.47) 107.22 (82.76-138.19) 3.10 (2.64-3.64)
+      0.59 (0.44-0.79) 2.66 (2.23-3.18) 9.93 (8.06-12.22) 15.65 (12.67-19.32) P valueb NA NA <.001 <.001 <.001 <.001 <.001
+      <.001 <.001 <.001 <.001
+  notes: Diagnosis hazard. Wald test. Lung-RADS 1–2 reference.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    hazard_ratio: 0.59
+    ci:
+      low: 0.44
+      high: 0.79
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: LCS Lung-RADS 1–2
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: race
+    - label: insurance
+    - label: rurality
+    - label: comorbidities
+    - label: personal history of non-lung cancer
+    - label: family history of lung cancer
+  claim_id: PMC13077516.c91
+  context_id: c1
+- subject:
+    kind: exposure
+    label: IPN 6–15 mm
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: time to lung cancer diagnosis hazard
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Aggregatec NA 1 [Reference] 3.38 (2.48-4.62) 7.41 (5.49-49.10) 25.46 (19.36-33.47) 107.22 (82.76-138.19) 3.10 (2.64-3.64)
+      0.59 (0.44-0.79) 2.66 (2.23-3.18) 9.93 (8.06-12.22) 15.65 (12.67-19.32) P valueb NA NA <.001 <.001 <.001 <.001 <.001
+      <.001 <.001 <.001 <.001
+  notes: Diagnosis hazard. Wald test. Lung-RADS 1–2 reference.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    hazard_ratio: 2.66
+    ci:
+      low: 2.23
+      high: 3.18
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: LCS Lung-RADS 1–2
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: race
+    - label: insurance
+    - label: rurality
+    - label: comorbidities
+    - label: personal history of non-lung cancer
+    - label: family history of lung cancer
+  claim_id: PMC13077516.c92
+  context_id: c1
+- subject:
+    kind: exposure
+    label: IPN >15–20 mm
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: time to lung cancer diagnosis hazard
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Aggregatec NA 1 [Reference] 3.38 (2.48-4.62) 7.41 (5.49-49.10) 25.46 (19.36-33.47) 107.22 (82.76-138.19) 3.10 (2.64-3.64)
+      0.59 (0.44-0.79) 2.66 (2.23-3.18) 9.93 (8.06-12.22) 15.65 (12.67-19.32) P valueb NA NA <.001 <.001 <.001 <.001 <.001
+      <.001 <.001 <.001 <.001
+  notes: Diagnosis hazard. Wald test. Lung-RADS 1–2 reference.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    hazard_ratio: 9.93
+    ci:
+      low: 8.06
+      high: 12.22
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: LCS Lung-RADS 1–2
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: race
+    - label: insurance
+    - label: rurality
+    - label: comorbidities
+    - label: personal history of non-lung cancer
+    - label: family history of lung cancer
+  claim_id: PMC13077516.c93
+  context_id: c1
+- subject:
+    kind: exposure
+    label: IPN >20–30 mm
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: time to lung cancer diagnosis hazard
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Aggregatec NA 1 [Reference] 3.38 (2.48-4.62) 7.41 (5.49-49.10) 25.46 (19.36-33.47) 107.22 (82.76-138.19) 3.10 (2.64-3.64)
+      0.59 (0.44-0.79) 2.66 (2.23-3.18) 9.93 (8.06-12.22) 15.65 (12.67-19.32) P valueb NA NA <.001 <.001 <.001 <.001 <.001
+      <.001 <.001 <.001 <.001
+  notes: Diagnosis hazard. Wald test. Lung-RADS 1–2 reference.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    hazard_ratio: 15.65
+    ci:
+      low: 12.67
+      high: 19.32
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: LCS Lung-RADS 1–2
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: race
+    - label: insurance
+    - label: rurality
+    - label: comorbidities
+    - label: personal history of non-lung cancer
+    - label: family history of lung cancer
+  claim_id: PMC13077516.c94
+  context_id: c1
+- subject:
+    kind: exposure
+    label: LCS Lung-RADS 3
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: time to lung cancer diagnosis hazard
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e9
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Supplement 1 eFigure 3 legend
+    quote: With Lung-RADS 1 or 2 as the reference, the AHR for lung cancer diagnosis was 3.38 (95% CI, 2.48-4.62), 7.41 (95%
+      CI, 5.49-49.10), 25.45 (95% CI, 19.36-33.47), and 107.22 (95% CI, 82.76-138.19) for Lung-RADS 3, 4A, 4B, and 4X, respectively,
+      in the LCS cohort (all P < .001) (Table 2; eFigure 3 in Supplement 1).
+  notes: Legend estimates differ from main table. Bars appear inconsistent with legend values, especially 4A. No digitization
+    or pooling.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    hazard_ratio: 3.21
+    ci:
+      low: 2.26
+      high: 4.54
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: LCS Lung-RADS 1–2
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: race
+    - label: insurance
+    - label: rurality
+    - label: comorbidities
+    - label: personal history of non-lung cancer
+    - label: family history of cancer
+  claim_id: PMC13077516.c95
+  context_id: c1
+- subject:
+    kind: exposure
+    label: LCS Lung-RADS 4A
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: time to lung cancer diagnosis hazard
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e9
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Supplement 1 eFigure 3 legend
+    quote: With Lung-RADS 1 or 2 as the reference, the AHR for lung cancer diagnosis was 3.38 (95% CI, 2.48-4.62), 7.41 (95%
+      CI, 5.49-49.10), 25.45 (95% CI, 19.36-33.47), and 107.22 (95% CI, 82.76-138.19) for Lung-RADS 3, 4A, 4B, and 4X, respectively,
+      in the LCS cohort (all P < .001) (Table 2; eFigure 3 in Supplement 1).
+  notes: Legend estimates differ from main table. Bars appear inconsistent with legend values, especially 4A. No digitization
+    or pooling.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    hazard_ratio: 3.87
+    ci:
+      low: 3.27
+      high: 4.58
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: LCS Lung-RADS 1–2
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: race
+    - label: insurance
+    - label: rurality
+    - label: comorbidities
+    - label: personal history of non-lung cancer
+    - label: family history of cancer
+  claim_id: PMC13077516.c96
+  context_id: c1
+- subject:
+    kind: exposure
+    label: LCS Lung-RADS 4B
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: time to lung cancer diagnosis hazard
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e9
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Supplement 1 eFigure 3 legend
+    quote: With Lung-RADS 1 or 2 as the reference, the AHR for lung cancer diagnosis was 3.38 (95% CI, 2.48-4.62), 7.41 (95%
+      CI, 5.49-49.10), 25.45 (95% CI, 19.36-33.47), and 107.22 (95% CI, 82.76-138.19) for Lung-RADS 3, 4A, 4B, and 4X, respectively,
+      in the LCS cohort (all P < .001) (Table 2; eFigure 3 in Supplement 1).
+  notes: Legend estimates differ from main table. Bars appear inconsistent with legend values, especially 4A. No digitization
+    or pooling.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    hazard_ratio: 22.86
+    ci:
+      low: 16.35
+      high: 31.96
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: LCS Lung-RADS 1–2
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: race
+    - label: insurance
+    - label: rurality
+    - label: comorbidities
+    - label: personal history of non-lung cancer
+    - label: family history of cancer
+  claim_id: PMC13077516.c97
+  context_id: c1
+- subject:
+    kind: exposure
+    label: LCS Lung-RADS 4X
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: time to lung cancer diagnosis hazard
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e9
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Supplement 1 eFigure 3 legend
+    quote: With Lung-RADS 1 or 2 as the reference, the AHR for lung cancer diagnosis was 3.38 (95% CI, 2.48-4.62), 7.41 (95%
+      CI, 5.49-49.10), 25.45 (95% CI, 19.36-33.47), and 107.22 (95% CI, 82.76-138.19) for Lung-RADS 3, 4A, 4B, and 4X, respectively,
+      in the LCS cohort (all P < .001) (Table 2; eFigure 3 in Supplement 1).
+  notes: Legend estimates differ from main table. Bars appear inconsistent with legend values, especially 4A. No digitization
+    or pooling.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    hazard_ratio: 56.83
+    ci:
+      low: 40.03
+      high: 80.67
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: LCS Lung-RADS 1–2
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: race
+    - label: insurance
+    - label: rurality
+    - label: comorbidities
+    - label: personal history of non-lung cancer
+    - label: family history of cancer
+  claim_id: PMC13077516.c98
+  context_id: c1
+- subject:
+    kind: exposure
+    label: IPN aggregate
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: reported aggregate hazard with conflicting endpoint labels
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e10
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: With LCS as reference, the HR and AHR for survival among patients with lung cancer were 2.90 (95% CI, 2.48-3.40;
+      P < .001) and 3.10 (95% CI, 2.64-3.64; P < .001), respectively, for the IPN cohort.
+  notes: Unresolved endpoint and comparator. Text labels these survival HRs among cases. Table places them in diagnosis analysis
+    with common baseline reference. No clinical direction inferred.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    hazard_ratio: 2.9
+    ci:
+      low: 2.48
+      high: 3.4
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: LCS according to text, Lung-RADS 1–2 per table footnote
+  claim_id: PMC13077516.c99
+  context_id: c1
+- subject:
+    kind: exposure
+    label: IPN aggregate
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: reported aggregate hazard with conflicting endpoint labels
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e10
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: With LCS as reference, the HR and AHR for survival among patients with lung cancer were 2.90 (95% CI, 2.48-3.40;
+      P < .001) and 3.10 (95% CI, 2.64-3.64; P < .001), respectively, for the IPN cohort.
+  notes: Unresolved endpoint and comparator. Text labels these survival HRs among cases. Table places them in diagnosis analysis
+    with common baseline reference. No clinical direction inferred.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    hazard_ratio: 3.1
+    ci:
+      low: 2.64
+      high: 3.64
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: LCS according to text, Lung-RADS 1–2 per table footnote
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: race
+    - label: insurance
+    - label: rurality
+    - label: comorbidities
+    - label: personal history of non-lung cancer
+    - label: family history of lung cancer
+  claim_id: PMC13077516.c100
+  context_id: c1
+discrepancies:
+- discrepancy_id: PMC13077516.d01
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: Among 40 612 patients who met the inclusion criteria (Figure 1), 15 754 (38.8%) were enrolled in the LCS cohort
+      (median [IQR] age, 65 [59-69] years; 7763 female [49.3%] and 7990 male [50.7%]; 3313 identifying as African American
+      or Black [21.0%], 12 040 as White [76.4%], and 401 as other [2.6%] race; 6100 living rurally [38.7%]; 231 uninsured
+      [1.5%]), and 24 858 (61.2%) participated in the IPN program (median [IQR] age, 64 [52-74] years; 13 919 female [56.0%]
+      and 10 936 male [44.0%]; 7107 identifying as African American or Black [28.6%], 16 738 as White [67.3%], and 1013 as
+      other [4.1%] race; 6340 living rurally [25.5%]; 1813 uninsured [7.3%]) (Table 1).
+  - locator:
+      section: Results
+    quote: Female 7990 (50.7) 13 919 (56.0) 312 (51.4) 604 (53.0)
+  claim_ids:
+  - PMC13077516.c01
+- discrepancy_id: PMC13077516.d02
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: Among these patients, the LCS cohort was younger than the IPN cohort (median [IQR] age, 68 [64-72] years vs 70
+      [63-76] years; r = 0.12; P < .001) and less often of African American or Black race (109 [8.0%] vs 262 [23.0%]; Cramer
+      V = 0.06; P = .01).
+  - locator:
+      section: Results
+    quote: African American or Black 3313 (21.0) 7107 (28.6) 109 (18.0) 262 (23.0)
+  claim_ids:
+  - PMC13077516.c19
+- discrepancy_id: PMC13077516.d03
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: The distribution of histologic type differed between the LCS and IPN cohorts (Cramer V = 0.16; P < .001) (eTable
+      1 in Supplement 1) mostly because of differences in the proportions with adenocarcinoma (239 [39.4%] vs 612 [53.7%])
+      and squamous cell carcinoma (212 [34.9%] vs 254 [22.3%]).
+  - locator:
+      section: Results
+      figure_or_table: Supplement 1 eTable 1
+    read_from_figure: true
+    quote: LCS N = 401, adenocarcinoma 178 (44.39), squamous 129 (32.17).
+  claim_ids:
+  - PMC13077516.c27
+- discrepancy_id: PMC13077516.d04
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: Although tumor size did not differ in the LCS cohort compared with the IPN cohort (median [IQR], 2.2 [1.4-3.4]
+      cm vs 2.1 [1.5-3.0] cm; r = .02; P = .48), the distribution of clinical stage differed (Cramer V = 0.08; P = .03).
+  - locator:
+      section: Results
+      figure_or_table: Supplement 1 eTable 1
+    read_from_figure: true
+    quote: LCS median 1.9 (1.3 - 2.7) cm.
+  claim_ids:
+  - PMC13077516.c28
+- discrepancy_id: PMC13077516.d05
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: Similar proportions of patients in the LCS and IPN cohorts were diagnosed with stage I (330 [54.4%] vs 594 [52.1%],
+      respectively) and fewer with stage IV (105 [17.3%] vs 236 [20.7%], respectively).
+  - locator:
+      section: Results
+      figure_or_table: Supplement 1 eTable 1
+    read_from_figure: true
+    quote: Stage I 251 (62.59) 595 (52.24).
+  claim_ids:
+  - PMC13077516.c29
+- discrepancy_id: PMC13077516.d06
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: The cumulative LCDR increased in 6-month increments (Table 2), peaking at 3.8% (95% CI, 3.4%-4.1%) and 4.3% (95%
+      CI, 4.1%-4.6%) in the LCS and IPN cohorts, respectively, at 36 months (Figure 2).
+  - locator:
+      section: Results
+    quote: 0-36 mo 3.9 (3.4-4.1) 1.6 (1.3-1.8) 5.8 (4.2-7.6) 14.4 (11.2-17.9) 36.3 (30.4-42.2) 69.6 (62.0-76.0) 4.3 (4.1-4.6)
+      0.8 (0.6-1.0) 3.9 (3.6-4.3) 14.9 (13.1-16.8) 22.2 (19.8-24.6)
+  claim_ids:
+  - PMC13077516.c32
+- discrepancy_id: PMC13077516.d07
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: After a median duration of follow-up from diagnosis of 546 days (IQR, 237-996 days) in the LCS cohort and 647 days
+      (248-1279 days) (r = .06; P = .01) in the IPN cohort, the median overall survival was not reached vs 4.09 years (95%
+      CI, 3.42-5.30 years) (Figure 3; eTable 1 in Supplement 1).
+  - locator:
+      section: Results
+      figure_or_table: Supplement 1 eTable 1
+    read_from_figure: true
+    quote: LCS 569 (240 - 1022) days.
+  claim_ids:
+  - PMC13077516.c56
+- discrepancy_id: PMC13077516.d08
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: The aggregate 5-year overall survival was 58% (95% CI, 52%-65%) and 46% (95% CI, 43%-50%) in the respective cohorts
+      (P < .001).
+  - locator:
+      section: Results
+      figure_or_table: Supplement 1 eTable 1
+    read_from_figure: true
+    quote: Crude five-year survival 63 (56, 71) versus 46 (43, 50).
+  claim_ids:
+  - PMC13077516.c58
+- discrepancy_id: PMC13077516.d09
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: Aggregatea NA 1 [Reference] 3.60 (2.64-4.90) 8.13 (6.04-10.93) 29.34 (22.47-38.37) 113.17 (88.09-145.38) NA 0.22
+      (0.17-0.28) 1 [Reference] 4.02 (3.39-4.76) 6.33 (5.37-7.46)
+  - locator:
+      section: Results
+    quote: Aggregatec NA 1 [Reference] 3.60 (2.64-4.90) 8.13 (6.04-10.93) 29.37 (22.47-38.37) 113.17 (88.09-145.38) 2.90 (2.48-3.40)
+      0.52 (0.39-0.69) 2.52 (2.12-3.00) 10.12 (8.28-12.37) 16.43 (13.50-19.98)
+  claim_ids:
+  - PMC13077516.c75
+- discrepancy_id: PMC13077516.d10
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: Aggregatea 1 [Reference] 1 [Reference] 3.38 (2.48-4.62) 7.41 (5.49-49.10) 25.46 (19.36-33.47) 107.22 (82.76-138.19)
+      NA 0.23 (0.18-0.30) 1 [Reference] 3.87 (3.27-4.58) 5.80 (4.92-6.85)
+  - locator:
+      section: Results
+    quote: With Lung-RADS 1 or 2 as the reference, the AHR for lung cancer diagnosis was 3.38 (95% CI, 2.48-4.62), 7.41 (95%
+      CI, 5.49-49.10), 25.45 (95% CI, 19.36-33.47), and 107.22 (95% CI, 82.76-138.19) for Lung-RADS 3, 4A, 4B, and 4X, respectively,
+      in the LCS cohort (all P < .001) (Table 2; eFigure 3 in Supplement 1).
+  claim_ids:
+  - PMC13077516.c86
+- discrepancy_id: PMC13077516.d11
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: Shows HRs compared with the reference group (LCS Lung-RADS 1-2 for LCS cohort; 16-15 mm for the IPN cohort).
+  - locator:
+      section: Results
+    quote: With nodule sizes of 6 to 15 mm as the reference, AHR was 0.23 (95% CI, 0.18-0.30), 3.87 (95% CI, 3.27-4.58), and
+      5.80 (95% CI, 4.92-6.85) among patients in the IPN cohort with nodules less than 6 mm, greater than 15 to 20 mm, and
+      greater than 20 to 30 mm, respectively (all P < .001).
+  claim_ids:
+  - PMC13077516.c88
+- discrepancy_id: PMC13077516.d12
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: Aggregatea 1 [Reference] 1 [Reference] 3.38 (2.48-4.62) 7.41 (5.49-49.10) 25.46 (19.36-33.47) 107.22 (82.76-138.19)
+      NA 0.23 (0.18-0.30) 1 [Reference] 3.87 (3.27-4.58) 5.80 (4.92-6.85)
+  - locator:
+      section: Results
+      figure_or_table: Supplement 1 eFigure 3 legend
+    read_from_figure: true
+    quote: LCS Lung-RADS 3 aHR 3.21 (2.26–4.54).
+  claim_ids:
+  - PMC13077516.c84
+  - PMC13077516.c95
+- discrepancy_id: PMC13077516.d13
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: Aggregatea 1 [Reference] 1 [Reference] 3.38 (2.48-4.62) 7.41 (5.49-49.10) 25.46 (19.36-33.47) 107.22 (82.76-138.19)
+      NA 0.23 (0.18-0.30) 1 [Reference] 3.87 (3.27-4.58) 5.80 (4.92-6.85)
+  - locator:
+      section: Results
+      figure_or_table: Supplement 1 eFigure 3 legend
+    read_from_figure: true
+    quote: LCS Lung-RADS 4A aHR 3.87 (3.27–4.58).
+  claim_ids:
+  - PMC13077516.c85
+  - PMC13077516.c96
+- discrepancy_id: PMC13077516.d14
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: Aggregatea 1 [Reference] 1 [Reference] 3.38 (2.48-4.62) 7.41 (5.49-49.10) 25.46 (19.36-33.47) 107.22 (82.76-138.19)
+      NA 0.23 (0.18-0.30) 1 [Reference] 3.87 (3.27-4.58) 5.80 (4.92-6.85)
+  - locator:
+      section: Results
+      figure_or_table: Supplement 1 eFigure 3 legend
+    read_from_figure: true
+    quote: LCS Lung-RADS 4B aHR 22.86 (16.35–31.96).
+  claim_ids:
+  - PMC13077516.c86
+  - PMC13077516.c97
+- discrepancy_id: PMC13077516.d15
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: Aggregatea 1 [Reference] 1 [Reference] 3.38 (2.48-4.62) 7.41 (5.49-49.10) 25.46 (19.36-33.47) 107.22 (82.76-138.19)
+      NA 0.23 (0.18-0.30) 1 [Reference] 3.87 (3.27-4.58) 5.80 (4.92-6.85)
+  - locator:
+      section: Results
+      figure_or_table: Supplement 1 eFigure 3 legend
+    read_from_figure: true
+    quote: LCS Lung-RADS 4X aHR 56.83 (40.03–80.67).
+  claim_ids:
+  - PMC13077516.c87
+  - PMC13077516.c98
+- discrepancy_id: PMC13077516.d16
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: With LCS as reference, the HR and AHR for survival among patients with lung cancer were 2.90 (95% CI, 2.48-3.40;
+      P < .001) and 3.10 (95% CI, 2.64-3.64; P < .001), respectively, for the IPN cohort.
+  - locator:
+      section: Results
+    quote: Aggregatec NA 1 [Reference] 3.60 (2.64-4.90) 8.13 (6.04-10.93) 29.37 (22.47-38.37) 113.17 (88.09-145.38) 2.90 (2.48-3.40)
+      0.52 (0.39-0.69) 2.52 (2.12-3.00) 10.12 (8.28-12.37) 16.43 (13.50-19.98)
+  claim_ids:
+  - PMC13077516.c99
+- discrepancy_id: PMC13077516.d17
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: With LCS as reference, the HR and AHR for survival among patients with lung cancer were 2.90 (95% CI, 2.48-3.40;
+      P < .001) and 3.10 (95% CI, 2.64-3.64; P < .001), respectively, for the IPN cohort.
+  - locator:
+      section: Results
+    quote: Aggregatec NA 1 [Reference] 3.38 (2.48-4.62) 7.41 (5.49-49.10) 25.46 (19.36-33.47) 107.22 (82.76-138.19) 3.10 (2.64-3.64)
+      0.59 (0.44-0.79) 2.66 (2.23-3.18) 9.93 (8.06-12.22) 15.65 (12.67-19.32)
+  claim_ids:
+  - PMC13077516.c100

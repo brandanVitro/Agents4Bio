@@ -1,0 +1,73 @@
+schema_version: '0.4'
+paper_id: PMC13680184
+models: []
+contexts:
+- context_id: c1
+  taxon: NCBITaxon:9606
+  model_system: human_in_vivo
+  anatomy:
+  - kind: anatomy
+    label: lung
+    id: UBERON:0002048
+  - kind: anatomy
+    label: bronchus
+    id: UBERON:0002185
+  - kind: anatomy
+    label: trachea
+    id: UBERON:0003126
+  cell_type: []
+  sex: mixed
+  age_or_stage: mean 67.3–71.4 years by area quintile
+  strain_or_population: Naples ASL Napoli 1 Centro incident C33–34 malignancies in 2010–2023. IDISE is a 2021 area
+    measure, PASSI is district and sex specific in 2022–24. Neither is an individual exposure.
+  disease_state:
+    kind: disease
+    label: malignant tumors of trachea, lung or bronchi
+experiments:
+- experiment_id: e1
+  locator: Registry profile before exclusions, Supplementary Figure S1.
+  assay: UNRESOLVED:clinical record review
+  design: retrospective_cohort
+  context_id: c1
+  reported_n: 11162
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: e2
+  locator: Figures 1–2, Tables 2–4, S3 and S11–16. Cause-specific Cox models after exclusion of 666 nonpositive
+    times and 457 missing area classifications. Other deaths censored.
+  assay: OBI:0200194
+  design: retrospective_cohort
+  context_id: c1
+  reported_n: 10039
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: e3
+  locator: Table S12. Restricted to 2019–2023 diagnoses with 2,297 cause-specific deaths.
+  assay: OBI:0200194
+  design: retrospective_cohort
+  context_id: c1
+  reported_n: 3940
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: e4
+  locator: Sensitivity analysis retaining nonpositive survival times as 0.1 months if deprivation assigned, 7,607
+    cause-specific deaths.
+  assay: OBI:0200194
+  design: retrospective_cohort
+  context_id: c1
+  reported_n: 10663
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: e5
+  locator: Figure 3 and Table S10. Fine–Gray subdistribution model treating all remaining deaths as competing.
+  assay: OBI:0200194
+  design: retrospective_cohort
+  context_id: c1
+  reported_n: 10039
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited

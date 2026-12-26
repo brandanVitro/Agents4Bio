@@ -1,0 +1,51 @@
+schema_version: '0.4'
+paper_id: PMC11676660
+models: []
+contexts:
+- context_id: c1
+  taxon: NCBITaxon:9606
+  model_system: human_in_vivo
+  anatomy:
+  - kind: anatomy
+    label: lung
+    id: UBERON:0002048
+  cell_type: []
+  sex: not_reported
+  age_or_stage: not reported
+  strain_or_population: Northern Poland. Three pulmonary centres, 15,669 new histopathology-confirmed cases in 2016–22.
+    City population differs from catchment. Bydgoszcz had only one of three wards continuing lung diagnostics after
+    March 2020.
+  disease_state:
+    kind: disease
+    label: lung cancer
+    id: MONDO:0008903
+- context_id: c2
+  taxon: NCBITaxon:9606
+  model_system: human_in_vivo
+  anatomy:
+  - kind: anatomy
+    label: lung
+    id: UBERON:0002048
+  cell_type: []
+  sex: not_reported
+  age_or_stage: not reported
+  strain_or_population: Poland national and provincial registry series 2016–21.
+experiments:
+- experiment_id: e1
+  locator: Aggregate hospital series. Tables 1 and 2 and Figure 1B–D. No individual records.
+  assay: UNRESOLVED:clinical record review
+  design: retrospective_cohort
+  context_id: c1
+  reported_n: 15669
+  reported_unit: event
+  data_availability:
+    kind: not_deposited
+- experiment_id: e2
+  locator: Polish registry curves in Figure 1A.
+  assay: UNRESOLVED:clinical record review
+  design: retrospective_cohort
+  context_id: c2
+  reported_n: not_reported
+  reported_unit: population
+  data_availability:
+    kind: not_deposited

@@ -1,0 +1,1713 @@
+schema_version: '0.4'
+paper_id: PMC11161996
+claims:
+- subject:
+    kind: measured_outcome
+    label: metastases at diagnosis
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: incident hospital cases
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: In total, 13,251 incident cases of lung cancer were selected over the 4-year period (2014-2017) and included in
+      the study. Out of these, 4,940 cases (37.3%) were included in the M cohort, while the remaining 8,311(62.7%) composed
+      the NM cohort (Fig. 1).
+  notes: 8,311 without coded metastasis. Derived from 45,940 admissions.
+  reported_stats:
+    numerator: 4940
+    denominator: 13251
+    percent: 37.3
+  claim_id: PMC11161996.c01
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: educational attainment
+    id: EFO:0011015
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: cases by metastatic status
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: SEP Low Medium-low Medium-high High Total Low Medium-low Medium-high High Total Total N (%) 2619 31.5 2364 28.4
+      2717 32.7 611 7.4 8311 1549 31.4 1450 29.4 1623 32.9 318 6.4 4940 13,251
+  notes: Counts as printed. Intermediate categories appear reversed in plot risk sets and parts of Table 1. No reconstruction
+    of stratum-specific denominators.
+  reported_stats:
+    nonmetastatic_low: 2619
+    nonmetastatic_middle: 2364
+    nonmetastatic_high_school: 2717
+    nonmetastatic_university: 611
+    metastatic_low: 1549
+    metastatic_middle: 1450
+    metastatic_high_school: 1623
+    metastatic_university: 318
+  claim_id: PMC11161996.c02
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: pulmonologist visit within prior year
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: incident cases
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: 'Additionally, relative few from both cohorts visited a pulmonologist in the year before the index date (NM cohort:
+      29.8%, M cohort: 21.8%).'
+  notes: Only overall cohort rates used. Visit rows appear to reverse lowest and highest education totals.
+  reported_stats:
+    nonmetastatic_percent: 29.8
+    metastatic_percent: 21.8
+  claim_id: PMC11161996.c03
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: multiple comorbidities
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: university or higher, nonmetastatic
+  direction: decrease
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: The results obtained from the stratification of demographic and clinical characteristics by SEP revealed that as
+      SEP increased (from low to high), the percentages of patients with multiple comorbidities decreased from 11.8% to 3.3%
+      in NM cohort and from 6.3% to 2.5% in M cohort.
+  notes: Narrative contrast. Charlson index ≥2 row instead gives 8.9% vs 2.3%, definition or denominator unresolved.
+  reported_stats:
+    low_percent: 11.8
+    high_percent: 3.3
+  comparison:
+    type: two_group
+    comparator:
+      label: none or elementary, nonmetastatic
+  claim_id: PMC11161996.c04
+  context_id: c1
+- subject:
+    kind: disease
+    label: chronic obstructive pulmonary disease
+    id: MONDO:0005002
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: university or higher, nonmetastatic
+  direction: decrease
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Similar phenomenon was observed for patients with COPD diagnosis, with a decrease from 15.0% to 2.9% in NM cohort
+      and from 8.7% to 3.5% in M cohort.
+  notes: Baseline hospitalization history. Underascertainment possible.
+  reported_stats:
+    low_percent: 15
+    high_percent: 2.9
+  comparison:
+    type: two_group
+    comparator:
+      label: none or elementary, nonmetastatic
+  claim_id: PMC11161996.c05
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: diagnosis at hospital with over 100 lung procedures per year
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: university or higher, nonmetastatic
+  direction: increase
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: In addition, higher SEP was associated with younger age and admission at hospital with higher volume of annual
+      lung-related procedures.
+  notes: Unadjusted comparison of extremes.
+  reported_stats:
+    low_percent: 34.5
+    high_percent: 61.2
+  comparison:
+    type: two_group
+    comparator:
+      label: none or elementary, nonmetastatic
+  claim_id: PMC11161996.c06
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: age
+    id: EFO:0000246
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: university or higher, nonmetastatic
+  direction: decrease
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: In addition, higher SEP was associated with younger age and admission at hospital with higher volume of annual
+      lung-related procedures.
+  notes: Higher education associated with younger age. No adjusted estimate for this comparison.
+  reported_stats:
+    low_age_at_most_60_percent: 4.3
+    high_age_at_most_60_percent: 21.4
+  comparison:
+    type: two_group
+    comparator:
+      label: none or elementary, nonmetastatic
+  claim_id: PMC11161996.c07
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: four education levels, nonmetastatic
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2a
+    quote: 2 at each time point, and in both cohorts, poorest survival was found in patients with low SEP, and results of
+      the log-rank test detected a statically significantly difference between survival curves, both in NM (p < 0.0001) and
+      M (p < 0.0001) cohorts.
+  notes: Log-rank across curves. Lowest survival in the least educated group.
+  reported_stats:
+    p_value:
+      value: 0.0001
+      relation: below
+  comparison:
+    type: multi_level
+    time:
+      label: 24 months
+  claim_id: PMC11161996.c08
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: first access to an advanced lung cancer therapy
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: four education levels, nonmetastatic
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3a
+    quote: 3 the log-rank test detected a statically significantly difference between curves, both in NM (p < 0.0001) and
+      M (p < 0.0001) cohorts. However, the different trends observed in the curves of the M cohort, compared with those of
+      the NM cohort, change over time and delineate higher access to advanced drug therapies among patients with high and
+      middle SEP, compared with the others.
+  notes: Log-rank across curves. Unadjusted curves differ despite inconclusive adjusted comparisons.
+  reported_stats:
+    p_value:
+      value: 0.0001
+      relation: below
+  comparison:
+    type: multi_level
+    time:
+      label: 24 months
+  claim_id: PMC11161996.c09
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: five area deprivation levels, nonmetastatic
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 5a
+    quote: In addition, the curves obtained in the sensitivity analysis confirmed a trend in overall survival associated with
+      SEP, particularly among NM patients (Figs.
+  notes: Log-rank comparison. Highest deprivation curve lower later in follow-up.
+  reported_stats:
+    p_value: 0.0055
+  comparison:
+    type: multi_level
+    time:
+      label: 24 months
+  claim_id: PMC11161996.c10
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: income-based copayment exemption, nonmetastatic
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 6a
+    quote: In addition, the curves obtained in the sensitivity analysis confirmed a trend in overall survival associated with
+      SEP, particularly among NM patients (Figs.
+  notes: Unadjusted log-rank. Survival visibly lower with exemption.
+  reported_stats:
+    p_value:
+      value: 0.0001
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: no exemption, nonmetastatic
+    time:
+      label: 24 months
+  claim_id: PMC11161996.c11
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: multiple comorbidities
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: university or higher, metastatic
+  direction: decrease
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: The results obtained from the stratification of demographic and clinical characteristics by SEP revealed that as
+      SEP increased (from low to high), the percentages of patients with multiple comorbidities decreased from 11.8% to 3.3%
+      in NM cohort and from 6.3% to 2.5% in M cohort.
+  notes: Narrative contrast. Charlson index ≥2 row instead gives 5% vs 1.6%, definition or denominator unresolved.
+  reported_stats:
+    low_percent: 6.3
+    high_percent: 2.5
+  comparison:
+    type: two_group
+    comparator:
+      label: none or elementary, metastatic
+  claim_id: PMC11161996.c12
+  context_id: c1
+- subject:
+    kind: disease
+    label: chronic obstructive pulmonary disease
+    id: MONDO:0005002
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: university or higher, metastatic
+  direction: decrease
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Similar phenomenon was observed for patients with COPD diagnosis, with a decrease from 15.0% to 2.9% in NM cohort
+      and from 8.7% to 3.5% in M cohort.
+  notes: Baseline hospitalization history. Underascertainment possible.
+  reported_stats:
+    low_percent: 8.7
+    high_percent: 3.5
+  comparison:
+    type: two_group
+    comparator:
+      label: none or elementary, metastatic
+  claim_id: PMC11161996.c13
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: diagnosis at hospital with over 100 lung procedures per year
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: university or higher, metastatic
+  direction: increase
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: In addition, higher SEP was associated with younger age and admission at hospital with higher volume of annual
+      lung-related procedures.
+  notes: Unadjusted comparison of extremes.
+  reported_stats:
+    low_percent: 26.1
+    high_percent: 56.9
+  comparison:
+    type: two_group
+    comparator:
+      label: none or elementary, metastatic
+  claim_id: PMC11161996.c14
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: age
+    id: EFO:0000246
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: university or higher, metastatic
+  direction: decrease
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: In addition, higher SEP was associated with younger age and admission at hospital with higher volume of annual
+      lung-related procedures.
+  notes: Higher education associated with younger age. No adjusted estimate for this comparison.
+  reported_stats:
+    low_age_at_most_60_percent: 6.8
+    high_age_at_most_60_percent: 23.6
+  comparison:
+    type: two_group
+    comparator:
+      label: none or elementary, metastatic
+  claim_id: PMC11161996.c15
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: four education levels, metastatic
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2b
+    quote: 2 at each time point, and in both cohorts, poorest survival was found in patients with low SEP, and results of
+      the log-rank test detected a statically significantly difference between survival curves, both in NM (p < 0.0001) and
+      M (p < 0.0001) cohorts.
+  notes: Log-rank across curves. Lowest survival in the least educated group.
+  reported_stats:
+    p_value:
+      value: 0.0001
+      relation: below
+  comparison:
+    type: multi_level
+    time:
+      label: 24 months
+  claim_id: PMC11161996.c16
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: first access to an advanced lung cancer therapy
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: four education levels, metastatic
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3b
+    quote: 3 the log-rank test detected a statically significantly difference between curves, both in NM (p < 0.0001) and
+      M (p < 0.0001) cohorts. However, the different trends observed in the curves of the M cohort, compared with those of
+      the NM cohort, change over time and delineate higher access to advanced drug therapies among patients with high and
+      middle SEP, compared with the others.
+  notes: Log-rank across curves. The two highest education groups generally had greater access.
+  reported_stats:
+    p_value:
+      value: 0.0001
+      relation: below
+  comparison:
+    type: multi_level
+    time:
+      label: 24 months
+  claim_id: PMC11161996.c17
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: five area deprivation levels, metastatic
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 5b
+    quote: In addition, the curves obtained in the sensitivity analysis confirmed a trend in overall survival associated with
+      SEP, particularly among NM patients (Figs.
+  notes: Log-rank comparison. No significant difference by municipality index.
+  reported_stats:
+    p_value: 0.1167
+  comparison:
+    type: multi_level
+    time:
+      label: 24 months
+  claim_id: PMC11161996.c18
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: income-based copayment exemption, metastatic
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 6b
+    quote: In addition, the curves obtained in the sensitivity analysis confirmed a trend in overall survival associated with
+      SEP, particularly among NM patients (Figs.
+  notes: Unadjusted log-rank. Survival visibly lower with exemption.
+  reported_stats:
+    p_value:
+      value: 0.0001
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: no exemption, metastatic
+    time:
+      label: 24 months
+  claim_id: PMC11161996.c19
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: municipality deprivation
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: four education categories
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4
+    quote: Furthermore, there was a high association (p < 0.0001) between the primary (educational level) and the secondary
+      (the level of deprivation and the income-based exemption) SEP measures considered in our study (Fig. 4).
+  notes: Higher schooling coincides with less disadvantage. Chi-square threshold reported jointly in text.
+  reported_stats:
+    p_value:
+      value: 0.0001
+      relation: below
+  comparison:
+    type: multi_level
+  claim_id: PMC11161996.c20
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: income-based exemption
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: four education categories
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4
+    quote: Furthermore, there was a high association (p < 0.0001) between the primary (educational level) and the secondary
+      (the level of deprivation and the income-based exemption) SEP measures considered in our study (Fig. 4).
+  notes: Higher schooling coincides with less disadvantage. Chi-square threshold reported jointly in text.
+  reported_stats:
+    p_value:
+      value: 0.0001
+      relation: below
+  comparison:
+    type: multi_level
+  claim_id: PMC11161996.c21
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: first lung cancer admission preceded by emergency care
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: nonmetastatic lung cancer
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: With respect to the outcomes under study, delayed diagnosis was found in 58.1% of M and 40.0% of NM patients (Table
+      2).
+  notes: Proxy for delay, elapsed diagnostic time unknown.
+  reported_stats:
+    numerator: 3322
+    denominator: 8311
+    percent: 40
+  claim_id: PMC11161996.c22
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: first access to an advanced lung cancer therapy
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: nonmetastatic lung cancer
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Access to advanced drug therapies for lung cancer was found in 16.4% of M patients and 12.2% of NM patients.
+  notes: Within two years, therapies defined in Table S1.
+  reported_stats:
+    numerator: 1011
+    denominator: 8311
+    percent: 12.2
+  claim_id: PMC11161996.c23
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: mortality
+    id: EFO:0004352
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: nonmetastatic lung cancer
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: All-cause mortality rates were 87.7% for M and 59.7% for NM; mortality risk decreased steadily as SEP increased.
+  notes: All causes within two years.
+  reported_stats:
+    numerator: 4965
+    denominator: 8311
+    percent: 59.7
+  claim_id: PMC11161996.c24
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: first access to an advanced lung cancer therapy
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: nonmetastatic antineoplastic users
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Table S2
+    quote: 'We also calculated same proportions among patients receiving at least one prescription for antineoplastic agents
+      (ATC: L01) and values increased as follow: 52.7% for NM and 56.2% for M patients.'
+  notes: Conditioned on at least one L01 prescription. Denominators listed in Table S2.
+  reported_stats:
+    percent: 52.7
+  claim_id: PMC11161996.c25
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: common agents outside advanced therapy definition
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: nonmetastatic antineoplastic users
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table S2
+    quote: Further details on utilization of antineoplastic agents are provided in supplementary materials (Table S2).
+  notes: Top five counts. No efficacy comparison.
+  reported_stats:
+    denominator: 1920
+    vinorelbine: 354
+    carboplatin: 289
+    cisplatin: 284
+    gemcitabine: 226
+    etoposide: 99
+  claim_id: PMC11161996.c26
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: first lung cancer admission preceded by emergency care
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: middle school, nonmetastatic
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Medium-low 0.77 0.68 0.86 0.99 0.85 1.16
+  notes: Adjusted odds at diagnosis. Significance by 95% CI. COPD considered but absent from adjustment footnote.
+  reported_stats:
+    odds_ratio: 0.77
+    ci:
+      low: 0.68
+      high: 0.86
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: none or elementary, nonmetastatic
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: pulmonologist referrals
+    - label: Charlson index
+  claim_id: PMC11161996.c27
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: first access to an advanced lung cancer therapy
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: middle school, nonmetastatic
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Medium-low 1.01 0.85 1.21 1.17 0.96 1.44
+  notes: Cox model of treatment initiation. Eligibility and early deaths may influence access.
+  reported_stats:
+    hazard_ratio: 1.01
+    ci:
+      low: 0.85
+      high: 1.21
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: none or elementary, nonmetastatic
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: pulmonologist referrals
+    - label: Charlson index
+    time:
+      label: 24 months
+  claim_id: PMC11161996.c28
+  context_id: c1
+- subject:
+    kind: exposure
+    label: middle school, nonmetastatic
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Medium-low 0.87 0.81 0.93 0.96 0.89 1.03
+  notes: Cox hazard of all-cause death. Inference from 95% CI. Residual confounding including smoking. Larger gradient in
+    nonmetastatic cohort, no interaction test reported.
+  reported_stats:
+    hazard_ratio: 0.87
+    ci:
+      low: 0.81
+      high: 0.93
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: none or elementary, nonmetastatic
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: pulmonologist referrals
+    - label: Charlson index
+    time:
+      label: 24 months
+  claim_id: PMC11161996.c29
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: first lung cancer admission preceded by emergency care
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: high school, nonmetastatic
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Medium-high 0.45 0.40 0.51 0.68 0.58 0.79
+  notes: Adjusted odds at diagnosis. Significance by 95% CI. COPD considered but absent from adjustment footnote.
+  reported_stats:
+    odds_ratio: 0.45
+    ci:
+      low: 0.4
+      high: 0.51
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: none or elementary, nonmetastatic
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: pulmonologist referrals
+    - label: Charlson index
+  claim_id: PMC11161996.c30
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: first access to an advanced lung cancer therapy
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: high school, nonmetastatic
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Medium-high 1.07 0.89 1.28 1.54 1.26 1.88
+  notes: Cox model of treatment initiation. Eligibility and early deaths may influence access.
+  reported_stats:
+    hazard_ratio: 1.07
+    ci:
+      low: 0.89
+      high: 1.28
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: none or elementary, nonmetastatic
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: pulmonologist referrals
+    - label: Charlson index
+    time:
+      label: 24 months
+  claim_id: PMC11161996.c31
+  context_id: c1
+- subject:
+    kind: exposure
+    label: high school, nonmetastatic
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Medium-high 0.72 0.67 0.78 0.90 0.83 0.97
+  notes: Cox hazard of all-cause death. Inference from 95% CI. Residual confounding including smoking. Larger gradient in
+    nonmetastatic cohort, no interaction test reported.
+  reported_stats:
+    hazard_ratio: 0.72
+    ci:
+      low: 0.67
+      high: 0.78
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: none or elementary, nonmetastatic
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: pulmonologist referrals
+    - label: Charlson index
+    time:
+      label: 24 months
+  claim_id: PMC11161996.c32
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: first lung cancer admission preceded by emergency care
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: university or higher, nonmetastatic
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: 'In particular, patients with high SEP had 70-80% reduced risk of receiving a delayed diagnosis compared to those
+      with low SEP (NM: OR 0.20, 95% CI 0.16-0.25; M: OR 0.29, 95% CI 0.23-0.38).'
+  notes: Adjusted odds at diagnosis. Significance by 95% CI. COPD considered but absent from adjustment footnote.
+  reported_stats:
+    odds_ratio: 0.2
+    ci:
+      low: 0.16
+      high: 0.25
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: none or elementary, nonmetastatic
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: pulmonologist referrals
+    - label: Charlson index
+  claim_id: PMC11161996.c33
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: first access to an advanced lung cancer therapy
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: university or higher, nonmetastatic
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: High 0.90 0.69 1.16 1.57 1.18 2.09
+  notes: Cox model of treatment initiation. Eligibility and early deaths may influence access.
+  reported_stats:
+    hazard_ratio: 0.9
+    ci:
+      low: 0.69
+      high: 1.16
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: none or elementary, nonmetastatic
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: pulmonologist referrals
+    - label: Charlson index
+    time:
+      label: 24 months
+  claim_id: PMC11161996.c34
+  context_id: c1
+- subject:
+    kind: exposure
+    label: university or higher, nonmetastatic
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: 'Compared to patients with low SEP, those with high SEP had lower mortality risk: M: HR 0.77, 95% CI 0.68-0.88;
+      NM: HR 0.61, 95% CI 0.54-0.69.'
+  notes: Cox hazard of all-cause death. Inference from 95% CI. Residual confounding including smoking. Larger gradient in
+    nonmetastatic cohort, no interaction test reported.
+  reported_stats:
+    hazard_ratio: 0.61
+    ci:
+      low: 0.54
+      high: 0.69
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: none or elementary, nonmetastatic
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: pulmonologist referrals
+    - label: Charlson index
+    time:
+      label: 24 months
+  claim_id: PMC11161996.c35
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: first lung cancer admission preceded by emergency care
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: metastatic lung cancer
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: With respect to the outcomes under study, delayed diagnosis was found in 58.1% of M and 40.0% of NM patients (Table
+      2).
+  notes: Proxy for delay, elapsed diagnostic time unknown.
+  reported_stats:
+    numerator: 2871
+    denominator: 4940
+    percent: 58.1
+  claim_id: PMC11161996.c36
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: first access to an advanced lung cancer therapy
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: metastatic lung cancer
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Access to advanced drug therapies for lung cancer was found in 16.4% of M patients and 12.2% of NM patients.
+  notes: Within two years, therapies defined in Table S1.
+  reported_stats:
+    numerator: 810
+    denominator: 4940
+    percent: 16.4
+  claim_id: PMC11161996.c37
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: mortality
+    id: EFO:0004352
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: metastatic lung cancer
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: All-cause mortality rates were 87.7% for M and 59.7% for NM; mortality risk decreased steadily as SEP increased.
+  notes: All causes within two years.
+  reported_stats:
+    numerator: 4331
+    denominator: 4940
+    percent: 87.7
+  claim_id: PMC11161996.c38
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: first access to an advanced lung cancer therapy
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: metastatic antineoplastic users
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Table S2
+    quote: 'We also calculated same proportions among patients receiving at least one prescription for antineoplastic agents
+      (ATC: L01) and values increased as follow: 52.7% for NM and 56.2% for M patients.'
+  notes: Conditioned on at least one L01 prescription. Denominators listed in Table S2.
+  reported_stats:
+    percent: 56.2
+  claim_id: PMC11161996.c39
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: common agents outside advanced therapy definition
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: metastatic antineoplastic users
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table S2
+    quote: Further details on utilization of antineoplastic agents are provided in supplementary materials (Table S2).
+  notes: Top five counts. No efficacy comparison.
+  reported_stats:
+    denominator: 1441
+    carboplatin: 271
+    cisplatin: 193
+    vinorelbine: 175
+    gemcitabine: 134
+    etoposide: 103
+  claim_id: PMC11161996.c40
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: first lung cancer admission preceded by emergency care
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: middle school, metastatic
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Medium-low 0.77 0.68 0.86 0.99 0.85 1.16
+  notes: Adjusted odds at diagnosis. Significance by 95% CI. COPD considered but absent from adjustment footnote.
+  reported_stats:
+    odds_ratio: 0.99
+    ci:
+      low: 0.85
+      high: 1.16
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: none or elementary, metastatic
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: pulmonologist referrals
+    - label: Charlson index
+  claim_id: PMC11161996.c41
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: first access to an advanced lung cancer therapy
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: middle school, metastatic
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Medium-low 1.01 0.85 1.21 1.17 0.96 1.44
+  notes: Cox model of treatment initiation. Eligibility and early deaths may influence access.
+  reported_stats:
+    hazard_ratio: 1.17
+    ci:
+      low: 0.96
+      high: 1.44
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: none or elementary, metastatic
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: pulmonologist referrals
+    - label: Charlson index
+    time:
+      label: 24 months
+  claim_id: PMC11161996.c42
+  context_id: c1
+- subject:
+    kind: exposure
+    label: middle school, metastatic
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Medium-low 0.87 0.81 0.93 0.96 0.89 1.03
+  notes: Cox hazard of all-cause death. Inference from 95% CI. Residual confounding including smoking. Larger gradient in
+    nonmetastatic cohort, no interaction test reported.
+  reported_stats:
+    hazard_ratio: 0.96
+    ci:
+      low: 0.89
+      high: 1.03
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: none or elementary, metastatic
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: pulmonologist referrals
+    - label: Charlson index
+    time:
+      label: 24 months
+  claim_id: PMC11161996.c43
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: first lung cancer admission preceded by emergency care
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: high school, metastatic
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Medium-high 0.45 0.40 0.51 0.68 0.58 0.79
+  notes: Adjusted odds at diagnosis. Significance by 95% CI. COPD considered but absent from adjustment footnote.
+  reported_stats:
+    odds_ratio: 0.68
+    ci:
+      low: 0.58
+      high: 0.79
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: none or elementary, metastatic
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: pulmonologist referrals
+    - label: Charlson index
+  claim_id: PMC11161996.c44
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: first access to an advanced lung cancer therapy
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: high school, metastatic
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: 'Results of multivariate analyses did not show significant differences in access based on SEP level, except for
+      M patients with medium-high and high SEP compared to those with low SEP (medium-high: HR 1.54, 95% CI 1.26-1.88; high:
+      HR 1.57, 95% CI 1.18-2.09).'
+  notes: Cox model of treatment initiation. Eligibility and early deaths may influence access.
+  reported_stats:
+    hazard_ratio: 1.54
+    ci:
+      low: 1.26
+      high: 1.88
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: none or elementary, metastatic
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: pulmonologist referrals
+    - label: Charlson index
+    time:
+      label: 24 months
+  claim_id: PMC11161996.c45
+  context_id: c1
+- subject:
+    kind: exposure
+    label: high school, metastatic
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Medium-high 0.72 0.67 0.78 0.90 0.83 0.97
+  notes: Cox hazard of all-cause death. Inference from 95% CI. Residual confounding including smoking. Larger gradient in
+    nonmetastatic cohort, no interaction test reported.
+  reported_stats:
+    hazard_ratio: 0.9
+    ci:
+      low: 0.83
+      high: 0.97
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: none or elementary, metastatic
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: pulmonologist referrals
+    - label: Charlson index
+    time:
+      label: 24 months
+  claim_id: PMC11161996.c46
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: first lung cancer admission preceded by emergency care
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: university or higher, metastatic
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: 'In particular, patients with high SEP had 70-80% reduced risk of receiving a delayed diagnosis compared to those
+      with low SEP (NM: OR 0.20, 95% CI 0.16-0.25; M: OR 0.29, 95% CI 0.23-0.38).'
+  notes: Adjusted odds at diagnosis. Significance by 95% CI. COPD considered but absent from adjustment footnote.
+  reported_stats:
+    odds_ratio: 0.29
+    ci:
+      low: 0.23
+      high: 0.38
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: none or elementary, metastatic
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: pulmonologist referrals
+    - label: Charlson index
+  claim_id: PMC11161996.c47
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: first access to an advanced lung cancer therapy
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: university or higher, metastatic
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: 'Results of multivariate analyses did not show significant differences in access based on SEP level, except for
+      M patients with medium-high and high SEP compared to those with low SEP (medium-high: HR 1.54, 95% CI 1.26-1.88; high:
+      HR 1.57, 95% CI 1.18-2.09).'
+  notes: Cox model of treatment initiation. Eligibility and early deaths may influence access.
+  reported_stats:
+    hazard_ratio: 1.57
+    ci:
+      low: 1.18
+      high: 2.09
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: none or elementary, metastatic
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: pulmonologist referrals
+    - label: Charlson index
+    time:
+      label: 24 months
+  claim_id: PMC11161996.c48
+  context_id: c1
+- subject:
+    kind: exposure
+    label: university or higher, metastatic
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: 'Compared to patients with low SEP, those with high SEP had lower mortality risk: M: HR 0.77, 95% CI 0.68-0.88;
+      NM: HR 0.61, 95% CI 0.54-0.69.'
+  notes: Cox hazard of all-cause death. Inference from 95% CI. Residual confounding including smoking. Larger gradient in
+    nonmetastatic cohort, no interaction test reported.
+  reported_stats:
+    hazard_ratio: 0.77
+    ci:
+      low: 0.68
+      high: 0.88
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: none or elementary, metastatic
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: pulmonologist referrals
+    - label: Charlson index
+    time:
+      label: 24 months
+  claim_id: PMC11161996.c49
+  context_id: c1
+discrepancies:
+- discrepancy_id: PMC11161996.d01
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: N (%) 2619 31.5 2364 28.4 2717 32.7 611 7.4 8311 1549 31.4 1450 29.4 1623 32.9 318 6.4 4940 13,251
+  - locator:
+      section: Results
+      figure_or_table: Figure 2a–b
+    read_from_figure: true
+    quote: Initial risk sets for middle and high school are 2717 and 2364 without metastasis, 1622 and 1450 with metastasis.
+  claim_ids:
+  - PMC11161996.c02
+- discrepancy_id: PMC11161996.d02
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: The results obtained from the stratification of demographic and clinical characteristics by SEP revealed that as
+      SEP increased (from low to high), the percentages of patients with multiple comorbidities decreased from 11.8% to 3.3%
+      in NM cohort and from 6.3% to 2.5% in M cohort.
+  - locator:
+      section: Results
+    quote: = > 2 233 8.9 154 5.7 91 3.9 14 2.3 492 5.9 78 5.0 67 4.1 44 3.0 5 1.6 194 3.9 686 5.2
+  claim_ids:
+  - PMC11161996.c04
+- discrepancy_id: PMC11161996.d03
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: The results obtained from the stratification of demographic and clinical characteristics by SEP revealed that as
+      SEP increased (from low to high), the percentages of patients with multiple comorbidities decreased from 11.8% to 3.3%
+      in NM cohort and from 6.3% to 2.5% in M cohort.
+  - locator:
+      section: Results
+    quote: = > 2 233 8.9 154 5.7 91 3.9 14 2.3 492 5.9 78 5.0 67 4.1 44 3.0 5 1.6 194 3.9 686 5.2
+  claim_ids:
+  - PMC11161996.c12
+- discrepancy_id: PMC11161996.d04
+  kind: within_paper
+  statements:
+  - locator:
+      section: Abstract
+    quote: 'As SEP increased, the risks of receiving a delayed diagnosis ((high vs low: M: OR = 0.29 (0.23-0.38), NM: OR =
+      0.20 (0.16-0.25)) and of mortality ((high vs low M: OR = 0.77 (0.68-0.88) and NM: 0.61 (0.54-0.69)) decreased.'
+  - locator:
+      section: Results
+    quote: 'Compared to patients with low SEP, those with high SEP had lower mortality risk: M: HR 0.77, 95% CI 0.68-0.88;
+      NM: HR 0.61, 95% CI 0.54-0.69.'
+  claim_ids:
+  - PMC11161996.c35
+- discrepancy_id: PMC11161996.d05
+  kind: within_paper
+  statements:
+  - locator:
+      section: Abstract
+    quote: 'Access to advanced lung cancer treatments increased in accordance with SEP only in the M cohort (high vs low:
+      M: OR = 1.57 (1.18-2.09)).'
+  - locator:
+      section: Results
+    quote: 'Results of multivariate analyses did not show significant differences in access based on SEP level, except for
+      M patients with medium-high and high SEP compared to those with low SEP (medium-high: HR 1.54, 95% CI 1.26-1.88; high:
+      HR 1.57, 95% CI 1.18-2.09).'
+  claim_ids:
+  - PMC11161996.c48
+- discrepancy_id: PMC11161996.d06
+  kind: within_paper
+  statements:
+  - locator:
+      section: Abstract
+    quote: 'As SEP increased, the risks of receiving a delayed diagnosis ((high vs low: M: OR = 0.29 (0.23-0.38), NM: OR =
+      0.20 (0.16-0.25)) and of mortality ((high vs low M: OR = 0.77 (0.68-0.88) and NM: 0.61 (0.54-0.69)) decreased.'
+  - locator:
+      section: Results
+    quote: 'Compared to patients with low SEP, those with high SEP had lower mortality risk: M: HR 0.77, 95% CI 0.68-0.88;
+      NM: HR 0.61, 95% CI 0.54-0.69.'
+  claim_ids:
+  - PMC11161996.c49

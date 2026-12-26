@@ -1,0 +1,126 @@
+schema_version: '0.4'
+paper_id: PMC13077516
+models: []
+contexts:
+- context_id: c1
+  taxon: NCBITaxon:9606
+  model_system: human_in_vivo
+  anatomy:
+  - kind: anatomy
+    label: lung
+    id: UBERON:0002048
+  cell_type: []
+  sex: mixed
+  age_or_stage: 10–107 years overall
+  strain_or_population: Mississippi Delta DELUGE 2015–June 2024. No known previous lung cancer. Low-dose CT screening
+    versus incidental CT nodule ≤30 mm. Follow-up through January 1, 2025.
+- context_id: c2
+  taxon: NCBITaxon:9606
+  model_system: human_in_vivo
+  anatomy:
+  - kind: anatomy
+    label: lung
+    id: UBERON:0002048
+  cell_type: []
+  sex: mixed
+  age_or_stage: enrollment ages 37–100 years
+  strain_or_population: DELUGE patients subsequently diagnosed with lung cancer. Main article LCS 607, IPN 1139.
+    Separate supplemental denominators as specified.
+  disease_state:
+    kind: disease
+    label: lung cancer
+    id: MONDO:0008903
+experiments:
+- experiment_id: e1
+  locator: Baseline CT and program profiles, F1 and T1. Limited registry unavailable. Aggregate sharing subject
+    to approval.
+  assay: OBI:0002986
+  design: prospective_cohort
+  context_id: c1
+  reported_n: 40612
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: e2
+  locator: Diagnosed patients, case characteristics, treatment and clinical comparisons, Tables 1 and e1.
+  assay: UNRESOLVED:clinical record review
+  design: prospective_cohort
+  context_id: c2
+  reported_n: 1746
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: e3
+  locator: Time from first scan to diagnosis. Non-lung-cancer death competing, censor at last follow-up or cutoff.
+    T2 and F2.
+  assay: OBI:0200194
+  design: prospective_cohort
+  context_id: c1
+  reported_n: 40612
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: e4
+  locator: From diagnosis until death from any cause, Figure 3 baseline risk counts 559/1066. KM and log-rank.
+  assay: OBI:0200194
+  design: prospective_cohort
+  context_id: c2
+  reported_n: 1625
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: e5
+  locator: Complete cases indicated in Table 2 (11809 plus 16738). Cox model for diagnosis, censor death or last
+    contact. Unadjusted model denominators not independently specified.
+  assay: OBI:0200194
+  design: prospective_cohort
+  context_id: c1
+  reported_n: 28547
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: e6
+  locator: Supplement eTable 1 only, LCS 401 and IPN 1139, unexplained smaller LCS cohort.
+  assay: OBI:0200194
+  design: prospective_cohort
+  context_id: c2
+  reported_n: 1540
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: e7
+  locator: eTable 2, diagnosed LCS patients with named baseline Lung-RADS. Smaller risk set in eFigure 2A.
+  assay: OBI:0200194
+  design: prospective_cohort
+  context_id: c2
+  reported_n: 392
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: e8
+  locator: eTable 3, diagnosed IPN patients. Smaller risk set in eFigure 2B.
+  assay: OBI:0200194
+  design: prospective_cohort
+  context_id: c2
+  reported_n: 1139
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: e9
+  locator: Supplemental diagnosis hazard models, eFigure 3 legend.
+  assay: OBI:0200194
+  design: prospective_cohort
+  context_id: c1
+  reported_n: not_reported
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: e10
+  locator: Ambiguous aggregate contrast, S296 versus Table 2. Population at risk unclear.
+  assay: OBI:0200194
+  design: prospective_cohort
+  context_id: c1
+  reported_n: not_reported
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited

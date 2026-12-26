@@ -1,0 +1,1250 @@
+schema_version: '0.4'
+paper_id: PMC11676660
+claims:
+- subject:
+    kind: measured_outcome
+    label: national lung cancer diagnoses per 100000
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Poland 2020
+  direction: decrease
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1A
+    quote: In all components of Fig 1, particularly in part A relating to data from the national cancer registry, a profound
+      dip is visible in 2020, the year significantly affected by the COVID-19 pandemic. In 2020, the index of patients with
+      lung cancer per 100k inhabitants for Poland dropped by 15% achieving the value of 49.8.
+  notes: Registry lines for Poland and three provinces dip then rise in 2021. Distinct from centre counts.
+  reported_stats:
+    rate_per_100000: 49.8
+    decline_pct: 15
+  comparison:
+    type: two_group
+    comparator:
+      label: '2019'
+  claim_id: PMC11676660.c01
+  context_id: c2
+- subject:
+    kind: measured_outcome
+    label: annual confirmed lung cancer counts
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Bydgoszcz
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 1, Figure 1B
+    quote: 2016 794 960 406 2160 0.00 -13.00 -39.25 -52.25 2017 733 904 410 2047 52.50 76.00 0.00 128.50 2018 777 1019 409
+      2205 0.00 -6.00 44.25 38.25 2019 830 1046 427 2303 -61.50 0.00 69.50 8.00 2020 548 985 480 2013 212.00 94.00 59.75 365.75
+      2021 606 1112 583 2301 145.50 0.00 0.00 145.50 2022 789 1161 690 2640 -46.00 -16.00 -63.75 -125.75
+  notes: 34% fewer diagnoses in 2020 than 2019, followed by partial recovery.
+  reported_stats:
+    n2016: 794
+    n2017: 733
+    n2018: 777
+    n2019: 830
+    n2020: 548
+    n2021: 606
+    n2022: 789
+  claim_id: PMC11676660.c02
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: estimated shortfall from fitted diagnosis trend
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Bydgoszcz
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: 2016 794 960 406 2160 0.00 -13.00 -39.25 -52.25 2017 733 904 410 2047 52.50 76.00 0.00 128.50 2018 777 1019 409
+      2205 0.00 -6.00 44.25 38.25 2019 830 1046 427 2303 -61.50 0.00 69.50 8.00 2020 548 985 480 2013 212.00 94.00 59.75 365.75
+      2021 606 1112 583 2301 145.50 0.00 0.00 145.50 2022 789 1161 690 2640 -46.00 -16.00 -63.75 -125.75
+  notes: Positive in 2020 and negative in 2022. Model deviations, not individually identified delayed diagnoses.
+  reported_stats:
+    gap2016: 0
+    gap2017: 52.5
+    gap2018: 0
+    gap2019: -61.5
+    gap2020: 212
+    gap2021: 145.5
+    gap2022: -46
+  claim_id: PMC11676660.c03
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: annual lung cancer diagnosis trend
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Bydgoszcz by calendar year
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1B
+    quote: Based on the statistical analysis, a statistically significant trend was determined showing a growth in the incidence
+      of lung cancer in 2021 and 2022 in both Gdansk and Olsztyn centres. No such trend was demonstrated for the Bydgoszcz
+      centre, where, however, there was a significant decrease in the number of diagnosed lung cancer cases in 2020, followed
+      by an increase in the subsequent years, 2021 and 2022. There was a decline in the number of positive diagnoses in 2020
+      across all three centers, but statistical significance was only observed in Olsztyn (p = 0.003) and Gdansk (p = 0.030).
+  notes: Mann-Kendall 2016–2022. Printed P values concern trends. They cannot be assigned to the single 2020 change.
+  reported_stats:
+    p_value: 0.773
+    Kendall_tau: -0.143
+    Sen_slope: -8.5
+  comparison:
+    type: multi_level
+  claim_id: PMC11676660.c04
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: annual confirmed lung cancer counts
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Gdańsk
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 1, Figure 1C
+    quote: 2016 794 960 406 2160 0.00 -13.00 -39.25 -52.25 2017 733 904 410 2047 52.50 76.00 0.00 128.50 2018 777 1019 409
+      2205 0.00 -6.00 44.25 38.25 2019 830 1046 427 2303 -61.50 0.00 69.50 8.00 2020 548 985 480 2013 212.00 94.00 59.75 365.75
+      2021 606 1112 583 2301 145.50 0.00 0.00 145.50 2022 789 1161 690 2640 -46.00 -16.00 -63.75 -125.75
+  notes: Nearly 6% fewer in 2020, then above 2019.
+  reported_stats:
+    n2016: 960
+    n2017: 904
+    n2018: 1019
+    n2019: 1046
+    n2020: 985
+    n2021: 1112
+    n2022: 1161
+  claim_id: PMC11676660.c05
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: estimated shortfall from fitted diagnosis trend
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Gdańsk
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: 2016 794 960 406 2160 0.00 -13.00 -39.25 -52.25 2017 733 904 410 2047 52.50 76.00 0.00 128.50 2018 777 1019 409
+      2205 0.00 -6.00 44.25 38.25 2019 830 1046 427 2303 -61.50 0.00 69.50 8.00 2020 548 985 480 2013 212.00 94.00 59.75 365.75
+      2021 606 1112 583 2301 145.50 0.00 0.00 145.50 2022 789 1161 690 2640 -46.00 -16.00 -63.75 -125.75
+  notes: Positive in 2020 and negative in 2022. Model deviations, not individually identified delayed diagnoses.
+  reported_stats:
+    gap2016: -13
+    gap2017: 76
+    gap2018: -6
+    gap2019: 0
+    gap2020: 94
+    gap2021: 0
+    gap2022: -16
+  claim_id: PMC11676660.c06
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: annual lung cancer diagnosis trend
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Gdańsk by calendar year
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1C
+    quote: Based on the statistical analysis, a statistically significant trend was determined showing a growth in the incidence
+      of lung cancer in 2021 and 2022 in both Gdansk and Olsztyn centres. No such trend was demonstrated for the Bydgoszcz
+      centre, where, however, there was a significant decrease in the number of diagnosed lung cancer cases in 2020, followed
+      by an increase in the subsequent years, 2021 and 2022. There was a decline in the number of positive diagnoses in 2020
+      across all three centers, but statistical significance was only observed in Olsztyn (p = 0.003) and Gdansk (p = 0.030).
+  notes: Mann-Kendall 2016–2022. Printed P values concern trends. They cannot be assigned to the single 2020 change.
+  reported_stats:
+    p_value: 0.03
+    Kendall_tau: 0.714
+    Sen_slope: 33
+  comparison:
+    type: multi_level
+  claim_id: PMC11676660.c07
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: annual confirmed lung cancer counts
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Olsztyn
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 1, Figure 1D
+    quote: 2016 794 960 406 2160 0.00 -13.00 -39.25 -52.25 2017 733 904 410 2047 52.50 76.00 0.00 128.50 2018 777 1019 409
+      2205 0.00 -6.00 44.25 38.25 2019 830 1046 427 2303 -61.50 0.00 69.50 8.00 2020 548 985 480 2013 212.00 94.00 59.75 365.75
+      2021 606 1112 583 2301 145.50 0.00 0.00 145.50 2022 789 1161 690 2640 -46.00 -16.00 -63.75 -125.75
+  notes: Count rose in 2020, unlike all-centre decline wording.
+  reported_stats:
+    n2016: 406
+    n2017: 410
+    n2018: 409
+    n2019: 427
+    n2020: 480
+    n2021: 583
+    n2022: 690
+  claim_id: PMC11676660.c08
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: estimated shortfall from fitted diagnosis trend
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Olsztyn
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: 2016 794 960 406 2160 0.00 -13.00 -39.25 -52.25 2017 733 904 410 2047 52.50 76.00 0.00 128.50 2018 777 1019 409
+      2205 0.00 -6.00 44.25 38.25 2019 830 1046 427 2303 -61.50 0.00 69.50 8.00 2020 548 985 480 2013 212.00 94.00 59.75 365.75
+      2021 606 1112 583 2301 145.50 0.00 0.00 145.50 2022 789 1161 690 2640 -46.00 -16.00 -63.75 -125.75
+  notes: Positive in 2020 and negative in 2022. Model deviations, not individually identified delayed diagnoses.
+  reported_stats:
+    gap2016: -39.25
+    gap2017: 0
+    gap2018: 44.25
+    gap2019: 69.5
+    gap2020: 59.75
+    gap2021: 0
+    gap2022: -63.75
+  claim_id: PMC11676660.c09
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: annual lung cancer diagnosis trend
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Olsztyn by calendar year
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1D
+    quote: Based on the statistical analysis, a statistically significant trend was determined showing a growth in the incidence
+      of lung cancer in 2021 and 2022 in both Gdansk and Olsztyn centres. No such trend was demonstrated for the Bydgoszcz
+      centre, where, however, there was a significant decrease in the number of diagnosed lung cancer cases in 2020, followed
+      by an increase in the subsequent years, 2021 and 2022. There was a decline in the number of positive diagnoses in 2020
+      across all three centers, but statistical significance was only observed in Olsztyn (p = 0.003) and Gdansk (p = 0.030).
+  notes: Mann-Kendall 2016–2022. Printed P values concern trends. They cannot be assigned to the single 2020 change.
+  reported_stats:
+    p_value: 0.003
+    Kendall_tau: 0.905
+    Sen_slope: 43.25
+  comparison:
+    type: multi_level
+  claim_id: PMC11676660.c10
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: annual confirmed lung cancer counts
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: combined centres
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: 2016 794 960 406 2160 0.00 -13.00 -39.25 -52.25 2017 733 904 410 2047 52.50 76.00 0.00 128.50 2018 777 1019 409
+      2205 0.00 -6.00 44.25 38.25 2019 830 1046 427 2303 -61.50 0.00 69.50 8.00 2020 548 985 480 2013 212.00 94.00 59.75 365.75
+      2021 606 1112 583 2301 145.50 0.00 0.00 145.50 2022 789 1161 690 2640 -46.00 -16.00 -63.75 -125.75
+  notes: Rebound above 2019 by 2022. Cannot distinguish catch-up, increased vigilance and other explanations.
+  reported_stats:
+    n2016: 2160
+    n2017: 2047
+    n2018: 2205
+    n2019: 2303
+    n2020: 2013
+    n2021: 2301
+    n2022: 2640
+  claim_id: PMC11676660.c11
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: estimated shortfall from fitted diagnosis trend
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: combined centres
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: 2016 794 960 406 2160 0.00 -13.00 -39.25 -52.25 2017 733 904 410 2047 52.50 76.00 0.00 128.50 2018 777 1019 409
+      2205 0.00 -6.00 44.25 38.25 2019 830 1046 427 2303 -61.50 0.00 69.50 8.00 2020 548 985 480 2013 212.00 94.00 59.75 365.75
+      2021 606 1112 583 2301 145.50 0.00 0.00 145.50 2022 789 1161 690 2640 -46.00 -16.00 -63.75 -125.75
+  notes: Positive in 2020 and negative in 2022. Model deviations, not individually identified delayed diagnoses.
+  reported_stats:
+    gap2016: -52.25
+    gap2017: 128.5
+    gap2018: 38.25
+    gap2019: 8
+    gap2020: 365.75
+    gap2021: 145.5
+    gap2022: -125.75
+  claim_id: PMC11676660.c12
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: relative frequency of confirmed lung cancer diagnoses
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Bydgoszcz 2016
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Discussion
+    figure_or_table: Table 2
+    quote: 2016 1.45 1.30 1.62 6.68 <0.001
+  notes: Aggregate centre comparison. No adjustment or residential restriction.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    relative_risk: 1.45
+    ci:
+      low: 1.3
+      high: 1.62
+      level: 95
+    z: 6.68
+  comparison:
+    type: two_group
+    comparator:
+      label: Bydgoszcz 2020
+  claim_id: PMC11676660.c13
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: relative frequency of confirmed lung cancer diagnoses
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Bydgoszcz 2017
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Discussion
+    figure_or_table: Table 2
+    quote: 2017 1.34 1.20 1.49 5.16 <0.001
+  notes: Aggregate centre comparison. No adjustment or residential restriction.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    relative_risk: 1.34
+    ci:
+      low: 1.2
+      high: 1.49
+      level: 95
+    z: 5.16
+  comparison:
+    type: two_group
+    comparator:
+      label: Bydgoszcz 2020
+  claim_id: PMC11676660.c14
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: relative frequency of confirmed lung cancer diagnoses
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Bydgoszcz 2018
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Discussion
+    figure_or_table: Table 2
+    quote: 2018 1.42 1.27 1.58 6.27 <0.001
+  notes: Aggregate centre comparison. No adjustment or residential restriction.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    relative_risk: 1.42
+    ci:
+      low: 1.27
+      high: 1.58
+      level: 95
+    z: 6.27
+  comparison:
+    type: two_group
+    comparator:
+      label: Bydgoszcz 2020
+  claim_id: PMC11676660.c15
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: relative frequency of confirmed lung cancer diagnoses
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Bydgoszcz 2019
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Discussion
+    figure_or_table: Table 2
+    quote: 2019 1.51 1.36 1.69 7.55 <0.001
+  notes: Aggregate centre comparison. No adjustment or residential restriction.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    relative_risk: 1.51
+    ci:
+      low: 1.36
+      high: 1.69
+      level: 95
+    z: 7.55
+  comparison:
+    type: two_group
+    comparator:
+      label: Bydgoszcz 2020
+  claim_id: PMC11676660.c16
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: relative frequency of confirmed lung cancer diagnoses
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Bydgoszcz 2021
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Discussion
+    figure_or_table: Table 2
+    quote: 2021 1.11 0.99 1.24 1.71 0.088
+  notes: Aggregate centre comparison. No adjustment or residential restriction.
+  reported_stats:
+    p_value: 0.088
+    relative_risk: 1.11
+    ci:
+      low: 0.99
+      high: 1.24
+      level: 95
+    z: 1.71
+  comparison:
+    type: two_group
+    comparator:
+      label: Bydgoszcz 2020
+  claim_id: PMC11676660.c17
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: relative frequency of confirmed lung cancer diagnoses
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Bydgoszcz 2022
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Discussion
+    figure_or_table: Table 2
+    quote: 2022 1.44 1.29 1.61 6.56 <0.001
+  notes: Aggregate centre comparison. No adjustment or residential restriction.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    relative_risk: 1.44
+    ci:
+      low: 1.29
+      high: 1.61
+      level: 95
+    z: 6.56
+  comparison:
+    type: two_group
+    comparator:
+      label: Bydgoszcz 2020
+  claim_id: PMC11676660.c18
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: relative frequency of confirmed lung cancer diagnoses
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Gdańsk 2016
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Discussion
+    figure_or_table: Table 2
+    quote: 2016 0.97 0.89 1.07 -0.57 0.570
+  notes: Aggregate centre comparison. No adjustment or residential restriction.
+  reported_stats:
+    p_value: 0.57
+    relative_risk: 0.97
+    ci:
+      low: 0.89
+      high: 1.07
+      level: 95
+    z: -0.57
+  comparison:
+    type: two_group
+    comparator:
+      label: Gdańsk 2020
+  claim_id: PMC11676660.c19
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: relative frequency of confirmed lung cancer diagnoses
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Gdańsk 2017
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Discussion
+    figure_or_table: Table 2
+    quote: 2017 0.92 0.84 1.00 -1.86 0.063
+  notes: Aggregate centre comparison. No adjustment or residential restriction.
+  reported_stats:
+    p_value: 0.063
+    relative_risk: 0.92
+    ci:
+      low: 0.84
+      high: 1
+      level: 95
+    z: -1.86
+  comparison:
+    type: two_group
+    comparator:
+      label: Gdańsk 2020
+  claim_id: PMC11676660.c20
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: relative frequency of confirmed lung cancer diagnoses
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Gdańsk 2018
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Discussion
+    figure_or_table: Table 2
+    quote: 2018 1.03 0.95 1.13 0.76 0.447
+  notes: Aggregate centre comparison. No adjustment or residential restriction.
+  reported_stats:
+    p_value: 0.447
+    relative_risk: 1.03
+    ci:
+      low: 0.95
+      high: 1.13
+      level: 95
+    z: 0.76
+  comparison:
+    type: two_group
+    comparator:
+      label: Gdańsk 2020
+  claim_id: PMC11676660.c21
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: relative frequency of confirmed lung cancer diagnoses
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Gdańsk 2019
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Discussion
+    figure_or_table: Table 2
+    quote: 2019 1.06 0.97 1.16 1.35 0.176
+  notes: Aggregate centre comparison. No adjustment or residential restriction.
+  reported_stats:
+    p_value: 0.176
+    relative_risk: 1.06
+    ci:
+      low: 0.97
+      high: 1.16
+      level: 95
+    z: 1.35
+  comparison:
+    type: two_group
+    comparator:
+      label: Gdańsk 2020
+  claim_id: PMC11676660.c22
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: relative frequency of confirmed lung cancer diagnoses
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Gdańsk 2021
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Discussion
+    figure_or_table: Table 2
+    quote: 2021 1.13 1.04 1.23 2.77 0.006
+  notes: Aggregate centre comparison. No adjustment or residential restriction.
+  reported_stats:
+    p_value: 0.006
+    relative_risk: 1.13
+    ci:
+      low: 1.04
+      high: 1.23
+      level: 95
+    z: 2.77
+  comparison:
+    type: two_group
+    comparator:
+      label: Gdańsk 2020
+  claim_id: PMC11676660.c23
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: relative frequency of confirmed lung cancer diagnoses
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Gdańsk 2022
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Discussion
+    figure_or_table: Table 2
+    quote: 2022 1.18 1.08 1.28 3.80 0.000
+  notes: Aggregate centre comparison. No adjustment or residential restriction. P printed 0.000, encoded as below .001.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    relative_risk: 1.18
+    ci:
+      low: 1.08
+      high: 1.28
+      level: 95
+    z: 3.8
+  comparison:
+    type: two_group
+    comparator:
+      label: Gdańsk 2020
+  claim_id: PMC11676660.c24
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: relative frequency of confirmed lung cancer diagnoses
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Olsztyn 2016
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Discussion
+    figure_or_table: Table 2
+    quote: 2016 0.85 0.74 0.97 -2.49 0.013
+  notes: Aggregate centre comparison. No adjustment or residential restriction.
+  reported_stats:
+    p_value: 0.013
+    relative_risk: 0.85
+    ci:
+      low: 0.74
+      high: 0.97
+      level: 95
+    z: -2.49
+  comparison:
+    type: two_group
+    comparator:
+      label: Olsztyn 2020
+  claim_id: PMC11676660.c25
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: relative frequency of confirmed lung cancer diagnoses
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Olsztyn 2017
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Discussion
+    figure_or_table: Table 2
+    quote: 2017 0.85 0.75 0.97 -2.35 0.019
+  notes: Aggregate centre comparison. No adjustment or residential restriction.
+  reported_stats:
+    p_value: 0.019
+    relative_risk: 0.85
+    ci:
+      low: 0.75
+      high: 0.97
+      level: 95
+    z: -2.35
+  comparison:
+    type: two_group
+    comparator:
+      label: Olsztyn 2020
+  claim_id: PMC11676660.c26
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: relative frequency of confirmed lung cancer diagnoses
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Olsztyn 2018
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Discussion
+    figure_or_table: Table 2
+    quote: 2018 0.85 0.75 0.97 -2.38 0.017
+  notes: Aggregate centre comparison. No adjustment or residential restriction.
+  reported_stats:
+    p_value: 0.017
+    relative_risk: 0.85
+    ci:
+      low: 0.75
+      high: 0.97
+      level: 95
+    z: -2.38
+  comparison:
+    type: two_group
+    comparator:
+      label: Olsztyn 2020
+  claim_id: PMC11676660.c27
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: relative frequency of confirmed lung cancer diagnoses
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Olsztyn 2019
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Discussion
+    figure_or_table: Table 2
+    quote: 2019 0.89 0.78 1.01 -1.76 0.078
+  notes: Aggregate centre comparison. No adjustment or residential restriction.
+  reported_stats:
+    p_value: 0.078
+    relative_risk: 0.89
+    ci:
+      low: 0.78
+      high: 1.01
+      level: 95
+    z: -1.76
+  comparison:
+    type: two_group
+    comparator:
+      label: Olsztyn 2020
+  claim_id: PMC11676660.c28
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: relative frequency of confirmed lung cancer diagnoses
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Olsztyn 2021
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Discussion
+    figure_or_table: Table 2
+    quote: 2021 1.21 1.08 1.37 3.16 0.002
+  notes: Aggregate centre comparison. No adjustment or residential restriction.
+  reported_stats:
+    p_value: 0.002
+    relative_risk: 1.21
+    ci:
+      low: 1.08
+      high: 1.37
+      level: 95
+    z: 3.16
+  comparison:
+    type: two_group
+    comparator:
+      label: Olsztyn 2020
+  claim_id: PMC11676660.c29
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: relative frequency of confirmed lung cancer diagnoses
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Olsztyn 2022
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Discussion
+    figure_or_table: Table 2
+    quote: 2022 1.44 1.28 1.62 6.12 <0.001
+  notes: Aggregate centre comparison. No adjustment or residential restriction.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    relative_risk: 1.44
+    ci:
+      low: 1.28
+      high: 1.62
+      level: 95
+    z: 6.12
+  comparison:
+    type: two_group
+    comparator:
+      label: Olsztyn 2020
+  claim_id: PMC11676660.c30
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: relative frequency of confirmed lung cancer diagnoses
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: combined centres 2016
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Discussion
+    figure_or_table: Table 2
+    quote: 2016 1.07 1.01 1.14 2.28 0.023
+  notes: Aggregate centre comparison. No adjustment or residential restriction.
+  reported_stats:
+    p_value: 0.023
+    relative_risk: 1.07
+    ci:
+      low: 1.01
+      high: 1.14
+      level: 95
+    z: 2.28
+  comparison:
+    type: two_group
+    comparator:
+      label: combined centres 2020
+  claim_id: PMC11676660.c31
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: relative frequency of confirmed lung cancer diagnoses
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: combined centres 2017
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Discussion
+    figure_or_table: Table 2
+    quote: 2017 1.02 0.96 1.08 0.54 0.591
+  notes: Aggregate centre comparison. No adjustment or residential restriction.
+  reported_stats:
+    p_value: 0.591
+    relative_risk: 1.02
+    ci:
+      low: 0.96
+      high: 1.08
+      level: 95
+    z: 0.54
+  comparison:
+    type: two_group
+    comparator:
+      label: combined centres 2020
+  claim_id: PMC11676660.c32
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: relative frequency of confirmed lung cancer diagnoses
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: combined centres 2018
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Discussion
+    figure_or_table: Table 2
+    quote: 2018 1.10 1.03 1.16 2.96 0.003
+  notes: Aggregate centre comparison. No adjustment or residential restriction.
+  reported_stats:
+    p_value: 0.003
+    relative_risk: 1.1
+    ci:
+      low: 1.03
+      high: 1.16
+      level: 95
+    z: 2.96
+  comparison:
+    type: two_group
+    comparator:
+      label: combined centres 2020
+  claim_id: PMC11676660.c33
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: relative frequency of confirmed lung cancer diagnoses
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: combined centres 2019
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Discussion
+    figure_or_table: Table 2
+    quote: 2019 1.14 1.08 1.21 4.42 <0.001
+  notes: Aggregate centre comparison. No adjustment or residential restriction.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    relative_risk: 1.14
+    ci:
+      low: 1.08
+      high: 1.21
+      level: 95
+    z: 4.42
+  comparison:
+    type: two_group
+    comparator:
+      label: combined centres 2020
+  claim_id: PMC11676660.c34
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: relative frequency of confirmed lung cancer diagnoses
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: combined centres 2021
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Discussion
+    figure_or_table: Table 2
+    quote: 2021 1.14 1.08 1.21 4.39 <0.001
+  notes: Aggregate centre comparison. No adjustment or residential restriction.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    relative_risk: 1.14
+    ci:
+      low: 1.08
+      high: 1.21
+      level: 95
+    z: 4.39
+  comparison:
+    type: two_group
+    comparator:
+      label: combined centres 2020
+  claim_id: PMC11676660.c35
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: relative frequency of confirmed lung cancer diagnoses
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: combined centres 2022
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Discussion
+    figure_or_table: Table 2
+    quote: 2022 1.31 1.24 1.39 9.17 <0.001
+  notes: Aggregate centre comparison. No adjustment or residential restriction.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    relative_risk: 1.31
+    ci:
+      low: 1.24
+      high: 1.39
+      level: 95
+    z: 9.17
+  comparison:
+    type: two_group
+    comparator:
+      label: combined centres 2020
+  claim_id: PMC11676660.c36
+  context_id: c1
+discrepancies:
+- discrepancy_id: PMC11676660.d01
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: There was a decline in the number of positive diagnoses in 2020 across all three centers, but statistical significance
+      was only observed in Olsztyn (p = 0.003) and Gdansk (p = 0.030).
+  - locator:
+      section: Results
+    quote: The situation is slightly different in Olsztyn, as the number of cancer diagnoses is increasing in 2020, but not
+      as quickly as in subsequent years.
+  claim_ids:
+  - PMC11676660.c08
+- discrepancy_id: PMC11676660.d02
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: There was a decline in the number of positive diagnoses in 2020 across all three centers, but statistical significance
+      was only observed in Olsztyn (p = 0.003) and Gdansk (p = 0.030).
+  - locator:
+      section: Results
+      figure_or_table: Figure 1D
+    read_from_figure: true
+    quote: Rising Olsztyn time series with Kendall tau 0.905 and trend P=0.003.
+  claim_ids:
+  - PMC11676660.c10

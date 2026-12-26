@@ -1,0 +1,837 @@
+schema_version: '0.4'
+paper_id: PMC13667789
+claims:
+- subject:
+    kind: measured_outcome
+    label: included incident nodule clinic visits
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: three sites
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1, Table 1
+    quote: 'Across three sites and 12.5 paired months per phase (5.0 at site A, 4.5 at site B, 3.0 at site C), 378 unique
+      new patients attended lung nodule clinics in the enrollment periods: 142 before implementation and 236 after implementation.
+      After excluding seven return patients and one patient who had incomplete data, there were 138 patients before and 232
+      patients after implementation included in the final analysis (Fig 1).'
+  notes: Site A Jan–May 2022 vs 2023 excluded seven returns and one incomplete record. B April–mid-August and C September–November
+    2023 vs 2024. Table footnote describes retrospective periods but S93 specifies prospective post-implementation collection.
+  reported_stats:
+    screened: 378
+    before: 138
+    after: 232
+    months_per_period: 12.5
+  claim_id: PMC13667789.c01
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: monthly volume of new patients
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: VNC-supported period
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: The total number of new patients increased from 138 to 232 across paired months (a 68% increase), equivalent to
+      11 to 18.6 patients per month. The median monthly number of patients increased from 9 (IQR 7-14) before implementation
+      to 16 (IQR 13-21) after implementation (Wilcoxon signed-rank statistic = 0.0, p = 0.0002), indicating a statistically
+      significant 78% increase (Table 2).
+  notes: IQR 7–14 vs 13–21. Monthly median change differs from total count change despite general table footnote. Site-specific
+    time trends could contribute.
+  reported_stats:
+    p_value: 0.0002
+    before_median: 9
+    after_median: 16
+    W: 0
+    median_change_pct: 78
+    total_change_pct: 68
+    monthly_before: 11
+    monthly_after: 18.6
+  comparison:
+    type: two_group
+    comparator:
+      label: manual pathway a year earlier
+  claim_id: PMC13667789.c02
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: monthly patients receiving invasive procedures
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: VNC-supported period
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: After censoring procedures that occurred outside the matched follow-up window, the number of patients undergoing
+      at least one invasive diagnostic procedure (biopsy or surgical resection) increased from 61 to 100 (a 64% increase)
+      equivalent to 4.9 to 8.0 patients undergoing at least one procedure per month (Wilcoxon signed-rank statistic = 9.0,
+      p = 0.0085), indicating a statistically significant increase (Table 2).
+  notes: Patients counted once for biopsy or resection. Matched windows, paired monthly test. No causal inference.
+  reported_stats:
+    p_value: 0.0085
+    before_monthly: 4.9
+    after_monthly: 8
+    W: 9
+    total_before: 61
+    total_after: 100
+    total_change_pct: 64
+  comparison:
+    type: two_group
+    comparator:
+      label: manual pathway a year earlier
+  claim_id: PMC13667789.c03
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: monthly confirmed lung cancers
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: VNC-supported period
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: After censoring diagnoses outside the matched follow-up window, total confirmed lung cancer diagnoses increased
+      from 37 to 48 (30% increase) equivalent to 3.0 to 3.8 cancers per month (Wilcoxon signed-rank statistic = 21.5, p =
+      0.3242) (Table 2).
+  notes: Histologically confirmed cancers. Matched windows, paired monthly test. No causal inference.
+  reported_stats:
+    p_value: 0.3242
+    before_monthly: 3
+    after_monthly: 3.8
+    W: 21.5
+    total_before: 37
+    total_after: 48
+    total_change_pct: 30
+  comparison:
+    type: two_group
+    comparator:
+      label: manual pathway a year earlier
+  claim_id: PMC13667789.c04
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: monthly early-stage cancer diagnoses
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: VNC-supported period
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Restricting to lung cancer types of interest (non-small cell lung cancer [NSCLC], small cell lung cancer [SCLC],
+      and carcinoid) and to cases with stage information available, early-stage cancer diagnoses (stage I-II or limited) increased
+      from 18 to 30 overall (67% increase), equivalent to 1.4 to 2.4 per month (Wilcoxon signed-rank statistic = 12.0, p =
+      0.125) (Table 2).
+  notes: Known stages I–II or limited in NSCLC, SCLC and carcinoid. Unknown stage in 5/31 vs 4/40 primary cancers. Matched
+    windows, paired monthly test. No causal inference.
+  reported_stats:
+    p_value: 0.125
+    before_monthly: 1.4
+    after_monthly: 2.4
+    W: 12
+    total_before: 18
+    total_after: 30
+    total_change_pct: 67
+  comparison:
+    type: two_group
+    comparator:
+      label: manual pathway a year earlier
+  claim_id: PMC13667789.c05
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: new patients
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: VNC-supported period site A
+  direction: increase
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table S1
+    quote: By site, monthly new-patient volumes increased from 6.4 to 14.8 (131% increase from 32 total to 74) at site A,
+      12.4 to 16.9 (36% increase from 56 total to 76) at site B, and 16.7 to 27.3 (64% increase from 50 total to 82) at site
+      C.
+  notes: Descriptive counts in five matched months per phase. Site context in S2.
+  reported_stats:
+    total_before: 32
+    total_after: 74
+  comparison:
+    type: two_group
+    comparator:
+      label: manual pathway a year earlier site A
+  claim_id: PMC13667789.c06
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: patients with invasive procedures
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: VNC-supported period site A
+  direction: increase
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table S1
+    quote: By site, the monthly number of patients with at least one procedure rose from 2.0 to 4.8 (140% increase from 10
+      total to 24) at site A, from 5.6 to 7.8 (40% increase from 25 total to 35) at site B, and from 8.7 to 13.7 at site C
+      (58% increase from 26 total to 41).
+  notes: Descriptive counts in five matched months per phase. Site context in S2.
+  reported_stats:
+    total_before: 10
+    total_after: 24
+  comparison:
+    type: two_group
+    comparator:
+      label: manual pathway a year earlier site A
+  claim_id: PMC13667789.c07
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: confirmed lung cancers
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: VNC-supported period site A
+  direction: increase
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table S1
+    quote: Site-level monthly cancer counts increased from 0.6 to 2.0 (233% increase from 3 total to 10) at site A, decreased
+      from 4.2 to 3.8 (11% decrease from 19 total to 17) at site B, and increased from 5.0 to 7.0 (40% increase from 15 total
+      to 21) at site C.
+  notes: Descriptive counts in five matched months per phase. Site context in S2.
+  reported_stats:
+    total_before: 3
+    total_after: 10
+  comparison:
+    type: two_group
+    comparator:
+      label: manual pathway a year earlier site A
+  claim_id: PMC13667789.c08
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: early-stage cancers
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: VNC-supported period site A
+  direction: increase
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table S1
+    quote: Site-level early-stage counts with known stages increased from 1 to 8 at site A (700% increase), increased from
+      10 to 11 (10% increase) at site B, and 7-11 at site C (57% increase).
+  notes: Descriptive counts in five matched months per phase. Site context in S2.
+  reported_stats:
+    total_before: 1
+    total_after: 8
+  comparison:
+    type: two_group
+    comparator:
+      label: manual pathway a year earlier site A
+  claim_id: PMC13667789.c09
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: CT to diagnosis in days
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: VNC-supported period site A
+  direction: decrease
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 2, Supplementary Table S1
+    quote: Site-specific medians and IQRs are shown in the boxplots in Fig 2.
+  notes: Exact site IQRs from S1, concordant boxplots. B median higher, unlike A and C. No site-specific test reported.
+  reported_stats:
+    n_before: 3
+    n_after: 10
+    median_before: 58
+    median_after: 52
+    Q1_before: 45.5
+    Q3_before: 151
+    Q1_after: 20.3
+    Q3_after: 69.5
+  comparison:
+    type: two_group
+    comparator:
+      label: manual pathway a year earlier site A
+  claim_id: PMC13667789.c10
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: new patients
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: VNC-supported period site B
+  direction: increase
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table S1
+    quote: By site, monthly new-patient volumes increased from 6.4 to 14.8 (131% increase from 32 total to 74) at site A,
+      12.4 to 16.9 (36% increase from 56 total to 76) at site B, and 16.7 to 27.3 (64% increase from 50 total to 82) at site
+      C.
+  notes: Descriptive counts in four and a half matched months per phase. Site B lost a referral source per S2.
+  reported_stats:
+    total_before: 56
+    total_after: 76
+  comparison:
+    type: two_group
+    comparator:
+      label: manual pathway a year earlier site B
+  claim_id: PMC13667789.c11
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: patients with invasive procedures
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: VNC-supported period site B
+  direction: increase
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table S1
+    quote: By site, the monthly number of patients with at least one procedure rose from 2.0 to 4.8 (140% increase from 10
+      total to 24) at site A, from 5.6 to 7.8 (40% increase from 25 total to 35) at site B, and from 8.7 to 13.7 at site C
+      (58% increase from 26 total to 41).
+  notes: Descriptive counts in four and a half matched months per phase. Site B lost a referral source per S2.
+  reported_stats:
+    total_before: 25
+    total_after: 35
+  comparison:
+    type: two_group
+    comparator:
+      label: manual pathway a year earlier site B
+  claim_id: PMC13667789.c12
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: confirmed lung cancers
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: VNC-supported period site B
+  direction: decrease
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table S1
+    quote: Site-level monthly cancer counts increased from 0.6 to 2.0 (233% increase from 3 total to 10) at site A, decreased
+      from 4.2 to 3.8 (11% decrease from 19 total to 17) at site B, and increased from 5.0 to 7.0 (40% increase from 15 total
+      to 21) at site C.
+  notes: Descriptive counts in four and a half matched months per phase. Site B lost a referral source per S2.
+  reported_stats:
+    total_before: 19
+    total_after: 17
+  comparison:
+    type: two_group
+    comparator:
+      label: manual pathway a year earlier site B
+  claim_id: PMC13667789.c13
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: early-stage cancers
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: VNC-supported period site B
+  direction: increase
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table S1
+    quote: Site-level early-stage counts with known stages increased from 1 to 8 at site A (700% increase), increased from
+      10 to 11 (10% increase) at site B, and 7-11 at site C (57% increase).
+  notes: Descriptive counts in four and a half matched months per phase. Site B lost a referral source per S2.
+  reported_stats:
+    total_before: 10
+    total_after: 11
+  comparison:
+    type: two_group
+    comparator:
+      label: manual pathway a year earlier site B
+  claim_id: PMC13667789.c14
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: CT to diagnosis in days
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: VNC-supported period site B
+  direction: increase
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 2, Supplementary Table S1
+    quote: Site-specific medians and IQRs are shown in the boxplots in Fig 2.
+  notes: Exact site IQRs from S1, concordant boxplots. B median higher, unlike A and C. No site-specific test reported.
+  reported_stats:
+    n_before: 19
+    n_after: 14
+    median_before: 46
+    median_after: 60
+    Q1_before: 33.5
+    Q3_before: 132
+    Q1_after: 44.8
+    Q3_after: 104.3
+  comparison:
+    type: two_group
+    comparator:
+      label: manual pathway a year earlier site B
+  claim_id: PMC13667789.c15
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: new patients
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: VNC-supported period site C
+  direction: increase
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table S1
+    quote: By site, monthly new-patient volumes increased from 6.4 to 14.8 (131% increase from 32 total to 74) at site A,
+      12.4 to 16.9 (36% increase from 56 total to 76) at site B, and 16.7 to 27.3 (64% increase from 50 total to 82) at site
+      C.
+  notes: Descriptive counts in three matched months per phase. Site context in S2.
+  reported_stats:
+    total_before: 50
+    total_after: 82
+  comparison:
+    type: two_group
+    comparator:
+      label: manual pathway a year earlier site C
+  claim_id: PMC13667789.c16
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: patients with invasive procedures
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: VNC-supported period site C
+  direction: increase
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table S1
+    quote: By site, the monthly number of patients with at least one procedure rose from 2.0 to 4.8 (140% increase from 10
+      total to 24) at site A, from 5.6 to 7.8 (40% increase from 25 total to 35) at site B, and from 8.7 to 13.7 at site C
+      (58% increase from 26 total to 41).
+  notes: Descriptive counts in three matched months per phase. Site context in S2.
+  reported_stats:
+    total_before: 26
+    total_after: 41
+  comparison:
+    type: two_group
+    comparator:
+      label: manual pathway a year earlier site C
+  claim_id: PMC13667789.c17
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: confirmed lung cancers
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: VNC-supported period site C
+  direction: increase
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table S1
+    quote: Site-level monthly cancer counts increased from 0.6 to 2.0 (233% increase from 3 total to 10) at site A, decreased
+      from 4.2 to 3.8 (11% decrease from 19 total to 17) at site B, and increased from 5.0 to 7.0 (40% increase from 15 total
+      to 21) at site C.
+  notes: Descriptive counts in three matched months per phase. Site context in S2.
+  reported_stats:
+    total_before: 15
+    total_after: 21
+  comparison:
+    type: two_group
+    comparator:
+      label: manual pathway a year earlier site C
+  claim_id: PMC13667789.c18
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: early-stage cancers
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: VNC-supported period site C
+  direction: increase
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table S1
+    quote: Site-level early-stage counts with known stages increased from 1 to 8 at site A (700% increase), increased from
+      10 to 11 (10% increase) at site B, and 7-11 at site C (57% increase).
+  notes: Descriptive counts in three matched months per phase. Site context in S2.
+  reported_stats:
+    total_before: 7
+    total_after: 11
+  comparison:
+    type: two_group
+    comparator:
+      label: manual pathway a year earlier site C
+  claim_id: PMC13667789.c19
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: CT to diagnosis in days
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: VNC-supported period site C
+  direction: decrease
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 2, Supplementary Table S1
+    quote: Site-specific medians and IQRs are shown in the boxplots in Fig 2.
+  notes: Exact site IQRs from S1, concordant boxplots. B median higher, unlike A and C. No site-specific test reported.
+  reported_stats:
+    n_before: 15
+    n_after: 21
+    median_before: 65
+    median_after: 52
+    Q1_before: 42.5
+    Q3_before: 202
+    Q1_after: 26
+    Q3_after: 105
+  comparison:
+    type: two_group
+    comparator:
+      label: manual pathway a year earlier site C
+  claim_id: PMC13667789.c20
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: CT to histologic diagnosis in days
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: VNC-supported period
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Among the cancer cases included in this time-to-diagnosis analysis, the median time from baseline CT to histologic
+      diagnosis was 58 days (IQR 33-158) before and 57 days (IQR 27-85) after implementation (Mann-Whitney U = 953.5, p =
+      0.26) (Table 2). The difference was not statistically significant, although the IQR narrowed from 125 to 58 days, indicating
+      more consistent diagnostic timelines after implementation.
+  notes: IQR 33–158 vs 27–85. Narrower spread descriptive only. B excluded three post cases from timing.
+  reported_stats:
+    p_value: 0.26
+    median_before: 58
+    median_after: 57
+    IQR_width_before: 125
+    IQR_width_after: 58
+    U: 953.5
+  comparison:
+    type: two_group
+    comparator:
+      label: manual pathway a year earlier
+  claim_id: PMC13667789.c21
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: CT to diagnosis in days including long intervals
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: VNC-supported period
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: text
+  locator:
+    section: Results
+    quote: Including the outlier cases with a time from baseline CT to diagnosis greater than two years yielded medians of
+      58 days (IQR 33-158) before and 60 days (IQR 32-116) after implementation, with the same qualitative conclusion of no
+      statistically significant difference and a narrower spread (from 125 to 84 days) after implementation.
+  notes: IQR 33–158 vs 32–116 with >730 days included. No exact sensitivity P stated.
+  reported_stats:
+    median_before: 58
+    median_after: 60
+    IQR_width_before: 125
+    IQR_width_after: 84
+  comparison:
+    type: two_group
+    comparator:
+      label: manual pathway a year earlier
+  claim_id: PMC13667789.c22
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: benign diagnosis among procedure patients
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: VNC-supported period
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: text
+  locator:
+    section: Results
+    quote: As an exploratory procedure-yield sensitivity analysis, the proportion of patients undergoing one or more invasive
+      procedures within the matched follow-up window whose final diagnosis was benign increased from 15/61 (24.6%) before
+      implementation to 35/100 (35.0%) after implementation; this difference was not statistically significant (Fisher's exact
+      p = 0.219).
+  notes: Fisher exact test. Each patient counted once.
+  reported_stats:
+    p_value: 0.219
+    benign_before: 15
+    benign_after: 35
+    total_before: 61
+    total_after: 100
+    pct_before: 24.6
+    pct_after: 35
+  comparison:
+    type: two_group
+    comparator:
+      label: manual pathway a year earlier
+  claim_id: PMC13667789.c23
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: invasive procedures per confirmed cancer
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: VNC-supported period
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: text
+  locator:
+    section: Results
+    quote: Total invasive procedures per confirmed cancer were 70/37 (1.89) before implementation and 109/48 (2.27) after
+      implementation; this difference was also not statistically significant (Poisson rate test p = 0.258).
+  notes: Poisson rate test using total procedures, including repeat procedures.
+  reported_stats:
+    p_value: 0.258
+    procedures_before: 70
+    procedures_after: 109
+    cancers_before: 37
+    cancers_after: 48
+    rate_before: 1.89
+    rate_after: 2.27
+  comparison:
+    type: two_group
+    comparator:
+      label: manual pathway a year earlier
+  claim_id: PMC13667789.c24
+  context_id: c1
+discrepancies:
+- discrepancy_id: PMC13667789.d01
+  kind: within_paper
+  statements:
+  - locator:
+      section: Materials and methods
+    quote: Defined retrospective enrollment periods for the "before" and "after" phases, and corresponding data access periods
+      for electronic medical record extraction at each study site.
+  - locator:
+      section: Materials and methods
+    quote: For the pre-implementation period, data were collected retrospectively, whereas for the post-implementation period,
+      data were collected prospectively as part of the VNC-supported workflow.
+  claim_ids:
+  - PMC13667789.c01
+- discrepancy_id: PMC13667789.d02
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: The median monthly number of patients increased from 9 (IQR 7-14) before implementation to 16 (IQR 13-21) after
+      implementation (Wilcoxon signed-rank statistic = 0.0, p = 0.0002), indicating a statistically significant 78% increase
+      (Table 2).
+  - locator:
+      section: Results
+    quote: '*Percentage change was derived from total counts, not from rounded monthly values.'
+  claim_ids:
+  - PMC13667789.c02
+- discrepancy_id: PMC13667789.d03
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: Results by site were directionally consistent with the primary analysis for clinic volumes, procedures, and time
+      to diagnosis, with some heterogeneity expected across settings (S1 Table).
+  - locator:
+      section: Results
+      figure_or_table: Supplementary Table S1
+    read_from_figure: true
+    quote: Site B median time 46 to 60 days versus overall 58 to 57.
+  claim_ids:
+  - PMC13667789.c15

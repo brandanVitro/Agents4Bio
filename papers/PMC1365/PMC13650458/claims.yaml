@@ -1,0 +1,586 @@
+schema_version: '0.4'
+paper_id: PMC13650458
+claims:
+- subject:
+    kind: measured_outcome
+    label: approached for interviews
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: pilot enrollees
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3
+    quote: Research staff approached 60 participants for semistructured interviews upon meeting one of the eligibility criteria,
+      representing 63.8% (60/94) of those enrolled in the SyMPLER pilot study.
+  notes: 34 high and 26 low engagement approached. Figure 3 describes 13 and 16 nonparticipants respectively. Low group reason
+    counts sum to 17, potentially overlapping.
+  reported_stats:
+    numerator: 60
+    denominator: 94
+    percent: 63.8
+  claim_id: PMC13650458.c01
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: interview participation
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: SyMPLER interviewees
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3
+    quote: Of the 31 who consented to interviews, 21 participants had high engagement with the study app, whereas 10 participants
+      had low engagement prior to being interviewed. Individual interviews lasted a median of 19 (IQR 14.9-24.5; range 2-36)
+      minutes.
+  notes: Group classification concerns initial three months, not long-term adherence.
+  reported_stats:
+    high: 21
+    low: 10
+    median_minutes: 19
+    Q1: 14.9
+    Q3: 24.5
+  claim_id: PMC13650458.c02
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: demographic composition
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: SyMPLER interviewees
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Most interviewees were female (21/31, 67.7%), White (29/31, 93.5%), married (24/31, 77.4%), and had private health
+      insurance (21/31, 67.7%; Table 1).
+  notes: 31 total. Private coverage includes two with Medicare plus private.
+  reported_stats:
+    female: 21
+    White: 29
+    married: 24
+    private_insurance: 21
+  claim_id: PMC13650458.c03
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: age
+    id: EFO:0000246
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: high engagement interviewees
+  direction: decrease
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: 'Compared to the low-engagement group, participants in the high-engagement group tended to be younger (median age:
+      60 years vs 64 years, IQR 51-67 years vs IQR 58-70 years), have a college degree (8/21, 38.1% vs 1/10, 10% of group),
+      live farther from the thoracic oncology clinic (median distance: 68 miles vs 19.4 miles, IQR 37.2-95.9 miles vs IQR
+      11.3-52.4 miles), and have metastatic disease at study enrollment (stage 4/extensive: 16/21, 76.2% vs 2/10, 20%).'
+  notes: Median years, IQR 51–67 vs 58–70. Descriptive sample imbalance. Study not powered for differences.
+  reported_stats:
+    high: 60
+    low: 64
+  comparison:
+    type: two_group
+    comparator:
+      label: low engagement interviewees
+  claim_id: PMC13650458.c04
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: college degree percent
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: high engagement interviewees
+  direction: increase
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: 'Compared to the low-engagement group, participants in the high-engagement group tended to be younger (median age:
+      60 years vs 64 years, IQR 51-67 years vs IQR 58-70 years), have a college degree (8/21, 38.1% vs 1/10, 10% of group),
+      live farther from the thoracic oncology clinic (median distance: 68 miles vs 19.4 miles, IQR 37.2-95.9 miles vs IQR
+      11.3-52.4 miles), and have metastatic disease at study enrollment (stage 4/extensive: 16/21, 76.2% vs 2/10, 20%).'
+  notes: 8/21 vs 1/10. Descriptive sample imbalance. Study not powered for differences.
+  reported_stats:
+    high: 38.1
+    low: 10
+  comparison:
+    type: two_group
+    comparator:
+      label: low engagement interviewees
+  claim_id: PMC13650458.c05
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: residential distance to clinic
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: high engagement interviewees
+  direction: increase
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: 'Compared to the low-engagement group, participants in the high-engagement group tended to be younger (median age:
+      60 years vs 64 years, IQR 51-67 years vs IQR 58-70 years), have a college degree (8/21, 38.1% vs 1/10, 10% of group),
+      live farther from the thoracic oncology clinic (median distance: 68 miles vs 19.4 miles, IQR 37.2-95.9 miles vs IQR
+      11.3-52.4 miles), and have metastatic disease at study enrollment (stage 4/extensive: 16/21, 76.2% vs 2/10, 20%).'
+  notes: Median miles. IQR 37.2–95.9 vs 11.3–52.4. Descriptive sample imbalance. Study not powered for differences.
+  reported_stats:
+    high: 68
+    low: 19.35
+  comparison:
+    type: two_group
+    comparator:
+      label: low engagement interviewees
+  claim_id: PMC13650458.c06
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: stage IV or extensive disease percentage
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: high engagement interviewees
+  direction: increase
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: 'Compared to the low-engagement group, participants in the high-engagement group tended to be younger (median age:
+      60 years vs 64 years, IQR 51-67 years vs IQR 58-70 years), have a college degree (8/21, 38.1% vs 1/10, 10% of group),
+      live farther from the thoracic oncology clinic (median distance: 68 miles vs 19.4 miles, IQR 37.2-95.9 miles vs IQR
+      11.3-52.4 miles), and have metastatic disease at study enrollment (stage 4/extensive: 16/21, 76.2% vs 2/10, 20%).'
+  notes: 16/21 vs 2/10. High group includes two extensive small-cell cancers. Descriptive sample imbalance. Study not powered
+    for differences.
+  reported_stats:
+    high: 76.2
+    low: 20
+  comparison:
+    type: two_group
+    comparator:
+      label: low engagement interviewees
+  claim_id: PMC13650458.c07
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: at least one app use
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: SyMPLER interviewees
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: text
+  locator:
+    section: Results
+    quote: Twenty-six interviewees (83.9%) used the app at least once and were exposed to all components of the SyMPLER intervention.
+  notes: Only app users were exposed to all program components.
+  reported_stats:
+    numerator: 26
+    denominator: 31
+    percent: 83.9
+  claim_id: PMC13650458.c08
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: reported palliative care self-referral
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: SyMPLER interviewees
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: text
+  locator:
+    section: Results
+    quote: During interviews, 5 (16.1%) participants indicated they had self-referred to palliative care, and 4 (12.3%) noted
+      they had requested a callback from the oncology team via the study app.
+  notes: Three high and two low engagement participants according to the Results. Uptake low despite favorable views.
+  reported_stats:
+    numerator: 5
+    denominator: 31
+    percent: 16.1
+  claim_id: PMC13650458.c09
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: reported oncology callback request
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: SyMPLER interviewees
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: text
+  locator:
+    section: Results
+    quote: During interviews, 5 (16.1%) participants indicated they had self-referred to palliative care, and 4 (12.3%) noted
+      they had requested a callback from the oncology team via the study app.
+  notes: Retained count. Printed 12.3% does not reconcile with four of 31.
+  reported_stats:
+    numerator: 4
+    denominator: 31
+  claim_id: PMC13650458.c10
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: follow-up interview after later self-referral
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: SyMPLER interviewees
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: text
+  locator:
+    section: Results
+    quote: A total of 2 patients self-referred to palliative care after completing their initial interview, and both agreed
+      to complete a second interview about their experiences with palliative care self-referral through the app.
+  notes: Not added to initial interview totals.
+  reported_stats:
+    later_referrals: 2
+    second_interviews: 2
+  claim_id: PMC13650458.c11
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: willingness and perceived ability to report symptoms and self-refer
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: SyMPLER interviewees
+  direction: present
+  significance: not_tested
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Abstract
+    figure_or_table: Table 2
+    quote: In high and low engagement groups, participants voiced willingness and ability to report symptoms through the app
+      and self-refer to palliative care if needed for symptom management.
+  notes: Generally positive views in both groups, distinct from actual frequency of use. Interview theme without a frequency
+    estimate.
+  claim_id: PMC13650458.c12
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: forgetting to report symptoms
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: high engagement interviewees
+  direction: present
+  significance: not_tested
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: text
+  locator:
+    section: Abstract
+    quote: Feasibility barriers differed by group, with high-engagement participants noting forgetting to use the app for
+      symptom reporting, while low-engagement participants cited low symptom burden, technology concerns, and time constraints
+      as reasons for limited use of the SMP.
+  notes: Prominent barrier among high-engagement participants. Interview theme without a frequency estimate.
+  claim_id: PMC13650458.c13
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: few symptoms, technology concerns and time constraints
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: low engagement interviewees
+  direction: present
+  significance: not_tested
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Abstract
+    figure_or_table: Table 2
+    quote: Feasibility barriers differed by group, with high-engagement participants noting forgetting to use the app for
+      symptom reporting, while low-engagement participants cited low symptom burden, technology concerns, and time constraints
+      as reasons for limited use of the SMP.
+  notes: Perceived barriers. Neither digital literacy nor concurrent symptom burden was independently measured. Interview
+    theme without a frequency estimate.
+  claim_id: PMC13650458.c14
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: difficulty recalling introductory educational material
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: SyMPLER interviewees
+  direction: present
+  significance: not_tested
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Discussion
+    figure_or_table: Table 2
+    quote: First, person-level variables (eg, education level) may have contributed to a participant's ability to recall details
+      about the educational materials introducing palliative care at study enrollment.
+  notes: Both groups described recall problems. Some highly engaged participants reported better understanding, while some
+    associated palliative care with end of life. Interview theme without a frequency estimate.
+  claim_id: PMC13650458.c15
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: generally favorable views of weekly reminders
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: SyMPLER interviewees
+  direction: present
+  significance: not_tested
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Participants in both groups reported overall positive opinions about the weekly text reminders (component 2), with
+      some participants suggesting customization of the frequency, modality (eg, push notifications), and day/time when reminders
+      were sent.
+  notes: Some preferred flexibility. An example in Table 2 describes an emotional burden. Interview theme without a frequency
+    estimate.
+  claim_id: PMC13650458.c16
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: difficulty reporting symptoms via smartphone
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: low engagement interviewees
+  direction: present
+  significance: not_tested
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Discussion
+    figure_or_table: Table 2
+    quote: While nearly all patients screened for SyMPLER had smartphone access, low-engagement interviewees cited technological
+      barriers affecting their ability to report symptoms via the study app.
+  notes: Some found symptom reporting convenient, others described access or input problems despite ownership. Interview theme
+    without a frequency estimate.
+  claim_id: PMC13650458.c17
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: uncertainty about timing and purpose of palliative care
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: SyMPLER interviewees
+  direction: present
+  significance: not_tested
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Discussion
+    figure_or_table: Table 2
+    quote: While participants perceived that SyMPLER was helpful for providing direct access to palliative care, they also
+      voiced uncertainty about when and why to request help from a palliative care specialist, thereby limiting use of the
+      self-referral option.
+  notes: Access valued but tolerable symptoms, limited knowledge and associations with hospice could discourage uptake. Interview
+    theme without a frequency estimate.
+  claim_id: PMC13650458.c18
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: preference for telephone or patient portal contact
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: SyMPLER interviewees
+  direction: present
+  significance: not_tested
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Several participants voiced a preference for contacting their oncology team via telephone or patient portal (eg,
+      MyChart) connected to the EHR.
+  notes: Some preferred familiar channels despite accepting the callback option. Interview theme without a frequency estimate.
+  claim_id: PMC13650458.c19
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: desire for access to past symptom scores and trends
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: SyMPLER interviewees
+  direction: present
+  significance: not_tested
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Discussion
+    figure_or_table: Table 2
+    quote: Participants in this study offered suggestions, such as the ability to view past survey responses and visualize
+      trends in symptom scores, as potential strategies to overcome this paradox and improve long-term engagement with an
+      SMP.
+  notes: Interviewees also wanted room for free-text descriptions and refreshers on palliative care. Interview theme without
+    a frequency estimate.
+  claim_id: PMC13650458.c20
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: requests for tailored and follow-up reminders
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: SyMPLER interviewees
+  direction: present
+  significance: not_tested
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: To better integrate symptom reporting into their daily lives, participants requested further customization of the
+      frequency (eg, twice weekly or biweekly) and timing (eg, day of the week or time of day) of text reminders delivered
+      to their smartphones. Some participants also suggested that a follow-up reminder could be delivered a few days after
+      the weekly text if they forgot to report symptoms in the app.
+  notes: Timing and frequency should fit daily schedules according to participants. Interview theme without a frequency estimate.
+  claim_id: PMC13650458.c21
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: willingness to recommend the program
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: SyMPLER interviewees
+  direction: present
+  significance: not_tested
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: text
+  locator:
+    section: Results
+    quote: Most participants stated that they would recommend SyMPLER to other patients, although their reasons for recommending
+      the program differed by group.
+  notes: Most would recommend it. Authors contrast supporting research among low-engagement respondents with potential care
+    benefits among high-engagement respondents. Interview theme without a frequency estimate.
+  claim_id: PMC13650458.c22
+  context_id: c1
