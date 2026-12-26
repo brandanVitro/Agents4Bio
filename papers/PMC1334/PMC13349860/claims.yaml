@@ -1,0 +1,2493 @@
+schema_version: '0.4'
+paper_id: PMC13349860
+claims:
+- subject:
+    kind: measured_outcome
+    label: day 90 survey retention
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: multiple myeloma
+    id: MONDO:0009693
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplemental Figure 1
+    quote: The sample included 49 patients receiving ide-cel and 50 receiving cilta-cel. Three participants passed away, two
+      formally withdrew, and retention was high (n = 89, 93% of evaluable participants; n = 44 ide-cel; n = 45 cilta-cel).
+  backed_by:
+  - e01
+  notes: 89 evaluable responses (44 ide-cel, 45 cilta-cel), three deaths and two withdrawals. Flow chart excludes deaths from
+    percentages. Day 0, 7 and 14 counts are one lower per arm than in Tables S4–S5.
+  reported_stats:
+    participants: 89
+    evaluable_percent: 93
+    deaths: 3
+    withdrawals: 2
+  claim_id: PMC13349860.c01
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: ECOG performance status of at least two
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: nonparticipants
+  direction: increase
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplemental Table 1
+    quote: As shown in Supplemental Table 1, eligible patients who declined participation were more likely to have an ECOG
+      performance status ≥2 (23% vs. 9%, p = 0.01) and any high-risk cytogenetic abnormality (60% vs.
+  backed_by:
+  - e03
+  notes: Baseline selection, 62 versus 99. Cytogenetic data missing in 22 and five respectively. Nonparticipants include eight
+    without baseline surveys.
+  reported_stats:
+    nonparticipant_percent: 23
+    participant_percent: 9
+    p_value: 0.01
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: participants
+  claim_id: PMC13349860.c02
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: high-risk cytogenetics
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: nonparticipants
+  direction: increase
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplemental Table 1
+    quote: 9%, p = 0.01) and any high-risk cytogenetic abnormality (60% vs. 37%, p = 0.02), defined as the presence of del(17p),
+      t(4;14), and/or t(14;16) any time before CAR-T infusion.
+  backed_by:
+  - e03
+  notes: Baseline selection, 62 versus 99. Cytogenetic data missing in 22 and five respectively. Nonparticipants include eight
+    without baseline surveys.
+  reported_stats:
+    nonparticipant_percent: 60
+    participant_percent: 37
+    p_value: 0.02
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: participants
+  claim_id: PMC13349860.c03
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: deletion 17p
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: nonparticipants
+  direction: increase
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Supplemental Table 1
+  backed_by:
+  - e03
+  notes: Baseline selection, 62 versus 99. Cytogenetic data missing in 22 and five respectively. Nonparticipants include eight
+    without baseline surveys.
+  reported_stats:
+    nonparticipant_percent: 50
+    participant_percent: 23
+    p_value: 0.002
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: participants
+  claim_id: PMC13349860.c04
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: translocation t(4;14)
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: nonparticipants
+  direction: increase
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Supplemental Table 1
+  backed_by:
+  - e03
+  notes: Baseline selection, 62 versus 99. Cytogenetic data missing in 22 and five respectively. Nonparticipants include eight
+    without baseline surveys.
+  reported_stats:
+    nonparticipant_percent: 23
+    participant_percent: 9
+    p_value: 0.03
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: participants
+  claim_id: PMC13349860.c05
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: age
+    id: EFO:0000246
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: ide-cel
+  direction: increase
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplemental Table 2
+    quote: Ide-cel recipients were older than cilta-cel recipients (median 73 vs. 64 years, p < 0.001).
+  backed_by:
+  - e01
+  notes: Age imbalance may confound comparisons. No other overall demographic or clinical differences reported between products
+    at baseline.
+  reported_stats:
+    ide_median_years: 73
+    cilta_median_years: 64
+    p_value:
+      value: 0.001
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: cilta-cel
+  claim_id: PMC13349860.c06
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: hospitalization duration
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: ide-cel
+  direction: increase
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplemental Table 3
+    quote: Ide-cel recipients (vs. cilta-cel) had longer hospitalizations (median 9 vs. 5 days, p < 0.001) and lower prevalence
+      of non-ICANS neurotoxicity (0% vs.
+  backed_by:
+  - e01
+  notes: Days through day 90. Wilcoxon rank sum test.
+  reported_stats:
+    ide_median_days: 9
+    cilta_median_days: 5
+    p_value:
+      value: 0.001
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: cilta-cel
+  claim_id: PMC13349860.c07
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: non-ICANS neurotoxicity
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: ide-cel
+  direction: decrease
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplemental Table 3
+    quote: 5 days, p < 0.001) and lower prevalence of non-ICANS neurotoxicity (0% vs. 14%, p = 0.012).
+  backed_by:
+  - e01
+  notes: Through day 90. All seven cases were in the cilta-cel group, including one case of parkinsonism. Unadjusted product
+    comparison.
+  reported_stats:
+    ide_count: 0
+    cilta_count: 7
+    p_value: 0.012
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: cilta-cel
+  claim_id: PMC13349860.c08
+  context_id: ctx1
+- subject:
+    kind: other
+    label: other 90-day clinical and safety endpoints
+    description: Ide-cel vs cilta-cel counts and P values. Any CRS 43 vs 48 (.16), grade ≥2 CRS 8 vs 11 (.64), any ICANS 12
+      vs 7 (.29), grade ≥2 ICANS 7 vs 4 (.36), parkinsonism 0 vs 1 (>.99), infection 21 vs 27 (.36), severe cytopenia 43 vs
+      38 (.36), ≥PR 40 vs 47 (.07), ≥CR 27 vs 37 (.08).
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: ide-cel
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplemental Table 3
+    quote: There were no other differences in safety or clinical outcomes between groups. Overall, 19% of participants developed
+      grade ≥2 CRS, 11% developed grade ≥2 ICANS, and 88% had a partial response or better by D90.
+  backed_by:
+  - e01
+  notes: Unadjusted. Cytopenias at days 30 and 90, severe denominator unclear. Response is best achieved by day 90. Limited
+    power for rare outcomes.
+  reported_stats:
+    partial_response_or_better: 87
+    partial_response_or_better_percent: 88
+    complete_response_or_better: 64
+    crs_grade_2_or_higher: 19
+    icans_grade_2_or_higher: 11
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: cilta-cel
+  claim_id: PMC13349860.c09
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: PROMIS physical function
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: ide-cel
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplemental Table 5
+    quote: At baseline, average physical function scores indicated mild dysfunction for both groups (ide-cel M = 42.04, cilta-cel
+      M = 44.11). Average pain interference scores were in the mild range for ide-cel (M = 56.29) and within the normal range
+      for cilta-cel (M = 53.93). All other baseline PROs were within normal ranges, and there were no group differences.
+  backed_by:
+  - e01
+  notes: Baseline. Mild physical dysfunction in both arms by Figure 3 criteria. Methods ranges overlap.
+  reported_stats:
+    ide_mean: 42.04
+    cilta_mean: 44.11
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: cilta-cel
+  claim_id: PMC13349860.c10
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: PROMIS pain interference
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: ide-cel
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplemental Table 5
+    quote: Average pain interference scores were in the mild range for ide-cel (M = 56.29) and within the normal range for
+      cilta-cel (M = 53.93). All other baseline PROs were within normal ranges, and there were no group differences.
+  backed_by:
+  - e01
+  notes: Baseline. Mild pain interference for ide-cel only. Figure 2 starts mild at 55, Methods at 56.
+  reported_stats:
+    ide_mean: 56.29
+    cilta_mean: 53.93
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: cilta-cel
+  claim_id: PMC13349860.c11
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: pain measurement
+    id: EFO:0010639
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: ide-cel
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplemental Table 5
+    quote: All other baseline PROs were within normal ranges, and there were no group differences.
+  backed_by:
+  - e01
+  notes: Baseline. Baseline pain intensity flagged as clinically meaningful in both groups by Table S5 despite the general
+    normal-range statement.
+  reported_stats:
+    ide_mean: 3.53
+    cilta_mean: 3.02
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: cilta-cel
+  claim_id: PMC13349860.c12
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: FACT-G social well-being
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: age
+    id: EFO:0000246
+  direction: increase
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Age 0.22 (−0.11, 0.55) −0.04 (−0.14, 0.07) 0.14 (0.04, 0.24)* 0.04 (−0.04, 0.12) 0.08 (−0.06, 0.21)
+  backed_by:
+  - e02
+  notes: Covariate coefficient in the adjusted longitudinal model.
+  reported_stats:
+    read_from_figure: true
+    beta: 0.14
+    ci:
+      low: 0.04
+      high: 0.24
+      level: 95
+    stars: 1
+  comparison:
+    type: continuous
+    adjusted_for:
+    - label: race and ethnicity
+    - label: marital status
+    - label: ECOG performance status
+    - label: high-risk cytogenetics
+    - label: extramedullary disease
+    - label: high marrow burden
+    - label: prior anti-BCMA therapy
+    - label: treatment group
+    - label: time segments and treatment interactions
+  claim_id: PMC13349860.c13
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: FACT-G functional well-being
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: ECOG ≥2
+  direction: decrease
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Performance status ≥2 −9.82 (−19.14, −0.51) −1.34 (−4.29, 1.61) −1.35 (−4.20, 1.50) −1.96 (−4.18, 0.24) −5.19 (−9.04,
+      −1.34)*
+  backed_by:
+  - e02
+  notes: Covariate coefficient in the adjusted longitudinal model.
+  reported_stats:
+    read_from_figure: true
+    beta: -5.19
+    ci:
+      low: -9.04
+      high: -1.34
+      level: 95
+    stars: 1
+  comparison:
+    type: two_group
+    comparator:
+      label: ECOG 0–1
+    adjusted_for:
+    - label: age
+    - label: race and ethnicity
+    - label: marital status
+    - label: high-risk cytogenetics
+    - label: extramedullary disease
+    - label: high marrow burden
+    - label: prior anti-BCMA therapy
+    - label: treatment group
+    - label: time segments and treatment interactions
+  claim_id: PMC13349860.c14
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: depressive symptom measurement
+    id: EFO:0007006
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: ECOG ≥2
+  direction: increase
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Performance status ≥2 6.35 (0.28, 12.40) 5.88 (1.41, 10.37)* 3.63 (−1.39, 8.68) 5.94 (0.35, 11.54) 6.13 (−0.13,
+      12.41) 1.38 (−0.19, 2.95)
+  backed_by:
+  - e02
+  notes: Covariate coefficient in the adjusted longitudinal model.
+  reported_stats:
+    read_from_figure: true
+    beta: 5.88
+    ci:
+      low: 1.41
+      high: 10.37
+      level: 95
+    stars: 1
+  comparison:
+    type: two_group
+    comparator:
+      label: ECOG 0–1
+    adjusted_for:
+    - label: age
+    - label: race and ethnicity
+    - label: marital status
+    - label: high-risk cytogenetics
+    - label: extramedullary disease
+    - label: high marrow burden
+    - label: prior anti-BCMA therapy
+    - label: treatment group
+    - label: time segments and treatment interactions
+  claim_id: PMC13349860.c15
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: depressive symptom measurement
+    id: EFO:0007006
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: prior anti-BCMA therapy
+  direction: increase
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Prior anti-BCMA therapy 1.88 (−4.62, 8.35) 5.55 (0.72, 10.38)* 4.71 (−0.72, 10.14) −1.84 (−7.87, 4.21) 2.60 (−4.18,
+      9.35) 0.27 (−1.42, 1.96)
+  backed_by:
+  - e02
+  notes: Covariate coefficient in the adjusted longitudinal model.
+  reported_stats:
+    read_from_figure: true
+    beta: 5.55
+    ci:
+      low: 0.72
+      high: 10.38
+      level: 95
+    stars: 1
+  comparison:
+    type: two_group
+    comparator:
+      label: no prior anti-BCMA therapy
+    adjusted_for:
+    - label: age
+    - label: race and ethnicity
+    - label: marital status
+    - label: ECOG performance status
+    - label: high-risk cytogenetics
+    - label: extramedullary disease
+    - label: high marrow burden
+    - label: treatment group
+    - label: time segments and treatment interactions
+  claim_id: PMC13349860.c16
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: health related quality of life measurement
+    id: EFO:0011014
+  predicate: negatively_associated_with
+  object:
+    kind: exposure
+    label: time in cilta-cel recipients
+  direction: decrease
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1a and Table 1
+    quote: 'In both treatment groups, many PROs significantly worsened pre-D7 and then significantly improved post-D7: overall
+      HRQOL (Fig. 1a), physical well-being (Fig.'
+  backed_by:
+  - e02
+  notes: Model slope for cilta-cel (reference), baseline through day 7. Authors report the same qualitative pattern for ide-cel.
+    Eight excluded from modeling. Selected single-center cohort with 90-day follow-up.
+  reported_stats:
+    read_from_figure: true
+    beta: -0.13
+    ci:
+      low: -0.24
+      high: -0.03
+      level: 95
+    stars: 1
+  comparison:
+    type: time_course
+    adjusted_for:
+    - label: age
+    - label: race and ethnicity
+    - label: marital status
+    - label: ECOG performance status
+    - label: high-risk cytogenetics
+    - label: extramedullary disease
+    - label: high marrow burden
+    - label: prior anti-BCMA therapy
+    - label: treatment group and interactions with time
+    time:
+      label: baseline through day 7
+  claim_id: PMC13349860.c17
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: health related quality of life measurement
+    id: EFO:0011014
+  predicate: positively_associated_with
+  object:
+    kind: exposure
+    label: time in cilta-cel recipients
+  direction: increase
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1a and Table 1
+    quote: 'In both treatment groups, many PROs significantly worsened pre-D7 and then significantly improved post-D7: overall
+      HRQOL (Fig. 1a), physical well-being (Fig.'
+  backed_by:
+  - e02
+  notes: Model slope for cilta-cel (reference), day 7 through day 90. Authors report the same qualitative pattern for ide-cel.
+    Eight excluded from modeling. Selected single-center cohort with 90-day follow-up.
+  reported_stats:
+    read_from_figure: true
+    beta: 0.1
+    ci:
+      low: 0.07
+      high: 0.13
+      level: 95
+    stars: 3
+  comparison:
+    type: time_course
+    adjusted_for:
+    - label: age
+    - label: race and ethnicity
+    - label: marital status
+    - label: ECOG performance status
+    - label: high-risk cytogenetics
+    - label: extramedullary disease
+    - label: high marrow burden
+    - label: prior anti-BCMA therapy
+    - label: treatment group and interactions with time
+    time:
+      label: day 7 through day 90
+  claim_id: PMC13349860.c18
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: FACT-G physical well-being
+  predicate: negatively_associated_with
+  object:
+    kind: exposure
+    label: time in cilta-cel recipients
+  direction: decrease
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1b and Table 1
+    quote: 1a), physical well-being (Fig. 1b), functional well-being (Fig.
+  backed_by:
+  - e02
+  notes: Model slope for cilta-cel (reference), baseline through day 7. Authors report the same qualitative pattern for ide-cel.
+  reported_stats:
+    read_from_figure: true
+    beta: -0.06
+    ci:
+      low: -0.11
+      high: -0.01
+      level: 95
+    stars: 1
+  comparison:
+    type: time_course
+    adjusted_for:
+    - label: age
+    - label: race and ethnicity
+    - label: marital status
+    - label: ECOG performance status
+    - label: high-risk cytogenetics
+    - label: extramedullary disease
+    - label: high marrow burden
+    - label: prior anti-BCMA therapy
+    - label: treatment group and interactions with time
+    time:
+      label: baseline through day 7
+  claim_id: PMC13349860.c19
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: FACT-G physical well-being
+  predicate: positively_associated_with
+  object:
+    kind: exposure
+    label: time in cilta-cel recipients
+  direction: increase
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1b and Table 1
+    quote: 1a), physical well-being (Fig. 1b), functional well-being (Fig.
+  backed_by:
+  - e02
+  notes: Model slope for cilta-cel (reference), day 7 through day 90. Authors report the same qualitative pattern for ide-cel.
+  reported_stats:
+    read_from_figure: true
+    beta: 0.05
+    ci:
+      low: 0.03
+      high: 0.06
+      level: 95
+    stars: 3
+  comparison:
+    type: time_course
+    adjusted_for:
+    - label: age
+    - label: race and ethnicity
+    - label: marital status
+    - label: ECOG performance status
+    - label: high-risk cytogenetics
+    - label: extramedullary disease
+    - label: high marrow burden
+    - label: prior anti-BCMA therapy
+    - label: treatment group and interactions with time
+    time:
+      label: day 7 through day 90
+  claim_id: PMC13349860.c20
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: FACT-G social well-being
+  predicate: negatively_associated_with
+  object:
+    kind: exposure
+    label: time in cilta-cel recipients
+  direction: decrease
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1c and Table 1
+    quote: Specifically, social well-being worsened pre-D7 among cilta-cel recipients (β = −0.04, p = 0.01) but did not change
+      pre-D7 for ide-cel (β = 0.01, p = 0.723) and did not change post-D7 for either group (Fig. 1c).
+  backed_by:
+  - e02
+  notes: Model slope for cilta-cel (reference), baseline through day 7. Specific to this product.
+  reported_stats:
+    read_from_figure: true
+    beta: -0.04
+    ci:
+      low: -0.07
+      high: -0.01
+      level: 95
+    stars: 1
+    p_value: 0.01
+  comparison:
+    type: time_course
+    adjusted_for:
+    - label: age
+    - label: race and ethnicity
+    - label: marital status
+    - label: ECOG performance status
+    - label: high-risk cytogenetics
+    - label: extramedullary disease
+    - label: high marrow burden
+    - label: prior anti-BCMA therapy
+    - label: treatment group and interactions with time
+    time:
+      label: baseline through day 7
+  claim_id: PMC13349860.c21
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: FACT-G social well-being
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: time in ide-cel recipients
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1c and Table 1
+    quote: Specifically, social well-being worsened pre-D7 among cilta-cel recipients (β = −0.04, p = 0.01) but did not change
+      pre-D7 for ide-cel (β = 0.01, p = 0.723) and did not change post-D7 for either group (Fig. 1c).
+  backed_by:
+  - e02
+  notes: Ide-cel slope, baseline through day 7.
+  reported_stats:
+    beta: 0.01
+    p_value: 0.723
+  comparison:
+    type: time_course
+    adjusted_for:
+    - label: age
+    - label: race and ethnicity
+    - label: marital status
+    - label: ECOG performance status
+    - label: high-risk cytogenetics
+    - label: extramedullary disease
+    - label: high marrow burden
+    - label: prior anti-BCMA therapy
+    - label: treatment group and interactions with time
+    time:
+      label: baseline through day 7
+  claim_id: PMC13349860.c22
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: early social well-being slope
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: ide-cel
+  direction: increase
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1c and Table 1
+    quote: Trajectories were significantly different between groups for social well-being pre-D7 (β = 0.05, p = 0.046) and
+      cognitive function post-D7 (β = −0.05, p = 0.004).
+  backed_by:
+  - e02
+  notes: Time by treatment interaction, baseline through day 7. Abstract reports the within-cilta P value instead. Multiple
+    testing and selection may affect inference. Replication and longer follow-up needed.
+  reported_stats:
+    read_from_figure: true
+    beta: 0.05
+    lower_bound_below: 0.01
+    upper_bound: 0.09
+    stars: 1
+    p_value: 0.046
+  comparison:
+    type: two_group
+    comparator:
+      label: cilta-cel
+    adjusted_for:
+    - label: age
+    - label: race and ethnicity
+    - label: marital status
+    - label: ECOG performance status
+    - label: high-risk cytogenetics
+    - label: extramedullary disease
+    - label: high marrow burden
+    - label: prior anti-BCMA therapy
+    - label: treatment and time main effects
+  claim_id: PMC13349860.c23
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: FACT-G social well-being
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: time in cilta-cel recipients
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1c and Table 1
+    quote: Specifically, social well-being worsened pre-D7 among cilta-cel recipients (β = −0.04, p = 0.01) but did not change
+      pre-D7 for ide-cel (β = 0.01, p = 0.723) and did not change post-D7 for either group (Fig. 1c).
+  backed_by:
+  - e02
+  notes: Model slope for cilta-cel (reference), day 7 through day 90. Authors report the same qualitative pattern for ide-cel.
+  reported_stats:
+    read_from_figure: true
+    beta: 0.01
+    lower_bound_below: 0.01
+    upper_bound: 0.02
+  comparison:
+    type: time_course
+    adjusted_for:
+    - label: age
+    - label: race and ethnicity
+    - label: marital status
+    - label: ECOG performance status
+    - label: high-risk cytogenetics
+    - label: extramedullary disease
+    - label: high marrow burden
+    - label: prior anti-BCMA therapy
+    - label: treatment group and interactions with time
+    time:
+      label: day 7 through day 90
+  claim_id: PMC13349860.c24
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: FACT-G emotional well-being
+  predicate: positively_associated_with
+  object:
+    kind: exposure
+    label: time in cilta-cel recipients
+  direction: increase
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1d and Table 1
+    quote: Emotional well-being improved pre-D7 and continued to improve post-D7 (slope change p = 0.10) (Fig. 1d).
+  backed_by:
+  - e02
+  notes: Model slope for cilta-cel (reference), baseline through day 7. Authors report the same qualitative pattern for ide-cel.
+    Slope change P = 0.10.
+  reported_stats:
+    read_from_figure: true
+    beta: 0.04
+    ci:
+      low: 0.01
+      high: 0.07
+      level: 95
+    stars: 2
+  comparison:
+    type: time_course
+    adjusted_for:
+    - label: age
+    - label: race and ethnicity
+    - label: marital status
+    - label: ECOG performance status
+    - label: high-risk cytogenetics
+    - label: extramedullary disease
+    - label: high marrow burden
+    - label: prior anti-BCMA therapy
+    - label: treatment group and interactions with time
+    time:
+      label: baseline through day 7
+  claim_id: PMC13349860.c25
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: FACT-G emotional well-being
+  predicate: positively_associated_with
+  object:
+    kind: exposure
+    label: time in cilta-cel recipients
+  direction: increase
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1d and Table 1
+    quote: Emotional well-being improved pre-D7 and continued to improve post-D7 (slope change p = 0.10) (Fig. 1d).
+  backed_by:
+  - e02
+  notes: Model slope for cilta-cel (reference), day 7 through day 90. Authors report the same qualitative pattern for ide-cel.
+    Slope change P = 0.10.
+  reported_stats:
+    read_from_figure: true
+    beta: 0.01
+    lower_bound_below: 0.01
+    upper_bound: 0.02
+    stars: 1
+  comparison:
+    type: time_course
+    adjusted_for:
+    - label: age
+    - label: race and ethnicity
+    - label: marital status
+    - label: ECOG performance status
+    - label: high-risk cytogenetics
+    - label: extramedullary disease
+    - label: high marrow burden
+    - label: prior anti-BCMA therapy
+    - label: treatment group and interactions with time
+    time:
+      label: day 7 through day 90
+  claim_id: PMC13349860.c26
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: FACT-G functional well-being
+  predicate: negatively_associated_with
+  object:
+    kind: exposure
+    label: time in cilta-cel recipients
+  direction: decrease
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1e and Table 1
+    quote: 1b), functional well-being (Fig. 1e), fatigue (Fig.
+  backed_by:
+  - e02
+  notes: Model slope for cilta-cel (reference), baseline through day 7. Authors report the same qualitative pattern for ide-cel.
+  reported_stats:
+    read_from_figure: true
+    beta: -0.07
+    ci:
+      low: -0.11
+      high: -0.02
+      level: 95
+    stars: 2
+  comparison:
+    type: time_course
+    adjusted_for:
+    - label: age
+    - label: race and ethnicity
+    - label: marital status
+    - label: ECOG performance status
+    - label: high-risk cytogenetics
+    - label: extramedullary disease
+    - label: high marrow burden
+    - label: prior anti-BCMA therapy
+    - label: treatment group and interactions with time
+    time:
+      label: baseline through day 7
+  claim_id: PMC13349860.c27
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: FACT-G functional well-being
+  predicate: positively_associated_with
+  object:
+    kind: exposure
+    label: time in cilta-cel recipients
+  direction: increase
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1e and Table 1
+    quote: 1b), functional well-being (Fig. 1e), fatigue (Fig.
+  backed_by:
+  - e02
+  notes: Model slope for cilta-cel (reference), day 7 through day 90. Authors report the same qualitative pattern for ide-cel.
+  reported_stats:
+    read_from_figure: true
+    beta: 0.04
+    ci:
+      low: 0.02
+      high: 0.05
+      level: 95
+    stars: 3
+  comparison:
+    type: time_course
+    adjusted_for:
+    - label: age
+    - label: race and ethnicity
+    - label: marital status
+    - label: ECOG performance status
+    - label: high-risk cytogenetics
+    - label: extramedullary disease
+    - label: high marrow burden
+    - label: prior anti-BCMA therapy
+    - label: treatment group and interactions with time
+    time:
+      label: day 7 through day 90
+  claim_id: PMC13349860.c28
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: PROMIS fatigue score
+  predicate: positively_associated_with
+  object:
+    kind: exposure
+    label: time in cilta-cel recipients
+  direction: increase
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2a and Table 2
+    quote: 1e), fatigue (Fig. 2a), physical function (Fig.
+  backed_by:
+  - e02
+  notes: Model slope for cilta-cel (reference), baseline through day 7. Authors report the same qualitative pattern for ide-cel.
+  reported_stats:
+    read_from_figure: true
+    beta: 0.18
+    ci:
+      low: 0.09
+      high: 0.26
+      level: 95
+    stars: 3
+  comparison:
+    type: time_course
+    adjusted_for:
+    - label: age
+    - label: race and ethnicity
+    - label: marital status
+    - label: ECOG performance status
+    - label: high-risk cytogenetics
+    - label: extramedullary disease
+    - label: high marrow burden
+    - label: prior anti-BCMA therapy
+    - label: treatment group and interactions with time
+    time:
+      label: baseline through day 7
+  claim_id: PMC13349860.c29
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: PROMIS fatigue score
+  predicate: negatively_associated_with
+  object:
+    kind: exposure
+    label: time in cilta-cel recipients
+  direction: decrease
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2a and Table 2
+    quote: 1e), fatigue (Fig. 2a), physical function (Fig.
+  backed_by:
+  - e02
+  notes: Model slope for cilta-cel (reference), day 7 through day 90. Authors report the same qualitative pattern for ide-cel.
+  reported_stats:
+    read_from_figure: true
+    beta: -0.1
+    ci:
+      low: -0.12
+      high: -0.07
+      level: 95
+    stars: 3
+  comparison:
+    type: time_course
+    adjusted_for:
+    - label: age
+    - label: race and ethnicity
+    - label: marital status
+    - label: ECOG performance status
+    - label: high-risk cytogenetics
+    - label: extramedullary disease
+    - label: high marrow burden
+    - label: prior anti-BCMA therapy
+    - label: treatment group and interactions with time
+    time:
+      label: day 7 through day 90
+  claim_id: PMC13349860.c30
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: depressive symptom measurement
+    id: EFO:0007006
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: time in cilta-cel recipients
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2b and Table 2
+    quote: Depression did not change pre- or post-D7 (Fig. 2b).
+  backed_by:
+  - e02
+  notes: Model slope for cilta-cel (reference), baseline through day 7. Authors report the same qualitative pattern for ide-cel.
+  reported_stats:
+    read_from_figure: true
+    beta: -0.03
+    ci:
+      low: -0.09
+      high: 0.03
+      level: 95
+  comparison:
+    type: time_course
+    adjusted_for:
+    - label: age
+    - label: race and ethnicity
+    - label: marital status
+    - label: ECOG performance status
+    - label: high-risk cytogenetics
+    - label: extramedullary disease
+    - label: high marrow burden
+    - label: prior anti-BCMA therapy
+    - label: treatment group and interactions with time
+    time:
+      label: baseline through day 7
+  claim_id: PMC13349860.c31
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: depressive symptom measurement
+    id: EFO:0007006
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: time in cilta-cel recipients
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2b and Table 2
+    quote: Depression did not change pre- or post-D7 (Fig. 2b).
+  backed_by:
+  - e02
+  notes: Model slope for cilta-cel (reference), day 7 through day 90. Authors report the same qualitative pattern for ide-cel.
+  reported_stats:
+    read_from_figure: true
+    beta: -0.02
+    lower_bound: -0.04
+    upper_bound_below: 0.01
+  comparison:
+    type: time_course
+    adjusted_for:
+    - label: age
+    - label: race and ethnicity
+    - label: marital status
+    - label: ECOG performance status
+    - label: high-risk cytogenetics
+    - label: extramedullary disease
+    - label: high marrow burden
+    - label: prior anti-BCMA therapy
+    - label: treatment group and interactions with time
+    time:
+      label: day 7 through day 90
+  claim_id: PMC13349860.c32
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: anxiety measurement
+    id: EFO:0009863
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: time in cilta-cel recipients
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2c and Table 2
+    quote: 'Several PROs did not change pre-D7 and then significantly improved post-D7: anxiety (Fig. 2c), sleep disturbance
+      (Fig.'
+  backed_by:
+  - e02
+  notes: Model slope for cilta-cel (reference), baseline through day 7. Authors report the same qualitative pattern for ide-cel.
+  reported_stats:
+    read_from_figure: true
+    beta: -0.04
+    ci:
+      low: -0.12
+      high: 0.03
+      level: 95
+  comparison:
+    type: time_course
+    adjusted_for:
+    - label: age
+    - label: race and ethnicity
+    - label: marital status
+    - label: ECOG performance status
+    - label: high-risk cytogenetics
+    - label: extramedullary disease
+    - label: high marrow burden
+    - label: prior anti-BCMA therapy
+    - label: treatment group and interactions with time
+    time:
+      label: baseline through day 7
+  claim_id: PMC13349860.c33
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: anxiety measurement
+    id: EFO:0009863
+  predicate: negatively_associated_with
+  object:
+    kind: exposure
+    label: time in cilta-cel recipients
+  direction: decrease
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2c and Table 2
+    quote: 'Several PROs did not change pre-D7 and then significantly improved post-D7: anxiety (Fig. 2c), sleep disturbance
+      (Fig.'
+  backed_by:
+  - e02
+  notes: Model slope for cilta-cel (reference), day 7 through day 90. Authors report the same qualitative pattern for ide-cel.
+  reported_stats:
+    read_from_figure: true
+    beta: -0.04
+    ci:
+      low: -0.07
+      high: -0.02
+      level: 95
+    stars: 3
+  comparison:
+    type: time_course
+    adjusted_for:
+    - label: age
+    - label: race and ethnicity
+    - label: marital status
+    - label: ECOG performance status
+    - label: high-risk cytogenetics
+    - label: extramedullary disease
+    - label: high marrow burden
+    - label: prior anti-BCMA therapy
+    - label: treatment group and interactions with time
+    time:
+      label: day 7 through day 90
+  claim_id: PMC13349860.c34
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: PROMIS sleep disturbance
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: time in cilta-cel recipients
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2d and Table 2
+    quote: 2c), sleep disturbance (Fig. 2d), pain interference (Fig.
+  backed_by:
+  - e02
+  notes: Model slope for cilta-cel (reference), baseline through day 7. Authors report the same qualitative pattern for ide-cel.
+  reported_stats:
+    read_from_figure: true
+    beta: 0.05
+    ci:
+      low: -0.02
+      high: 0.13
+      level: 95
+  comparison:
+    type: time_course
+    adjusted_for:
+    - label: age
+    - label: race and ethnicity
+    - label: marital status
+    - label: ECOG performance status
+    - label: high-risk cytogenetics
+    - label: extramedullary disease
+    - label: high marrow burden
+    - label: prior anti-BCMA therapy
+    - label: treatment group and interactions with time
+    time:
+      label: baseline through day 7
+  claim_id: PMC13349860.c35
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: PROMIS sleep disturbance
+  predicate: negatively_associated_with
+  object:
+    kind: exposure
+    label: time in cilta-cel recipients
+  direction: decrease
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2d and Table 2
+    quote: 2c), sleep disturbance (Fig. 2d), pain interference (Fig.
+  backed_by:
+  - e02
+  notes: Model slope for cilta-cel (reference), day 7 through day 90. Authors report the same qualitative pattern for ide-cel.
+  reported_stats:
+    read_from_figure: true
+    beta: -0.03
+    ci:
+      low: -0.05
+      high: -0.01
+      level: 95
+    stars: 1
+  comparison:
+    type: time_course
+    adjusted_for:
+    - label: age
+    - label: race and ethnicity
+    - label: marital status
+    - label: ECOG performance status
+    - label: high-risk cytogenetics
+    - label: extramedullary disease
+    - label: high marrow burden
+    - label: prior anti-BCMA therapy
+    - label: treatment group and interactions with time
+    time:
+      label: day 7 through day 90
+  claim_id: PMC13349860.c36
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: PROMIS pain interference
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: time in cilta-cel recipients
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2e and Table 2
+    quote: 2d), pain interference (Fig. 2e), and pain intensity (Fig.
+  backed_by:
+  - e02
+  notes: Model slope for cilta-cel (reference), baseline through day 7. Authors report the same qualitative pattern for ide-cel.
+  reported_stats:
+    read_from_figure: true
+    beta_below: 0.01
+    ci:
+      low: -0.09
+      high: 0.09
+      level: 95
+  comparison:
+    type: time_course
+    adjusted_for:
+    - label: age
+    - label: race and ethnicity
+    - label: marital status
+    - label: ECOG performance status
+    - label: high-risk cytogenetics
+    - label: extramedullary disease
+    - label: high marrow burden
+    - label: prior anti-BCMA therapy
+    - label: treatment group and interactions with time
+    time:
+      label: baseline through day 7
+  claim_id: PMC13349860.c37
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: PROMIS pain interference
+  predicate: negatively_associated_with
+  object:
+    kind: exposure
+    label: time in cilta-cel recipients
+  direction: decrease
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2e and Table 2
+    quote: 2d), pain interference (Fig. 2e), and pain intensity (Fig.
+  backed_by:
+  - e02
+  notes: Model slope for cilta-cel (reference), day 7 through day 90. Authors report the same qualitative pattern for ide-cel.
+  reported_stats:
+    read_from_figure: true
+    beta: -0.05
+    ci:
+      low: -0.07
+      high: -0.02
+      level: 95
+    stars: 2
+  comparison:
+    type: time_course
+    adjusted_for:
+    - label: age
+    - label: race and ethnicity
+    - label: marital status
+    - label: ECOG performance status
+    - label: high-risk cytogenetics
+    - label: extramedullary disease
+    - label: high marrow burden
+    - label: prior anti-BCMA therapy
+    - label: treatment group and interactions with time
+    time:
+      label: day 7 through day 90
+  claim_id: PMC13349860.c38
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: pain measurement
+    id: EFO:0010639
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: time in cilta-cel recipients
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2f and Table 2
+    quote: 2e), and pain intensity (Fig. 2f).
+  backed_by:
+  - e02
+  notes: Model slope for cilta-cel (reference), baseline through day 7. Authors report the same qualitative pattern for ide-cel.
+    PROMIS pain intensity.
+  reported_stats:
+    read_from_figure: true
+    beta_below: 0.01
+    ci:
+      low: -0.02
+      high: 0.02
+      level: 95
+  comparison:
+    type: time_course
+    adjusted_for:
+    - label: age
+    - label: race and ethnicity
+    - label: marital status
+    - label: ECOG performance status
+    - label: high-risk cytogenetics
+    - label: extramedullary disease
+    - label: high marrow burden
+    - label: prior anti-BCMA therapy
+    - label: treatment group and interactions with time
+    time:
+      label: baseline through day 7
+  claim_id: PMC13349860.c39
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: pain measurement
+    id: EFO:0010639
+  predicate: negatively_associated_with
+  object:
+    kind: exposure
+    label: time in cilta-cel recipients
+  direction: decrease
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2f and Table 2
+    quote: 2e), and pain intensity (Fig. 2f).
+  backed_by:
+  - e02
+  notes: Model slope for cilta-cel (reference), day 7 through day 90. Authors report the same qualitative pattern for ide-cel.
+    PROMIS pain intensity.
+  reported_stats:
+    read_from_figure: true
+    beta: -0.01
+    lower_bound: -0.02
+    upper_bound_below: 0.01
+    stars: 2
+  comparison:
+    type: time_course
+    adjusted_for:
+    - label: age
+    - label: race and ethnicity
+    - label: marital status
+    - label: ECOG performance status
+    - label: high-risk cytogenetics
+    - label: extramedullary disease
+    - label: high marrow burden
+    - label: prior anti-BCMA therapy
+    - label: treatment group and interactions with time
+    time:
+      label: day 7 through day 90
+  claim_id: PMC13349860.c40
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: PROMIS physical function
+  predicate: negatively_associated_with
+  object:
+    kind: exposure
+    label: time in cilta-cel recipients
+  direction: decrease
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3a and Table 3
+    quote: 2a), physical function (Fig. 3a), and social function (Fig.
+  backed_by:
+  - e02
+  notes: Model slope for cilta-cel (reference), baseline through day 7. Authors report the same qualitative pattern for ide-cel.
+  reported_stats:
+    read_from_figure: true
+    beta: -0.15
+    ci:
+      low: -0.23
+      high: -0.08
+      level: 95
+    stars: 3
+  comparison:
+    type: time_course
+    adjusted_for:
+    - label: age
+    - label: race and ethnicity
+    - label: marital status
+    - label: ECOG performance status
+    - label: high-risk cytogenetics
+    - label: extramedullary disease
+    - label: high marrow burden
+    - label: prior anti-BCMA therapy
+    - label: treatment group and interactions with time
+    time:
+      label: baseline through day 7
+  claim_id: PMC13349860.c41
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: PROMIS physical function
+  predicate: positively_associated_with
+  object:
+    kind: exposure
+    label: time in cilta-cel recipients
+  direction: increase
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3a and Table 3
+    quote: 2a), physical function (Fig. 3a), and social function (Fig.
+  backed_by:
+  - e02
+  notes: Model slope for cilta-cel (reference), day 7 through day 90. Authors report the same qualitative pattern for ide-cel.
+  reported_stats:
+    read_from_figure: true
+    beta: 0.06
+    ci:
+      low: 0.03
+      high: 0.08
+      level: 95
+    stars: 3
+  comparison:
+    type: time_course
+    adjusted_for:
+    - label: age
+    - label: race and ethnicity
+    - label: marital status
+    - label: ECOG performance status
+    - label: high-risk cytogenetics
+    - label: extramedullary disease
+    - label: high marrow burden
+    - label: prior anti-BCMA therapy
+    - label: treatment group and interactions with time
+    time:
+      label: day 7 through day 90
+  claim_id: PMC13349860.c42
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: PROMIS social function
+  predicate: negatively_associated_with
+  object:
+    kind: exposure
+    label: time in cilta-cel recipients
+  direction: decrease
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3b and Table 3
+    quote: 3a), and social function (Fig. 3b).
+  backed_by:
+  - e02
+  notes: Model slope for cilta-cel (reference), baseline through day 7. Authors report the same qualitative pattern for ide-cel.
+  reported_stats:
+    read_from_figure: true
+    beta: -0.15
+    ci:
+      low: -0.23
+      high: -0.07
+      level: 95
+    stars: 3
+  comparison:
+    type: time_course
+    adjusted_for:
+    - label: age
+    - label: race and ethnicity
+    - label: marital status
+    - label: ECOG performance status
+    - label: high-risk cytogenetics
+    - label: extramedullary disease
+    - label: high marrow burden
+    - label: prior anti-BCMA therapy
+    - label: treatment group and interactions with time
+    time:
+      label: baseline through day 7
+  claim_id: PMC13349860.c43
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: PROMIS social function
+  predicate: positively_associated_with
+  object:
+    kind: exposure
+    label: time in cilta-cel recipients
+  direction: increase
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3b and Table 3
+    quote: 3a), and social function (Fig. 3b).
+  backed_by:
+  - e02
+  notes: Model slope for cilta-cel (reference), day 7 through day 90. Authors report the same qualitative pattern for ide-cel.
+  reported_stats:
+    read_from_figure: true
+    beta: 0.05
+    ci:
+      low: 0.03
+      high: 0.07
+      level: 95
+    stars: 3
+  comparison:
+    type: time_course
+    adjusted_for:
+    - label: age
+    - label: race and ethnicity
+    - label: marital status
+    - label: ECOG performance status
+    - label: high-risk cytogenetics
+    - label: extramedullary disease
+    - label: high marrow burden
+    - label: prior anti-BCMA therapy
+    - label: treatment group and interactions with time
+    time:
+      label: day 7 through day 90
+  claim_id: PMC13349860.c44
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: cognitive function measurement
+    id: EFO:0008354
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: time in cilta-cel recipients
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3c and Table 3
+    quote: Cognitive function did not change for either group pre-D7 but significantly improved post-D7 for cilta-cel (β =
+      0.04, p = 0.001) and did not change post-D7 for ide-cel (β = −0.01, p = 0.379) (Fig. 3c).
+  backed_by:
+  - e02
+  notes: Model slope for cilta-cel (reference), baseline through day 7. Authors report the same qualitative pattern for ide-cel.
+  reported_stats:
+    read_from_figure: true
+    beta: -0.02
+    ci:
+      low: -0.1
+      high: 0.06
+      level: 95
+  comparison:
+    type: time_course
+    adjusted_for:
+    - label: age
+    - label: race and ethnicity
+    - label: marital status
+    - label: ECOG performance status
+    - label: high-risk cytogenetics
+    - label: extramedullary disease
+    - label: high marrow burden
+    - label: prior anti-BCMA therapy
+    - label: treatment group and interactions with time
+    time:
+      label: baseline through day 7
+  claim_id: PMC13349860.c45
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: cognitive function measurement
+    id: EFO:0008354
+  predicate: positively_associated_with
+  object:
+    kind: exposure
+    label: time in cilta-cel recipients
+  direction: increase
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3c and Table 3
+    quote: Cognitive function did not change for either group pre-D7 but significantly improved post-D7 for cilta-cel (β =
+      0.04, p = 0.001) and did not change post-D7 for ide-cel (β = −0.01, p = 0.379) (Fig. 3c).
+  backed_by:
+  - e02
+  notes: Model slope for cilta-cel (reference), day 7 through day 90. Specific to this product.
+  reported_stats:
+    read_from_figure: true
+    beta: 0.04
+    ci:
+      low: 0.02
+      high: 0.07
+      level: 95
+    stars: 2
+    p_value: 0.001
+  comparison:
+    type: time_course
+    adjusted_for:
+    - label: age
+    - label: race and ethnicity
+    - label: marital status
+    - label: ECOG performance status
+    - label: high-risk cytogenetics
+    - label: extramedullary disease
+    - label: high marrow burden
+    - label: prior anti-BCMA therapy
+    - label: treatment group and interactions with time
+    time:
+      label: day 7 through day 90
+  claim_id: PMC13349860.c46
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: cognitive function measurement
+    id: EFO:0008354
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: time in ide-cel recipients
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3c and Table 3
+    quote: Cognitive function did not change for either group pre-D7 but significantly improved post-D7 for cilta-cel (β =
+      0.04, p = 0.001) and did not change post-D7 for ide-cel (β = −0.01, p = 0.379) (Fig. 3c).
+  backed_by:
+  - e02
+  notes: Ide-cel slope, day 7 through day 90.
+  reported_stats:
+    beta: -0.01
+    p_value: 0.379
+  comparison:
+    type: time_course
+    adjusted_for:
+    - label: age
+    - label: race and ethnicity
+    - label: marital status
+    - label: ECOG performance status
+    - label: high-risk cytogenetics
+    - label: extramedullary disease
+    - label: high marrow burden
+    - label: prior anti-BCMA therapy
+    - label: treatment group and interactions with time
+    time:
+      label: day 7 through day 90
+  claim_id: PMC13349860.c47
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: late cognitive function slope
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: ide-cel
+  direction: decrease
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3c and Table 3
+    quote: Trajectories were significantly different between groups for social well-being pre-D7 (β = 0.05, p = 0.046) and
+      cognitive function post-D7 (β = −0.05, p = 0.004).
+  backed_by:
+  - e02
+  notes: Time by treatment interaction, day 7 through day 90. Abstract reports the within-cilta P value instead. Multiple
+    testing and selection may affect inference. Replication and longer follow-up needed.
+  reported_stats:
+    read_from_figure: true
+    beta: -0.05
+    ci:
+      low: -0.09
+      high: -0.02
+      level: 95
+    stars: 2
+    p_value: 0.004
+  comparison:
+    type: two_group
+    comparator:
+      label: cilta-cel
+    adjusted_for:
+    - label: age
+    - label: race and ethnicity
+    - label: marital status
+    - label: ECOG performance status
+    - label: high-risk cytogenetics
+    - label: extramedullary disease
+    - label: high marrow burden
+    - label: prior anti-BCMA therapy
+    - label: treatment and time main effects
+  claim_id: PMC13349860.c48
+  context_id: ctx1
+- subject:
+    kind: other
+    label: other product by time comparisons
+    description: Overall FACT-G, physical, emotional and functional well-being, fatigue, depression, anxiety, sleep, pain
+      intensity, pain interference, physical and social function. Early social well-being and late cognition are exceptions.
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: ide-cel
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: qualitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Discussion
+    figure_or_table: Figures 1–3
+    quote: For most PROs, ide-cel and cilta-cel showed similar trajectories, with PROs initially worsening or stable pre-D7
+      and then improving post-D7. Differences between ide-cel and cilta-cel emerged for social well-being and cognitive function.
+      Most PROs initially worsened or were stable during the acute CAR-T treatment period (pre-D7) and significantly improved
+      to baseline levels or better during the post-treatment recovery period (post-D7), with no differences by treatment.
+  backed_by:
+  - e02
+  notes: Overall comparison of trajectories as summarized by authors. Does not imply equivalence of products.
+  comparison:
+    type: two_group
+    comparator:
+      label: cilta-cel
+    adjusted_for:
+    - label: age
+    - label: race and ethnicity
+    - label: marital status
+    - label: ECOG performance status
+    - label: high-risk cytogenetics
+    - label: extramedullary disease
+    - label: high marrow burden
+    - label: prior anti-BCMA therapy
+    - label: time
+  claim_id: PMC13349860.c49
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: health related quality of life measurement
+    id: EFO:0011014
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: day 90 after CAR-T infusion
+  direction: increase
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplemental Figure 2 and Supplemental Table 4
+    quote: Several PROs significantly improved from baseline to D90, including overall HRQOL (Cohen's d = 0.30 small-to-medium),
+      physical well-being (Cohen's d = 0.37 small-to-medium), emotional well-being (Cohen's d = 0.50 medium), depression (Cohen's
+      d = −0.23 small), anxiety (Cohen's d = −0.32 small-to-medium), pain interference (Cohen's d = −0.44 small-to-medium),
+      and pain intensity (Cohen's d = −0.43 small-to-medium).
+  backed_by:
+  - e01
+  notes: Both products pooled. Paired t test, CI for unadjusted Cohen d. Unadjusted ide-cel and cilta-cel means at baseline,
+    day 7 and day 90 were 79.31 and 81.01, 73.79 and 73.24, then 83.28 and 85.11.
+  reported_stats:
+    pairs: 88
+    t: 2.86
+    p_value: 0.005
+    cohens_d: 0.3
+    ci:
+      low: 0.09
+      high: 0.52
+      level: 95
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: baseline before lymphodepletion
+  claim_id: PMC13349860.c50
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: FACT-G physical well-being
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: day 90 after CAR-T infusion
+  direction: increase
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplemental Figure 2 and Supplemental Table 4
+    quote: Several PROs significantly improved from baseline to D90, including overall HRQOL (Cohen's d = 0.30 small-to-medium),
+      physical well-being (Cohen's d = 0.37 small-to-medium), emotional well-being (Cohen's d = 0.50 medium), depression (Cohen's
+      d = −0.23 small), anxiety (Cohen's d = −0.32 small-to-medium), pain interference (Cohen's d = −0.44 small-to-medium),
+      and pain intensity (Cohen's d = −0.43 small-to-medium).
+  backed_by:
+  - e01
+  notes: Both products pooled. Paired t test, CI for unadjusted Cohen d. Day 7 raw means 17.62 and 16.71 were clinically low.
+  reported_stats:
+    pairs: 89
+    t: 3.45
+    p_value:
+      value: 0.001
+      relation: below
+    cohens_d: 0.37
+    ci:
+      low: 0.15
+      high: 0.58
+      level: 95
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: baseline before lymphodepletion
+  claim_id: PMC13349860.c51
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: FACT-G emotional well-being
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: day 90 after CAR-T infusion
+  direction: increase
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplemental Figure 2
+    quote: Several PROs significantly improved from baseline to D90, including overall HRQOL (Cohen's d = 0.30 small-to-medium),
+      physical well-being (Cohen's d = 0.37 small-to-medium), emotional well-being (Cohen's d = 0.50 medium), depression (Cohen's
+      d = −0.23 small), anxiety (Cohen's d = −0.32 small-to-medium), pain interference (Cohen's d = −0.44 small-to-medium),
+      and pain intensity (Cohen's d = −0.43 small-to-medium).
+  backed_by:
+  - e01
+  notes: Both products pooled. Paired t test, CI for unadjusted Cohen d.
+  reported_stats:
+    pairs: 88
+    t: 4.68
+    p_value:
+      value: 0.001
+      relation: below
+    cohens_d: 0.5
+    ci:
+      low: 0.28
+      high: 0.72
+      level: 95
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: baseline before lymphodepletion
+  claim_id: PMC13349860.c52
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: PROMIS fatigue score
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: day 90 after CAR-T infusion
+  direction: decrease
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplemental Figure 2
+    quote: Change in fatigue from baseline to D90 indicated potential improvement (Cohen's d = −0.21, small).
+  backed_by:
+  - e01
+  notes: Both products pooled. Paired t test, CI for unadjusted Cohen d. Authors note possible improvement despite P above
+    0.05.
+  reported_stats:
+    pairs: 87
+    t: -1.95
+    p_value: 0.055
+    cohens_d: -0.21
+    ci:
+      low: -0.42
+      high: 0
+      level: 95
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: baseline before lymphodepletion
+  claim_id: PMC13349860.c53
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: depressive symptom measurement
+    id: EFO:0007006
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: day 90 after CAR-T infusion
+  direction: decrease
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplemental Figure 2
+    quote: Several PROs significantly improved from baseline to D90, including overall HRQOL (Cohen's d = 0.30 small-to-medium),
+      physical well-being (Cohen's d = 0.37 small-to-medium), emotional well-being (Cohen's d = 0.50 medium), depression (Cohen's
+      d = −0.23 small), anxiety (Cohen's d = −0.32 small-to-medium), pain interference (Cohen's d = −0.44 small-to-medium),
+      and pain intensity (Cohen's d = −0.43 small-to-medium).
+  backed_by:
+  - e01
+  notes: Both products pooled. Paired t test, CI for unadjusted Cohen d. Distinct from the adjusted piecewise analysis.
+  reported_stats:
+    pairs: 87
+    t: -2.1
+    p_value: 0.039
+    cohens_d: -0.23
+    ci:
+      low: -0.44
+      high: -0.01
+      level: 95
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: baseline before lymphodepletion
+  claim_id: PMC13349860.c54
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: anxiety measurement
+    id: EFO:0009863
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: day 90 after CAR-T infusion
+  direction: decrease
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplemental Figure 2
+    quote: Several PROs significantly improved from baseline to D90, including overall HRQOL (Cohen's d = 0.30 small-to-medium),
+      physical well-being (Cohen's d = 0.37 small-to-medium), emotional well-being (Cohen's d = 0.50 medium), depression (Cohen's
+      d = −0.23 small), anxiety (Cohen's d = −0.32 small-to-medium), pain interference (Cohen's d = −0.44 small-to-medium),
+      and pain intensity (Cohen's d = −0.43 small-to-medium).
+  backed_by:
+  - e01
+  notes: Both products pooled. Paired t test, CI for unadjusted Cohen d.
+  reported_stats:
+    pairs: 87
+    t: -3
+    p_value: 0.003
+    cohens_d: -0.32
+    ci:
+      low: -0.54
+      high: -0.11
+      level: 95
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: baseline before lymphodepletion
+  claim_id: PMC13349860.c55
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: PROMIS pain interference
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: day 90 after CAR-T infusion
+  direction: decrease
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplemental Figure 2
+    quote: Several PROs significantly improved from baseline to D90, including overall HRQOL (Cohen's d = 0.30 small-to-medium),
+      physical well-being (Cohen's d = 0.37 small-to-medium), emotional well-being (Cohen's d = 0.50 medium), depression (Cohen's
+      d = −0.23 small), anxiety (Cohen's d = −0.32 small-to-medium), pain interference (Cohen's d = −0.44 small-to-medium),
+      and pain intensity (Cohen's d = −0.43 small-to-medium).
+  backed_by:
+  - e01
+  notes: Both products pooled. Paired t test, CI for unadjusted Cohen d.
+  reported_stats:
+    pairs: 86
+    t: -4.1
+    p_value:
+      value: 0.001
+      relation: below
+    cohens_d: -0.44
+    ci:
+      low: -0.66
+      high: -0.22
+      level: 95
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: baseline before lymphodepletion
+  claim_id: PMC13349860.c56
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: pain measurement
+    id: EFO:0010639
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: day 90 after CAR-T infusion
+  direction: decrease
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplemental Figure 2
+    quote: Several PROs significantly improved from baseline to D90, including overall HRQOL (Cohen's d = 0.30 small-to-medium),
+      physical well-being (Cohen's d = 0.37 small-to-medium), emotional well-being (Cohen's d = 0.50 medium), depression (Cohen's
+      d = −0.23 small), anxiety (Cohen's d = −0.32 small-to-medium), pain interference (Cohen's d = −0.44 small-to-medium),
+      and pain intensity (Cohen's d = −0.43 small-to-medium).
+  backed_by:
+  - e01
+  notes: Both products pooled. Paired t test, CI for unadjusted Cohen d. PROMIS pain intensity.
+  reported_stats:
+    pairs: 89
+    t: -4.04
+    p_value:
+      value: 0.001
+      relation: below
+    cohens_d: -0.43
+    ci:
+      low: -0.65
+      high: -0.21
+      level: 95
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: baseline before lymphodepletion
+  claim_id: PMC13349860.c57
+  context_id: ctx1
+- subject:
+    kind: other
+    label: other paired PRO changes
+    description: Cohen d and paired P. Social well-being −0.04 (.704), functional well-being −0.00 (.995), sleep disturbance
+      −0.12 (.264), physical function 0.01 (.895), social function 0.01 (.917), cognitive function −0.03 (.795).
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: day 90 after CAR-T infusion
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplemental Figure 2
+    quote: No other average PRO scores were significantly different from baseline to D90, indicating maintenance or return
+      to baseline values.
+  backed_by:
+  - e01
+  notes: Both products pooled. Discussion describes improved physical function. The paired estimate is very close to zero.
+    Its post-day-7 model slope addresses a different question.
+  reported_stats:
+    social_wellbeing_pairs: 89
+    functional_wellbeing_pairs: 89
+    sleep_pairs: 87
+    physical_function_pairs: 82
+    social_function_pairs: 89
+    cognitive_function_pairs: 88
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: baseline before lymphodepletion
+  claim_id: PMC13349860.c58
+  context_id: ctx1
+- subject:
+    kind: pathway_or_process
+    label: inflammatory response
+    id: GO:0006954
+  predicate: associated_with
+  object:
+    kind: measured_outcome
+    label: cognitive function measurement
+    id: EFO:0008354
+  direction: not_stated
+  asserted_strength: associational
+  claim_type: open_question
+  author_certainty: speculated
+  backed_by:
+  - e02
+  rests_on: text
+  locator:
+    section: Discussion
+    quote: Treatment-related inflammation is often implicated when assessing cognitive impairment in cancer and is particularly
+      relevant for CAR-T, given the "inflammatory storm" observed post-treatment [43]. Future studies examining how CAR-T
+      affects cognitive function should consider the role of inflammation and how it changes throughout treatment as a potential
+      explanatory mechanism. Examining sub-types of cognitive function (e.g., processing speed, memory) and how they are affected
+      could offer additional insights into potential mechanisms.
+  notes: Might changes in inflammation help explain cognitive trajectories during CAR-T treatment?
+  claim_id: PMC13349860.c59
+  context_id: ctx1
+discrepancies:
+- discrepancy_id: d01
+  kind: within_paper
+  claim_ids:
+  - PMC13349860.c10
+  statements:
+  - locator:
+      section: Methods
+    quote: Lower scores are worse for physical, social, and cognitive function (<30 severe, 30-49 moderate, 40-44 mild) [32].
+  - locator:
+      section: Results
+    quote: Lower scores are worse (≤30 severe, 31-40 moderate, 41-45 mild dysfunction).
+- discrepancy_id: d02
+  kind: within_paper
+  claim_ids:
+  - PMC13349860.c11
+  statements:
+  - locator:
+      section: Methods
+    quote: Higher scores are worse for fatigue, depression, anxiety, sleep disturbance, pain interference, (56-60 mild, 61-70
+      moderate, >70 severe) [32], and pain intensity (1-2 mild, 3-5 moderate, ≥6 severe) [33].
+  - locator:
+      section: Results
+    quote: Higher scores are worse for fatigue, depression, anxiety, sleep disturbance, pain interference (55-59 mild, 60-69
+      moderate, ≥70 severe), and pain intensity (1-2 mild, 3-5 moderate, ≥6 severe).
+- discrepancy_id: d03
+  kind: within_paper
+  claim_ids:
+  - PMC13349860.c12
+  statements:
+  - locator:
+      section: Results
+    quote: All other baseline PROs were within normal ranges, and there were no group differences.
+  - locator:
+      section: Supplementary material
+      figure_or_table: Supplemental Table 5
+    read_from_figure: true
+    quote: Both baseline pain intensity means carry a clinical severity marker.
+- discrepancy_id: d04
+  kind: within_paper
+  claim_ids:
+  - PMC13349860.c23
+  statements:
+  - locator:
+      section: Abstract
+    quote: There were differences between groups in the trajectories of social well-being pre-D7 (p = 0.01) and cognitive
+      function post-D7 (p = 0.001).
+  - locator:
+      section: Results
+    quote: Trajectories were significantly different between groups for social well-being pre-D7 (β = 0.05, p = 0.046) and
+      cognitive function post-D7 (β = −0.05, p = 0.004).
+- discrepancy_id: d05
+  kind: within_paper
+  claim_ids:
+  - PMC13349860.c48
+  statements:
+  - locator:
+      section: Abstract
+    quote: There were differences between groups in the trajectories of social well-being pre-D7 (p = 0.01) and cognitive
+      function post-D7 (p = 0.001).
+  - locator:
+      section: Results
+    quote: Trajectories were significantly different between groups for social well-being pre-D7 (β = 0.05, p = 0.046) and
+      cognitive function post-D7 (β = −0.05, p = 0.004).
+- discrepancy_id: d06
+  kind: within_paper
+  claim_ids:
+  - PMC13349860.c58
+  statements:
+  - locator:
+      section: Results
+    quote: No other average PRO scores were significantly different from baseline to D90, indicating maintenance or return
+      to baseline values.
+  - locator:
+      section: Discussion
+    quote: Emotional well-being showed the largest improvement from baseline to D90 (medium effect), with smaller improvements
+      noted for overall HRQOL, physical well-being, anxiety, pain interference, physical function, and depression.

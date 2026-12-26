@@ -1,0 +1,548 @@
+schema_version: '0.4'
+paper_id: PMC13300438
+claims:
+- subject:
+    kind: measured_outcome
+    label: participation in digital symptom reporting study
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: multiple myeloma
+    id: MONDO:0009693
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: Between March 2022 and June 2023, 54 patients were invited to participate in the clinical trial evaluating home-based
+      daratumumab administration and digital symptom reporting. Of these, 30 patients (18 males and 12 females) with a median
+      age of 76 years (range 61-87) were included (see Table 1). The main reason for declining was reluctance toward treatment
+      relocation to primary care or home-based administration (n = 21), while three patients declined due to not owning a
+      smartphone.
+  backed_by:
+  - e01
+  notes: 21 declined because of care relocation and three lacked smartphones. Participation bundled both changes.
+  reported_stats:
+    numerator: 30
+    denominator: 54
+    relocation: 21
+    no_smartphone: 3
+  claim_id: PMC13300438.c01
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: age
+    id: EFO:0000246
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: multiple myeloma
+    id: MONDO:0009693
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Of these, 30 patients (18 males and 12 females) with a median age of 76 years (range 61-87) were included (see
+      Table 1).
+  backed_by:
+  - e01
+  notes: Results and abstract give median 76 years. Table 1 gives 77 for the cohort, 78 in six frequent nonresponders.
+  reported_stats:
+    median_years: 76
+    min_years: 61
+    max_years: 87
+  claim_id: PMC13300438.c02
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: digital questionnaire completion
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: multiple myeloma
+    id: MONDO:0009693
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: In total, 269 treatments were administered in the study. Of these, 30 treatments occurred on the day of inclusion
+      without prior side effect reporting through the digital platform. Nine questionnaires were not sent, while treatment
+      postponement resulted in three additional questionnaires. As a result, 233 questionnaires were available for completion.
+      Of these, 179 were completed, yielding a completion rate of 77%.
+  backed_by:
+  - e02
+  notes: Repeated assessments in 30 patients. Of 269 treatments, 30 were at enrollment. Nine forms were unsent, three extra
+    after postponement.
+  reported_stats:
+    numerator: 179
+    denominator: 233
+    percent: 77
+  claim_id: PMC13300438.c03
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: missed digital symptom reports
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: multiple myeloma
+    id: MONDO:0009693
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: Reasons for non-completion included patients forgetting to respond and being unreachable (n = 4), and repeated
+      difficulties completing digital symptom reporting using the smartphone-based platform (n = 50). Six patients accounted
+      for 41 of the 54 non-completed questionnaires.
+  backed_by:
+  - e02
+  notes: Repeated platform difficulty accounted for 50, forgetting or contact problems for four. Six patients missed 41 of
+    the 54 forms.
+  reported_stats:
+    numerator: 54
+    denominator: 233
+    technical: 50
+    other: 4
+    missed_by_six: 41
+  claim_id: PMC13300438.c04
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: green readiness classification
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: multiple myeloma
+    id: MONDO:0009693
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2
+    quote: Of the 179 completed questionnaires, 142 had green-coded responses with the algorithm recommending treatment, and
+      37 were flagged in red. In all cases, green codes corresponded with treatment being administered after clinical evaluation.
+      The algorithm demonstrated a positive predictive value of 100%, suggesting that digital PRO data may support a reduction
+      in routine clinical evaluations in 79% of cases. With a negative predictive value of 19%, 30 of 37 treatments linked
+      to a red-coded questionnaire response were administered (Figure 2).
+  backed_by:
+  - e03
+  notes: The remaining 37 forms flagged for review. All green cases proceeded to treatment under usual care. The potential
+    79% reduction applies to completed forms only, with no actual call omission tested.
+  reported_stats:
+    numerator: 142
+    denominator: 179
+    percent: 79
+    red: 37
+  claim_id: PMC13300438.c05
+  context_id: ctx1
+- claim_kind: method_performance
+  method:
+    kind: method
+    label: digital symptom triage algorithm
+  task:
+    label: Identify treatment readiness before daratumumab using routine clinical decisions as reference
+  comparison_outcome: standalone
+  metrics:
+  - name: positive predictive value (%)
+    higher_is_better: true
+    method_value: 100
+  - name: negative predictive value (%)
+    higher_is_better: true
+    method_value: 19
+  significance: not_tested
+  evaluation_split: authors_own_data
+  is_authors_own_method: true
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2
+    quote: Of the 179 completed questionnaires, 142 had green-coded responses with the algorithm recommending treatment, and
+      37 were flagged in red. In all cases, green codes corresponded with treatment being administered after clinical evaluation.
+      The algorithm demonstrated a positive predictive value of 100%, suggesting that digital PRO data may support a reduction
+      in routine clinical evaluations in 79% of cases. With a negative predictive value of 19%, 30 of 37 treatments linked
+      to a red-coded questionnaire response were administered (Figure 2).
+  notes: 179 presentations. Clinicians were blinded. Readiness is positive. 142/142 green and 30/37 red presentations received
+    treatment. No independent safety endpoint, external validation or formal noninferiority assessment.
+  claim_id: PMC13300438.c06
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: treatment given following red classification
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: multiple myeloma
+    id: MONDO:0009693
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2 and Table 2
+    quote: With a negative predictive value of 19%, 30 of 37 treatments linked to a red-coded questionnaire response were
+      administered (Figure 2).
+  backed_by:
+  - e03
+  notes: Seven canceled. Table 2 records fever alone for three cancellations and diarrhea alone for one. Other cancellations
+    had multiple symptoms. Red indicated a need for evaluation.
+  reported_stats:
+    numerator: 30
+    denominator: 37
+    canceled: 7
+    fever_alone_canceled: 3
+    diarrhea_alone_canceled: 1
+    read_from_figure: true
+  claim_id: PMC13300438.c07
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: exit survey completion
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: multiple myeloma
+    id: MONDO:0009693
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: Of the 30 patients included in the study, 25 (83%) filled out the evaluation form when they left the study. Reasons
+      for non-response included early study withdrawal and limited experience with the app (n = 3) and the patient forgetting
+      to respond (n = 2).
+  backed_by:
+  - e01
+  notes: Three missing responses after early withdrawal or limited use and two due to forgetting.
+  reported_stats:
+    numerator: 25
+    denominator: 30
+    percent: 83
+  claim_id: PMC13300438.c08
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: ease of using the digital platform
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: multiple myeloma
+    id: MONDO:0009693
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3
+    quote: Of 25 respondents, 17 (68%) found the digital platform easy to use.
+  backed_by:
+  - e04
+  notes: Self-reported ease of use. Exit survey of 25 respondents.
+  reported_stats:
+    numerator: 17
+    denominator: 25
+    percent: 68
+  claim_id: PMC13300438.c09
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: preference for self-registration of side effects
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: multiple myeloma
+    id: MONDO:0009693
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: Fifty-two percent (n = 13) preferred registering their side effects themselves, and 56% (n = 14) would recommend
+      the platform to other patients (Figure 3).
+  backed_by:
+  - e04
+  notes: Text calls this preference. Figure labels include continuing and scheduling flexibility, neither is a direct preference
+    question. Exit survey of 25 respondents.
+  reported_stats:
+    numerator: 13
+    denominator: 25
+    percent: 52
+  claim_id: PMC13300438.c10
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: willingness to recommend platform
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: multiple myeloma
+    id: MONDO:0009693
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3
+    quote: Fifty-two percent (n = 13) preferred registering their side effects themselves, and 56% (n = 14) would recommend
+      the platform to other patients (Figure 3).
+  backed_by:
+  - e04
+  notes: To other patients. Exit survey of 25 respondents.
+  reported_stats:
+    numerator: 14
+    denominator: 25
+    percent: 56
+  claim_id: PMC13300438.c11
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: ease of understanding questions
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: multiple myeloma
+    id: MONDO:0009693
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3
+    quote: Most patients found the platform easy to understand (80% agreed and 16% neither agreed nor disagreed) and experienced
+      the questionnaires as accessible and available when needed (76% agreed and 24% neither agreed nor disagreed).
+  backed_by:
+  - e04
+  notes: 16% neutral. Exit survey of 25 respondents.
+  reported_stats:
+    percent: 80
+    respondents: 25
+  claim_id: PMC13300438.c12
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: questionnaire availability when needed
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: multiple myeloma
+    id: MONDO:0009693
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3
+    quote: Most patients found the platform easy to understand (80% agreed and 16% neither agreed nor disagreed) and experienced
+      the questionnaires as accessible and available when needed (76% agreed and 24% neither agreed nor disagreed).
+  backed_by:
+  - e04
+  notes: 24% neutral. Exit survey of 25 respondents.
+  reported_stats:
+    percent: 76
+    respondents: 25
+  claim_id: PMC13300438.c13
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: ability to enter all side effects
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: multiple myeloma
+    id: MONDO:0009693
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3
+  backed_by:
+  - e04
+  notes: Approximate agreement on exit survey. First bar.
+  reported_stats:
+    percent: 52
+    approximate: true
+    read_from_figure: true
+  claim_id: PMC13300438.c14
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: willingness to continue digital reporting
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: multiple myeloma
+    id: MONDO:0009693
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3
+  backed_by:
+  - e04
+  notes: Approximate agreement on exit survey. Fifth bar.
+  reported_stats:
+    percent: 52
+    approximate: true
+    read_from_figure: true
+  claim_id: PMC13300438.c15
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: greater perceived scheduling freedom with digital reporting
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: multiple myeloma
+    id: MONDO:0009693
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3
+  backed_by:
+  - e04
+  notes: Approximate agreement on exit survey. Sixth bar.
+  reported_stats:
+    percent: 52
+    approximate: true
+    read_from_figure: true
+  claim_id: PMC13300438.c16
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: perceived convenience of digital prompts
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: multiple myeloma
+    id: MONDO:0009693
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: qualitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: 'This was also reflected in the interviews. One patient stated: "It shows up in the app, saying there are two messages
+      from the hospital. Then I have to respond to them. I think that''s fine."'
+  backed_by:
+  - e05
+  notes: Some found responding to hospital notifications straightforward. Interview themes reached saturation after 19 participants.
+  claim_id: PMC13300438.c17
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: difficulty accessing the reporting platform
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: multiple myeloma
+    id: MONDO:0009693
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: qualitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: 'However, not all patients perceived the solution positively. In addition to the three patients declining participation
+      because they did not own a smartphone, other patients reported challenges related to the platform during the interviews.
+      One patient said: "It''s too complicated. It''s the app-we can''t get into our app because we can''t remember the password."'
+  backed_by:
+  - e05
+  notes: Interview example of difficulty remembering login credentials. Frequency cannot be inferred.
+  claim_id: PMC13300438.c18
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: clinical contact concerns
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: multiple myeloma
+    id: MONDO:0009693
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: qualitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: 'Another patient expressed that it was not the technology, but rather the lack of contact with the healthcare staff,
+      that made her skeptical of the solution. She said: "I have enjoyed my conversations with the doctors, and now I''m losing
+      that… I might just need someone to talk to."'
+  backed_by:
+  - e05
+  notes: Interviewee valued conversation. The roles of treatment relocation and telephone contact cannot be separated.
+  claim_id: PMC13300438.c19
+  context_id: ctx1
+discrepancies:
+- discrepancy_id: d01
+  kind: within_paper
+  claim_ids:
+  - PMC13300438.c02
+  statements:
+  - locator:
+      section: Results
+    quote: Of these, 30 patients (18 males and 12 females) with a median age of 76 years (range 61-87) were included (see
+      Table 1).
+  - locator:
+      section: Results
+    quote: Age; median (range) 77 years(61-87) 78 years(68-87)

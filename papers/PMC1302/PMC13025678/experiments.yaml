@@ -1,0 +1,46 @@
+schema_version: '0.4'
+paper_id: PMC13025678
+models: []
+contexts:
+- context_id: ctx1
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  model_system: human_in_vivo
+  sex: mixed
+  age_or_stage: adults, mean age 65.6 years
+  disease_state:
+    kind: disease
+    label: multiple myeloma
+    id: MONDO:0009693
+  strain_or_population: Myeloma Canada volunteers, October 2024 to February 2025. 298 complete patient datasets.
+    Self-reported disease, healthier and more educated respondents potentially overrepresented.
+- context_id: ctx2
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  model_system: human_in_vivo
+  sex: mixed
+  age_or_stage: adults, mean age 61.61 years
+  disease_state: null
+  strain_or_population: 104 current caregivers of patients with multiple myeloma. 77 women, 27 men. All completed
+    surveys. No assumption of matched pairs with patient sample.
+experiments:
+- experiment_id: e01
+  design: cross_sectional
+  reported_n: 305
+  reported_unit: patient
+  assay: UNRESOLVED:cross-sectional quality-of-life surveys and free-text theme analysis
+  locator: Results, Tables 1–2 and 4, Figure 1
+  context_id: ctx1
+  data_availability:
+    kind: not_deposited
+- experiment_id: e02
+  design: cross_sectional
+  reported_n: 104 caregivers
+  reported_unit: not_reported
+  assay: UNRESOLVED:CarGOQoL, self-rating and free-text theme analysis
+  locator: Tables 1, 3 and 5, Figure 2
+  context_id: ctx2
+  data_availability:
+    kind: not_deposited

@@ -1,0 +1,1103 @@
+schema_version: '0.4'
+paper_id: PMC12939557
+claims:
+- subject:
+    kind: measured_outcome
+    label: completion of rehabilitation follow-up
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: multiple myeloma
+    id: MONDO:0009693
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: As a result, enrolment was halted after inviting 68 patients with MM to participate, with 66 consenting. Two patients
+      discontinued rehabilitation due to severe COVID-19 infection. Another four patients unfortunately declined the T1 follow-up,
+      leading to their exclusion, since T1 and T2 data could not be acquired. In cases of delayed responses or incomplete
+      questionnaires at T2, the study physician (AV) contacted patients to ensure optimal data collection, which proved to
+      be successful, with full data acquisition of all 60 patients for T0, T1, and T2 (Figure 1).
+  backed_by:
+  - e02
+  notes: 68 approached. Two stopped for severe COVID-19 and four declined further assessment. The six non-rehabilitation comparators
+    were recruited separately.
+  reported_stats:
+    numerator: 60
+    denominator: 66
+    stopped_covid: 2
+    declined_followup: 4
+  claim_id: PMC12939557.c01
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: at least three osteolytic lesions
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: multiple myeloma
+    id: MONDO:0009693
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Three or more osteolytic lesions were common (67%), whereas fewer (0-2) osteolytic lesions were less frequent (33%).
+  backed_by:
+  - e01
+  notes: At study entry. The cohort included related plasma cell conditions.
+  reported_stats:
+    numerator: 40
+    denominator: 60
+    percent: 67
+    read_from_figure: true
+  claim_id: PMC12939557.c02
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: remission status at rehabilitation
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: multiple myeloma
+    id: MONDO:0009693
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Regarding treatment status, 82% were in complete remission (CR) or very good partial remission (VGPR), while 18%
+      were in partial remission (PR).
+  backed_by:
+  - e01
+  notes: Reported 82% CR or VGPR includes a near-complete remission in Table 1. Most had prior transplantation.
+  reported_stats:
+    near_cr: 1
+    cr: 26
+    vgpr: 22
+    pr: 11
+    read_from_figure: true
+  claim_id: PMC12939557.c03
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: autologous transplant history
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: multiple myeloma
+    id: MONDO:0009693
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: The majority (87%) had undergone autologous stem cell transplantation (ASCT; Table 1).
+  backed_by:
+  - e01
+  notes: 52 in the ASCT category. Another five had both autologous and allogeneic procedures, three received standard therapy.
+  reported_stats:
+    numerator: 52
+    denominator: 60
+    percent: 87
+    both: 5
+    standard: 3
+    read_from_figure: true
+  claim_id: PMC12939557.c04
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: timed up and go duration
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: end of three-week rehabilitation
+  direction: decrease
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Median TUGT time improved from 11.3 s at T0 to 10.0 s at T1, indicating enhanced mobility.
+  backed_by:
+  - e01
+  notes: Seconds. Shorter indicates improved mobility. Wilcoxon signed ranks. Exploratory P values treated descriptively by
+    authors.
+  reported_stats:
+    t0_median: 11.3
+    t1_median: 10
+    median_paired_difference: -0.6
+    p_value:
+      value: 0.0001
+      relation: below
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: rehabilitation baseline
+  claim_id: PMC12939557.c05
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: grip strength measurement
+    id: EFO:0006941
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: end of three-week rehabilitation
+  direction: increase
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: In line, grip strength improved from T0 to T1, with a considerable median increase of 2 kg in the right hand and
+      3 kg in the left hand.
+  backed_by:
+  - e01
+  notes: Right hand, kg. Wilcoxon signed ranks. Exploratory P values treated descriptively by authors.
+  reported_stats:
+    t0_median: 25
+    t1_median: 27
+    median_paired_difference: 2
+    p_value:
+      value: 0.0001
+      relation: below
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: rehabilitation baseline
+  claim_id: PMC12939557.c06
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: grip strength measurement
+    id: EFO:0006941
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: end of three-week rehabilitation
+  direction: increase
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: In line, grip strength improved from T0 to T1, with a considerable median increase of 2 kg in the right hand and
+      3 kg in the left hand.
+  backed_by:
+  - e01
+  notes: Left hand, kg. Text reports three kg, matching the difference of medians. Median paired difference is two kg. Wilcoxon
+    signed ranks. Exploratory P values treated descriptively by authors.
+  reported_stats:
+    t0_median: 24
+    t1_median: 27
+    median_paired_difference: 2
+    p_value:
+      value: 0.0001
+      relation: below
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: rehabilitation baseline
+  claim_id: PMC12939557.c07
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: body mass index
+    id: EFO:0004340
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: end of three-week rehabilitation
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: The body mass index (BMI) remained stable at 26 kg/m2 across T0 and T1, but the T0-range was higher (Table 2).
+  backed_by:
+  - e01
+  notes: BMI in kg/m². Wilcoxon signed ranks. Exploratory P values treated descriptively by authors.
+  reported_stats:
+    t0_median: 26
+    t1_median: 26
+    median_paired_difference: 0
+    p_value: 1
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: rehabilitation baseline
+  claim_id: PMC12939557.c08
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: high density lipoprotein cholesterol measurement
+    id: EFO:0004612
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: end of three-week rehabilitation
+  direction: decrease
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Notable exceptions were reductions in the median HDL (55 → 51 mg/dL) and LDH (203 → 191.5 U/L; Table 3), likely
+      related to dietary improvements and hematological recovery during the rehabilitation stay, in line with prior analyses
+      [2,27,30,31].
+  backed_by:
+  - e01
+  notes: HDL in mg/dL. Wilcoxon signed ranks. Exploratory P values treated descriptively by authors.
+  reported_stats:
+    t0_median: 55
+    t1_median: 51
+    median_paired_difference: -2.5
+    p_value: 0.0008
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: rehabilitation baseline
+  claim_id: PMC12939557.c09
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: L lactate dehydrogenase measurement
+    id: EFO:0004808
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: end of three-week rehabilitation
+  direction: decrease
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Notable exceptions were reductions in the median HDL (55 → 51 mg/dL) and LDH (203 → 191.5 U/L; Table 3), likely
+      related to dietary improvements and hematological recovery during the rehabilitation stay, in line with prior analyses
+      [2,27,30,31].
+  backed_by:
+  - e01
+  notes: Results and Supplement Table 1 use U/L. Table 3 labels LDH mg/dL. Units unresolved. Wilcoxon signed ranks. Exploratory
+    P values treated descriptively by authors.
+  reported_stats:
+    t0_median: 203
+    t1_median: 191.5
+    median_paired_difference: -8
+    p_value: 0.0004
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: rehabilitation baseline
+  claim_id: PMC12939557.c10
+  context_id: ctx1
+- subject:
+    kind: other
+    label: remaining blood markers
+    description: Wilcoxon tests for hemoglobin P=.1454, albumin .4955, proBNP .2249, C-reactive protein .3500.
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: end of three-week rehabilitation
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Expectedly, laboratory biomarkers remained largely unchanged during the three-week rehabilitation (Table 3).
+  backed_by:
+  - e01
+  notes: Largely stable. Hemoglobin labeled g/L in Table 3 and g/dL in supplement. No conversion attempted.
+  reported_stats:
+    hemoglobin_p: 0.1454
+    albumin_p: 0.4955
+    probnp_p: 0.2249
+    crp_p: 0.35
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: rehabilitation baseline
+  claim_id: PMC12939557.c11
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: self-rated physical fitness
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: rehabilitation baseline
+  direction: decrease
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2
+    quote: Self-rated physical fitness, scored on a normalized 10-point scale (10 points = best possible fitness, 0 points
+      = worst fitness), declined substantially from pre-MM diagnosis levels (7.7) to 3.1 at T0.
+  backed_by:
+  - e01
+  notes: Mean on a 0–10 scale. Retrospective ratings subject to recall bias. Follow-up restricted to questionnaire outcomes.
+  reported_stats:
+    reference_mean: 7.7
+    followup_mean: 3.1
+    p_value:
+      value: 0.0001
+      relation: below
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: recalled prediagnosis fitness
+  claim_id: PMC12939557.c12
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: self-rated physical fitness
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: end of three-week rehabilitation
+  direction: increase
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2
+    quote: Self-rated physical fitness, scored on a normalized 10-point scale (10 points = best possible fitness, 0 points
+      = worst fitness), declined substantially from pre-MM diagnosis levels (7.7) to 3.1 at T0. At T1, it increased to 4.9
+      and was maintained at 5.0 at T2 (Figure 2).
+  backed_by:
+  - e01
+  notes: Mean on a 0–10 scale. Retrospective ratings subject to recall bias. Follow-up restricted to questionnaire outcomes.
+  reported_stats:
+    reference_mean: 3.1
+    followup_mean: 4.9
+    p_value:
+      value: 0.0001
+      relation: below
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: rehabilitation baseline
+  claim_id: PMC12939557.c13
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: self-rated physical fitness
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: three months after rehabilitation
+  direction: increase
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2
+    quote: Self-rated physical fitness, scored on a normalized 10-point scale (10 points = best possible fitness, 0 points
+      = worst fitness), declined substantially from pre-MM diagnosis levels (7.7) to 3.1 at T0. At T1, it increased to 4.9
+      and was maintained at 5.0 at T2 (Figure 2).
+  backed_by:
+  - e01
+  notes: Mean on a 0–10 scale. Retrospective ratings subject to recall bias. Follow-up restricted to questionnaire outcomes.
+  reported_stats:
+    reference_mean: 3.1
+    followup_mean: 5
+    p_value:
+      value: 0.0001
+      relation: below
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: rehabilitation baseline
+  claim_id: PMC12939557.c14
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: physical activity measurement
+    id: EFO:0008002
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: multiple myeloma
+    id: MONDO:0009693
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: Prior to the ID of MM, 47/60 of patients (78%) had exercised regularly.
+  backed_by:
+  - e01
+  notes: Reported regular exercise before diagnosis.
+  reported_stats:
+    numerator: 47
+    denominator: 60
+    percent: 78
+  claim_id: PMC12939557.c15
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: physical activity measurement
+    id: EFO:0008002
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: end of three-week rehabilitation
+  direction: increase
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Participation in PA and physiotherapy was strongly encouraged during the Tumorbiology rehabilitation, resulting
+      in a marked increase in PA adherence from 33% (20/60) at T0 to 98% (59/60) at T1.
+  backed_by:
+  - e01
+  notes: At least one hour of moderate exercise weekly. 52 planned further participation. Paired McNemar comparison, 60 completers.
+    Improvement count refers to individual transitions.
+  reported_stats:
+    baseline: 20
+    followup: 59
+    improved: 39
+    p_value:
+      value: 0.0001
+      relation: below
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: rehabilitation baseline
+  claim_id: PMC12939557.c16
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: physical activity measurement
+    id: EFO:0008002
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: three months after rehabilitation
+  direction: increase
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: At T2, 80% (48/60) of patients continued to engage in PA, suggesting sustained behavioral changes.
+  backed_by:
+  - e01
+  notes: 80% active at follow-up. Paired McNemar comparison, 60 completers. Improvement count refers to individual transitions.
+  reported_stats:
+    baseline: 20
+    followup: 48
+    improved: 29
+    p_value:
+      value: 0.0001
+      relation: below
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: rehabilitation baseline
+  claim_id: PMC12939557.c17
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: muscle strengthening participation
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: three months after rehabilitation
+  direction: increase
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Likewise, the proportion of patients performing muscle-strengthening exercises increased notably from 22% (13/60)
+      at T0 to 48% (29/60) at T2, indicating greater uptake of resistance training due to rehabilitation.
+  backed_by:
+  - e01
+  notes: All performed strengthening in rehabilitation, no separate T1 assessment. Paired McNemar comparison, 60 completers.
+    Improvement count refers to individual transitions.
+  reported_stats:
+    baseline: 13
+    followup: 29
+    improved: 21
+    p_value: 0.0017
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: rehabilitation baseline
+  claim_id: PMC12939557.c18
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: moderate fatigue
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: end of three-week rehabilitation
+  direction: decrease
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Fatigue improved from T0 to T1, and depression substantially declined from 38% at T0 to 8% at T1 and increased
+      again at T2 (18%).
+  backed_by:
+  - e01
+  notes: CTCAE. Table percentages for fatigue conflict with counts. No three-month measurement. Paired McNemar comparison,
+    60 completers. Improvement count refers to individual transitions.
+  reported_stats:
+    baseline: 11
+    followup: 2
+    improved: 9
+    p_value: 0.0027
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: rehabilitation baseline
+  claim_id: PMC12939557.c19
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: depressive symptom measurement
+    id: EFO:0007006
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: end of three-week rehabilitation
+  direction: decrease
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Fatigue improved from T0 to T1, and depression substantially declined from 38% at T0 to 8% at T1 and increased
+      again at T2 (18%).
+  backed_by:
+  - e01
+  notes: HDS-17. Prevalence 38% to 8%. Paired McNemar comparison, 60 completers. Improvement count refers to individual transitions.
+  reported_stats:
+    baseline: 23
+    followup: 5
+    improved: 18
+    p_value:
+      value: 0.001
+      relation: below
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: rehabilitation baseline
+  claim_id: PMC12939557.c20
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: depressive symptom measurement
+    id: EFO:0007006
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: three months after rehabilitation
+  direction: decrease
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Fatigue improved from T0 to T1, and depression substantially declined from 38% at T0 to 8% at T1 and increased
+      again at T2 (18%).
+  backed_by:
+  - e01
+  notes: HDS-17. Prevalence 18% at three months, above discharge. Paired McNemar comparison, 60 completers. Improvement count
+    refers to individual transitions.
+  reported_stats:
+    baseline: 23
+    followup: 11
+    improved: 16
+    p_value: 0.0073
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: rehabilitation baseline
+  claim_id: PMC12939557.c21
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: fit status by revised myeloma comorbidity index
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: end of three-week rehabilitation
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: During the three-week rehabilitation, the R-MCI of fit and intermediate-fit patients did not change substantially
+      (Table 4).
+  backed_by:
+  - e01
+  notes: No T2 assessment. Paired McNemar comparison, 60 completers. Improvement count refers to individual transitions.
+  reported_stats:
+    baseline: 31
+    followup: 32
+    improved: 2
+    p_value: 0.56
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: rehabilitation baseline
+  claim_id: PMC12939557.c22
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: SF-12 physical component score
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: end of three-week rehabilitation
+  direction: increase
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: HRQoL via the SF-12 questionnaire in terms of PCS and MCS improved from T0 to T1, from a median of 36 to 42 and
+      51 to 56, respectively. At T2, both declined slightly (Table 4).
+  backed_by:
+  - e01
+  notes: Signed ranks, 60 paired observations. Above average rose from 12% to 23%.
+  reported_stats:
+    t0_median: 36
+    followup_median: 42
+    median_paired_difference: 4
+    p_value:
+      value: 0.0001
+      relation: below
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: rehabilitation baseline
+  claim_id: PMC12939557.c23
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: SF-12 physical component score
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: three months after rehabilitation
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: At T2, both declined slightly (Table 4). At T0 and T2, 82% of patients scored below the general population's mean
+      PCS, but this temporarily improved at T1. The proportion of patients scoring above average increased from 12% at T0
+      to 17% at T2, suggesting some persistent benefit for a subset of patients.
+  backed_by:
+  - e01
+  notes: Signed ranks, 60 paired observations. Above average 17%. Below average 82% at both baseline and T2.
+  reported_stats:
+    t0_median: 36
+    followup_median: 37
+    median_paired_difference: 1
+    p_value: 0.15
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: rehabilitation baseline
+  claim_id: PMC12939557.c24
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: SF-12 mental component score
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: end of three-week rehabilitation
+  direction: increase
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: HRQoL via the SF-12 questionnaire in terms of PCS and MCS improved from T0 to T1, from a median of 36 to 42 and
+      51 to 56, respectively. At T2, both declined slightly (Table 4).
+  backed_by:
+  - e01
+  notes: Signed ranks, 60 paired observations. Above average rose from 53% to 80%.
+  reported_stats:
+    t0_median: 51
+    followup_median: 56
+    median_paired_difference: 7.5
+    p_value:
+      value: 0.0001
+      relation: below
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: rehabilitation baseline
+  claim_id: PMC12939557.c25
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: SF-12 mental component score
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: three months after rehabilitation
+  direction: increase
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: At T2, both declined slightly (Table 4). At T0 and T2, 82% of patients scored below the general population's mean
+      PCS, but this temporarily improved at T1. The proportion of patients scoring above average increased from 12% at T0
+      to 17% at T2, suggesting some persistent benefit for a subset of patients. While 53% of patients reported above-average
+      MCS scores at T0, this proportion increased to 80% at T1 and remained at 58% at T2. The proportion of patients with
+      below-average MCS scores decreased from 45% at T0 to 40% at T2.
+  backed_by:
+  - e01
+  notes: Signed ranks, 60 paired observations. Above average 58% and below average 40% at T2.
+  reported_stats:
+    t0_median: 51
+    followup_median: 53
+    median_paired_difference: 3.5
+    p_value: 0.023
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: rehabilitation baseline
+  claim_id: PMC12939557.c26
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: preference for home recovery
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: multiple myeloma
+    id: MONDO:0009693
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: 'Reasons for non-participation in rehabilitation included preference for home recovery (in all 6), plus an intention
+      to return to work (n = 3), perceived sufficient fitness (n = 2), and orthopedic limitations due to osteolytic lesions,
+      which did not allow rehabilitation exercises (n = 1; multiple reasons possible). As shown in comparison to the rehabilitation
+      group in Table S1, both groups were largely comparable, although the non-rehabilitation group was older with a median
+      of 69 years (range: 60-75). All non-rehabilitation patients were in CR after ASCT.'
+  backed_by:
+  - e03
+  notes: All six nonparticipants preferred recovering at home. Reasons overlapped, including work, adequate perceived fitness
+    and orthopedic limits. All were in complete remission.
+  reported_stats:
+    numerator: 6
+    denominator: 6
+    return_to_work: 3
+    fitness: 2
+    orthopedic: 1
+  claim_id: PMC12939557.c27
+  context_id: ctx2
+- subject:
+    kind: measured_outcome
+    label: self-rated physical fitness
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: multiple myeloma
+    id: MONDO:0009693
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplement Table 1
+    quote: 'Of interest, the non-rehabilitation group estimated their fitness at T0 (7.0 of 10 points) and T1 (improved to
+      7.7) better than the rehabilitation group (T0: 3.1 → T1: 4.9), and 0% had depression via HDS-17.'
+  backed_by:
+  - e03
+  notes: Non-rehabilitation group rated fitness higher at both visits. Older and self-selected with no random assignment.
+    No formal between-group test reported.
+  reported_stats:
+    baseline: 7
+    three_weeks: 7.7
+    rehab_baseline: 3.1
+    rehab_three_weeks: 4.9
+  claim_id: PMC12939557.c28
+  context_id: ctx2
+- subject:
+    kind: measured_outcome
+    label: non-rehabilitation group symptom and function profile
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: multiple myeloma
+    id: MONDO:0009693
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplement Table 1
+    quote: 'Of interest, the non-rehabilitation group estimated their fitness at T0 (7.0 of 10 points) and T1 (improved to
+      7.7) better than the rehabilitation group (T0: 3.1 → T1: 4.9), and 0% had depression via HDS-17. However, the number
+      of fit patients via R-MCI did not increase, nor did SF-12-QoL-, fatigue-, PA-, and muscle-strengthening-results show
+      improvements (Table S1).'
+  backed_by:
+  - e03
+  notes: Stable values over three weeks. No depression. Authors also describe no improvement in muscle strengthening, which
+    is not tabulated. Six controls only.
+  reported_stats:
+    physical_component: 33
+    mental_component: 55
+    fit: 4
+    fatigue: 4
+    depression: 0
+    active: 2
+    read_from_figure: true
+  claim_id: PMC12939557.c29
+  context_id: ctx2
+- subject:
+    kind: measured_outcome
+    label: rehabilitation-related adverse event
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: multiple myeloma
+    id: MONDO:0009693
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: No AEs related to PA or other rehabilitation interventions were observed. Since the study was performed during
+      the prolonged COVID-19 pandemic, two patients had to discontinue rehabilitation due to severe COVID-19 infection.
+  backed_by:
+  - e01
+  notes: None reported. Two participants discontinued with severe COVID-19 separately. Small selected cohort cannot establish
+    general safety.
+  reported_stats:
+    events: 0
+  claim_id: PMC12939557.c30
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: assessment duration
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: multiple myeloma
+    id: MONDO:0009693
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: 'At T0, interviews and physical testing for the rehabilitation group required a median of 33 min (range: 22-57).
+      T1 required a median of 25 min (range: 18-50). The T2 follow-up, conducted via mail with validated questionnaires, required
+      a median of 22 min (range: 20-26) per respondent.'
+  backed_by:
+  - e01
+  notes: Median minutes. Baseline and discharge included physical testing. Mailed follow-up omitted functional testing, fatigue
+    and R-MCI.
+  reported_stats:
+    t0_minutes: 33
+    t1_minutes: 25
+    t2_minutes: 22
+  claim_id: PMC12939557.c31
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: control interview duration
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: multiple myeloma
+    id: MONDO:0009693
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: The interview duration for the non-rehabilitation (control) group was shortest with a median time of 18 min (15-25)
+      for T0 and T1.
+  backed_by:
+  - e03
+  notes: Non-rehabilitation assessments at both time points.
+  reported_stats:
+    median_minutes: 18
+    min_minutes: 15
+    max_minutes: 25
+  claim_id: PMC12939557.c32
+  context_id: ctx2
+discrepancies:
+- discrepancy_id: d01
+  kind: within_paper
+  claim_ids:
+  - PMC12939557.c07
+  statements:
+  - locator:
+      section: Results
+    quote: In line, grip strength improved from T0 to T1, with a considerable median increase of 2 kg in the right hand and
+      3 kg in the left hand.
+  - locator:
+      section: Results
+    quote: Grip strength left [kg] 24 (5-45) 27 (6-47) 2.0 (−7-14.0) <0.0001
+- discrepancy_id: d02
+  kind: within_paper
+  claim_ids:
+  - PMC12939557.c10
+  statements:
+  - locator:
+      section: Results
+    quote: Notable exceptions were reductions in the median HDL (55 → 51 mg/dL) and LDH (203 → 191.5 U/L; Table 3), likely
+      related to dietary improvements and hematological recovery during the rehabilitation stay, in line with prior analyses
+      [2,27,30,31].
+  - locator:
+      section: Results
+    quote: LDH [mg/dL] 203 (141-390) 191.5 (133-349) −8 (−95-100) 0.0004
+- discrepancy_id: d03
+  kind: within_paper
+  claim_ids:
+  - PMC12939557.c11
+  statements:
+  - locator:
+      section: Results
+    quote: Hemoglobin [g/L] 12.5 (8.4-15.2) 12.8 (8.0-15.9) 0.1 (−5.0-1.3) 0.1454
+  - locator:
+      section: Supplementary material
+      figure_or_table: Supplement Table 1
+    read_from_figure: true
+    quote: Hemoglobin for the rehabilitation cohort has median 12.5 with unit g/dL.

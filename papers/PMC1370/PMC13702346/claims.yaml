@@ -1,0 +1,1297 @@
+schema_version: '0.4'
+paper_id: PMC13702346
+claims:
+- subject:
+    kind: measured_outcome
+    label: time to engraftment
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: multiple myeloma
+    id: MONDO:0009693
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: As can be seen in Figure 1, the spread in the distribution of time to engraftment was quite small, with 217 cases
+      achieving engraftment by day 12 and indicating that time to engraftment did not vary substantially across patients.
+  backed_by:
+  - e02
+  notes: Day 12 cumulative count from text and histogram. Figure denominator differs from baseline cohort.
+  reported_stats:
+    numerator: 217
+    denominator: 226
+    median_days: 10
+    days_10_or_11_percent: 84
+    read_from_figure: true
+  claim_id: PMC13702346.c01
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: post-engraftment hospital stay
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: multiple myeloma
+    id: MONDO:0009693
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2
+    quote: In contrast, the distribution of length of stay post-engraftment was much more dispersed (see Figure 2), with the
+      median stay of 5 days and 20% of the cases staying longer than 7 days, with a maximum length of stay of 37 days. Since
+      the distribution of scores for LOS post-engraftment was quite skewed, we created a new binary variable that identified
+      the 80th percentile for length of stay, which was 7 or more days post-engraftment and used it in some later analyses.
+  backed_by:
+  - e03
+  notes: Figure reports 81% discharged within seven days. Text gives 20% over seven days. The binary analysis instead includes
+    day seven in the prolonged group.
+  reported_stats:
+    median_days: 5
+    maximum_days: 37
+    day_3_to_5_percent: 64
+    within_seven_days_percent: 81
+    read_from_figure: true
+  claim_id: PMC13702346.c02
+  context_id: ctx1
+- subject:
+    kind: other
+    label: baseline predictor panel
+    description: Demographic, clinical, psychological, social support and cognitive variables in Tables 1 and 2.
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: time to engraftment
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: qualitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: 'We computed Pearson correlations to determine whether pre-transplant characteristics, including the psychological
+      symptoms, and other baseline variables in Table 1 and cognitive performance scores in Table 2 were examined for correlation
+      with three outcomes treatment outcomes: time to engraftment, total length of stay and post-engraftment length of stay.
+      There were no significant correlations between any of the predictors and time to engraftment.'
+  backed_by:
+  - e01
+  notes: No significant Pearson correlations reported. Test-specific estimates unavailable for this panel.
+  comparison:
+    type: continuous
+  claim_id: PMC13702346.c03
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: STAI trait anxiety
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: post-engraftment hospital stay
+  direction: increase
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3
+    quote: Only one pre-transplant variable, trait anxiety, was correlated with length of stay post-engraftment, r = 0.22,
+      p = 0.003 and time to engraftment did not correlate with stay post-engraftment, r = −0.05, p = 0.45.
+  backed_by:
+  - e01
+  notes: Positive association in both sources. Text r=.22 P=.003. Figure 3 gives r=.20 P=.001 and n=246, above baseline 245
+    and Figure 2 n=223. No common denominator assumed.
+  reported_stats:
+    r: 0.22
+    text_p: 0.003
+    figure_r: 0.2
+    p_value: 0.001
+    read_from_figure: true
+  comparison:
+    type: continuous
+  claim_id: PMC13702346.c04
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: STAI trait anxiety
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: post-engraftment hospital stay
+  direction: increase
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3
+    quote: When stay post engraftment was predicted by STAI Trait scores, the results were significant for both linear, F(1,244)
+      = 8.99, p < 0.001, R2 = 0.052, and non-linear, F (2,243) = 4.88, p = 0.005, R2 = 0.048, models.
+  backed_by:
+  - e01
+  notes: Curve fits differ from text (linear F=8.99, P<.001, R²=.052 and nonlinear F=4.88, P=.005, R²=.048). Plotted tests
+    retained separately. Limited variance explained.
+  reported_stats:
+    linear_f: 10.91
+    linear_p: 0.001
+    linear_r_squared: 0.043
+    quadratic_f: 5.54
+    quadratic_p: 0.004
+    quadratic_r_squared: 0.044
+    read_from_figure: true
+  comparison:
+    type: continuous
+  claim_id: PMC13702346.c05
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: time to engraftment
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: post-engraftment hospital stay
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: Only one pre-transplant variable, trait anxiety, was correlated with length of stay post-engraftment, r = 0.22,
+      p = 0.003 and time to engraftment did not correlate with stay post-engraftment, r = −0.05, p = 0.45.
+  backed_by:
+  - e01
+  notes: Pearson correlation.
+  reported_stats:
+    r: -0.05
+    p_value: 0.45
+  comparison:
+    type: continuous
+  claim_id: PMC13702346.c06
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: HCT-CI
+  predicate: not_associated_with
+  object:
+    kind: other
+    label: recovery times
+    description: Engraftment, total stay and stay after engraftment.
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: Medical co-morbidity indexed by the HCT-CI was not correlated with any of the three variables, all r < 0.10, all,
+      p > 0.39.
+  backed_by:
+  - e01
+  notes: Comorbidity index not significantly correlated with any of the three outcomes.
+  reported_stats:
+    all_r_below: 0.1
+    p_value:
+      value: 0.39
+      relation: above
+  comparison:
+    type: continuous
+  claim_id: PMC13702346.c07
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: baseline depressive symptoms
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: post-engraftment hospital stay
+  direction: 'null'
+  significance: not_reported
+  asserted_strength: associational
+  claim_type: qualitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Discussion
+    quote: We did not see a correlation with depression, but we also used only a single self-report measure to capture this
+      syndrome.
+  backed_by:
+  - e01
+  notes: Authors report no depression correlation and note reliance on a single self-report measure.
+  comparison:
+    type: continuous
+  claim_id: PMC13702346.c08
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: STAI trait anxiety
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Spanish speakers
+  direction: increase
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: Spanish speakers were found to have higher scores on trait anxiety, t = 2.42, p = 0.016.
+  backed_by:
+  - e01
+  notes: Baseline STAI trait scale.
+  reported_stats:
+    t: 2.42
+    p_value: 0.016
+  comparison:
+    type: two_group
+    comparator:
+      label: English speakers
+  claim_id: PMC13702346.c09
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: post-engraftment hospital stay
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Spanish speakers
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: 'However, Spanish speakers did not have longer post-engraftment stays: m = 6.03 vs. 6.04 days for English speakers,
+      t = 0.02, p = 0.99.'
+  backed_by:
+  - e01
+  notes: Mean days after engraftment.
+  reported_stats:
+    spanish_mean_days: 6.03
+    english_mean_days: 6.04
+    t: 0.02
+    p_value: 0.99
+  comparison:
+    type: two_group
+    comparator:
+      label: English speakers
+  claim_id: PMC13702346.c10
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: STAI trait anxiety
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: post-transplant hospital stay
+  direction: increase
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: Trait anxiety was correlated with post-transplant length of stay in the larger subsample of English speakers, r
+      = 0.28, p = 0.002 and was still in the same direction in the Spanish speakers only, r = 0.16, p = 0.22.
+  backed_by:
+  - e01
+  notes: English speakers only. Results call this post-transplant stay in the subgroup sentence. No language interaction test.
+  conditions:
+  - role: only_in
+    entity:
+      kind: exposure
+      label: English speakers
+  reported_stats:
+    r: 0.28
+    p_value: 0.002
+  comparison:
+    type: continuous
+  claim_id: PMC13702346.c11
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: STAI trait anxiety
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: post-transplant hospital stay
+  direction: increase
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: Trait anxiety was correlated with post-transplant length of stay in the larger subsample of English speakers, r
+      = 0.28, p = 0.002 and was still in the same direction in the Spanish speakers only, r = 0.16, p = 0.22.
+  backed_by:
+  - e01
+  notes: Spanish speakers only. Results call this post-transplant stay in the subgroup sentence. No language interaction test.
+  conditions:
+  - role: only_in
+    entity:
+      kind: exposure
+      label: Spanish speakers
+  reported_stats:
+    r: 0.16
+    p_value: 0.22
+  comparison:
+    type: continuous
+  claim_id: PMC13702346.c12
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: mortality
+    id: EFO:0004352
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: multiple myeloma
+    id: MONDO:0009693
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: All but one participant survived within the first 100 days following transplant (0.4% of the sample). This one
+      patient died at day 29 post-transplant as a result of influenza A infection and the development of respiratory failure,
+      multiorgan dysfunction with cardiac shock, and acute renal failure. Within one-year post-transplant, eight patients
+      had died (3.2%) and twenty participants died within two years following transplant (8%). Within 11 years, 87 participants
+      had died (34.8%).
+  backed_by:
+  - e01
+  notes: Cumulative counts as printed. One early death on day 29. Reported percentages for longer horizons do not all reconcile
+    with baseline n=245. Follow-up varied and cause-specific mortality unavailable.
+  reported_stats:
+    day_100_deaths: 1
+    year_one_deaths: 8
+    year_two_deaths: 20
+    year_eleven_deaths: 87
+    reported_long_term_percent: 34.8
+  claim_id: PMC13702346.c13
+  context_id: ctx1
+- subject:
+    kind: other
+    label: psychiatric clinical variables
+    description: Psychiatric measures including mood and anxiety, individual tests unspecified.
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: long-term survivors
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: The t-tests revealed no significant differences between long-term survivors and non-survivors on any of the psychiatric
+      clinical variables, all t < 1.53, all p > 0.13.
+  backed_by:
+  - e01
+  notes: No significant group differences on these baseline measures.
+  reported_stats:
+    all_t_below: 1.53
+    p_value:
+      value: 0.13
+      relation: above
+  comparison:
+    type: two_group
+    comparator:
+      label: non-survivors
+  claim_id: PMC13702346.c14
+  context_id: ctx1
+- subject:
+    kind: other
+    label: Trail Making outcomes
+    description: Part A and Part B completion times.
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: long-term survivors
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: For the cognitive variables, neither Trail Making Test Part A or B differed significantly, both t < 0.25, both
+      p > 0.75.
+  backed_by:
+  - e01
+  notes: No significant group differences on these baseline measures.
+  reported_stats:
+    all_t_below: 0.25
+    p_value:
+      value: 0.75
+      relation: above
+  comparison:
+    type: two_group
+    comparator:
+      label: non-survivors
+  claim_id: PMC13702346.c15
+  context_id: ctx1
+- subject:
+    kind: other
+    label: other RBANS domains
+    description: Immediate memory, visuospatial performance, language and attention.
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: long-term survivors
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: Follow-up analyses of the five individual subscales were performed, finding only that delayed memory performance
+      was significantly higher in survivors (M = 95.16, SD = 12.35) than non-survivors (M = 91.43, SD = 15.44), t = 1.99,
+      p < 0.05, whereas the remaining cognitive domains did not differ significantly between groups, all t < 1.78, all p >
+      0.08.
+  backed_by:
+  - e01
+  notes: No significant group differences on these baseline measures.
+  reported_stats:
+    all_t_below: 1.78
+    p_value:
+      value: 0.08
+      relation: above
+  comparison:
+    type: two_group
+    comparator:
+      label: non-survivors
+  claim_id: PMC13702346.c16
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: cognitive function measurement
+    id: EFO:0008354
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: long-term survivors
+  direction: increase
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: The total index scores on the RBANS were higher in long-term survivors (M = 91.35, SD = 13.40) than non-survivors
+      (M = 87.65, SD = 14.51), t = 1.98, p < 0.05.
+  backed_by:
+  - e01
+  notes: RBANS total index. Independent samples comparison. Selection and confounding possible.
+  reported_stats:
+    survivor_mean: 91.35
+    survivor_sd: 13.4
+    decedent_mean: 87.65
+    decedent_sd: 14.51
+    t: 1.98
+    p_value:
+      value: 0.05
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: non-survivors
+  claim_id: PMC13702346.c17
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: memory performance
+    id: EFO:0004874
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: long-term survivors
+  direction: increase
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: Follow-up analyses of the five individual subscales were performed, finding only that delayed memory performance
+      was significantly higher in survivors (M = 95.16, SD = 12.35) than non-survivors (M = 91.43, SD = 15.44), t = 1.99,
+      p < 0.05, whereas the remaining cognitive domains did not differ significantly between groups, all t < 1.78, all p >
+      0.08.
+  backed_by:
+  - e01
+  notes: RBANS delayed memory index. Independent samples comparison. Selection and confounding possible.
+  reported_stats:
+    survivor_mean: 95.16
+    survivor_sd: 12.35
+    decedent_mean: 91.43
+    decedent_sd: 15.44
+    t: 1.99
+    p_value:
+      value: 0.05
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: non-survivors
+  claim_id: PMC13702346.c18
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: total hospital stay
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: long-term survivors
+  direction: decrease
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: Long-term survivors also had significantly shorter total hospital stays following transplant (M = 16.04, SD = 4.05)
+      than non-survivors (M = 17.64 days SD = 5.44), (t = 2.49, p = 0.013) and a there was a similar significantly shorter
+      length of hospital stay after engraftment for survivors (M = 5.50, SD = 3.98) compared to non-survivors (M = 6.80, SD
+      = 5.15), (t = 2.09 p = 0.038).
+  backed_by:
+  - e01
+  notes: Days following transplant. Independent samples comparison. Selection and confounding possible.
+  reported_stats:
+    survivor_mean: 16.04
+    survivor_sd: 4.05
+    decedent_mean: 17.64
+    decedent_sd: 5.44
+    t: 2.49
+    p_value: 0.013
+  comparison:
+    type: two_group
+    comparator:
+      label: non-survivors
+  claim_id: PMC13702346.c19
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: post-engraftment hospital stay
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: long-term survivors
+  direction: decrease
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Long-term survivors also had significantly shorter total hospital stays following transplant (M = 16.04, SD = 4.05)
+      than non-survivors (M = 17.64 days SD = 5.44), (t = 2.49, p = 0.013) and a there was a similar significantly shorter
+      length of hospital stay after engraftment for survivors (M = 5.50, SD = 3.98) compared to non-survivors (M = 6.80, SD
+      = 5.15), (t = 2.09 p = 0.038).
+  backed_by:
+  - e01
+  notes: Days after engraftment. Independent samples comparison. Selection and confounding possible.
+  reported_stats:
+    survivor_mean: 5.5
+    survivor_sd: 3.98
+    decedent_mean: 6.8
+    decedent_sd: 5.15
+    t: 2.09
+    p_value: 0.038
+  comparison:
+    type: two_group
+    comparator:
+      label: non-survivors
+  claim_id: PMC13702346.c20
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: interval from diagnosis to transplant
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: long-term survivors
+  direction: decrease
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: There was also a significantly shorter time from diagnosis to transplant in survivors (M = 934.54 days, SD = 4844.34)
+      compared to non-survivors, (M = 4370.87 days, SD = 11,954.26) (t = −2.95, p = 0.004), which may reflect differences
+      in disease course, treatment timing, or patient selection prior to transplantation.
+  backed_by:
+  - e01
+  notes: Days as printed with very wide dispersion. Independent samples comparison. Selection and confounding possible.
+  reported_stats:
+    survivor_mean: 934.54
+    survivor_sd: 4844.34
+    decedent_mean: 4370.87
+    decedent_sd: 11954.26
+    t: -2.95
+    p_value: 0.004
+  comparison:
+    type: two_group
+    comparator:
+      label: non-survivors
+  claim_id: PMC13702346.c21
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: HCT-CI
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: long-term survivors
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: There were no differences in survival associated with HCT-CI risk, t = 0.87, p = 0.38.
+  backed_by:
+  - e01
+  notes: Comparison by long-term vital status.
+  reported_stats:
+    t: 0.87
+    p_value: 0.38
+  comparison:
+    type: two_group
+    comparator:
+      label: non-survivors
+  claim_id: PMC13702346.c22
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: number of prior treatment lines
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: long-term survivors
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: Neither the number of prior lines of therapy (t = 1.81, p = 0.072) nor time to engraftment (t = 1.21, p = 0.226)
+      differed significantly between survivors and non-survivors.
+  backed_by:
+  - e01
+  notes: Comparison by long-term vital status.
+  reported_stats:
+    t: 1.81
+    p_value: 0.072
+  comparison:
+    type: two_group
+    comparator:
+      label: non-survivors
+  claim_id: PMC13702346.c23
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: time to engraftment
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: long-term survivors
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: Neither the number of prior lines of therapy (t = 1.81, p = 0.072) nor time to engraftment (t = 1.21, p = 0.226)
+      differed significantly between survivors and non-survivors.
+  backed_by:
+  - e01
+  notes: Comparison by long-term vital status.
+  reported_stats:
+    t: 1.21
+    p_value: 0.226
+  comparison:
+    type: two_group
+    comparator:
+      label: non-survivors
+  claim_id: PMC13702346.c24
+  context_id: ctx1
+- subject:
+    kind: other
+    label: RBANS indices
+    description: Total index and delayed memory index.
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Spanish assessment
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: Being assessed in Spanish versus English was not associated with performance differences in either of the RBANS
+      index scores that separated survivors and non-survivors, both t < 1.69, both p > 0.09.
+  backed_by:
+  - e01
+  notes: Testing language differs from speaker status.
+  reported_stats:
+    all_t_below: 1.69
+    p_value:
+      value: 0.09
+      relation: above
+  comparison:
+    type: two_group
+    comparator:
+      label: English assessment
+  claim_id: PMC13702346.c25
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: post-engraftment hospital stay
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3A
+    quote: The overall model was significant, p = 0.045. In stepwise analyses, only stay post-engraftment was a significant
+      predictor, with time from diagnosis to treatment and delayed recall scores not entering the equation.
+  backed_by:
+  - e01
+  notes: Continuous stay model. Forward Cox selection in order of stay, delayed memory and diagnosis-to-transplant interval.
+    Selected. Step statistics only, no hazard ratio reported. Other variables listed as candidates do not necessarily enter.
+  reported_stats:
+    chi_square: 4.49
+    df: 1
+    p_value: 0.034
+    overall_chi_square: 8.03
+    overall_p: 0.045
+    read_from_figure: true
+  comparison:
+    type: survival
+  claim_id: PMC13702346.c26
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: memory performance
+    id: EFO:0004874
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3A
+    quote: The overall model was significant, p = 0.045. In stepwise analyses, only stay post-engraftment was a significant
+      predictor, with time from diagnosis to treatment and delayed recall scores not entering the equation.
+  backed_by:
+  - e01
+  notes: Continuous stay model. Forward Cox selection in order of stay, delayed memory and diagnosis-to-transplant interval.
+    Did not enter. Step statistics only, no hazard ratio reported. Other variables listed as candidates do not necessarily
+    enter.
+  reported_stats:
+    chi_square: 3.37
+    df: 1
+    p_value: 0.06
+    overall_chi_square: 8.03
+    overall_p: 0.045
+    read_from_figure: true
+  comparison:
+    type: survival
+    adjusted_for:
+    - label: post-engraftment hospital stay
+  claim_id: PMC13702346.c27
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: time from diagnosis to transplant
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3A
+    quote: The overall model was significant, p = 0.045. In stepwise analyses, only stay post-engraftment was a significant
+      predictor, with time from diagnosis to treatment and delayed recall scores not entering the equation.
+  backed_by:
+  - e01
+  notes: Continuous stay model. Forward Cox selection in order of stay, delayed memory and diagnosis-to-transplant interval.
+    Did not enter. Step statistics only, no hazard ratio reported. Other variables listed as candidates do not necessarily
+    enter.
+  reported_stats:
+    chi_square: 1.66
+    df: 1
+    p_value: 0.2
+    overall_chi_square: 8.03
+    overall_p: 0.045
+    read_from_figure: true
+  comparison:
+    type: survival
+    adjusted_for:
+    - label: post-engraftment hospital stay
+  claim_id: PMC13702346.c28
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: post-engraftment hospitalization of at least seven days
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3A
+    quote: As a secondary analysis to enhance clinical interpretability, the Cox proportional hazard model was repeated using
+      an empirically derived cutoff corresponding to the 80th percentile for post-engraftment length of stay (≥7 days). The
+      overall model remained significant, p = 0.035. In this analysis, stays over the 80th percentile entered the equation
+      first, p = 0.025, followed by RBANS delayed memory performance, p = 0.03, with time from diagnosis to treatment again
+      not entering the equation.
+  backed_by:
+  - e01
+  notes: Secondary model with empirical stay cutoff. Forward Cox selection in order of stay, delayed memory and diagnosis-to-transplant
+    interval. Selected. Step statistics only, no hazard ratio reported. Other variables listed as candidates do not necessarily
+    enter.
+  reported_stats:
+    chi_square: 5.04
+    df: 1
+    p_value: 0.025
+    overall_chi_square: 8.58
+    overall_p: 0.035
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: post-engraftment stay under seven days
+  claim_id: PMC13702346.c29
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: memory performance
+    id: EFO:0004874
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: increase
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3A
+    quote: As a secondary analysis to enhance clinical interpretability, the Cox proportional hazard model was repeated using
+      an empirically derived cutoff corresponding to the 80th percentile for post-engraftment length of stay (≥7 days). The
+      overall model remained significant, p = 0.035. In this analysis, stays over the 80th percentile entered the equation
+      first, p = 0.025, followed by RBANS delayed memory performance, p = 0.03, with time from diagnosis to treatment again
+      not entering the equation.
+  backed_by:
+  - e01
+  notes: Secondary model with empirical stay cutoff. Forward Cox selection in order of stay, delayed memory and diagnosis-to-transplant
+    interval. Selected. Step statistics only, no hazard ratio reported. Other variables listed as candidates do not necessarily
+    enter.
+  reported_stats:
+    chi_square: 4.51
+    df: 1
+    p_value: 0.03
+    overall_chi_square: 8.58
+    overall_p: 0.035
+    read_from_figure: true
+  comparison:
+    type: survival
+    adjusted_for:
+    - label: post-engraftment hospitalization of at least seven days
+  claim_id: PMC13702346.c30
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: time from diagnosis to transplant
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3A
+    quote: As a secondary analysis to enhance clinical interpretability, the Cox proportional hazard model was repeated using
+      an empirically derived cutoff corresponding to the 80th percentile for post-engraftment length of stay (≥7 days). The
+      overall model remained significant, p = 0.035. In this analysis, stays over the 80th percentile entered the equation
+      first, p = 0.025, followed by RBANS delayed memory performance, p = 0.03, with time from diagnosis to treatment again
+      not entering the equation.
+  backed_by:
+  - e01
+  notes: Secondary model with empirical stay cutoff. Forward Cox selection in order of stay, delayed memory and diagnosis-to-transplant
+    interval. Did not enter. Step statistics only, no hazard ratio reported. Other variables listed as candidates do not necessarily
+    enter.
+  reported_stats:
+    chi_square: 1.01
+    df: 1
+    p_value: 0.32
+    overall_chi_square: 8.58
+    overall_p: 0.035
+    read_from_figure: true
+  comparison:
+    type: survival
+    adjusted_for:
+    - label: post-engraftment hospitalization of at least seven days
+    - label: RBANS delayed memory
+  claim_id: PMC13702346.c31
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: mortality
+    id: EFO:0004352
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: post-engraftment stay at least seven days
+  direction: increase
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: Patients with prolonged post-engraftment hospitalization experienced substantially higher overall mortality (57%
+      vs. 31%), X2(1) = 6.354, p = 0.01 and there were also differences in survival time in those who did die during the follow-up
+      period.
+  backed_by:
+  - e01
+  notes: Crude mortality. Empirical cutoff requires independent validation.
+  reported_stats:
+    prolonged_percent: 57
+    shorter_percent: 31
+    chi_square: 6.354
+    p_value: 0.01
+  comparison:
+    type: two_group
+    comparator:
+      label: post-engraftment stay under seven days
+  claim_id: PMC13702346.c32
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: mortality
+    id: EFO:0004352
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: impaired delayed recall
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: For lower vs. higher scores on delayed recall memory participants without impairments had a 32% risk of mortality
+      while those with impairments had a 45% risk, which was not a significant difference, X2(1) = 2.25, p = 0.13 The results
+      of the analyses are also presented in Table 3.
+  backed_by:
+  - e01
+  notes: Crude mortality. Text uses ≤85, Table 3B uses <85 for the lower memory group.
+  reported_stats:
+    impaired_percent: 45
+    unimpaired_percent: 32
+    chi_square: 2.25
+    p_value: 0.13
+  comparison:
+    type: two_group
+    comparator:
+      label: unimpaired delayed recall
+  claim_id: PMC13702346.c33
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: time to death among decedents
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: prolonged post-engraftment stay
+  direction: decrease
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4 and Table 3B
+    quote: Among patients who died, those with shorter post-engraftment hospital stays had a longer mean and median survival
+      times than those with prolonged post-engraftment hospitalization, with differences in median survival times being significant
+      defined by exceeding the 95% CI.
+  backed_by:
+  - e04
+  notes: Table 3B Kaplan–Meier medians 952 vs 1314 days, means 1254.04 vs 1461.19. Figure 4 displays ranked bars with different
+    medians. Its Mann–Whitney result is shown. Decedents only, 24 vs 55.
+  reported_stats:
+    longer_stay_median_days: 916
+    shorter_stay_median_days: 1469
+    mann_whitney_u: 860
+    p_value: 0.033
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: shorter post-engraftment stay
+  claim_id: PMC13702346.c34
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: time to death among decedents
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: better baseline delayed recall
+  direction: increase
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5 and Table 3B
+    quote: Median scores for survival were also longer for particiapnts with higher delayed recall scores, with differences
+      in median survival times being significant, as defined by exceeding the 95% CI. Figure 4 and Figure 5 depict the results
+      of Kaplan-Meyer life table analyses life tables examining duration of survival in non-surviving cases as a function
+      of stays of <7 days and ≥7 days and lower versus higher delayed recall performance. Delayed recall performance was divided
+      at an age-corrected scale score of 85 or less (−1.0 SD compared to age-corrected normative standards <17th percentile).
+  backed_by:
+  - e05
+  notes: Figure 5 rank comparison in 52 vs 24 decedents. Text calls medians significantly different using confidence intervals,
+    Table 3B Kaplan–Meier medians 1344 vs 878 days. Plotted rank test is nonsignificant. Threshold boundary also differs.
+  reported_stats:
+    better_median_days: 1148
+    worse_median_days: 980
+    mann_whitney_u: 682
+    p_value: 0.521
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: worse baseline delayed recall
+  claim_id: PMC13702346.c35
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: delayed recall below the third percentile
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: non-survivors
+  direction: increase
+  significance: not_reported
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Discussion
+    quote: Regardless of origin, the memory performance seen in some participants was quite poor, with 10% of the non-survivors
+      performing at less than the age-corrected third percentile on delayed recall, (−2 SD) compared to 3% of survivors.
+  backed_by:
+  - e01
+  notes: Descriptive tail of the age-normed scale. No separate test reported.
+  reported_stats:
+    non_survivors_percent: 10
+    survivors_percent: 3
+  comparison:
+    type: two_group
+    comparator:
+      label: long-term survivors
+  claim_id: PMC13702346.c36
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: cognitive function measurement
+    id: EFO:0008354
+  predicate: associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: not_stated
+  asserted_strength: associational
+  claim_type: open_question
+  author_certainty: speculated
+  backed_by:
+  - e01
+  rests_on: text
+  locator:
+    section: Conclusions
+    quote: Future studies should validate these findings in independent cohorts, determine whether interventions attempting
+      to reduce the burden of cognitive challenges or post-transplant complications improve long-term outcomes, and formally
+      evaluate whether post-engraftment recovery mediates the relationship between baseline cognitive function and survival.
+  notes: Is the link between cognition before transplant and subsequent survival mediated by recovery after engraftment?
+  claim_id: PMC13702346.c37
+  context_id: ctx1
+discrepancies:
+- discrepancy_id: d01
+  kind: within_paper
+  claim_ids:
+  - PMC13702346.c04
+  statements:
+  - locator:
+      section: Results
+    quote: Only one pre-transplant variable, trait anxiety, was correlated with length of stay post-engraftment, r = 0.22,
+      p = 0.003 and time to engraftment did not correlate with stay post-engraftment, r = −0.05, p = 0.45.
+  - locator:
+      section: Results
+      figure_or_table: Figure 3
+    read_from_figure: true
+    quote: The Pearson annotation gives r=.20 and P=.001 in 246 observations.
+- discrepancy_id: d02
+  kind: within_paper
+  claim_ids:
+  - PMC13702346.c05
+  statements:
+  - locator:
+      section: Results
+    quote: When stay post engraftment was predicted by STAI Trait scores, the results were significant for both linear, F(1,244)
+      = 8.99, p < 0.001, R2 = 0.052, and non-linear, F (2,243) = 4.88, p = 0.005, R2 = 0.048, models.
+  - locator:
+      section: Results
+      figure_or_table: Figure 3
+    read_from_figure: true
+    quote: Linear F is 10.91, quadratic F is 5.54. Both plotted fits slope upward.
+- discrepancy_id: d03
+  kind: within_paper
+  claim_ids:
+  - PMC13702346.c33
+  statements:
+  - locator:
+      section: Results
+    quote: Delayed recall performance was divided at an age-corrected scaled score of 85 or less (−1.0 SD compared to age-corrected
+      normative standards <17th percentile).
+  - locator:
+      section: Results
+    quote: Delayed Memory < 85 1050.94 190.39 [677.78, 1424.11] 878.00 185.42 [514.57, 1241.43]
+- discrepancy_id: d04
+  kind: within_paper
+  claim_ids:
+  - PMC13702346.c34
+  statements:
+  - locator:
+      section: Results
+    quote: Below 80th percentile 1461.19 110.94 [1243.76, 1678.63] 1314.00 153.52 [1013.10, 1614.90] 80th percentile or above
+      1254.04 205.86 [850.55, 1657.53] 952.00 51.63 [850.81, 1053.19]
+  - locator:
+      section: Results
+      figure_or_table: Figure 4
+    read_from_figure: true
+    quote: The annotated medians for shorter and longer stays are 1469 and 916 days.
+- discrepancy_id: d05
+  kind: within_paper
+  claim_ids:
+  - PMC13702346.c35
+  statements:
+  - locator:
+      section: Results
+    quote: Median scores for survival were also longer for particiapnts with higher delayed recall scores, with differences
+      in median survival times being significant, as defined by exceeding the 95% CI.
+  - locator:
+      section: Results
+      figure_or_table: Figure 5
+    read_from_figure: true
+    quote: The plotted rank comparison is nonsignificant with P=.521.
+- discrepancy_id: d06
+  kind: within_paper
+  claim_ids:
+  - PMC13702346.c35
+  statements:
+  - locator:
+      section: Results
+    quote: Delayed Memory > 84 1441.50 113.44 [1219.17, 1663.63] 1344.00 148.31 [1022.29, 1605.71] Delayed Memory < 85 1050.94
+      190.39 [677.78, 1424.11] 878.00 185.42 [514.57, 1241.43]
+  - locator:
+      section: Results
+      figure_or_table: Figure 5
+    read_from_figure: true
+    quote: Better and worse recall groups have printed medians of 1148 and 980 days.
