@@ -1,0 +1,1159 @@
+schema_version: '0.4'
+paper_id: PMC13249137
+claims:
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: physicians providing follow-up data
+  object:
+    kind: measured_outcome
+    label: randomized physicians
+  predicate: occurs_in
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: After dropouts, 45 PCP (4 PCP in 2 group practices) in the control group collected data on 1800 patients and 38
+      PCP (6 PCP from 3 group practices) in the intervention group collected data on 1520 patients.
+  reported_stats:
+    numerator: 83
+    denominator: 110
+    intervention: 38
+    intervention_n: 56
+    control: 45
+    control_n: 54
+  notes: Practice count differs between Results and flowchart footnote. Differential loss could explain the main association.
+  claim_id: PMC13249137.c01
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: physician with prior or newly prescribed FOBT
+  object:
+    kind: measured_outcome
+    label: mailed training and screening decision aids
+  predicate: differs_between
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2
+    quote: 'In the main pre-defined analyses on 2018 data, PCP in the intervention group were more likely to have at least
+      one patient previously tested with FOBT, or to have prescribed at least one FOBT to eligible patients during the data
+      collection period (32/38; 84%; 95% CI: 69% to 93%), than PCP in the control group (25/45; 56%; 95% CI: 41% to 69%);
+      difference in absolute risk was 29% (unadjusted RR: 1.52; 95% CI: 1.13 to 2.04) (see Figs 2-3 and Table 2).'
+  comparison:
+    type: two_group
+    comparator:
+      label: control without training
+  reported_stats:
+    relative_risk: 1.52
+    intervention: 32
+    control: 25
+    intervention_n: 38
+    control_n: 45
+    p_value: 0.006
+    ci:
+      low: 1.13
+      high: 2.04
+      level: 95
+  notes: Table 2 gives P. Proxy for shared decisions, susceptible to selection bias.
+  claim_id: PMC13249137.c02
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: physician with prior or newly prescribed FOBT
+  object:
+    kind: measured_outcome
+    label: mailed training and screening decision aids
+  predicate: differs_between
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: PCP who had at least one patient previously tested with FOBT, or who prescribed at least one FOBT to eligible patients
+      - n (%) 25 (55.5) 32 (84.2) 1.52(1.13-2.04) 0.006 1.46(1.08-1.98) 0.015
+  comparison:
+    type: two_group
+    comparator:
+      label: control without training
+    adjusted_for:
+    - label: physician age
+    - label: physician gender
+    - label: practice area
+    - label: language region
+  reported_stats:
+    relative_risk: 1.46
+    intervention: 32
+    control: 25
+    intervention_n: 38
+    control_n: 45
+    p_value: 0.015
+    ci:
+      low: 1.08
+      high: 1.98
+      level: 95
+  notes: Table 2 gives P. Proxy for shared decisions, susceptible to selection bias.
+  claim_id: PMC13249137.c03
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: physician with at least 40 percent FOBT share
+  object:
+    kind: measured_outcome
+    label: mailed training and screening decision aids
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: PCP whose proportion of patients tested before the clinical visit or planning to be tested during the visit with
+      FOBT vs colonoscopy was at least 40% - n (%) 19 (42.2) 23 (60.5) 1.43(0.94-2.20) 0.100 1.43(0.94-2.18) 0.097
+  comparison:
+    type: two_group
+    comparator:
+      label: control without training
+  reported_stats:
+    relative_risk: 1.43
+    intervention: 23
+    control: 19
+    intervention_n: 38
+    control_n: 45
+    p_value: 0.1
+    ci:
+      low: 0.94
+      high: 2.2
+      level: 95
+  notes: Table uses at least 40%, Results also use above 40%.
+  claim_id: PMC13249137.c04
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: physician with at least 40 percent FOBT share
+  object:
+    kind: measured_outcome
+    label: mailed training and screening decision aids
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: PCP whose proportion of patients tested before the clinical visit or planning to be tested during the visit with
+      FOBT vs colonoscopy was at least 40% - n (%) 19 (42.2) 23 (60.5) 1.43(0.94-2.20) 0.100 1.43(0.94-2.18) 0.097
+  comparison:
+    type: two_group
+    comparator:
+      label: control without training
+    adjusted_for:
+    - label: physician age
+    - label: physician gender
+    - label: practice area
+    - label: language region
+  reported_stats:
+    relative_risk: 1.43
+    intervention: 23
+    control: 19
+    intervention_n: 38
+    control_n: 45
+    p_value: 0.097
+    ci:
+      low: 0.94
+      high: 2.18
+      level: 95
+  notes: Table uses at least 40%, Results also use above 40%.
+  claim_id: PMC13249137.c05
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: intention to prescribe FOBT above 40 percent
+  object:
+    kind: measured_outcome
+    label: mailed training and screening decision aids
+  predicate: differs_between
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: PCP intending to prescribe FOBT to >40% of their patients over the next 6 months - n (%) 10 (22.2) 21 (55.3) 2.49(1.34-4.63)
+      0.004 2.37(1.33-4.24) 0.004
+  comparison:
+    type: two_group
+    comparator:
+      label: control without training
+  reported_stats:
+    relative_risk: 2.49
+    intervention: 21
+    control: 10
+    intervention_n: 38
+    control_n: 45
+    p_value: 0.004
+    ci:
+      low: 1.34
+      high: 4.63
+      level: 95
+  notes: Six-month intent. Table uses above 40%, text uses at least 40%.
+  claim_id: PMC13249137.c06
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: intention to prescribe FOBT above 40 percent
+  object:
+    kind: measured_outcome
+    label: mailed training and screening decision aids
+  predicate: differs_between
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: PCP intending to prescribe FOBT to >40% of their patients over the next 6 months - n (%) 10 (22.2) 21 (55.3) 2.49(1.34-4.63)
+      0.004 2.37(1.33-4.24) 0.004
+  comparison:
+    type: two_group
+    comparator:
+      label: control without training
+    adjusted_for:
+    - label: physician age
+    - label: physician gender
+    - label: practice area
+    - label: language region
+  reported_stats:
+    relative_risk: 2.37
+    intervention: 21
+    control: 10
+    intervention_n: 38
+    control_n: 45
+    p_value: 0.004
+    ci:
+      low: 1.33
+      high: 4.24
+      level: 95
+  notes: Six-month intent. Table uses above 40%, text uses at least 40%.
+  claim_id: PMC13249137.c07
+  context_id: ctx1
+- backed_by:
+  - e6
+  subject:
+    kind: measured_outcome
+    label: up-to-date screening before discussion
+  object:
+    kind: measured_outcome
+    label: mailed training and screening decision aids
+  predicate: differs_between
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Patients up to date with CRC testing before discussion - n/N (%) 829/1728 (48.0) 785/1443 (54.4) 1.13(1.06-1.21)
+      <0.001 1.11(1.04-1.19)** 0.003
+  comparison:
+    type: two_group
+    comparator:
+      label: control without training
+  reported_stats:
+    relative_risk: 1.13
+    intervention: 785
+    control: 829
+    intervention_n: 1443
+    control_n: 1728
+    p_value:
+      value: 0.001
+      relation: below
+    ci:
+      low: 1.06
+      high: 1.21
+      level: 95
+  notes: Post hoc patient outcome. FOBT within two years or colonoscopy within ten.
+  claim_id: PMC13249137.c08
+  context_id: ctx2
+- backed_by:
+  - e6
+  subject:
+    kind: measured_outcome
+    label: up-to-date screening before discussion
+  object:
+    kind: measured_outcome
+    label: mailed training and screening decision aids
+  predicate: differs_between
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Patients up to date with CRC testing before discussion - n/N (%) 829/1728 (48.0) 785/1443 (54.4) 1.13(1.06-1.21)
+      <0.001 1.11(1.04-1.19)** 0.003
+  comparison:
+    type: two_group
+    comparator:
+      label: control without training
+    adjusted_for:
+    - label: physician age
+    - label: physician gender
+    - label: practice area
+    - label: language region
+    - label: patient age
+    - label: patient gender
+  reported_stats:
+    relative_risk: 1.11
+    intervention: 785
+    control: 829
+    intervention_n: 1443
+    control_n: 1728
+    p_value: 0.003
+    ci:
+      low: 1.04
+      high: 1.19
+      level: 95
+  notes: Post hoc patient outcome. FOBT within two years or colonoscopy within ten.
+  claim_id: PMC13249137.c09
+  context_id: ctx2
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: distribution of physician FOBT rates
+  object:
+    kind: measured_outcome
+    label: mailed training and screening decision aids
+  predicate: differs_between
+  direction: increase
+  significance: not_reported
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3
+    quote: Each point represents one PCP and the proportion of eligible patients with previous or newly prescribed FOBT during
+      the data collection period.
+  comparison:
+    type: two_group
+    comparator:
+      label: control without training
+  notes: Central bar is higher with training. Large spread in both groups, no extra test inferred.
+  claim_id: PMC13249137.c10
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: physicians with prior patient FOBT
+  object:
+    kind: measured_outcome
+    label: mailed training and screening decision aids
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure S6
+    quote: '## Modified primary outcome: Proportion of PCP with at least one patient tested with FOBT before discussion (without
+      considering FOBT prescribed during the data collection period).'
+  comparison:
+    type: two_group
+    comparator:
+      label: control without training
+  reported_stats:
+    intervention_percent: 66
+    control_percent: 47
+    p_value: 0.08
+  notes: Modified endpoint excluding prescriptions at visit.
+  claim_id: PMC13249137.c11
+  context_id: ctx1
+- backed_by:
+  - e3
+  subject:
+    kind: measured_outcome
+    label: physician with prior or newly prescribed FOBT
+  object:
+    kind: measured_outcome
+    label: mailed training and screening decision aids
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table S3
+    quote: 'However, results on data collected in 2017 (before the intervention took place) among PCP randomized (including
+      PCP who did not collect data in 2018) suggest a first possible imbalance in randomization due to chance on the primary
+      outcome: 65% (24/37) of PCP in intervention group and 51% (19/37) in the control group already had met primary outcome
+      in 2017 (RR: 1.26, 95% CI: 0.85 to 1.88, see S3 Table).'
+  comparison:
+    type: two_group
+    comparator:
+      label: control without training
+  reported_stats:
+    relative_risk: 1.26
+    events: 24
+    n_group: 37
+    ref_events: 19
+    n_ref: 37
+    p_value: 0.25
+    ci:
+      low: 0.85
+      high: 1.88
+      level: 95
+  notes: 2017 before training. Grouped by eventual allocation.
+  claim_id: PMC13249137.c12
+  context_id: ctx1
+- backed_by:
+  - e4
+  subject:
+    kind: measured_outcome
+    label: physician with prior or newly prescribed FOBT
+  object:
+    kind: measured_outcome
+    label: mailed training and screening decision aids
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table S3
+    quote: 'In intervention group, 72% (21/29) of PCP met primary outcome in 2017 and 49% (16/33) in the control group (RR:
+      1.49, 95% CI: 0.98 to 2.28, see S3 Table).'
+  comparison:
+    type: two_group
+    comparator:
+      label: control without training
+  reported_stats:
+    relative_risk: 1.49
+    events: 21
+    n_group: 29
+    ref_events: 16
+    n_ref: 33
+    p_value: 0.06
+    ci:
+      low: 0.98
+      high: 2.28
+      level: 95
+  notes: 2017 dual participants. Grouped by eventual allocation. Main text and S3 agree. S4 control counts differ.
+  claim_id: PMC13249137.c13
+  context_id: ctx1
+- backed_by:
+  - e4
+  subject:
+    kind: measured_outcome
+    label: physician with prior or newly prescribed FOBT
+  object:
+    kind: measured_outcome
+    label: mailed training and screening decision aids
+  predicate: differs_between
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table S3
+    quote: 'Results were similar when restricting the sample to only PCP who participated in both the 2017 and 2018 data collection
+      for the primary outcome in 2018 (24/29; 83% vs 18/33; 55%; RR: 1.52; 95% CI: 1.06 to 2.17, see S3 Table).'
+  comparison:
+    type: two_group
+    comparator:
+      label: control without training
+  reported_stats:
+    relative_risk: 1.52
+    events: 24
+    n_group: 29
+    ref_events: 18
+    n_ref: 33
+    p_value: 0.02
+    ci:
+      low: 1.06
+      high: 2.17
+      level: 95
+  notes: 2018 dual participants. Grouped by eventual allocation. Main text and S3 agree. S4 control counts differ.
+  claim_id: PMC13249137.c14
+  context_id: ctx1
+- backed_by:
+  - e5
+  subject:
+    kind: measured_outcome
+    label: physician with prior or newly prescribed FOBT
+  object:
+    kind: measured_outcome
+    label: mailed training and screening decision aids
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table S3
+    quote: '## Sensitivity analysis for primary outcome of proportion of PCP who had at least one patient previously tested
+      with FOBT, or who prescribed at least one FOBT to eligible patients during the data collection period.'
+  comparison:
+    type: two_group
+    comparator:
+      label: control without training
+  reported_stats:
+    relative_risk: 1.34
+    events: 34
+    n_group: 45
+    ref_events: 27
+    n_ref: 48
+    p_value: 0.06
+    ci:
+      low: 0.99
+      high: 1.82
+      level: 95
+  notes: 2018 assuming unchanged rates for missing physicians. Grouped by eventual allocation.
+  claim_id: PMC13249137.c15
+  context_id: ctx1
+- backed_by:
+  - e13
+  subject:
+    kind: measured_outcome
+    label: physician with prior or newly prescribed FOBT
+  object:
+    kind: measured_outcome
+    label: '2018'
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table S3
+    quote: '## Sensitivity analysis for primary outcome of proportion of PCP who had at least one patient previously tested
+      with FOBT, or who prescribed at least one FOBT to eligible patients during the data collection period.'
+  comparison:
+    type: two_group
+    comparator:
+      label: '2017'
+  reported_stats:
+    relative_risk: 1.18
+    events: 57
+    n_group: 83
+    ref_events: 53
+    n_ref: 91
+    p_value: 0.16
+    ci:
+      low: 0.94
+      high: 1.48
+      level: 95
+  notes: all reporting physicians. Pooled arms.
+  claim_id: PMC13249137.c16
+  context_id: ctx1
+- backed_by:
+  - e4
+  subject:
+    kind: measured_outcome
+    label: physician with prior or newly prescribed FOBT
+  object:
+    kind: measured_outcome
+    label: '2018'
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table S3
+    quote: Finally, when contrasting the change within PCP from the 2017 and 2018 data, there was no significant increase
+      in proportion of PCP who met primary outcome between intervention and control group (see S3 Table).
+  comparison:
+    type: two_group
+    comparator:
+      label: '2017'
+  reported_stats:
+    relative_risk: 1.14
+    events: 42
+    n_group: 62
+    ref_events: 37
+    n_ref: 62
+    p_value: 0.35
+    ci:
+      low: 0.87
+      high: 1.48
+      level: 95
+  notes: physicians reporting both years. Pooled arms.
+  claim_id: PMC13249137.c17
+  context_id: ctx1
+- backed_by:
+  - e4
+  subject:
+    kind: measured_outcome
+    label: change in physician FOBT use
+  object:
+    kind: measured_outcome
+    label: mailed training and screening decision aids
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: Finally, when contrasting the change within PCP from the 2017 and 2018 data, there was no significant increase
+      in proportion of PCP who met primary outcome between intervention and control group (see S3 Table).
+  comparison:
+    type: two_group
+    comparator:
+      label: control without training
+  notes: Author statement about arm differences in change. S3 only gives pooled change, no interaction P transcribed.
+  claim_id: PMC13249137.c18
+  context_id: ctx1
+- backed_by:
+  - e4
+  subject:
+    kind: measured_outcome
+    label: physicians meeting 40 percent FOBT threshold
+  object:
+    kind: measured_outcome
+    label: dual participants
+  predicate: occurs_in
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table S4
+    quote: In addition, among PCP who participated in both data collections 2017 and 2018, the proportion of PCP whose patients
+      had ≥ 40% FOBT use increased in the intervention group (from 55.2% to 62.1%) but remained unchanged in the control group
+      (39.4% in both years) (S4 Table).
+  reported_stats:
+    intervention_percent_2017: 55.2
+    intervention_percent_2018: 62.1
+    control_percent_both: 39.4
+  notes: Descriptive. Control counts for the separate primary outcome differ from S3.
+  claim_id: PMC13249137.c19
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: physician discusses screening with at least half
+  object:
+    kind: measured_outcome
+    label: mailed training and screening decision aids
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: '(2) The number of PCP who discussed CRC screening with at least 50% of their eligible patients was similar in
+      both groups (47.4% in the intervention group; 55.6% in the control group; unadjusted: RR: 0.85; 95% CI: 0.56 to 1.31).'
+  comparison:
+    type: two_group
+    comparator:
+      label: control without training
+  reported_stats:
+    relative_risk: 0.85
+    intervention_percent: 47.4
+    control_percent: 55.6
+    ci:
+      low: 0.56
+      high: 1.31
+      level: 95
+  notes: Crude comparison, interval includes one.
+  claim_id: PMC13249137.c20
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: overall intention to prescribe screening
+  object:
+    kind: measured_outcome
+    label: mailed training and screening decision aids
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: '(4) Overall, the intervention had no statistically significant effect on PCP intention to prescribe CRC screening
+      tests (57.9% vs. 46.7% in the intervention and control group, respectively; unadjusted RR: 1.24; 95% CI: 0.82 to 1.88).'
+  comparison:
+    type: two_group
+    comparator:
+      label: control without training
+  reported_stats:
+    relative_risk: 1.24
+    intervention_percent: 57.9
+    control_percent: 46.7
+    ci:
+      low: 0.82
+      high: 1.88
+      level: 95
+  notes: Crude comparison, interval includes one.
+  claim_id: PMC13249137.c21
+  context_id: ctx1
+- backed_by:
+  - e6
+  subject:
+    kind: measured_outcome
+    label: up-to-date via FOBT
+  object:
+    kind: measured_outcome
+    label: mailed training and screening decision aids
+  predicate: differs_between
+  direction: increase
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: '- FOBT/FIT - n (%) 95 (5.5) 105 (7.2)'
+  comparison:
+    type: two_group
+    comparator:
+      label: control without training
+  reported_stats:
+    intervention_events: 105
+    control_events: 95
+    intervention_n: 1443
+    control_n: 1728
+  notes: Before discussion. Colonoscopy counts 680 vs 734.
+  claim_id: PMC13249137.c22
+  context_id: ctx2
+- backed_by:
+  - e7
+  subject:
+    kind: measured_outcome
+    label: screening discussed
+  object:
+    kind: measured_outcome
+    label: mailed training and screening decision aids
+  predicate: differs_between
+  direction: decrease
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: CRC screening discussed - n (%) 348 (46.8) 224 (43.9)
+  comparison:
+    type: two_group
+    comparator:
+      label: control without training
+  reported_stats:
+    intervention_events: 224
+    control_events: 348
+    intervention_n: 538
+    control_n: 768
+  notes: Printed percentages disagree with denominators. Counts used.
+  claim_id: PMC13249137.c23
+  context_id: ctx2
+- backed_by:
+  - e8
+  subject:
+    kind: measured_outcome
+    label: testing planned
+  object:
+    kind: measured_outcome
+    label: mailed training and screening decision aids
+  predicate: differs_between
+  direction: increase
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Test planned - n (%) 187 (53.7) 123 (54.9)
+  comparison:
+    type: two_group
+    comparator:
+      label: control without training
+  reported_stats:
+    intervention_events: 123
+    control_events: 187
+    intervention_n: 224
+    control_n: 348
+  notes: After discussion.
+  claim_id: PMC13249137.c24
+  context_id: ctx2
+- backed_by:
+  - e8
+  subject:
+    kind: measured_outcome
+    label: testing refused
+  object:
+    kind: measured_outcome
+    label: mailed training and screening decision aids
+  predicate: differs_between
+  direction: decrease
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Refused testing - n (%) 125 (35.9) 73 (32.6)
+  comparison:
+    type: two_group
+    comparator:
+      label: control without training
+  reported_stats:
+    intervention_events: 73
+    control_events: 125
+    intervention_n: 224
+    control_n: 348
+  notes: After discussion.
+  claim_id: PMC13249137.c25
+  context_id: ctx2
+- backed_by:
+  - e9
+  subject:
+    kind: measured_outcome
+    label: FOBT planned among tests chosen
+  object:
+    kind: measured_outcome
+    label: mailed training and screening decision aids
+  predicate: differs_between
+  direction: increase
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: FOBT - n (%) 60 (32.1) 75 (61.0)
+  comparison:
+    type: two_group
+    comparator:
+      label: control without training
+  reported_stats:
+    intervention_events: 75
+    control_events: 60
+    intervention_n: 123
+    control_n: 187
+  notes: Post hoc. Planned colonoscopy 48 vs 124.
+  claim_id: PMC13249137.c26
+  context_id: ctx2
+- backed_by:
+  - e10
+  subject:
+    kind: measured_outcome
+    label: low perceived risk cited among refusals
+  object:
+    kind: measured_outcome
+    label: mailed training and screening decision aids
+  predicate: differs_between
+  direction: increase
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Did not feel at risk of CRC - n (%) 53 (42.4) 50 (68.5)
+  comparison:
+    type: two_group
+    comparator:
+      label: control without training
+  reported_stats:
+    intervention_events: 50
+    control_events: 53
+    intervention_n: 73
+    control_n: 125
+  notes: Most frequent stated reason in each arm.
+  claim_id: PMC13249137.c27
+  context_id: ctx2
+- backed_by:
+  - e12
+  subject:
+    kind: measured_outcome
+    label: FOBT share among planned tests in 2017
+  object:
+    kind: measured_outcome
+    label: mailed training and screening decision aids
+  predicate: differs_between
+  direction: increase
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table S5
+    quote: When restricting analyses to PCP who participated in both the 2017 and 2018 data collections, 39.9% (65/163) of
+      patients of PCP in the control group planned FOBT vs 50% (73/146) of patients of PCP randomized into the intervention
+      group in 2017.
+  comparison:
+    type: two_group
+    comparator:
+      label: control without training
+  reported_stats:
+    intervention_events: 73
+    control_events: 65
+    intervention_n: 146
+    control_n: 163
+  notes: Dual physicians, grouped by trial allocation. Patient-level descriptive comparison.
+  claim_id: PMC13249137.c28
+  context_id: ctx2
+- backed_by:
+  - e12
+  subject:
+    kind: measured_outcome
+    label: up-to-date screening in 2017
+  object:
+    kind: measured_outcome
+    label: mailed training and screening decision aids
+  predicate: differs_between
+  direction: increase
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table S5
+    quote: In 2017 collected data, this difference was already apparent when restricting the sample to PCP who collected data
+      in 2017 and 2018 (see S5 Table).
+  comparison:
+    type: two_group
+    comparator:
+      label: control without training
+  reported_stats:
+    intervention_percent: 48.1
+    control_percent: 44.9
+  notes: Dual physicians, grouped by trial allocation, prior imbalance.
+  claim_id: PMC13249137.c29
+  context_id: ctx2
+- backed_by:
+  - e11
+  subject:
+    kind: measured_outcome
+    label: FOBT share among planned tests in 2018
+  object:
+    kind: measured_outcome
+    label: mailed training and screening decision aids
+  predicate: differs_between
+  direction: increase
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table S5
+    quote: In 2018, after randomization, the difference between groups decreased to 36% (50/139) of patients of PCP in the
+      control group and increased to 65.6% (63/96) in the intervention group (S5 Table).
+  comparison:
+    type: two_group
+    comparator:
+      label: control without training
+  reported_stats:
+    intervention_events: 63
+    control_events: 50
+    intervention_n: 96
+    control_n: 139
+  notes: Dual physicians, grouped by trial allocation. Patient-level descriptive comparison.
+  claim_id: PMC13249137.c30
+  context_id: ctx2
+- backed_by:
+  - e11
+  subject:
+    kind: measured_outcome
+    label: up-to-date screening in 2018
+  object:
+    kind: measured_outcome
+    label: mailed training and screening decision aids
+  predicate: differs_between
+  direction: increase
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table S5
+    quote: In 2017 collected data, this difference was already apparent when restricting the sample to PCP who collected data
+      in 2017 and 2018 (see S5 Table).
+  comparison:
+    type: two_group
+    comparator:
+      label: control without training
+  reported_stats:
+    intervention_percent: 54.4
+    control_percent: 49.9
+  notes: Dual physicians, grouped by trial allocation, prior imbalance.
+  claim_id: PMC13249137.c31
+  context_id: ctx2
+discrepancies:
+- discrepancy_id: d1
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: We randomized 96 PCP practices, 28 PCP worked with other PCP in the same practice (14 PCP practices each with max
+      2 participating PCP, see Fig 1).
+  - locator:
+      section: Results
+      figure_or_table: Figure 1
+    read_from_figure: true
+    quote: Footnote b reports 98 randomized practices versus 96 in the text.
+  claim_ids:
+  - PMC13249137.c01
+- discrepancy_id: d2
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: '(5) PCP in the intervention group were more likely to intend to prescribe FOBT to ≥ 40% of their patients than
+      PCP in the control group (55% intervention vs. 22% control; unadjusted RR: 2.49; 95% CI: 1.34 to 4.63) (see Table 2,
+      adjusted results).'
+  - locator:
+      section: Results
+      figure_or_table: Table 2
+    quote: PCP intending to prescribe FOBT to >40% of their patients over the next 6 months - n (%) 10 (22.2) 21 (55.3) 2.49(1.34-4.63)
+      0.004 2.37(1.33-4.24) 0.004
+  claim_ids:
+  - PMC13249137.c06
+  - PMC13249137.c07
+- discrepancy_id: d3
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: Among the 83 PCP who collected data in 2018, 63 (76%) (30 in intervention group and 33 in control group) collected
+      data in the 2017 data collection [9].
+  - locator:
+      section: Results
+      figure_or_table: Supplementary Table S3
+    read_from_figure: true
+    quote: Dual participants are 29 plus 33, compared with 30 plus 33 in recruitment text.
+  claim_ids:
+  - PMC13249137.c13
+  - PMC13249137.c14
+  - PMC13249137.c17
+- discrepancy_id: d4
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: 'In intervention group, 72% (21/29) of PCP met primary outcome in 2017 and 49% (16/33) in the control group (RR:
+      1.49, 95% CI: 0.98 to 2.28, see S3 Table).'
+  - locator:
+      section: Results
+      figure_or_table: Supplementary Table S4
+    read_from_figure: true
+    quote: Control count is 19/33 in 2017 whereas S3 and text use 16/33.
+  claim_ids:
+  - PMC13249137.c13
+- discrepancy_id: d5
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: 'Results were similar when restricting the sample to only PCP who participated in both the 2017 and 2018 data collection
+      for the primary outcome in 2018 (24/29; 83% vs 18/33; 55%; RR: 1.52; 95% CI: 1.06 to 2.17, see S3 Table).'
+  - locator:
+      section: Results
+      figure_or_table: Supplementary Table S4
+    read_from_figure: true
+    quote: Control count is 21/33 in 2018 whereas S3 and text use 18/33.
+  claim_ids:
+  - PMC13249137.c14

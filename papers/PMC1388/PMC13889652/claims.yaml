@@ -1,0 +1,1419 @@
+schema_version: '0.4'
+paper_id: PMC13889652
+claims:
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: relevant colorectal pathology
+  object:
+    kind: measured_outcome
+    label: initially FIT-positive adults
+  predicate: occurs_in
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: A normal examination was the most common colonoscopy finding, observed in 259 participants (42.3%), followed by
+      lesions not requiring surveillance in 164 (26.8%). Lesions meeting criteria for endoscopic surveillance were identified
+      in 162 patients (26.5%), and CRC was diagnosed in 27 (4.4%). Overall, relevant pathology, defined as CRC or a lesion
+      requiring surveillance, was detected in 189 participants (30.9%).
+  reported_stats:
+    numerator: 189
+    denominator: 612
+    normal: 259
+    non_surveillance: 164
+    surveillance: 162
+    crc: 27
+  claim_id: PMC13889652.c01
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: negative repeat FIT
+  object:
+    kind: measured_outcome
+    label: initially FIT-positive adults
+  predicate: occurs_in
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure S1
+    quote: Using the same cutoff as the first FIT (20 µg/g), 415 of 612 participants (67.8%) had a negative second FIT. Sensitivity
+      for relevant pathology was 58.7%, and 77.8% for CRC. When the positivity threshold was lowered to 10 µg/g, 381 participants
+      (62.3%) remained FIT-negative, while sensitivity increased to 65.1% for relevant pathology and 85.2% for CRC.
+  reported_stats:
+    numerator: 415
+    denominator: 612
+    negative_at_10: 381
+    missed_relevant_at_20: 78
+    missed_crc_at_20: 6
+  notes: Main count uses cutoff 20. Collection intervals not recorded.
+  claim_id: PMC13889652.c02
+  context_id: ctx1
+- claim_kind: method_performance
+  backed_by:
+  - e1
+  method:
+    kind: method
+    label: FIT2 at 20
+  task:
+    label: Detection of CRC or surveillance lesions
+  comparison_outcome: standalone
+  metrics:
+  - name: sensitivity
+    higher_is_better: true
+    method_value: 58.7
+    unit: percent
+    uncertainty:
+      ci:
+        low: 51.6
+        high: 65.5
+        level: 95
+  - name: specificity
+    higher_is_better: true
+    method_value: 79.7
+    unit: percent
+    uncertainty:
+      ci:
+        low: 75.6
+        high: 83.2
+        level: 95
+  - name: ppv
+    higher_is_better: true
+    method_value: 56.3
+    unit: percent
+    uncertainty:
+      ci:
+        low: 49.4
+        high: 63.1
+        level: 95
+  - name: npv
+    higher_is_better: true
+    method_value: 81.2
+    unit: percent
+    uncertainty:
+      ci:
+        low: 77.2
+        high: 84.7
+        level: 95
+  significance: not_tested
+  evaluation_split: authors_own_data
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: 20 µg/g Relevant pathology 58.7% (51.6%-65.5%; 111/189) 79.7% (75.6%-83.2%; 337/423) 56.3% (49.4%-63.1%; 111/197)
+      81.2% (77.2%-84.7%; 337/415)
+  notes: Wilson intervals. 189 with relevant pathology.
+  claim_id: PMC13889652.c03
+  context_id: ctx1
+- claim_kind: method_performance
+  backed_by:
+  - e1
+  method:
+    kind: method
+    label: FIT2 at 20
+  task:
+    label: Detection of CRC
+  comparison_outcome: standalone
+  metrics:
+  - name: sensitivity
+    higher_is_better: true
+    method_value: 77.8
+    unit: percent
+    uncertainty:
+      ci:
+        low: 59.2
+        high: 89.4
+        level: 95
+  - name: specificity
+    higher_is_better: true
+    method_value: 69.9
+    unit: percent
+    uncertainty:
+      ci:
+        low: 66.1
+        high: 73.5
+        level: 95
+  - name: ppv
+    higher_is_better: true
+    method_value: 10.7
+    unit: percent
+    uncertainty:
+      ci:
+        low: 7.1
+        high: 15.7
+        level: 95
+  - name: npv
+    higher_is_better: true
+    method_value: 98.6
+    unit: percent
+    uncertainty:
+      ci:
+        low: 96.9
+        high: 99.3
+        level: 95
+  significance: not_tested
+  evaluation_split: authors_own_data
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: CRC 77.8% (59.2%-89.4%; 21/27) 69.9% (66.1%-73.5%; 409/585) 10.7% (7.1%-15.7%; 21/197) 98.6% (96.9%-99.3%; 409/415)
+  notes: Wilson intervals. Only 27 CRC cases.
+  claim_id: PMC13889652.c04
+  context_id: ctx1
+- claim_kind: method_performance
+  backed_by:
+  - e1
+  method:
+    kind: method
+    label: FIT2 at 10
+  task:
+    label: Detection of CRC or surveillance lesions
+  comparison_outcome: standalone
+  metrics:
+  - name: sensitivity
+    higher_is_better: true
+    method_value: 65.1
+    unit: percent
+    uncertainty:
+      ci:
+        low: 58
+        high: 71.5
+        level: 95
+  - name: specificity
+    higher_is_better: true
+    method_value: 74.5
+    unit: percent
+    uncertainty:
+      ci:
+        low: 70.1
+        high: 78.4
+        level: 95
+  - name: ppv
+    higher_is_better: true
+    method_value: 53.2
+    unit: percent
+    uncertainty:
+      ci:
+        low: 46.8
+        high: 59.6
+        level: 95
+  - name: npv
+    higher_is_better: true
+    method_value: 82.7
+    unit: percent
+    uncertainty:
+      ci:
+        low: 78.6
+        high: 86.1
+        level: 95
+  significance: not_tested
+  evaluation_split: authors_own_data
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: 10 µg/g Relevant pathology 65.1% (58.0%-71.5%; 123/189) 74.5% (70.1%-78.4%; 315/423) 53.2% (46.8%-59.6%; 123/231)
+      82.7% (78.6%-86.1%; 315/381)
+  notes: Wilson intervals. 189 with relevant pathology.
+  claim_id: PMC13889652.c05
+  context_id: ctx1
+- claim_kind: method_performance
+  backed_by:
+  - e1
+  method:
+    kind: method
+    label: FIT2 at 10
+  task:
+    label: Detection of CRC
+  comparison_outcome: standalone
+  metrics:
+  - name: sensitivity
+    higher_is_better: true
+    method_value: 85.2
+    unit: percent
+    uncertainty:
+      ci:
+        low: 67.5
+        high: 94.1
+        level: 95
+  - name: specificity
+    higher_is_better: true
+    method_value: 64.4
+    unit: percent
+    uncertainty:
+      ci:
+        low: 60.5
+        high: 68.2
+        level: 95
+  - name: ppv
+    higher_is_better: true
+    method_value: 10
+    unit: percent
+    uncertainty:
+      ci:
+        low: 6.7
+        high: 14.5
+        level: 95
+  - name: npv
+    higher_is_better: true
+    method_value: 99
+    unit: percent
+    uncertainty:
+      ci:
+        low: 97.3
+        high: 99.6
+        level: 95
+  significance: not_tested
+  evaluation_split: authors_own_data
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: CRC 85.2% (67.5%-94.1%; 23/27) 64.4% (60.5%-68.2%; 377/585) 10.0% (6.7%-14.5%; 23/231) 99.0% (97.3%-99.6%; 377/381)
+  notes: Wilson intervals. Only 27 CRC cases.
+  claim_id: PMC13889652.c06
+  context_id: ctx1
+- claim_kind: method_performance
+  backed_by:
+  - e1
+  method:
+    kind: method
+    label: FIT1 at 35 or FIT2 at 20
+  task:
+    label: Detection of CRC or surveillance lesions
+  comparison_outcome: standalone
+  metrics:
+  - name: sensitivity
+    higher_is_better: true
+    method_value: 92.1
+    unit: percent
+    uncertainty:
+      ci:
+        low: 87.3
+        high: 95.1
+        level: 95
+  - name: specificity
+    higher_is_better: true
+    method_value: 28.8
+    unit: percent
+    uncertainty:
+      ci:
+        low: 24.7
+        high: 33.3
+        level: 95
+  - name: ppv
+    higher_is_better: true
+    method_value: 36.6
+    unit: percent
+    uncertainty:
+      ci:
+        low: 32.4
+        high: 41.1
+        level: 95
+  - name: npv
+    higher_is_better: true
+    method_value: 89.1
+    unit: percent
+    uncertainty:
+      ci:
+        low: 82.7
+        high: 93.3
+        level: 95
+  significance: not_tested
+  evaluation_split: authors_own_data
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 'FIT1: 35 µg/gFIT2: 20 µg/g Relevant pathology 92.1% (87.3%-95.1%; 174/189) 28.8% (24.7%-33.3%; 122/423) 36.6%
+      (32.4%-41.1%; 174/475) 89.1% (82.7%-93.3%; 122/137)'
+  notes: Wilson intervals. 189 with relevant pathology. Includes threshold selection subset.
+  claim_id: PMC13889652.c07
+  context_id: ctx1
+- claim_kind: method_performance
+  backed_by:
+  - e1
+  method:
+    kind: method
+    label: FIT1 at 35 or FIT2 at 20
+  task:
+    label: Detection of CRC
+  comparison_outcome: standalone
+  metrics:
+  - name: sensitivity
+    higher_is_better: true
+    method_value: 100
+    unit: percent
+    uncertainty:
+      ci:
+        low: 87.5
+        high: 100
+        level: 95
+  - name: specificity
+    higher_is_better: true
+    method_value: 23.4
+    unit: percent
+    uncertainty:
+      ci:
+        low: 20.2
+        high: 27
+        level: 95
+  - name: ppv
+    higher_is_better: true
+    method_value: 5.7
+    unit: percent
+    uncertainty:
+      ci:
+        low: 3.9
+        high: 8.1
+        level: 95
+  - name: npv
+    higher_is_better: true
+    method_value: 100
+    unit: percent
+    uncertainty:
+      ci:
+        low: 97.3
+        high: 100
+        level: 95
+  significance: not_tested
+  evaluation_split: authors_own_data
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: CRC 100% (87.5%-100%; 27/27) 23.4% (20.2%-27.0%; 137/585) 5.7% (3.9%-8.1%; 27/475) 100% (97.3%-100%; 137/137)
+  notes: Wilson intervals. Only 27 CRC cases. Includes threshold selection subset.
+  claim_id: PMC13889652.c08
+  context_id: ctx1
+- claim_kind: method_performance
+  backed_by:
+  - e1
+  method:
+    kind: method
+    label: FIT1 at 50 or FIT2 at 20
+  task:
+    label: Detection of CRC or surveillance lesions
+  comparison_outcome: standalone
+  metrics:
+  - name: sensitivity
+    higher_is_better: true
+    method_value: 85.2
+    unit: percent
+    uncertainty:
+      ci:
+        low: 79.4
+        high: 89.5
+        level: 95
+  - name: specificity
+    higher_is_better: true
+    method_value: 44.4
+    unit: percent
+    uncertainty:
+      ci:
+        low: 39.8
+        high: 49.2
+        level: 95
+  - name: ppv
+    higher_is_better: true
+    method_value: 40.7
+    unit: percent
+    uncertainty:
+      ci:
+        low: 35.9
+        high: 45.6
+        level: 95
+  - name: npv
+    higher_is_better: true
+    method_value: 87
+    unit: percent
+    uncertainty:
+      ci:
+        low: 81.9
+        high: 90.9
+        level: 95
+  significance: not_tested
+  evaluation_split: authors_own_data
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 'FIT1: 50 µg/gFIT2: 20 µg/g Relevant pathology 85.2% (79.4%-89.5%; 161/189) 44.4% (39.8%-49.2%; 188/423) 40.7%
+      (35.9%-45.6%; 161/396) 87.0% (81.9%-90.9%; 188/216)'
+  notes: Wilson intervals. 189 with relevant pathology. Includes threshold selection subset.
+  claim_id: PMC13889652.c09
+  context_id: ctx1
+- claim_kind: method_performance
+  backed_by:
+  - e1
+  method:
+    kind: method
+    label: FIT1 at 50 or FIT2 at 20
+  task:
+    label: Detection of CRC
+  comparison_outcome: standalone
+  metrics:
+  - name: sensitivity
+    higher_is_better: true
+    method_value: 92.6
+    unit: percent
+    uncertainty:
+      ci:
+        low: 76.6
+        high: 97.9
+        level: 95
+  - name: specificity
+    higher_is_better: true
+    method_value: 36.6
+    unit: percent
+    uncertainty:
+      ci:
+        low: 32.8
+        high: 40.6
+        level: 95
+  - name: ppv
+    higher_is_better: true
+    method_value: 6.3
+    unit: percent
+    uncertainty:
+      ci:
+        low: 4.3
+        high: 9.2
+        level: 95
+  - name: npv
+    higher_is_better: true
+    method_value: 99.1
+    unit: percent
+    uncertainty:
+      ci:
+        low: 96.7
+        high: 99.7
+        level: 95
+  significance: not_tested
+  evaluation_split: authors_own_data
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: CRC 92.6% (76.6%-97.9%; 25/27) 36.6% (32.8%-40.6%; 214/585) 6.3% (4.3%-9.2%; 25/396) 99.1% (96.7%-99.7%; 214/216)
+  notes: Wilson intervals. Only 27 CRC cases. Includes threshold selection subset.
+  claim_id: PMC13889652.c10
+  context_id: ctx1
+- claim_kind: method_performance
+  backed_by:
+  - e1
+  method:
+    kind: method
+    label: continuous FIT2
+  task:
+    label: Detection of CRC or surveillance lesions
+  comparison_outcome: outperforms
+  metrics:
+  - name: auc
+    higher_is_better: true
+    method_value: 0.742
+    p_value: 0.003
+    uncertainty:
+      ci:
+        low: 0.697
+        high: 0.787
+        level: 95
+    comparator_value: 0.656
+  significance: significant
+  evaluation_split: authors_own_data
+  rests_on: text
+  locator:
+    section: Results
+    quote: When analyzed as a continuous variable, the second FIT showed an AUC of 0.742 (95% CI, 0.697-0.787) for relevant
+      pathology and 0.817 (95% CI, 0.731-0.903) for CRC. FIT2 showed significantly higher AUCs than FIT1 for both relevant
+      pathology (0.742 vs. 0.656; p = 0.003) and CRC (0.817 vs. 0.677; p = 0.037).
+  notes: Paired DeLong test. Restricted FIT1 range.
+  comparator:
+    kind: method
+    label: continuous FIT1
+  claim_id: PMC13889652.c11
+  context_id: ctx1
+- claim_kind: method_performance
+  backed_by:
+  - e1
+  method:
+    kind: method
+    label: continuous FIT2
+  task:
+    label: Detection of CRC
+  comparison_outcome: outperforms
+  metrics:
+  - name: auc
+    higher_is_better: true
+    method_value: 0.817
+    p_value: 0.037
+    uncertainty:
+      ci:
+        low: 0.731
+        high: 0.903
+        level: 95
+    comparator_value: 0.677
+  significance: significant
+  evaluation_split: authors_own_data
+  rests_on: text
+  locator:
+    section: Results
+    quote: When analyzed as a continuous variable, the second FIT showed an AUC of 0.742 (95% CI, 0.697-0.787) for relevant
+      pathology and 0.817 (95% CI, 0.731-0.903) for CRC. FIT2 showed significantly higher AUCs than FIT1 for both relevant
+      pathology (0.742 vs. 0.656; p = 0.003) and CRC (0.817 vs. 0.677; p = 0.037).
+  notes: Paired DeLong test. Restricted FIT1 range.
+  comparator:
+    kind: method
+    label: continuous FIT1
+  claim_id: PMC13889652.c12
+  context_id: ctx1
+- claim_kind: method_performance
+  backed_by:
+  - e1
+  method:
+    kind: method
+    label: joint log FIT model
+  task:
+    label: Detection of CRC or surveillance lesions
+  comparison_outcome: outperforms
+  metrics:
+  - name: auc
+    higher_is_better: true
+    method_value: 0.766
+    p_value:
+      value: 0.001
+      relation: below
+    comparator_value: 0.656
+  significance: significant
+  evaluation_split: authors_own_data
+  rests_on: text
+  locator:
+    section: Results
+    quote: Adding log-transformed FIT2 to a model containing FIT1 significantly improved prediction of relevant pathology
+      (p < 0.001), increasing the AUC from 0.656 to 0.766.
+  notes: P is the likelihood ratio test for adding FIT2, not a test of AUC difference.
+  comparator:
+    kind: method
+    label: log FIT1 model
+  claim_id: PMC13889652.c13
+  context_id: ctx1
+- claim_kind: method_performance
+  backed_by:
+  - e1
+  method:
+    kind: method
+    label: FIT1 at 35 or FIT2 at 20
+  task:
+    label: Potential colonoscopy savings and diagnostic losses
+  comparison_outcome: standalone
+  metrics:
+  - name: scopes_avoided
+    higher_is_better: true
+    method_value: 22.4
+    unit: percent
+    uncertainty:
+      ci:
+        low: 19.3
+        high: 25.9
+        level: 95
+  - name: relevant_pathology_missed
+    higher_is_better: false
+    method_value: 7.9
+    unit: percent
+    uncertainty:
+      ci:
+        low: 4.9
+        high: 12.7
+        level: 95
+  - name: crc_missed
+    higher_is_better: false
+    method_value: 0
+    unit: percent
+    uncertainty:
+      ci:
+        low: 0
+        high: 12.5
+        level: 95
+  - name: nns_pathology
+    higher_is_better: false
+    method_value: 2.7
+    unit: scopes
+  - name: nns_crc
+    higher_is_better: false
+    method_value: 17.6
+    unit: scopes
+  - name: scopes_avoided_per_missed_lesion
+    higher_is_better: true
+    method_value: 9.1
+    unit: ratio
+  significance: not_tested
+  evaluation_split: authors_own_data
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: 'FIT1: 35 µg/gFIT2: 20 µg/g 137/612; 22.4% (19.3%-25.9%) 15/189; 7.9% (4.9%-12.7%) 0/27; 0% (0%-12.5%) 2.7 17.6
+      9.1'
+  notes: Hypothetical. 137 avoided, 15 misses including zero CRC.
+  claim_id: PMC13889652.c14
+  context_id: ctx1
+- claim_kind: method_performance
+  backed_by:
+  - e1
+  method:
+    kind: method
+    label: FIT1 at 31.8
+  task:
+    label: Potential colonoscopy savings and diagnostic losses
+  comparison_outcome: standalone
+  metrics:
+  - name: scopes_avoided
+    higher_is_better: true
+    method_value: 22.7
+    unit: percent
+    uncertainty:
+      ci:
+        low: 19.6
+        high: 26.2
+        level: 95
+  - name: relevant_pathology_missed
+    higher_is_better: false
+    method_value: 13.2
+    unit: percent
+    uncertainty:
+      ci:
+        low: 9.1
+        high: 18.8
+        level: 95
+  - name: crc_missed
+    higher_is_better: false
+    method_value: 7.4
+    unit: percent
+    uncertainty:
+      ci:
+        low: 2.1
+        high: 23.4
+        level: 95
+  - name: nns_pathology
+    higher_is_better: false
+    method_value: 2.9
+    unit: scopes
+  - name: nns_crc
+    higher_is_better: false
+    method_value: 18.9
+    unit: scopes
+  - name: scopes_avoided_per_missed_lesion
+    higher_is_better: true
+    method_value: 5.6
+    unit: ratio
+  significance: not_tested
+  evaluation_split: authors_own_data
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: 'FIT1: 31.8 µg/g 139/612; 22.7% (19.6%-26.2%) 25/189; 13.2% (9.1%-18.8%) 2/27; 7.4% (2.1%-23.4%) 2.9 18.9 5.6'
+  notes: Hypothetical. 139 avoided, 25 misses including two CRC.
+  claim_id: PMC13889652.c15
+  context_id: ctx1
+- claim_kind: method_performance
+  backed_by:
+  - e1
+  method:
+    kind: method
+    label: FIT1 at 50 or FIT2 at 20
+  task:
+    label: Potential colonoscopy savings and diagnostic losses
+  comparison_outcome: standalone
+  metrics:
+  - name: scopes_avoided
+    higher_is_better: true
+    method_value: 35.3
+    unit: percent
+    uncertainty:
+      ci:
+        low: 31.6
+        high: 39.2
+        level: 95
+  - name: relevant_pathology_missed
+    higher_is_better: false
+    method_value: 14.8
+    unit: percent
+    uncertainty:
+      ci:
+        low: 10.5
+        high: 20.6
+        level: 95
+  - name: crc_missed
+    higher_is_better: false
+    method_value: 7.4
+    unit: percent
+    uncertainty:
+      ci:
+        low: 2.1
+        high: 23.4
+        level: 95
+  - name: nns_pathology
+    higher_is_better: false
+    method_value: 2.5
+    unit: scopes
+  - name: nns_crc
+    higher_is_better: false
+    method_value: 15.8
+    unit: scopes
+  - name: scopes_avoided_per_missed_lesion
+    higher_is_better: true
+    method_value: 7.7
+    unit: ratio
+  significance: not_tested
+  evaluation_split: authors_own_data
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: 'FIT1: 50 µg/gFIT2: 20 µg/g 216/612; 35.3% (31.6%-39.2%) 28/189; 14.8% (10.5%-20.6%) 2/27; 7.4% (2.1%-23.4%) 2.5
+      15.8 7.7'
+  notes: Hypothetical. 216 avoided, 28 misses including two CRC.
+  claim_id: PMC13889652.c16
+  context_id: ctx1
+- claim_kind: method_performance
+  backed_by:
+  - e1
+  method:
+    kind: method
+    label: FIT1 at 35
+  task:
+    label: Potential colonoscopy savings and diagnostic losses
+  comparison_outcome: standalone
+  metrics:
+  - name: scopes_avoided
+    higher_is_better: true
+    method_value: 28.6
+    unit: percent
+    uncertainty:
+      ci:
+        low: 25.2
+        high: 32.3
+        level: 95
+  - name: relevant_pathology_missed
+    higher_is_better: false
+    method_value: 16.9
+    unit: percent
+    uncertainty:
+      ci:
+        low: 12.3
+        high: 22.9
+        level: 95
+  - name: crc_missed
+    higher_is_better: false
+    method_value: 11.1
+    unit: percent
+    uncertainty:
+      ci:
+        low: 3.9
+        high: 28.1
+        level: 95
+  - name: nns_pathology
+    higher_is_better: false
+    method_value: 2.8
+    unit: scopes
+  - name: nns_crc
+    higher_is_better: false
+    method_value: 18.2
+    unit: scopes
+  - name: scopes_avoided_per_missed_lesion
+    higher_is_better: true
+    method_value: 5.5
+    unit: ratio
+  significance: not_tested
+  evaluation_split: authors_own_data
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: 'FIT1: 35 µg/g 175/612; 28.6% (25.2%-32.3%) 32/189; 16.9% (12.3%-22.9%) 3/27; 11.1% (3.9%-28.1%) 2.8 18.2 5.5'
+  notes: Hypothetical. 175 avoided, 32 misses including three CRC.
+  claim_id: PMC13889652.c17
+  context_id: ctx1
+- claim_kind: method_performance
+  backed_by:
+  - e1
+  method:
+    kind: method
+    label: FIT1 at 50
+  task:
+    label: Potential colonoscopy savings and diagnostic losses
+  comparison_outcome: standalone
+  metrics:
+  - name: scopes_avoided
+    higher_is_better: true
+    method_value: 45.8
+    unit: percent
+    uncertainty:
+      ci:
+        low: 41.8
+        high: 49.7
+        level: 95
+  - name: relevant_pathology_missed
+    higher_is_better: false
+    method_value: 31.2
+    unit: percent
+    uncertainty:
+      ci:
+        low: 25
+        high: 38.1
+        level: 95
+  - name: crc_missed
+    higher_is_better: false
+    method_value: 29.6
+    unit: percent
+    uncertainty:
+      ci:
+        low: 15.9
+        high: 48.5
+        level: 95
+  - name: nns_pathology
+    higher_is_better: false
+    method_value: 2.6
+    unit: scopes
+  - name: nns_crc
+    higher_is_better: false
+    method_value: 17.5
+    unit: scopes
+  - name: scopes_avoided_per_missed_lesion
+    higher_is_better: true
+    method_value: 4.7
+    unit: ratio
+  significance: not_tested
+  evaluation_split: authors_own_data
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: 'FIT1: 50 µg/g 280/612; 45.8% (41.8%-49.7%) 59/189; 31.2% (25.0%-38.1%) 8/27; 29.6% (15.9%-48.5%) 2.6 17.5 4.7'
+  notes: Hypothetical. 280 avoided, 59 misses including eight CRC.
+  claim_id: PMC13889652.c18
+  context_id: ctx1
+- claim_kind: method_performance
+  backed_by:
+  - e1
+  method:
+    kind: method
+    label: FIT1 at 35 or FIT2 at 20
+  task:
+    label: Detection of CRC or surveillance lesions
+  comparison_outcome: outperforms
+  metrics:
+  - name: sensitivity
+    higher_is_better: true
+    method_value: 92.1
+    p_value: 0.021
+    unit: percent
+    comparator_value: 86.8
+  - name: specificity
+    higher_is_better: true
+    method_value: 28.8
+    p_value: 0.28
+    unit: percent
+    comparator_value: 27
+  significance: significant
+  evaluation_split: authors_own_data
+  rests_on: text
+  locator:
+    section: Results
+    quote: At comparable colonoscopy avoidance rates, the FIT1 35 µg/g-FIT2 20 µg/g strategy showed higher sensitivity than
+      FIT1 alone at 31.8 µg/g (92.1% vs. 86.8%; p = 0.021), with similar specificity (28.8% vs. 27.0%; p = 0.280).
+  notes: Paired exact McNemar comparisons. Significant only for sensitivity.
+  comparator:
+    kind: method
+    label: FIT1 at 31.8
+  claim_id: PMC13889652.c19
+  context_id: ctx1
+- claim_kind: method_performance
+  backed_by:
+  - e1
+  method:
+    kind: method
+    label: FIT1 at 50 or FIT2 at 20
+  task:
+    label: Detection of CRC or surveillance lesions
+  comparison_outcome: outperforms
+  metrics:
+  - name: sensitivity
+    higher_is_better: true
+    method_value: 85.2
+    p_value: 0.585
+    unit: percent
+    comparator_value: 83.1
+  - name: specificity
+    higher_is_better: true
+    method_value: 44.4
+    p_value:
+      value: 0.001
+      relation: below
+    unit: percent
+    comparator_value: 33.8
+  significance: significant
+  evaluation_split: authors_own_data
+  rests_on: text
+  locator:
+    section: Results
+    quote: The FIT1 50 µg/g-FIT2 20 µg/g strategy showed higher specificity than FIT1 alone at 35 µg/g (44.4% vs. 33.8%; p
+      < 0.001), without significantly different sensitivity (85.2% vs. 83.1%; p = 0.585).
+  notes: Paired exact McNemar comparisons. Significant only for specificity.
+  comparator:
+    kind: method
+    label: FIT1 at 35
+  claim_id: PMC13889652.c20
+  context_id: ctx1
+- claim_kind: method_performance
+  backed_by:
+  - e2
+  method:
+    kind: method
+    label: FIT1 at 35 or FIT2 at 20
+  task:
+    label: Subcohort detection and potential referral reduction
+  comparison_outcome: standalone
+  metrics:
+  - name: pathology_sensitivity
+    higher_is_better: true
+    method_value: 92.4
+    unit: percent
+  - name: pathology_specificity
+    higher_is_better: true
+    method_value: 21.4
+    unit: percent
+  - name: crc_sensitivity
+    higher_is_better: true
+    method_value: 100
+    unit: percent
+  - name: crc_specificity
+    higher_is_better: true
+    method_value: 18
+    unit: percent
+  - name: scopes_avoided
+    higher_is_better: true
+    method_value: 17.6
+    unit: percent
+  significance: not_tested
+  evaluation_split: authors_own_data
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table S1
+    quote: Detailed diagnostic performance estimates for both strategies across the initial and subsequent cohorts, together
+      with bootstrap confidence intervals, are provided in Supplementary Table S1.
+  notes: Same site. Threshold selection cohort, six cancers.
+  claim_id: PMC13889652.c21
+  context_id: ctx1
+- claim_kind: method_performance
+  backed_by:
+  - e3
+  method:
+    kind: method
+    label: FIT1 at 35 or FIT2 at 20
+  task:
+    label: Subcohort detection and potential referral reduction
+  comparison_outcome: standalone
+  metrics:
+  - name: pathology_sensitivity
+    higher_is_better: true
+    method_value: 91.8
+    unit: percent
+  - name: pathology_specificity
+    higher_is_better: true
+    method_value: 36.2
+    unit: percent
+  - name: crc_sensitivity
+    higher_is_better: true
+    method_value: 100
+    unit: percent
+  - name: crc_specificity
+    higher_is_better: true
+    method_value: 28.5
+    unit: percent
+  - name: scopes_avoided
+    higher_is_better: true
+    method_value: 26.6
+    unit: percent
+  significance: not_tested
+  evaluation_split: held_out_internal
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table S1
+    quote: When restricting the analysis to the 323 patients enrolled after the initial 289 participants used for sample-size
+      estimation and cutoff selection, the FIT1 35 µg/g-FIT2 20 µg/g strategy maintained a sensitivity of 91.8% (101/110)
+      for relevant pathology and 100% (21/21) for CRC, potentially avoiding 26.6% (86/323) of colonoscopies.
+  notes: Same site. Subsequent 323 including 21 cancers, thresholds unchanged.
+  claim_id: PMC13889652.c22
+  context_id: ctx1
+- claim_kind: method_performance
+  backed_by:
+  - e2
+  method:
+    kind: method
+    label: FIT1 at 50 or FIT2 at 20
+  task:
+    label: Subcohort detection and potential referral reduction
+  comparison_outcome: standalone
+  metrics:
+  - name: pathology_sensitivity
+    higher_is_better: true
+    method_value: 87.3
+    unit: percent
+  - name: pathology_specificity
+    higher_is_better: true
+    method_value: 38.6
+    unit: percent
+  - name: crc_sensitivity
+    higher_is_better: true
+    method_value: 100
+    unit: percent
+  - name: crc_specificity
+    higher_is_better: true
+    method_value: 32.2
+    unit: percent
+  - name: scopes_avoided
+    higher_is_better: true
+    method_value: 31.5
+    unit: percent
+  significance: not_tested
+  evaluation_split: authors_own_data
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table S1
+    quote: Detailed diagnostic performance estimates for both strategies across the initial and subsequent cohorts, together
+      with bootstrap confidence intervals, are provided in Supplementary Table S1.
+  notes: Same site. Threshold selection cohort, six cancers.
+  claim_id: PMC13889652.c23
+  context_id: ctx1
+- claim_kind: method_performance
+  backed_by:
+  - e3
+  method:
+    kind: method
+    label: FIT1 at 50 or FIT2 at 20
+  task:
+    label: Subcohort detection and potential referral reduction
+  comparison_outcome: standalone
+  metrics:
+  - name: pathology_sensitivity
+    higher_is_better: true
+    method_value: 83.6
+    unit: percent
+  - name: pathology_specificity
+    higher_is_better: true
+    method_value: 50.2
+    unit: percent
+  - name: crc_sensitivity
+    higher_is_better: true
+    method_value: 90.5
+    unit: percent
+  - name: crc_specificity
+    higher_is_better: true
+    method_value: 40.7
+    unit: percent
+  - name: scopes_avoided
+    higher_is_better: true
+    method_value: 38.7
+    unit: percent
+  significance: not_tested
+  evaluation_split: held_out_internal
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table S1
+    quote: Detailed diagnostic performance estimates for both strategies across the initial and subsequent cohorts, together
+      with bootstrap confidence intervals, are provided in Supplementary Table S1.
+  notes: Same site. Subsequent 323 including 21 cancers, thresholds unchanged.
+  claim_id: PMC13889652.c24
+  context_id: ctx1
+- claim_kind: method_performance
+  backed_by:
+  - e1
+  method:
+    kind: method
+    label: FIT1 at 35 or FIT2 at 20
+  task:
+    label: Internal uncertainty for relevant pathology and potential avoidance
+  comparison_outcome: standalone
+  metrics:
+  - name: sensitivity
+    higher_is_better: true
+    method_value: 92.1
+    unit: percent
+    uncertainty:
+      ci:
+        low: 88.2
+        high: 95.8
+        level: 95
+  - name: specificity
+    higher_is_better: true
+    method_value: 28.8
+    unit: percent
+    uncertainty:
+      ci:
+        low: 24.4
+        high: 33.4
+        level: 95
+  - name: scopes_avoided
+    higher_is_better: true
+    method_value: 22.4
+    unit: percent
+    uncertainty:
+      ci:
+        low: 19.1
+        high: 25.8
+        level: 95
+  significance: not_tested
+  evaluation_split: authors_own_data
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table S1
+    quote: In the complete cohort, bootstrap analysis of the FIT1 35 µg/g-FIT2 20 µg/g strategy using 2,000 resamples yielded
+      95% confidence intervals of 88.2%-95.8% for sensitivity to relevant pathology, 24.4%-33.4% for specificity, and 19.1%-25.8%
+      for potentially avoided colonoscopies.
+  notes: Complete cohort. 2000 bootstrap resamples. No bootstrap intervals for CRC.
+  claim_id: PMC13889652.c25
+  context_id: ctx1
+- claim_kind: method_performance
+  backed_by:
+  - e1
+  method:
+    kind: method
+    label: FIT1 at 50 or FIT2 at 20
+  task:
+    label: Internal uncertainty for relevant pathology and potential avoidance
+  comparison_outcome: standalone
+  metrics:
+  - name: sensitivity
+    higher_is_better: true
+    method_value: 85.2
+    unit: percent
+    uncertainty:
+      ci:
+        low: 79.9
+        high: 90.2
+        level: 95
+  - name: specificity
+    higher_is_better: true
+    method_value: 44.4
+    unit: percent
+    uncertainty:
+      ci:
+        low: 39.4
+        high: 49
+        level: 95
+  - name: scopes_avoided
+    higher_is_better: true
+    method_value: 35.3
+    unit: percent
+    uncertainty:
+      ci:
+        low: 31.5
+        high: 39.4
+        level: 95
+  significance: not_tested
+  evaluation_split: authors_own_data
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table S1
+    quote: Detailed diagnostic performance estimates for both strategies across the initial and subsequent cohorts, together
+      with bootstrap confidence intervals, are provided in Supplementary Table S1.
+  notes: Complete cohort. 2000 bootstrap resamples. No bootstrap intervals for CRC.
+  claim_id: PMC13889652.c26
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: colonoscopy findings
+  object:
+    kind: measured_outcome
+    label: FIT1 below 35 and FIT2 below 20
+  predicate: occurs_in
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: The distribution of lesions requiring surveillance and CRC across the four FIT patterns is shown in Figure 1.
+  reported_stats:
+    group_size: 137
+    surveillance: 15
+    crc: 0
+    no_relevant_pathology: 122
+  notes: Figure labels. Initial screening cutoff was 20.
+  claim_id: PMC13889652.c27
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: colonoscopy findings
+  object:
+    kind: measured_outcome
+    label: FIT1 at least 35 and FIT2 below 20
+  predicate: occurs_in
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: The distribution of lesions requiring surveillance and CRC across the four FIT patterns is shown in Figure 1.
+  reported_stats:
+    group_size: 278
+    surveillance: 57
+    crc: 6
+    no_relevant_pathology: 215
+  notes: Figure labels. Initial screening cutoff was 20.
+  claim_id: PMC13889652.c28
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: colonoscopy findings
+  object:
+    kind: measured_outcome
+    label: FIT1 below 35 and FIT2 at least 20
+  predicate: occurs_in
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: The distribution of lesions requiring surveillance and CRC across the four FIT patterns is shown in Figure 1.
+  reported_stats:
+    group_size: 38
+    surveillance: 14
+    crc: 3
+    no_relevant_pathology: 21
+  notes: Figure labels. Initial screening cutoff was 20.
+  claim_id: PMC13889652.c29
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: colonoscopy findings
+  object:
+    kind: measured_outcome
+    label: FIT1 at least 35 and FIT2 at least 20
+  predicate: occurs_in
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: The highest proportion of relevant pathology was observed among those with FIT1 ≥ 35 µg/g and FIT2 ≥ 20 µg/g, with
+      relevant pathology and CRC detected in 59.1% (94/159) and 11.3% (18/159), respectively.
+  reported_stats:
+    group_size: 159
+    surveillance: 76
+    crc: 18
+    no_relevant_pathology: 65
+  notes: Figure labels. Initial screening cutoff was 20.
+  claim_id: PMC13889652.c30
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: relevant colorectal pathology
+  object:
+    kind: measured_outcome
+    label: FIT2 positive at 20
+  predicate: occurs_in
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure S1
+    quote: Analysis of colonoscopy findings across the four possible results of the FIT1 35 µg/g-FIT2 20 µg/g strategy showed
+      that relevant pathology was detected in 56.3% (111/197) of participants with two consecutive positive FIT results.
+  reported_stats:
+    numerator: 111
+    denominator: 197
+  notes: All had FIT1 at least 20. Includes 38 with FIT1 below 35. The stricter double-positive group in Figure 1 has 94 of
+    159.
+  claim_id: PMC13889652.c31
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: relevant colorectal pathology
+  object:
+    kind: measured_outcome
+    label: FIT1 at least 35 and FIT2 at least 20
+  predicate: differs_between
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: This double-positive pattern remained independently associated with a higher risk of relevant pathology compared
+      with the other FIT patterns, after adjustment for age and sex (OR, 5.39, 95% CI, 3.62-8.02; p < 0.001).
+  comparison:
+    type: two_group
+    comparator:
+      label: all other FIT patterns
+    adjusted_for:
+    - label: age
+    - label: sex
+  reported_stats:
+    odds_ratio: 5.39
+    p_value:
+      value: 0.001
+      relation: below
+    ci:
+      low: 3.62
+      high: 8.02
+      level: 95
+  notes: 94 of 159 including 18 cancers. Association in selected initial positives. External validation needed.
+  claim_id: PMC13889652.c32
+  context_id: ctx1

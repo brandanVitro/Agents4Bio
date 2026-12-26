@@ -1,0 +1,804 @@
+schema_version: '0.4'
+paper_id: PMC13565658
+claims:
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: surgical resection
+  object:
+    kind: measured_outcome
+    label: FIT screening pathway
+  predicate: differs_between
+  direction: decrease
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Yes 164 (69) 57 (50) 107 (88)
+  comparison:
+    type: two_group
+    comparator:
+      label: opportunistic colonoscopy
+  reported_stats:
+    screened: 57
+    other: 107
+    screened_percent: 50
+    other_percent: 88
+  notes: Staging relied more on imaging among screened cases, a possible source of heterogeneity alongside indication and
+    recruitment differences.
+  claim_id: PMC13565658.c01
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: TNM stage I
+  object:
+    kind: measured_outcome
+    label: FIT screening pathway
+  predicate: differs_between
+  direction: increase
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: TNM 1 20 (16) 40 (35) TNM 2 45 (37) 41 (36) TNM 3 34 (28) 21 (18) TNM 4 23 (19) 12 (11)
+  comparison:
+    type: two_group
+    comparator:
+      label: opportunistic colonoscopy
+  reported_stats:
+    screened: 40
+    other: 20
+    screened_percent: 35
+    other_percent: 16
+  notes: 'Remaining stage counts, screened vs other: II 41 vs 45, III 21 vs 34, IV 12 vs 23.'
+  claim_id: PMC13565658.c02
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: T1
+  object:
+    kind: measured_outcome
+    label: FIT screening pathway
+  predicate: differs_between
+  direction: increase
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: Group A showed a substantially higher proportion of T1 tumors than Group B (25% vs. 5%) and a lower proportion
+      of T4 tumors (11% vs. 29%), whereas T3 represented the most frequent category in both groups (49% in each group).
+  comparison:
+    type: two_group
+    comparator:
+      label: opportunistic colonoscopy
+  reported_stats:
+    screened: 29
+    other: 6
+    screened_percent: 25
+    other_percent: 5
+  notes: T2 16 vs 21, T3 56 vs 60, T4 13 vs 35.
+  claim_id: PMC13565658.c03
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: N0
+  object:
+    kind: measured_outcome
+    label: FIT screening pathway
+  predicate: differs_between
+  direction: increase
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 7
+    quote: N0 disease was more frequent in Group A than in Group B (72% vs. 56%), whereas both N1 (21% vs. 28%) and N2 (7%
+      vs. 16%) were less frequent in Group A.
+  comparison:
+    type: two_group
+    comparator:
+      label: opportunistic colonoscopy
+  reported_stats:
+    screened: 82
+    other: 68
+    screened_percent: 72
+    other_percent: 56
+  notes: N1 24 vs 34, N2 8 vs 20.
+  claim_id: PMC13565658.c04
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: left colon location
+  object:
+    kind: measured_outcome
+    label: T1 tumor
+  predicate: occurs_in
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Left Colon 22 (62) 14 (37) 61 (52) 28 (58)
+  reported_stats:
+    numerator: 22
+    denominator: 35
+  notes: Pooled across pathways, with 11 rectal and 2 right colon tumors. T3 does not report the site-specific tests mentioned
+    in the abstract.
+  claim_id: PMC13565658.c05
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: stage I–II vs III–IV
+  object:
+    kind: measured_outcome
+    label: FIT screening pathway
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: 'In the unadjusted binary analysis, the odds of being diagnosed with early-stage disease (Stages I-II) rather than
+      advanced-stage disease (Stages III-IV) were higher in Group A than in Group B, although the difference did not reach
+      statistical significance (OR = 1.68, 95% CI: 0.99-2.86; p = 0.062).'
+  comparison:
+    type: two_group
+    comparator:
+      label: opportunistic colonoscopy
+  reported_stats:
+    odds_ratio: 1.68
+    p_value: 0.062
+    ci:
+      low: 0.99
+      high: 2.86
+      level: 95
+  notes: Unadjusted binary.
+  claim_id: PMC13565658.c06
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: more advanced TNM stage
+  object:
+    kind: measured_outcome
+    label: FIT screening pathway
+  predicate: differs_between
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: 'When overall TNM stage was analyzed as an ordinal outcome, patients in Group A had significantly lower odds of
+      being diagnosed at a more advanced stage compared with those in Group B (OR = 0.48, 95% CI: 0.27-0.88; p = 0.018).'
+  comparison:
+    type: two_group
+    comparator:
+      label: opportunistic colonoscopy
+    adjusted_for:
+    - label: tumor location
+  reported_stats:
+    odds_ratio: 0.48
+    p_value: 0.018
+    ci:
+      low: 0.27
+      high: 0.88
+      level: 95
+  notes: Ordinal model. Summary OR. Location adjustment reported in abstract. Full terms not shown.
+  claim_id: PMC13565658.c07
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: stage I vs II–IV
+  object:
+    kind: measured_outcome
+    label: FIT screening pathway
+  predicate: differs_between
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: 'With Group B as the reference group, patients in Group A had 2.76-fold higher odds of being diagnosed with Stage
+      I rather than Stage II-IV disease (OR = 2.76, 95% CI: 1.49-5.10; p = 0.001).'
+  comparison:
+    type: two_group
+    comparator:
+      label: opportunistic colonoscopy
+    adjusted_for:
+    - label: tumor location
+  reported_stats:
+    odds_ratio: 2.76
+    p_value: 0.001
+    ci:
+      low: 1.49
+      high: 5.1
+      level: 95
+  notes: Ordinal model. Threshold-specific. Location adjustment reported in abstract. Full terms not shown.
+  claim_id: PMC13565658.c08
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: stage I–II vs III–IV
+  object:
+    kind: measured_outcome
+    label: FIT screening pathway
+  predicate: differs_between
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: 'At the second cumulative threshold, the odds of being diagnosed with Stage I-II rather than Stage III-IV disease
+      were 2.15-fold higher in Group A (OR = 2.15, 95% CI: 1.26-3.69; p = 0.005).'
+  comparison:
+    type: two_group
+    comparator:
+      label: opportunistic colonoscopy
+    adjusted_for:
+    - label: tumor location
+  reported_stats:
+    odds_ratio: 2.15
+    p_value: 0.005
+    ci:
+      low: 1.26
+      high: 3.69
+      level: 95
+  notes: Ordinal model. Threshold-specific. Location adjustment reported in abstract. Full terms not shown.
+  claim_id: PMC13565658.c09
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: stage I–III vs IV
+  object:
+    kind: measured_outcome
+    label: FIT screening pathway
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: 'At the final threshold, corresponding to Stages I-III versus Stage IV, the estimated odds were also higher in
+      Group A (OR = 1.97, 95% CI: 0.93-4.18), although this association did not reach statistical significance (p = 0.076)
+      (Table 4).'
+  comparison:
+    type: two_group
+    comparator:
+      label: opportunistic colonoscopy
+    adjusted_for:
+    - label: tumor location
+  reported_stats:
+    odds_ratio: 1.97
+    p_value: 0.076
+    ci:
+      low: 0.93
+      high: 4.18
+      level: 95
+  notes: Ordinal model. Threshold-specific. Location adjustment reported in abstract. Full terms not shown.
+  claim_id: PMC13565658.c10
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: T1–2 vs T3–4
+  object:
+    kind: measured_outcome
+    label: FIT screening pathway
+  predicate: differs_between
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: 'In the binary analysis of local tumor invasion, patients in Group A had significantly higher adjusted odds of
+      being diagnosed with T1-T2 rather than T3-T4 disease compared with those in Group B (aOR = 2.98, 95% CI: 1.48-5.98;
+      p = 0.002).'
+  comparison:
+    type: two_group
+    comparator:
+      label: opportunistic colonoscopy
+    adjusted_for:
+    - label: tumor location
+  reported_stats:
+    odds_ratio: 2.98
+    p_value: 0.002
+    ci:
+      low: 1.48
+      high: 5.98
+      level: 95
+  notes: Adjusted binary. Location adjustment reported in abstract. Full terms not shown.
+  claim_id: PMC13565658.c11
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: higher T category
+  object:
+    kind: measured_outcome
+    label: FIT screening pathway
+  predicate: differs_between
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: 'Consistent with this finding, ordinal analysis showed that Group A had significantly lower odds of being diagnosed
+      within a more advanced T category (OR = 0.27, 95% CI: 0.15-0.51; p < 0.001).'
+  comparison:
+    type: two_group
+    comparator:
+      label: opportunistic colonoscopy
+    adjusted_for:
+    - label: tumor location
+  reported_stats:
+    odds_ratio: 0.27
+    p_value:
+      value: 0.001
+      relation: below
+    ci:
+      low: 0.15
+      high: 0.51
+      level: 95
+  notes: Ordinal model. Summary OR. Location adjustment reported in abstract. Full terms not shown.
+  claim_id: PMC13565658.c12
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: T1 vs T2–4
+  object:
+    kind: measured_outcome
+    label: FIT screening pathway
+  predicate: differs_between
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 6
+    quote: 'At the first cumulative threshold, patients in Group A had 6.34-fold higher odds of being diagnosed with T1 rather
+      than T2-T4 disease (OR = 6.34, 95% CI: 2.13-18.93; p = 0.001).'
+  comparison:
+    type: two_group
+    comparator:
+      label: opportunistic colonoscopy
+    adjusted_for:
+    - label: tumor location
+  reported_stats:
+    odds_ratio: 6.34
+    p_value: 0.001
+    ci:
+      low: 2.13
+      high: 18.93
+      level: 95
+  notes: Ordinal model. Continuation ratio in Methods, described as cumulative in Results. Location adjustment reported in
+    abstract. Full terms not shown.
+  claim_id: PMC13565658.c13
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: T1–2 vs T3–4
+  object:
+    kind: measured_outcome
+    label: FIT screening pathway
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 6
+    quote: 'At the second threshold, the odds of being diagnosed with T1-T2 rather than T3-T4 disease were also higher in
+      Group A, although the association did not reach statistical significance (OR = 1.79, 95% CI: 0.98-3.25; p = 0.058).'
+  comparison:
+    type: two_group
+    comparator:
+      label: opportunistic colonoscopy
+    adjusted_for:
+    - label: tumor location
+  reported_stats:
+    odds_ratio: 1.79
+    p_value: 0.058
+    ci:
+      low: 0.98
+      high: 3.25
+      level: 95
+  notes: Ordinal model. Continuation ratio in Methods, described as cumulative in Results. Location adjustment reported in
+    abstract. Full terms not shown.
+  claim_id: PMC13565658.c14
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: T1–3 vs T4
+  object:
+    kind: measured_outcome
+    label: FIT screening pathway
+  predicate: differs_between
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 6
+    quote: 'At the third threshold, patients in Group A had significantly higher odds of being diagnosed with T1-T3 rather
+      than T4 disease (OR = 3.13, 95% CI: 1.55-6.28; p = 0.001) (Table 6).'
+  comparison:
+    type: two_group
+    comparator:
+      label: opportunistic colonoscopy
+    adjusted_for:
+    - label: tumor location
+  reported_stats:
+    odds_ratio: 3.13
+    p_value: 0.001
+    ci:
+      low: 1.55
+      high: 6.28
+      level: 95
+  notes: Ordinal model. Continuation ratio in Methods, described as cumulative in Results. Location adjustment reported in
+    abstract. Full terms not shown.
+  claim_id: PMC13565658.c15
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: N0 vs N1–2
+  object:
+    kind: measured_outcome
+    label: FIT screening pathway
+  predicate: differs_between
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 8
+    quote: 'With Group B as the reference group, patients in Group A had 2.03-fold higher odds of being diagnosed with N0
+      rather than N1-N2 disease (OR = 2.03, 95% CI: 1.18-3.50; p = 0.010).'
+  comparison:
+    type: two_group
+    comparator:
+      label: opportunistic colonoscopy
+    adjusted_for:
+    - label: tumor location
+  reported_stats:
+    odds_ratio: 2.03
+    p_value: 0.01
+    ci:
+      low: 1.18
+      high: 3.5
+      level: 95
+  notes: Ordinal model. Threshold-specific. Location adjustment reported in abstract. Full terms not shown.
+  claim_id: PMC13565658.c16
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: N0–1 vs N2
+  object:
+    kind: measured_outcome
+    label: FIT screening pathway
+  predicate: differs_between
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 8
+    quote: 'At the second cumulative threshold, patients in Group A had 2.60-fold higher odds of being diagnosed with N0-N1
+      rather than N2 disease (OR = 2.60, 95% CI: 1.10-6.16; p = 0.030) (Table 8).'
+  comparison:
+    type: two_group
+    comparator:
+      label: opportunistic colonoscopy
+    adjusted_for:
+    - label: tumor location
+  reported_stats:
+    odds_ratio: 2.6
+    p_value: 0.03
+    ci:
+      low: 1.1
+      high: 6.16
+      level: 95
+  notes: Ordinal model. Threshold-specific. Location adjustment reported in abstract. Full terms not shown.
+  claim_id: PMC13565658.c17
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: predicted probability of stage I
+  object:
+    kind: measured_outcome
+    label: FIT screening pathway
+  predicate: differs_between
+  direction: increase
+  significance: not_reported
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: Compared with Group B, Group A showed a higher predicted probability of Stage I disease and a lower predicted probability
+      of Stage III and IV disease. The predicted probability of Stage II disease was also slightly higher in Group A.
+  comparison:
+    type: two_group
+    comparator:
+      label: opportunistic colonoscopy
+  notes: Stage II also slightly higher despite lower observed proportion. III and IV lower.
+  claim_id: PMC13565658.c18
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: predicted T1 probability
+  object:
+    kind: measured_outcome
+    label: FIT screening pathway
+  predicate: differs_between
+  direction: increase
+  significance: not_reported
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3
+    quote: Compared with Group B, Group A showed a higher predicted probability of T1 disease and a markedly lower predicted
+      probability of T4 disease. The predicted probability of T2 disease was also higher in Group A, whereas the probability
+      of T3 disease was broadly comparable between the two groups.
+  comparison:
+    type: two_group
+    comparator:
+      label: opportunistic colonoscopy
+  notes: Also higher T2, similar T3 and lower T4. Observed T2 proportion lower.
+  claim_id: PMC13565658.c19
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: predicted N0 probability
+  object:
+    kind: measured_outcome
+    label: FIT screening pathway
+  predicate: differs_between
+  direction: increase
+  significance: not_reported
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4
+    quote: The predicted probabilities were consistent with these findings (Figure 4), showing a higher probability of N0
+      disease and lower probabilities of N1 and N2 disease in Group A compared with Group B.
+  comparison:
+    type: two_group
+    comparator:
+      label: opportunistic colonoscopy
+  notes: N1 and N2 lower. Panels numbered 1–3 for three levels.
+  claim_id: PMC13565658.c20
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: stage I–II
+  object:
+    kind: measured_outcome
+    label: FIT screening pathway
+  predicate: differs_between
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: 'In sensitivity analyses excluding symptom status, the association between the screening pathway and less advanced
+      disease remained statistically significant. Group A was associated with higher adjusted odds of early overall TNM stage
+      (aOR = 1.82, 95% CI: 1.03-3.19; p = 0.038), T1-T2 disease (aOR = 3.96, 95% CI: 2.15-7.29; p < 0.001), and M0 status
+      (aOR = 3.47, 95% CI: 1.49-8.11; p = 0.004).'
+  comparison:
+    type: two_group
+    comparator:
+      label: opportunistic colonoscopy
+    adjusted_for:
+    - label: tumor location
+  reported_stats:
+    odds_ratio: 1.82
+    p_value: 0.038
+    ci:
+      low: 1.03
+      high: 3.19
+      level: 95
+  notes: Adjusted sensitivity excluding symptom status. Full covariates unspecified. Separate primary M analysis withheld
+    for sparse cases.
+  claim_id: PMC13565658.c21
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: T1–2
+  object:
+    kind: measured_outcome
+    label: FIT screening pathway
+  predicate: differs_between
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: 'In sensitivity analyses excluding symptom status, the association between the screening pathway and less advanced
+      disease remained statistically significant. Group A was associated with higher adjusted odds of early overall TNM stage
+      (aOR = 1.82, 95% CI: 1.03-3.19; p = 0.038), T1-T2 disease (aOR = 3.96, 95% CI: 2.15-7.29; p < 0.001), and M0 status
+      (aOR = 3.47, 95% CI: 1.49-8.11; p = 0.004).'
+  comparison:
+    type: two_group
+    comparator:
+      label: opportunistic colonoscopy
+    adjusted_for:
+    - label: tumor location
+  reported_stats:
+    odds_ratio: 3.96
+    p_value:
+      value: 0.001
+      relation: below
+    ci:
+      low: 2.15
+      high: 7.29
+      level: 95
+  notes: Adjusted sensitivity excluding symptom status. Full covariates unspecified. Separate primary M analysis withheld
+    for sparse cases.
+  claim_id: PMC13565658.c22
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: M0
+  object:
+    kind: measured_outcome
+    label: FIT screening pathway
+  predicate: differs_between
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: 'In sensitivity analyses excluding symptom status, the association between the screening pathway and less advanced
+      disease remained statistically significant. Group A was associated with higher adjusted odds of early overall TNM stage
+      (aOR = 1.82, 95% CI: 1.03-3.19; p = 0.038), T1-T2 disease (aOR = 3.96, 95% CI: 2.15-7.29; p < 0.001), and M0 status
+      (aOR = 3.47, 95% CI: 1.49-8.11; p = 0.004).'
+  comparison:
+    type: two_group
+    comparator:
+      label: opportunistic colonoscopy
+    adjusted_for:
+    - label: tumor location
+  reported_stats:
+    odds_ratio: 3.47
+    p_value: 0.004
+    ci:
+      low: 1.49
+      high: 8.11
+      level: 95
+  notes: Adjusted sensitivity excluding symptom status. Full covariates unspecified. Separate primary M analysis withheld
+    for sparse cases.
+  claim_id: PMC13565658.c23
+  context_id: ctx1
+discrepancies:
+- discrepancy_id: d1
+  kind: within_paper
+  statements:
+  - locator:
+      section: Methods
+    quote: Accordingly, a continuation-ratio model was used to account for the ordered and sequential nature of local tumor
+      invasion.
+  - locator:
+      section: Results
+    quote: The cumulative ordinal regression model further characterized the association between diagnostic pathway and depth
+      of local tumor invasion, with Group B serving as the reference group.
+  claim_ids:
+  - PMC13565658.c13
+  - PMC13565658.c14
+  - PMC13565658.c15

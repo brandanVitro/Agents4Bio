@@ -1,0 +1,766 @@
+schema_version: '0.4'
+paper_id: PMC13792833
+claims:
+- backed_by:
+  - e9
+  subject:
+    kind: measured_outcome
+    label: practice randomization
+  object:
+    kind: measured_outcome
+    label: responding general practitioners
+  predicate: occurs_in
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: In total 52 GPs were randomised from 29 practices (clusters).
+  reported_stats:
+    numerator: 52
+    denominator: 57
+    clusters: 29
+    intervention: 34
+    control: 18
+  notes: Results and flow agree, abstract reports 57 GPs and 27 practices randomized. Wave details also vary.
+  claim_id: PMC13792833.c01
+  context_id: ctx2
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: participant follow-up
+  object:
+    kind: measured_outcome
+    label: trial participants
+  predicate: occurs_in
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Appendix E
+    quote: Eight hundred forty-nine (83.1%) participants were contacted at T1 and 693 (67.8%) at T2 (Supplementary Appendix
+      E).
+  reported_stats:
+    numerator: 693
+    denominator: 1022
+    week_one: 849
+    both_visits: 660
+  notes: Year one response. Appendix E gives 190 week-one only, summing with paired cases to 850 rather than the main 849.
+    Response pattern varied by allocation, region and education.
+  claim_id: PMC13792833.c02
+  context_id: ctx1
+- backed_by:
+  - e2
+  subject:
+    kind: measured_outcome
+    label: one-year self-reported FIT uptake
+  object:
+    kind: measured_outcome
+    label: health literacy training plus patient brochure and video
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Self-report CRC FIT completed .8 Yes 514 (76.6) 291 (76.2) 223 (77.2)
+  comparison:
+    type: two_group
+    comparator:
+      label: usual FIT delivery
+  reported_stats:
+    intervention_events: 223
+    intervention_n: 289
+    usual_events: 291
+    usual_n: 382
+    p_value: 0.8
+  notes: 22 unknown of 693 reached.
+  claim_id: PMC13792833.c03
+  context_id: ctx1
+- backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: one-year confirmed FIT uptake
+  object:
+    kind: measured_outcome
+    label: health literacy training plus patient brochure and video
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Confirmed CRC FIT completed .7 Yes 689 (67.4) 354 (64.5) 335 (70.8)
+  comparison:
+    type: two_group
+    comparator:
+      label: usual FIT delivery
+  reported_stats:
+    intervention_events: 335
+    intervention_n: 473
+    usual_events: 354
+    usual_n: 549
+    p_value: 0.7
+  notes: Unadjusted P transcribed as printed and appears inconsistent with counts. Verified from practices or screening registry.
+    Baseline socioeconomic and sex imbalances.
+  claim_id: PMC13792833.c04
+  context_id: ctx1
+- backed_by:
+  - e4
+  subject:
+    kind: measured_outcome
+    label: one-year self-reported FIT uptake
+  object:
+    kind: measured_outcome
+    label: health literacy training plus patient brochure and video
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: T2 (1-year post recruitment consultation)-self-reported via telephone questionnaire, n = 657 .87 0.57-1.36 .492
+  comparison:
+    type: two_group
+    comparator:
+      label: usual FIT delivery
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: education
+    - label: region
+    - label: number recruited per GP
+  reported_stats:
+    odds_ratio: 0.87
+    p_value: 0.492
+    ci:
+      low: 0.57
+      high: 1.36
+      level: 95
+  notes: Practice random intercept. Self-report may overstate uptake.
+  claim_id: PMC13792833.c05
+  context_id: ctx1
+- backed_by:
+  - e3
+  subject:
+    kind: measured_outcome
+    label: one-year confirmed FIT uptake
+  object:
+    kind: measured_outcome
+    label: health literacy training plus patient brochure and video
+  predicate: differs_between
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Confirmed FIT result (up to 1-year post recruitment consultation) from GP medical records or CRCDC data, n = 814
+      2.28 1.01-5.53 .046
+  comparison:
+    type: two_group
+    comparator:
+      label: usual FIT delivery
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: education
+    - label: region
+    - label: number recruited per GP
+  reported_stats:
+    odds_ratio: 2.28
+    p_value: 0.046
+    ci:
+      low: 1.01
+      high: 5.53
+      level: 95
+  notes: Practice random intercept. Uncertain replication outside trial settings and long-term durability.
+  claim_id: PMC13792833.c06
+  context_id: ctx1
+- backed_by:
+  - e5
+  subject:
+    kind: measured_outcome
+    label: knowledge of screening eligibility
+  object:
+    kind: measured_outcome
+    label: health literacy training plus patient brochure and video
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table 4
+    quote: There were no differences between the intervention and control arms in terms of screening related knowledge or
+      intention, decisional conflict, patient activation at T1, T2 nor between the timepoints or colonoscopy after positive
+      FIT, after 1 year (Supplementary Table S4).
+  comparison:
+    type: two_group
+    comparator:
+      label: usual FIT delivery
+  reported_stats:
+    intervention_healthy_percent: 15.4
+    usual_healthy_percent: 17.8
+    p_value: 0.3
+  notes: Week one questionnaire, item-specific missingness.
+  claim_id: PMC13792833.c07
+  context_id: ctx1
+- backed_by:
+  - e5
+  subject:
+    kind: measured_outcome
+    label: knowledge of screening age
+  object:
+    kind: measured_outcome
+    label: health literacy training plus patient brochure and video
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table 4
+    quote: There were no differences between the intervention and control arms in terms of screening related knowledge or
+      intention, decisional conflict, patient activation at T1, T2 nor between the timepoints or colonoscopy after positive
+      FIT, after 1 year (Supplementary Table S4).
+  comparison:
+    type: two_group
+    comparator:
+      label: usual FIT delivery
+  reported_stats:
+    intervention_age50_percent: 63.3
+    usual_age50_percent: 72
+    p_value: 0.1
+  notes: Week one questionnaire, item-specific missingness.
+  claim_id: PMC13792833.c08
+  context_id: ctx1
+- backed_by:
+  - e5
+  subject:
+    kind: measured_outcome
+    label: screening intention
+  object:
+    kind: measured_outcome
+    label: health literacy training plus patient brochure and video
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table 4
+    quote: There were no differences between the intervention and control arms in terms of screening related knowledge or
+      intention, decisional conflict, patient activation at T1, T2 nor between the timepoints or colonoscopy after positive
+      FIT, after 1 year (Supplementary Table S4).
+  comparison:
+    type: two_group
+    comparator:
+      label: usual FIT delivery
+  reported_stats:
+    intervention_percent: 96.4
+    usual_percent: 96.9
+    respondents: 391
+    p_value: 0.8
+  notes: Week one questionnaire, item-specific missingness.
+  claim_id: PMC13792833.c09
+  context_id: ctx1
+- backed_by:
+  - e5
+  subject:
+    kind: measured_outcome
+    label: decisional conflict score
+  object:
+    kind: measured_outcome
+    label: health literacy training plus patient brochure and video
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table 4
+    quote: There were no differences between the intervention and control arms in terms of screening related knowledge or
+      intention, decisional conflict, patient activation at T1, T2 nor between the timepoints or colonoscopy after positive
+      FIT, after 1 year (Supplementary Table S4).
+  comparison:
+    type: two_group
+    comparator:
+      label: usual FIT delivery
+  reported_stats:
+    intervention_median: 4
+    usual_median: 4
+    distribution_p: 0.5
+    p_value:
+      value: 0.9
+      relation: above
+  notes: Week one questionnaire, item-specific missingness.
+  claim_id: PMC13792833.c10
+  context_id: ctx1
+- backed_by:
+  - e5
+  subject:
+    kind: measured_outcome
+    label: patient activation level at one week
+  object:
+    kind: measured_outcome
+    label: health literacy training plus patient brochure and video
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table 4
+    quote: There were no differences between the intervention and control arms in terms of screening related knowledge or
+      intention, decisional conflict, patient activation at T1, T2 nor between the timepoints or colonoscopy after positive
+      FIT, after 1 year (Supplementary Table S4).
+  comparison:
+    type: two_group
+    comparator:
+      label: usual FIT delivery
+  reported_stats:
+    unknown: 51
+    p_value:
+      value: 0.9
+      relation: above
+  notes: Week one questionnaire, item-specific missingness.
+  claim_id: PMC13792833.c11
+  context_id: ctx1
+- backed_by:
+  - e6
+  subject:
+    kind: measured_outcome
+    label: patient activation level at one year
+  object:
+    kind: measured_outcome
+    label: health literacy training plus patient brochure and video
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table 4
+    quote: There were no differences between the intervention and control arms in terms of screening related knowledge or
+      intention, decisional conflict, patient activation at T1, T2 nor between the timepoints or colonoscopy after positive
+      FIT, after 1 year (Supplementary Table S4).
+  comparison:
+    type: two_group
+    comparator:
+      label: usual FIT delivery
+  reported_stats:
+    unknown: 67
+    p_value: 0.5
+  notes: 'One year. '
+  claim_id: PMC13792833.c12
+  context_id: ctx1
+- backed_by:
+  - e7
+  subject:
+    kind: measured_outcome
+    label: patient activation score change
+  object:
+    kind: measured_outcome
+    label: health literacy training plus patient brochure and video
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table 4
+    quote: There were no differences between the intervention and control arms in terms of screening related knowledge or
+      intention, decisional conflict, patient activation at T1, T2 nor between the timepoints or colonoscopy after positive
+      FIT, after 1 year (Supplementary Table S4).
+  comparison:
+    type: two_group
+    comparator:
+      label: usual FIT delivery
+  reported_stats:
+    intervention_change: 1.5
+    usual_change: 1.2
+    week_p: 0.4
+    year_p: 0.6
+    p_value: 0.9
+  notes: 'One year. '
+  claim_id: PMC13792833.c13
+  context_id: ctx1
+- backed_by:
+  - e8
+  subject:
+    kind: measured_outcome
+    label: colonoscopy after positive FIT
+  object:
+    kind: measured_outcome
+    label: health literacy training plus patient brochure and video
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table 4
+    quote: There were no differences between the intervention and control arms in terms of screening related knowledge or
+      intention, decisional conflict, patient activation at T1, T2 nor between the timepoints or colonoscopy after positive
+      FIT, after 1 year (Supplementary Table S4).
+  comparison:
+    type: two_group
+    comparator:
+      label: usual FIT delivery
+  reported_stats:
+    intervention_count: 6
+    usual_count: 6
+    intervention_n: 9
+    usual_n: 8
+    p_value:
+      value: 0.9
+      relation: above
+  notes: One year. Footnote mentions one colonoscopy with unknown FIT status.
+  claim_id: PMC13792833.c14
+  context_id: ctx1
+- backed_by:
+  - e10
+  subject:
+    kind: measured_outcome
+    label: knowledge of low literacy prevalence
+  object:
+    kind: measured_outcome
+    label: intervention GPs at one year
+  predicate: differs_between
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Appendix F
+    quote: There were improvements in GPs' knowledge of HL prevalence, recognition, and identification of those most likely
+      to have limited HL, however, these improvements occurred in both trial arms, albeit to a less degree in the control
+      arm (see Supplementary Appendix F).
+  comparison:
+    type: two_group
+    comparator:
+      label: intervention GPs at baseline
+  reported_stats:
+    baseline: 2.62
+    one_year: 4.06
+    p_value: 0.001
+  notes: Within-arm paired test. Reported means use available responses at each visit. Follow-up incomplete. No between-arm
+    change test.
+  claim_id: PMC13792833.c15
+  context_id: ctx2
+- backed_by:
+  - e10
+  subject:
+    kind: measured_outcome
+    label: knowledge of low literacy risk groups
+  object:
+    kind: measured_outcome
+    label: intervention GPs at one year
+  predicate: differs_between
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Appendix F
+    quote: There were improvements in GPs' knowledge of HL prevalence, recognition, and identification of those most likely
+      to have limited HL, however, these improvements occurred in both trial arms, albeit to a less degree in the control
+      arm (see Supplementary Appendix F).
+  comparison:
+    type: two_group
+    comparator:
+      label: intervention GPs at baseline
+  reported_stats:
+    baseline: 4.76
+    one_year: 5.75
+    p_value: 0.01
+  notes: Within-arm paired test. Reported means use available responses at each visit. Follow-up incomplete. No between-arm
+    change test.
+  claim_id: PMC13792833.c16
+  context_id: ctx2
+- backed_by:
+  - e10
+  subject:
+    kind: measured_outcome
+    label: ability to identify low literacy
+  object:
+    kind: measured_outcome
+    label: intervention GPs at one year
+  predicate: differs_between
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Appendix F
+    quote: There were improvements in GPs' knowledge of HL prevalence, recognition, and identification of those most likely
+      to have limited HL, however, these improvements occurred in both trial arms, albeit to a less degree in the control
+      arm (see Supplementary Appendix F).
+  comparison:
+    type: two_group
+    comparator:
+      label: intervention GPs at baseline
+  reported_stats:
+    baseline: 4.59
+    one_year: 5.31
+    p_value: 0.02
+  notes: Within-arm paired test. Reported means use available responses at each visit. Follow-up incomplete. No between-arm
+    change test.
+  claim_id: PMC13792833.c17
+  context_id: ctx2
+- backed_by:
+  - e10
+  subject:
+    kind: measured_outcome
+    label: other literacy and communication items
+  object:
+    kind: measured_outcome
+    label: intervention GPs at one year
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Supplementary Appendix F
+    quote: Forty-seven (90%) GPs completed the self-reported HL knowledge, skills, and behaviour questionnaire before recruitment,
+      and 62% (29/47) completed it 1 year later.
+  comparison:
+    type: two_group
+    comparator:
+      label: intervention GPs at baseline
+  reported_stats:
+    understanding_p: 0.57
+    attention_p: 0.5
+    slow_speech_p: 0.08
+    plain_language_p: 0.77
+    pictures_p: 0.59
+    repeat_p: 0.29
+    teach_back_p: 0.34
+  notes: Paired within-arm tests for remaining items. Original respondent counts 29 intervention and 18 control.
+  claim_id: PMC13792833.c18
+  context_id: ctx2
+- backed_by:
+  - e11
+  subject:
+    kind: measured_outcome
+    label: knowledge of low literacy prevalence
+  object:
+    kind: measured_outcome
+    label: control GPs at one year
+  predicate: differs_between
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Appendix F
+    quote: There were improvements in GPs' knowledge of HL prevalence, recognition, and identification of those most likely
+      to have limited HL, however, these improvements occurred in both trial arms, albeit to a less degree in the control
+      arm (see Supplementary Appendix F).
+  comparison:
+    type: two_group
+    comparator:
+      label: control GPs at baseline
+  reported_stats:
+    baseline: 2.28
+    one_year: 2.77
+    p_value: 0.03
+  notes: Within-arm paired test. Reported means use available responses at each visit. Follow-up incomplete. No between-arm
+    change test.
+  claim_id: PMC13792833.c19
+  context_id: ctx2
+- backed_by:
+  - e11
+  subject:
+    kind: measured_outcome
+    label: knowledge of low literacy risk groups
+  object:
+    kind: measured_outcome
+    label: control GPs at one year
+  predicate: differs_between
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Appendix F
+    quote: There were improvements in GPs' knowledge of HL prevalence, recognition, and identification of those most likely
+      to have limited HL, however, these improvements occurred in both trial arms, albeit to a less degree in the control
+      arm (see Supplementary Appendix F).
+  comparison:
+    type: two_group
+    comparator:
+      label: control GPs at baseline
+  reported_stats:
+    baseline: 4.78
+    one_year: 5.31
+    p_value: 0.02
+  notes: Within-arm paired test. Reported means use available responses at each visit. Follow-up incomplete. No between-arm
+    change test.
+  claim_id: PMC13792833.c20
+  context_id: ctx2
+- backed_by:
+  - e11
+  subject:
+    kind: measured_outcome
+    label: ability to identify low literacy
+  object:
+    kind: measured_outcome
+    label: control GPs at one year
+  predicate: differs_between
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Appendix F
+    quote: There were improvements in GPs' knowledge of HL prevalence, recognition, and identification of those most likely
+      to have limited HL, however, these improvements occurred in both trial arms, albeit to a less degree in the control
+      arm (see Supplementary Appendix F).
+  comparison:
+    type: two_group
+    comparator:
+      label: control GPs at baseline
+  reported_stats:
+    baseline: 4.5
+    one_year: 4.85
+    p_value: 0.02
+  notes: Within-arm paired test. Reported means use available responses at each visit. Follow-up incomplete. No between-arm
+    change test.
+  claim_id: PMC13792833.c21
+  context_id: ctx2
+- backed_by:
+  - e11
+  subject:
+    kind: measured_outcome
+    label: other literacy and communication items
+  object:
+    kind: measured_outcome
+    label: control GPs at one year
+  predicate: not_associated_with
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Supplementary Appendix F
+    quote: Forty-seven (90%) GPs completed the self-reported HL knowledge, skills, and behaviour questionnaire before recruitment,
+      and 62% (29/47) completed it 1 year later.
+  comparison:
+    type: two_group
+    comparator:
+      label: control GPs at baseline
+  reported_stats:
+    understanding_p: 0.1
+    attention_p: 0.78
+    slow_speech_p: 0.31
+    plain_language_p: 0.66
+    pictures_p: 0.34
+    repeat_p: 0.78
+    teach_back_p: 0.92
+  notes: Paired within-arm tests for remaining items. Original respondent counts 29 intervention and 18 control.
+  claim_id: PMC13792833.c22
+  context_id: ctx2
+discrepancies:
+- discrepancy_id: d1
+  kind: within_paper
+  statements:
+  - locator:
+      section: Abstract
+    quote: Fifty-seven GPs (27 practices) were randomised and 1065 patients recruited (494 intervention, 571 control); 1022
+      were analysed.
+  - locator:
+      section: Results
+      figure_or_table: Figure 1
+    quote: In total 52 GPs were randomised from 29 practices (clusters).
+  claim_ids:
+  - PMC13792833.c01
+- discrepancy_id: d2
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: Eight hundred forty-nine (83.1%) participants were contacted at T1 and 693 (67.8%) at T2 (Supplementary Appendix
+      E).
+  - locator:
+      section: Results
+      figure_or_table: Supplementary Appendix E
+    read_from_figure: true
+    quote: Week-one only and complete cases are 190 and 660, respectively.
+  claim_ids:
+  - PMC13792833.c02
