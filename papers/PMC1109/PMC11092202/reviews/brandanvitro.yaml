@@ -1,0 +1,101 @@
+schema_version: review-0.1
+paper_id: PMC11092202
+claims_sha256: f95fb1ad2e6c34a331883a1a9d199892d34496b65aa17e9a6645ecc14349308a
+claims_content_sha256: c422c8381e7e969a4ee961c894bda3e28d7e8ab7b11a1b5dee9be6f4e7d1fbe5
+experiments_sha256: e373a4662322953649753643f0d1f3716a5be80804b56c7a5f9257e27e750e71
+provenance:
+  reviewer: brandanVitro
+  reviewer_id: 207126911
+  model: gpt-6.3-astra
+  reviewed_at: '2026-12-26'
+verdicts:
+- claim_id: PMC11092202.c99
+  verdict: agrees
+  where: Results, Figure 6D
+  quote: The patient population with low expression of PAK3 exhibited significant upregulation of MIR18A, MIR23A,
+    MIR138-1, MIR193B, and MIR378A compared to those with high expression.
+  note: TCGA-PAAD low versus high PAK3, p = 0.0208.
+- claim_id: PMC11092202.c6ebe
+  verdict: conflicts
+  where: Results, Figure 3A
+  quote: Conversely, most MDGs showed a negative correlation with unfavorable genes and a positive correlation with
+    favorable genes.
+  note: The association with the favorable panel is predominantly positive. The decrease direction contradicts the
+    reported sign.
+- claim_id: PMC11092202.c65
+  verdict: different_form
+  where: Results, Figure 4B
+  quote: 'Treatment response was analyzed by being categorized into four groups: CR (complete regression), PR (partial
+    regression), PD (partial disease), and SD (stable disease). In Fig. 4B, the expression of MUGs was mainly associated
+    with CR and PD. The patient group with low MUG expression exhibited a higher distribution of CR than the group
+    with high MUG expression, while the patient group with high MUG expression showed a higher distribution of PD
+    than the group with low MUG expression.'
+  note: Higher PD distribution in the high group is supported for 11 of 12 evaluated MUGs. The text expands PD as
+    partial disease, so the precise expansion as progressive disease is uncertain.
+- claim_id: PMC11092202.c38
+  verdict: different_form
+  where: Results, Figure 2A and Figure S2A
+  quote: To assess their potential as markers for pancreatic cancer, the expression levels of MUGs and MDGs were
+    compared between the groups of living and deceased patients in the TCGA-PAAD dataset, a large dataset lacking
+    MTV information. As shown in Fig. 2A, out of the 43 MUGs (excluding BST2 Interferon Stimulated Positive Regulator/BISPR,
+    a gene not present in the dataset), 12 genes exhibited a significant positive correlation with patient death,
+    4 genes displayed a significant inverse correlation, and 27 genes showed no correlation.
+  note: The count of 27 is supported. The analysis compares expression between living and deceased groups, not a
+    continuous mortality measure. Individual gene labels appear in S2A.
+- claim_id: PMC11092202.c42
+  verdict: conflicts
+  where: Results, Additional file 3, Figure S3
+  quote: 'Annotation-related genes other than the 6 genes did not show a significant correlation between expression
+    and patient survival (Additional file 3: Fig. S3).'
+  note: The text gives a blanket null but the PTGER4 survival comparison in S3 prints p = 0.0202, below the stated
+    0.05 cutoff. The null cannot be applied to all other annotated genes.
+- claim_id: PMC11092202.c01
+  verdict: agrees
+  where: Results, Figure 1D
+  quote: Functional annotation analysis revealed that the upregulated genes were enriched in processes related to
+    mitosis (KW0498), cell cycle (KW-0131), and cell division (KW-0132), while the downregulated genes were enriched
+    in ATP binding (GO:0005524) and the adenylate cyclase (AC)-activating G-protein coupled receptor(GPCR) signaling
+    pathway (GO:0007189) (Fig.
+  note: DAVID annotation in the 44 upregulated genes, from seven versus seven paired-tissue donors. The authors
+    give an enrichment threshold and plot color, without an exact p here.
+- claim_id: PMC11092202.c103
+  verdict: conflicts
+  where: Results, Figure 6D
+  quote: The patient population with low expression of SYNGR1 displayed significant upregulation of MIR485 and MIR654
+    compared to those with high expression.
+  note: Although the prose calls both significant, the MIR485 panel for SYNGR1 prints p = 0.2071, above 0.05. The
+    adjacent significant comparison is MIR654.
+- claim_id: PMC11092202.c05
+  verdict: agrees
+  where: Results, Figure 1D
+  quote: Functional annotation analysis revealed that the upregulated genes were enriched in processes related to
+    mitosis (KW0498), cell cycle (KW-0131), and cell division (KW-0132), while the downregulated genes were enriched
+    in ATP binding (GO:0005524) and the adenylate cyclase (AC)-activating G-protein coupled receptor(GPCR) signaling
+    pathway (GO:0007189) (Fig.
+  note: AC-activating GPCR signaling is shown among the downregulated annotations.
+- claim_id: PMC11092202.c72
+  verdict: agrees
+  where: Results, Figure 6C
+  quote: 6C, the patient population with high expression of KIAA1217 demonstrated significant downregulation of
+    miRNA(MIR)130B, MIR301A, and MIR301B compared to those with low expression.
+  note: TCGA expression comparison, p = 0.0005.
+- claim_id: PMC11092202.c54
+  verdict: different_form
+  where: Results, Figure S6A
+  quote: Therefore, we performed a correlation matrix analysis using MAGs from the MTV RNA-Seq and TCGA-PAAD datasets
+    (deceased patient group) to identify promising combinations. In the MTV RNA-Seq, there was a clear positive
+    correlation between MUGs or MDGs and a negative correlation between MUGs and MDGs.
+  note: Negative cross-panel trend supported for the selected 12 and 17 genes displayed in the discovery cohort.
+    The matrix does not cover all 44 by 56 pairs.
+- claim_id: PMC11092202.c27
+  verdict: agrees
+  where: Results, Figure 2C
+  quote: 2B), while showing a significant downregulation of the MDGs (ADCY1, ADP Ribosylation Factor Like GTPase
+    6 Interacting Protein 4/ARL6IP4, ATPase Phospholipid Transporting 8A1/ATP8A1, Cytochrome C Oxidase Assembly
+    Factor COX14/COX14, Erythropoietin Receptor/EPOR, Family With Sequence Similarity 110 Member D/FAM110D, Growth
+    Arrest And DNA Damage Inducible Gamma/GADD45G, Hematopoietically Expressed Homeobox/HHEX, Inositol Polyphosphate-5-Phosphatase
+    B/INPP5B, Potassium Inwardly Rectifying Channel Subfamily J Member 8/KCNJ8, Lin-7 Homolog B, Crumbs Cell Polarity
+    Complex Component/LIN7B, Musashi RNA Binding Protein 1/MSI1, P21 (RAC1) Activated Kinase 3/PAK3, Retinol Binding
+    Protein 5/RBP5, Sidekick Cell Adhesion Molecule 1/SDK1, Small Nucleolar RNA Host Gene 7/SNHG7, and Synaptogyrin
+    1/SYNGR1) (Fig.
+  note: Lower expression in deceased cases, p = 0.0086.

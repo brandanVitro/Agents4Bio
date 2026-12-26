@@ -1,0 +1,89 @@
+schema_version: review-0.1
+paper_id: PMC11930829
+claims_sha256: 3c4919d5cc4a711e1c30a8120b7033e3dafd6eaa26c569427663694caa8db9f8
+claims_content_sha256: 57a1360e78e570520cf9e2c92b82eb2730b54857b07c6135a7b4ae2720ad61f3
+experiments_sha256: 81dd9295c957caadaa42c14c77b14ea7f23bec2dbc7447a9c9cbb218ae45829f
+provenance:
+  reviewer: brandanVitro
+  reviewer_id: 207126911
+  model: gpt-6.3-astra
+  reviewed_at: '2026-12-26'
+verdicts:
+- claim_id: PMC11930829.c22
+  verdict: agrees
+  where: Results, Figure 4C
+  quote: Notably, the number of positive CpG sites and their total methylation values varied significantly across
+    different tumor stages ( Figures 4C, D ). For stage I & II tumors, the maximum positive count was 8, with a
+    maximum total methylation value of 150. In contrast, stage III & IV tumors presented a maximum positive count
+    of 14 and a maximum total methylation value of 600.
+  note: The authors describe stage differences. These are maxima, with overlap between stages. The legend refers
+    to 14 markers and a later passage labels the ranges as 120.
+- claim_id: PMC11930829.c30
+  verdict: agrees
+  where: Figure 6C legend and Table S3
+  quote: (C) Total methylation values of the 1024 PAC-specific mCGCGCGG-CpGs (P vs G) and the 48 GC-specific mCGCGCGG-CpGs
+    (G vs P) in the plasma of patients with PAC and GC in different stages and control participants.
+  note: The two gastric comparison lists in S3 contain 1024 and 48 sites, excluding headers.
+- claim_id: PMC11930829.c25
+  verdict: agrees
+  where: Results, tissue clustering and Figure 5C
+  quote: Although the CIMP and non-CIMP tumor clusters had similar median counts of positive CpG sites, the total
+    methylation value of the 120 PAC biomarkers was significantly higher in the CIMP cluster (4809 for CIMP and
+    4692 for non-CIMP).
+  note: The comparison and values reproduce the prose. The plot supports higher methylation but the two CIMP points
+    are above 8000 and do not reproduce the textual summary directly.
+- claim_id: PMC11930829.c06
+  verdict: agrees
+  where: Results, Figure 1D
+  quote: A significant portion of these biomarkers, however, were newly identified in our study, such as MMP2, NAT8L,
+    and GFRA4 ( Figures 1C, D ).
+  note: The candidate is methylation at a NAT8L locus. This does not establish membership in the final panel.
+- claim_id: PMC11930829.c29
+  verdict: agrees
+  where: Figure 6B legend and Table S3
+  quote: (B) Total methylation values of the 148 PAC-specific mCGCGCGG-CpGs (P vs C) and the 10 CRC-specific mCGCGCGG-CpGs
+    (C vs P) in the plasma of patients with PAC and CRC at different stages and control participants.
+  note: The colorectal comparison lists in S3 have 148 and 10 sites.
+- claim_id: PMC11930829.c26
+  verdict: agrees
+  where: Results, consensus clustering
+  quote: Although the CIMP and non-CIMP tumor clusters had similar median counts of positive CpG sites, the total
+    methylation value of the 120 PAC biomarkers was significantly higher in the CIMP cluster (4809 for CIMP and
+    4692 for non-CIMP).
+  note: Similar median counts are described, without a reported statistical test of equivalence.
+- claim_id: PMC11930829.c14
+  verdict: agrees
+  where: Results, Figure 3C
+  quote: Similarly, in the validation cohort ( Figures 3C, D ), the positive counts were significantly higher in
+    PAC plasma samples than in controls. The median counts were 29 for stage I&II, 34 for stage III&IV, and 0 for
+    controls (P < 0.001, two-tailed Mann-Whitney U-test).
+  note: The validation comparison uses healthy controls. The panel marks the comparison with four stars, consistent
+    with the less stringent bound in the text.
+- claim_id: PMC11930829.c16
+  verdict: agrees
+  where: Abstract, results and Figure 3D
+  quote: We identified a total of 120 cfDNA methylation biomarkers, including IRX4, KCNS2, and RIMS4, for the detection
+    of PAC in blood. A panel comprising these biomarkers achieved a sensitivity of 97% and 86% for patients in the
+    discovery and validation cohorts, respectively, with a specificity of 100% in both cohorts.
+  note: Reported percentages match the abstract and ROC annotation. Twenty validation cases in Table S1 cannot yield
+    exactly 86% by simple counting. This is an internal split.
+- claim_id: PMC11930829.c24
+  verdict: agrees
+  where: Results, Figure 5A and C
+  quote: 'As a result, when k = 2, all tumor tissues were classified into two distinct subgroups: the CpG island
+    methylation phenotype (CIMP) tumor cluster (n = 2) and the non-CIMP tumor cluster (n = 31) ( Figure 5C ).'
+  note: Two CIMP tumors and 31 non-CIMP tumors in the 33 paired tissue sets.
+- claim_id: PMC11930829.c12
+  verdict: agrees
+  where: Results, Figure 3B
+  quote: Receiver operating characteristic (ROC) curve analysis showed that the 120-mCGCGCGG-CpGs panel achieved
+    an AUC value of 0.99 (95% CI, 0.99-1.00) for all-stage samples, outperforming CA19-9, which had an AUC of 0.85
+    (95% CI, 0.77-0.93) ( Figure 3B ).
+  note: Discovery AUC is 0.99, with interval 0.99 to 1.00. No formal test of superiority is implied.
+- claim_id: PMC11930829.c33
+  verdict: conflicts
+  where: Results, Figure 5C
+  quote: Although the CIMP and non-CIMP tumor clusters had similar median counts of positive CpG sites, the total
+    methylation value of the 120 PAC biomarkers was significantly higher in the CIMP cluster (4809 for CIMP and
+    4692 for non-CIMP).
+  note: The authors report higher total methylation in CIMP than non-CIMP tissue. The direction given here is reversed.

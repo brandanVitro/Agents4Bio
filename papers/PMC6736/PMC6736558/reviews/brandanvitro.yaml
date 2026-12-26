@@ -1,0 +1,87 @@
+schema_version: review-0.1
+paper_id: PMC6736558
+claims_sha256: 4907284ef9a3dfe46459d3f75f10db87c91cd1d19bf350696bcd81a58d2a8088
+claims_content_sha256: 0e86200764648e7885fcc8ca34171b5b7e4b37ab8713566eb8805f451630bf8e
+experiments_sha256: cbc0ca9d5d874f688a253f6ca944e6505e7a70045498c117bc4fa48dd8ec3063
+provenance:
+  reviewer: brandanVitro
+  reviewer_id: 207126911
+  model: gpt-6.3-astra
+  reviewed_at: '2026-12-26'
+verdicts:
+- claim_id: PMC6736558.c04
+  verdict: agrees
+  where: Results, number of splicing events
+  quote: Besides, only a small proportion of AS events (1,622 out of 45,313) were novel splice.
+- claim_id: PMC6736558.c58
+  verdict: different_form
+  where: Results, Figure 3F
+  quote: The top 20 survival-associated AS events of the seven AS subtypes were presented in Figure 3.
+  note: CAPN8 ME lies below HR 1, supporting longer OS. Although there is no row-specific p value, the plot is selected
+    from survival-associated events screened at p < 0.05.
+- claim_id: PMC6736558.c97
+  verdict: agrees
+  where: Results and Figures 5H and 6A
+  quote: The final prognostic model was built by a combination of prognostic AS events from different subtypes and
+    showed significant prognostic value in distinguishing high-risk patients (P < 0.0001).
+  note: The combined high-risk curve lies below the low-risk curve. Median split per Figure 5 legend.
+- claim_id: PMC6736558.caec6
+  verdict: conflicts
+  where: Figure 3G, retained intron forest plot
+  quote: Forest plots show the top 20 survival-associated AS events of the seven AS subtypes, respectively. The
+    circles represent HRs in the plots; Horizontal bars represent 95% CIs. Forest plots of HRs for survival associated
+    AA subtypes (A), AD subtypes (B), AP subtypes (C), AT subtypes (D), ES subtypes (E), ME subtypes (F), RI subtypes
+    (G) in PAAD.
+  note: The ITGB1BP1 retained-intron point is on the low hazard side of 1. A decrease in survival is inconsistent
+    with the plotted direction.
+- claim_id: PMC6736558.c39
+  verdict: agrees
+  where: Results, Figure 2A
+  quote: The PADD cohort of TCGA also included four normal samples; the PSI median values of different genes were
+    also summarized and further analyzed. Several genes splicing events, including KIAA1715/56096/AP, ZNF567/49415/AP,
+    NTMT1/87861/AP, ANAPC15/17570/AD, SRPK2/81284/ES, MTMR11/7413/AP, FNIP2/70999/AP, and TNC/87336/ES, differed
+    significantly between tumor and normal samples (Figure 2A).
+  note: Four normal samples. The specified alternate donor event is named in the comparison.
+- claim_id: PMC6736558.c125
+  verdict: different_form
+  where: Results and Figure 9
+  quote: Furthermore, we explored the correlation of AS events and mutation profiles by the t-test and found that
+    mutation status of TP53, splicing factor 3a subunit 1 (SF3A1), and CDC27 significantly correlated with most
+    of the Top-100 survival-associated AS events (Figure 9).
+  note: The association is reported, but the comparison is a t-test by mutation status rather than a continuous
+    correlation. No single pooled effect is given.
+- claim_id: PMC6736558.c82
+  verdict: different_form
+  where: Results, Figure 4B
+  quote: GO analysis revealed that "Protein binding," "poly(A) RNA binding," and "RNA binding" in molecular function,
+    "cytoplasm," "cytosol," and "extracellular exosome" in cellular component, "cell-cell adhesion," "mRNA processing,"
+    and "actin cytoskeleton organization" in biological process were the most significantly enriched (Figure 4B).
+  note: The extracellular exosome term is correct. The authors explicitly describe significant GO enrichment and
+    specify the GO threshold in Methods, although no exact term-specific p is printed.
+- claim_id: PMC6736558.c63
+  verdict: agrees
+  where: Discussion, VEGFA splice events
+  quote: However, VEGFA/76336/ES significantly associated poor survival in pancreatic cancer, which is inconsistent
+    with previous data (25).
+  note: 76336 is distinguished from 76330. An observational survival relationship cannot establish promotion of
+    tumor growth.
+- claim_id: PMC6736558.c84
+  verdict: agrees
+  where: Figure 6B, AA legend
+  quote: (B) ROC analysis for all prognostic models. The different color lines of ROC curves represent different
+    subtypes of AS events.
+  note: The legend gives AA ROC 0.76 and the heading specifies 0.5 years. Internal data only.
+- claim_id: PMC6736558.c34
+  verdict: agrees
+  where: Results, Figure 1B
+  quote: As depicted in Figure 1B, a total of 10,623 genes with 45,313 AS events were detected in 178 pancreatic
+    samples, including 17,402 ESs in 6,750 genes, 2,873 RIs in 1,922 genes, 9,325 APs in 3,724 genes, 8,733 ATs
+    in 3,816 genes, 3,118 ADs in 2,210 genes, 3,657 AAs in 2,594 genes, and 205 MEs in 202 genes.
+  note: 202 genes for 205 mutually exclusive exon events.
+- claim_id: PMC6736558.c10
+  verdict: agrees
+  where: Results, Figure 1B
+  quote: As depicted in Figure 1B, a total of 10,623 genes with 45,313 AS events were detected in 178 pancreatic
+    samples, including 17,402 ESs in 6,750 genes, 2,873 RIs in 1,922 genes, 9,325 APs in 3,724 genes, 8,733 ATs
+    in 3,816 genes, 3,118 ADs in 2,210 genes, 3,657 AAs in 2,594 genes, and 205 MEs in 202 genes.
+  note: 6750 genes for 17402 exon-skipping events.
