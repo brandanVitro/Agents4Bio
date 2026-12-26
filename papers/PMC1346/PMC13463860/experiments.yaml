@@ -1,0 +1,49 @@
+schema_version: '0.4'
+paper_id: PMC13463860
+models: []
+contexts:
+- context_id: c1
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: pancreas
+    id: UBERON:0001264
+  cell_type: []
+  model_system: human_in_vivo
+  sex: mixed
+  age_or_stage: ≥40 years
+  strain_or_population: Asan Medical Center, Korea, check-ups 2010–18. 111 incident C25.x cases within two years
+    and 439 cancer-free controls matched by age, sex and check-up year and month.
+  disease_state: null
+- context_id: c2
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: pancreas
+    id: UBERON:0001264
+  cell_type: []
+  model_system: human_in_vivo
+  sex: mixed
+  age_or_stage: ≥40 years
+  strain_or_population: Asan Medical Center independent health check-up cohort, 2019–21, no prior cancer or pancreatic
+    disease.
+  disease_state: null
+experiments:
+- experiment_id: e1
+  locator: Sections 2.1 and 3.1–3.3
+  assay: UNRESOLVED:conditional logistic analysis of routine clinical data
+  design: case_control
+  context_id: c1
+  reported_n: 550
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: e2
+  locator: Sections 2.2 and 3.4
+  assay: UNRESOLVED:two-year clinical score validation
+  design: retrospective_cohort
+  context_id: c2
+  reported_n: 52043
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited

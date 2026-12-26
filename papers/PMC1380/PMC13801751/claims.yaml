@@ -1,0 +1,4164 @@
+schema_version: '0.4'
+paper_id: PMC13801751
+claims:
+- subject:
+    kind: measured_outcome
+    label: detection of mutant KRAS cell-free DNA during cycle one
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: pancreatic ductal adenocarcinoma
+    id: MONDO:0005184
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: text
+  locator:
+    section: Results
+    quote: mKRAS cfDNA was detected in at least one plasma sample from 29 of 40 patients (72.5%). Overall, 81 of 151 analyzed
+      plasma samples (53.6%) were positive for mKRAS cfDNA.
+  notes: Patient-level positivity across repeated samples. Specimen-level frequency uses a separate denominator. Coverage
+    restricted to selected hotspots with conditional Q61 testing. This does not establish tissue prevalence.
+  reported_stats:
+    numerator: 29
+    denominator: 40
+    percent: 72.5
+    positive_samples: 81
+    total_samples: 151
+    positive_sample_percent: 53.6
+  claim_id: PMC13801751.c01
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: baseline plasma mutant KRAS detection
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: pancreatic ductal adenocarcinoma
+    id: MONDO:0005184
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Pre-cycle mKRAS cfDNA >0 copies/mL 40/23 18/8; 22/15 932; 313 2.86 (1.19-6.89) 0.0148 *
+  notes: Baseline positivity before the first cycle. No specificity comparison.
+  reported_stats:
+    numerator: 22
+    denominator: 40
+    percent: 55
+  claim_id: PMC13801751.c02
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: serum CA19-9
+  predicate: differs_between
+  object:
+    kind: disease
+    label: metastatic cancer
+    id: MONDO:0024880
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2a
+    quote: 0 [0; 0] %; p < 0.0001), as was CA 19-9 (p = 0.0202) (Figure 2a-c).
+  notes: Pre-cycle U/mL. Group sizes as plotted. Table 1 lists 13 of 39 with metastases whereas the cfDNA panels label 13
+    as absent. Figure 2 reports persistence of significant comparisons after Benjamini–Hochberg correction.
+  reported_stats:
+    p_value: 0.0202
+    present_n: 25
+    absent_n: 13
+  comparison:
+    type: two_group
+    time:
+      label: Pre-cycle
+    comparator:
+      label: metastases absent
+  claim_id: PMC13801751.c03
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: mutant cell-free DNA concentration
+    measures:
+      kind: gene
+      label: KRAS
+      id: ENSG00000133703
+  predicate: differs_between
+  object:
+    kind: disease
+    label: metastatic cancer
+    id: MONDO:0024880
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2b
+    quote: At Pre-cycle, patients with metastatic disease had higher mKRAS cfDNA concentrations than patients without metastases
+      (60.2 [13.3; 803] vs. 0 [0; 0] copies/mL; p < 0.0001).
+  notes: Pre-cycle copies/mL. Group sizes as plotted. Table 1 lists 13 of 39 with metastases whereas the cfDNA panels label
+    13 as absent. Figure 2 reports persistence of significant comparisons after Benjamini–Hochberg correction.
+  reported_stats:
+    p_value:
+      value: 0.0001
+      relation: below
+    present_n: 26
+    absent_n: 13
+    median: 60.2
+    q1: 13.3
+    q3: 803
+    reference_median: 0
+    reference_q1: 0
+    reference_q3: 0
+  comparison:
+    type: two_group
+    time:
+      label: Pre-cycle
+    comparator:
+      label: metastases absent
+  claim_id: PMC13801751.c04
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: mutant allele fraction in plasma
+    measures:
+      kind: gene
+      label: KRAS
+      id: ENSG00000133703
+  predicate: differs_between
+  object:
+    kind: disease
+    label: metastatic cancer
+    id: MONDO:0024880
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2c
+    quote: MAF was also higher in patients with metastases (0.894 [0.106; 4.20] vs. 0 [0; 0] %; p < 0.0001), as was CA 19-9
+      (p = 0.0202) (Figure 2a-c).
+  notes: Pre-cycle percent. Group sizes as plotted. Table 1 lists 13 of 39 with metastases whereas the cfDNA panels label
+    13 as absent. Figure 2 reports persistence of significant comparisons after Benjamini–Hochberg correction.
+  reported_stats:
+    p_value:
+      value: 0.0001
+      relation: below
+    present_n: 26
+    absent_n: 13
+    median: 0.894
+    q1: 0.106
+    q3: 4.2
+    reference_median: 0
+    reference_q1: 0
+    reference_q3: 0
+  comparison:
+    type: two_group
+    time:
+      label: Pre-cycle
+    comparator:
+      label: metastases absent
+  claim_id: PMC13801751.c05
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: circulating cell free DNA measurement
+    id: EFO:0004739
+  predicate: not_associated_with
+  object:
+    kind: disease
+    label: metastatic cancer
+    id: MONDO:0024880
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2d
+    quote: Total cfDNA concentration, expressed as diploid genome equivalents (dGEq)/mL, did not differ significantly according
+      to metastatic status (p = 0.2055; Figure 2d).
+  notes: Pre-cycle dGEq/mL. Group sizes as plotted. Table 1 lists 13 of 39 with metastases whereas the cfDNA panels label
+    13 as absent. Figure 2 reports persistence of significant comparisons after Benjamini–Hochberg correction.
+  reported_stats:
+    p_value: 0.2055
+    present_n: 26
+    absent_n: 13
+  comparison:
+    type: two_group
+    time:
+      label: Pre-cycle
+    comparator:
+      label: metastases absent
+  claim_id: PMC13801751.c06
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: serum CA19-9
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: tumor size
+    id: EFO:0004134
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure S2a
+    quote: No significant differences in any biomarker were identified across tumor-size categories (all p > 0.05; Figure
+      S2) or according to the presence of tumor-vessel contact (all p > 0.05; Figure S3).
+  notes: Baseline by three size categories. Only one tumor under 2 cm.
+  reported_stats:
+    p_value: 0.1672
+    under_two_cm: 1
+    two_to_four_cm: 19
+    above_four_cm: 19
+    read_from_figure: true
+  comparison:
+    type: multi_level
+    time:
+      label: Pre-cycle
+  claim_id: PMC13801751.c07
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: serum CA19-9
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: tumor-vessel contact
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure S3a
+    quote: No significant differences in any biomarker were identified across tumor-size categories (all p > 0.05; Figure
+      S2) or according to the presence of tumor-vessel contact (all p > 0.05; Figure S3).
+  notes: Radiological contact at baseline. The figure labels 10 as absent whereas Table 1 lists 10 with contact.
+  reported_stats:
+    p_value: 0.2535
+    present_n: 29
+    absent_n: 10
+    read_from_figure: true
+  comparison:
+    type: two_group
+    time:
+      label: Pre-cycle
+    comparator:
+      label: no tumor-vessel contact
+  claim_id: PMC13801751.c08
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: mutant cell-free DNA concentration
+    measures:
+      kind: gene
+      label: KRAS
+      id: ENSG00000133703
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: tumor size
+    id: EFO:0004134
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure S2b
+    quote: No significant differences in any biomarker were identified across tumor-size categories (all p > 0.05; Figure
+      S2) or according to the presence of tumor-vessel contact (all p > 0.05; Figure S3).
+  notes: Baseline by three size categories. Only one tumor under 2 cm.
+  reported_stats:
+    p_value: 0.508
+    under_two_cm: 1
+    two_to_four_cm: 20
+    above_four_cm: 19
+    read_from_figure: true
+  comparison:
+    type: multi_level
+    time:
+      label: Pre-cycle
+  claim_id: PMC13801751.c09
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: mutant cell-free DNA concentration
+    measures:
+      kind: gene
+      label: KRAS
+      id: ENSG00000133703
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: tumor-vessel contact
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure S3b
+    quote: No significant differences in any biomarker were identified across tumor-size categories (all p > 0.05; Figure
+      S2) or according to the presence of tumor-vessel contact (all p > 0.05; Figure S3).
+  notes: Radiological contact at baseline. The figure labels 10 as absent whereas Table 1 lists 10 with contact.
+  reported_stats:
+    p_value: 0.6348
+    present_n: 30
+    absent_n: 10
+    read_from_figure: true
+  comparison:
+    type: two_group
+    time:
+      label: Pre-cycle
+    comparator:
+      label: no tumor-vessel contact
+  claim_id: PMC13801751.c10
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: mutant allele fraction in plasma
+    measures:
+      kind: gene
+      label: KRAS
+      id: ENSG00000133703
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: tumor size
+    id: EFO:0004134
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure S2c
+    quote: No significant differences in any biomarker were identified across tumor-size categories (all p > 0.05; Figure
+      S2) or according to the presence of tumor-vessel contact (all p > 0.05; Figure S3).
+  notes: Baseline by three size categories. Only one tumor under 2 cm.
+  reported_stats:
+    p_value: 0.5762
+    under_two_cm: 1
+    two_to_four_cm: 20
+    above_four_cm: 19
+    read_from_figure: true
+  comparison:
+    type: multi_level
+    time:
+      label: Pre-cycle
+  claim_id: PMC13801751.c11
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: mutant allele fraction in plasma
+    measures:
+      kind: gene
+      label: KRAS
+      id: ENSG00000133703
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: tumor-vessel contact
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure S3c
+    quote: No significant differences in any biomarker were identified across tumor-size categories (all p > 0.05; Figure
+      S2) or according to the presence of tumor-vessel contact (all p > 0.05; Figure S3).
+  notes: Radiological contact at baseline. The figure labels 10 as absent whereas Table 1 lists 10 with contact.
+  reported_stats:
+    p_value: 0.7309
+    present_n: 30
+    absent_n: 10
+    read_from_figure: true
+  comparison:
+    type: two_group
+    time:
+      label: Pre-cycle
+    comparator:
+      label: no tumor-vessel contact
+  claim_id: PMC13801751.c12
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: circulating cell free DNA measurement
+    id: EFO:0004739
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: tumor size
+    id: EFO:0004134
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure S2d
+    quote: No significant differences in any biomarker were identified across tumor-size categories (all p > 0.05; Figure
+      S2) or according to the presence of tumor-vessel contact (all p > 0.05; Figure S3).
+  notes: Baseline by three size categories. Only one tumor under 2 cm.
+  reported_stats:
+    p_value: 0.209
+    under_two_cm: 1
+    two_to_four_cm: 20
+    above_four_cm: 19
+    read_from_figure: true
+  comparison:
+    type: multi_level
+    time:
+      label: Pre-cycle
+  claim_id: PMC13801751.c13
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: circulating cell free DNA measurement
+    id: EFO:0004739
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: tumor-vessel contact
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure S3d
+    quote: No significant differences in any biomarker were identified across tumor-size categories (all p > 0.05; Figure
+      S2) or according to the presence of tumor-vessel contact (all p > 0.05; Figure S3).
+  notes: Radiological contact at baseline. The figure labels 10 as absent whereas Table 1 lists 10 with contact.
+  reported_stats:
+    p_value: 0.4629
+    present_n: 30
+    absent_n: 10
+    read_from_figure: true
+  comparison:
+    type: two_group
+    time:
+      label: Pre-cycle
+    comparator:
+      label: no tumor-vessel contact
+  claim_id: PMC13801751.c14
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: mutant cell-free DNA concentration
+    measures:
+      kind: gene
+      label: KRAS
+      id: ENSG00000133703
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: serum CA19-9
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2, Figure S4a
+    quote: Pre-cycle mKRAS cfDNA copies/mL 39 0.4747 0.0023 *
+  notes: Pre-cycle paired observations. Significant results retained after Benjamini–Hochberg correction at FDR 0.10.
+  reported_stats:
+    spearman_rho: 0.4747
+    p_value: 0.0023
+    paired_n: 39
+  comparison:
+    type: continuous
+    time:
+      label: Pre-cycle
+  claim_id: PMC13801751.c15
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: mutant allele fraction in plasma
+    measures:
+      kind: gene
+      label: KRAS
+      id: ENSG00000133703
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: serum CA19-9
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2, Figure S4b
+    quote: Pre-cycle MAF (%) 39 0.4398 0.0051 *
+  notes: Pre-cycle paired observations. Significant results retained after Benjamini–Hochberg correction at FDR 0.10.
+  reported_stats:
+    spearman_rho: 0.4398
+    p_value: 0.0051
+    paired_n: 39
+  comparison:
+    type: continuous
+    time:
+      label: Pre-cycle
+  claim_id: PMC13801751.c16
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: circulating cell free DNA measurement
+    id: EFO:0004739
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: serum CA19-9
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2, Figure S4c
+    quote: Pre-cycle dGEq, copies/mL 39 0.1856 0.2579
+  notes: Pre-cycle paired observations. Significant results retained after Benjamini–Hochberg correction at FDR 0.10.
+  reported_stats:
+    spearman_rho: 0.1856
+    p_value: 0.2579
+    paired_n: 39
+  comparison:
+    type: continuous
+    time:
+      label: Pre-cycle
+  claim_id: PMC13801751.c17
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: mutant cell-free DNA concentration
+    measures:
+      kind: gene
+      label: KRAS
+      id: ENSG00000133703
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: serum CA19-9
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2, Figure S4d
+    quote: Early-cycle mKRAS cfDNA copies/mL 35 0.3251 0.0567
+  notes: Early-cycle paired observations. Significant results retained after Benjamini–Hochberg correction at FDR 0.10.
+  reported_stats:
+    spearman_rho: 0.3251
+    p_value: 0.0567
+    paired_n: 35
+  comparison:
+    type: continuous
+    time:
+      label: Early-cycle
+  claim_id: PMC13801751.c18
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: mutant allele fraction in plasma
+    measures:
+      kind: gene
+      label: KRAS
+      id: ENSG00000133703
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: serum CA19-9
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2, Figure S4e
+    quote: Early-cycle MAF (%) 35 0.3735 0.0271 *
+  notes: Early-cycle paired observations. Significant results retained after Benjamini–Hochberg correction at FDR 0.10.
+  reported_stats:
+    spearman_rho: 0.3735
+    p_value: 0.0271
+    paired_n: 35
+  comparison:
+    type: continuous
+    time:
+      label: Early-cycle
+  claim_id: PMC13801751.c19
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: circulating cell free DNA measurement
+    id: EFO:0004739
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: serum CA19-9
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2, Figure S4f
+    quote: Early-cycle dGEq, copies/mL 35 −0.1892 0.2763
+  notes: Early-cycle paired observations. Significant results retained after Benjamini–Hochberg correction at FDR 0.10.
+  reported_stats:
+    spearman_rho: -0.1892
+    p_value: 0.2763
+    paired_n: 35
+  comparison:
+    type: continuous
+    time:
+      label: Early-cycle
+  claim_id: PMC13801751.c20
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: mutant cell-free DNA concentration
+    measures:
+      kind: gene
+      label: KRAS
+      id: ENSG00000133703
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: serum CA19-9
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2, Figure S4g
+    quote: Post-infusion mKRAS cfDNA copies/mL 38 0.5226 0.0008 *
+  notes: Post-infusion paired observations. Significant results retained after Benjamini–Hochberg correction at FDR 0.10.
+  reported_stats:
+    spearman_rho: 0.5226
+    p_value: 0.0008
+    paired_n: 38
+  comparison:
+    type: continuous
+    time:
+      label: Post-infusion
+  claim_id: PMC13801751.c21
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: mutant allele fraction in plasma
+    measures:
+      kind: gene
+      label: KRAS
+      id: ENSG00000133703
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: serum CA19-9
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2, Figure S4h
+    quote: Post-infusion MAF (%) 38 0.5083 0.0011 *
+  notes: Post-infusion paired observations. Significant results retained after Benjamini–Hochberg correction at FDR 0.10.
+  reported_stats:
+    spearman_rho: 0.5083
+    p_value: 0.0011
+    paired_n: 38
+  comparison:
+    type: continuous
+    time:
+      label: Post-infusion
+  claim_id: PMC13801751.c22
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: circulating cell free DNA measurement
+    id: EFO:0004739
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: serum CA19-9
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2, Figure S4i
+    quote: Post-infusion dGEq, copies/mL 38 0.3391 0.0373 *
+  notes: Post-infusion paired observations. Significant results retained after Benjamini–Hochberg correction at FDR 0.10.
+  reported_stats:
+    spearman_rho: 0.3391
+    p_value: 0.0373
+    paired_n: 38
+  comparison:
+    type: continuous
+    time:
+      label: Post-infusion
+  claim_id: PMC13801751.c23
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: mutant cell-free DNA concentration
+    measures:
+      kind: gene
+      label: KRAS
+      id: ENSG00000133703
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: serum CA19-9
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2, Figure S4j
+    quote: Late-cycle mKRAS cfDNA copies/mL 35 0.3958 0.0186 *
+  notes: Late-cycle paired observations. Significant results retained after Benjamini–Hochberg correction at FDR 0.10.
+  reported_stats:
+    spearman_rho: 0.3958
+    p_value: 0.0186
+    paired_n: 35
+  comparison:
+    type: continuous
+    time:
+      label: Late-cycle
+  claim_id: PMC13801751.c24
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: mutant allele fraction in plasma
+    measures:
+      kind: gene
+      label: KRAS
+      id: ENSG00000133703
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: serum CA19-9
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2, Figure S4k
+    quote: Late-cycle MAF (%) 35 0.3644 0.0314 *
+  notes: Late-cycle paired observations. Significant results retained after Benjamini–Hochberg correction at FDR 0.10.
+  reported_stats:
+    spearman_rho: 0.3644
+    p_value: 0.0314
+    paired_n: 35
+  comparison:
+    type: continuous
+    time:
+      label: Late-cycle
+  claim_id: PMC13801751.c25
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: circulating cell free DNA measurement
+    id: EFO:0004739
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: serum CA19-9
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2, Figure S4l
+    quote: Late-cycle dGEq, copies/mL 35 0.4084 0.0149 *
+  notes: Late-cycle paired observations. Significant results retained after Benjamini–Hochberg correction at FDR 0.10.
+  reported_stats:
+    spearman_rho: 0.4084
+    p_value: 0.0149
+    paired_n: 35
+  comparison:
+    type: continuous
+    time:
+      label: Late-cycle
+  claim_id: PMC13801751.c26
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: serum CA19-9
+  predicate: differs_between
+  object:
+    kind: measured_outcome
+    label: first-cycle sampling time
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3a
+    quote: Among patients with complete longitudinal measurements, CA 19-9, mKRAS cfDNA concentration, and MAF varied significantly
+      across the four time points (p = 0.0043, p = 0.0007, and p = 0.0297, respectively; Figure 3a-c).
+  notes: Overall Friedman comparison of complete cases. No assumption of monotonicity.
+  reported_stats:
+    p_value: 0.0043
+    complete_n: 30
+    read_from_figure: true
+  comparison:
+    type: time_course
+    time:
+      label: baseline through days 14–31 over four visits
+  claim_id: PMC13801751.c27
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: mutant cell-free DNA concentration
+    measures:
+      kind: gene
+      label: KRAS
+      id: ENSG00000133703
+  predicate: differs_between
+  object:
+    kind: measured_outcome
+    label: first-cycle sampling time
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3b
+    quote: Among patients with complete longitudinal measurements, CA 19-9, mKRAS cfDNA concentration, and MAF varied significantly
+      across the four time points (p = 0.0043, p = 0.0007, and p = 0.0297, respectively; Figure 3a-c).
+  notes: Overall Friedman comparison of complete cases. No assumption of monotonicity.
+  reported_stats:
+    p_value: 0.0007
+    complete_n: 31
+    read_from_figure: true
+  comparison:
+    type: time_course
+    time:
+      label: baseline through days 14–31 over four visits
+  claim_id: PMC13801751.c28
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: mutant allele fraction in plasma
+    measures:
+      kind: gene
+      label: KRAS
+      id: ENSG00000133703
+  predicate: differs_between
+  object:
+    kind: measured_outcome
+    label: first-cycle sampling time
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3c
+    quote: Among patients with complete longitudinal measurements, CA 19-9, mKRAS cfDNA concentration, and MAF varied significantly
+      across the four time points (p = 0.0043, p = 0.0007, and p = 0.0297, respectively; Figure 3a-c).
+  notes: Overall Friedman comparison of complete cases. No assumption of monotonicity.
+  reported_stats:
+    p_value: 0.0297
+    complete_n: 31
+    read_from_figure: true
+  comparison:
+    type: time_course
+    time:
+      label: baseline through days 14–31 over four visits
+  claim_id: PMC13801751.c29
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: circulating cell free DNA measurement
+    id: EFO:0004739
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: first-cycle sampling time
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3d
+    quote: Total cfDNA concentration showed no significant overall change (p > 0.05; Figure 3d).
+  notes: Overall Friedman comparison of complete cases. No assumption of monotonicity.
+  reported_stats:
+    p_value: 0.4759
+    complete_n: 31
+    read_from_figure: true
+  comparison:
+    type: time_course
+    time:
+      label: baseline through days 14–31 over four visits
+  claim_id: PMC13801751.c30
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: mutant cell-free DNA concentration
+    measures:
+      kind: gene
+      label: KRAS
+      id: ENSG00000133703
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Late-cycle
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: text
+  locator:
+    section: Results
+    quote: In paired Pre-cycle and Late-cycle samples from 36 patients, mKRAS cfDNA concentration decreased from 13.8 [0;
+      228] to 0 [0; 61.9] copies/mL (p = 0.0003), and MAF decreased from 0.150 [0; 3.33] to 0 [0; 0.924] % (p = 0.0003).
+  notes: Wilcoxon, available pairs. KRAS copies/mL.
+  reported_stats:
+    p_value: 0.0003
+    n: 36
+    baseline_median: 13.8
+    baseline_q1: 0
+    baseline_q3: 228
+    late_median: 0
+    late_q1: 0
+    late_q3: 61.9
+  comparison:
+    type: two_group
+    comparator:
+      label: Pre-cycle
+  claim_id: PMC13801751.c31
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: mutant allele fraction in plasma
+    measures:
+      kind: gene
+      label: KRAS
+      id: ENSG00000133703
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Late-cycle
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: text
+  locator:
+    section: Results
+    quote: In paired Pre-cycle and Late-cycle samples from 36 patients, mKRAS cfDNA concentration decreased from 13.8 [0;
+      228] to 0 [0; 61.9] copies/mL (p = 0.0003), and MAF decreased from 0.150 [0; 3.33] to 0 [0; 0.924] % (p = 0.0003).
+  notes: Wilcoxon, available pairs. MAF in percent.
+  reported_stats:
+    p_value: 0.0003
+    n: 36
+    baseline_median: 0.15
+    baseline_q1: 0
+    baseline_q3: 3.33
+    late_median: 0
+    late_q1: 0
+    late_q3: 0.924
+  comparison:
+    type: two_group
+    comparator:
+      label: Pre-cycle
+  claim_id: PMC13801751.c32
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: mutant cell-free DNA concentration
+    measures:
+      kind: gene
+      label: KRAS
+      id: ENSG00000133703
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Late-cycle
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: text
+  locator:
+    section: Results
+    quote: Mutant cfDNA concentrations were also lower at Late-cycle than at Early-cycle (p = 0.0056) and Post-infusion (p
+      = 0.0028).
+  notes: Wilcoxon, available pairs. KRAS copies/mL.
+  reported_stats:
+    p_value: 0.0056
+  comparison:
+    type: two_group
+    comparator:
+      label: Early-cycle
+  claim_id: PMC13801751.c33
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: mutant cell-free DNA concentration
+    measures:
+      kind: gene
+      label: KRAS
+      id: ENSG00000133703
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Late-cycle
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: text
+  locator:
+    section: Results
+    quote: Mutant cfDNA concentrations were also lower at Late-cycle than at Early-cycle (p = 0.0056) and Post-infusion (p
+      = 0.0028).
+  notes: Wilcoxon, available pairs. KRAS copies/mL.
+  reported_stats:
+    p_value: 0.0028
+  comparison:
+    type: two_group
+    comparator:
+      label: Post-infusion
+  claim_id: PMC13801751.c34
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: mutant cell-free DNA concentration
+    measures:
+      kind: gene
+      label: KRAS
+      id: ENSG00000133703
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Early-cycle
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: text
+  locator:
+    section: Results
+    quote: Additional paired differences were observed between Pre-cycle and Early-cycle (p = 0.0236) and between Early-cycle
+      and Post-infusion (p = 0.0291), whereas the Pre-cycle versus Post-infusion comparison was not significant (p = 0.3388).
+  notes: Wilcoxon, available pairs. KRAS copies/mL. Direction unspecified in the paired analysis. Figure 3 shows a different
+    complete-case set.
+  reported_stats:
+    p_value: 0.0236
+  comparison:
+    type: two_group
+    comparator:
+      label: Pre-cycle
+  claim_id: PMC13801751.c35
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: mutant cell-free DNA concentration
+    measures:
+      kind: gene
+      label: KRAS
+      id: ENSG00000133703
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Post-infusion
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: text
+  locator:
+    section: Results
+    quote: Additional paired differences were observed between Pre-cycle and Early-cycle (p = 0.0236) and between Early-cycle
+      and Post-infusion (p = 0.0291), whereas the Pre-cycle versus Post-infusion comparison was not significant (p = 0.3388).
+  notes: Wilcoxon, available pairs. KRAS copies/mL. Direction unspecified in the paired analysis. Figure 3 shows a different
+    complete-case set.
+  reported_stats:
+    p_value: 0.0291
+  comparison:
+    type: two_group
+    comparator:
+      label: Early-cycle
+  claim_id: PMC13801751.c36
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: mutant cell-free DNA concentration
+    measures:
+      kind: gene
+      label: KRAS
+      id: ENSG00000133703
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Post-infusion
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: text
+  locator:
+    section: Results
+    quote: Additional paired differences were observed between Pre-cycle and Early-cycle (p = 0.0236) and between Early-cycle
+      and Post-infusion (p = 0.0291), whereas the Pre-cycle versus Post-infusion comparison was not significant (p = 0.3388).
+  notes: Wilcoxon, available pairs. KRAS copies/mL.
+  reported_stats:
+    p_value: 0.3388
+  comparison:
+    type: two_group
+    comparator:
+      label: Pre-cycle
+  claim_id: PMC13801751.c37
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: mutant allele fraction in plasma
+    measures:
+      kind: gene
+      label: KRAS
+      id: ENSG00000133703
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Late-cycle
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: text
+  locator:
+    section: Results
+    quote: MAF was also lower at Late-cycle than at Early-cycle (p = 0.0027), but the comparison with Post-infusion did not
+      reach significance (p = 0.0799).
+  notes: Wilcoxon, available pairs. MAF in percent.
+  reported_stats:
+    p_value: 0.0027
+  comparison:
+    type: two_group
+    comparator:
+      label: Early-cycle
+  claim_id: PMC13801751.c38
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: mutant allele fraction in plasma
+    measures:
+      kind: gene
+      label: KRAS
+      id: ENSG00000133703
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Late-cycle
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: text
+  locator:
+    section: Results
+    quote: MAF was also lower at Late-cycle than at Early-cycle (p = 0.0027), but the comparison with Post-infusion did not
+      reach significance (p = 0.0799).
+  notes: Wilcoxon, available pairs. MAF in percent.
+  reported_stats:
+    p_value: 0.0799
+  comparison:
+    type: two_group
+    comparator:
+      label: Post-infusion
+  claim_id: PMC13801751.c39
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: serum CA19-9
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Post-infusion
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: text
+  locator:
+    section: Results
+    quote: CA 19-9 slightly increased between Pre-cycle and Post-infusion in the 37 patients with paired measurements (420
+      [70.6; 3030] vs. 671 [104; 3050] U/mL; p = 0.0146).
+  notes: Wilcoxon, available pairs. CA19-9 in U/mL.
+  reported_stats:
+    p_value: 0.0146
+    n: 37
+    baseline_median: 420
+    baseline_q1: 70.6
+    baseline_q3: 3030
+    post_median: 671
+    post_q1: 104
+    post_q3: 3050
+  comparison:
+    type: two_group
+    comparator:
+      label: Pre-cycle
+  claim_id: PMC13801751.c40
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: serum CA19-9
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Post-infusion
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: text
+  locator:
+    section: Results
+    quote: Post-infusion concentrations were also higher than Early-cycle concentrations (p = 0.0012), whereas Pre-cycle and
+      Late-cycle concentrations did not differ significantly (p = 0.5316).
+  notes: Wilcoxon, available pairs. CA19-9 in U/mL.
+  reported_stats:
+    p_value: 0.0012
+  comparison:
+    type: two_group
+    comparator:
+      label: Early-cycle
+  claim_id: PMC13801751.c41
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: serum CA19-9
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Late-cycle
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: text
+  locator:
+    section: Results
+    quote: Post-infusion concentrations were also higher than Early-cycle concentrations (p = 0.0012), whereas Pre-cycle and
+      Late-cycle concentrations did not differ significantly (p = 0.5316).
+  notes: Wilcoxon, available pairs. CA19-9 in U/mL.
+  reported_stats:
+    p_value: 0.5316
+  comparison:
+    type: two_group
+    comparator:
+      label: Pre-cycle
+  claim_id: PMC13801751.c42
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: circulating cell free DNA measurement
+    id: EFO:0004739
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: paired first-cycle visits
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: text
+  locator:
+    section: Results
+    quote: None of the paired comparisons of total cfDNA concentration was significant (all p > 0.05).
+  notes: All available-pair comparisons of total plasma cfDNA were nonsignificant.
+  reported_stats:
+    p_value:
+      value: 0.05
+      relation: above
+  comparison:
+    type: multi_level
+  claim_id: PMC13801751.c43
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: disease progression measurement
+    id: EFO:0008336
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: pancreatic ductal adenocarcinoma
+    id: MONDO:0005184
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Progression status was available for 31 patients, of whom 20 experienced progression and 11 did not.
+  notes: Results and the any-detection comparison in Table S4 support 20 progressions. Table 1 instead lists 11 of 31. No
+    inference of progression-free survival.
+  reported_stats:
+    numerator: 20
+    denominator: 31
+    no_progression: 11
+    missing: 9
+  claim_id: PMC13801751.c44
+  context_id: c1
+- subject:
+    kind: exposure
+    label: pre-cycle CA19-9
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: disease progression measurement
+    id: EFO:0008336
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table S4
+    quote: No significant associations were identified between recorded progression and CA 19-9 concentration, mKRAS cfDNA
+      detection, or within-cycle changes in mutant cfDNA concentration or MAF (all p > 0.05; Table S4).
+  notes: Per doubling as labeled in Table S4. The early and post-infusion ratio orientations differ from the general Methods
+    description for survival. Estimates are imprecise.
+  reported_stats:
+    assessed: 30
+    odds_ratio: 1.06
+    ci:
+      low: 0.9
+      high: 1.24
+      level: 95
+    p_value: 0.4871
+    read_from_figure: true
+  comparison:
+    type: continuous
+  claim_id: PMC13801751.c45
+  context_id: c1
+- subject:
+    kind: exposure
+    label: late-cycle CA19-9
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: disease progression measurement
+    id: EFO:0008336
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table S4
+    quote: No significant associations were identified between recorded progression and CA 19-9 concentration, mKRAS cfDNA
+      detection, or within-cycle changes in mutant cfDNA concentration or MAF (all p > 0.05; Table S4).
+  notes: Per doubling as labeled in Table S4. The early and post-infusion ratio orientations differ from the general Methods
+    description for survival. Estimates are imprecise.
+  reported_stats:
+    assessed: 26
+    odds_ratio: 1.07
+    ci:
+      low: 0.9
+      high: 1.27
+      level: 95
+    p_value: 0.4582
+    read_from_figure: true
+  comparison:
+    type: continuous
+  claim_id: PMC13801751.c46
+  context_id: c1
+- subject:
+    kind: exposure
+    label: pre-cycle to early-cycle CA19-9 ratio (pre divided by early)
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: disease progression measurement
+    id: EFO:0008336
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table S4
+    quote: No significant associations were identified between recorded progression and CA 19-9 concentration, mKRAS cfDNA
+      detection, or within-cycle changes in mutant cfDNA concentration or MAF (all p > 0.05; Table S4).
+  notes: Per doubling as labeled in Table S4. The early and post-infusion ratio orientations differ from the general Methods
+    description for survival. Estimates are imprecise.
+  reported_stats:
+    assessed: 28
+    odds_ratio: 81.71
+    ci:
+      low: 0.32
+      high: 20819.08
+      level: 95
+    p_value: 0.1193
+    read_from_figure: true
+  comparison:
+    type: continuous
+  claim_id: PMC13801751.c47
+  context_id: c1
+- subject:
+    kind: exposure
+    label: pre-cycle to post-infusion CA19-9 ratio (pre divided by post)
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: disease progression measurement
+    id: EFO:0008336
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table S4
+    quote: No significant associations were identified between recorded progression and CA 19-9 concentration, mKRAS cfDNA
+      detection, or within-cycle changes in mutant cfDNA concentration or MAF (all p > 0.05; Table S4).
+  notes: Per doubling as labeled in Table S4. The early and post-infusion ratio orientations differ from the general Methods
+    description for survival. Estimates are imprecise.
+  reported_stats:
+    assessed: 28
+    odds_ratio: 0.64
+    ci:
+      low: 0.15
+      high: 2.7
+      level: 95
+    p_value: 0.5433
+    read_from_figure: true
+  comparison:
+    type: continuous
+  claim_id: PMC13801751.c48
+  context_id: c1
+- subject:
+    kind: exposure
+    label: late-cycle CA19-9 divided by pre-cycle CA19-9
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: disease progression measurement
+    id: EFO:0008336
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table S4
+    quote: No significant associations were identified between recorded progression and CA 19-9 concentration, mKRAS cfDNA
+      detection, or within-cycle changes in mutant cfDNA concentration or MAF (all p > 0.05; Table S4).
+  notes: Per doubling as labeled in Table S4. The early and post-infusion ratio orientations differ from the general Methods
+    description for survival. Estimates are imprecise.
+  reported_stats:
+    assessed: 26
+    odds_ratio: 0.84
+    ci:
+      low: 0.23
+      high: 3.14
+      level: 95
+    p_value: 0.7982
+    read_from_figure: true
+  comparison:
+    type: continuous
+  claim_id: PMC13801751.c49
+  context_id: c1
+- subject:
+    kind: exposure
+    label: pre-cycle plasma mutant KRAS detection
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: disease progression measurement
+    id: EFO:0008336
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table S4
+    quote: No significant associations were identified between recorded progression and CA 19-9 concentration, mKRAS cfDNA
+      detection, or within-cycle changes in mutant cfDNA concentration or MAF (all p > 0.05; Table S4).
+  notes: Recorded progression. Fisher analysis with incomplete outcomes. Counts in reference and exposed columns as printed.
+  reported_stats:
+    assessed: 31
+    reference_events: 9
+    reference_total: 15
+    exposed_events: 11
+    exposed_total: 16
+    odds_ratio: 1.45
+    ci:
+      low: 0.26
+      high: 8.31
+      level: 95
+    p_value: 0.716
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: undetected
+  claim_id: PMC13801751.c50
+  context_id: c1
+- subject:
+    kind: exposure
+    label: late-cycle plasma mutant KRAS detection
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: disease progression measurement
+    id: EFO:0008336
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table S4
+    quote: No significant associations were identified between recorded progression and CA 19-9 concentration, mKRAS cfDNA
+      detection, or within-cycle changes in mutant cfDNA concentration or MAF (all p > 0.05; Table S4).
+  notes: Recorded progression. Fisher analysis with incomplete outcomes. Counts in reference and exposed columns as printed.
+  reported_stats:
+    assessed: 27
+    reference_events: 9
+    reference_total: 15
+    exposed_events: 9
+    exposed_total: 12
+    odds_ratio: 1.95
+    ci:
+      low: 0.29
+      high: 15.95
+      level: 95
+    p_value: 0.6828
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: undetected
+  claim_id: PMC13801751.c51
+  context_id: c1
+- subject:
+    kind: exposure
+    label: mutant KRAS detection at any visit
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: disease progression measurement
+    id: EFO:0008336
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table S4
+    quote: No significant associations were identified between recorded progression and CA 19-9 concentration, mKRAS cfDNA
+      detection, or within-cycle changes in mutant cfDNA concentration or MAF (all p > 0.05; Table S4).
+  notes: Recorded progression. Fisher analysis with incomplete outcomes. Counts in reference and exposed columns as printed.
+  reported_stats:
+    assessed: 31
+    reference_events: 4
+    reference_total: 9
+    exposed_events: 16
+    exposed_total: 22
+    odds_ratio: 3.19
+    ci:
+      low: 0.49
+      high: 22.62
+      level: 95
+    p_value: 0.2175
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: never detected
+  claim_id: PMC13801751.c52
+  context_id: c1
+- subject:
+    kind: exposure
+    label: increase in mutant KRAS concentration from baseline to early-cycle
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: disease progression measurement
+    id: EFO:0008336
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table S4
+    quote: No significant associations were identified between recorded progression and CA 19-9 concentration, mKRAS cfDNA
+      detection, or within-cycle changes in mutant cfDNA concentration or MAF (all p > 0.05; Table S4).
+  notes: Recorded progression. Fisher analysis with incomplete outcomes. Counts in reference and exposed columns as printed.
+  reported_stats:
+    assessed: 28
+    reference_events: 13
+    reference_total: 22
+    exposed_events: 5
+    exposed_total: 6
+    odds_ratio: 3.33
+    ci:
+      low: 0.29
+      high: 181.6
+      level: 95
+    p_value: 0.3746
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: no increase
+  claim_id: PMC13801751.c53
+  context_id: c1
+- subject:
+    kind: exposure
+    label: increase in mutant KRAS concentration from baseline to post-infusion
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: disease progression measurement
+    id: EFO:0008336
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table S4
+    quote: No significant associations were identified between recorded progression and CA 19-9 concentration, mKRAS cfDNA
+      detection, or within-cycle changes in mutant cfDNA concentration or MAF (all p > 0.05; Table S4).
+  notes: Recorded progression. Fisher analysis with incomplete outcomes. Counts in reference and exposed columns as printed.
+  reported_stats:
+    assessed: 29
+    reference_events: 13
+    reference_total: 22
+    exposed_events: 5
+    exposed_total: 7
+    odds_ratio: 1.69
+    ci:
+      low: 0.21
+      high: 21.63
+      level: 95
+    p_value: 0.6765
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: no increase
+  claim_id: PMC13801751.c54
+  context_id: c1
+- subject:
+    kind: exposure
+    label: decrease in mutant KRAS concentration from baseline to late-cycle
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: disease progression measurement
+    id: EFO:0008336
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table S4
+    quote: No significant associations were identified between recorded progression and CA 19-9 concentration, mKRAS cfDNA
+      detection, or within-cycle changes in mutant cfDNA concentration or MAF (all p > 0.05; Table S4).
+  notes: Recorded progression. Fisher analysis with incomplete outcomes. Counts in reference and exposed columns as printed.
+  reported_stats:
+    assessed: 27
+    reference_events: 8
+    reference_total: 13
+    exposed_events: 10
+    exposed_total: 14
+    odds_ratio: 1.54
+    ci:
+      low: 0.24
+      high: 10.68
+      level: 95
+    p_value: 0.6946
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: no decrease
+  claim_id: PMC13801751.c55
+  context_id: c1
+- subject:
+    kind: exposure
+    label: increase in KRAS mutant allele fraction from baseline to early-cycle
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: disease progression measurement
+    id: EFO:0008336
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table S4
+    quote: No significant associations were identified between recorded progression and CA 19-9 concentration, mKRAS cfDNA
+      detection, or within-cycle changes in mutant cfDNA concentration or MAF (all p > 0.05; Table S4).
+  notes: Recorded progression. Fisher analysis with incomplete outcomes. Counts in reference and exposed columns as printed.
+  reported_stats:
+    assessed: 28
+    reference_events: 12
+    reference_total: 17
+    exposed_events: 6
+    exposed_total: 11
+    odds_ratio: 0.51
+    ci:
+      low: 0.08
+      high: 3.21
+      level: 95
+    p_value: 0.4443
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: no increase
+  claim_id: PMC13801751.c56
+  context_id: c1
+- subject:
+    kind: exposure
+    label: increase in KRAS mutant allele fraction from baseline to post-infusion
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: disease progression measurement
+    id: EFO:0008336
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table S4
+    quote: No significant associations were identified between recorded progression and CA 19-9 concentration, mKRAS cfDNA
+      detection, or within-cycle changes in mutant cfDNA concentration or MAF (all p > 0.05; Table S4).
+  notes: Recorded progression. Fisher analysis with incomplete outcomes. Counts in reference and exposed columns as printed.
+  reported_stats:
+    assessed: 29
+    reference_events: 15
+    reference_total: 23
+    exposed_events: 3
+    exposed_total: 6
+    odds_ratio: 0.55
+    ci:
+      low: 0.06
+      high: 5.05
+      level: 95
+    p_value: 0.6457
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: no increase
+  claim_id: PMC13801751.c57
+  context_id: c1
+- subject:
+    kind: exposure
+    label: decrease in KRAS mutant allele fraction from baseline to late-cycle
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: disease progression measurement
+    id: EFO:0008336
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table S4
+    quote: No significant associations were identified between recorded progression and CA 19-9 concentration, mKRAS cfDNA
+      detection, or within-cycle changes in mutant cfDNA concentration or MAF (all p > 0.05; Table S4).
+  notes: Recorded progression. Fisher analysis with incomplete outcomes. Counts in reference and exposed columns as printed.
+  reported_stats:
+    assessed: 27
+    reference_events: 7
+    reference_total: 12
+    exposed_events: 11
+    exposed_total: 15
+    odds_ratio: 1.92
+    ci:
+      low: 0.29
+      high: 13.53
+      level: 95
+    p_value: 0.4479
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: no decrease
+  claim_id: PMC13801751.c58
+  context_id: c1
+- subject:
+    kind: disease
+    label: metastatic cancer
+    id: MONDO:0024880
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: disease progression measurement
+    id: EFO:0008336
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: figure
+  locator:
+    section: Supplementary Materials
+    figure_or_table: Table S4
+    quote: 'Figure S1: Representative 2D ddPCR plots for detection of KRAS G12/13 and Q61 mutations; Figure S2: Pre-cycle
+      biomarkers according to tumor size in patients with PDAC; Figure S3: Pre-cycle biomarkers according to tumor-vessel
+      contact in patients with PDAC; Figure S4: CA 19-9 associations with cfDNA biomarkers during the chemotherapy cycle in
+      patients with PDAC; Table S1: Clinical data and biomarkers analysis results; Table S2: Sequences of oligonucleotide
+      primers and probes used for KRAS G12/13 and KRAS Q61 mutation detection assays; Table S3: dMIQE2020 checklist for presenting
+      quantitative ddPCR experiments; Table S4: Associations of clinical characteristics and cfDNA biomarkers with progression
+      in patients with PDAC; Table S5: Multivariable Cox proportional hazards analysis of cfDNA biomarkers in patients with
+      PDAC for overall survival; Table S6: Clinical sensitivity analyses of the association between Late-cycle mKRAS cfDNA
+      positivity and overall survival.'
+  notes: Recorded progression. Fisher analysis with incomplete outcomes. Counts in reference and exposed columns as printed.
+  reported_stats:
+    assessed: 30
+    reference_events: 6
+    reference_total: 11
+    exposed_events: 13
+    exposed_total: 19
+    odds_ratio: 1.77
+    ci:
+      low: 0.29
+      high: 10.7
+      level: 95
+    p_value: 0.6956
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: no metastases
+  claim_id: PMC13801751.c59
+  context_id: c1
+- subject:
+    kind: exposure
+    label: tumor-vessel contact
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: disease progression measurement
+    id: EFO:0008336
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: figure
+  locator:
+    section: Supplementary Materials
+    figure_or_table: Table S4
+    quote: 'Figure S1: Representative 2D ddPCR plots for detection of KRAS G12/13 and Q61 mutations; Figure S2: Pre-cycle
+      biomarkers according to tumor size in patients with PDAC; Figure S3: Pre-cycle biomarkers according to tumor-vessel
+      contact in patients with PDAC; Figure S4: CA 19-9 associations with cfDNA biomarkers during the chemotherapy cycle in
+      patients with PDAC; Table S1: Clinical data and biomarkers analysis results; Table S2: Sequences of oligonucleotide
+      primers and probes used for KRAS G12/13 and KRAS Q61 mutation detection assays; Table S3: dMIQE2020 checklist for presenting
+      quantitative ddPCR experiments; Table S4: Associations of clinical characteristics and cfDNA biomarkers with progression
+      in patients with PDAC; Table S5: Multivariable Cox proportional hazards analysis of cfDNA biomarkers in patients with
+      PDAC for overall survival; Table S6: Clinical sensitivity analyses of the association between Late-cycle mKRAS cfDNA
+      positivity and overall survival.'
+  notes: Recorded progression. Fisher analysis with incomplete outcomes. Counts in reference and exposed columns as printed.
+  reported_stats:
+    assessed: 31
+    reference_events: 4
+    reference_total: 8
+    exposed_events: 16
+    exposed_total: 23
+    odds_ratio: 2.22
+    ci:
+      low: 0.32
+      high: 16.02
+      level: 95
+    p_value: 0.4055
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: no contact
+  claim_id: PMC13801751.c60
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: tumor size
+    id: EFO:0004134
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: disease progression measurement
+    id: EFO:0008336
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: figure
+  locator:
+    section: Supplementary Materials
+    figure_or_table: Table S4
+    quote: 'Figure S1: Representative 2D ddPCR plots for detection of KRAS G12/13 and Q61 mutations; Figure S2: Pre-cycle
+      biomarkers according to tumor size in patients with PDAC; Figure S3: Pre-cycle biomarkers according to tumor-vessel
+      contact in patients with PDAC; Figure S4: CA 19-9 associations with cfDNA biomarkers during the chemotherapy cycle in
+      patients with PDAC; Table S1: Clinical data and biomarkers analysis results; Table S2: Sequences of oligonucleotide
+      primers and probes used for KRAS G12/13 and KRAS Q61 mutation detection assays; Table S3: dMIQE2020 checklist for presenting
+      quantitative ddPCR experiments; Table S4: Associations of clinical characteristics and cfDNA biomarkers with progression
+      in patients with PDAC; Table S5: Multivariable Cox proportional hazards analysis of cfDNA biomarkers in patients with
+      PDAC for overall survival; Table S6: Clinical sensitivity analyses of the association between Late-cycle mKRAS cfDNA
+      positivity and overall survival.'
+  notes: Under 2, 2 to 4, and over 4 cm. Omnibus test.
+  reported_stats:
+    p_value: 0.8107
+    assessed: 31
+    read_from_figure: true
+  comparison:
+    type: multi_level
+  claim_id: PMC13801751.c61
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: death during follow-up
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: pancreatic ductal adenocarcinoma
+    id: MONDO:0005184
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: During follow-up, 23 of the 40 patients died.
+  notes: Up to four years of follow-up, median 13.10 months.
+  reported_stats:
+    numerator: 23
+    denominator: 40
+    percent: 57.5
+  claim_id: PMC13801751.c62
+  context_id: c1
+- subject:
+    kind: exposure
+    label: pre-cycle CA19-9
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 'However, higher Pre-cycle and Late-cycle concentrations were nominally associated with shorter survival (HR per
+      doubling: 1.092; 95% CI: 1.001-1.191; p = 0.0481, and HR 1.102; 95% CI: 1.004-1.209; p = 0.0411, respectively).'
+  notes: Cox death hazard per doubling. Baseline CA19-9, Table 3 rounds the estimate.
+  reported_stats:
+    hazard_ratio: 1.092
+    ci:
+      low: 1.001
+      high: 1.191
+      level: 95
+    p_value: 0.0481
+    assessed: 39
+    deaths: 22
+  comparison:
+    type: survival
+  claim_id: PMC13801751.c63
+  context_id: c1
+- subject:
+    kind: exposure
+    label: late-cycle CA19-9
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 'However, higher Pre-cycle and Late-cycle concentrations were nominally associated with shorter survival (HR per
+      doubling: 1.092; 95% CI: 1.001-1.191; p = 0.0481, and HR 1.102; 95% CI: 1.004-1.209; p = 0.0411, respectively).'
+  notes: Cox death hazard per doubling. Late CA19-9, interval and test from Results. Table 3 instead gives 0.59 to 3.52.
+  reported_stats:
+    hazard_ratio: 1.102
+    ci:
+      low: 1.004
+      high: 1.209
+      level: 95
+    p_value: 0.0411
+    assessed: 35
+    deaths: 21
+  comparison:
+    type: survival
+  claim_id: PMC13801751.c64
+  context_id: c1
+- subject:
+    kind: exposure
+    label: pre-cycle to early-cycle CA19-9 ratio (pre divided by early)
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 'CA 19-9 ratio: Pre-cycle/Early-cycle (log2-transformed; per doubling) 36/19 N/A N/A 1.84 (0.27-12.47) 0.534'
+  notes: Cox death hazard per doubling. Table 3 ratio used. Methods describe the reciprocal and row 148 reports only 36 early
+    measurements. Adjusted per Methods and footnote despite table title.
+  reported_stats:
+    hazard_ratio: 1.84
+    ci:
+      low: 0.27
+      high: 12.47
+      level: 95
+    p_value: 0.534
+    assessed: 36
+    deaths: 19
+  comparison:
+    type: survival
+    adjusted_for:
+    - label: baseline log2 CA19-9
+  claim_id: PMC13801751.c65
+  context_id: c1
+- subject:
+    kind: exposure
+    label: pre-cycle to post-infusion CA19-9 ratio (pre divided by post)
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 'CA 19-9 ratio: Pre-cycle/Post-infusion (log2-transformed; per doubling) 37/22 N/A N/A 0.78 (0.40-1.52) 0.526'
+  notes: Cox death hazard per doubling. Table 3 ratio used. Methods describe the reciprocal. Adjusted per Methods and footnote
+    despite table title.
+  reported_stats:
+    hazard_ratio: 0.78
+    ci:
+      low: 0.4
+      high: 1.52
+      level: 95
+    p_value: 0.526
+    assessed: 37
+    deaths: 22
+  comparison:
+    type: survival
+    adjusted_for:
+    - label: baseline log2 CA19-9
+  claim_id: PMC13801751.c66
+  context_id: c1
+- subject:
+    kind: exposure
+    label: late-cycle CA19-9 divided by pre-cycle CA19-9
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 'CA 19-9 ratio: Late-cycle/Pre-cycle (log2-transformed; per doubling) 35/21 N/A N/A 2.34 (1.35-4.05) 0.0025 *'
+  notes: Cox death hazard per doubling. Higher late to baseline ratio associated with shorter survival. Adjusted per Methods
+    and footnote despite table title.
+  reported_stats:
+    hazard_ratio: 2.34
+    ci:
+      low: 1.35
+      high: 4.05
+      level: 95
+    p_value: 0.0025
+    assessed: 35
+    deaths: 21
+  comparison:
+    type: survival
+    adjusted_for:
+    - label: baseline log2 CA19-9
+  claim_id: PMC13801751.c67
+  context_id: c1
+- subject:
+    kind: exposure
+    label: pre-cycle plasma mutant KRAS detection
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3, Figure 4a
+    quote: Pre-cycle mKRAS cfDNA >0 copies/mL 40/23 18/8; 22/15 932; 313 2.86 (1.19-6.89) 0.0148 *
+  notes: Unadjusted death HR and log-rank p. Significant comparisons retained after Benjamini–Hochberg correction.
+  reported_stats:
+    hazard_ratio: 2.86
+    ci:
+      low: 1.19
+      high: 6.89
+      level: 95
+    p_value: 0.0148
+    reference_n: 18
+    reference_deaths: 8
+    exposed_n: 22
+    exposed_deaths: 15
+    reference_median_days: 932
+    exposed_median_days: 313
+  comparison:
+    type: survival
+    comparator:
+      label: undetected
+  claim_id: PMC13801751.c68
+  context_id: c1
+- subject:
+    kind: exposure
+    label: late-cycle plasma mutant KRAS detection
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3, Figure 4b
+    quote: Late-cycle mKRAS cfDNA >0 copies/mL 36/21 19/9; 17/12 755; 275 4.88 (1.83-13.00) 0.0006 *
+  notes: Unadjusted death HR and log-rank p. Significant comparisons retained after Benjamini–Hochberg correction. Day 32
+    nominal landmark after variable sampling delays. Undetected group appears to cross 0.5 closer to 30 months than the stated
+    755 days.
+  reported_stats:
+    hazard_ratio: 4.88
+    ci:
+      low: 1.83
+      high: 13
+      level: 95
+    p_value: 0.0006
+    reference_n: 19
+    reference_deaths: 9
+    exposed_n: 17
+    exposed_deaths: 12
+    reference_median_days: 755
+    exposed_median_days: 275
+  comparison:
+    type: survival
+    comparator:
+      label: undetected
+  claim_id: PMC13801751.c69
+  context_id: c1
+- subject:
+    kind: exposure
+    label: increase in mutant KRAS concentration from baseline to early-cycle
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 'mKRAS cfDNA increase: Pre-cycle to Early-cycle 37/21 29/15; 8/6 786; 393 1.96 (0.75-5.09) 0.161'
+  notes: Unadjusted death HR and log-rank p. Significant comparisons retained after Benjamini–Hochberg correction.
+  reported_stats:
+    hazard_ratio: 1.96
+    ci:
+      low: 0.75
+      high: 5.09
+      level: 95
+    p_value: 0.161
+    reference_n: 29
+    reference_deaths: 15
+    exposed_n: 8
+    exposed_deaths: 6
+    reference_median_days: 786
+    exposed_median_days: 393
+  comparison:
+    type: survival
+    comparator:
+      label: no increase
+  claim_id: PMC13801751.c70
+  context_id: c1
+- subject:
+    kind: exposure
+    label: increase in mutant KRAS concentration from baseline to post-infusion
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 'mKRAS cfDNA increase: Pre-cycle to Post-infusion 38/23 28/15; 10/8 707; 303 2.27 (0.93-5.52) 0.0641'
+  notes: Unadjusted death HR and log-rank p. Significant comparisons retained after Benjamini–Hochberg correction.
+  reported_stats:
+    hazard_ratio: 2.27
+    ci:
+      low: 0.93
+      high: 5.52
+      level: 95
+    p_value: 0.0641
+    reference_n: 28
+    reference_deaths: 15
+    exposed_n: 10
+    exposed_deaths: 8
+    reference_median_days: 707
+    exposed_median_days: 303
+  comparison:
+    type: survival
+    comparator:
+      label: no increase
+  claim_id: PMC13801751.c71
+  context_id: c1
+- subject:
+    kind: exposure
+    label: decrease in mutant KRAS concentration from baseline to late-cycle
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 'mKRAS cfDNA decrease: Pre-cycle to Late-cycle 36/21 17/9; 19/12 755; 360 1.9 (0.79-4.61) 0.148'
+  notes: Unadjusted death HR and log-rank p. Significant comparisons retained after Benjamini–Hochberg correction. Day 32
+    nominal landmark after variable sampling delays.
+  reported_stats:
+    hazard_ratio: 1.9
+    ci:
+      low: 0.79
+      high: 4.61
+      level: 95
+    p_value: 0.148
+    reference_n: 17
+    reference_deaths: 9
+    exposed_n: 19
+    exposed_deaths: 12
+    reference_median_days: 755
+    exposed_median_days: 360
+  comparison:
+    type: survival
+    comparator:
+      label: no decrease
+  claim_id: PMC13801751.c72
+  context_id: c1
+- subject:
+    kind: exposure
+    label: increase in KRAS mutant allele fraction from baseline to early-cycle
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3, Figure 4c
+    quote: 'MAF increase: Pre-cycle to Early-cycle 37/21 22/10; 15/11 931; 312 2.74 (1.14-6.55) 0.0189 *'
+  notes: Unadjusted death HR and log-rank p. Significant comparisons retained after Benjamini–Hochberg correction.
+  reported_stats:
+    hazard_ratio: 2.74
+    ci:
+      low: 1.14
+      high: 6.55
+      level: 95
+    p_value: 0.0189
+    reference_n: 22
+    reference_deaths: 10
+    exposed_n: 15
+    exposed_deaths: 11
+    reference_median_days: 931
+    exposed_median_days: 312
+  comparison:
+    type: survival
+    comparator:
+      label: no increase
+  claim_id: PMC13801751.c73
+  context_id: c1
+- subject:
+    kind: exposure
+    label: increase in KRAS mutant allele fraction from baseline to post-infusion
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3, Figure 4d
+    quote: 'MAF increase: Pre-cycle to Post-infusion 38/23 26/14; 12/9 763; 296 2.7 (1.12-6.47) 0.0208 *'
+  notes: Unadjusted death HR and log-rank p. Significant comparisons retained after Benjamini–Hochberg correction.
+  reported_stats:
+    hazard_ratio: 2.7
+    ci:
+      low: 1.12
+      high: 6.47
+      level: 95
+    p_value: 0.0208
+    reference_n: 26
+    reference_deaths: 14
+    exposed_n: 12
+    exposed_deaths: 9
+    reference_median_days: 763
+    exposed_median_days: 296
+  comparison:
+    type: survival
+    comparator:
+      label: no increase
+  claim_id: PMC13801751.c74
+  context_id: c1
+- subject:
+    kind: exposure
+    label: decrease in KRAS mutant allele fraction from baseline to late-cycle
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 'MAF decrease: Pre-cycle to Late-cycle 36/21 17/9; 19/12 755; 360 1.86 (0.77-4.51) 0.165'
+  notes: Unadjusted death HR and log-rank p. Significant comparisons retained after Benjamini–Hochberg correction. Day 32
+    nominal landmark after variable sampling delays.
+  reported_stats:
+    hazard_ratio: 1.86
+    ci:
+      low: 0.77
+      high: 4.51
+      level: 95
+    p_value: 0.165
+    reference_n: 17
+    reference_deaths: 9
+    exposed_n: 19
+    exposed_deaths: 12
+    reference_median_days: 755
+    exposed_median_days: 360
+  comparison:
+    type: survival
+    comparator:
+      label: no decrease
+  claim_id: PMC13801751.c75
+  context_id: c1
+- subject:
+    kind: exposure
+    label: late CA19-9 decline of at least 20 percent
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: text
+  locator:
+    section: Results
+    quote: 'It is worth noting that a Late-cycle decrease of at least 20% among patients with baseline CA 19-9 >37 U/mL (a
+      literature-informed threshold [23]) yielded an HR of 0.61 (95% CI: 0.21-1.76; p = 0.3609; n = 29, 18 deaths).'
+  notes: Exploratory single-cycle response among participants with baseline CA19-9 above 37 U/mL. Threshold borrowed from
+    a later time point.
+  reported_stats:
+    hazard_ratio: 0.61
+    ci:
+      low: 0.21
+      high: 1.76
+      level: 95
+    p_value: 0.3609
+    assessed: 29
+    deaths: 18
+  comparison:
+    type: survival
+    comparator:
+      label: less than 20 percent reduction or no decline
+  claim_id: PMC13801751.c76
+  context_id: c1
+- subject:
+    kind: exposure
+    label: pre-cycle plasma mutant KRAS detection
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e6
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table S5
+    quote: In the primary models adjusted for age and metastatic status (Table S5), the association with Pre-cycle detectability
+      was attenuated and no longer statistically significant (the conventional and Firth-penalized estimates were 2.15 (0.54-8.61)
+      and 1.90 (0.59-9.05), respectively, all p > 0.05).
+  notes: Ordinary Cox, Wald p. Adjusted pre-cycle positivity estimate was imprecise.
+  reported_stats:
+    hazard_ratio: 2.153
+    ci:
+      low: 0.538
+      high: 8.614
+      level: 95
+    p_value: 0.2784
+    assessed: 39
+    deaths: 22
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: undetected
+    adjusted_for:
+    - label: age per decade
+    - label: metastatic status
+  claim_id: PMC13801751.c77
+  context_id: c1
+- subject:
+    kind: exposure
+    label: pre-cycle plasma mutant KRAS detection
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e6
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table S5
+    quote: In the primary models adjusted for age and metastatic status (Table S5), the association with Pre-cycle detectability
+      was attenuated and no longer statistically significant (the conventional and Firth-penalized estimates were 2.15 (0.54-8.61)
+      and 1.90 (0.59-9.05), respectively, all p > 0.05).
+  notes: Firth Cox, profile interval and penalized likelihood-ratio p. Adjusted pre-cycle positivity estimate was imprecise.
+  reported_stats:
+    hazard_ratio: 1.896
+    ci:
+      low: 0.588
+      high: 9.051
+      level: 95
+    p_value: 0.3081
+    assessed: 39
+    deaths: 22
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: undetected
+    adjusted_for:
+    - label: age per decade
+    - label: metastatic status
+  claim_id: PMC13801751.c78
+  context_id: c1
+- subject:
+    kind: exposure
+    label: late-cycle plasma mutant KRAS detection
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e6
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table S5
+    quote: 'Late-cycle mKRAS cfDNA detectability remained associated with shorter subsequent survival (adjusted HR 5.36; 95%
+      CI: 1.54-18.64; p = 0.0083). The corresponding Firth-penalized estimate was 4.81 (95% CI: 1.55-17.90; penalized likelihood-ratio
+      p = 0.0056).'
+  notes: Ordinary Cox, Wald p. Day 32 landmark. Variable sampling times and limited events.
+  reported_stats:
+    hazard_ratio: 5.361
+    ci:
+      low: 1.542
+      high: 18.645
+      level: 95
+    p_value: 0.0083
+    assessed: 36
+    deaths: 21
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: undetected
+    adjusted_for:
+    - label: age per decade
+    - label: metastatic status
+  claim_id: PMC13801751.c79
+  context_id: c1
+- subject:
+    kind: exposure
+    label: late-cycle plasma mutant KRAS detection
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e6
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table S5
+    quote: 'Late-cycle mKRAS cfDNA detectability remained associated with shorter subsequent survival (adjusted HR 5.36; 95%
+      CI: 1.54-18.64; p = 0.0083). The corresponding Firth-penalized estimate was 4.81 (95% CI: 1.55-17.90; penalized likelihood-ratio
+      p = 0.0056).'
+  notes: Firth Cox, profile interval and penalized likelihood-ratio p. Day 32 landmark. Variable sampling times and limited
+    events.
+  reported_stats:
+    hazard_ratio: 4.814
+    ci:
+      low: 1.55
+      high: 17.895
+      level: 95
+    p_value: 0.0056
+    assessed: 36
+    deaths: 21
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: undetected
+    adjusted_for:
+    - label: age per decade
+    - label: metastatic status
+  claim_id: PMC13801751.c80
+  context_id: c1
+- subject:
+    kind: exposure
+    label: increase in KRAS mutant allele fraction from baseline to early-cycle
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e6
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table S5
+    quote: After additional adjustment for Pre-cycle MAF, the estimates for an Early-cycle MAF increase were 2.58 (0.996-6.687)
+      and 2.58 (1.008-6.528); the estimates for a Post-infusion MAF increase were 2.34 (0.73-7.55) and 2.32 (0.74-7.48), respectively
+      (all p > 0.05).
+  notes: Ordinary Cox, Wald p. Ordinary analysis above .05. Firth test below .05 in S5 despite prose saying all p above .05.
+    Exploratory sensitivity without multiplicity adjustment.
+  reported_stats:
+    hazard_ratio: 2.581
+    ci:
+      low: 0.996
+      high: 6.687
+      level: 95
+    p_value: 0.0509
+    assessed: 36
+    deaths: 20
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: no increase
+    adjusted_for:
+    - label: age per decade
+    - label: metastatic status
+    - label: baseline log2(1 + mutant allele fraction)
+  claim_id: PMC13801751.c81
+  context_id: c1
+- subject:
+    kind: exposure
+    label: increase in KRAS mutant allele fraction from baseline to early-cycle
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e6
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table S5
+    quote: After additional adjustment for Pre-cycle MAF, the estimates for an Early-cycle MAF increase were 2.58 (0.996-6.687)
+      and 2.58 (1.008-6.528); the estimates for a Post-infusion MAF increase were 2.34 (0.73-7.55) and 2.32 (0.74-7.48), respectively
+      (all p > 0.05).
+  notes: Firth Cox, profile interval and penalized likelihood-ratio p. Ordinary analysis above .05. Firth test below .05 in
+    S5 despite prose saying all p above .05. Exploratory sensitivity without multiplicity adjustment.
+  reported_stats:
+    hazard_ratio: 2.579
+    ci:
+      low: 1.008
+      high: 6.528
+      level: 95
+    p_value: 0.0482
+    assessed: 36
+    deaths: 20
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: no increase
+    adjusted_for:
+    - label: age per decade
+    - label: metastatic status
+    - label: baseline log2(1 + mutant allele fraction)
+  claim_id: PMC13801751.c82
+  context_id: c1
+- subject:
+    kind: exposure
+    label: increase in KRAS mutant allele fraction from baseline to post-infusion
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e6
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table S5
+    quote: After additional adjustment for Pre-cycle MAF, the estimates for an Early-cycle MAF increase were 2.58 (0.996-6.687)
+      and 2.58 (1.008-6.528); the estimates for a Post-infusion MAF increase were 2.34 (0.73-7.55) and 2.32 (0.74-7.48), respectively
+      (all p > 0.05).
+  notes: Ordinary Cox, Wald p. Post-infusion increase did not retain significance.
+  reported_stats:
+    hazard_ratio: 2.343
+    ci:
+      low: 0.727
+      high: 7.547
+      level: 95
+    p_value: 0.154
+    assessed: 37
+    deaths: 22
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: no increase
+    adjusted_for:
+    - label: age per decade
+    - label: metastatic status
+    - label: baseline log2(1 + mutant allele fraction)
+  claim_id: PMC13801751.c83
+  context_id: c1
+- subject:
+    kind: exposure
+    label: increase in KRAS mutant allele fraction from baseline to post-infusion
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e6
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table S5
+    quote: After additional adjustment for Pre-cycle MAF, the estimates for an Early-cycle MAF increase were 2.58 (0.996-6.687)
+      and 2.58 (1.008-6.528); the estimates for a Post-infusion MAF increase were 2.34 (0.73-7.55) and 2.32 (0.74-7.48), respectively
+      (all p > 0.05).
+  notes: Firth Cox, profile interval and penalized likelihood-ratio p. Post-infusion increase did not retain significance.
+  reported_stats:
+    hazard_ratio: 2.319
+    ci:
+      low: 0.741
+      high: 7.481
+      level: 95
+    p_value: 0.1484
+    assessed: 37
+    deaths: 22
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: no increase
+    adjusted_for:
+    - label: age per decade
+    - label: metastatic status
+    - label: baseline log2(1 + mutant allele fraction)
+  claim_id: PMC13801751.c84
+  context_id: c1
+- subject:
+    kind: exposure
+    label: late-cycle plasma mutant KRAS detection
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e7
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table S6
+    quote: Additional adjustment for ECOG performance status, baseline albumin, Early-cycle and Late-cycle CA 19-9, subsequent
+      surgery, biliary obstruction or stenting, together with the TNM staging and regimen analyses, yielded positive biomarker
+      HRs across the examined specifications (Firth-penalized HRs 3.45-5.63, with wide CIs; Table S6).
+  notes: 'Ordinary Cox, Wald p. Exploratory day 32 landmark sensitivity analysis, no multiple-test adjustment. '
+  reported_stats:
+    hazard_ratio: 5.449
+    ci:
+      low: 1.578
+      high: 18.817
+      level: 95
+    p_value: 0.0073
+    assessed: 36
+    deaths: 21
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: undetected
+    adjusted_for:
+    - label: age per decade
+    - label: metastatic status
+    - label: ECOG 1 versus 0
+  claim_id: PMC13801751.c85
+  context_id: c1
+- subject:
+    kind: exposure
+    label: late-cycle plasma mutant KRAS detection
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e7
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table S6
+    quote: Additional adjustment for ECOG performance status, baseline albumin, Early-cycle and Late-cycle CA 19-9, subsequent
+      surgery, biliary obstruction or stenting, together with the TNM staging and regimen analyses, yielded positive biomarker
+      HRs across the examined specifications (Firth-penalized HRs 3.45-5.63, with wide CIs; Table S6).
+  notes: 'Firth Cox, profile interval and penalized likelihood-ratio p. Exploratory day 32 landmark sensitivity analysis,
+    no multiple-test adjustment. '
+  reported_stats:
+    hazard_ratio: 4.832
+    ci:
+      low: 1.569
+      high: 17.839
+      level: 95
+    p_value: 0.0052
+    assessed: 36
+    deaths: 21
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: undetected
+    adjusted_for:
+    - label: age per decade
+    - label: metastatic status
+    - label: ECOG 1 versus 0
+  claim_id: PMC13801751.c86
+  context_id: c1
+- subject:
+    kind: exposure
+    label: late-cycle plasma mutant KRAS detection
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e7
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table S6
+    quote: Additional adjustment for ECOG performance status, baseline albumin, Early-cycle and Late-cycle CA 19-9, subsequent
+      surgery, biliary obstruction or stenting, together with the TNM staging and regimen analyses, yielded positive biomarker
+      HRs across the examined specifications (Firth-penalized HRs 3.45-5.63, with wide CIs; Table S6).
+  notes: 'Ordinary Cox, Wald p. Exploratory day 32 landmark sensitivity analysis, no multiple-test adjustment. '
+  reported_stats:
+    hazard_ratio: 5.492
+    ci:
+      low: 1.55
+      high: 19.457
+      level: 95
+    p_value: 0.0083
+    assessed: 36
+    deaths: 21
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: undetected
+    adjusted_for:
+    - label: age per decade
+    - label: metastatic status
+    - label: baseline albumin per 5 g/L
+  claim_id: PMC13801751.c87
+  context_id: c1
+- subject:
+    kind: exposure
+    label: late-cycle plasma mutant KRAS detection
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e7
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table S6
+    quote: Additional adjustment for ECOG performance status, baseline albumin, Early-cycle and Late-cycle CA 19-9, subsequent
+      surgery, biliary obstruction or stenting, together with the TNM staging and regimen analyses, yielded positive biomarker
+      HRs across the examined specifications (Firth-penalized HRs 3.45-5.63, with wide CIs; Table S6).
+  notes: 'Firth Cox, profile interval and penalized likelihood-ratio p. Exploratory day 32 landmark sensitivity analysis,
+    no multiple-test adjustment. '
+  reported_stats:
+    hazard_ratio: 4.939
+    ci:
+      low: 1.582
+      high: 18.616
+      level: 95
+    p_value: 0.0051
+    assessed: 36
+    deaths: 21
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: undetected
+    adjusted_for:
+    - label: age per decade
+    - label: metastatic status
+    - label: baseline albumin per 5 g/L
+  claim_id: PMC13801751.c88
+  context_id: c1
+- subject:
+    kind: exposure
+    label: late-cycle plasma mutant KRAS detection
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e7
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table S6
+    quote: Additional adjustment for ECOG performance status, baseline albumin, Early-cycle and Late-cycle CA 19-9, subsequent
+      surgery, biliary obstruction or stenting, together with the TNM staging and regimen analyses, yielded positive biomarker
+      HRs across the examined specifications (Firth-penalized HRs 3.45-5.63, with wide CIs; Table S6).
+  notes: Ordinary Cox, Wald p. Exploratory day 32 landmark sensitivity analysis, no multiple-test adjustment. Table S6 specifies
+    pre-cycle whereas Results mention early-cycle.
+  reported_stats:
+    hazard_ratio: 4.81
+    ci:
+      low: 1.394
+      high: 16.591
+      level: 95
+    p_value: 0.0129
+    assessed: 36
+    deaths: 21
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: undetected
+    adjusted_for:
+    - label: age per decade
+    - label: metastatic status
+    - label: pre-cycle log2 CA19-9
+  claim_id: PMC13801751.c89
+  context_id: c1
+- subject:
+    kind: exposure
+    label: late-cycle plasma mutant KRAS detection
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e7
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table S6
+    quote: Additional adjustment for ECOG performance status, baseline albumin, Early-cycle and Late-cycle CA 19-9, subsequent
+      surgery, biliary obstruction or stenting, together with the TNM staging and regimen analyses, yielded positive biomarker
+      HRs across the examined specifications (Firth-penalized HRs 3.45-5.63, with wide CIs; Table S6).
+  notes: Firth Cox, profile interval and penalized likelihood-ratio p. Exploratory day 32 landmark sensitivity analysis, no
+    multiple-test adjustment. Table S6 specifies pre-cycle whereas Results mention early-cycle.
+  reported_stats:
+    hazard_ratio: 4.272
+    ci:
+      low: 1.397
+      high: 15.887
+      level: 95
+    p_value: 0.0097
+    assessed: 36
+    deaths: 21
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: undetected
+    adjusted_for:
+    - label: age per decade
+    - label: metastatic status
+    - label: pre-cycle log2 CA19-9
+  claim_id: PMC13801751.c90
+  context_id: c1
+- subject:
+    kind: exposure
+    label: late-cycle plasma mutant KRAS detection
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e7
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table S6
+    quote: Additional adjustment for ECOG performance status, baseline albumin, Early-cycle and Late-cycle CA 19-9, subsequent
+      surgery, biliary obstruction or stenting, together with the TNM staging and regimen analyses, yielded positive biomarker
+      HRs across the examined specifications (Firth-penalized HRs 3.45-5.63, with wide CIs; Table S6).
+  notes: 'Ordinary Cox, Wald p. Exploratory day 32 landmark sensitivity analysis, no multiple-test adjustment. '
+  reported_stats:
+    hazard_ratio: 3.822
+    ci:
+      low: 1.13
+      high: 12.926
+      level: 95
+    p_value: 0.031
+    assessed: 35
+    deaths: 21
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: undetected
+    adjusted_for:
+    - label: age per decade
+    - label: metastatic status
+    - label: late-cycle log2 CA19-9
+  claim_id: PMC13801751.c91
+  context_id: c1
+- subject:
+    kind: exposure
+    label: late-cycle plasma mutant KRAS detection
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e7
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table S6
+    quote: Additional adjustment for ECOG performance status, baseline albumin, Early-cycle and Late-cycle CA 19-9, subsequent
+      surgery, biliary obstruction or stenting, together with the TNM staging and regimen analyses, yielded positive biomarker
+      HRs across the examined specifications (Firth-penalized HRs 3.45-5.63, with wide CIs; Table S6).
+  notes: 'Firth Cox, profile interval and penalized likelihood-ratio p. Exploratory day 32 landmark sensitivity analysis,
+    no multiple-test adjustment. '
+  reported_stats:
+    hazard_ratio: 3.447
+    ci:
+      low: 1.15
+      high: 12.591
+      level: 95
+    p_value: 0.0261
+    assessed: 35
+    deaths: 21
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: undetected
+    adjusted_for:
+    - label: age per decade
+    - label: metastatic status
+    - label: late-cycle log2 CA19-9
+  claim_id: PMC13801751.c92
+  context_id: c1
+- subject:
+    kind: exposure
+    label: late-cycle plasma mutant KRAS detection
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e7
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table S6
+    quote: Additional adjustment for ECOG performance status, baseline albumin, Early-cycle and Late-cycle CA 19-9, subsequent
+      surgery, biliary obstruction or stenting, together with the TNM staging and regimen analyses, yielded positive biomarker
+      HRs across the examined specifications (Firth-penalized HRs 3.45-5.63, with wide CIs; Table S6).
+  notes: 'Ordinary Cox, Wald p. Exploratory day 32 landmark sensitivity analysis, no multiple-test adjustment. '
+  reported_stats:
+    hazard_ratio: 5.266
+    ci:
+      low: 1.533
+      high: 18.086
+      level: 95
+    p_value: 0.0083
+    assessed: 36
+    deaths: 21
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: undetected
+    adjusted_for:
+    - label: age per decade
+    - label: metastatic status
+    - label: baseline biliary obstruction or stenting
+  claim_id: PMC13801751.c93
+  context_id: c1
+- subject:
+    kind: exposure
+    label: late-cycle plasma mutant KRAS detection
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e7
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table S6
+    quote: Additional adjustment for ECOG performance status, baseline albumin, Early-cycle and Late-cycle CA 19-9, subsequent
+      surgery, biliary obstruction or stenting, together with the TNM staging and regimen analyses, yielded positive biomarker
+      HRs across the examined specifications (Firth-penalized HRs 3.45-5.63, with wide CIs; Table S6).
+  notes: 'Firth Cox, profile interval and penalized likelihood-ratio p. Exploratory day 32 landmark sensitivity analysis,
+    no multiple-test adjustment. '
+  reported_stats:
+    hazard_ratio: 4.685
+    ci:
+      low: 1.533
+      high: 17.071
+      level: 95
+    p_value: 0.0059
+    assessed: 36
+    deaths: 21
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: undetected
+    adjusted_for:
+    - label: age per decade
+    - label: metastatic status
+    - label: baseline biliary obstruction or stenting
+  claim_id: PMC13801751.c94
+  context_id: c1
+- subject:
+    kind: exposure
+    label: late-cycle plasma mutant KRAS detection
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e7
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table S6
+    quote: Additional adjustment for ECOG performance status, baseline albumin, Early-cycle and Late-cycle CA 19-9, subsequent
+      surgery, biliary obstruction or stenting, together with the TNM staging and regimen analyses, yielded positive biomarker
+      HRs across the examined specifications (Firth-penalized HRs 3.45-5.63, with wide CIs; Table S6).
+  notes: Ordinary Cox, Wald p. Exploratory day 32 landmark sensitivity analysis, no multiple-test adjustment. Stage replaces
+    metastasis.
+  reported_stats:
+    hazard_ratio: 5.944
+    ci:
+      low: 1.677
+      high: 21.061
+      level: 95
+    p_value: 0.0058
+    assessed: 35
+    deaths: 21
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: undetected
+    adjusted_for:
+    - label: age per decade
+    - label: TNM stage II, III or IV
+  claim_id: PMC13801751.c95
+  context_id: c1
+- subject:
+    kind: exposure
+    label: late-cycle plasma mutant KRAS detection
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e7
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table S6
+    quote: Additional adjustment for ECOG performance status, baseline albumin, Early-cycle and Late-cycle CA 19-9, subsequent
+      surgery, biliary obstruction or stenting, together with the TNM staging and regimen analyses, yielded positive biomarker
+      HRs across the examined specifications (Firth-penalized HRs 3.45-5.63, with wide CIs; Table S6).
+  notes: Firth Cox, profile interval and penalized likelihood-ratio p. Exploratory day 32 landmark sensitivity analysis, no
+    multiple-test adjustment. Stage replaces metastasis.
+  reported_stats:
+    hazard_ratio: 5.318
+    ci:
+      low: 1.678
+      high: 19.884
+      level: 95
+    p_value: 0.0037
+    assessed: 35
+    deaths: 21
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: undetected
+    adjusted_for:
+    - label: age per decade
+    - label: TNM stage II, III or IV
+  claim_id: PMC13801751.c96
+  context_id: c1
+- subject:
+    kind: exposure
+    label: late-cycle plasma mutant KRAS detection
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e7
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table S6
+    quote: Additional adjustment for ECOG performance status, baseline albumin, Early-cycle and Late-cycle CA 19-9, subsequent
+      surgery, biliary obstruction or stenting, together with the TNM staging and regimen analyses, yielded positive biomarker
+      HRs across the examined specifications (Firth-penalized HRs 3.45-5.63, with wide CIs; Table S6).
+  notes: 'Ordinary Cox, Wald p. Exploratory day 32 landmark sensitivity analysis, no multiple-test adjustment. '
+  reported_stats:
+    hazard_ratio: 4.885
+    ci:
+      low: 1.413
+      high: 16.889
+      level: 95
+    p_value: 0.0122
+    assessed: 34
+    deaths: 21
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: undetected
+    adjusted_for:
+    - label: age per decade
+    - label: metastatic status
+    - label: chemotherapy regimen excluding mFOLFOX6
+  claim_id: PMC13801751.c97
+  context_id: c1
+- subject:
+    kind: exposure
+    label: late-cycle plasma mutant KRAS detection
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e7
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table S6
+    quote: Additional adjustment for ECOG performance status, baseline albumin, Early-cycle and Late-cycle CA 19-9, subsequent
+      surgery, biliary obstruction or stenting, together with the TNM staging and regimen analyses, yielded positive biomarker
+      HRs across the examined specifications (Firth-penalized HRs 3.45-5.63, with wide CIs; Table S6).
+  notes: 'Firth Cox, profile interval and penalized likelihood-ratio p. Exploratory day 32 landmark sensitivity analysis,
+    no multiple-test adjustment. '
+  reported_stats:
+    hazard_ratio: 4.405
+    ci:
+      low: 1.428
+      high: 16.285
+      level: 95
+    p_value: 0.0088
+    assessed: 34
+    deaths: 21
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: undetected
+    adjusted_for:
+    - label: age per decade
+    - label: metastatic status
+    - label: chemotherapy regimen excluding mFOLFOX6
+  claim_id: PMC13801751.c98
+  context_id: c1
+- subject:
+    kind: exposure
+    label: late-cycle plasma mutant KRAS detection
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e7
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table S6
+    quote: Additional adjustment for ECOG performance status, baseline albumin, Early-cycle and Late-cycle CA 19-9, subsequent
+      surgery, biliary obstruction or stenting, together with the TNM staging and regimen analyses, yielded positive biomarker
+      HRs across the examined specifications (Firth-penalized HRs 3.45-5.63, with wide CIs; Table S6).
+  notes: Ordinary Cox, Wald p. Exploratory day 32 landmark sensitivity analysis, no multiple-test adjustment. Surgery timing
+    unavailable.
+  reported_stats:
+    hazard_ratio: 6.06
+    ci:
+      low: 1.696
+      high: 21.657
+      level: 95
+    p_value: 0.0056
+    assessed: 36
+    deaths: 21
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: undetected
+    adjusted_for:
+    - label: age per decade
+    - label: metastatic status
+    - label: subsequent surgery ever
+  claim_id: PMC13801751.c99
+  context_id: c1
+- subject:
+    kind: exposure
+    label: late-cycle plasma mutant KRAS detection
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e7
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table S6
+    quote: Additional adjustment for ECOG performance status, baseline albumin, Early-cycle and Late-cycle CA 19-9, subsequent
+      surgery, biliary obstruction or stenting, together with the TNM staging and regimen analyses, yielded positive biomarker
+      HRs across the examined specifications (Firth-penalized HRs 3.45-5.63, with wide CIs; Table S6).
+  notes: Firth Cox, profile interval and penalized likelihood-ratio p. Exploratory day 32 landmark sensitivity analysis, no
+    multiple-test adjustment. Surgery timing unavailable.
+  reported_stats:
+    hazard_ratio: 5.632
+    ci:
+      low: 1.761
+      high: 21.448
+      level: 95
+    p_value: 0.003
+    assessed: 36
+    deaths: 21
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: undetected
+    adjusted_for:
+    - label: age per decade
+    - label: metastatic status
+    - label: subsequent surgery ever
+  claim_id: PMC13801751.c100
+  context_id: c1
+- subject:
+    kind: exposure
+    label: late-cycle plasma mutant KRAS detection
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e7
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table S6
+    quote: 'However, the model was attenuated after adjustment for log2-transformed baseline-adjusted Late-cycle/Pre-cycle
+      ratio as a continuous variable (Firth-penalized HR 2.453 (95% CI: 0.776-8.952), p = 0.129). These analyses included
+      36 patients and 21 deaths.'
+  notes: Ordinary Cox, Wald p. Exploratory day 32 landmark sensitivity analysis, no multiple-test adjustment. The estimate
+    weakens with CA19-9 dynamics included. Additional prognostic information remains uncertain.
+  reported_stats:
+    hazard_ratio: 2.695
+    ci:
+      low: 0.777
+      high: 9.346
+      level: 95
+    p_value: 0.1182
+    assessed: 35
+    deaths: 21
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: undetected
+    adjusted_for:
+    - label: age per decade
+    - label: metastatic status
+    - label: baseline-adjusted log2 late-cycle to pre-cycle CA19-9 ratio
+  claim_id: PMC13801751.c101
+  context_id: c1
+- subject:
+    kind: exposure
+    label: late-cycle plasma mutant KRAS detection
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e7
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table S6
+    quote: 'However, the model was attenuated after adjustment for log2-transformed baseline-adjusted Late-cycle/Pre-cycle
+      ratio as a continuous variable (Firth-penalized HR 2.453 (95% CI: 0.776-8.952), p = 0.129). These analyses included
+      36 patients and 21 deaths.'
+  notes: Firth Cox, profile interval and penalized likelihood-ratio p. Exploratory day 32 landmark sensitivity analysis, no
+    multiple-test adjustment. The estimate weakens with CA19-9 dynamics included. Additional prognostic information remains
+    uncertain.
+  reported_stats:
+    hazard_ratio: 2.453
+    ci:
+      low: 0.776
+      high: 8.952
+      level: 95
+    p_value: 0.1288
+    assessed: 35
+    deaths: 21
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: undetected
+    adjusted_for:
+    - label: age per decade
+    - label: metastatic status
+    - label: baseline-adjusted log2 late-cycle to pre-cycle CA19-9 ratio
+  claim_id: PMC13801751.c102
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: time dependence of reference model associations
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: follow-up duration
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e6
+  rests_on: text
+  locator:
+    section: Results
+    quote: The global Schoenfeld test for the reference Late-cycle model yielded p = 0.1336, and the biomarker-specific test
+      yielded p = 0.0603. Adjustment for CA 19-9 dynamics weakened the evidence for an association between Late-cycle mKRAS
+      cfDNA detectability and survival, but the wide confidence interval does not establish absence of prognostic relevance.
+      Its association with survival beyond that captured by CA 19-9 dynamics therefore remains uncertain. For the reference
+      model, the Schoenfeld tests did not detect statistically significant changes in the associations over follow-up, although
+      the small sample limits the ability to exclude such changes.
+  notes: Schoenfeld diagnostics for the reference late-cycle survival model. Low power to exclude nonproportionality.
+  reported_stats:
+    global_p: 0.1336
+    biomarker_p: 0.0603
+  comparison:
+    type: continuous
+  claim_id: PMC13801751.c103
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: KRAS mutant cell-free DNA detectability
+  predicate: differs_between
+  object:
+    kind: measured_outcome
+    label: plasma and bile trajectories
+  direction: not_stated
+  significance: not_tested
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e8
+  rests_on: both
+  locator:
+    section: Discussion
+    figure_or_table: Figure 5a
+    quote: 'The present case showed a different detection pattern: bile was positive only at Early-cycle, whereas plasma remained
+      positive throughout the cycle.'
+  notes: Plasma remained positive throughout the first cycle, while bile positivity was transient at the early visit. Single
+    descriptive case, no independent validation.
+  comparison:
+    type: two_group
+    comparator:
+      label: matched plasma
+  claim_id: PMC13801751.c104
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: KRAS mutant allele fraction
+  predicate: differs_between
+  object:
+    kind: measured_outcome
+    label: plasma and bile trajectories
+  direction: not_stated
+  significance: not_tested
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e8
+  rests_on: both
+  locator:
+    section: Discussion
+    figure_or_table: Figure 5b
+    quote: Both compartments nevertheless shared an Early-cycle peak in mutant concentration and MAF. Transient treatment-associated
+      DNA release is a possible explanation, although these measurements cannot establish its mechanism or demonstrate effective
+      tumor killing. The substantially greater background cfDNA abundance in bile was also consistent with its higher absolute
+      mutant concentration but lower MAF at Early-cycle.
+  notes: Shared early peak. Bile had lower mutant fraction despite more absolute mutant copies at this visit. Single descriptive
+    case, no independent validation.
+  comparison:
+    type: two_group
+    comparator:
+      label: matched plasma
+  claim_id: PMC13801751.c105
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: total cell-free DNA
+  predicate: differs_between
+  object:
+    kind: measured_outcome
+    label: plasma and bile trajectories
+  direction: not_stated
+  significance: not_tested
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e8
+  rests_on: both
+  locator:
+    section: Discussion
+    figure_or_table: Figure 5c
+    quote: The substantially greater background cfDNA abundance in bile was also consistent with its higher absolute mutant
+      concentration but lower MAF at Early-cycle.
+  notes: Total DNA in bile rose over time and exceeded plasma at every visit. Single descriptive case, no independent validation.
+  comparison:
+    type: two_group
+    comparator:
+      label: matched plasma
+  claim_id: PMC13801751.c106
+  context_id: c1
+discrepancies:
+- discrepancy_id: d1
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+      figure_or_table: Table 1
+    quote: Metastases, n (%) 13/39 (33.33%)
+  - locator:
+      section: Results
+      figure_or_table: Figure 2b–d
+    quote: Each cfDNA panel shows 13 without and 26 with metastases.
+    read_from_figure: true
+  claim_ids:
+  - PMC13801751.c03
+  - PMC13801751.c04
+  - PMC13801751.c05
+  - PMC13801751.c06
+- discrepancy_id: d2
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+      figure_or_table: Table 1
+    quote: Tumor-vessel contact, n (%) 10/40 (25.00%)
+  - locator:
+      section: Results
+      figure_or_table: Figure S3b–d
+    quote: For each cell-free DNA comparison the absence group is 10 and the presence group 30.
+    read_from_figure: true
+  claim_ids:
+  - PMC13801751.c08
+  - PMC13801751.c10
+  - PMC13801751.c12
+  - PMC13801751.c14
+- discrepancy_id: d3
+  kind: within_paper
+  statements:
+  - locator:
+      section: Materials and Methods
+    quote: Longitudinal differences were assessed using the Friedman test in patients with complete measurements across all
+      four visits, with pairwise Wilcoxon signed-rank tests using available matched pairs and exact or Monte Carlo p-values.
+  - locator:
+      section: Results
+      figure_or_table: Figure 3
+    quote: Only patients with measurements available at all four time points were included in the paired analysis.
+  claim_ids: []
+- discrepancy_id: d4
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: Progression status was available for 31 patients, of whom 20 experienced progression and 11 did not.
+  - locator:
+      section: Results
+      figure_or_table: Table 1
+    quote: Progression after first-line therapy, n (%) 11/31 (35.48%)
+  claim_ids:
+  - PMC13801751.c44
+- discrepancy_id: d5
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: 'However, higher Pre-cycle and Late-cycle concentrations were nominally associated with shorter survival (HR per
+      doubling: 1.092; 95% CI: 1.001-1.191; p = 0.0481, and HR 1.102; 95% CI: 1.004-1.209; p = 0.0411, respectively).'
+  - locator:
+      section: Results
+      figure_or_table: Table 3
+    quote: Late-cycle CA 19-9 (log2-transformed; per doubling) 35/21 N/A N/A 1.102 (0.59-3.52) 0.041 *
+  claim_ids:
+  - PMC13801751.c64
+- discrepancy_id: d6
+  kind: within_paper
+  statements:
+  - locator:
+      section: Materials and Methods
+    quote: To evaluate CA 19-9 without relying on cohort-median cutoffs, survival associations were additionally assessed
+      using log2-transformed concentrations at each of the four visits and log2-transformed ratios of each post-treatment
+      value to its Pre-cycle value, with change analyses adjusted for Pre-cycle log2(CA 19-9).
+  - locator:
+      section: Results
+      figure_or_table: Table 3
+    quote: 'CA 19-9 ratio: Pre-cycle/Early-cycle (log2-transformed; per doubling) 36/19 N/A N/A 1.84 (0.27-12.47) 0.534 CA
+      19-9 ratio: Pre-cycle/Post-infusion (log2-transformed; per doubling) 37/22 N/A N/A 0.78 (0.40-1.52) 0.526'
+  claim_ids:
+  - PMC13801751.c65
+  - PMC13801751.c66
+- discrepancy_id: d7
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+      figure_or_table: Table 3
+    quote: Unadjusted associations of CA 19-9, mKRAS cfDNA, MAF and their dynamics with overall survival in patients with
+      PDAC.
+  - locator:
+      section: Results
+      figure_or_table: Table 3
+    quote: CA 19-9 log2-transformed ratios were adjusted for baseline CA 19-9 concentration.
+  claim_ids:
+  - PMC13801751.c65
+  - PMC13801751.c66
+  - PMC13801751.c67
+- discrepancy_id: d8
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+      figure_or_table: Table 3
+    quote: Late-cycle mKRAS cfDNA >0 copies/mL 36/21 19/9; 17/12 755; 275 4.88 (1.83-13.00) 0.0006 *
+  - locator:
+      section: Results
+      figure_or_table: Figure 4b
+    quote: The undetected curve remains above half survival until roughly 30 months on the plotted time axis.
+    read_from_figure: true
+  claim_ids:
+  - PMC13801751.c69
+- discrepancy_id: d9
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: After additional adjustment for Pre-cycle MAF, the estimates for an Early-cycle MAF increase were 2.58 (0.996-6.687)
+      and 2.58 (1.008-6.528); the estimates for a Post-infusion MAF increase were 2.34 (0.73-7.55) and 2.32 (0.74-7.48), respectively
+      (all p > 0.05).
+  - locator:
+      section: Results
+      figure_or_table: Table S5
+    quote: Early-cycle MAF increase has Wald p 0.0509 and Firth LR p 0.0482.
+    read_from_figure: true
+  claim_ids:
+  - PMC13801751.c81
+  - PMC13801751.c82
+- discrepancy_id: d10
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: Additional adjustment for ECOG performance status, baseline albumin, Early-cycle and Late-cycle CA 19-9, subsequent
+      surgery, biliary obstruction or stenting, together with the TNM staging and regimen analyses, yielded positive biomarker
+      HRs across the examined specifications (Firth-penalized HRs 3.45-5.63, with wide CIs; Table S6).
+  - locator:
+      section: Results
+      figure_or_table: Table S6
+    quote: A separate model adds pre-cycle CA19-9, with no early-cycle model shown.
+    read_from_figure: true
+  claim_ids:
+  - PMC13801751.c89
+  - PMC13801751.c90
+- discrepancy_id: d11
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: These analyses included 36 patients and 21 deaths.
+  - locator:
+      section: Results
+      figure_or_table: Table S6
+    quote: Depending on specification, the analyses include 34, 35 or 36 participants and 21 deaths.
+    read_from_figure: true
+  claim_ids:
+  - PMC13801751.c91
+  - PMC13801751.c92
+  - PMC13801751.c95
+  - PMC13801751.c96
+  - PMC13801751.c97
+  - PMC13801751.c98
+  - PMC13801751.c101
+  - PMC13801751.c102

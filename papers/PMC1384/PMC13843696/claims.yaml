@@ -1,0 +1,756 @@
+schema_version: '0.4'
+paper_id: PMC13843696
+claims:
+- subject:
+    kind: measured_outcome
+    label: documented recurrence
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: pancreatic ductal adenocarcinoma
+    id: MONDO:0005184
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Recurrence was documented in 39/96 patients (40.6%); all 39 patients with recurrence had sufficient timing data
+      for PRS analysis.
+  notes: After surgery, 17 patients were recorded lost to follow-up and one had unknown loss status. Surveillance adherence
+    was incompletely captured.
+  reported_stats:
+    numerator: 39
+    denominator: 96
+    percent: 40.6
+  claim_id: PMC13843696.c01
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: recurrence within 12 months
+  predicate: occurs_in
+  object:
+    kind: measured_outcome
+    label: documented recurrence
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Of these 39 cases, 19 (48.7%) had a first recurrence within 12 months, and 20 (51.3%) had a first recurrence after
+      12 months.
+  notes: First recurrence through month 12 versus later recurrence. All 39 had timing information.
+  reported_stats:
+    numerator: 19
+    denominator: 39
+    percent: 48.7
+    late_count: 20
+    late_percent: 51.3
+  claim_id: PMC13843696.c02
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: recorded deaths
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: pancreatic ductal adenocarcinoma
+    id: MONDO:0005184
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: A total of 19 patients were recorded as deceased in the available dataset.
+  notes: All recorded deaths, regardless of prior recurrence. Early postoperative deaths were eligible.
+  reported_stats:
+    numerator: 19
+    denominator: 96
+  claim_id: PMC13843696.c03
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: postoperative complication grade
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: pancreatic ductal adenocarcinoma
+    id: MONDO:0005184
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Postoperative Clavien-Dindo grade I 64 (66.7%) Postoperative Clavien-Dindo grade II 26 (27.1%) Postoperative Clavien-Dindo
+      grade III 3 (3.1%) Postoperative Clavien-Dindo grade IVB 2 (2.1%) Postoperative Clavien-Dindo grade V 1 (1.0%)
+  notes: Clavien–Dindo distribution with one grade V event. No hypothesis tests.
+  reported_stats:
+    grade_i: 64
+    grade_ii: 26
+    grade_iii: 3
+    grade_ivb: 2
+    grade_v: 1
+    total: 96
+    read_from_figure: true
+  claim_id: PMC13843696.c04
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: recorded completion of adjuvant chemotherapy
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: pancreatic ductal adenocarcinoma
+    id: MONDO:0005184
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Adjuvant chemotherapy recorded Yes 76 (79.2%) Adjuvant chemotherapy recorded No 19 (19.8%) Adjuvant chemotherapy
+      recorded Missing/not applicable 1 (1.0%) Adjuvant chemotherapy completed Yes 65 (67.7%) Adjuvant chemotherapy completed
+      No 13 (13.5%) Adjuvant chemotherapy completed Missing/not applicable 18 (18.8%)
+  notes: Completion and receipt are separate fields. Regimen entries and receipt counts differ. Completion cannot be taken
+    as a fraction of documented recipients.
+  reported_stats:
+    numerator: 65
+    denominator: 96
+    percent: 67.7
+    incomplete: 13
+    missing_or_not_applicable: 18
+    receipt_yes: 76
+    receipt_no: 19
+    receipt_missing: 1
+    read_from_figure: true
+  claim_id: PMC13843696.c05
+  context_id: c1
+- subject:
+    kind: exposure
+    label: nodal positivity
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: recurrence-free survival
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Nodal positivity 3.18 1.31-7.72 0.011
+  notes: Adjusted hazard of first recurrence or all-cause death from surgery, Wald p. Exploratory complete cases, Efron ties,
+    limited events and no full diagnostic assessment of proportional hazards.
+  reported_stats:
+    hazard_ratio: 3.18
+    ci:
+      low: 1.31
+      high: 7.72
+      level: 95
+    p_value: 0.011
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: N0
+    adjusted_for:
+    - label: lymphovascular invasion
+  claim_id: PMC13843696.c06
+  context_id: c1
+- subject:
+    kind: exposure
+    label: lymphovascular invasion
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: recurrence-free survival
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Lymphovascular invasion 2.00 1.04-3.84 0.039
+  notes: Adjusted hazard of first recurrence or all-cause death from surgery, Wald p. Exploratory complete cases, Efron ties,
+    limited events and no full diagnostic assessment of proportional hazards.
+  reported_stats:
+    hazard_ratio: 2
+    ci:
+      low: 1.04
+      high: 3.84
+      level: 95
+    p_value: 0.039
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: no lymphovascular invasion
+    adjusted_for:
+    - label: nodal positivity
+  claim_id: PMC13843696.c07
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: first recurrence, isolated locoregional
+  predicate: occurs_in
+  object:
+    kind: measured_outcome
+    label: documented recurrence
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Isolated locoregional 7 (17.9%)
+  notes: Mutually exclusive patient categories. Multisite events count once. Malignant ascites classified as peritoneal disease.
+  reported_stats:
+    numerator: 7
+    denominator: 39
+    percent: 17.9
+    read_from_figure: true
+  claim_id: PMC13843696.c08
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: first recurrence, liver only
+  predicate: occurs_in
+  object:
+    kind: measured_outcome
+    label: documented recurrence
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Liver only 17 (43.6%)
+  notes: Mutually exclusive patient categories. Multisite events count once. Malignant ascites classified as peritoneal disease.
+  reported_stats:
+    numerator: 17
+    denominator: 39
+    percent: 43.6
+    read_from_figure: true
+  claim_id: PMC13843696.c09
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: first recurrence, peritoneal only
+  predicate: occurs_in
+  object:
+    kind: measured_outcome
+    label: documented recurrence
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Peritoneal only 6 (15.4%)
+  notes: Mutually exclusive patient categories. Multisite events count once. Malignant ascites classified as peritoneal disease.
+  reported_stats:
+    numerator: 6
+    denominator: 39
+    percent: 15.4
+    read_from_figure: true
+  claim_id: PMC13843696.c10
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: first recurrence, locoregional and distant
+  predicate: occurs_in
+  object:
+    kind: measured_outcome
+    label: documented recurrence
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Locoregional and distant 3 (7.7%)
+  notes: Mutually exclusive patient categories. Multisite events count once. Malignant ascites classified as peritoneal disease.
+  reported_stats:
+    numerator: 3
+    denominator: 39
+    percent: 7.7
+    read_from_figure: true
+  claim_id: PMC13843696.c11
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: first recurrence, multiple distant including liver and peritoneum
+  predicate: occurs_in
+  object:
+    kind: measured_outcome
+    label: documented recurrence
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Multiple distant (liver/peritoneum) 1 (2.6%)
+  notes: Mutually exclusive patient categories. Multisite events count once. Malignant ascites classified as peritoneal disease.
+  reported_stats:
+    numerator: 1
+    denominator: 39
+    percent: 2.6
+    read_from_figure: true
+  claim_id: PMC13843696.c12
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: first recurrence, multiple distant other or unspecified
+  predicate: occurs_in
+  object:
+    kind: measured_outcome
+    label: documented recurrence
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Multiple distant (other/unspecified) 4 (10.3%)
+  notes: Mutually exclusive patient categories. Multisite events count once. Malignant ascites classified as peritoneal disease.
+  reported_stats:
+    numerator: 4
+    denominator: 39
+    percent: 10.3
+    read_from_figure: true
+  claim_id: PMC13843696.c13
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: first recurrence, other distant
+  predicate: occurs_in
+  object:
+    kind: measured_outcome
+    label: documented recurrence
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Other distant 1 (2.6%)
+  notes: Mutually exclusive patient categories. Multisite events count once. Malignant ascites classified as peritoneal disease.
+  reported_stats:
+    numerator: 1
+    denominator: 39
+    percent: 2.6
+    read_from_figure: true
+  claim_id: PMC13843696.c14
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: isolated lung-only first recurrence
+  predicate: occurs_in
+  object:
+    kind: measured_outcome
+    label: documented recurrence
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: text
+  locator:
+    section: Results
+    quote: No first recurrence was recorded as isolated lung-only in the available structured fields.
+  notes: No isolated lung event recorded in the structured fields. Other forms of pulmonary involvement were not ruled out.
+  reported_stats:
+    numerator: 0
+    denominator: 39
+  claim_id: PMC13843696.c15
+  context_id: c1
+- subject:
+    kind: other
+    label: first recurrence sites
+    description: isolated locoregional, liver only, peritoneal only, locoregional and distant, multiple distant including
+      liver and peritoneum, multiple distant other or unspecified, other distant
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: recurrence within 12 months
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: First recurrence category Early ≤12 months (n = 19) Late >12 months (n = 20) Test statistic p-value Isolated locoregional
+      2 5 - 0.407 Liver only 7 10 - 0.523 Peritoneal only 4 2 - 0.407 Locoregional and distant 2 1 - 0.605 Multiple distant
+      (liver/peritoneum) 0 1 - 1.000 Multiple distant (other/unspecified) 3 1 - 0.342 Other distant 1 0 - 0.487
+  notes: All seven first-site categories were nonsignificant in separate two-sided Fisher tests against other categories.
+    No multiplicity adjustment and very small strata.
+  reported_stats:
+    early_total: 19
+    late_total: 20
+    read_from_figure: true
+    local_early: 2
+    local_late: 5
+    local_p: 0.407
+    liver_early: 7
+    liver_late: 10
+    liver_p: 0.523
+    peritoneal_early: 4
+    peritoneal_late: 2
+    peritoneal_p: 0.407
+    local_and_distant_early: 2
+    local_and_distant_late: 1
+    local_and_distant_p: 0.605
+    liver_peritoneum_early: 0
+    liver_peritoneum_late: 1
+    liver_peritoneum_p: 1
+    multiple_other_early: 3
+    multiple_other_late: 1
+    multiple_other_p: 0.342
+    other_distant_early: 1
+    other_distant_late: 0
+    other_distant_p: 0.487
+  comparison:
+    type: two_group
+    comparator:
+      label: first recurrence after 12 months
+  claim_id: PMC13843696.c16
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: documented recurrence
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: nodal positivity
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 6
+    quote: Node positive (N1/N2 vs N0) 33/38 29/57 6.37 - <0.001
+  notes: Unadjusted contingency table odds ratio, two-sided Fisher p, no allowance for time at risk. Table 2 shows 63 N1/N2
+    among 96 while Table 6 has 62 among 95.
+  reported_stats:
+    exposed_recurrence: 33
+    recurrence_assessed: 38
+    exposed_no_recurrence: 29
+    no_recurrence_assessed: 57
+    odds_ratio: 6.37
+    p_value:
+      value: 0.001
+      relation: below
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: N0
+  claim_id: PMC13843696.c17
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: documented recurrence
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: lymphovascular invasion
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 6
+    quote: Lymphovascular invasion (Yes vs No) 16/39 10/56 3.2 - 0.019
+  notes: Unadjusted contingency table odds ratio, two-sided Fisher p, no allowance for time at risk. Variable-specific exclusion
+    of missing data.
+  reported_stats:
+    exposed_recurrence: 16
+    recurrence_assessed: 39
+    exposed_no_recurrence: 10
+    no_recurrence_assessed: 56
+    odds_ratio: 3.2
+    p_value: 0.019
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: absent
+  claim_id: PMC13843696.c18
+  context_id: c1
+- subject:
+    kind: exposure
+    label: adjuvant chemotherapy
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: documented recurrence
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 6
+    quote: Adjuvant chemotherapy (Yes vs No) 28/38 48/57 0.53 - 0.295
+  notes: Unadjusted contingency table odds ratio, two-sided Fisher p, no allowance for time at risk. Variable-specific exclusion
+    of missing data.
+  reported_stats:
+    exposed_recurrence: 28
+    recurrence_assessed: 38
+    exposed_no_recurrence: 48
+    no_recurrence_assessed: 57
+    odds_ratio: 0.53
+    p_value: 0.295
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: no adjuvant chemotherapy
+  claim_id: PMC13843696.c19
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: recurrence-free survival
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: pancreatic ductal adenocarcinoma
+    id: MONDO:0005184
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2
+    quote: All 96 patients had usable chronological data for the composite RFS analysis. Kaplan-Meier estimates at 12, 24,
+      and 36 months were 77.2%, 67.3%, and 51.2%, respectively. The median RFS was 40.1 months (Figure 2).
+  notes: Kaplan–Meier from surgery to first recurrence or death. Risk counts read from figure. Wide later uncertainty.
+  reported_stats:
+    month_12_percent: 77.2
+    month_24_percent: 67.3
+    month_36_percent: 51.2
+    median_months: 40.1
+    at_risk_12: 66
+    at_risk_24: 47
+    at_risk_36: 24
+  claim_id: PMC13843696.c20
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: cumulative incidence of documented recurrence
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: pancreatic ductal adenocarcinoma
+    id: MONDO:0005184
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: text
+  locator:
+    section: Results
+    quote: A competing-event analysis yielded estimated cumulative incidences of documented recurrence of 20.6%, 29.3%, and
+      45.4% at 12, 24, and 36 months, respectively. These estimates should not be confused with 1 - RFS because death without
+      recurrence is treated differently.
+  notes: Competing event of death before recurrence. Distinct from the complement of composite RFS.
+  reported_stats:
+    month_12_percent: 20.6
+    month_24_percent: 29.3
+    month_36_percent: 45.4
+  claim_id: PMC13843696.c21
+  context_id: c1
+- subject:
+    kind: exposure
+    label: recurrence within 12 months
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: post-recurrence survival
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e6
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3
+    quote: The early- vs late-recurrence PRS curves did not differ significantly (log-rank χ² = 0.47, p = 0.494; Figure 3);
+      the six-month sensitivity comparison yielded p = 0.527.
+  notes: Time from first recurrence to death. Only three per group at risk by 12 months after recurrence. Late group selected
+    by surviving free of recurrence. No evidence of equivalence.
+  reported_stats:
+    log_rank_chi_square: 0.47
+    p_value: 0.494
+    early_n: 19
+    late_n: 20
+  comparison:
+    type: survival
+    comparator:
+      label: recurrence after 12 months
+  claim_id: PMC13843696.c22
+  context_id: c1
+- subject:
+    kind: exposure
+    label: recurrence within six months
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: post-recurrence survival
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e6
+  rests_on: text
+  locator:
+    section: Results
+    quote: The early- vs late-recurrence PRS curves did not differ significantly (log-rank χ² = 0.47, p = 0.494; Figure 3);
+      the six-month sensitivity comparison yielded p = 0.527.
+  notes: Sensitivity classification. Group sizes for this cutoff were not given.
+  reported_stats:
+    p_value: 0.527
+  comparison:
+    type: survival
+    comparator:
+      label: recurrence after six months
+  claim_id: PMC13843696.c23
+  context_id: c1
+discrepancies:
+- discrepancy_id: d1
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+      figure_or_table: Table 2
+    quote: Adjuvant regimen CAPOX (as recorded) 44 (45.8%) Adjuvant regimen Gemcitabine-capecitabine 27 (28.1%) Adjuvant regimen
+      Not offered/missing 17 (17.7%) Adjuvant regimen mFOLFIRINOX 4 (4.2%) Adjuvant regimen Gemcitabine 4 (4.2%)
+  - locator:
+      section: Results
+      figure_or_table: Table 2
+    quote: Adjuvant chemotherapy recorded Yes 76 (79.2%) Adjuvant chemotherapy recorded No 19 (19.8%) Adjuvant chemotherapy
+      recorded Missing/not applicable 1 (1.0%)
+  claim_ids:
+  - PMC13843696.c05
+- discrepancy_id: d2
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+      figure_or_table: Table 2
+    quote: AJCC Eighth Edition N stage N1 38 (39.6%) AJCC Eighth Edition N stage N0 33 (34.4%) AJCC Eighth Edition N stage
+      N2 25 (26.0%)
+  - locator:
+      section: Results
+      figure_or_table: Table 6
+    quote: Node positive (N1/N2 vs N0) 33/38 29/57 6.37 - <0.001
+  claim_ids:
+  - PMC13843696.c17

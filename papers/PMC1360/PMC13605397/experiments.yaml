@@ -1,0 +1,85 @@
+schema_version: '0.4'
+paper_id: PMC13605397
+models: []
+contexts:
+- context_id: c1
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: pancreas
+    id: UBERON:0001264
+  cell_type: []
+  model_system: human_in_vivo
+  sex: mixed
+  age_or_stage: adult
+  strain_or_population: Komagome Hospital, 40 PDAC cases and 61 dermatologic cancer controls, at least three scans
+    over at least five years. 1295 scans. Primary case window ends more than one year before diagnosis. All control
+    scans retained unless specified.
+  disease_state: null
+- context_id: c2
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: pancreas
+    id: UBERON:0001264
+  cell_type: []
+  model_system: human_primary_ex_vivo
+  sex: male
+  age_or_stage: 68–86 years
+  strain_or_population: Nine resected PDAC cases in imaging cohort
+  disease_state:
+    kind: disease
+    label: pancreatic ductal adenocarcinoma
+    id: MONDO:0005184
+- context_id: c3
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: pancreas
+    id: UBERON:0001264
+  cell_type: []
+  model_system: human_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: not reported for full subset
+  strain_or_population: Three small invasive PDAC resections from the imaging cohort and three additional high-grade
+    PanIN patients without invasive disease. Adjacent acinar regions and epithelial lesions analyzed separately.
+  disease_state: null
+experiments:
+- experiment_id: e1
+  locator: Sections 2.2–2.5 and 3.1–3.10
+  assay: UNRESOLVED:serial CT pancreatic volumetry by SYNAPSE VINSENT and longitudinal regression
+  design: case_control
+  context_id: c1
+  reported_n: 101
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: e2
+  locator: Section 3.10, Table S1
+  assay: UNRESOLVED:histopathology of noninvasive parenchymal areas
+  design: case_series
+  context_id: c2
+  reported_n: 9
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: e3
+  locator: Sections 3.11–3.13, Figure 7
+  assay: UNRESOLVED:nCounter Tumor Signaling 360 panel, 12 acinar regions
+  design: cross_sectional
+  context_id: c3
+  reported_n: 6
+  reported_unit: patient
+  data_availability:
+    kind: supplementary_table
+    accession_or_file: Tables S2–S4
+- experiment_id: e4
+  locator: Section 3.14, Figure 8
+  assay: UNRESOLVED:nCounter Tumor Signaling 360 panel, 12 epithelial regions
+  design: cross_sectional
+  context_id: c3
+  reported_n: 6
+  reported_unit: patient
+  data_availability:
+    kind: supplementary_table
+    accession_or_file: Table S5

@@ -1,0 +1,35 @@
+schema_version: '0.4'
+paper_id: PMC13646018
+models: []
+contexts:
+- context_id: c1
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: pancreas
+    id: UBERON:0001264
+  cell_type: []
+  model_system: human_in_vivo
+  sex: mixed
+  age_or_stage: 20 age groups from <1 through 90+ years
+  strain_or_population: US SEER 21 registries, 2004–2023. Known age, race/ethnicity and stage. AYA site recode 2020
+    category 9.3.9.2. Aggregate rate data for 4000 population cells, excluding 11234 unstaged cases.
+  disease_state:
+    kind: disease
+    label: pancreatic ductal adenocarcinoma
+    id: MONDO:0005184
+experiments:
+- experiment_id: e1
+  locator: Methods, Tables 1–2, Figures 1–5
+  assay: UNRESOLVED:population registry incidence, Joinpoint and negative binomial regression
+  design: retrospective_cohort
+  context_id: c1
+  reported_n: 227411
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+  datasets:
+  - use: reused
+    described_as: SEER 21 registries research data 2000–2023, aggregate SEER*Stat rate session
+    source_kind: consortium
+    locatable: false

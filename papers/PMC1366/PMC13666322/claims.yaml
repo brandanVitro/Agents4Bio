@@ -1,0 +1,506 @@
+schema_version: '0.4'
+paper_id: PMC13666322
+claims:
+- subject:
+    kind: phenotype
+    label: age
+    id: EFO:0000246
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: stage I or II PDAC cases
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Mean (SD) 67.0 (±9.9) 61.7 (±8.7) 62.1 (±8.9) 0.001
+  notes: Age in years. Age imbalance may affect panel analytes.
+  reported_stats:
+    mean_cases: 67
+    sd_cases: 9.9
+    mean_controls: 61.7
+    sd_controls: 8.7
+    p_value: 0.001
+  comparison:
+    type: two_group
+    comparator:
+      label: genetic or familial high-risk controls
+  claim_id: PMC13666322.c01
+  context_id: c1
+- subject:
+    kind: exposure
+    label: stage I or II PDAC cases
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: female sex
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Female 41 (57.7%) 597 (64.8%) 638 (64.2%) 0.249 Male 30 (42.3%) 325 (35.2%) 355 (35.8%)
+  notes: 57.7% of cases and 64.8% of controls.
+  reported_stats:
+    female_cases: 41
+    female_controls: 597
+    p_value: 0.249
+  comparison:
+    type: two_group
+    comparator:
+      label: genetic or familial high-risk controls
+  claim_id: PMC13666322.c02
+  context_id: c1
+- subject:
+    kind: exposure
+    label: stage I or II PDAC cases
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: documented pathogenic germline variant
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Yes 41 (57.7%) 505 (54.8%) 546 (55.0%) No 30 (42.3%) 417 (45.2%) 447 (45.0%) 0.711
+  notes: 57.7% of cases and 54.8% of controls. Table S3 counts variants including multiple variants per person.
+  reported_stats:
+    positive_cases: 41
+    positive_controls: 505
+    p_value: 0.711
+  comparison:
+    type: two_group
+    comparator:
+      label: genetic or familial high-risk controls
+  claim_id: PMC13666322.c03
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: proportion reporting a first-degree relative with PDAC
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: stage I or II PDAC cases
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Yes 32 (45.1%) 612 (66.4%) 644 (64.9%) No 39 (54.9%) 310 (33.6%) 349 (35.1%) <0.001
+  notes: 45.1% of cases and 66.4% of controls. Risk criteria can overlap.
+  reported_stats:
+    positive_cases: 32
+    positive_controls: 612
+    p_value:
+      value: 0.001
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: genetic or familial high-risk controls
+  claim_id: PMC13666322.c04
+  context_id: c1
+- claim_kind: method_performance
+  method:
+    kind: method
+    label: PancreaSure
+  task:
+    label: Distinguish pooled stage I–II PDAC from high-risk controls
+  metrics:
+  - name: sensitivity (%)
+    method_value: 77.5
+    higher_is_better: true
+    comparator_value: 65
+    uncertainty:
+      ci:
+        low: 66
+        high: 86.5
+        level: 95
+    p_value: 0.016
+  - name: specificity (%)
+    method_value: 93.6
+    higher_is_better: true
+    comparator_value: 90
+    uncertainty:
+      ci:
+        low: 91.8
+        high: 95.1
+        level: 95
+    p_value:
+      value: 0.001
+      relation: below
+  evaluation_split: authors_own_data
+  comparison_outcome: outperforms
+  significance: significant
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: PancreaSure 77.5% (66.0-86.5) (55/71) 93.6% (91.8-95.1) (863/922) 48.2% (38.8-57.8) 98.2% (97.1-99.0) 12.11 (9.18-15.97)
+      Performance Goal 65% 90% p-value 0.016 <0.001
+  backed_by:
+  - e1
+  notes: Locked TIMP1, ICAM1, CTSD, THBS1 and CA 19-9 signature. Detected 55/71 cases and excluded 863/922 controls. One-sided
+    exact binomial tests versus fixed criteria, no concurrent alternative test. Sponsor participated in design, analysis and
+    reporting. Symptom-specific performance and prospective utility remain unknown.
+  comparator:
+    kind: method
+    label: prespecified performance goals
+  claim_id: PMC13666322.c05
+  context_id: c1
+- claim_kind: method_performance
+  method:
+    kind: method
+    label: PancreaSure
+  task:
+    label: Predictive values and positive likelihood ratio for pooled stage I–II PDAC
+  metrics:
+  - name: positive predictive value (%)
+    method_value: 48.2
+    higher_is_better: true
+    uncertainty:
+      ci:
+        low: 38.8
+        high: 57.8
+        level: 95
+  - name: negative predictive value (%)
+    method_value: 98.2
+    higher_is_better: true
+    uncertainty:
+      ci:
+        low: 97.1
+        high: 99
+        level: 95
+  - name: positive likelihood ratio
+    method_value: 12.11
+    higher_is_better: true
+    uncertainty:
+      ci:
+        low: 9.18
+        high: 15.97
+        level: 95
+  evaluation_split: authors_own_data
+  comparison_outcome: standalone
+  significance: not_tested
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: PancreaSure 77.5% (66.0-86.5) (55/71) 93.6% (91.8-95.1) (863/922) 48.2% (38.8-57.8) 98.2% (97.1-99.0) 12.11 (9.18-15.97)
+  backed_by:
+  - e1
+  notes: Predictive values depend on the enriched case fraction. Do not transport to routine surveillance.
+  claim_id: PMC13666322.c06
+  context_id: c1
+- claim_kind: method_performance
+  method:
+    kind: method
+    label: PancreaSure
+  task:
+    label: Stage I PDAC against pooled controls
+  metrics:
+  - name: sensitivity (%)
+    method_value: 80
+    higher_is_better: true
+    uncertainty:
+      ci:
+        low: 61.4
+        high: 92.3
+        level: 95
+  - name: positive predictive value (%)
+    method_value: 28.9
+    higher_is_better: true
+    uncertainty:
+      ci:
+        low: 19.5
+        high: 39.9
+        level: 95
+  - name: negative predictive value (%)
+    method_value: 99.3
+    higher_is_better: true
+    uncertainty:
+      ci:
+        low: 98.5
+        high: 99.7
+        level: 95
+  evaluation_split: authors_own_data
+  comparison_outcome: standalone
+  significance: not_reported
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Stage I cases 80.0% (61.4-92.3) (24/30) 93.6% (91.8-95.1) (863/922) 28.9% (19.5-39.9) 99.3% (98.5-99.7)
+  backed_by:
+  - e1
+  notes: 24/30 cases detected (9 IA and 21 IB in S1). Same controls as Table 2. No stage comparison p value reported.
+  claim_id: PMC13666322.c07
+  context_id: c1
+- claim_kind: method_performance
+  method:
+    kind: method
+    label: PancreaSure
+  task:
+    label: Stage II PDAC against pooled controls
+  metrics:
+  - name: sensitivity (%)
+    method_value: 75.6
+    higher_is_better: true
+    uncertainty:
+      ci:
+        low: 59.7
+        high: 87.6
+        level: 95
+  - name: positive predictive value (%)
+    method_value: 34.4
+    higher_is_better: true
+    uncertainty:
+      ci:
+        low: 24.7
+        high: 45.2
+        level: 95
+  - name: negative predictive value (%)
+    method_value: 98.9
+    higher_is_better: true
+    uncertainty:
+      ci:
+        low: 97.9
+        high: 99.4
+        level: 95
+  evaluation_split: authors_own_data
+  comparison_outcome: standalone
+  significance: not_reported
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Stage II cases 75.6% (59.7-87.6) (31/41) 34.4% (24.7-45.2) 98.9% (97.9-99.4)
+  backed_by:
+  - e1
+  notes: 31/41 cases detected. One case lacked a finer stage category. Shared control denominator. The authors describe stage
+    results as consistent without an equivalence test.
+  claim_id: PMC13666322.c08
+  context_id: c1
+- claim_kind: method_performance
+  method:
+    kind: method
+    label: PancreaSure
+  task:
+    label: Detect stage I–II PDAC with affected first-degree relative only
+  metrics:
+  - name: sensitivity (%)
+    method_value: 79.2
+    higher_is_better: true
+    uncertainty:
+      ci:
+        low: 57.8
+        high: 92.9
+        level: 95
+  - name: specificity (%)
+    method_value: 93.7
+    higher_is_better: true
+    uncertainty:
+      ci:
+        low: 90.9
+        high: 95.9
+        level: 95
+  evaluation_split: authors_own_data
+  comparison_outcome: standalone
+  significance: not_tested
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Diagnosed FDR only 24 398 79.2%(57.8-92.9)(19/24) 0.727 93.7%(90.9-95.9)373/398 0.746
+  backed_by:
+  - e1
+  notes: 19/24 cases and 373/398 controls correctly classified. Reference stratum for genetic-only comparison.
+  claim_id: PMC13666322.c09
+  context_id: c1
+- claim_kind: method_performance
+  method:
+    kind: method
+    label: PancreaSure
+  task:
+    label: Detect stage I–II PDAC with documented germline variant only
+  metrics:
+  - name: sensitivity (%)
+    method_value: 84.8
+    higher_is_better: true
+    uncertainty:
+      ci:
+        low: 68.1
+        high: 94.9
+        level: 95
+    p_value: 0.727
+  - name: specificity (%)
+    method_value: 94.5
+    higher_is_better: true
+    uncertainty:
+      ci:
+        low: 91.2
+        high: 96.8
+        level: 95
+    p_value: 0.746
+  evaluation_split: authors_own_data
+  comparison_outcome: standalone
+  significance: not_significant
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Diagnosed FDR only 24 398 79.2%(57.8-92.9)(19/24) 0.727 93.7%(90.9-95.9)373/398 0.746 Documented PGV only 33 291
+      84.8%(68.1-94.9)(28/33) 94.5%(91.2-96.8)(275/291)
+  backed_by:
+  - e1
+  notes: 28/33 cases and 275/291 controls correctly classified. Fisher tests against affected-relative-only stratum found
+    no significant difference in either metric. Both groups used the same assay.
+  claim_id: PMC13666322.c10
+  context_id: c1
+- claim_kind: method_performance
+  method:
+    kind: method
+    label: PancreaSure
+  task:
+    label: Detect stage I–II PDAC among all documented pathogenic germline variant carriers
+  metrics:
+  - name: sensitivity (%)
+    method_value: 80.5
+    higher_is_better: true
+    uncertainty:
+      ci:
+        low: 65.1
+        high: 91.2
+        level: 95
+  - name: specificity (%)
+    method_value: 93.5
+    higher_is_better: true
+    uncertainty:
+      ci:
+        low: 90.9
+        high: 95.5
+        level: 95
+  evaluation_split: authors_own_data
+  comparison_outcome: standalone
+  significance: not_tested
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: Documented PGV 41 505 80.5% (65.1-91.2) (33/41) 93.5% (90.9-95.5) (472/505)
+  backed_by:
+  - e1
+  notes: 33/41 cases and 472/505 controls correctly classified. Includes carriers with additional family history.
+  claim_id: PMC13666322.c11
+  context_id: c1
+- claim_kind: method_performance
+  method:
+    kind: method
+    label: PancreaSure
+  task:
+    label: Detect stage I–II PDAC in BRCA1 or BRCA2 variant carriers
+  metrics:
+  - name: sensitivity (%)
+    method_value: 86.7
+    higher_is_better: true
+    uncertainty:
+      ci:
+        low: 59.5
+        high: 98.3
+        level: 95
+    p_value: 0.713
+  - name: specificity (%)
+    method_value: 93.5
+    higher_is_better: true
+    uncertainty:
+      ci:
+        low: 89.6
+        high: 96.3
+        level: 95
+    p_value: 1
+  evaluation_split: authors_own_data
+  comparison_outcome: standalone
+  significance: not_significant
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: BRCA1/2mutation 15 234 86.7% (59.5-98.3) (13/15) 0.713 93.5% (89.6-96.3) (219/234) 1.0
+  backed_by:
+  - e1
+  notes: 13/15 cases and 219/234 controls correctly classified. Both Fisher tests against the overlapping full variant group
+    were nonsignificant. Small exploratory stratum. S3 lists 74 BRCA1 and 175 BRCA2 control variants, not unique individuals.
+  claim_id: PMC13666322.c12
+  context_id: c1
+- claim_kind: method_performance
+  method:
+    kind: method
+    label: PancreaSure
+  task:
+    label: Classify high-risk CDKN2A controls as negative for PDAC
+  metrics:
+  - name: specificity (%)
+    method_value: 96.4
+    higher_is_better: true
+    uncertainty:
+      ci:
+        low: 87.7
+        high: 99.6
+        level: 95
+    p_value: 0.563
+  evaluation_split: authors_own_data
+  comparison_outcome: standalone
+  significance: not_significant
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: CDKN2A mutation 0 56 NA NA 96.4% (87.7-99.6) (54/56) 0.563 1 Comparisons between genetic sub-groups and all individuals
+      with a documented pathogenic germline variant (PGV).
+  backed_by:
+  - e1
+  notes: 54/56 correctly classified in Table 5. Comparison with all variant carriers was nonsignificant. S3 lists 55 CDKN2A
+    variants in controls. No cases for sensitivity.
+  claim_id: PMC13666322.c13
+  context_id: c1
+discrepancies:
+- discrepancy_id: d1
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+      figure_or_table: Table 5
+    quote: CDKN2A mutation 0 56 NA NA 96.4% (87.7-99.6) (54/56) 0.563
+  - locator:
+      section: Results
+      figure_or_table: Supplementary Table S3
+    quote: CDKN2A row reports 55 control variants and no cases.
+    read_from_figure: true
+  claim_ids:
+  - PMC13666322.c13

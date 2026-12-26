@@ -1,0 +1,683 @@
+schema_version: '0.4'
+paper_id: PMC13574921
+claims:
+- subject:
+    kind: exposure
+    label: female sex
+  predicate: not_associated_with
+  object:
+    kind: disease
+    label: pancreatic cancer
+    id: MONDO:0009831
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Materials and methods
+    figure_or_table: Table 1
+    quote: 'In the gender analysis, there was no statistically significant difference in distribution between the groups (MTG:
+      48.1% female, 51.9% male; BTG: 34.8% female, 65.2% male; Chi-square test, p = 0.072).'
+  notes: Reported chi-square result for the sex distribution.
+  reported_stats:
+    p_value: 0.072
+    malignant_percent: 48.1
+    benign_percent: 34.8
+  comparison:
+    type: two_group
+    comparator:
+      label: benign pancreatic lesions
+  claim_id: PMC13574921.c01
+  context_id: c1
+- subject:
+    kind: phenotype
+    label: age
+    id: EFO:0000246
+  predicate: differs_between
+  object:
+    kind: disease
+    label: pancreatic cancer
+    id: MONDO:0009831
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Materials and methods
+    figure_or_table: Table 1
+    quote: 'However, we found a statistically significant difference in age between groups (MTG: median 68 years; BTG: median
+      63 years; Mann-Whitney U test, p = 0.001). Specifically, the MTG group had a significantly higher proportion of subjects
+      aged 50 or older (94.5%) than the BTG group (73.9%), indicating that the MTG group is, on average, older than the BTG
+      group.'
+  notes: Mann–Whitney test on age. Inclusion of exactly 50 years in the older band differs between prose and table. Potential
+    confounder.
+  reported_stats:
+    malignant_median_years: 68
+    benign_median_years: 63
+    p_value: 0.001
+    older_malignant_percent: 94.5
+    older_benign_percent: 73.9
+  comparison:
+    type: two_group
+    comparator:
+      label: benign pancreatic lesions
+  claim_id: PMC13574921.c02
+  context_id: c1
+- subject:
+    kind: exposure
+    label: gender code increasing from female to male
+  predicate: positively_associated_with
+  object:
+    kind: exposure
+    label: age code increasing from over 50 to under 50
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: A significant positive correlation was observed between patient age and gender (r = 0.186; p = 0.021), with older
+      age more common among men.
+  notes: Spearman, 154 patients. The positive coefficient and stated coding do not support the prose interpretation of older
+    men.
+  reported_stats:
+    spearman_rho: 0.186
+    p_value: 0.021
+  comparison:
+    type: continuous
+  claim_id: PMC13574921.c03
+  context_id: c1
+- subject:
+    kind: exposure
+    label: age code increasing from over 50 to under 50
+  predicate: negatively_associated_with
+  object:
+    kind: exposure
+    label: diagnosis code increasing from benign to malignant
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Age was also negatively correlated with MTG group membership (r=-0.338; p < 0.001), indicating a higher incidence
+      of malignant tumors in older patients.
+  notes: Spearman, 154 patients. Lower age code denotes older participants. The paper reports more malignant diagnoses at
+    older ages.
+  reported_stats:
+    spearman_rho: -0.338
+    p_value:
+      value: 0.001
+      relation: below
+  comparison:
+    type: continuous
+  claim_id: PMC13574921.c04
+  context_id: c1
+- subject:
+    kind: exposure
+    label: age code increasing from over 50 to under 50
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: pancreatic disease stage coded 0 for benign to 4 for stage IV
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: In addition, higher stages were statistically significantly more common in older patients (r=-0.254; p = 0.002).
+  notes: Spearman, 154 patients. Lower age code denotes older participants. Includes benign findings as stage zero.
+  reported_stats:
+    spearman_rho: -0.254
+    p_value: 0.002
+  comparison:
+    type: continuous
+  claim_id: PMC13574921.c05
+  context_id: c1
+- subject:
+    kind: exposure
+    label: gender code increasing from female to male
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: diagnosis code increasing from benign to malignant
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Gender Correlation Coefficient 1 0.186* -0.143 -0.127 Sig. (2-tailed) NA 0.021 0.076 0.117 N 154 154 154 154
+  notes: Spearman correlation in 154 patients.
+  reported_stats:
+    spearman_rho: -0.143
+    p_value: 0.076
+    read_from_figure: true
+  comparison:
+    type: continuous
+  claim_id: PMC13574921.c06
+  context_id: c1
+- subject:
+    kind: exposure
+    label: gender code increasing from female to male
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: pancreatic disease stage coded 0 for benign to 4 for stage IV
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Gender Correlation Coefficient 1 0.186* -0.143 -0.127 Sig. (2-tailed) NA 0.021 0.076 0.117 N 154 154 154 154
+  notes: Spearman correlation in 154 patients.
+  reported_stats:
+    spearman_rho: -0.127
+    p_value: 0.117
+    read_from_figure: true
+  comparison:
+    type: continuous
+  claim_id: PMC13574921.c07
+  context_id: c1
+- subject:
+    kind: exposure
+    label: diagnosis code increasing from benign to malignant
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: pancreatic disease stage coded 0 for benign to 4 for stage IV
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Group Correlation Coefficient -0.143 -0.338 ** 1 0.827 ** Sig. (2-tailed) 0.076 0 NA 0 N 154 154 154 154
+  notes: Spearman correlation in 154 patients. Stage encodes diagnosis by construction. The tabulated p rounds to zero.
+  reported_stats:
+    spearman_rho: 0.827
+    stars: 2
+    threshold_p: 0.01
+    read_from_figure: true
+  comparison:
+    type: continuous
+  claim_id: PMC13574921.c08
+  context_id: c1
+- subject:
+    kind: protein
+    label: TIMP1
+    id: ENSG00000102265
+  predicate: differs_between
+  object:
+    kind: disease
+    label: pancreatic cancer
+    id: MONDO:0009831
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3, Figure 1 (A1)
+    quote: BTG 21.62 16.84 23.37 0.0318 MTG 24.28 22.14 26.33
+  notes: Tissue TIMP-1 in ng/mL. Unadjusted, with age imbalance. Duplicate measurements are technical replicates.
+  reported_stats:
+    malignant_median: 24.28
+    malignant_q1: 22.14
+    malignant_q3: 26.33
+    benign_median: 21.62
+    benign_q1: 16.84
+    benign_q3: 23.37
+    p_value: 0.0318
+  comparison:
+    type: two_group
+    comparator:
+      label: benign pancreatic lesions
+  claim_id: PMC13574921.c09
+  context_id: c1
+- subject:
+    kind: protein
+    label: TIMP1
+    id: ENSG00000102265
+  predicate: differs_between
+  object:
+    kind: disease
+    label: pancreatic cancer
+    id: MONDO:0009831
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3, Figure 1 (A2)
+    quote: BTG 25.52 24.67 26.97 0.0106 MTG 28.03 26.23 29.43
+  notes: Serum TIMP-1 in ng/mL. Unadjusted, with age imbalance. Duplicate measurements are technical replicates.
+  reported_stats:
+    malignant_median: 28.03
+    malignant_q1: 26.23
+    malignant_q3: 29.43
+    benign_median: 25.52
+    benign_q1: 24.67
+    benign_q3: 26.97
+    p_value: 0.0106
+  comparison:
+    type: two_group
+    comparator:
+      label: benign pancreatic lesions
+  claim_id: PMC13574921.c10
+  context_id: c1
+- subject:
+    kind: protein
+    label: TIMP1
+    id: ENSG00000102265
+  predicate: predicts
+  object:
+    kind: disease
+    label: pancreatic cancer
+    id: MONDO:0009831
+  direction: present
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4, Figure 1 (B1)
+    quote: Tissue TIMP-1 0.7447 0.1009 0.5470-0.9425 0.0329 Serum TIMP-1 0.7955 0.0695 0.6593-0.9316 0.0127 The ROC analysis
+      revealed that serum TIMP-1 had greater discriminative ability (AUC = 0.7955) than tissue TIMP-1 (AUC = 0.7447). This
+      indicates that serum TIMP-1 provides better diagnostic accuracy, with a statistically more significant association (lower
+      p-value). Optimal cut-off value was 27.15 ng/mL (sensitivity 59.09%, specificity 100.0%; J = 59.09%) for serum, and
+      23.28 ng/mL (sensitivity 68.42%, specificity 80.0%; J = 48.42%) for tissue.
+  notes: Tissue TIMP-1 in the discovery cohort. Numerically greater serum AUC without a reported between-curve test. Thresholds
+    lack external validation.
+  reported_stats:
+    auc: 0.7447
+    standard_error: 0.1009
+    ci:
+      low: 0.547
+      high: 0.9425
+      level: 95
+    p_value: 0.0329
+    cutoff_ng_per_ml: 23.28
+    sensitivity_percent: 68.42
+    specificity_percent: 80
+    youden_percent: 48.42
+  comparison:
+    type: two_group
+    comparator:
+      label: benign pancreatic lesions
+  claim_id: PMC13574921.c11
+  context_id: c1
+- subject:
+    kind: protein
+    label: TIMP1
+    id: ENSG00000102265
+  predicate: predicts
+  object:
+    kind: disease
+    label: pancreatic cancer
+    id: MONDO:0009831
+  direction: present
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4, Figure 1 (B2)
+    quote: Serum TIMP-1 0.7955 0.0695 0.6593-0.9316 0.0127 The ROC analysis revealed that serum TIMP-1 had greater discriminative
+      ability (AUC = 0.7955) than tissue TIMP-1 (AUC = 0.7447). This indicates that serum TIMP-1 provides better diagnostic
+      accuracy, with a statistically more significant association (lower p-value). Optimal cut-off value was 27.15 ng/mL (sensitivity
+      59.09%, specificity 100.0%; J = 59.09%) for serum, and 23.28 ng/mL (sensitivity 68.42%, specificity 80.0%; J = 48.42%)
+      for tissue.
+  notes: Serum TIMP-1 in the discovery cohort. Numerically greater serum AUC without a reported between-curve test. Thresholds
+    lack external validation.
+  reported_stats:
+    auc: 0.7955
+    standard_error: 0.0695
+    ci:
+      low: 0.6593
+      high: 0.9316
+      level: 95
+    p_value: 0.0127
+    cutoff_ng_per_ml: 27.15
+    sensitivity_percent: 59.09
+    specificity_percent: 100
+    youden_percent: 59.09
+  comparison:
+    type: two_group
+    comparator:
+      label: benign pancreatic lesions
+  claim_id: PMC13574921.c12
+  context_id: c1
+- subject:
+    kind: protein
+    label: TIMP1
+    id: ENSG00000102265
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: clinical stage including benign reference
+  direction: increase
+  significance: not_reported
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: text
+  locator:
+    section: Results
+    quote: To investigate the relationship between the concentrations of the analyzed biomarker and disease progression, we
+      subsequently analyzed the serum levels of TIMP-1 concerning the different clinical stages of pancreatic malignancy (Stage
+      I, II, III, IV), comparing them with BTG. We found that the median TIMP-1 value tends to increase with disease progression,
+      with the greatest increase and the most significant differences observed between the BTG group and stage IV patients.
+  notes: Serum medians tended to rise across groups. No formal trend statistic or separate early-stage estimates. Cross-sectional
+    comparisons only.
+  comparison:
+    type: multi_level
+  claim_id: PMC13574921.c13
+  context_id: c1
+- subject:
+    kind: protein
+    label: TIMP1
+    id: ENSG00000102265
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: stage IV pancreatic malignancy
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: text
+  locator:
+    section: Results
+    quote: Serum TIMP-1 concentrations were significantly higher in patients with stage IV malignancy compared with the benign
+      group (28.33 ng/mL vs. 25.52 ng/mL, p = 0.0122), and ROC analysis demonstrated excellent discriminatory performance
+      of TIMP-1 for distinguishing these groups (AUC = 0.9481, p = 0.0018).
+  notes: Serum ng/mL. Largest reported stage contrast with benign findings.
+  reported_stats:
+    stage_iv_median: 28.33
+    benign_median: 25.52
+    p_value: 0.0122
+  comparison:
+    type: two_group
+    comparator:
+      label: benign pancreatic lesions
+  claim_id: PMC13574921.c14
+  context_id: c1
+- subject:
+    kind: protein
+    label: TIMP1
+    id: ENSG00000102265
+  predicate: predicts
+  object:
+    kind: exposure
+    label: stage IV pancreatic malignancy
+  direction: present
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: text
+  locator:
+    section: Results
+    quote: Serum TIMP-1 concentrations were significantly higher in patients with stage IV malignancy compared with the benign
+      group (28.33 ng/mL vs. 25.52 ng/mL, p = 0.0122), and ROC analysis demonstrated excellent discriminatory performance
+      of TIMP-1 for distinguishing these groups (AUC = 0.9481, p = 0.0018).
+  notes: Exploratory serum discrimination of stage IV disease from benign lesions. This does not measure early detection.
+  reported_stats:
+    auc: 0.9481
+    p_value: 0.0018
+  comparison:
+    type: two_group
+    comparator:
+      label: benign pancreatic lesions
+  claim_id: PMC13574921.c15
+  context_id: c1
+- subject:
+    kind: protein
+    label: TIMP1
+    id: ENSG00000102265
+  predicate: differs_between
+  object:
+    kind: disease
+    label: metastatic cancer
+    id: MONDO:0024880
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 5, Figure 2A
+    quote: WithoutWith 26.5328.33 25.5027.80 28.4332.18 0.0046 The results clearly demonstrate that TIMP-1 concentrations
+      are statistically significantly higher in patients with metastases than in those without (p < 0.01). Serum TIMP-1 showed
+      an increase from 26.53 ng/mL to 28.33 ng/mL (p = 0.0046).
+  notes: Serum ng/mL by distant metastasis on imaging or histology. Subgroup composition and denominators unclear.
+  reported_stats:
+    with_median: 28.33
+    with_q1: 27.8
+    with_q3: 32.18
+    without_median: 26.53
+    without_q1: 25.5
+    without_q3: 28.43
+    p_value: 0.0046
+  comparison:
+    type: two_group
+    comparator:
+      label: without distant metastases
+  claim_id: PMC13574921.c16
+  context_id: c1
+- subject:
+    kind: protein
+    label: TIMP1
+    id: ENSG00000102265
+  predicate: predicts
+  object:
+    kind: disease
+    label: metastatic cancer
+    id: MONDO:0024880
+  direction: present
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 6, Figure 2B
+    quote: Serum TIMP-1 0.7848 0.0739 0.6399-0.9298 0.0057 ROC analysis demonstrated a moderate discriminatory ability of
+      serum TIMP-1 for metastatic disease (AUC = 0.7848, p = 0.0057). The optimal cut-off value according to Youden's index
+      (52.05%) was 27.77 ng/mL (sensitivity 81.8%, specificity 70.0%).
+  notes: Concurrent distant metastatic status. Reported Youden index differs slightly from the value implied by displayed
+    sensitivity and specificity. No external validation or prospective outcome data.
+  reported_stats:
+    auc: 0.7848
+    standard_error: 0.0739
+    ci:
+      low: 0.6399
+      high: 0.9298
+      level: 95
+    p_value: 0.0057
+    cutoff_ng_per_ml: 27.77
+    sensitivity_percent: 81.8
+    specificity_percent: 70
+    youden_percent: 52.05
+  comparison:
+    type: two_group
+    comparator:
+      label: without distant metastases
+  claim_id: PMC13574921.c17
+  context_id: c1
+- subject:
+    kind: protein
+    label: TIMP1
+    id: ENSG00000102265
+  predicate: associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: not_stated
+  claim_type: open_question
+  asserted_strength: associational
+  author_certainty: speculated
+  backed_by:
+  - e2
+  rests_on: text
+  locator:
+    section: Discussion
+    quote: In addition, longitudinal studies evaluating dynamic changes in TIMP‑1 levels during treatment and follow‑up could
+      clarify its potential utility as a marker of treatment response, minimal residual disease or survival using Kaplan-Meier
+      curves.
+  notes: Would changes in serum TIMP-1 over treatment and follow-up track survival? The endpoint definition is unspecified
+    and no survival analysis was conducted.
+  claim_id: PMC13574921.c18
+  context_id: c1
+- subject:
+    kind: protein
+    label: TIMP1
+    id: ENSG00000102265
+  predicate: associated_with
+  object:
+    kind: disease
+    label: pancreatic cancer
+    id: MONDO:0009831
+  direction: not_stated
+  claim_type: open_question
+  asserted_strength: associational
+  author_certainty: speculated
+  backed_by:
+  - e2
+  rests_on: text
+  locator:
+    section: Discussion
+    quote: Therefore, our findings should be interpreted with caution, and future studies involving larger, age-balanced cohorts
+      and age-adjusted analyses are needed to confirm whether TIMP-1 is independently associated with malignant and metastatic
+      pancreatic disease.
+  notes: Would an association between serum TIMP-1 and malignant pancreatic disease persist after adjustment for age?
+  claim_id: PMC13574921.c19
+  context_id: c1
+- subject:
+    kind: protein
+    label: TIMP1
+    id: ENSG00000102265
+  predicate: associated_with
+  object:
+    kind: disease
+    label: metastatic cancer
+    id: MONDO:0024880
+  direction: not_stated
+  claim_type: open_question
+  asserted_strength: associational
+  author_certainty: speculated
+  backed_by:
+  - e2
+  rests_on: text
+  locator:
+    section: Discussion
+    quote: Therefore, our findings should be interpreted with caution, and future studies involving larger, age-balanced cohorts
+      and age-adjusted analyses are needed to confirm whether TIMP-1 is independently associated with malignant and metastatic
+      pancreatic disease.
+  notes: Would an association between serum TIMP-1 and metastatic pancreatic disease persist after adjustment for age?
+  claim_id: PMC13574921.c20
+  context_id: c1
+discrepancies:
+- discrepancy_id: d1
+  kind: within_paper
+  statements:
+  - locator:
+      section: Materials and methods
+      figure_or_table: Table 1
+    quote: Specifically, the MTG group had a significantly higher proportion of subjects aged 50 or older (94.5%) than the
+      BTG group (73.9%), indicating that the MTG group is, on average, older than the BTG group.
+  - locator:
+      section: Materials and methods
+      figure_or_table: Table 1
+    quote: '>50 years 102 (94.5%) 34 (73.9%)'
+  claim_ids:
+  - PMC13574921.c02
+- discrepancy_id: d2
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+      figure_or_table: Table 2
+    quote: 'Correlation is significant at the 0.01 level (2-tailed)NA: p-values are not applicable for correlations of variables
+      with themselves (diagonal)Gender: 1-Female, 2-Male; Age: 1->50, 2-<50; Group: 1-BTG, 2-MTG; Stage: 0-BTG. 1-Stage I,
+      2-Stage II, 3-Stage III, 4-Stage IV'
+  - locator:
+      section: Results
+      figure_or_table: Table 2
+    quote: A significant positive correlation was observed between patient age and gender (r = 0.186; p = 0.021), with older
+      age more common among men.
+  claim_ids:
+  - PMC13574921.c03

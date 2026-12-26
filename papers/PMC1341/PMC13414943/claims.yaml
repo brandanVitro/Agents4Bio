@@ -1,0 +1,1836 @@
+schema_version: '0.4'
+paper_id: PMC13414943
+claims:
+- subject:
+    kind: phenotype
+    label: age
+    id: EFO:0000246
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: AJCC stages III–IV
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Age (year) 68.5 ± 10.2 67.8 ± 10.5 69.5 ± 9.7 0.21
+  notes: Age in years.
+  reported_stats:
+    advanced_mean: 69.5
+    advanced_sd: 9.7
+    early_mean: 67.8
+    early_sd: 10.5
+    p_value: 0.21
+  comparison:
+    type: two_group
+    comparator:
+      label: AJCC stages I–II
+  claim_id: PMC13414943.c01
+  context_id: c1
+- subject:
+    kind: exposure
+    label: sex
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: AJCC stages III–IV
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Gender (Male/Female) 152/105 89/63 63/42 0.89
+  notes: Sex distribution. 60.0% versus 58.6% men.
+  reported_stats:
+    men_advanced: 63
+    men_early: 89
+    p_value: 0.89
+  comparison:
+    type: two_group
+    comparator:
+      label: AJCC stages I–II
+  claim_id: PMC13414943.c02
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: tumor differentiation grade
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: AJCC stages III–IV
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Degree of differentiation <0.001 Well differentiated 8 (3.1%) 7 (4.6%) 1 (1.0%) Moderately differentiated 74 (28.8%)
+      52 (34.2%) 22 (21.0%) Poorly differentiated 175 (68.1%) 93 (61.2%) 82 (78.0%)
+  notes: Global test. Poor differentiation was more frequent at stages III–IV (78.0% versus 61.2%).
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    poor_advanced: 82
+    poor_early: 93
+    moderate_advanced: 22
+    moderate_early: 52
+    well_advanced: 1
+    well_early: 7
+  comparison:
+    type: two_group
+    comparator:
+      label: AJCC stages I–II
+  claim_id: PMC13414943.c03
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: serum CA19-9
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: AJCC stages III–IV
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: CA19-9 (U/ml) 1894.3 ± 3421.2 1421.5 ± 2891.3 2578.9 ± 3987.4 0.008
+  notes: U/mL. Reported group statistics. Tables 2 and 3 do not fully reproduce Table 1 means when weighted by the displayed
+    counts.
+  reported_stats:
+    advanced_mean: 2578.9
+    advanced_sd: 3987.4
+    early_mean: 1421.5
+    early_sd: 2891.3
+    p_value: 0.008
+  comparison:
+    type: two_group
+    comparator:
+      label: AJCC stages I–II
+  claim_id: PMC13414943.c04
+  context_id: c1
+- subject:
+    kind: protein
+    label: CEA (CEACAM5)
+    id: ENSG00000105388
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: AJCC stages III–IV
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: CEA (ng/ml) 9.8 ± 21.4 8.1 ± 18.3 12.3 ± 24.9 0.04
+  notes: ng/mL. Reported group statistics. Tables 2 and 3 do not fully reproduce Table 1 means when weighted by the displayed
+    counts. Abstract reports all P below .01 but Results report .04 for CEA.
+  reported_stats:
+    advanced_mean: 12.3
+    advanced_sd: 24.9
+    early_mean: 8.1
+    early_sd: 18.3
+    p_value: 0.04
+  comparison:
+    type: two_group
+    comparator:
+      label: AJCC stages I–II
+  claim_id: PMC13414943.c05
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: systemic immune-inflammation index
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: AJCC stages III–IV
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: SII 981.2 ± 1234.5 823.4 ± 1087.2 1209.7 ± 1356.8 0.002
+  notes: SII. Reported group statistics. Tables 2 and 3 do not fully reproduce Table 1 means when weighted by the displayed
+    counts.
+  reported_stats:
+    advanced_mean: 1209.7
+    advanced_sd: 1356.8
+    early_mean: 823.4
+    early_sd: 1087.2
+    p_value: 0.002
+  comparison:
+    type: two_group
+    comparator:
+      label: AJCC stages I–II
+  claim_id: PMC13414943.c06
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: systemic inflammation response index
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: AJCC stages III–IV
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: SIRI 3.9 ± 5.2 3.1 ± 4.4 5.0 ± 6.1 0.001
+  notes: SIRI. Reported group statistics. Tables 2 and 3 do not fully reproduce Table 1 means when weighted by the displayed
+    counts.
+  reported_stats:
+    advanced_mean: 5
+    advanced_sd: 6.1
+    early_mean: 3.1
+    early_sd: 4.4
+    p_value: 0.001
+  comparison:
+    type: two_group
+    comparator:
+      label: AJCC stages I–II
+  claim_id: PMC13414943.c07
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: prognostic nutritional index
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: AJCC stages III–IV
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: PNI 44.6 ± 5.8 46.1 ± 5.5 42.4 ± 5.7 <0.001
+  notes: PNI. Reported group statistics. Tables 2 and 3 do not fully reproduce Table 1 means when weighted by the displayed
+    counts.
+  reported_stats:
+    advanced_mean: 42.4
+    advanced_sd: 5.7
+    early_mean: 46.1
+    early_sd: 5.5
+    p_value:
+      value: 0.001
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: AJCC stages I–II
+  claim_id: PMC13414943.c08
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: systemic immune-inflammation index
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: increasing TNM stage
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: SII 642.3 ± 567.1 887.1 ± 1123.4 1156.8 ± 1321.5 1389.2 ± 1456.7 <0.001
+  notes: SII. Stage I through IV counts 28, 124, 76 and 29. Global p, no longitudinal data. The stage-specific means do not
+    fully reconcile with Table 1.
+  reported_stats:
+    stage_i_mean: 642.3
+    stage_ii_mean: 887.1
+    stage_iii_mean: 1156.8
+    stage_iv_mean: 1389.2
+    stage_i_sd: 567.1
+    stage_ii_sd: 1123.4
+    stage_iii_sd: 1321.5
+    stage_iv_sd: 1456.7
+    p_value:
+      value: 0.001
+      relation: below
+  comparison:
+    type: multi_level
+  claim_id: PMC13414943.c09
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: systemic immune-inflammation index
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: worsening tumor differentiation
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: SII 521.3 ± 432.1 814.6 ± 987.2 1123.5 ± 1298.3 0.001
+  notes: SII. Well, moderately and poorly differentiated groups of 8, 74 and 175. Global p only. Weighted means differ from
+    the Table 1 totals.
+  reported_stats:
+    well_mean: 521.3
+    moderate_mean: 814.6
+    poor_mean: 1123.5
+    well_sd: 432.1
+    moderate_sd: 987.2
+    poor_sd: 1298.3
+    p_value: 0.001
+  comparison:
+    type: multi_level
+  claim_id: PMC13414943.c10
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: systemic inflammation response index
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: increasing TNM stage
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: SIRI 2.1 ± 2.3 3.4 ± 4.5 4.9 ± 5.8 6.1 ± 6.9 <0.001
+  notes: SIRI. Stage I through IV counts 28, 124, 76 and 29. Global p, no longitudinal data. The stage-specific means do not
+    fully reconcile with Table 1.
+  reported_stats:
+    stage_i_mean: 2.1
+    stage_ii_mean: 3.4
+    stage_iii_mean: 4.9
+    stage_iv_mean: 6.1
+    stage_i_sd: 2.3
+    stage_ii_sd: 4.5
+    stage_iii_sd: 5.8
+    stage_iv_sd: 6.9
+    p_value:
+      value: 0.001
+      relation: below
+  comparison:
+    type: multi_level
+  claim_id: PMC13414943.c11
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: systemic inflammation response index
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: worsening tumor differentiation
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: SIRI 1.8 ± 1.4 3.2 ± 4.1 4.6 ± 5.7 <0.001
+  notes: SIRI. Well, moderately and poorly differentiated groups of 8, 74 and 175. Global p only. Weighted means differ from
+    the Table 1 totals.
+  reported_stats:
+    well_mean: 1.8
+    moderate_mean: 3.2
+    poor_mean: 4.6
+    well_sd: 1.4
+    moderate_sd: 4.1
+    poor_sd: 5.7
+    p_value:
+      value: 0.001
+      relation: below
+  comparison:
+    type: multi_level
+  claim_id: PMC13414943.c12
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: prognostic nutritional index
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: increasing TNM stage
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: PNI 48.2 ± 4.9 45.9 ± 5.6 43.1 ± 5.4 41.3 ± 5.9 <0.001
+  notes: PNI. Stage I through IV counts 28, 124, 76 and 29. Global p, no longitudinal data. The stage-specific means do not
+    fully reconcile with Table 1.
+  reported_stats:
+    stage_i_mean: 48.2
+    stage_ii_mean: 45.9
+    stage_iii_mean: 43.1
+    stage_iv_mean: 41.3
+    stage_i_sd: 4.9
+    stage_ii_sd: 5.6
+    stage_iii_sd: 5.4
+    stage_iv_sd: 5.9
+    p_value:
+      value: 0.001
+      relation: below
+  comparison:
+    type: multi_level
+  claim_id: PMC13414943.c13
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: prognostic nutritional index
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: worsening tumor differentiation
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: PNI 49.1 ± 4.2 46.3 ± 5.1 43.2 ± 5.9 <0.001
+  notes: PNI. Well, moderately and poorly differentiated groups of 8, 74 and 175. Global p only. Weighted means differ from
+    the Table 1 totals.
+  reported_stats:
+    well_mean: 49.1
+    moderate_mean: 46.3
+    poor_mean: 43.2
+    well_sd: 4.2
+    moderate_sd: 5.1
+    poor_sd: 5.9
+    p_value:
+      value: 0.001
+      relation: below
+  comparison:
+    type: multi_level
+  claim_id: PMC13414943.c14
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: serum CA19-9
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: increasing TNM stage
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: CA19-9 812.4 ± 1832.1 1521.3 ± 2987.2 2345.6 ± 3876.5 3122.4 ± 4211.7 0.002
+  notes: CA19-9 U/mL. Stage I through IV counts 28, 124, 76 and 29. Global p, no longitudinal data. The stage-specific means
+    do not fully reconcile with Table 1.
+  reported_stats:
+    stage_i_mean: 812.4
+    stage_ii_mean: 1521.3
+    stage_iii_mean: 2345.6
+    stage_iv_mean: 3122.4
+    stage_i_sd: 1832.1
+    stage_ii_sd: 2987.2
+    stage_iii_sd: 3876.5
+    stage_iv_sd: 4211.7
+    p_value: 0.002
+  comparison:
+    type: multi_level
+  claim_id: PMC13414943.c15
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: serum CA19-9
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: worsening tumor differentiation
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: CA19-9 678.4 ± 1234.5 1345.7 ± 2789.3 2156.8 ± 3687.4 0.005
+  notes: CA19-9 U/mL. Well, moderately and poorly differentiated groups of 8, 74 and 175. Global p only. Weighted means differ
+    from the Table 1 totals.
+  reported_stats:
+    well_mean: 678.4
+    moderate_mean: 1345.7
+    poor_mean: 2156.8
+    well_sd: 1234.5
+    moderate_sd: 2789.3
+    poor_sd: 3687.4
+    p_value: 0.005
+  comparison:
+    type: multi_level
+  claim_id: PMC13414943.c16
+  context_id: c1
+- subject:
+    kind: protein
+    label: CEA (CEACAM5)
+    id: ENSG00000105388
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: increasing TNM stage
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: CEA 6.1 ± 11.2 8.9 ± 19.3 11.7 ± 23.4 15.6 ± 28.7 0.03
+  notes: CEA ng/mL. Stage I through IV counts 28, 124, 76 and 29. Global p, no longitudinal data. The stage-specific means
+    do not fully reconcile with Table 1.
+  reported_stats:
+    stage_i_mean: 6.1
+    stage_ii_mean: 8.9
+    stage_iii_mean: 11.7
+    stage_iv_mean: 15.6
+    stage_i_sd: 11.2
+    stage_ii_sd: 19.3
+    stage_iii_sd: 23.4
+    stage_iv_sd: 28.7
+    p_value: 0.03
+  comparison:
+    type: multi_level
+  claim_id: PMC13414943.c17
+  context_id: c1
+- subject:
+    kind: protein
+    label: CEA (CEACAM5)
+    id: ENSG00000105388
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: worsening tumor differentiation
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: CEA 5.2 ± 8.1 8.4 ± 17.2 11.9 ± 24.1 0.02
+  notes: CEA ng/mL. Well, moderately and poorly differentiated groups of 8, 74 and 175. Global p only. Weighted means differ
+    from the Table 1 totals.
+  reported_stats:
+    well_mean: 5.2
+    moderate_mean: 8.4
+    poor_mean: 11.9
+    well_sd: 8.1
+    moderate_sd: 17.2
+    poor_sd: 24.1
+    p_value: 0.02
+  comparison:
+    type: multi_level
+  claim_id: PMC13414943.c18
+  context_id: c1
+- subject:
+    kind: phenotype
+    label: age
+    id: EFO:0000246
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: advanced pancreatic cancer stage III–IV
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Age 1.02 0.98-1.06 0.32 1.01 0.97-1.05 0.58
+  notes: 'Stage III–IV versus I–II per Results interpretation. Predictor scaling and sex coding unspecified. '
+  reported_stats:
+    odds_ratio: 1.02
+    ci:
+      low: 0.98
+      high: 1.06
+      level: 95
+    p_value: 0.32
+    read_from_figure: false
+  comparison:
+    type: continuous
+  claim_id: PMC13414943.c19
+  context_id: c1
+- subject:
+    kind: phenotype
+    label: age
+    id: EFO:0000246
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: advanced pancreatic cancer stage III–IV
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Age 1.02 0.98-1.06 0.32 1.01 0.97-1.05 0.58
+  notes: 'Stage III–IV versus I–II per Results interpretation. Predictor scaling and sex coding unspecified. Multivariable
+    terms from Table 4. Methods also describe ECOG and comorbidity adjustment without identifying the exact fit for these
+    estimates. '
+  reported_stats:
+    odds_ratio: 1.01
+    ci:
+      low: 0.97
+      high: 1.05
+      level: 95
+    p_value: 0.58
+    read_from_figure: false
+  comparison:
+    type: continuous
+    adjusted_for:
+    - label: sex
+    - label: CA19-9
+    - label: CEA
+    - label: SII
+    - label: SIRI
+    - label: PNI
+  claim_id: PMC13414943.c20
+  context_id: c1
+- subject:
+    kind: exposure
+    label: sex
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: advanced pancreatic cancer stage III–IV
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Gender 1.08 0.65-1.79 0.76 0.95 0.54-1.67 0.85
+  notes: 'Stage III–IV versus I–II per Results interpretation. Predictor scaling and sex coding unspecified. '
+  reported_stats:
+    odds_ratio: 1.08
+    ci:
+      low: 0.65
+      high: 1.79
+      level: 95
+    p_value: 0.76
+    read_from_figure: false
+  comparison:
+    type: two_group
+    comparator:
+      label: other sex, reference unspecified
+  claim_id: PMC13414943.c21
+  context_id: c1
+- subject:
+    kind: exposure
+    label: sex
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: advanced pancreatic cancer stage III–IV
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Gender 1.08 0.65-1.79 0.76 0.95 0.54-1.67 0.85
+  notes: 'Stage III–IV versus I–II per Results interpretation. Predictor scaling and sex coding unspecified. Multivariable
+    terms from Table 4. Methods also describe ECOG and comorbidity adjustment without identifying the exact fit for these
+    estimates. '
+  reported_stats:
+    odds_ratio: 0.95
+    ci:
+      low: 0.54
+      high: 1.67
+      level: 95
+    p_value: 0.85
+    read_from_figure: false
+  comparison:
+    type: two_group
+    comparator:
+      label: other sex, reference unspecified
+    adjusted_for:
+    - label: age
+    - label: CA19-9
+    - label: CEA
+    - label: SII
+    - label: SIRI
+    - label: PNI
+  claim_id: PMC13414943.c22
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: serum CA19-9
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: advanced pancreatic cancer stage III–IV
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: CA19-9 3.45 2.12-5.62 <0.001 2.89 1.68-4.98 <0.001
+  notes: 'Stage III–IV versus I–II per Results interpretation. Predictor scaling and sex coding unspecified. '
+  reported_stats:
+    odds_ratio: 3.45
+    ci:
+      low: 2.12
+      high: 5.62
+      level: 95
+    p_value:
+      value: 0.001
+      relation: below
+    read_from_figure: false
+  comparison:
+    type: continuous
+  claim_id: PMC13414943.c23
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: serum CA19-9
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: advanced pancreatic cancer stage III–IV
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: CA19-9 3.45 2.12-5.62 <0.001 2.89 1.68-4.98 <0.001
+  notes: 'Stage III–IV versus I–II per Results interpretation. Predictor scaling and sex coding unspecified. Multivariable
+    terms from Table 4. Methods also describe ECOG and comorbidity adjustment without identifying the exact fit for these
+    estimates. '
+  reported_stats:
+    odds_ratio: 2.89
+    ci:
+      low: 1.68
+      high: 4.98
+      level: 95
+    p_value:
+      value: 0.001
+      relation: below
+    read_from_figure: false
+  comparison:
+    type: continuous
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: CEA
+    - label: SII
+    - label: SIRI
+    - label: PNI
+  claim_id: PMC13414943.c24
+  context_id: c1
+- subject:
+    kind: protein
+    label: CEA (CEACAM5)
+    id: ENSG00000105388
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: advanced pancreatic cancer stage III–IV
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: CEA 1.89 1.12-3.18 0.018 1.56 0.89-2.74 0.042
+  notes: 'Stage III–IV versus I–II per Results interpretation. Predictor scaling and sex coding unspecified. '
+  reported_stats:
+    odds_ratio: 1.89
+    ci:
+      low: 1.12
+      high: 3.18
+      level: 95
+    p_value: 0.018
+    read_from_figure: false
+  comparison:
+    type: continuous
+  claim_id: PMC13414943.c25
+  context_id: c1
+- subject:
+    kind: protein
+    label: CEA (CEACAM5)
+    id: ENSG00000105388
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: advanced pancreatic cancer stage III–IV
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: CEA 1.89 1.12-3.18 0.018 1.56 0.89-2.74 0.042
+  notes: Stage III–IV versus I–II per Results interpretation. Predictor scaling and sex coding unspecified. Multivariable
+    terms from Table 4. Methods also describe ECOG and comorbidity adjustment without identifying the exact fit for these
+    estimates. Reported p is significant despite 95% CI crossing 1.
+  reported_stats:
+    odds_ratio: 1.56
+    ci:
+      low: 0.89
+      high: 2.74
+      level: 95
+    p_value: 0.042
+    read_from_figure: false
+  comparison:
+    type: continuous
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: CA19-9
+    - label: SII
+    - label: SIRI
+    - label: PNI
+  claim_id: PMC13414943.c26
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: systemic immune-inflammation index
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: advanced pancreatic cancer stage III–IV
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: SII 2.67 1.68-4.25 <0.001 2.12 1.28-3.51 0.003
+  notes: 'Stage III–IV versus I–II per Results interpretation. Predictor scaling and sex coding unspecified. '
+  reported_stats:
+    odds_ratio: 2.67
+    ci:
+      low: 1.68
+      high: 4.25
+      level: 95
+    p_value:
+      value: 0.001
+      relation: below
+    read_from_figure: false
+  comparison:
+    type: continuous
+  claim_id: PMC13414943.c27
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: systemic immune-inflammation index
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: advanced pancreatic cancer stage III–IV
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: SII 2.67 1.68-4.25 <0.001 2.12 1.28-3.51 0.003
+  notes: 'Stage III–IV versus I–II per Results interpretation. Predictor scaling and sex coding unspecified. Multivariable
+    terms from Table 4. Methods also describe ECOG and comorbidity adjustment without identifying the exact fit for these
+    estimates. '
+  reported_stats:
+    odds_ratio: 2.12
+    ci:
+      low: 1.28
+      high: 3.51
+      level: 95
+    p_value: 0.003
+    read_from_figure: false
+  comparison:
+    type: continuous
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: CA19-9
+    - label: CEA
+    - label: SIRI
+    - label: PNI
+  claim_id: PMC13414943.c28
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: systemic inflammation response index
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: advanced pancreatic cancer stage III–IV
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: SIRI 2.34 1.45-3.78 <0.001 1.78 1.05-3.02 0.032
+  notes: 'Stage III–IV versus I–II per Results interpretation. Predictor scaling and sex coding unspecified. '
+  reported_stats:
+    odds_ratio: 2.34
+    ci:
+      low: 1.45
+      high: 3.78
+      level: 95
+    p_value:
+      value: 0.001
+      relation: below
+    read_from_figure: false
+  comparison:
+    type: continuous
+  claim_id: PMC13414943.c29
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: systemic inflammation response index
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: advanced pancreatic cancer stage III–IV
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: SIRI 2.34 1.45-3.78 <0.001 1.78 1.05-3.02 0.032
+  notes: 'Stage III–IV versus I–II per Results interpretation. Predictor scaling and sex coding unspecified. Multivariable
+    terms from Table 4. Methods also describe ECOG and comorbidity adjustment without identifying the exact fit for these
+    estimates. '
+  reported_stats:
+    odds_ratio: 1.78
+    ci:
+      low: 1.05
+      high: 3.02
+      level: 95
+    p_value: 0.032
+    read_from_figure: false
+  comparison:
+    type: continuous
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: CA19-9
+    - label: CEA
+    - label: SII
+    - label: PNI
+  claim_id: PMC13414943.c30
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: prognostic nutritional index
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: advanced pancreatic cancer stage III–IV
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: PN 0.42 0.26-0.68 <0.001 0.38 0.22-0.65 <0.001
+  notes: Stage III–IV versus I–II per Results interpretation. Predictor scaling and sex coding unspecified. Table row PN identified
+    as PNI by matching Results estimates.
+  reported_stats:
+    odds_ratio: 0.42
+    ci:
+      low: 0.26
+      high: 0.68
+      level: 95
+    p_value:
+      value: 0.001
+      relation: below
+    read_from_figure: false
+  comparison:
+    type: continuous
+  claim_id: PMC13414943.c31
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: prognostic nutritional index
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: advanced pancreatic cancer stage III–IV
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: PN 0.42 0.26-0.68 <0.001 0.38 0.22-0.65 <0.001
+  notes: Stage III–IV versus I–II per Results interpretation. Predictor scaling and sex coding unspecified. Multivariable
+    terms from Table 4. Methods also describe ECOG and comorbidity adjustment without identifying the exact fit for these
+    estimates. Table row PN identified as PNI by matching Results estimates.
+  reported_stats:
+    odds_ratio: 0.38
+    ci:
+      low: 0.22
+      high: 0.65
+      level: 95
+    p_value:
+      value: 0.001
+      relation: below
+    read_from_figure: false
+  comparison:
+    type: continuous
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: CA19-9
+    - label: CEA
+    - label: SII
+    - label: SIRI
+  claim_id: PMC13414943.c32
+  context_id: c1
+- subject:
+    kind: exposure
+    label: inflammatory and nutritional indices
+  predicate: associated_with
+  object:
+    kind: measured_outcome
+    label: advanced pancreatic cancer stage III–IV
+  direction: not_stated
+  significance: not_reported
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: text
+  locator:
+    section: Materials and methods
+    quote: First, we performed subgroup analyses stratified by the presence or absence of biliary obstruction (defined as
+      total bilirubin >3 mg/dL or radiologically confirmed biliary dilatation without drainage). Second, we adjusted for age,
+      sex, ECOG performance status, and comorbidities (diabetes mellitus, chronic obstructive pulmonary disease, and cardiovascular
+      disease) in multivariate logistic regression models to evaluate the independent diagnostic value of SII, SIRI, and PNI.
+      Third, we conducted sensitivity analyses excluding patients with elevated white blood cell counts (>10×109/L) or C-reactive
+      protein (>10 mg/L) to minimize the influence of subclinical infection or inflammation. The results of these adjusted
+      analyses remained consistent with the primary findings, supporting the robustness of our conclusions.
+  notes: Authors report overall consistency across additional analyses including obstruction strata, clinical adjustment and
+    exclusion for high white count or CRP. No separate stratum estimates or tests.
+  comparison:
+    type: multi_level
+  claim_id: PMC13414943.c33
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: systemic immune-inflammation index
+  predicate: predicts
+  object:
+    kind: exposure
+    label: AJCC stages I–II
+  direction: present
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: SII 0.72 0.65-0.79 823.4 68.40% 65.70%
+  notes: Apparent early-stage classification among cancer cases. Youden cutoff for SII. No pairwise p supplied.
+  reported_stats:
+    auc: 0.72
+    ci:
+      low: 0.65
+      high: 0.79
+      level: 95
+    cutoff: 823.4
+    sensitivity_percent: 68.4
+    specificity_percent: 65.7
+  comparison:
+    type: two_group
+    comparator:
+      label: AJCC stages III–IV
+  claim_id: PMC13414943.c34
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: systemic inflammation response index
+  predicate: predicts
+  object:
+    kind: exposure
+    label: AJCC stages I–II
+  direction: present
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: SIRI 0.7 0.63-0.77 3.1 70.10% 63.20%
+  notes: Apparent early-stage classification among cancer cases. Youden cutoff for SIRI. No pairwise p supplied.
+  reported_stats:
+    auc: 0.7
+    ci:
+      low: 0.63
+      high: 0.77
+      level: 95
+    cutoff: 3.1
+    sensitivity_percent: 70.1
+    specificity_percent: 63.2
+  comparison:
+    type: two_group
+    comparator:
+      label: AJCC stages III–IV
+  claim_id: PMC13414943.c35
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: prognostic nutritional index
+  predicate: predicts
+  object:
+    kind: exposure
+    label: AJCC stages I–II
+  direction: present
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: PNI 0.78 0.72-0.84 45.6 75.30% 70.50%
+  notes: Apparent early-stage classification among cancer cases. Youden cutoff for PNI, highest single-marker AUC. No pairwise
+    p supplied.
+  reported_stats:
+    auc: 0.78
+    ci:
+      low: 0.72
+      high: 0.84
+      level: 95
+    cutoff: 45.6
+    sensitivity_percent: 75.3
+    specificity_percent: 70.5
+  comparison:
+    type: two_group
+    comparator:
+      label: AJCC stages III–IV
+  claim_id: PMC13414943.c36
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: serum CA19-9
+  predicate: predicts
+  object:
+    kind: exposure
+    label: AJCC stages I–II
+  direction: present
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 5, Table 6
+    quote: CA19-9 0.75 0.68-0.81 1000 71.20% 68.90%
+  notes: Apparent early-stage classification among cancer cases. Youden cutoff for CA19-9 in U/mL (Model A). No pairwise p
+    supplied.
+  reported_stats:
+    auc: 0.75
+    ci:
+      low: 0.68
+      high: 0.81
+      level: 95
+    cutoff: 1000
+    sensitivity_percent: 71.2
+    specificity_percent: 68.9
+  comparison:
+    type: two_group
+    comparator:
+      label: AJCC stages III–IV
+  claim_id: PMC13414943.c37
+  context_id: c1
+- subject:
+    kind: protein
+    label: CEA (CEACAM5)
+    id: ENSG00000105388
+  predicate: predicts
+  object:
+    kind: exposure
+    label: AJCC stages I–II
+  direction: present
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: CEA 0.64 0.57-0.71 8.1 62.50% 60.30%
+  notes: Apparent early-stage classification among cancer cases. Youden cutoff for CEA in ng/mL. No pairwise p supplied.
+  reported_stats:
+    auc: 0.64
+    ci:
+      low: 0.57
+      high: 0.71
+      level: 95
+    cutoff: 8.1
+    sensitivity_percent: 62.5
+    specificity_percent: 60.3
+  comparison:
+    type: two_group
+    comparator:
+      label: AJCC stages III–IV
+  claim_id: PMC13414943.c38
+  context_id: c1
+- claim_kind: method_performance
+  method:
+    kind: method
+    label: SII + SIRI + PNI
+  task:
+    label: Identify stage I–II versus III–IV pancreatic cancer
+  metrics:
+  - name: AUC
+    method_value: 0.82
+    higher_is_better: true
+    uncertainty:
+      ci:
+        low: 0.76
+        high: 0.87
+        level: 95
+  - name: sensitivity (%)
+    method_value: 78.9
+    higher_is_better: true
+  - name: specificity (%)
+    method_value: 74.3
+    higher_is_better: true
+  evaluation_split: authors_own_data
+  comparison_outcome: standalone
+  significance: asserted_without_test
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 6
+    quote: Model B SII+SIRI+PNI 0.82 0.76-0.87 78.90% 74.30%
+  backed_by:
+  - e3
+  notes: Logistic score on the original cohort. Abstract asserts superiority over individual markers without pairwise test
+    results.
+  claim_id: PMC13414943.c39
+  context_id: c1
+- claim_kind: method_performance
+  method:
+    kind: method
+    label: CA19-9 + CEA
+  task:
+    label: Identify stage I–II versus III–IV pancreatic cancer
+  metrics:
+  - name: AUC
+    method_value: 0.77
+    higher_is_better: true
+    uncertainty:
+      ci:
+        low: 0.71
+        high: 0.83
+        level: 95
+  - name: sensitivity (%)
+    method_value: 73.5
+    higher_is_better: true
+  - name: specificity (%)
+    method_value: 70.1
+    higher_is_better: true
+  evaluation_split: authors_own_data
+  comparison_outcome: standalone
+  significance: not_reported
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 6
+    quote: Model C CA19-9+CEA 0.77 0.71-0.83 73.50% 70.10%
+  backed_by:
+  - e3
+  notes: Logistic score on the original cohort. Numerically higher AUC than CA19-9 alone. No pairwise p reported.
+  claim_id: PMC13414943.c40
+  context_id: c1
+- claim_kind: method_performance
+  method:
+    kind: method
+    label: SII + SIRI + PNI + CA19-9 + CEA
+  task:
+    label: Identify stage I–II versus III–IV pancreatic cancer
+  metrics:
+  - name: AUC
+    method_value: 0.88
+    higher_is_better: true
+    uncertainty:
+      ci:
+        low: 0.83
+        high: 0.92
+        level: 95
+  - name: sensitivity (%)
+    method_value: 84.6
+    higher_is_better: true
+  - name: specificity (%)
+    method_value: 81.2
+    higher_is_better: true
+  evaluation_split: authors_own_data
+  comparison_outcome: standalone
+  significance: not_reported
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 6
+    quote: Model D Combined 0.88 0.83-0.92 84.60% 81.20%
+  backed_by:
+  - e3
+  notes: Logistic score on the original cohort. Highest apparent AUC, sensitivity and specificity. Selection and overfitting
+    may inflate estimates.
+  claim_id: PMC13414943.c41
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: serum CA19-9
+  predicate: predicts
+  object:
+    kind: exposure
+    label: AJCC stages I–II
+  direction: present
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 7
+    quote: Model A CA19-9 0.71 0.64-0.77 68.6% 69.8%
+  notes: Model A, internal validation procedure and sample size not specified.
+  reported_stats:
+    auc: 0.71
+    ci:
+      low: 0.64
+      high: 0.77
+      level: 95
+    sensitivity_percent: 68.6
+    specificity_percent: 69.8
+  comparison:
+    type: two_group
+    comparator:
+      label: AJCC stages III–IV
+  claim_id: PMC13414943.c42
+  context_id: c1
+- claim_kind: method_performance
+  method:
+    kind: method
+    label: SII + SIRI + PNI
+  task:
+    label: Identify stage I–II versus III–IV pancreatic cancer
+  metrics:
+  - name: AUC
+    method_value: 0.78
+    higher_is_better: true
+    uncertainty:
+      ci:
+        low: 0.72
+        high: 0.84
+        level: 95
+  - name: sensitivity (%)
+    method_value: 74
+    higher_is_better: true
+  - name: specificity (%)
+    method_value: 76.3
+    higher_is_better: true
+  evaluation_split: unclear
+  comparison_outcome: standalone
+  significance: not_reported
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 7
+    quote: Model B SII+SIRI+PNI 0.78 0.72-0.84 74.0% 76.30%
+  backed_by:
+  - e4
+  notes: Internal validation without a specified split. No between-model test values reported.
+  claim_id: PMC13414943.c43
+  context_id: c1
+- claim_kind: method_performance
+  method:
+    kind: method
+    label: CA19-9 + CEA
+  task:
+    label: Identify stage I–II versus III–IV pancreatic cancer
+  metrics:
+  - name: AUC
+    method_value: 0.73
+    higher_is_better: true
+    uncertainty:
+      ci:
+        low: 0.66
+        high: 0.79
+        level: 95
+  - name: sensitivity (%)
+    method_value: 69.8
+    higher_is_better: true
+  - name: specificity (%)
+    method_value: 71.5
+    higher_is_better: true
+  evaluation_split: unclear
+  comparison_outcome: standalone
+  significance: not_reported
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 7
+    quote: Model C CA19-9+CEA 0.73 0.66-0.79 69.8% 71.5%
+  backed_by:
+  - e4
+  notes: Internal validation without a specified split. No between-model test values reported.
+  claim_id: PMC13414943.c44
+  context_id: c1
+- claim_kind: method_performance
+  method:
+    kind: method
+    label: SII + SIRI + PNI + CA19-9 + CEA
+  task:
+    label: Identify stage I–II versus III–IV pancreatic cancer
+  metrics:
+  - name: AUC
+    method_value: 0.84
+    higher_is_better: true
+    uncertainty:
+      ci:
+        low: 0.79
+        high: 0.9
+        level: 95
+  - name: sensitivity (%)
+    method_value: 80.9
+    higher_is_better: true
+  - name: specificity (%)
+    method_value: 82.6
+    higher_is_better: true
+  evaluation_split: unclear
+  comparison_outcome: standalone
+  significance: asserted_without_test
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 7
+    quote: Model D Combined 0.84 0.79-0.90 80.9% 82.6%
+  backed_by:
+  - e4
+  notes: Internal validation without a specified split. Highest reported AUC. Authors assert significant improvement but provide
+    no DeLong p values against the Bonferroni threshold of .0083.
+  claim_id: PMC13414943.c45
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: systemic immune-inflammation index
+  predicate: predicts
+  object:
+    kind: exposure
+    label: AJCC stages I–II
+  direction: present
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 8
+    quote: SII 0.74 0.65-0.83 70.20% 68.50%
+  conditions:
+  - role: only_in
+    entity:
+      kind: exposure
+      label: CA19-9 under 37 U/mL
+  notes: CA19-9 under 37 U/mL, subgroup count unreported. Within-cohort ROC.
+  reported_stats:
+    auc: 0.74
+    ci:
+      low: 0.65
+      high: 0.83
+      level: 95
+    sensitivity_percent: 70.2
+    specificity_percent: 68.5
+  comparison:
+    type: two_group
+    comparator:
+      label: AJCC stages III–IV
+  claim_id: PMC13414943.c46
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: systemic inflammation response index
+  predicate: predicts
+  object:
+    kind: exposure
+    label: AJCC stages I–II
+  direction: present
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 8
+    quote: SIRI 0.71 0.62-0.80 68.90% 65.10%
+  conditions:
+  - role: only_in
+    entity:
+      kind: exposure
+      label: CA19-9 under 37 U/mL
+  notes: CA19-9 under 37 U/mL, subgroup count unreported. Within-cohort ROC.
+  reported_stats:
+    auc: 0.71
+    ci:
+      low: 0.62
+      high: 0.8
+      level: 95
+    sensitivity_percent: 68.9
+    specificity_percent: 65.1
+  comparison:
+    type: two_group
+    comparator:
+      label: AJCC stages III–IV
+  claim_id: PMC13414943.c47
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: prognostic nutritional index
+  predicate: predicts
+  object:
+    kind: exposure
+    label: AJCC stages I–II
+  direction: present
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 8
+    quote: PNI 0.79 0.71-0.87 76.40% 73.20%
+  conditions:
+  - role: only_in
+    entity:
+      kind: exposure
+      label: CA19-9 under 37 U/mL
+  notes: CA19-9 under 37 U/mL, subgroup count unreported. Within-cohort ROC.
+  reported_stats:
+    auc: 0.79
+    ci:
+      low: 0.71
+      high: 0.87
+      level: 95
+    sensitivity_percent: 76.4
+    specificity_percent: 73.2
+  comparison:
+    type: two_group
+    comparator:
+      label: AJCC stages III–IV
+  claim_id: PMC13414943.c48
+  context_id: c1
+- claim_kind: method_performance
+  method:
+    kind: method
+    label: SII + SIRI + PNI
+  task:
+    label: Identify stage I–II versus III–IV pancreatic cancer with CA19-9 under 37 U/mL
+  metrics:
+  - name: AUC
+    method_value: 0.85
+    higher_is_better: true
+    uncertainty:
+      ci:
+        low: 0.78
+        high: 0.91
+        level: 95
+  - name: sensitivity (%)
+    method_value: 82.1
+    higher_is_better: true
+  - name: specificity (%)
+    method_value: 79.3
+    higher_is_better: true
+  evaluation_split: authors_own_data
+  comparison_outcome: standalone
+  significance: not_reported
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 8
+    quote: Combined 0.85 0.78-0.91 82.10% 79.30%
+  backed_by:
+  - e5
+  notes: Higher apparent AUC than individual indices. No validation or pairwise p reported for the subgroup. Effects on imaging
+    referrals remain unknown.
+  claim_id: PMC13414943.c49
+  context_id: c1
+discrepancies:
+- discrepancy_id: d1
+  kind: within_paper
+  statements:
+  - locator:
+      section: Abstract
+    quote: Compared with the early-stage group, patients with non-early-stage pancreatic cancer had significantly higher levels
+      of SII, SIRI, CA19-9, and CEA, while PNI was significantly lower (all P < 0.01).
+  - locator:
+      section: Results
+      figure_or_table: Table 1
+    quote: CEA (ng/ml) 9.8 ± 21.4 8.1 ± 18.3 12.3 ± 24.9 0.04
+  claim_ids:
+  - PMC13414943.c05
+- discrepancy_id: d2
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+      figure_or_table: Table 1
+    quote: CA19-9 (U/ml) 1894.3 ± 3421.2 1421.5 ± 2891.3 2578.9 ± 3987.4 0.008 CEA (ng/ml) 9.8 ± 21.4 8.1 ± 18.3 12.3 ± 24.9
+      0.04 SII 981.2 ± 1234.5 823.4 ± 1087.2 1209.7 ± 1356.8 0.002 SIRI 3.9 ± 5.2 3.1 ± 4.4 5.0 ± 6.1 0.001 PNI 44.6 ± 5.8
+      46.1 ± 5.5 42.4 ± 5.7 <0.001
+  - locator:
+      section: Results
+      figure_or_table: Table 2
+    quote: Indicators Stage I (n=28) Stage II (n=124) Stage III (n=76) Stage IV (n=29) P value SII 642.3 ± 567.1 887.1 ± 1123.4
+      1156.8 ± 1321.5 1389.2 ± 1456.7 <0.001 SIRI 2.1 ± 2.3 3.4 ± 4.5 4.9 ± 5.8 6.1 ± 6.9 <0.001 PNI 48.2 ± 4.9 45.9 ± 5.6
+      43.1 ± 5.4 41.3 ± 5.9 <0.001 CA19-9 812.4 ± 1832.1 1521.3 ± 2987.2 2345.6 ± 3876.5 3122.4 ± 4211.7 0.002 CEA 6.1 ± 11.2
+      8.9 ± 19.3 11.7 ± 23.4 15.6 ± 28.7 0.03
+  claim_ids:
+  - PMC13414943.c04
+  - PMC13414943.c05
+  - PMC13414943.c06
+  - PMC13414943.c07
+  - PMC13414943.c08
+  - PMC13414943.c09
+  - PMC13414943.c11
+  - PMC13414943.c13
+  - PMC13414943.c15
+  - PMC13414943.c17
+- discrepancy_id: d3
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+      figure_or_table: Table 1
+    quote: CA19-9 (U/ml) 1894.3 ± 3421.2 1421.5 ± 2891.3 2578.9 ± 3987.4 0.008 CEA (ng/ml) 9.8 ± 21.4 8.1 ± 18.3 12.3 ± 24.9
+      0.04 SII 981.2 ± 1234.5 823.4 ± 1087.2 1209.7 ± 1356.8 0.002 SIRI 3.9 ± 5.2 3.1 ± 4.4 5.0 ± 6.1 0.001 PNI 44.6 ± 5.8
+      46.1 ± 5.5 42.4 ± 5.7 <0.001
+  - locator:
+      section: Results
+      figure_or_table: Table 3
+    quote: Indicators Well differentiated (n=8) Moderate differentiated (n=74) Poorly differentiated (n=175) P value SII 521.3
+      ± 432.1 814.6 ± 987.2 1123.5 ± 1298.3 0.001 SIRI 1.8 ± 1.4 3.2 ± 4.1 4.6 ± 5.7 <0.001 PNI 49.1 ± 4.2 46.3 ± 5.1 43.2
+      ± 5.9 <0.001 CA19-9 678.4 ± 1234.5 1345.7 ± 2789.3 2156.8 ± 3687.4 0.005 CEA 5.2 ± 8.1 8.4 ± 17.2 11.9 ± 24.1 0.02
+  claim_ids:
+  - PMC13414943.c04
+  - PMC13414943.c05
+  - PMC13414943.c06
+  - PMC13414943.c07
+  - PMC13414943.c08
+  - PMC13414943.c10
+  - PMC13414943.c12
+  - PMC13414943.c14
+  - PMC13414943.c16
+  - PMC13414943.c18
+- discrepancy_id: d4
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+      figure_or_table: Table 4
+    quote: CEA also maintained statistical significance in the adjusted model (aOR = 1.56, P = 0.042).
+  - locator:
+      section: Results
+      figure_or_table: Table 4
+    quote: CEA 1.89 1.12-3.18 0.018 1.56 0.89-2.74 0.042
+  claim_ids:
+  - PMC13414943.c26

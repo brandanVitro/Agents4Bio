@@ -1,0 +1,1984 @@
+schema_version: '0.4'
+paper_id: PMC13649417
+claims:
+- subject:
+    kind: measured_outcome
+    label: death during follow-up
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: pancreatic ductal adenocarcinoma
+    id: MONDO:0005184
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: text
+  locator:
+    section: General information and methods
+    quote: The median follow-up time was 6.84 months (1.75-11.96 months) and 98 patients died before the final follow-up date.
+  notes: Endpoints after surgery. Follow-up closing dates differ across sections. Loss of contact and unrelated death handled
+    as loss to follow-up.
+  reported_stats:
+    numerator: 98
+    denominator: 136
+    median_followup_months: 6.84
+  claim_id: PMC13649417.c01
+  context_id: c1
+- subject:
+    kind: phenotype
+    label: age
+    id: EFO:0000246
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Age 0.985 (0.958-1.012) 0.271
+  notes: Univariable death hazard. Scaling and exact cutoffs not provided in Table 2.
+  reported_stats:
+    hazard_ratio: 0.985
+    ci:
+      low: 0.958
+      high: 1.012
+      level: 95
+    p_value: 0.271
+    read_from_figure: true
+  comparison:
+    type: survival
+  claim_id: PMC13649417.c02
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: body mass index
+    id: EFO:0004340
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: BMI 0.998 (0.967-1.031) 0.918
+  notes: Univariable death hazard. Scaling and exact cutoffs not provided in Table 2.
+  reported_stats:
+    hazard_ratio: 0.998
+    ci:
+      low: 0.967
+      high: 1.031
+      level: 95
+    p_value: 0.918
+    read_from_figure: true
+  comparison:
+    type: survival
+  claim_id: PMC13649417.c03
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: tumor size
+    id: EFO:0004134
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Tumor size 1.005 (0.983-1.028) 0.641
+  notes: Univariable death hazard. Scaling and exact cutoffs not provided in Table 2.
+  reported_stats:
+    hazard_ratio: 1.005
+    ci:
+      low: 0.983
+      high: 1.028
+      level: 95
+    p_value: 0.641
+    read_from_figure: true
+  comparison:
+    type: survival
+  claim_id: PMC13649417.c04
+  context_id: c1
+- subject:
+    kind: protein
+    label: CEA (CEACAM5)
+    id: ENSG00000105388
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: CEA (ng/mL) 2.672 (1.528-4.706) 0.001
+  notes: Univariable death hazard. Elevated CEA. Exact coding of the univariable contrast unclear.
+  reported_stats:
+    hazard_ratio: 2.672
+    ci:
+      low: 1.528
+      high: 4.706
+      level: 95
+    p_value: 0.001
+  comparison:
+    type: survival
+    comparator:
+      label: lower CEA
+  claim_id: PMC13649417.c05
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: serum CA19-9
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: CA19-9 (U/L) 2.079 (1.374-3.416) 0.001
+  notes: Univariable death hazard. Elevated CA19-9. Table uses U/L and subsequent cutoff uses U/mL. Exact contrast unclear.
+  reported_stats:
+    hazard_ratio: 2.079
+    ci:
+      low: 1.374
+      high: 3.416
+      level: 95
+    p_value: 0.001
+  comparison:
+    type: survival
+    comparator:
+      label: lower CA19-9
+  claim_id: PMC13649417.c06
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: lactate dehydrogenase activity
+    id: GO:0004457
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: LDH 4.847 (2.846-8.284) < 0.001
+  notes: Univariable death hazard. Scaling and exact cutoffs not provided in Table 2.
+  reported_stats:
+    hazard_ratio: 4.847
+    ci:
+      low: 2.846
+      high: 8.284
+      level: 95
+    p_value:
+      value: 0.001
+      relation: below
+  comparison:
+    type: survival
+    comparator:
+      label: not elevated
+  claim_id: PMC13649417.c07
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: alkaline phosphatase activity
+    id: GO:0004035
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: ALP 2.973 (1.925-4.865) < 0.001
+  notes: Univariable death hazard. Scaling and exact cutoffs not provided in Table 2.
+  reported_stats:
+    hazard_ratio: 2.973
+    ci:
+      low: 1.925
+      high: 4.865
+      level: 95
+    p_value:
+      value: 0.001
+      relation: below
+  comparison:
+    type: survival
+    comparator:
+      label: not elevated
+  claim_id: PMC13649417.c08
+  context_id: c1
+- subject:
+    kind: protein
+    label: CA125 (MUC16)
+    id: ENSG00000181143
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: CA125 1.436 (0.895-2.574) 0.015
+  notes: Univariable death hazard. P and narrative indicate significance although the interval includes 1.
+  reported_stats:
+    hazard_ratio: 1.436
+    ci:
+      low: 0.895
+      high: 2.574
+      level: 95
+    p_value: 0.015
+  comparison:
+    type: survival
+    comparator:
+      label: not elevated
+  claim_id: PMC13649417.c09
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: CA242
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: CA242 1.009 (0.883-1.154) 0.892
+  notes: Univariable death hazard. Scaling and exact cutoffs not provided in Table 2.
+  reported_stats:
+    hazard_ratio: 1.009
+    ci:
+      low: 0.883
+      high: 1.154
+      level: 95
+    p_value: 0.892
+    read_from_figure: true
+  comparison:
+    type: survival
+  claim_id: PMC13649417.c10
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: CA724
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: CA724 2.024 (0.565-7.247) 0.279
+  notes: Univariable death hazard. Scaling and exact cutoffs not provided in Table 2.
+  reported_stats:
+    hazard_ratio: 2.024
+    ci:
+      low: 0.565
+      high: 7.247
+      level: 95
+    p_value: 0.279
+    read_from_figure: true
+  comparison:
+    type: survival
+  claim_id: PMC13649417.c11
+  context_id: c1
+- subject:
+    kind: protein
+    label: CRP
+    id: ENSG00000132693
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: CRP 3.328 (2.053-5.337) < 0.001
+  notes: Univariable death hazard. Scaling and exact cutoffs not provided in Table 2.
+  reported_stats:
+    hazard_ratio: 3.328
+    ci:
+      low: 2.053
+      high: 5.337
+      level: 95
+    p_value:
+      value: 0.001
+      relation: below
+  comparison:
+    type: survival
+    comparator:
+      label: not elevated
+  claim_id: PMC13649417.c12
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: D-dimer
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: D-dimer 1.001 (0.999-1.003) 0.234
+  notes: Univariable death hazard. Scaling and exact cutoffs not provided in Table 2.
+  reported_stats:
+    hazard_ratio: 1.001
+    ci:
+      low: 0.999
+      high: 1.003
+      level: 95
+    p_value: 0.234
+    read_from_figure: true
+  comparison:
+    type: survival
+  claim_id: PMC13649417.c13
+  context_id: c1
+- subject:
+    kind: exposure
+    label: low serum albumin
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Albumin 1.725 (1.227-2.308) 0.010
+  notes: Univariable death hazard. The text specifies reduced albumin as the adverse category.
+  reported_stats:
+    hazard_ratio: 1.725
+    ci:
+      low: 1.227
+      high: 2.308
+      level: 95
+    p_value: 0.01
+  comparison:
+    type: survival
+    comparator:
+      label: not low
+  claim_id: PMC13649417.c14
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: neutrophil count
+    id: EFO:0004833
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Neutrophil 0.803 (0.650-0.992) 0.042
+  notes: Univariable death hazard. Table indicates a lower hazard with greater count. Scaling unspecified and association
+    omitted from the narrative list.
+  reported_stats:
+    hazard_ratio: 0.803
+    ci:
+      low: 0.65
+      high: 0.992
+      level: 95
+    p_value: 0.042
+    read_from_figure: true
+  comparison:
+    type: survival
+  claim_id: PMC13649417.c15
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: lymphocyte count
+    id: EFO:0004587
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Lymphocyte 1.043 (0.563-1.933) 0.893
+  notes: Univariable death hazard. Scaling and exact cutoffs not provided in Table 2.
+  reported_stats:
+    hazard_ratio: 1.043
+    ci:
+      low: 0.563
+      high: 1.933
+      level: 95
+    p_value: 0.893
+    read_from_figure: true
+  comparison:
+    type: survival
+  claim_id: PMC13649417.c16
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: platelet count
+    id: EFO:0004309
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Platelet 0.994 (0.988-1.001) 0.080
+  notes: Univariable death hazard. Scaling and exact cutoffs not provided in Table 2.
+  reported_stats:
+    hazard_ratio: 0.994
+    ci:
+      low: 0.988
+      high: 1.001
+      level: 95
+    p_value: 0.08
+    read_from_figure: true
+  comparison:
+    type: survival
+  claim_id: PMC13649417.c17
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: monocyte count
+    id: EFO:0005091
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Monocyte 0.697 (0.121-4.012) 0.686
+  notes: Univariable death hazard. Scaling and exact cutoffs not provided in Table 2.
+  reported_stats:
+    hazard_ratio: 0.697
+    ci:
+      low: 0.121
+      high: 4.012
+      level: 95
+    p_value: 0.686
+    read_from_figure: true
+  comparison:
+    type: survival
+  claim_id: PMC13649417.c18
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: neutrophil to lymphocyte ratio
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: NLR 2.236 (1.387-3.593)) 0.001
+  notes: Univariable death hazard. Scaling and exact cutoffs not provided in Table 2.
+  reported_stats:
+    hazard_ratio: 2.236
+    ci:
+      low: 1.387
+      high: 3.593
+      level: 95
+    p_value: 0.001
+  comparison:
+    type: survival
+    comparator:
+      label: lower NLR
+  claim_id: PMC13649417.c19
+  context_id: c1
+- subject:
+    kind: exposure
+    label: low lymphocyte to monocyte ratio
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: LMR 1.597 (1.035-2.442) 0.028
+  notes: Univariable death hazard. The text specifies reduced LMR as the adverse category.
+  reported_stats:
+    hazard_ratio: 1.597
+    ci:
+      low: 1.035
+      high: 2.442
+      level: 95
+    p_value: 0.028
+  comparison:
+    type: survival
+    comparator:
+      label: higher LMR
+  claim_id: PMC13649417.c20
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: platelet to lymphocyte ratio
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: PLR 0.995 (0.989-1.002) 0.164
+  notes: Univariable death hazard. Scaling and exact cutoffs not provided in Table 2.
+  reported_stats:
+    hazard_ratio: 0.995
+    ci:
+      low: 0.989
+      high: 1.002
+      level: 95
+    p_value: 0.164
+    read_from_figure: true
+  comparison:
+    type: survival
+  claim_id: PMC13649417.c21
+  context_id: c1
+- subject:
+    kind: exposure
+    label: male sex
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Gender (Male vs Female) 1.192 (0.782-1.817) 0.415
+  notes: Univariable death hazard. Clinical categories as tabulated.
+  reported_stats:
+    hazard_ratio: 1.192
+    ci:
+      low: 0.782
+      high: 1.817
+      level: 95
+    p_value: 0.415
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: female
+  claim_id: PMC13649417.c22
+  context_id: c1
+- subject:
+    kind: exposure
+    label: stage IV
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Tumor stage (IV vs III) 1.154 (0.766-1.738) 0.494
+  notes: Univariable death hazard. Stage IV count of 50 differs from the distant metastasis count of 96.
+  reported_stats:
+    hazard_ratio: 1.154
+    ci:
+      low: 0.766
+      high: 1.738
+      level: 95
+    p_value: 0.494
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: stage III
+  claim_id: PMC13649417.c23
+  context_id: c1
+- subject:
+    kind: exposure
+    label: local lymph node metastasis
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Local lymph node metastasis (Yes vs No) 3.295 (1.547-6.598) 0.001
+  notes: Univariable death hazard. Clinical categories as tabulated.
+  reported_stats:
+    hazard_ratio: 3.295
+    ci:
+      low: 1.547
+      high: 6.598
+      level: 95
+    p_value: 0.001
+  comparison:
+    type: survival
+    comparator:
+      label: absent
+  claim_id: PMC13649417.c24
+  context_id: c1
+- subject:
+    kind: exposure
+    label: distant metastasis
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Distant metastasis (Yes vs No) 0.836 (0.546-1.280) 0.410
+  notes: Univariable death hazard. Distant disease status does not reconcile with stage counts.
+  reported_stats:
+    hazard_ratio: 0.836
+    ci:
+      low: 0.546
+      high: 1.28
+      level: 95
+    p_value: 0.41
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: absent
+  claim_id: PMC13649417.c25
+  context_id: c1
+- subject:
+    kind: exposure
+    label: postoperative chemotherapy
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Postoperative chemotherapy (Yes vs No) 1.279 (0.771-2.122) 0.340
+  notes: Univariable death hazard. Clinical categories as tabulated.
+  reported_stats:
+    hazard_ratio: 1.279
+    ci:
+      low: 0.771
+      high: 2.122
+      level: 95
+    p_value: 0.34
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: none
+  claim_id: PMC13649417.c26
+  context_id: c1
+- subject:
+    kind: exposure
+    label: gemcitabine protocol
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Gemcitabine protocol (Yes vs No) 0.836 (0.525-1.332) 0.451
+  notes: Univariable death hazard. Clinical categories as tabulated.
+  reported_stats:
+    hazard_ratio: 0.836
+    ci:
+      low: 0.525
+      high: 1.332
+      level: 95
+    p_value: 0.451
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: no gemcitabine protocol
+  claim_id: PMC13649417.c27
+  context_id: c1
+- subject:
+    kind: exposure
+    label: CA19-9 at least 37.44 U/mL
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: CA19-9 (≥37.44 U/mL) 2.059 (1.185-3.576) 0.010
+  notes: Adjusted death hazard. Table 3 names the two markers only. The broader p below 0.1 inclusion rule in the Results
+    leaves additional adjustment unclear. No diabetes stratification or Lewis typing.
+  reported_stats:
+    hazard_ratio: 2.059
+    ci:
+      low: 1.185
+      high: 3.576
+      level: 95
+    p_value: 0.01
+  comparison:
+    type: survival
+    comparator:
+      label: CA19-9 under 37.44 U/mL
+    adjusted_for:
+    - label: CEA
+  claim_id: PMC13649417.c28
+  context_id: c1
+- subject:
+    kind: exposure
+    label: CEA at least 7.16 ng/mL
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: CEA (≥7.16 ng/mL) 1.309 (0.815-2.104) 0.266
+  notes: Adjusted death hazard. Table 3 names the two markers only. The broader p below 0.1 inclusion rule in the Results
+    leaves additional adjustment unclear. No diabetes stratification or Lewis typing.
+  reported_stats:
+    hazard_ratio: 1.309
+    ci:
+      low: 0.815
+      high: 2.104
+      level: 95
+    p_value: 0.266
+  comparison:
+    type: survival
+    comparator:
+      label: CEA under 7.16 ng/mL
+    adjusted_for:
+    - label: CA19-9
+  claim_id: PMC13649417.c29
+  context_id: c1
+- subject:
+    kind: phenotype
+    label: age
+    id: EFO:0000246
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: CA19-9 at least 37.44 U/mL
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Age < 60 6 (11.5%) 13 (15.5%) 0.151 0.697 ≥ 60 46 (88.5%) 71 (84.5%)
+  notes: Counts for age at least 60 years in high and low marker groups. No significant group difference.
+  reported_stats:
+    p_value: 0.697
+    chi_square: 0.151
+    high_count: 71
+    low_count: 46
+    high_n: 84
+    low_n: 52
+  comparison:
+    type: two_group
+    comparator:
+      label: CA19-9 under 37.44 U/mL
+  claim_id: PMC13649417.c30
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: tumor size
+    id: EFO:0004134
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: CA19-9 at least 37.44 U/mL
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Primary focus size 2 cm 0 (0.0%) 2 (2.4%) 5.104 0.078 3 cm 14 (26.9%) 11 (13.1%) 4 cm 38 (73.1%) 71 (84.5%)
+  notes: Counts for 4 cm category in the three-level comparison in high and low marker groups. The authors describe a borderline
+    size difference, above the .05 threshold.
+  reported_stats:
+    p_value: 0.078
+    chi_square: 5.104
+    high_count: 71
+    low_count: 38
+    high_n: 84
+    low_n: 52
+  comparison:
+    type: two_group
+    comparator:
+      label: CA19-9 under 37.44 U/mL
+  claim_id: PMC13649417.c31
+  context_id: c1
+- subject:
+    kind: exposure
+    label: local lymph node metastasis
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: CA19-9 at least 37.44 U/mL
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Local lymph node metastasis No 9 (17.3%) 15 (17.9%) 0.000 1.000 Yes 43 (82.7%) 69 (82.1%)
+  notes: Counts for nodal involvement in high and low marker groups. No significant group difference.
+  reported_stats:
+    p_value: 1
+    chi_square: 0
+    high_count: 69
+    low_count: 43
+    high_n: 84
+    low_n: 52
+  comparison:
+    type: two_group
+    comparator:
+      label: CA19-9 under 37.44 U/mL
+  claim_id: PMC13649417.c32
+  context_id: c1
+- subject:
+    kind: exposure
+    label: distant metastasis
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: CA19-9 at least 37.44 U/mL
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Distant metastasis No 14 (26.9%) 26 (31.0%) 0.095 0.758 Yes 38 (73.1%) 58 (69.0%)
+  notes: Counts for distant metastasis in high and low marker groups. No significant group difference.
+  reported_stats:
+    p_value: 0.758
+    chi_square: 0.095
+    high_count: 58
+    low_count: 38
+    high_n: 84
+    low_n: 52
+  comparison:
+    type: two_group
+    comparator:
+      label: CA19-9 under 37.44 U/mL
+  claim_id: PMC13649417.c33
+  context_id: c1
+- subject:
+    kind: exposure
+    label: gemcitabine protocol
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: CA19-9 at least 37.44 U/mL
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Chemotherapy protocol (gemcitabine) No 17 (32.7%) 17 (20.2%) 2.034 0.154 Yes 35 (67.3%) 67 (79.8%)
+  notes: Counts for gemcitabine regimen in high and low marker groups. No significant group difference.
+  reported_stats:
+    p_value: 0.154
+    chi_square: 2.034
+    high_count: 67
+    low_count: 35
+    high_n: 84
+    low_n: 52
+  comparison:
+    type: two_group
+    comparator:
+      label: CA19-9 under 37.44 U/mL
+  claim_id: PMC13649417.c34
+  context_id: c1
+- subject:
+    kind: exposure
+    label: stage IV
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: CA19-9 at least 37.44 U/mL
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Tumor stage III 32 (61.5%) 54 (64.3%) 0.020 0.889 IV 20 (38.5%) 30 (35.7%)
+  notes: Counts for stage IV in high and low marker groups. No significant group difference.
+  reported_stats:
+    p_value: 0.889
+    chi_square: 0.02
+    high_count: 30
+    low_count: 20
+    high_n: 84
+    low_n: 52
+  comparison:
+    type: two_group
+    comparator:
+      label: CA19-9 under 37.44 U/mL
+  claim_id: PMC13649417.c35
+  context_id: c1
+- subject:
+    kind: phenotype
+    label: age
+    id: EFO:0000246
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: CEA at least 7.16 ng/mL
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: Age < 60 10 (15.4%) 9 (12.7%) 0.043 0.836 ≥ 60 55 (84.6%) 62 (87.3%)
+  notes: Counts for age at least 60 years in high and low marker groups. No significant group difference.
+  reported_stats:
+    p_value: 0.836
+    chi_square: 0.043
+    high_count: 62
+    low_count: 55
+    high_n: 71
+    low_n: 65
+  comparison:
+    type: two_group
+    comparator:
+      label: CEA under 7.16 ng/mL
+  claim_id: PMC13649417.c36
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: tumor size
+    id: EFO:0004134
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: CEA at least 7.16 ng/mL
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: Primary focus size 2 cm 1 (1.5%) 1 (1.4%) 1.849 0.397 3 cm 15 (23.1%) 10 (14.1%) 4 cm 49 (75.4%) 60 (84.5%)
+  notes: Counts for 4 cm category in the three-level comparison in high and low marker groups. No significant group difference.
+  reported_stats:
+    p_value: 0.397
+    chi_square: 1.849
+    high_count: 60
+    low_count: 49
+    high_n: 71
+    low_n: 65
+  comparison:
+    type: two_group
+    comparator:
+      label: CEA under 7.16 ng/mL
+  claim_id: PMC13649417.c37
+  context_id: c1
+- subject:
+    kind: exposure
+    label: local lymph node metastasis
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: CEA at least 7.16 ng/mL
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: Local lymph node metastasis No 12 (18.5%) 12 (16.9%) 0.000 0.989 Yes 53 (81.5%) 59 (83.1%)
+  notes: Counts for nodal involvement in high and low marker groups. No significant group difference.
+  reported_stats:
+    p_value: 0.989
+    chi_square: 0
+    high_count: 59
+    low_count: 53
+    high_n: 71
+    low_n: 65
+  comparison:
+    type: two_group
+    comparator:
+      label: CEA under 7.16 ng/mL
+  claim_id: PMC13649417.c38
+  context_id: c1
+- subject:
+    kind: exposure
+    label: distant metastasis
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: CEA at least 7.16 ng/mL
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: Distant metastasis No 17 (26.2%) 23 (32.4%) 0.371 0.542 Yes 48 (73.8%) 48 (67.6%)
+  notes: Counts for distant metastasis in high and low marker groups. No significant group difference.
+  reported_stats:
+    p_value: 0.542
+    chi_square: 0.371
+    high_count: 48
+    low_count: 48
+    high_n: 71
+    low_n: 65
+  comparison:
+    type: two_group
+    comparator:
+      label: CEA under 7.16 ng/mL
+  claim_id: PMC13649417.c39
+  context_id: c1
+- subject:
+    kind: exposure
+    label: gemcitabine protocol
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: CEA at least 7.16 ng/mL
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: Chemotherapy protocol (gemcitabine) No 16 (24.6%) 18 (25.4%) 0.000 1.000 Yes 49 (75.4%) 53 (74.6%)
+  notes: Counts for gemcitabine regimen in high and low marker groups. No significant group difference.
+  reported_stats:
+    p_value: 1
+    chi_square: 0
+    high_count: 53
+    low_count: 49
+    high_n: 71
+    low_n: 65
+  comparison:
+    type: two_group
+    comparator:
+      label: CEA under 7.16 ng/mL
+  claim_id: PMC13649417.c40
+  context_id: c1
+- subject:
+    kind: exposure
+    label: stage IV
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: CEA at least 7.16 ng/mL
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: Tumor stage III 41 (63.1%) 45 (63.4%) 0.000 1.000 IV 24 (36.9%) 26 (36.6%)
+  notes: Counts for stage IV in high and low marker groups. No significant group difference.
+  reported_stats:
+    p_value: 1
+    chi_square: 0
+    high_count: 26
+    low_count: 24
+    high_n: 71
+    low_n: 65
+  comparison:
+    type: two_group
+    comparator:
+      label: CEA under 7.16 ng/mL
+  claim_id: PMC13649417.c41
+  context_id: c1
+- subject:
+    kind: exposure
+    label: CA19-9 at least 37.44 U/mL
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2
+    quote: Patients with CA19-9 levels ≥ 37.44 U/mL exhibited a significantly poorer prognosis compared to those with lower
+      levels, with a median OS of 6.7 months versus 7.1 months (log-rank P < 0.001).
+  notes: Log-rank test. Exact p from abstract, Results give p below .001. Medians as stated. Both plotted curves appear to
+    reach half survival later, particularly the lower marker group.
+  reported_stats:
+    high_median_months: 6.7
+    low_median_months: 7.1
+    p_value: 0.0004
+    high_n: 84
+    low_n: 52
+  comparison:
+    type: survival
+    comparator:
+      label: CA19-9 under 37.44 U/mL
+  claim_id: PMC13649417.c42
+  context_id: c1
+- subject:
+    kind: exposure
+    label: CEA at least 7.16 ng/mL
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3
+    quote: Similarly, patients with CEA levels ≥ 7.16 ng/mL showed worse survival outcomes than those with CEA levels < 7.16
+      ng/mL, with a median OS of 6.7 months compared to 7.0 months (log-rank P = 0.006).
+  notes: Log-rank test. Medians as stated. Both plotted curves appear to reach half survival later, particularly the lower
+    marker group.
+  reported_stats:
+    high_median_months: 6.7
+    low_median_months: 7
+    p_value: 0.006
+    high_n: 71
+    low_n: 65
+  comparison:
+    type: survival
+    comparator:
+      label: CEA under 7.16 ng/mL
+  claim_id: PMC13649417.c43
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: serum CA19-9
+  predicate: predicts
+  object:
+    kind: measured_outcome
+    label: high-risk classification in advanced pancreatic cancer
+  direction: present
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 6, Figure 4
+    quote: CA19-9 37.44 U/mL 0.886 0.798 0.865 0.663
+  notes: Cutoff in U/mL. The caption labels this diagnosis of advanced cancer, but Methods describe high-risk patients. No
+    noncancer group or precise reference outcome specified, no independent validation.
+  reported_stats:
+    auc: 0.886
+    sensitivity: 0.798
+    specificity: 0.865
+    cutoff: 37.44
+    youden_index: 0.663
+  comparison:
+    type: continuous
+  claim_id: PMC13649417.c44
+  context_id: c1
+- subject:
+    kind: protein
+    label: CEA (CEACAM5)
+    id: ENSG00000105388
+  predicate: predicts
+  object:
+    kind: measured_outcome
+    label: high-risk classification in advanced pancreatic cancer
+  direction: present
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 6, Figure 4
+    quote: CEA 7.16 ng/mL 0.858 0.677 0.892 0.569
+  notes: Cutoff in ng/mL. The caption labels this diagnosis of advanced cancer, but Methods describe high-risk patients. No
+    noncancer group or precise reference outcome specified, no independent validation.
+  reported_stats:
+    auc: 0.858
+    sensitivity: 0.677
+    specificity: 0.892
+    cutoff: 7.16
+    youden_index: 0.569
+  comparison:
+    type: continuous
+  claim_id: PMC13649417.c45
+  context_id: c1
+- subject:
+    kind: protein
+    label: CEA (CEACAM5)
+    id: ENSG00000105388
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: serum CA19-9
+  direction: increase
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5
+    quote: The analysis revealed a moderate positive correlation between CEA and CA19-9 (ρ = 0.39).
+  notes: Largest off-diagonal correlation in the heatmap. No p value shown.
+  reported_stats:
+    spearman_rho: 0.39
+  comparison:
+    type: continuous
+  claim_id: PMC13649417.c46
+  context_id: c1
+- subject:
+    kind: protein
+    label: CRP
+    id: ENSG00000132693
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: tumor size
+    id: EFO:0004134
+  direction: decrease
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5
+    quote: Other inflammatory markers, including CRP, NLR, LMR, and ALB, demonstrated weak correlations with tumour size and
+      with each other (all |ρ| < 0.30).
+  notes: Weak correlation with tumor size. The heatmap displays rounded coefficients only, including negative zero for NLR.
+    No formal inference.
+  reported_stats:
+    spearman_rho: -0.06
+    read_from_figure: true
+  comparison:
+    type: continuous
+  claim_id: PMC13649417.c47
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: neutrophil to lymphocyte ratio
+  predicate: associated_with
+  object:
+    kind: measured_outcome
+    label: tumor size
+    id: EFO:0004134
+  direction: not_stated
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5
+    quote: Other inflammatory markers, including CRP, NLR, LMR, and ALB, demonstrated weak correlations with tumour size and
+      with each other (all |ρ| < 0.30).
+  notes: Weak correlation with tumor size. The heatmap displays rounded coefficients only, including negative zero for NLR.
+    No formal inference.
+  reported_stats:
+    spearman_rho: 0
+    read_from_figure: true
+  comparison:
+    type: continuous
+  claim_id: PMC13649417.c48
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: lymphocyte to monocyte ratio
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: tumor size
+    id: EFO:0004134
+  direction: decrease
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5
+    quote: Other inflammatory markers, including CRP, NLR, LMR, and ALB, demonstrated weak correlations with tumour size and
+      with each other (all |ρ| < 0.30).
+  notes: Weak correlation with tumor size. The heatmap displays rounded coefficients only, including negative zero for NLR.
+    No formal inference.
+  reported_stats:
+    spearman_rho: -0.07
+    read_from_figure: true
+  comparison:
+    type: continuous
+  claim_id: PMC13649417.c49
+  context_id: c1
+- subject:
+    kind: protein
+    label: ALB
+    id: ENSG00000163631
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: tumor size
+    id: EFO:0004134
+  direction: decrease
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5
+    quote: Other inflammatory markers, including CRP, NLR, LMR, and ALB, demonstrated weak correlations with tumour size and
+      with each other (all |ρ| < 0.30).
+  notes: Weak correlation with tumor size. The heatmap displays rounded coefficients only, including negative zero for NLR.
+    No formal inference.
+  reported_stats:
+    spearman_rho: -0.03
+    read_from_figure: true
+  comparison:
+    type: continuous
+  claim_id: PMC13649417.c50
+  context_id: c1
+- subject:
+    kind: protein
+    label: CRP
+    id: ENSG00000132693
+  predicate: associated_with
+  object:
+    kind: measured_outcome
+    label: neutrophil to lymphocyte ratio
+  direction: not_stated
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5
+    quote: Other inflammatory markers, including CRP, NLR, LMR, and ALB, demonstrated weak correlations with tumour size and
+      with each other (all |ρ| < 0.30).
+  notes: Weak rank correlation, rounded as displayed. No p values printed.
+  reported_stats:
+    spearman_rho: 0
+    read_from_figure: true
+  comparison:
+    type: continuous
+  claim_id: PMC13649417.c51
+  context_id: c1
+- subject:
+    kind: protein
+    label: CRP
+    id: ENSG00000132693
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: lymphocyte to monocyte ratio
+  direction: increase
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5
+    quote: Other inflammatory markers, including CRP, NLR, LMR, and ALB, demonstrated weak correlations with tumour size and
+      with each other (all |ρ| < 0.30).
+  notes: Weak rank correlation, rounded as displayed. No p values printed.
+  reported_stats:
+    spearman_rho: 0.04
+    read_from_figure: true
+  comparison:
+    type: continuous
+  claim_id: PMC13649417.c52
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: neutrophil to lymphocyte ratio
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: lymphocyte to monocyte ratio
+  direction: decrease
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5
+    quote: Other inflammatory markers, including CRP, NLR, LMR, and ALB, demonstrated weak correlations with tumour size and
+      with each other (all |ρ| < 0.30).
+  notes: Weak rank correlation, rounded as displayed. No p values printed.
+  reported_stats:
+    spearman_rho: -0.27
+    read_from_figure: true
+  comparison:
+    type: continuous
+  claim_id: PMC13649417.c53
+  context_id: c1
+- subject:
+    kind: protein
+    label: ALB
+    id: ENSG00000163631
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: inflammatory indices
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5
+    quote: Negative correlations were noted between albumin and several inflammatory indices, yet none achieved statistical
+      significance.
+  notes: Prose reports nonsignificant negative correlations. Only NLR is negative among these three albumin pairs in the matrix.
+    No individual p values.
+  reported_stats:
+    rho_crp: 0.05
+    rho_nlr: -0.02
+    rho_lmr: 0.06
+    read_from_figure: true
+  comparison:
+    type: continuous
+  claim_id: PMC13649417.c54
+  context_id: c1
+- subject:
+    kind: exposure
+    label: primary tumor site
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: text
+  locator:
+    section: Discussion
+    quote: However, no significant correlations were found between postoperative OS and factors such as gender, age, BMI,
+      tumour size, and tumour site.
+  notes: Discussion reports a null association without test details or an estimate in Table 2.
+  comparison:
+    type: survival
+  claim_id: PMC13649417.c55
+  context_id: c1
+discrepancies:
+- discrepancy_id: d1
+  kind: within_paper
+  statements:
+  - locator:
+      section: General information and methods
+    quote: Retrospectively, 136 patients with advanced pancreatic cancer in the Department of Hepatobiliary Surgery of General
+      Hospital of Ningxia Medical University from July 2020 to December 2023 (statistical cut-off date was December 31, 2023)
+      were analyzed, and the specific clinical data are shown in Table 1, of which 97 (71.3%) were male and 39 (28.7%) were
+      female.
+  - locator:
+      section: General information and methods
+      figure_or_table: Table 1
+    quote: Gender (Male) 93 (68.4%)
+  claim_ids: []
+- discrepancy_id: d2
+  kind: within_paper
+  statements:
+  - locator:
+      section: General information and methods
+    quote: The mean age was 65.84 ± 7.43 years (range 24.56 ~ 79.31). The mean body mass index (BMI) was (25.62 ± 6.89).
+  - locator:
+      section: General information and methods
+      figure_or_table: Table 1
+    quote: Age (years) 66.46 ± 7.11 BMI (kg/m²) 26.76 ± 6.24
+  claim_ids: []
+- discrepancy_id: d3
+  kind: within_paper
+  statements:
+  - locator:
+      section: General information and methods
+    quote: Retrospectively, 136 patients with advanced pancreatic cancer in the Department of Hepatobiliary Surgery of General
+      Hospital of Ningxia Medical University from July 2020 to December 2023 (statistical cut-off date was December 31, 2023)
+      were analyzed, and the specific clinical data are shown in Table 1, of which 97 (71.3%) were male and 39 (28.7%) were
+      female.
+  - locator:
+      section: General information and methods
+    quote: All patients were followed up via telephone or during hospitalization, with follow-up concluding in October 2023.
+  claim_ids: []
+- discrepancy_id: d4
+  kind: within_paper
+  statements:
+  - locator:
+      section: General information and methods
+      figure_or_table: Table 1
+    quote: Tumor stage (IV) 50 (36.8%) Local lymph node metastasis (Yes) 112 (82.4%) Distant metastasis (Yes) 96 (70.6%)
+  - locator:
+      section: General information and methods
+      figure_or_table: Figure 1
+    quote: (A) Stage III disease (locally advanced, no distant metastasis); (B) Stage IV disease (with distant metastasis).
+  claim_ids: []
+- discrepancy_id: d5
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: The analysis results indicated that several factors were associated with OS in patients with advanced pancreatic
+      cancer, including localized lymph node metastasis (P = 0.001), elevated serum LDH levels (P < 0.001), elevated ALP levels
+      (P < 0.001), elevated CA19-9 levels (P = 0.001), elevated CEA levels (P = 0.001), elevated CA125 levels (P = 0.015),
+      elevated CRP levels (P < 0.001), elevated neutrophil-to-lymphocyte ratio (NLR) (P = 0.001), lowered lymphocyte-to-monocyte
+      ratio (LMR) (P = 0.028), and decreased albumin (ALB) levels (P = 0.010), as detailed in Table 2.
+  - locator:
+      section: Results
+      figure_or_table: Table 2
+    quote: CA125 1.436 (0.895-2.574) 0.015
+  claim_ids:
+  - PMC13649417.c09
+- discrepancy_id: d6
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+      figure_or_table: Table 2
+    quote: CA19-9 (U/L) 2.079 (1.374-3.416) 0.001
+  - locator:
+      section: Results
+      figure_or_table: Table 3
+    quote: CA19-9 (≥37.44 U/mL) 2.059 (1.185-3.576) 0.010
+  claim_ids:
+  - PMC13649417.c06
+  - PMC13649417.c28
+- discrepancy_id: d7
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: The multivariate Cox regression analysis included all variables with P < 0.1 from the univariate analysis.
+  - locator:
+      section: Results
+      figure_or_table: Table 3
+    quote: 'Variables selected for multivariate analysis: CA19-9 and CEA based on their optimal cut-off values obtained from
+      ROC analysis.'
+  claim_ids:
+  - PMC13649417.c28
+  - PMC13649417.c29
+- discrepancy_id: d8
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+      figure_or_table: Figure 2
+    quote: Patients with CA19-9 levels ≥ 37.44 U/mL exhibited a significantly poorer prognosis compared to those with lower
+      levels, with a median OS of 6.7 months versus 7.1 months (log-rank P < 0.001).
+  - locator:
+      section: Results
+      figure_or_table: Figure 2
+    quote: The low-marker step curve remains above 0.5 past eight months. The high-marker curve reaches about 0.5 near seven
+      months.
+    read_from_figure: true
+  claim_ids:
+  - PMC13649417.c42
+- discrepancy_id: d9
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+      figure_or_table: Figure 3
+    quote: Similarly, patients with CEA levels ≥ 7.16 ng/mL showed worse survival outcomes than those with CEA levels < 7.16
+      ng/mL, with a median OS of 6.7 months compared to 7.0 months (log-rank P = 0.006).
+  - locator:
+      section: Results
+      figure_or_table: Figure 3
+    quote: The low-marker step curve remains above 0.5 past eight months. The high-marker curve reaches about 0.5 near seven
+      months.
+    read_from_figure: true
+  claim_ids:
+  - PMC13649417.c43
+- discrepancy_id: d10
+  kind: within_paper
+  statements:
+  - locator:
+      section: General information and methods
+    quote: ROC curves were employed to evaluate the diagnostic accuracy of CA19-9 and CEA in identifying high-risk patients
+      with advanced pancreatic cancer.
+  - locator:
+      section: Results
+      figure_or_table: Figure 4
+    quote: Receiver operating characteristic (ROC) curves of serum CA19-9 and CEA for the diagnosis of advanced pancreatic
+      cancer.
+  claim_ids:
+  - PMC13649417.c44
+  - PMC13649417.c45
+- discrepancy_id: d11
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+      figure_or_table: Figure 5
+    quote: Negative correlations were noted between albumin and several inflammatory indices, yet none achieved statistical
+      significance.
+  - locator:
+      section: Results
+      figure_or_table: Figure 5
+    quote: Albumin correlations are positive for CRP and LMR and slightly negative for NLR.
+    read_from_figure: true
+  claim_ids:
+  - PMC13649417.c54

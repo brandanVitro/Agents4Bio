@@ -1,0 +1,4583 @@
+schema_version: '0.4'
+paper_id: PMC13605397
+claims:
+- subject:
+    kind: measured_outcome
+    label: age at last CT
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: subsequent PDAC
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Age at last CT scan, years, median (IQR) 72 (63-78.5) 74.5 (71-79) 71 (58.5-77.5) 0.014 73 (71-79) 75 (71-81) 0.787
+  notes: Full 40/61. Median years.
+  reported_stats:
+    cases_value: 74.5
+    controls_value: 71
+    p_value: 0.014
+    read_from_figure: false
+  comparison:
+    type: two_group
+    comparator:
+      label: dermatologic cancer controls
+  claim_id: PMC13605397.c01
+  context_id: c1
+- subject:
+    kind: exposure
+    label: subsequent PDAC
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: age at last CT
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Age at last CT scan, years, median (IQR) 72 (63-78.5) 74.5 (71-79) 71 (58.5-77.5) 0.014 73 (71-79) 75 (71-81) 0.787
+  notes: 35 matched pairs. Median years.
+  reported_stats:
+    cases_value: 73
+    controls_value: 75
+    p_value: 0.787
+    read_from_figure: false
+  comparison:
+    type: two_group
+    comparator:
+      label: dermatologic cancer controls
+    adjusted_for:
+    - kind: phenotype
+      label: age
+      id: EFO:0000246
+    - label: sex
+  claim_id: PMC13605397.c02
+  context_id: c1
+- subject:
+    kind: exposure
+    label: subsequent PDAC
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: age at last PDAC-free CT
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Age at last PDAC-free CT scan †, years, median (IQR) 71 (63-77) 72 (67.5-77) 71 (58.5-77.5) 0.159 68 (62-71) 66
+      (61-75) 0.972
+  notes: Full 40/61. Median years before diagnostic scan or at final control scan.
+  reported_stats:
+    cases_value: 72
+    controls_value: 71
+    p_value: 0.159
+    read_from_figure: false
+  comparison:
+    type: two_group
+    comparator:
+      label: dermatologic cancer controls
+  claim_id: PMC13605397.c03
+  context_id: c1
+- subject:
+    kind: exposure
+    label: subsequent PDAC
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: age at last PDAC-free CT
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Age at last PDAC-free CT scan †, years, median (IQR) 71 (63-77) 72 (67.5-77) 71 (58.5-77.5) 0.159 68 (62-71) 66
+      (61-75) 0.972
+  notes: 35 matched pairs. Median years before diagnostic scan or at final control scan.
+  reported_stats:
+    cases_value: 68
+    controls_value: 66
+    p_value: 0.972
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: dermatologic cancer controls
+    adjusted_for:
+    - kind: phenotype
+      label: age
+      id: EFO:0000246
+    - label: sex
+  claim_id: PMC13605397.c04
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: CT examination count
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: subsequent PDAC
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Number of CT scans, mean ± SD 12.8 ± 5.65 9.4 ± 6.27 15.1 ± 3.83 0.0001 9.5 ± 6.16 14.5 ± 3.6 0.0001
+  notes: Full 40/61. Mean per patient. Scan density remained imbalanced after matching (SMD −0.99, S7).
+  reported_stats:
+    cases_value: 9.4
+    controls_value: 15.1
+    p_value: 0.0001
+    read_from_figure: false
+  comparison:
+    type: two_group
+    comparator:
+      label: dermatologic cancer controls
+  claim_id: PMC13605397.c05
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: CT examination count
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: subsequent PDAC
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Number of CT scans, mean ± SD 12.8 ± 5.65 9.4 ± 6.27 15.1 ± 3.83 0.0001 9.5 ± 6.16 14.5 ± 3.6 0.0001
+  notes: 35 matched pairs. Mean per patient. Scan density remained imbalanced after matching (SMD −0.99, S7).
+  reported_stats:
+    cases_value: 9.5
+    controls_value: 14.5
+    p_value: 0.0001
+    read_from_figure: false
+  comparison:
+    type: two_group
+    comparator:
+      label: dermatologic cancer controls
+    adjusted_for:
+    - kind: phenotype
+      label: age
+      id: EFO:0000246
+    - label: sex
+  claim_id: PMC13605397.c06
+  context_id: c1
+- subject:
+    kind: exposure
+    label: subsequent PDAC
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: contrast-enhanced CT fraction
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Contrast-enhanced CT, n (%) 1072 (82.8%) 308 (81.9%) 764 (83.1%) 0.725 265 (80.1%) 407 (80.0%) 1.000
+  notes: Full 40/61. Percent of scans.
+  reported_stats:
+    cases_value: 81.9
+    controls_value: 83.1
+    p_value: 0.725
+    read_from_figure: false
+  comparison:
+    type: two_group
+    comparator:
+      label: dermatologic cancer controls
+  claim_id: PMC13605397.c07
+  context_id: c1
+- subject:
+    kind: exposure
+    label: subsequent PDAC
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: contrast-enhanced CT fraction
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Contrast-enhanced CT, n (%) 1072 (82.8%) 308 (81.9%) 764 (83.1%) 0.725 265 (80.1%) 407 (80.0%) 1.000
+  notes: 35 matched pairs. Percent of scans.
+  reported_stats:
+    cases_value: 80.1
+    controls_value: 80
+    p_value: 1
+    read_from_figure: false
+  comparison:
+    type: two_group
+    comparator:
+      label: dermatologic cancer controls
+    adjusted_for:
+    - kind: phenotype
+      label: age
+      id: EFO:0000246
+    - label: sex
+  claim_id: PMC13605397.c08
+  context_id: c1
+- subject:
+    kind: exposure
+    label: subsequent PDAC
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: observation period
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Observation period, months, mean ± SD 96.0 ± 27.5 92.1 ± 35.4 98.6 ± 20.7 0.245 91.5 ± 37.8 97.3 ± 21.2 0.436
+  notes: Full 40/61. Mean months.
+  reported_stats:
+    cases_value: 92.1
+    controls_value: 98.6
+    p_value: 0.245
+    read_from_figure: false
+  comparison:
+    type: two_group
+    comparator:
+      label: dermatologic cancer controls
+  claim_id: PMC13605397.c09
+  context_id: c1
+- subject:
+    kind: exposure
+    label: subsequent PDAC
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: observation period
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Observation period, months, mean ± SD 96.0 ± 27.5 92.1 ± 35.4 98.6 ± 20.7 0.245 91.5 ± 37.8 97.3 ± 21.2 0.436
+  notes: 35 matched pairs. Mean months.
+  reported_stats:
+    cases_value: 91.5
+    controls_value: 97.3
+    p_value: 0.436
+    read_from_figure: false
+  comparison:
+    type: two_group
+    comparator:
+      label: dermatologic cancer controls
+    adjusted_for:
+    - kind: phenotype
+      label: age
+      id: EFO:0000246
+    - label: sex
+  claim_id: PMC13605397.c10
+  context_id: c1
+- subject:
+    kind: exposure
+    label: subsequent PDAC
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: initial pancreatic volume
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Initial pancreatic volume, mL, mean ± SD 79.4 ± 18.3 75.1 ± 16.5 82.2 ± 19.1 0.106 75.6 ± 16.3 78.4 ± 17.9 0.577
+  notes: Full 40/61. Mean mL.
+  reported_stats:
+    cases_value: 75.1
+    controls_value: 82.2
+    p_value: 0.106
+    read_from_figure: false
+  comparison:
+    type: two_group
+    comparator:
+      label: dermatologic cancer controls
+  claim_id: PMC13605397.c11
+  context_id: c1
+- subject:
+    kind: exposure
+    label: subsequent PDAC
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: initial pancreatic volume
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Initial pancreatic volume, mL, mean ± SD 79.4 ± 18.3 75.1 ± 16.5 82.2 ± 19.1 0.106 75.6 ± 16.3 78.4 ± 17.9 0.577
+  notes: 35 matched pairs. Mean mL.
+  reported_stats:
+    cases_value: 75.6
+    controls_value: 78.4
+    p_value: 0.577
+    read_from_figure: false
+  comparison:
+    type: two_group
+    comparator:
+      label: dermatologic cancer controls
+    adjusted_for:
+    - kind: phenotype
+      label: age
+      id: EFO:0000246
+    - label: sex
+  claim_id: PMC13605397.c12
+  context_id: c1
+- subject:
+    kind: exposure
+    label: subsequent PDAC
+  predicate: not_associated_with
+  object:
+    kind: disease
+    label: diabetes mellitus
+    id: MONDO:0005015
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Diabetes mellitus, n (%) 8 (7.9%) 6 (15.0%) 2 (3.3%) 0.055 4 (11.4%) 1 (2.9%) 0.357
+  notes: Full 40/61. Percent including diabetes at PDAC onset. S7 matched SMD +0.33.
+  reported_stats:
+    cases_value: 15
+    controls_value: 3.3
+    p_value: 0.055
+    read_from_figure: false
+  comparison:
+    type: two_group
+    comparator:
+      label: dermatologic cancer controls
+  claim_id: PMC13605397.c13
+  context_id: c1
+- subject:
+    kind: exposure
+    label: subsequent PDAC
+  predicate: not_associated_with
+  object:
+    kind: disease
+    label: diabetes mellitus
+    id: MONDO:0005015
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Diabetes mellitus, n (%) 8 (7.9%) 6 (15.0%) 2 (3.3%) 0.055 4 (11.4%) 1 (2.9%) 0.357
+  notes: 35 matched pairs. Percent including diabetes at PDAC onset. S7 matched SMD +0.33.
+  reported_stats:
+    cases_value: 11.4
+    controls_value: 2.9
+    p_value: 0.357
+    read_from_figure: false
+  comparison:
+    type: two_group
+    comparator:
+      label: dermatologic cancer controls
+    adjusted_for:
+    - kind: phenotype
+      label: age
+      id: EFO:0000246
+    - label: sex
+  claim_id: PMC13605397.c14
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: paired CT pancreatic volume difference
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: paired acquisitions
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure S3
+    quote: Bland-Altman analysis showed a small mean difference in PV measurements between unenhanced and contrast-enhanced
+      CT (mean difference 0.43 mL; SD 9.56 mL; approximate 95% limits of agreement −18.3 to 19.2 mL), indicating no substantial
+      systematic bias between acquisition types; the limits of agreement are nonetheless wide relative to the longitudinal
+      group difference reported below, and because a subset of the 134 paired examinations derived from the same patients,
+      these limits should be interpreted with caution pending a repeated-measures analysis (Supplementary Figure S3).
+  notes: Plain minus enhanced CT. Bland–Altman limits approximate and wide. Some patients contributed multiple pairs.
+  reported_stats:
+    pairs: 134
+    mean_ml: 0.43
+    sd_ml: 9.56
+    lower_limit_ml: -18.3
+    upper_limit_ml: 19.2
+  claim_id: PMC13605397.c15
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: pancreatic volume gain to ≥1.25 times initial
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: subsequent PDAC
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2A
+    quote: Overall, among patients with PDAC, 27.5% (11/40) exhibited a ≥1.25-fold PV gain, while 45% (18/40) showed a ≤0.75-fold
+      reduction, compared with 9.8% (6/61) and 11.5% (7/61), respectively, among control patients (p = 0.029 and p < 0.0001,
+      respectively). We observed rapid PV gain within 1 year before PDAC diagnosis in 63.6% (7/11) of the patients with PDAC
+      who exhibited PV gain.
+  notes: 40 cases and 61 controls. 7 of 11 gained rapidly in the last year.
+  reported_stats:
+    cases_n: 11
+    controls_n: 6
+    case_percent: 27.5
+    control_percent: 9.8
+    read_from_figure: false
+    p_value: 0.029
+  comparison:
+    type: two_group
+    comparator:
+      label: dermatologic cancer controls
+  claim_id: PMC13605397.c16
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: pancreatic volume ≤0.75 times initial
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: subsequent PDAC
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2A
+    quote: Overall, among patients with PDAC, 27.5% (11/40) exhibited a ≥1.25-fold PV gain, while 45% (18/40) showed a ≤0.75-fold
+      reduction, compared with 9.8% (6/61) and 11.5% (7/61), respectively, among control patients (p = 0.029 and p < 0.0001,
+      respectively). We observed rapid PV gain within 1 year before PDAC diagnosis in 63.6% (7/11) of the patients with PDAC
+      who exhibited PV gain. Conversely, a ≥25% PV reduction at 1 year prior to PDAC diagnosis was found in 40% (16/40) of
+      the patients with PDAC. This percentage represented 88.9% (16/18) of the patients with PV reduction (Figure 2A).
+  notes: 40 cases and 61 controls. 16/40 had at least 25% loss at one year per text. Panel says within one year.
+  reported_stats:
+    cases_n: 18
+    controls_n: 7
+    case_percent: 45
+    control_percent: 11.5
+    read_from_figure: false
+    p_value:
+      value: 0.0001
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: dermatologic cancer controls
+  claim_id: PMC13605397.c17
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: pancreatic volume gain above upper ratio threshold
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: subsequent PDAC
+  direction: increase
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 2B
+    quote: (B) Propensity-matched cohort.
+  notes: 35 matched pairs. 6 of 10 in final year. See text for fold definition.
+  reported_stats:
+    cases_n: 10
+    controls_n: 4
+    case_percent: 28.6
+    control_percent: 11.4
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: dermatologic cancer controls
+    adjusted_for:
+    - kind: phenotype
+      label: age
+      id: EFO:0000246
+    - label: sex
+  claim_id: PMC13605397.c18
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: pancreatic volume ≤0.75 times initial
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: subsequent PDAC
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2B
+    quote: 'These trends were validated in the propensity-matched PDAC and control groups (≤0.75-fold PV reduction: 42.9%
+      vs. 14.3%, p = 0.016) (Figure 2B).'
+  notes: 35 matched pairs. 14 of 15 in final year according to panel.
+  reported_stats:
+    cases_n: 15
+    controls_n: 5
+    case_percent: 42.9
+    control_percent: 14.3
+    read_from_figure: true
+    p_value: 0.016
+  comparison:
+    type: two_group
+    comparator:
+      label: dermatologic cancer controls
+    adjusted_for:
+    - kind: phenotype
+      label: age
+      id: EFO:0000246
+    - label: sex
+  claim_id: PMC13605397.c19
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: pancreatic volume slope
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: subsequent PDAC
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3A
+    quote: 'PV decreased more rapidly in patients with PDAC than in control patients (mean PV change coefficient ± SD: −0.2119
+      ± 0.318 vs. −0.0068 ± 0.118, p < 0.0001) (Figure 3A); this finding was confirmed following propensity score matching
+      between the PDAC and control groups (−0.1619 ± 0.2237 vs.'
+  notes: Mean slopes in mL/month for 40 cases versus 61 controls, Mann–Whitney comparison. Primary window. Greater dispersion
+    among cases.
+  reported_stats:
+    mean_case: -0.2119
+    sd_case: 0.318
+    mean_control: -0.0068
+    sd_control: 0.118
+    p_value:
+      value: 0.0001
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: dermatologic cancer controls
+  claim_id: PMC13605397.c20
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: pancreatic volume slope
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: subsequent PDAC
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3B
+    quote: −0.0068 ± 0.118, p < 0.0001) (Figure 3A); this finding was confirmed following propensity score matching between
+      the PDAC and control groups (−0.1619 ± 0.2237 vs. −0.0205 ± 0.1218, p = 0.013) (Figure 3B). Based on the propensity-matched
+      PV change coefficients, the estimated 5-year PV reduction was 9.71 mL in patients with PDAC and 1.23 mL in controls.
+  notes: Mean slopes in mL/month for 35 cases versus 35 controls, Mann–Whitney comparison. Estimated five-year reduction 9.71
+    versus 1.23 mL.
+  reported_stats:
+    mean_case: -0.1619
+    sd_case: 0.2237
+    mean_control: -0.0205
+    sd_control: 0.1218
+    p_value: 0.013
+  comparison:
+    type: two_group
+    comparator:
+      label: dermatologic cancer controls
+    adjusted_for:
+    - kind: phenotype
+      label: age
+      id: EFO:0000246
+    - label: sex
+  claim_id: PMC13605397.c21
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: pancreatic volume slope
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: subsequent PDAC
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4A
+    quote: After excluding all patients with DM, PDAC patients still showed significantly more rapid PV decline than controls,
+      both in the full cohort (n = 34 vs. 59; mean ± SD, −0.196 ± 0.210 vs. −0.005 ± 0.118; p < 0.0001) and in the matched
+      cohort (n = 31 vs.
+  notes: Mean slopes in mL/month for 34 cases versus 59 controls, Mann–Whitney comparison. Excluding diabetes.
+  reported_stats:
+    mean_case: -0.196
+    sd_case: 0.21
+    mean_control: -0.005
+    sd_control: 0.118
+    p_value:
+      value: 0.0001
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: dermatologic cancer controls
+  claim_id: PMC13605397.c22
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: pancreatic volume slope
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: subsequent PDAC
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: text
+  locator:
+    section: Results
+    quote: −0.005 ± 0.118; p < 0.0001) and in the matched cohort (n = 31 vs. 34; −0.193 ± 0.217 vs. −0.016 ± 0.121; p = 0.00083);
+      the effect estimate remained in the same direction and was of similar or greater magnitude than in the unrestricted
+      analysis.
+  notes: Mean slopes in mL/month for 31 cases versus 34 controls, Mann–Whitney comparison. Excluding diabetes after matching.
+  reported_stats:
+    mean_case: -0.193
+    sd_case: 0.217
+    mean_control: -0.016
+    sd_control: 0.121
+    p_value: 0.00083
+  comparison:
+    type: two_group
+    comparator:
+      label: dermatologic cancer controls
+    adjusted_for:
+    - kind: phenotype
+      label: age
+      id: EFO:0000246
+    - label: sex
+  claim_id: PMC13605397.c23
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: pancreatic volume slope
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: subsequent PDAC
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: text
+  locator:
+    section: Results
+    quote: PDAC patients still showed significantly more rapid PV decline than controls after this exclusion, both in the
+      full cohort (n = 23 vs. 55; mean ± SD, −0.283 ± 0.372 vs. 0.001 ± 0.117; p = 1.66 × 10−5) and in the propensity-matched
+      cohort (n = 21 vs.
+  notes: Mean slopes in mL/month for 23 cases versus 55 controls, Mann–Whitney comparison. Excluding other malignancy except
+    qualifying skin cancers.
+  reported_stats:
+    mean_case: -0.283
+    sd_case: 0.372
+    mean_control: 0.001
+    sd_control: 0.117
+    p_value: 1.66e-05
+  comparison:
+    type: two_group
+    comparator:
+      label: dermatologic cancer controls
+  claim_id: PMC13605397.c24
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: pancreatic volume slope
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: subsequent PDAC
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: text
+  locator:
+    section: Results
+    quote: 0.001 ± 0.117; p = 1.66 × 10−5) and in the propensity-matched cohort (n = 21 vs. 30, reflecting the unbalanced
+      numbers remaining after exclusion from the original 35-pair match; −0.218 ± 0.237 vs. −0.016 ± 0.125; p = 0.0020); as
+      with the DM sensitivity analysis, the effect estimate was similarly robust, arguing against surveillance bias as the
+      principal explanation for the observed finding.
+  notes: Mean slopes in mL/month for 21 cases versus 30 controls, Mann–Whitney comparison. Same cancer exclusion after matching,
+    unequal groups remain.
+  reported_stats:
+    mean_case: -0.218
+    sd_case: 0.237
+    mean_control: -0.016
+    sd_control: 0.125
+    p_value: 0.002
+  comparison:
+    type: two_group
+    comparator:
+      label: dermatologic cancer controls
+    adjusted_for:
+    - kind: phenotype
+      label: age
+      id: EFO:0000246
+    - label: sex
+  claim_id: PMC13605397.c25
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: pancreatic volume slope
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: subsequent PDAC
+  direction: decrease
+  significance: not_tested
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: text
+  locator:
+    section: Results
+    quote: A stratified analysis by DM status showed a consistent direction of effect within the small DM-positive subgroup
+      (n = 6 PDAC vs. n = 2 controls), though this stratum was too small for formal inference.
+  notes: Diabetes-positive subgroup, six cases and two controls. Direction only.
+  comparison:
+    type: two_group
+    comparator:
+      label: controls with diabetes
+  claim_id: PMC13605397.c26
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: pancreatic volume slope
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: subsequent PDAC
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Group (PDAC vs. control) −0.129 0.054 −0.234 to −0.024 0.018
+  notes: Linear regression of individual slopes in mL/month, 101 patients, R²=0.236.
+  reported_stats:
+    beta: -0.129
+    se: 0.054
+    ci:
+      low: -0.234
+      high: -0.024
+      level: 95
+    p_value: 0.018
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: dermatologic cancer controls
+    adjusted_for:
+    - kind: phenotype
+      label: age
+      id: EFO:0000246
+    - label: sex
+    - kind: disease
+      label: diabetes mellitus
+      id: MONDO:0005015
+    - label: initial pancreatic volume
+    - label: CT examination count
+  claim_id: PMC13605397.c27
+  context_id: c1
+- subject:
+    kind: phenotype
+    label: age
+    id: EFO:0000246
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: pancreatic volume slope
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Age −0.002 0.002 −0.006 to 0.002 0.282
+  notes: Linear regression of individual slopes in mL/month, 101 patients, R²=0.236.
+  reported_stats:
+    beta: -0.002
+    se: 0.002
+    ci:
+      low: -0.006
+      high: 0.002
+      level: 95
+    p_value: 0.282
+    read_from_figure: true
+  comparison:
+    type: continuous
+    adjusted_for:
+    - label: PDAC group
+    - label: sex
+    - kind: disease
+      label: diabetes mellitus
+      id: MONDO:0005015
+    - label: initial pancreatic volume
+    - label: CT examination count
+  claim_id: PMC13605397.c28
+  context_id: c1
+- subject:
+    kind: exposure
+    label: male sex
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: pancreatic volume slope
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Sex (male vs. female) 0.039 0.047 −0.053 to 0.132 0.408
+  notes: Linear regression of individual slopes in mL/month, 101 patients, R²=0.236.
+  reported_stats:
+    beta: 0.039
+    se: 0.047
+    ci:
+      low: -0.053
+      high: 0.132
+      level: 95
+    p_value: 0.408
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: female sex
+    adjusted_for:
+    - label: PDAC group
+    - kind: phenotype
+      label: age
+      id: EFO:0000246
+    - kind: disease
+      label: diabetes mellitus
+      id: MONDO:0005015
+    - label: initial pancreatic volume
+    - label: CT examination count
+  claim_id: PMC13605397.c29
+  context_id: c1
+- subject:
+    kind: disease
+    label: diabetes mellitus
+    id: MONDO:0005015
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: pancreatic volume slope
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Diabetes mellitus (yes vs. no) −0.118 0.086 −0.286 to 0.050 0.170
+  notes: Linear regression of individual slopes in mL/month, 101 patients, R²=0.236.
+  reported_stats:
+    beta: -0.118
+    se: 0.086
+    ci:
+      low: -0.286
+      high: 0.05
+      level: 95
+    p_value: 0.17
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: no diabetes
+    adjusted_for:
+    - label: PDAC group
+    - kind: phenotype
+      label: age
+      id: EFO:0000246
+    - label: sex
+    - label: initial pancreatic volume
+    - label: CT examination count
+  claim_id: PMC13605397.c30
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: initial pancreatic volume
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: pancreatic volume slope
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Baseline PV −0.0005 0.001 −0.003 to 0.002 0.727
+  notes: Linear regression of individual slopes in mL/month, 101 patients, R²=0.236.
+  reported_stats:
+    beta: -0.0005
+    se: 0.001
+    ci:
+      low: -0.003
+      high: 0.002
+      level: 95
+    p_value: 0.727
+    read_from_figure: true
+  comparison:
+    type: continuous
+    adjusted_for:
+    - label: PDAC group
+    - kind: phenotype
+      label: age
+      id: EFO:0000246
+    - label: sex
+    - kind: disease
+      label: diabetes mellitus
+      id: MONDO:0005015
+    - label: CT examination count
+  claim_id: PMC13605397.c31
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: CT examination count
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: pancreatic volume slope
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Number of CT examinations 0.009 0.004 0.001 to 0.018 0.036
+  notes: Linear regression of individual slopes in mL/month, 101 patients, R²=0.236.
+  reported_stats:
+    beta: 0.009
+    se: 0.004
+    ci:
+      low: 0.001
+      high: 0.018
+      level: 95
+    p_value: 0.036
+    read_from_figure: true
+  comparison:
+    type: continuous
+    adjusted_for:
+    - label: PDAC group
+    - kind: phenotype
+      label: age
+      id: EFO:0000246
+    - label: sex
+    - kind: disease
+      label: diabetes mellitus
+      id: MONDO:0005015
+    - label: initial pancreatic volume
+  claim_id: PMC13605397.c32
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: mixed model pancreatic volume slope
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: subsequent PDAC
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4B–D, Table 3
+    quote: The time × group interaction was −0.126 mL/month (95% CI −0.189 to −0.063), indicating a significantly faster rate
+      of decline in the PDAC group after accounting for repeated-measures correlation and unequal scan frequency (Figure 4B,C).
+  notes: Time by group, mL/month. Random intercepts and slopes. Exact p in Table 3 one-year row, age and sex adjusted. Unequal
+    scan density remains a limitation.
+  reported_stats:
+    beta: -0.126
+    ci:
+      low: -0.189
+      high: -0.063
+      level: 95
+    p_value: 9.0e-05
+  comparison:
+    type: two_group
+    comparator:
+      label: dermatologic cancer controls
+    adjusted_for:
+    - kind: phenotype
+      label: age
+      id: EFO:0000246
+    - label: sex
+  claim_id: PMC13605397.c33
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: pancreatic volume
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: subsequent PDAC
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4C
+    quote: (C) Fixed-effect estimates with 95% confidence intervals from the linear mixed-effects model (REML estimation);
+      red indicates intervals excluding zero.
+  notes: REML fixed effect on volume in mL. Baseline age per year, time per month in reference group, group contrast at time
+    zero. Significance per panel interval coding.
+  reported_stats:
+    beta: -6.52
+    ci:
+      low: -12.9
+      high: -0.167
+      level: 95
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: dermatologic cancer controls
+    adjusted_for:
+    - kind: phenotype
+      label: age
+      id: EFO:0000246
+    - label: sex
+    - label: time from first CT
+    - label: time by group
+  claim_id: PMC13605397.c34
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: pancreatic volume
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: male sex
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4C
+    quote: (C) Fixed-effect estimates with 95% confidence intervals from the linear mixed-effects model (REML estimation);
+      red indicates intervals excluding zero.
+  notes: REML fixed effect on volume in mL. Baseline age per year, time per month in reference group, group contrast at time
+    zero. Significance per panel interval coding.
+  reported_stats:
+    beta: 9.77
+    ci:
+      low: 3.84
+      high: 15.7
+      level: 95
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: female sex
+    adjusted_for:
+    - kind: phenotype
+      label: age
+      id: EFO:0000246
+    - label: group
+    - label: time from first CT
+    - label: time by group
+  claim_id: PMC13605397.c35
+  context_id: c1
+- subject:
+    kind: phenotype
+    label: age
+    id: EFO:0000246
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: pancreatic volume
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4C
+    quote: (C) Fixed-effect estimates with 95% confidence intervals from the linear mixed-effects model (REML estimation);
+      red indicates intervals excluding zero.
+  notes: REML fixed effect on volume in mL. Baseline age per year, time per month in reference group, group contrast at time
+    zero. Significance per panel interval coding.
+  reported_stats:
+    beta: -0.423
+    ci:
+      low: -0.687
+      high: -0.158
+      level: 95
+    read_from_figure: true
+  comparison:
+    type: continuous
+    adjusted_for:
+    - label: sex
+    - label: group
+    - label: time from first CT
+    - label: time by group
+  claim_id: PMC13605397.c36
+  context_id: c1
+- subject:
+    kind: exposure
+    label: months since initial CT
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: pancreatic volume
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4C
+    quote: (C) Fixed-effect estimates with 95% confidence intervals from the linear mixed-effects model (REML estimation);
+      red indicates intervals excluding zero.
+  notes: REML fixed effect on volume in mL. Baseline age per year, time per month in reference group, group contrast at time
+    zero. Significance per panel interval coding.
+  reported_stats:
+    beta: -0.00317
+    ci:
+      low: -0.0332
+      high: 0.0269
+      level: 95
+    read_from_figure: true
+  comparison:
+    type: continuous
+    adjusted_for:
+    - kind: phenotype
+      label: age
+      id: EFO:0000246
+    - label: sex
+    - label: group
+    - label: time by group
+  claim_id: PMC13605397.c37
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: bootstrap mixed model pancreatic volume slope
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: subsequent PDAC
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4D
+    quote: A patient-level cluster bootstrap (1000 replicates) yielded a closely concordant estimate (mean −0.130; 95% CI
+      −0.212 to −0.061), with 100% of replicates negative, supporting the numerical stability of this result (Figure 4D).
+  notes: Patient cluster bootstrap interaction mean, mL/month. All replicates negative, interval excludes zero.
+  reported_stats:
+    beta: -0.13
+    ci:
+      low: -0.212
+      high: -0.061
+      level: 95
+    replicates: 1000
+  comparison:
+    type: two_group
+    comparator:
+      label: dermatologic cancer controls
+    adjusted_for:
+    - kind: phenotype
+      label: age
+      id: EFO:0000246
+    - label: sex
+  claim_id: PMC13605397.c38
+  context_id: c1
+- subject:
+    kind: exposure
+    label: linear time by group interaction
+  predicate: associated_with
+  object:
+    kind: measured_outcome
+    label: pancreatic volume
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: text
+  locator:
+    section: Results
+    quote: The time × group interaction remained highly significant (p = 0.00001), and an additional quadratic time × group
+      term was also significant (p = 0.0043), suggesting some curvature in the trajectory of PV decline that is not fully
+      captured by a linear approximation; this is noted as a limitation in Section 4, though it does not change the overall
+      conclusion of accelerated decline in PDAC.
+  notes: Extended mixed model suggests curvature. Shape and explanation of apparent late volume rise unresolved.
+  reported_stats:
+    p_value: 1.0e-05
+  comparison:
+    type: continuous
+    adjusted_for:
+    - kind: phenotype
+      label: age
+      id: EFO:0000246
+    - label: sex
+  claim_id: PMC13605397.c39
+  context_id: c1
+- subject:
+    kind: exposure
+    label: quadratic time by group interaction
+  predicate: associated_with
+  object:
+    kind: measured_outcome
+    label: pancreatic volume
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: text
+  locator:
+    section: Results
+    quote: The time × group interaction remained highly significant (p = 0.00001), and an additional quadratic time × group
+      term was also significant (p = 0.0043), suggesting some curvature in the trajectory of PV decline that is not fully
+      captured by a linear approximation; this is noted as a limitation in Section 4, though it does not change the overall
+      conclusion of accelerated decline in PDAC.
+  notes: Extended mixed model suggests curvature. Shape and explanation of apparent late volume rise unresolved.
+  reported_stats:
+    p_value: 0.0043
+  comparison:
+    type: continuous
+    adjusted_for:
+    - kind: phenotype
+      label: age
+      id: EFO:0000246
+    - label: sex
+  claim_id: PMC13605397.c40
+  context_id: c1
+- subject:
+    kind: exposure
+    label: subsequent PDAC
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: pancreatic volume case mean slope (no truncation)
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3, Figure 5A
+    quote: None (0 days) Subject-specific slope 40 mean = +0.051 0.887
+  notes: 40 PDAC cases versus 61 controls, mL/month, no truncation. Figure 5C illustrates an apparent increase near diagnosis
+    in one case. No multiplicity adjustment.
+  reported_stats:
+    estimate: 0.051
+    p_value: 0.887
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: dermatologic cancer controls
+  claim_id: PMC13605397.c41
+  context_id: c1
+- subject:
+    kind: exposure
+    label: subsequent PDAC
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: pancreatic volume mixed model time by group (no truncation)
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3, Figure 5B
+    quote: None (0 days) Linear mixed-effects model 40 β (time × group) = +0.019 0.553
+  notes: 40 PDAC cases versus 61 controls, mL/month, no truncation. Figure 5C illustrates an apparent increase near diagnosis
+    in one case. No multiplicity adjustment.
+  reported_stats:
+    estimate: 0.019
+    p_value: 0.553
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: dermatologic cancer controls
+    adjusted_for:
+    - kind: phenotype
+      label: age
+      id: EFO:0000246
+    - label: sex
+  claim_id: PMC13605397.c42
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: pancreatic volume case mean slope (6 months)
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: subsequent PDAC
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3, Figure 5A
+    quote: 6 months Subject-specific slope 40 mean = −0.205 <0.0001
+  notes: 40 PDAC cases versus 61 controls, mL/month, 6 months. Figure 5C illustrates an apparent increase near diagnosis in
+    one case. No multiplicity adjustment.
+  reported_stats:
+    estimate: -0.205
+    p_value:
+      value: 0.0001
+      relation: below
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: dermatologic cancer controls
+  claim_id: PMC13605397.c43
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: pancreatic volume mixed model time by group (6 months)
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: subsequent PDAC
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3, Figure 5B
+    quote: 6 months Linear mixed-effects model 40 β (time × group) = −0.093 0.00046
+  notes: 40 PDAC cases versus 61 controls, mL/month, 6 months. Figure 5C illustrates an apparent increase near diagnosis in
+    one case. No multiplicity adjustment.
+  reported_stats:
+    estimate: -0.093
+    p_value: 0.00046
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: dermatologic cancer controls
+    adjusted_for:
+    - kind: phenotype
+      label: age
+      id: EFO:0000246
+    - label: sex
+  claim_id: PMC13605397.c44
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: pancreatic volume case mean slope (2 years)
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: subsequent PDAC
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3, Figure 5A
+    quote: 2 years Subject-specific slope 37 mean = −0.186 0.0002
+  notes: 37 PDAC cases versus 61 controls, mL/month, 2 years. Figure 5C illustrates an apparent increase near diagnosis in
+    one case. No multiplicity adjustment.
+  reported_stats:
+    estimate: -0.186
+    p_value: 0.0002
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: dermatologic cancer controls
+  claim_id: PMC13605397.c45
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: pancreatic volume mixed model time by group (2 years)
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: subsequent PDAC
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3, Figure 5B
+    quote: 2 years Linear mixed-effects model 37 β (time × group) = −0.100 0.00043
+  notes: 37 PDAC cases versus 61 controls, mL/month, 2 years. Figure 5C illustrates an apparent increase near diagnosis in
+    one case. No multiplicity adjustment.
+  reported_stats:
+    estimate: -0.1
+    p_value: 0.00043
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: dermatologic cancer controls
+    adjusted_for:
+    - kind: phenotype
+      label: age
+      id: EFO:0000246
+    - label: sex
+  claim_id: PMC13605397.c46
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: pancreatic volume case mean slope (3 years)
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: subsequent PDAC
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3, Figure 5A
+    quote: 3 years Subject-specific slope 34 mean = −0.268 <0.0001
+  notes: 34 PDAC cases versus 61 controls, mL/month, 3 years. Figure 5C illustrates an apparent increase near diagnosis in
+    one case. No multiplicity adjustment.
+  reported_stats:
+    estimate: -0.268
+    p_value:
+      value: 0.0001
+      relation: below
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: dermatologic cancer controls
+  claim_id: PMC13605397.c47
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: pancreatic volume mixed model time by group (3 years)
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: subsequent PDAC
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3, Figure 5B
+    quote: 3 years Linear mixed-effects model 34 β (time × group) = −0.120 0.00013
+  notes: 34 PDAC cases versus 61 controls, mL/month, 3 years. Figure 5C illustrates an apparent increase near diagnosis in
+    one case. No multiplicity adjustment.
+  reported_stats:
+    estimate: -0.12
+    p_value: 0.00013
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: dermatologic cancer controls
+    adjusted_for:
+    - kind: phenotype
+      label: age
+      id: EFO:0000246
+    - label: sex
+  claim_id: PMC13605397.c48
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: pancreatic volume slope
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: subsequent PDAC
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: text
+  locator:
+    section: Results
+    quote: Conversely, when a comparable 12-month truncation was applied to the control group, the control trajectory remained
+      essentially flat (mean +0.016 mL/month) and the group difference persisted (PDAC −0.212 vs. control +0.016 mL/month;
+      Mann-Whitney p = 9.6 × 10−6); applying the truncation symmetrically to both groups yielded the same conclusion (PDAC
+      −0.201 vs.
+  notes: mL/month, 12 months removed from controls with primary case window.
+  reported_stats:
+    case_mean: -0.212
+    control_mean: 0.016
+    p_value: 9.6e-06
+  comparison:
+    type: two_group
+    comparator:
+      label: controls truncated by 12 months
+  claim_id: PMC13605397.c49
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: pancreatic volume slope
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: subsequent PDAC
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: text
+  locator:
+    section: Results
+    quote: control +0.016 mL/month; Mann-Whitney p = 9.6 × 10−6); applying the truncation symmetrically to both groups yielded
+      the same conclusion (PDAC −0.201 vs. control +0.016 mL/month; p = 5.8 × 10−4), indicating that the accelerated pre-diagnostic
+      PV loss in PDAC is not an artifact of the asymmetric truncation.
+  notes: mL/month, symmetric truncation variant.
+  reported_stats:
+    case_mean: -0.201
+    control_mean: 0.016
+    p_value: 0.00058
+  comparison:
+    type: two_group
+    comparator:
+      label: controls truncated by 12 months
+  claim_id: PMC13605397.c50
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: pancreatic volume slope
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: head PDAC
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure S4A
+    quote: 'The mean PV change coefficient was significantly lower in patients with head PDAC (mean PV change coefficient
+      ± SD: −0.2696 ± 0.400) and body-tail PDAC (−0.1646 ± 0.231) compared with that in control patients (−0.0068 ± 0.118,
+      p < 0.0001 and p = 0.001, respectively).'
+  notes: Mean mL/month for 18 cases against 61 controls. Exploratory comparison.
+  reported_stats:
+    case_mean: -0.2696
+    control_mean: -0.0068
+    p_value:
+      value: 0.0001
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: dermatologic cancer controls
+  claim_id: PMC13605397.c51
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: pancreatic volume slope
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: body-tail PDAC
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure S4A
+    quote: 'The mean PV change coefficient was significantly lower in patients with head PDAC (mean PV change coefficient
+      ± SD: −0.2696 ± 0.400) and body-tail PDAC (−0.1646 ± 0.231) compared with that in control patients (−0.0068 ± 0.118,
+      p < 0.0001 and p = 0.001, respectively).'
+  notes: Mean mL/month for 22 cases against 61 controls. Exploratory comparison.
+  reported_stats:
+    case_mean: -0.1646
+    control_mean: -0.0068
+    p_value: 0.001
+  comparison:
+    type: two_group
+    comparator:
+      label: dermatologic cancer controls
+  claim_id: PMC13605397.c52
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: pancreatic volume slope
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: head PDAC
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure S4B
+    quote: In the matched groups, the head PDAC subgroup showed a significantly lower PV change coefficient (−0.1664 ± 0.215)
+      compared with the control group (−0.0205 ± 0.122, p = 0.011).
+  notes: Mean mL/month for 14 cases against 35 matched controls. Exploratory comparison.
+  reported_stats:
+    case_mean: -0.1664
+    control_mean: -0.0205
+    p_value: 0.011
+  comparison:
+    type: two_group
+    comparator:
+      label: dermatologic cancer controls
+    adjusted_for:
+    - kind: phenotype
+      label: age
+      id: EFO:0000246
+    - label: sex
+  claim_id: PMC13605397.c53
+  context_id: c1
+- subject:
+    kind: exposure
+    label: body-tail PDAC
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: pancreatic volume slope
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure S4B
+    quote: Similarly, the body-tail subgroup showed a lower value (−0.1589 ± 0.2347), but the difference was not statistically
+      significant (p = 0.087) (Supplementary Figure S4B).
+  notes: Mean mL/month for 21 cases against 35 matched controls. Exploratory comparison.
+  reported_stats:
+    case_mean: -0.1589
+    control_mean: -0.0205
+    p_value: 0.087
+  comparison:
+    type: two_group
+    comparator:
+      label: dermatologic cancer controls
+    adjusted_for:
+    - kind: phenotype
+      label: age
+      id: EFO:0000246
+    - label: sex
+  claim_id: PMC13605397.c54
+  context_id: c1
+- subject:
+    kind: exposure
+    label: head PDAC
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: pancreatic volume slope
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure S4A
+    quote: No significant difference was observed between the two cancer sites (p = 0.348) (Supplementary Figure S4A).
+  notes: 18 head and 22 body-tail cases. Matched subset also nonsignificant (14 versus 21, p=.649 in S4B).
+  reported_stats:
+    p_value: 0.348
+  comparison:
+    type: two_group
+    comparator:
+      label: body-tail PDAC
+  claim_id: PMC13605397.c55
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: pancreatic volume
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: male controls
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure S5
+    quote: Males exhibited larger PV than did females among control patients (89.0 ± 19.2 vs. 74.7 ± 15.3 mL, p < 0.001).
+  notes: mL in serial control imaging. Male volumes peaked in the forties and female volumes trended downward from the twenties.
+  reported_stats:
+    male_mean: 89
+    male_sd: 19.2
+    female_mean: 74.7
+    female_sd: 15.3
+    p_value:
+      value: 0.001
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: female controls
+  claim_id: PMC13605397.c56
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: pancreatic volume slope
+  predicate: predicts
+  object:
+    kind: disease
+    label: pancreatic ductal adenocarcinoma
+    id: MONDO:0005184
+  direction: present
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6A
+    quote: Receiver operating characteristic (ROC) analysis yielded an area under the curve (AUC) of 0.734 (95% CI, 0.61-0.84;
+      DeLong test, p = 0.001). Using an exploratory, retrospectively derived discriminative threshold of −0.135 (Youden index),
+      sensitivity was 55.0% and specificity was 88.5%, corresponding to a positive likelihood ratio of 4.79 and a negative
+      likelihood ratio of 0.51. This threshold requires prospective validation and is not intended as a clinically actionable
+      cutoff at this stage. Bootstrap assessment of cutoff stability (2000 replicates) yielded modestly attenuated but consistent
+      performance (sensitivity 51.3%, specificity 86.5%) in this cohort.
+  notes: Youden cutoff in mL/month selected in these 101 patients. Bootstrap sensitivity 51.3% and specificity 86.5%. Exploratory
+    enrichment only, no external validation.
+  reported_stats:
+    auc: 0.734
+    ci:
+      low: 0.61
+      high: 0.84
+      level: 95
+    p_value: 0.001
+    threshold: -0.135
+    sensitivity_percent: 55
+    specificity_percent: 88.5
+    lr_positive: 4.79
+    lr_negative: 0.51
+  comparison:
+    type: two_group
+    comparator:
+      label: dermatologic cancer controls
+  claim_id: PMC13605397.c57
+  context_id: c1
+- claim_kind: method_performance
+  method:
+    kind: method
+    label: Clinical logistic model plus pancreatic volume slope
+  task:
+    label: Distinguish PDAC from dermatologic cancer controls
+  metrics:
+  - name: AUC
+    method_value: 0.823
+    higher_is_better: true
+    comparator_value: 0.679
+    p_value: 0.0024
+  - name: bootstrap optimism-corrected AUC
+    method_value: 0.785
+    higher_is_better: true
+    comparator_value: 0.635
+  evaluation_split: authors_own_data
+  comparison_outcome: outperforms
+  significance: significant
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6A–B
+    quote: To evaluate whether the PV change coefficient provides diagnostic information beyond routinely available clinical
+      variables, we compared a basic covariate model (age, sex, DM status, baseline PV; AUC 0.679, bootstrap-corrected 0.635)
+      with a composite model additionally including the PV change coefficient (AUC 0.823, bootstrap-corrected 0.785). The
+      improvement in AUC was statistically significant (ΔAUC = 0.144; DeLong Z = 3.03, p = 0.0024) (Figure 6A), indicating
+      that the PV change coefficient captures information not contained in these basic clinical variables. Because the discriminative
+      threshold (−0.135 mL/month) and the composite AUC (0.823) were derived and evaluated in the same 101-patient cohort,
+      these apparent values are optimistic estimates of performance; the bootstrap optimism-corrected AUCs (0.635 and 0.785)
+      are therefore reported alongside them, and external validation is required before the threshold is used as a diagnostic
+      metric. Exploratory decision curve analysis showed that the composite model provided greater net benefit than the basic
+      covariate model alone across a range of threshold probabilities (Figure 6B); given the artificial prevalence inherent
+      to the case-control design, these results are presented as hypothesis-generating rather than as an estimate of net benefit
+      in a real-world screening population.
+  backed_by:
+  - e1
+  notes: Apparent AUC difference 0.144, DeLong Z=3.03. Decision curve favors composite over a range of thresholds. Artificial
+    prevalence limits transport of net benefit.
+  comparator:
+    kind: method
+    label: age, sex, diabetes and baseline volume logistic model
+  claim_id: PMC13605397.c58
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: mean per-case PanIN-positive slide prevalence
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: rapid loss below −0.135 mL/month
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table S1
+    quote: Among the nine patients who underwent surgical resection (indicated by * in Supplementary Figure S6), those with
+      rapid PV reduction had a significantly higher prevalence of PanIN lesions (89.1% vs. 35.8%, p = 0.0181; Supplementary
+      Table S1, below).
+  notes: Six versus three resected patients. Invasive areas excluded. Same-cohort cutoff, exploratory and unadjusted.
+  reported_stats:
+    rapid_percent: 89.1
+    nonrapid_percent: 35.8
+    p_value: 0.0181
+  comparison:
+    type: two_group
+    comparator:
+      label: nonrapid volume change
+  claim_id: PMC13605397.c59
+  context_id: c2
+- subject:
+    kind: exposure
+    label: clinical stage III–IV PDAC
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: pancreatic volume slope
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: text
+  locator:
+    section: Results
+    quote: To explore whether accelerated PV loss was already detectable in early-stage disease, we stratified the 40 PDAC
+      patients, using the pretreatment clinical UICC stage recorded in Table 1 (distinct from the pathological stage reported
+      for the nine surgically resected cases in Supplementary Table S1; the two need not agree case-by-case, as discussed
+      in Section 4), into early-stage (stage I-II, n = 19) and locally advanced or metastatic (stage III-IV, n = 21) groups.
+      A declining PV trajectory was present in 63.2% of early-stage patients, compared with 90.5% of late-stage patients,
+      and the mean PV change coefficient was numerically more negative in the late-stage group (−0.29 vs. −0.13 mL/month);
+      however, this difference did not reach statistical significance (Mann-Whitney U test, p = 0.19), likely reflecting the
+      limited number of patients within each stage stratum; the analysis was underpowered to establish a formal stage-dependent
+      gradient (Section 4).
+  notes: Mean mL/month in 21 late and 19 early cases. Declining trajectories in 90.5% and 63.2%, respectively. Underpowered
+    for a gradient.
+  reported_stats:
+    late_mean: -0.29
+    early_mean: -0.13
+    p_value: 0.19
+  comparison:
+    type: two_group
+    comparator:
+      label: clinical stage I–II PDAC
+  claim_id: PMC13605397.c60
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: atrophic acinar region clustering
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: focal pancreatic parenchymal atrophy (FPPA)
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7B–C
+    quote: 'Unsupervised clustering separated atrophic (FPPA) from adjacent normal-appearing parenchyma, indicating a transcriptional
+      state distinct to FPPA rather than a uniform continuum with normal tissue: two primary clusters were identified-Cluster
+      A, which consisted exclusively of normal tissues, and Cluster B, which included 75% of the FPPA samples (Figure 7B).
+      Further hierarchical clustering revealed Clusters C (86% normal) and D (entirely FPPA).'
+  notes: All-transcript cluster A was normal. Panel B appears to show six FPPA and two normal regions in cluster B. Selected-transcript
+    cluster D was entirely FPPA.
+  reported_stats:
+    cluster_c_normal_percent: 86
+  claim_id: PMC13605397.c61
+  context_id: c3
+- subject:
+    kind: measured_outcome
+    label: differentially expressed transcripts
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: FPPA versus adjacent parenchyma near high-grade PanIN
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7D
+    quote: 'Despite the small sample size, 27.4-29.0% of the 669 profiled transcripts remained significant after correction
+      in each of the two comparisons (FPPA-high vs. normal-high: 194/669; FPPA-invasive vs. normal-invasive: 183/669; both
+      BY p < 0.05).'
+  notes: Benjamini–Yekutieli (BY) threshold. Three patients per comparison, paired tissues without explicit paired modeling.
+  reported_stats:
+    numerator: 194
+    denominator: 669
+    threshold_p: 0.05
+  claim_id: PMC13605397.c62
+  context_id: c3
+- subject:
+    kind: measured_outcome
+    label: differentially expressed transcripts
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: FPPA versus adjacent parenchyma near invasive PDAC
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7D
+    quote: 'Despite the small sample size, 27.4-29.0% of the 669 profiled transcripts remained significant after correction
+      in each of the two comparisons (FPPA-high vs. normal-high: 194/669; FPPA-invasive vs. normal-invasive: 183/669; both
+      BY p < 0.05).'
+  notes: Benjamini–Yekutieli (BY) threshold. Three patients per comparison, paired tissues without explicit paired modeling.
+  reported_stats:
+    numerator: 183
+    denominator: 669
+    threshold_p: 0.05
+  claim_id: PMC13605397.c63
+  context_id: c3
+- subject:
+    kind: measured_outcome
+    label: transcripts significant and concordant in both FPPA contrasts
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: atrophic versus adjacent normal-appearing acinar regions
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table S3
+    quote: 'To assess whether this reflected a consistent biological signal rather than small-sample noise, we examined the
+      overlap between the two comparisons: 131 genes were significantly and concordantly differentially expressed (BY p <
+      0.05) in both comparisons, including T-cell- and interferon-related transcripts (CD3D, CD3E, CD3G, CD4, LCK, IL2RG,
+      IL7, HLA-A, B2M, OAS1, OAS2, OAS3) and cell-cycle-related transcripts (CDK1, BUB1, TOP2A, TPX2, UBE2C, MKI67, FOXM1),
+      consistent with the pathway-level findings described in Section 3.12. All 131 genes were concordant in direction of
+      fold change between the two comparisons (Supplementary Table S3). The 131 genes significant in both the FPPA-high and
+      FPPA-invasive comparisons were, by construction, concordant in direction of change between the two comparisons; all
+      131 (100%) showed the same sign of log2 fold change in both comparisons (Supplementary Table S3).'
+  notes: Includes T-cell, interferon and cell-cycle transcripts. Same sign in both contrasts. Bulk regional samples cannot
+    identify cellular origin. No direct imaging correlation.
+  reported_stats:
+    numerator: 131
+    denominator: 669
+  claim_id: PMC13605397.c64
+  context_id: c3
+- subject:
+    kind: rna
+    label: ICOS
+    id: ENSG00000163600
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: FPPA adjacent to high-grade PanIN
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table S3
+    quote: Three transcripts reached the Benjamini-Yekutieli-adjusted significance threshold in both comparisons (ICOS, adjusted
+      p = 0.0013 and 0.0016; IL7R, p = 0.0077 and 0.0141; TIGIT, p = 0.0414 and 0.0140, in the FPPA-high and FPPA-invasive
+      comparisons, respectively); GZMA reached significance in the FPPA-high comparison only (p = 0.0143; p = 0.068 in FPPA-invasive),
+      and ESRP1 in the FPPA-invasive comparison only (p = 0.0295; p = 1.0 in FPPA-high); TMPRSS2, INHBA, ESRP2, and FGFR2
+      did not reach significance in either comparison (all p ≥ 0.05), and these six transcripts without concordant significance
+      in both comparisons should therefore be regarded as descriptive features of the clustering rather than as statistically
+      supported differences.
+  notes: BY-adjusted p. Three patients contributing one region of each type. Numerical differences across lesion groups do
+    not establish a progression gradient. Wide uncertainty at large fold changes. No patient-level link between molecular
+    remodeling and CT loss was tested.
+  reported_stats:
+    fold_change: 37.4
+    p_adjust: 0.0013
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: normal-appearing acinar tissue near high-grade PanIN
+  claim_id: PMC13605397.c65
+  context_id: c3
+- subject:
+    kind: rna
+    label: ICOS
+    id: ENSG00000163600
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: FPPA adjacent to small invasive PDAC
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table S3
+    quote: Three transcripts reached the Benjamini-Yekutieli-adjusted significance threshold in both comparisons (ICOS, adjusted
+      p = 0.0013 and 0.0016; IL7R, p = 0.0077 and 0.0141; TIGIT, p = 0.0414 and 0.0140, in the FPPA-high and FPPA-invasive
+      comparisons, respectively); GZMA reached significance in the FPPA-high comparison only (p = 0.0143; p = 0.068 in FPPA-invasive),
+      and ESRP1 in the FPPA-invasive comparison only (p = 0.0295; p = 1.0 in FPPA-high); TMPRSS2, INHBA, ESRP2, and FGFR2
+      did not reach significance in either comparison (all p ≥ 0.05), and these six transcripts without concordant significance
+      in both comparisons should therefore be regarded as descriptive features of the clustering rather than as statistically
+      supported differences.
+  notes: BY-adjusted p. Three patients contributing one region of each type. Numerical differences across lesion groups do
+    not establish a progression gradient. Wide uncertainty at large fold changes. No patient-level link between molecular
+    remodeling and CT loss was tested.
+  reported_stats:
+    fold_change: 46.8
+    p_adjust: 0.0016
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: normal-appearing acinar tissue near small invasive PDAC
+  claim_id: PMC13605397.c66
+  context_id: c3
+- subject:
+    kind: rna
+    label: IL7R
+    id: ENSG00000168685
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: FPPA adjacent to high-grade PanIN
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table S3
+    quote: Three transcripts reached the Benjamini-Yekutieli-adjusted significance threshold in both comparisons (ICOS, adjusted
+      p = 0.0013 and 0.0016; IL7R, p = 0.0077 and 0.0141; TIGIT, p = 0.0414 and 0.0140, in the FPPA-high and FPPA-invasive
+      comparisons, respectively); GZMA reached significance in the FPPA-high comparison only (p = 0.0143; p = 0.068 in FPPA-invasive),
+      and ESRP1 in the FPPA-invasive comparison only (p = 0.0295; p = 1.0 in FPPA-high); TMPRSS2, INHBA, ESRP2, and FGFR2
+      did not reach significance in either comparison (all p ≥ 0.05), and these six transcripts without concordant significance
+      in both comparisons should therefore be regarded as descriptive features of the clustering rather than as statistically
+      supported differences.
+  notes: BY-adjusted p. Three patients contributing one region of each type. Numerical differences across lesion groups do
+    not establish a progression gradient. Wide uncertainty at large fold changes. No patient-level link between molecular
+    remodeling and CT loss was tested.
+  reported_stats:
+    fold_change: 6.41
+    p_adjust: 0.0077
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: normal-appearing acinar tissue near high-grade PanIN
+  claim_id: PMC13605397.c67
+  context_id: c3
+- subject:
+    kind: rna
+    label: IL7R
+    id: ENSG00000168685
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: FPPA adjacent to small invasive PDAC
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table S3
+    quote: Three transcripts reached the Benjamini-Yekutieli-adjusted significance threshold in both comparisons (ICOS, adjusted
+      p = 0.0013 and 0.0016; IL7R, p = 0.0077 and 0.0141; TIGIT, p = 0.0414 and 0.0140, in the FPPA-high and FPPA-invasive
+      comparisons, respectively); GZMA reached significance in the FPPA-high comparison only (p = 0.0143; p = 0.068 in FPPA-invasive),
+      and ESRP1 in the FPPA-invasive comparison only (p = 0.0295; p = 1.0 in FPPA-high); TMPRSS2, INHBA, ESRP2, and FGFR2
+      did not reach significance in either comparison (all p ≥ 0.05), and these six transcripts without concordant significance
+      in both comparisons should therefore be regarded as descriptive features of the clustering rather than as statistically
+      supported differences.
+  notes: BY-adjusted p. Three patients contributing one region of each type. Numerical differences across lesion groups do
+    not establish a progression gradient. Wide uncertainty at large fold changes. No patient-level link between molecular
+    remodeling and CT loss was tested.
+  reported_stats:
+    fold_change: 6.01
+    p_adjust: 0.0141
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: normal-appearing acinar tissue near small invasive PDAC
+  claim_id: PMC13605397.c68
+  context_id: c3
+- subject:
+    kind: rna
+    label: TIGIT
+    id: ENSG00000181847
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: FPPA adjacent to high-grade PanIN
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table S3
+    quote: Three transcripts reached the Benjamini-Yekutieli-adjusted significance threshold in both comparisons (ICOS, adjusted
+      p = 0.0013 and 0.0016; IL7R, p = 0.0077 and 0.0141; TIGIT, p = 0.0414 and 0.0140, in the FPPA-high and FPPA-invasive
+      comparisons, respectively); GZMA reached significance in the FPPA-high comparison only (p = 0.0143; p = 0.068 in FPPA-invasive),
+      and ESRP1 in the FPPA-invasive comparison only (p = 0.0295; p = 1.0 in FPPA-high); TMPRSS2, INHBA, ESRP2, and FGFR2
+      did not reach significance in either comparison (all p ≥ 0.05), and these six transcripts without concordant significance
+      in both comparisons should therefore be regarded as descriptive features of the clustering rather than as statistically
+      supported differences.
+  notes: BY-adjusted p. Three patients contributing one region of each type. Numerical differences across lesion groups do
+    not establish a progression gradient. Wide uncertainty at large fold changes. No patient-level link between molecular
+    remodeling and CT loss was tested.
+  reported_stats:
+    fold_change: 9.12
+    p_adjust: 0.0414
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: normal-appearing acinar tissue near high-grade PanIN
+  claim_id: PMC13605397.c69
+  context_id: c3
+- subject:
+    kind: rna
+    label: TIGIT
+    id: ENSG00000181847
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: FPPA adjacent to small invasive PDAC
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table S3
+    quote: Three transcripts reached the Benjamini-Yekutieli-adjusted significance threshold in both comparisons (ICOS, adjusted
+      p = 0.0013 and 0.0016; IL7R, p = 0.0077 and 0.0141; TIGIT, p = 0.0414 and 0.0140, in the FPPA-high and FPPA-invasive
+      comparisons, respectively); GZMA reached significance in the FPPA-high comparison only (p = 0.0143; p = 0.068 in FPPA-invasive),
+      and ESRP1 in the FPPA-invasive comparison only (p = 0.0295; p = 1.0 in FPPA-high); TMPRSS2, INHBA, ESRP2, and FGFR2
+      did not reach significance in either comparison (all p ≥ 0.05), and these six transcripts without concordant significance
+      in both comparisons should therefore be regarded as descriptive features of the clustering rather than as statistically
+      supported differences.
+  notes: BY-adjusted p. Three patients contributing one region of each type. Numerical differences across lesion groups do
+    not establish a progression gradient. Wide uncertainty at large fold changes. No patient-level link between molecular
+    remodeling and CT loss was tested.
+  reported_stats:
+    fold_change: 14.3
+    p_adjust: 0.014
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: normal-appearing acinar tissue near small invasive PDAC
+  claim_id: PMC13605397.c70
+  context_id: c3
+- subject:
+    kind: rna
+    label: ITGA8
+    id: ENSG00000077943
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: FPPA adjacent to high-grade PanIN
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table S3
+    quote: Differential expression analysis with BY-adjusted p values showed upregulation of adhesion- and EMT-associated
+      transcripts in both comparisons, including ITGA8 (linear fold change 8.36, BY-adjusted p = 0.0009, in the FPPA-high
+      comparison; 6.00, p = 0.0068, in the FPPA-invasive comparison) and ZEB1 (2.83, p = 0.0195, and 3.30, p = 0.0100, respectively),
+      together with immune- and metabolism-related transcripts.
+  notes: BY-adjusted p. Three patients contributing one region of each type. Numerical differences across lesion groups do
+    not establish a progression gradient. Wide uncertainty at large fold changes. No patient-level link between molecular
+    remodeling and CT loss was tested.
+  reported_stats:
+    fold_change: 8.36
+    p_adjust: 0.0009
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: normal-appearing acinar tissue near high-grade PanIN
+  claim_id: PMC13605397.c71
+  context_id: c3
+- subject:
+    kind: rna
+    label: ITGA8
+    id: ENSG00000077943
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: FPPA adjacent to small invasive PDAC
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table S3
+    quote: Differential expression analysis with BY-adjusted p values showed upregulation of adhesion- and EMT-associated
+      transcripts in both comparisons, including ITGA8 (linear fold change 8.36, BY-adjusted p = 0.0009, in the FPPA-high
+      comparison; 6.00, p = 0.0068, in the FPPA-invasive comparison) and ZEB1 (2.83, p = 0.0195, and 3.30, p = 0.0100, respectively),
+      together with immune- and metabolism-related transcripts.
+  notes: BY-adjusted p. Three patients contributing one region of each type. Numerical differences across lesion groups do
+    not establish a progression gradient. Wide uncertainty at large fold changes. No patient-level link between molecular
+    remodeling and CT loss was tested.
+  reported_stats:
+    fold_change: 6
+    p_adjust: 0.0068
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: normal-appearing acinar tissue near small invasive PDAC
+  claim_id: PMC13605397.c72
+  context_id: c3
+- subject:
+    kind: rna
+    label: ZEB1
+    id: ENSG00000148516
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: FPPA adjacent to high-grade PanIN
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table S3
+    quote: Differential expression analysis with BY-adjusted p values showed upregulation of adhesion- and EMT-associated
+      transcripts in both comparisons, including ITGA8 (linear fold change 8.36, BY-adjusted p = 0.0009, in the FPPA-high
+      comparison; 6.00, p = 0.0068, in the FPPA-invasive comparison) and ZEB1 (2.83, p = 0.0195, and 3.30, p = 0.0100, respectively),
+      together with immune- and metabolism-related transcripts.
+  notes: BY-adjusted p. Three patients contributing one region of each type. Numerical differences across lesion groups do
+    not establish a progression gradient. Wide uncertainty at large fold changes. No patient-level link between molecular
+    remodeling and CT loss was tested.
+  reported_stats:
+    fold_change: 2.83
+    p_adjust: 0.0195
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: normal-appearing acinar tissue near high-grade PanIN
+  claim_id: PMC13605397.c73
+  context_id: c3
+- subject:
+    kind: rna
+    label: ZEB1
+    id: ENSG00000148516
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: FPPA adjacent to small invasive PDAC
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table S3
+    quote: Differential expression analysis with BY-adjusted p values showed upregulation of adhesion- and EMT-associated
+      transcripts in both comparisons, including ITGA8 (linear fold change 8.36, BY-adjusted p = 0.0009, in the FPPA-high
+      comparison; 6.00, p = 0.0068, in the FPPA-invasive comparison) and ZEB1 (2.83, p = 0.0195, and 3.30, p = 0.0100, respectively),
+      together with immune- and metabolism-related transcripts.
+  notes: BY-adjusted p. Three patients contributing one region of each type. Numerical differences across lesion groups do
+    not establish a progression gradient. Wide uncertainty at large fold changes. No patient-level link between molecular
+    remodeling and CT loss was tested.
+  reported_stats:
+    fold_change: 3.3
+    p_adjust: 0.01
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: normal-appearing acinar tissue near small invasive PDAC
+  claim_id: PMC13605397.c74
+  context_id: c3
+- subject:
+    kind: rna
+    label: KRT17
+    id: ENSG00000128422
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: FPPA adjacent to high-grade PanIN
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table S3
+    quote: Fold changes for KRT17 were higher in the FPPA-invasive than the FPPA-high comparison (91.0, 95% CI 19.5-424.0
+      vs. 52.3, 95% CI 11.2-244.0), consistent with greater epithelial-marker induction in the invasion-adjacent lesion group.
+  notes: BY-adjusted p. Three patients contributing one region of each type. Numerical differences across lesion groups do
+    not establish a progression gradient. Wide uncertainty at large fold changes. No patient-level link between molecular
+    remodeling and CT loss was tested.
+  reported_stats:
+    fold_change: 52.3
+    p_adjust: 0.0035
+    read_from_figure: true
+    ci:
+      low: 11.2
+      high: 244
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: normal-appearing acinar tissue near high-grade PanIN
+  claim_id: PMC13605397.c75
+  context_id: c3
+- subject:
+    kind: rna
+    label: KRT17
+    id: ENSG00000128422
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: FPPA adjacent to small invasive PDAC
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table S3
+    quote: Fold changes for KRT17 were higher in the FPPA-invasive than the FPPA-high comparison (91.0, 95% CI 19.5-424.0
+      vs. 52.3, 95% CI 11.2-244.0), consistent with greater epithelial-marker induction in the invasion-adjacent lesion group.
+  notes: BY-adjusted p. Three patients contributing one region of each type. Numerical differences across lesion groups do
+    not establish a progression gradient. Wide uncertainty at large fold changes. No patient-level link between molecular
+    remodeling and CT loss was tested.
+  reported_stats:
+    fold_change: 91
+    p_adjust: 0.0022
+    read_from_figure: true
+    ci:
+      low: 19.5
+      high: 424
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: normal-appearing acinar tissue near small invasive PDAC
+  claim_id: PMC13605397.c76
+  context_id: c3
+- subject:
+    kind: rna
+    label: SERPINB5
+    id: ENSG00000206075
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: FPPA adjacent to high-grade PanIN
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table S3
+    quote: Transcripts with the largest fold changes showed correspondingly wide confidence intervals; for example, SERPINB5
+      in the FPPA-high comparison had a linear fold change of 577 with a 95% CI of 116-2860.
+  notes: BY-adjusted p. Three patients contributing one region of each type. Numerical differences across lesion groups do
+    not establish a progression gradient. Wide uncertainty at large fold changes. No patient-level link between molecular
+    remodeling and CT loss was tested.
+  reported_stats:
+    fold_change: 577
+    p_adjust: 0.0001
+    read_from_figure: true
+    ci:
+      low: 116
+      high: 2860
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: normal-appearing acinar tissue near high-grade PanIN
+  claim_id: PMC13605397.c77
+  context_id: c3
+- subject:
+    kind: rna
+    label: SERPINB5
+    id: ENSG00000206075
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: FPPA adjacent to small invasive PDAC
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table S3
+    quote: Transcripts with the largest fold changes showed correspondingly wide confidence intervals; for example, SERPINB5
+      in the FPPA-high comparison had a linear fold change of 577 with a 95% CI of 116-2860.
+  notes: BY-adjusted p. Three patients contributing one region of each type. Numerical differences across lesion groups do
+    not establish a progression gradient. Wide uncertainty at large fold changes. No patient-level link between molecular
+    remodeling and CT loss was tested.
+  reported_stats:
+    fold_change: 73.7
+    p_adjust: 0.0041
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: normal-appearing acinar tissue near small invasive PDAC
+  claim_id: PMC13605397.c78
+  context_id: c3
+- subject:
+    kind: rna
+    label: OAS1
+    id: ENSG00000089127
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: FPPA adjacent to high-grade PanIN
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table S3
+    quote: 'Among the 131 transcripts significantly and concordantly altered in both the FPPA-high and FPPA-invasive comparisons
+      (Section 3.11, Supplementary Table S3), six transcripts encoding components of the type I interferon response and MHC
+      class I antigen-presentation machinery showed a consistently larger fold change in the FPPA-invasive than the FPPA-high
+      comparison: OAS1 (linear fold change 8.43 vs. 11.3), OAS2 (7.69 vs.'
+  notes: BY-adjusted p. Three patients contributing one region of each type. Numerical differences across lesion groups do
+    not establish a progression gradient. Wide uncertainty at large fold changes. No patient-level link between molecular
+    remodeling and CT loss was tested.
+  reported_stats:
+    fold_change: 8.43
+    p_adjust:
+      value: 0.0001
+      relation: below
+    read_from_figure: true
+    ci:
+      low: 5.27
+      high: 13.5
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: normal-appearing acinar tissue near high-grade PanIN
+  claim_id: PMC13605397.c79
+  context_id: c3
+- subject:
+    kind: rna
+    label: OAS1
+    id: ENSG00000089127
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: FPPA adjacent to small invasive PDAC
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table S3
+    quote: 'Among the 131 transcripts significantly and concordantly altered in both the FPPA-high and FPPA-invasive comparisons
+      (Section 3.11, Supplementary Table S3), six transcripts encoding components of the type I interferon response and MHC
+      class I antigen-presentation machinery showed a consistently larger fold change in the FPPA-invasive than the FPPA-high
+      comparison: OAS1 (linear fold change 8.43 vs. 11.3), OAS2 (7.69 vs.'
+  notes: BY-adjusted p. Three patients contributing one region of each type. Numerical differences across lesion groups do
+    not establish a progression gradient. Wide uncertainty at large fold changes. No patient-level link between molecular
+    remodeling and CT loss was tested.
+  reported_stats:
+    fold_change: 11.3
+    p_adjust:
+      value: 0.0001
+      relation: below
+    read_from_figure: true
+    ci:
+      low: 7.04
+      high: 18
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: normal-appearing acinar tissue near small invasive PDAC
+  claim_id: PMC13605397.c80
+  context_id: c3
+- subject:
+    kind: rna
+    label: OAS2
+    id: ENSG00000111335
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: FPPA adjacent to high-grade PanIN
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table S3
+    quote: 11.3), OAS2 (7.69 vs. 10.5), OAS3 (5.76 vs.
+  notes: BY-adjusted p. Three patients contributing one region of each type. Numerical differences across lesion groups do
+    not establish a progression gradient. Wide uncertainty at large fold changes. No patient-level link between molecular
+    remodeling and CT loss was tested.
+  reported_stats:
+    fold_change: 7.69
+    p_adjust: 0.0005
+    read_from_figure: true
+    ci:
+      low: 4.08
+      high: 14.5
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: normal-appearing acinar tissue near high-grade PanIN
+  claim_id: PMC13605397.c81
+  context_id: c3
+- subject:
+    kind: rna
+    label: OAS2
+    id: ENSG00000111335
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: FPPA adjacent to small invasive PDAC
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table S3
+    quote: 11.3), OAS2 (7.69 vs. 10.5), OAS3 (5.76 vs.
+  notes: BY-adjusted p. Three patients contributing one region of each type. Numerical differences across lesion groups do
+    not establish a progression gradient. Wide uncertainty at large fold changes. No patient-level link between molecular
+    remodeling and CT loss was tested.
+  reported_stats:
+    fold_change: 10.5
+    p_adjust: 0.0003
+    read_from_figure: true
+    ci:
+      low: 5.57
+      high: 19.8
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: normal-appearing acinar tissue near small invasive PDAC
+  claim_id: PMC13605397.c82
+  context_id: c3
+- subject:
+    kind: rna
+    label: OAS3
+    id: ENSG00000111331
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: FPPA adjacent to high-grade PanIN
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table S3
+    quote: 10.5), OAS3 (5.76 vs. 6.65), HLA-A (2.82 vs.
+  notes: BY-adjusted p. Three patients contributing one region of each type. Numerical differences across lesion groups do
+    not establish a progression gradient. Wide uncertainty at large fold changes. No patient-level link between molecular
+    remodeling and CT loss was tested.
+  reported_stats:
+    fold_change: 5.76
+    p_adjust: 0.0001
+    read_from_figure: true
+    ci:
+      low: 3.58
+      high: 9.25
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: normal-appearing acinar tissue near high-grade PanIN
+  claim_id: PMC13605397.c83
+  context_id: c3
+- subject:
+    kind: rna
+    label: OAS3
+    id: ENSG00000111331
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: FPPA adjacent to small invasive PDAC
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table S3
+    quote: 10.5), OAS3 (5.76 vs. 6.65), HLA-A (2.82 vs.
+  notes: BY-adjusted p. Three patients contributing one region of each type. Numerical differences across lesion groups do
+    not establish a progression gradient. Wide uncertainty at large fold changes. No patient-level link between molecular
+    remodeling and CT loss was tested.
+  reported_stats:
+    fold_change: 6.65
+    p_adjust: 0.0002
+    read_from_figure: true
+    ci:
+      low: 4.14
+      high: 10.7
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: normal-appearing acinar tissue near small invasive PDAC
+  claim_id: PMC13605397.c84
+  context_id: c3
+- subject:
+    kind: rna
+    label: HLA-A
+    id: ENSG00000206503
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: FPPA adjacent to high-grade PanIN
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table S3
+    quote: 6.65), HLA-A (2.82 vs. 4.81), B2M (2.19 vs.
+  notes: BY-adjusted p. Three patients contributing one region of each type. Numerical differences across lesion groups do
+    not establish a progression gradient. Wide uncertainty at large fold changes. No patient-level link between molecular
+    remodeling and CT loss was tested.
+  reported_stats:
+    fold_change: 2.82
+    p_adjust: 0.0009
+    read_from_figure: true
+    ci:
+      low: 2
+      high: 3.96
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: normal-appearing acinar tissue near high-grade PanIN
+  claim_id: PMC13605397.c85
+  context_id: c3
+- subject:
+    kind: rna
+    label: HLA-A
+    id: ENSG00000206503
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: FPPA adjacent to small invasive PDAC
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table S3
+    quote: 6.65), HLA-A (2.82 vs. 4.81), B2M (2.19 vs.
+  notes: BY-adjusted p. Three patients contributing one region of each type. Numerical differences across lesion groups do
+    not establish a progression gradient. Wide uncertainty at large fold changes. No patient-level link between molecular
+    remodeling and CT loss was tested.
+  reported_stats:
+    fold_change: 4.81
+    p_adjust: 0.0001
+    read_from_figure: true
+    ci:
+      low: 3.42
+      high: 6.76
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: normal-appearing acinar tissue near small invasive PDAC
+  claim_id: PMC13605397.c86
+  context_id: c3
+- subject:
+    kind: rna
+    label: B2M
+    id: ENSG00000166710
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: FPPA adjacent to high-grade PanIN
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table S3
+    quote: 4.81), B2M (2.19 vs. 3.04), and IL7 (5.56 vs.
+  notes: BY-adjusted p. Three patients contributing one region of each type. Numerical differences across lesion groups do
+    not establish a progression gradient. Wide uncertainty at large fold changes. No patient-level link between molecular
+    remodeling and CT loss was tested.
+  reported_stats:
+    fold_change: 2.19
+    p_adjust: 0.0185
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: normal-appearing acinar tissue near high-grade PanIN
+  claim_id: PMC13605397.c87
+  context_id: c3
+- subject:
+    kind: rna
+    label: B2M
+    id: ENSG00000166710
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: FPPA adjacent to small invasive PDAC
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table S3
+    quote: 4.81), B2M (2.19 vs. 3.04), and IL7 (5.56 vs.
+  notes: BY-adjusted p. Three patients contributing one region of each type. Numerical differences across lesion groups do
+    not establish a progression gradient. Wide uncertainty at large fold changes. No patient-level link between molecular
+    remodeling and CT loss was tested.
+  reported_stats:
+    fold_change: 3.04
+    p_adjust: 0.0019
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: normal-appearing acinar tissue near small invasive PDAC
+  claim_id: PMC13605397.c88
+  context_id: c3
+- subject:
+    kind: rna
+    label: IL7
+    id: ENSG00000104432
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: FPPA adjacent to high-grade PanIN
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table S3
+    quote: 3.04), and IL7 (5.56 vs. 5.74); all remained Benjamini-Yekutieli-adjusted significant (p < 0.05) in both comparisons
+      (Supplementary Table S3).
+  notes: BY-adjusted p. Three patients contributing one region of each type. Numerical differences across lesion groups do
+    not establish a progression gradient. Wide uncertainty at large fold changes. No patient-level link between molecular
+    remodeling and CT loss was tested.
+  reported_stats:
+    fold_change: 5.56
+    p_adjust: 0.0022
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: normal-appearing acinar tissue near high-grade PanIN
+  claim_id: PMC13605397.c89
+  context_id: c3
+- subject:
+    kind: rna
+    label: IL7
+    id: ENSG00000104432
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: FPPA adjacent to small invasive PDAC
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table S3
+    quote: 3.04), and IL7 (5.56 vs. 5.74); all remained Benjamini-Yekutieli-adjusted significant (p < 0.05) in both comparisons
+      (Supplementary Table S3).
+  notes: BY-adjusted p. Three patients contributing one region of each type. Numerical differences across lesion groups do
+    not establish a progression gradient. Wide uncertainty at large fold changes. No patient-level link between molecular
+    remodeling and CT loss was tested.
+  reported_stats:
+    fold_change: 5.74
+    p_adjust: 0.0032
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: normal-appearing acinar tissue near small invasive PDAC
+  claim_id: PMC13605397.c90
+  context_id: c3
+- subject:
+    kind: rna
+    label: GZMA
+    id: ENSG00000145649
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: FPPA adjacent to high-grade PanIN
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: text
+  locator:
+    section: Results
+    quote: Cluster D exhibited increased expression of immune-related transcripts-GZMA (granzyme A), ICOS, IL7R, and TIGIT-and
+      of the EMT-associated transcript INHBA, together with reduced expression of the epithelial markers ESRP1, ESRP2, FGFR2,
+      and TMPRSS2 (Figure 7C). The direction of change for all nine transcripts was concordant with the formal differential
+      expression analysis in both the FPPA-high and FPPA-invasive comparisons. Three transcripts reached the Benjamini-Yekutieli-adjusted
+      significance threshold in both comparisons (ICOS, adjusted p = 0.0013 and 0.0016; IL7R, p = 0.0077 and 0.0141; TIGIT,
+      p = 0.0414 and 0.0140, in the FPPA-high and FPPA-invasive comparisons, respectively); GZMA reached significance in the
+      FPPA-high comparison only (p = 0.0143; p = 0.068 in FPPA-invasive), and ESRP1 in the FPPA-invasive comparison only (p
+      = 0.0295; p = 1.0 in FPPA-high); TMPRSS2, INHBA, ESRP2, and FGFR2 did not reach significance in either comparison (all
+      p ≥ 0.05), and these six transcripts without concordant significance in both comparisons should therefore be regarded
+      as descriptive features of the clustering rather than as statistically supported differences.
+  notes: Cluster D showed a descriptive increase. Formal comparison uses BY adjustment with three regions per arm.
+  reported_stats:
+    p_adjust: 0.0143
+  comparison:
+    type: two_group
+    comparator:
+      label: normal-appearing acinar tissue near high-grade PanIN
+  claim_id: PMC13605397.c91
+  context_id: c3
+- subject:
+    kind: exposure
+    label: FPPA adjacent to small invasive PDAC
+  predicate: not_associated_with
+  object:
+    kind: rna
+    label: GZMA
+    id: ENSG00000145649
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: text
+  locator:
+    section: Results
+    quote: Cluster D exhibited increased expression of immune-related transcripts-GZMA (granzyme A), ICOS, IL7R, and TIGIT-and
+      of the EMT-associated transcript INHBA, together with reduced expression of the epithelial markers ESRP1, ESRP2, FGFR2,
+      and TMPRSS2 (Figure 7C). The direction of change for all nine transcripts was concordant with the formal differential
+      expression analysis in both the FPPA-high and FPPA-invasive comparisons. Three transcripts reached the Benjamini-Yekutieli-adjusted
+      significance threshold in both comparisons (ICOS, adjusted p = 0.0013 and 0.0016; IL7R, p = 0.0077 and 0.0141; TIGIT,
+      p = 0.0414 and 0.0140, in the FPPA-high and FPPA-invasive comparisons, respectively); GZMA reached significance in the
+      FPPA-high comparison only (p = 0.0143; p = 0.068 in FPPA-invasive), and ESRP1 in the FPPA-invasive comparison only (p
+      = 0.0295; p = 1.0 in FPPA-high); TMPRSS2, INHBA, ESRP2, and FGFR2 did not reach significance in either comparison (all
+      p ≥ 0.05), and these six transcripts without concordant significance in both comparisons should therefore be regarded
+      as descriptive features of the clustering rather than as statistically supported differences.
+  notes: Cluster D showed a descriptive increase. Formal comparison uses BY adjustment with three regions per arm.
+  reported_stats:
+    p_adjust: 0.068
+  comparison:
+    type: two_group
+    comparator:
+      label: normal-appearing acinar tissue near small invasive PDAC
+  claim_id: PMC13605397.c92
+  context_id: c3
+- subject:
+    kind: exposure
+    label: FPPA adjacent to high-grade PanIN
+  predicate: not_associated_with
+  object:
+    kind: rna
+    label: ESRP1
+    id: ENSG00000104413
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: text
+  locator:
+    section: Results
+    quote: Cluster D exhibited increased expression of immune-related transcripts-GZMA (granzyme A), ICOS, IL7R, and TIGIT-and
+      of the EMT-associated transcript INHBA, together with reduced expression of the epithelial markers ESRP1, ESRP2, FGFR2,
+      and TMPRSS2 (Figure 7C). The direction of change for all nine transcripts was concordant with the formal differential
+      expression analysis in both the FPPA-high and FPPA-invasive comparisons. Three transcripts reached the Benjamini-Yekutieli-adjusted
+      significance threshold in both comparisons (ICOS, adjusted p = 0.0013 and 0.0016; IL7R, p = 0.0077 and 0.0141; TIGIT,
+      p = 0.0414 and 0.0140, in the FPPA-high and FPPA-invasive comparisons, respectively); GZMA reached significance in the
+      FPPA-high comparison only (p = 0.0143; p = 0.068 in FPPA-invasive), and ESRP1 in the FPPA-invasive comparison only (p
+      = 0.0295; p = 1.0 in FPPA-high); TMPRSS2, INHBA, ESRP2, and FGFR2 did not reach significance in either comparison (all
+      p ≥ 0.05), and these six transcripts without concordant significance in both comparisons should therefore be regarded
+      as descriptive features of the clustering rather than as statistically supported differences.
+  notes: Cluster D showed a descriptive decrease. Formal comparison uses BY adjustment with three regions per arm.
+  reported_stats:
+    p_adjust: 1
+  comparison:
+    type: two_group
+    comparator:
+      label: normal-appearing acinar tissue near high-grade PanIN
+  claim_id: PMC13605397.c93
+  context_id: c3
+- subject:
+    kind: rna
+    label: ESRP1
+    id: ENSG00000104413
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: FPPA adjacent to small invasive PDAC
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: text
+  locator:
+    section: Results
+    quote: Cluster D exhibited increased expression of immune-related transcripts-GZMA (granzyme A), ICOS, IL7R, and TIGIT-and
+      of the EMT-associated transcript INHBA, together with reduced expression of the epithelial markers ESRP1, ESRP2, FGFR2,
+      and TMPRSS2 (Figure 7C). The direction of change for all nine transcripts was concordant with the formal differential
+      expression analysis in both the FPPA-high and FPPA-invasive comparisons. Three transcripts reached the Benjamini-Yekutieli-adjusted
+      significance threshold in both comparisons (ICOS, adjusted p = 0.0013 and 0.0016; IL7R, p = 0.0077 and 0.0141; TIGIT,
+      p = 0.0414 and 0.0140, in the FPPA-high and FPPA-invasive comparisons, respectively); GZMA reached significance in the
+      FPPA-high comparison only (p = 0.0143; p = 0.068 in FPPA-invasive), and ESRP1 in the FPPA-invasive comparison only (p
+      = 0.0295; p = 1.0 in FPPA-high); TMPRSS2, INHBA, ESRP2, and FGFR2 did not reach significance in either comparison (all
+      p ≥ 0.05), and these six transcripts without concordant significance in both comparisons should therefore be regarded
+      as descriptive features of the clustering rather than as statistically supported differences.
+  notes: Cluster D showed a descriptive decrease. Formal comparison uses BY adjustment with three regions per arm.
+  reported_stats:
+    p_adjust: 0.0295
+  comparison:
+    type: two_group
+    comparator:
+      label: normal-appearing acinar tissue near small invasive PDAC
+  claim_id: PMC13605397.c94
+  context_id: c3
+- subject:
+    kind: exposure
+    label: FPPA adjacent to high-grade PanIN
+  predicate: not_associated_with
+  object:
+    kind: rna
+    label: TMPRSS2
+    id: ENSG00000184012
+  direction: 'null'
+  significance: not_significant
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: text
+  locator:
+    section: Results
+    quote: Cluster D exhibited increased expression of immune-related transcripts-GZMA (granzyme A), ICOS, IL7R, and TIGIT-and
+      of the EMT-associated transcript INHBA, together with reduced expression of the epithelial markers ESRP1, ESRP2, FGFR2,
+      and TMPRSS2 (Figure 7C). The direction of change for all nine transcripts was concordant with the formal differential
+      expression analysis in both the FPPA-high and FPPA-invasive comparisons. Three transcripts reached the Benjamini-Yekutieli-adjusted
+      significance threshold in both comparisons (ICOS, adjusted p = 0.0013 and 0.0016; IL7R, p = 0.0077 and 0.0141; TIGIT,
+      p = 0.0414 and 0.0140, in the FPPA-high and FPPA-invasive comparisons, respectively); GZMA reached significance in the
+      FPPA-high comparison only (p = 0.0143; p = 0.068 in FPPA-invasive), and ESRP1 in the FPPA-invasive comparison only (p
+      = 0.0295; p = 1.0 in FPPA-high); TMPRSS2, INHBA, ESRP2, and FGFR2 did not reach significance in either comparison (all
+      p ≥ 0.05), and these six transcripts without concordant significance in both comparisons should therefore be regarded
+      as descriptive features of the clustering rather than as statistically supported differences.
+  notes: Cluster D showed a descriptive decrease. Formal comparison uses BY adjustment with three regions per arm. Adjusted
+    p ≥ 0.05.
+  comparison:
+    type: two_group
+    comparator:
+      label: normal-appearing acinar tissue near high-grade PanIN
+  claim_id: PMC13605397.c95
+  context_id: c3
+- subject:
+    kind: exposure
+    label: FPPA adjacent to small invasive PDAC
+  predicate: not_associated_with
+  object:
+    kind: rna
+    label: TMPRSS2
+    id: ENSG00000184012
+  direction: 'null'
+  significance: not_significant
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: text
+  locator:
+    section: Results
+    quote: Cluster D exhibited increased expression of immune-related transcripts-GZMA (granzyme A), ICOS, IL7R, and TIGIT-and
+      of the EMT-associated transcript INHBA, together with reduced expression of the epithelial markers ESRP1, ESRP2, FGFR2,
+      and TMPRSS2 (Figure 7C). The direction of change for all nine transcripts was concordant with the formal differential
+      expression analysis in both the FPPA-high and FPPA-invasive comparisons. Three transcripts reached the Benjamini-Yekutieli-adjusted
+      significance threshold in both comparisons (ICOS, adjusted p = 0.0013 and 0.0016; IL7R, p = 0.0077 and 0.0141; TIGIT,
+      p = 0.0414 and 0.0140, in the FPPA-high and FPPA-invasive comparisons, respectively); GZMA reached significance in the
+      FPPA-high comparison only (p = 0.0143; p = 0.068 in FPPA-invasive), and ESRP1 in the FPPA-invasive comparison only (p
+      = 0.0295; p = 1.0 in FPPA-high); TMPRSS2, INHBA, ESRP2, and FGFR2 did not reach significance in either comparison (all
+      p ≥ 0.05), and these six transcripts without concordant significance in both comparisons should therefore be regarded
+      as descriptive features of the clustering rather than as statistically supported differences.
+  notes: Cluster D showed a descriptive decrease. Formal comparison uses BY adjustment with three regions per arm. Adjusted
+    p ≥ 0.05.
+  comparison:
+    type: two_group
+    comparator:
+      label: normal-appearing acinar tissue near small invasive PDAC
+  claim_id: PMC13605397.c96
+  context_id: c3
+- subject:
+    kind: exposure
+    label: FPPA adjacent to high-grade PanIN
+  predicate: not_associated_with
+  object:
+    kind: rna
+    label: INHBA
+    id: ENSG00000122641
+  direction: 'null'
+  significance: not_significant
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: text
+  locator:
+    section: Results
+    quote: Cluster D exhibited increased expression of immune-related transcripts-GZMA (granzyme A), ICOS, IL7R, and TIGIT-and
+      of the EMT-associated transcript INHBA, together with reduced expression of the epithelial markers ESRP1, ESRP2, FGFR2,
+      and TMPRSS2 (Figure 7C). The direction of change for all nine transcripts was concordant with the formal differential
+      expression analysis in both the FPPA-high and FPPA-invasive comparisons. Three transcripts reached the Benjamini-Yekutieli-adjusted
+      significance threshold in both comparisons (ICOS, adjusted p = 0.0013 and 0.0016; IL7R, p = 0.0077 and 0.0141; TIGIT,
+      p = 0.0414 and 0.0140, in the FPPA-high and FPPA-invasive comparisons, respectively); GZMA reached significance in the
+      FPPA-high comparison only (p = 0.0143; p = 0.068 in FPPA-invasive), and ESRP1 in the FPPA-invasive comparison only (p
+      = 0.0295; p = 1.0 in FPPA-high); TMPRSS2, INHBA, ESRP2, and FGFR2 did not reach significance in either comparison (all
+      p ≥ 0.05), and these six transcripts without concordant significance in both comparisons should therefore be regarded
+      as descriptive features of the clustering rather than as statistically supported differences.
+  notes: Cluster D showed a descriptive increase. Formal comparison uses BY adjustment with three regions per arm. Adjusted
+    p ≥ 0.05.
+  comparison:
+    type: two_group
+    comparator:
+      label: normal-appearing acinar tissue near high-grade PanIN
+  claim_id: PMC13605397.c97
+  context_id: c3
+- subject:
+    kind: exposure
+    label: FPPA adjacent to small invasive PDAC
+  predicate: not_associated_with
+  object:
+    kind: rna
+    label: INHBA
+    id: ENSG00000122641
+  direction: 'null'
+  significance: not_significant
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: text
+  locator:
+    section: Results
+    quote: Cluster D exhibited increased expression of immune-related transcripts-GZMA (granzyme A), ICOS, IL7R, and TIGIT-and
+      of the EMT-associated transcript INHBA, together with reduced expression of the epithelial markers ESRP1, ESRP2, FGFR2,
+      and TMPRSS2 (Figure 7C). The direction of change for all nine transcripts was concordant with the formal differential
+      expression analysis in both the FPPA-high and FPPA-invasive comparisons. Three transcripts reached the Benjamini-Yekutieli-adjusted
+      significance threshold in both comparisons (ICOS, adjusted p = 0.0013 and 0.0016; IL7R, p = 0.0077 and 0.0141; TIGIT,
+      p = 0.0414 and 0.0140, in the FPPA-high and FPPA-invasive comparisons, respectively); GZMA reached significance in the
+      FPPA-high comparison only (p = 0.0143; p = 0.068 in FPPA-invasive), and ESRP1 in the FPPA-invasive comparison only (p
+      = 0.0295; p = 1.0 in FPPA-high); TMPRSS2, INHBA, ESRP2, and FGFR2 did not reach significance in either comparison (all
+      p ≥ 0.05), and these six transcripts without concordant significance in both comparisons should therefore be regarded
+      as descriptive features of the clustering rather than as statistically supported differences.
+  notes: Cluster D showed a descriptive increase. Formal comparison uses BY adjustment with three regions per arm. Adjusted
+    p ≥ 0.05.
+  comparison:
+    type: two_group
+    comparator:
+      label: normal-appearing acinar tissue near small invasive PDAC
+  claim_id: PMC13605397.c98
+  context_id: c3
+- subject:
+    kind: exposure
+    label: FPPA adjacent to high-grade PanIN
+  predicate: not_associated_with
+  object:
+    kind: rna
+    label: ESRP2
+    id: ENSG00000103067
+  direction: 'null'
+  significance: not_significant
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: text
+  locator:
+    section: Results
+    quote: Cluster D exhibited increased expression of immune-related transcripts-GZMA (granzyme A), ICOS, IL7R, and TIGIT-and
+      of the EMT-associated transcript INHBA, together with reduced expression of the epithelial markers ESRP1, ESRP2, FGFR2,
+      and TMPRSS2 (Figure 7C). The direction of change for all nine transcripts was concordant with the formal differential
+      expression analysis in both the FPPA-high and FPPA-invasive comparisons. Three transcripts reached the Benjamini-Yekutieli-adjusted
+      significance threshold in both comparisons (ICOS, adjusted p = 0.0013 and 0.0016; IL7R, p = 0.0077 and 0.0141; TIGIT,
+      p = 0.0414 and 0.0140, in the FPPA-high and FPPA-invasive comparisons, respectively); GZMA reached significance in the
+      FPPA-high comparison only (p = 0.0143; p = 0.068 in FPPA-invasive), and ESRP1 in the FPPA-invasive comparison only (p
+      = 0.0295; p = 1.0 in FPPA-high); TMPRSS2, INHBA, ESRP2, and FGFR2 did not reach significance in either comparison (all
+      p ≥ 0.05), and these six transcripts without concordant significance in both comparisons should therefore be regarded
+      as descriptive features of the clustering rather than as statistically supported differences.
+  notes: Cluster D showed a descriptive decrease. Formal comparison uses BY adjustment with three regions per arm. Adjusted
+    p ≥ 0.05.
+  comparison:
+    type: two_group
+    comparator:
+      label: normal-appearing acinar tissue near high-grade PanIN
+  claim_id: PMC13605397.c99
+  context_id: c3
+- subject:
+    kind: exposure
+    label: FPPA adjacent to small invasive PDAC
+  predicate: not_associated_with
+  object:
+    kind: rna
+    label: ESRP2
+    id: ENSG00000103067
+  direction: 'null'
+  significance: not_significant
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: text
+  locator:
+    section: Results
+    quote: Cluster D exhibited increased expression of immune-related transcripts-GZMA (granzyme A), ICOS, IL7R, and TIGIT-and
+      of the EMT-associated transcript INHBA, together with reduced expression of the epithelial markers ESRP1, ESRP2, FGFR2,
+      and TMPRSS2 (Figure 7C). The direction of change for all nine transcripts was concordant with the formal differential
+      expression analysis in both the FPPA-high and FPPA-invasive comparisons. Three transcripts reached the Benjamini-Yekutieli-adjusted
+      significance threshold in both comparisons (ICOS, adjusted p = 0.0013 and 0.0016; IL7R, p = 0.0077 and 0.0141; TIGIT,
+      p = 0.0414 and 0.0140, in the FPPA-high and FPPA-invasive comparisons, respectively); GZMA reached significance in the
+      FPPA-high comparison only (p = 0.0143; p = 0.068 in FPPA-invasive), and ESRP1 in the FPPA-invasive comparison only (p
+      = 0.0295; p = 1.0 in FPPA-high); TMPRSS2, INHBA, ESRP2, and FGFR2 did not reach significance in either comparison (all
+      p ≥ 0.05), and these six transcripts without concordant significance in both comparisons should therefore be regarded
+      as descriptive features of the clustering rather than as statistically supported differences.
+  notes: Cluster D showed a descriptive decrease. Formal comparison uses BY adjustment with three regions per arm. Adjusted
+    p ≥ 0.05.
+  comparison:
+    type: two_group
+    comparator:
+      label: normal-appearing acinar tissue near small invasive PDAC
+  claim_id: PMC13605397.c100
+  context_id: c3
+- subject:
+    kind: exposure
+    label: FPPA adjacent to high-grade PanIN
+  predicate: not_associated_with
+  object:
+    kind: rna
+    label: FGFR2
+    id: ENSG00000066468
+  direction: 'null'
+  significance: not_significant
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: text
+  locator:
+    section: Results
+    quote: Cluster D exhibited increased expression of immune-related transcripts-GZMA (granzyme A), ICOS, IL7R, and TIGIT-and
+      of the EMT-associated transcript INHBA, together with reduced expression of the epithelial markers ESRP1, ESRP2, FGFR2,
+      and TMPRSS2 (Figure 7C). The direction of change for all nine transcripts was concordant with the formal differential
+      expression analysis in both the FPPA-high and FPPA-invasive comparisons. Three transcripts reached the Benjamini-Yekutieli-adjusted
+      significance threshold in both comparisons (ICOS, adjusted p = 0.0013 and 0.0016; IL7R, p = 0.0077 and 0.0141; TIGIT,
+      p = 0.0414 and 0.0140, in the FPPA-high and FPPA-invasive comparisons, respectively); GZMA reached significance in the
+      FPPA-high comparison only (p = 0.0143; p = 0.068 in FPPA-invasive), and ESRP1 in the FPPA-invasive comparison only (p
+      = 0.0295; p = 1.0 in FPPA-high); TMPRSS2, INHBA, ESRP2, and FGFR2 did not reach significance in either comparison (all
+      p ≥ 0.05), and these six transcripts without concordant significance in both comparisons should therefore be regarded
+      as descriptive features of the clustering rather than as statistically supported differences.
+  notes: Cluster D showed a descriptive decrease. Formal comparison uses BY adjustment with three regions per arm. Adjusted
+    p ≥ 0.05.
+  comparison:
+    type: two_group
+    comparator:
+      label: normal-appearing acinar tissue near high-grade PanIN
+  claim_id: PMC13605397.c101
+  context_id: c3
+- subject:
+    kind: exposure
+    label: FPPA adjacent to small invasive PDAC
+  predicate: not_associated_with
+  object:
+    kind: rna
+    label: FGFR2
+    id: ENSG00000066468
+  direction: 'null'
+  significance: not_significant
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: text
+  locator:
+    section: Results
+    quote: Cluster D exhibited increased expression of immune-related transcripts-GZMA (granzyme A), ICOS, IL7R, and TIGIT-and
+      of the EMT-associated transcript INHBA, together with reduced expression of the epithelial markers ESRP1, ESRP2, FGFR2,
+      and TMPRSS2 (Figure 7C). The direction of change for all nine transcripts was concordant with the formal differential
+      expression analysis in both the FPPA-high and FPPA-invasive comparisons. Three transcripts reached the Benjamini-Yekutieli-adjusted
+      significance threshold in both comparisons (ICOS, adjusted p = 0.0013 and 0.0016; IL7R, p = 0.0077 and 0.0141; TIGIT,
+      p = 0.0414 and 0.0140, in the FPPA-high and FPPA-invasive comparisons, respectively); GZMA reached significance in the
+      FPPA-high comparison only (p = 0.0143; p = 0.068 in FPPA-invasive), and ESRP1 in the FPPA-invasive comparison only (p
+      = 0.0295; p = 1.0 in FPPA-high); TMPRSS2, INHBA, ESRP2, and FGFR2 did not reach significance in either comparison (all
+      p ≥ 0.05), and these six transcripts without concordant significance in both comparisons should therefore be regarded
+      as descriptive features of the clustering rather than as statistically supported differences.
+  notes: Cluster D showed a descriptive decrease. Formal comparison uses BY adjustment with three regions per arm. Adjusted
+    p ≥ 0.05.
+  comparison:
+    type: two_group
+    comparator:
+      label: normal-appearing acinar tissue near small invasive PDAC
+  claim_id: PMC13605397.c102
+  context_id: c3
+- subject:
+    kind: gene_set
+    label: FPPA near invasive PDAC differential transcripts
+    defined_as: 183 transcripts with BY-adjusted p < 0.05 for FPPA near invasive PDAC relative to corresponding reference
+      tissue
+  predicate: enriched_in
+  object:
+    kind: gene_set
+    label: Avoiding Immune Destruction
+    defined_as: Tumor Signaling 360 LBL-10779-01 panel category Avoiding Immune Destruction
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table S4
+    quote: normal-invasive comparison showed significant enrichment, after correction, of several immune-related categories,
+      most prominently the Avoiding Immune Destruction Hallmark theme (49 of 97 panel genes, BH-adjusted p = 0.000001) and
+      the Antigen Presentation functional category (12 of 15 panel genes, BH-adjusted p = 0.0013), together with T-cell Costimulation,
+      TCR Signaling, and Interferon Response (BH-adjusted p = 0.012, 0.026, and 0.026, respectively).
+  notes: One-sided Fisher test with Benjamini–Hochberg adjustment. Counts are differential transcripts within category. No
+    inference of immune-cell origin.
+  reported_stats:
+    numerator: 49
+    denominator: 97
+    odds_ratio: 3.34
+    p_value: 1.16e-07
+    p_adjust: 1.16e-06
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: 669 transcripts tested
+  claim_id: PMC13605397.c103
+  context_id: c3
+- subject:
+    kind: gene_set
+    label: FPPA near invasive PDAC differential transcripts
+    defined_as: 183 transcripts with BY-adjusted p < 0.05 for FPPA near invasive PDAC relative to corresponding reference
+      tissue
+  predicate: enriched_in
+  object:
+    kind: gene_set
+    label: Antigen Presentation
+    defined_as: Tumor Signaling 360 LBL-10779-01 panel category Antigen Presentation
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table S4
+    quote: normal-invasive comparison showed significant enrichment, after correction, of several immune-related categories,
+      most prominently the Avoiding Immune Destruction Hallmark theme (49 of 97 panel genes, BH-adjusted p = 0.000001) and
+      the Antigen Presentation functional category (12 of 15 panel genes, BH-adjusted p = 0.0013), together with T-cell Costimulation,
+      TCR Signaling, and Interferon Response (BH-adjusted p = 0.012, 0.026, and 0.026, respectively).
+  notes: One-sided Fisher test with Benjamini–Hochberg adjustment. Counts are differential transcripts within category. No
+    inference of immune-cell origin.
+  reported_stats:
+    numerator: 12
+    denominator: 15
+    odds_ratio: 11.3
+    p_value: 2.68e-05
+    p_adjust: 0.0013
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: 669 transcripts tested
+  claim_id: PMC13605397.c104
+  context_id: c3
+- subject:
+    kind: gene_set
+    label: FPPA near invasive PDAC differential transcripts
+    defined_as: 183 transcripts with BY-adjusted p < 0.05 for FPPA near invasive PDAC relative to corresponding reference
+      tissue
+  predicate: enriched_in
+  object:
+    kind: gene_set
+    label: T-cell Costimulation
+    defined_as: Tumor Signaling 360 LBL-10779-01 panel category T-cell Costimulation
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table S4
+    quote: normal-invasive comparison showed significant enrichment, after correction, of several immune-related categories,
+      most prominently the Avoiding Immune Destruction Hallmark theme (49 of 97 panel genes, BH-adjusted p = 0.000001) and
+      the Antigen Presentation functional category (12 of 15 panel genes, BH-adjusted p = 0.0013), together with T-cell Costimulation,
+      TCR Signaling, and Interferon Response (BH-adjusted p = 0.012, 0.026, and 0.026, respectively).
+  notes: One-sided Fisher test with Benjamini–Hochberg adjustment. Counts are differential transcripts within category. No
+    inference of immune-cell origin.
+  reported_stats:
+    numerator: 12
+    denominator: 18
+    odds_ratio: 5.61
+    p_value: 0.00048
+    p_adjust: 0.0115
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: 669 transcripts tested
+  claim_id: PMC13605397.c105
+  context_id: c3
+- subject:
+    kind: gene_set
+    label: FPPA near invasive PDAC differential transcripts
+    defined_as: 183 transcripts with BY-adjusted p < 0.05 for FPPA near invasive PDAC relative to corresponding reference
+      tissue
+  predicate: enriched_in
+  object:
+    kind: gene_set
+    label: TCR Signaling
+    defined_as: Tumor Signaling 360 LBL-10779-01 panel category TCR Signaling
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table S4
+    quote: normal-invasive comparison showed significant enrichment, after correction, of several immune-related categories,
+      most prominently the Avoiding Immune Destruction Hallmark theme (49 of 97 panel genes, BH-adjusted p = 0.000001) and
+      the Antigen Presentation functional category (12 of 15 panel genes, BH-adjusted p = 0.0013), together with T-cell Costimulation,
+      TCR Signaling, and Interferon Response (BH-adjusted p = 0.012, 0.026, and 0.026, respectively).
+  notes: One-sided Fisher test with Benjamini–Hochberg adjustment. Counts are differential transcripts within category. No
+    inference of immune-cell origin.
+  reported_stats:
+    numerator: 16
+    denominator: 30
+    odds_ratio: 3.23
+    p_value: 0.0018
+    p_adjust: 0.0261
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: 669 transcripts tested
+  claim_id: PMC13605397.c106
+  context_id: c3
+- subject:
+    kind: gene_set
+    label: FPPA near invasive PDAC differential transcripts
+    defined_as: 183 transcripts with BY-adjusted p < 0.05 for FPPA near invasive PDAC relative to corresponding reference
+      tissue
+  predicate: enriched_in
+  object:
+    kind: gene_set
+    label: Interferon Response
+    defined_as: Tumor Signaling 360 LBL-10779-01 panel category Interferon Response
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table S4
+    quote: normal-invasive comparison showed significant enrichment, after correction, of several immune-related categories,
+      most prominently the Avoiding Immune Destruction Hallmark theme (49 of 97 panel genes, BH-adjusted p = 0.000001) and
+      the Antigen Presentation functional category (12 of 15 panel genes, BH-adjusted p = 0.0013), together with T-cell Costimulation,
+      TCR Signaling, and Interferon Response (BH-adjusted p = 0.012, 0.026, and 0.026, respectively).
+  notes: One-sided Fisher test with Benjamini–Hochberg adjustment. Counts are differential transcripts within category. No
+    inference of immune-cell origin.
+  reported_stats:
+    numerator: 17
+    denominator: 33
+    odds_ratio: 3.01
+    p_value: 0.0022
+    p_adjust: 0.0261
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: 669 transcripts tested
+  claim_id: PMC13605397.c107
+  context_id: c3
+- subject:
+    kind: gene_set
+    label: FPPA near high-grade PanIN differential transcripts
+    defined_as: 194 transcripts with BY-adjusted p < 0.05 for FPPA near high-grade PanIN relative to corresponding reference
+      tissue
+  predicate: enriched_in
+  object:
+    kind: gene_set
+    label: Antigen Presentation
+    defined_as: Tumor Signaling 360 LBL-10779-01 panel category Antigen Presentation
+  direction: increase
+  significance: nominal
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table S4
+    quote: normal-high comparison showed only nominal enrichment (raw p < 0.05) of several categories, including Antigen Presentation
+      and DNA Damage Repair, none of which remained significant after correction for multiple comparisons.
+  notes: One-sided Fisher test with Benjamini–Hochberg adjustment. Counts are differential transcripts within category. No
+    category passed correction in PanIN-adjacent FPPA.
+  reported_stats:
+    numerator: 9
+    denominator: 15
+    odds_ratio: 3.8
+    p_value: 0.0112
+    p_adjust: 0.2886
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: 669 transcripts tested
+  claim_id: PMC13605397.c108
+  context_id: c3
+- subject:
+    kind: gene_set
+    label: FPPA near high-grade PanIN differential transcripts
+    defined_as: 194 transcripts with BY-adjusted p < 0.05 for FPPA near high-grade PanIN relative to corresponding reference
+      tissue
+  predicate: enriched_in
+  object:
+    kind: gene_set
+    label: DNA Damage Repair
+    defined_as: Tumor Signaling 360 LBL-10779-01 panel category DNA Damage Repair
+  direction: increase
+  significance: nominal
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table S4
+    quote: normal-high comparison showed only nominal enrichment (raw p < 0.05) of several categories, including Antigen Presentation
+      and DNA Damage Repair, none of which remained significant after correction for multiple comparisons.
+  notes: One-sided Fisher test with Benjamini–Hochberg adjustment. Counts are differential transcripts within category. No
+    category passed correction in PanIN-adjacent FPPA.
+  reported_stats:
+    numerator: 16
+    denominator: 33
+    odds_ratio: 2.42
+    p_value: 0.012
+    p_adjust: 0.2886
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: 669 transcripts tested
+  claim_id: PMC13605397.c109
+  context_id: c3
+- subject:
+    kind: gene_set
+    label: both FPPA comparisons differential transcripts
+    defined_as: 131 transcripts with BY-adjusted p < 0.05 for both FPPA comparisons relative to corresponding reference tissue
+  predicate: enriched_in
+  object:
+    kind: gene_set
+    label: Avoiding Immune Destruction
+    defined_as: Tumor Signaling 360 LBL-10779-01 panel category Avoiding Immune Destruction
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table S4
+    quote: Among the 131 transcripts concordant across both comparisons (Section 3.11), the Avoiding Immune Destruction theme
+      (BH-adjusted p = 0.0049) and Antigen Presentation category (BH-adjusted p = 0.027) remained significantly enriched,
+      consistent with a predominantly immune-related signature, with several immune-related changes showing greater magnitude
+      in the invasive-PDAC-adjacent comparison than in the high-grade-PanIN-adjacent comparison.
+  notes: One-sided Fisher test with Benjamini–Hochberg adjustment. Counts are differential transcripts within category. No
+    inference of immune-cell origin.
+  reported_stats:
+    numerator: 32
+    denominator: 97
+    odds_ratio: 2.35
+    p_value: 0.000488
+    p_adjust: 0.0049
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: 669 transcripts tested
+  claim_id: PMC13605397.c110
+  context_id: c3
+- subject:
+    kind: gene_set
+    label: both FPPA comparisons differential transcripts
+    defined_as: 131 transcripts with BY-adjusted p < 0.05 for both FPPA comparisons relative to corresponding reference tissue
+  predicate: enriched_in
+  object:
+    kind: gene_set
+    label: Antigen Presentation
+    defined_as: Tumor Signaling 360 LBL-10779-01 panel category Antigen Presentation
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table S4
+    quote: Among the 131 transcripts concordant across both comparisons (Section 3.11), the Avoiding Immune Destruction theme
+      (BH-adjusted p = 0.0049) and Antigen Presentation category (BH-adjusted p = 0.027) remained significantly enriched,
+      consistent with a predominantly immune-related signature, with several immune-related changes showing greater magnitude
+      in the invasive-PDAC-adjacent comparison than in the high-grade-PanIN-adjacent comparison.
+  notes: One-sided Fisher test with Benjamini–Hochberg adjustment. Counts are differential transcripts within category. No
+    inference of immune-cell origin.
+  reported_stats:
+    numerator: 9
+    denominator: 15
+    odds_ratio: 6.54
+    p_value: 0.000568
+    p_adjust: 0.0273
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: 669 transcripts tested
+  claim_id: PMC13605397.c111
+  context_id: c3
+- subject:
+    kind: gene_set
+    label: invasive versus PanIN epithelium differential transcripts
+    defined_as: 5 transcripts with BY-adjusted p < 0.05 for invasive versus PanIN epithelium relative to corresponding reference
+      tissue
+  predicate: enriched_in
+  object:
+    kind: gene_set
+    label: B-cell Function
+    defined_as: Tumor Signaling 360 LBL-10779-01 panel category B-cell Function
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table S5
+    quote: 'Gene-set enrichment analysis of these five transcripts against the panel''s 48 functional categories and 10 Hallmark-of-Cancer
+      themes (LBL-10779-01) identified a single category that remained significant after Benjamini-Hochberg correction: B-cell
+      Function, in which three of the five B-cell Function genes represented among the 669 tested transcripts (CD19, MS4A1,
+      and FCRL2) were among the five significant transcripts (odds ratio 496.5, raw p = 0.000002, Benjamini-Hochberg-adjusted
+      p = 0.000096).'
+  notes: One-sided Fisher test with Benjamini–Hochberg adjustment. Counts are differential transcripts within category. No
+    inference of immune-cell origin.
+  reported_stats:
+    numerator: 3
+    denominator: 5
+    odds_ratio: 496.5
+    p_value: 2.0e-06
+    p_adjust: 9.6e-05
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: 669 transcripts tested
+  claim_id: PMC13605397.c112
+  context_id: c3
+- subject:
+    kind: gene_set
+    label: invasive versus PanIN epithelium differential transcripts
+    defined_as: 5 transcripts with BY-adjusted p < 0.05 for invasive versus PanIN epithelium relative to corresponding reference
+      tissue
+  predicate: enriched_in
+  object:
+    kind: gene_set
+    label: Avoiding Immune Destruction
+    defined_as: Tumor Signaling 360 LBL-10779-01 panel category Avoiding Immune Destruction
+  direction: increase
+  significance: nominal
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table S5
+    quote: 'Gene-set enrichment analysis of these five transcripts against the panel''s 48 functional categories and 10 Hallmark-of-Cancer
+      themes (LBL-10779-01) identified a single category that remained significant after Benjamini-Hochberg correction: B-cell
+      Function, in which three of the five B-cell Function genes represented among the 669 tested transcripts (CD19, MS4A1,
+      and FCRL2) were among the five significant transcripts (odds ratio 496.5, raw p = 0.000002, Benjamini-Hochberg-adjusted
+      p = 0.000096).'
+  notes: One-sided Fisher test with Benjamini–Hochberg adjustment. Counts are differential transcripts within category. No
+    inference of immune-cell origin.
+  reported_stats:
+    numerator: 3
+    denominator: 97
+    odds_ratio: 9.1
+    p_value: 0.0237
+    p_adjust: 0.2375
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: 669 transcripts tested
+  claim_id: PMC13605397.c113
+  context_id: c3
+- subject:
+    kind: measured_outcome
+    label: B cell score
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: FPPA regions
+  direction: increase
+  significance: not_reported
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7E
+    quote: Regarding immune cell type scores, B cells and macrophages remained relatively stable in the normal-high area;
+      however, they were increased in the normal-invasive area, with further elevation observed in the FPPA-high and FPPA-invasive
+      areas. We observed a similar trend for other inflammatory cell types.
+  notes: Centered scores increased from normal-high to normal-invasive and further in FPPA. Descriptive only.
+  comparison:
+    type: two_group
+    comparator:
+      label: normal-appearing regions
+  claim_id: PMC13605397.c114
+  context_id: c3
+- subject:
+    kind: measured_outcome
+    label: macrophage score
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: FPPA regions
+  direction: increase
+  significance: not_reported
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7E
+    quote: Regarding immune cell type scores, B cells and macrophages remained relatively stable in the normal-high area;
+      however, they were increased in the normal-invasive area, with further elevation observed in the FPPA-high and FPPA-invasive
+      areas. We observed a similar trend for other inflammatory cell types.
+  notes: Centered scores increased from normal-high to normal-invasive and further in FPPA. Descriptive only.
+  comparison:
+    type: two_group
+    comparator:
+      label: normal-appearing regions
+  claim_id: PMC13605397.c115
+  context_id: c3
+- subject:
+    kind: measured_outcome
+    label: exhausted CD8 T cell score
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: acinar region category
+  direction: 'null'
+  significance: not_significant
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7E
+    quote: However, no significant differences were detected among the regions of exhausted CD8+ T and mast cells (Figure
+      7E).
+  notes: No significant regional differences reported across four acinar groups. Panel shows centered scores without tests.
+  comparison:
+    type: multi_level
+  claim_id: PMC13605397.c116
+  context_id: c3
+- subject:
+    kind: measured_outcome
+    label: mast cell score
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: acinar region category
+  direction: 'null'
+  significance: not_significant
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7E
+    quote: However, no significant differences were detected among the regions of exhausted CD8+ T and mast cells (Figure
+      7E).
+  notes: No significant regional differences reported across four acinar groups. Panel shows centered scores without tests.
+  comparison:
+    type: multi_level
+  claim_id: PMC13605397.c117
+  context_id: c3
+- subject:
+    kind: rna
+    label: ATG4B
+    id: ENSG00000168397
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: invasive PDAC epithelium
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 8A
+    quote: 'Five of the 669 tested transcripts reached Benjamini-Yekutieli-adjusted significance (BY p < 0.05): ATG4B (1.46-fold
+      higher in invasive than PanIN epithelium, 95% CI 1.38-1.54, BY p = 0.00037), FCRL2 (8.79-fold higher, 95% CI 6.11-12.65,
+      BY p = 0.00086), SORD (2.50-fold higher in PanIN than invasive epithelium, 95% CI 2.01-3.11, BY p = 0.0145), CD19 (10.65-fold
+      higher in invasive epithelium, 95% CI 5.72-19.83, BY p = 0.0255), and MS4A1/CD20 (23.19-fold higher, 95% CI 9.83-54.71,
+      BY p = 0.0283).'
+  notes: Mixed model with patient random intercept, nine PanIN versus three invasive regions across six patients. BY-adjusted.
+    Signal may include associated immune cells.
+  reported_stats:
+    fold_change: 1.46
+    ci:
+      low: 1.38
+      high: 1.54
+      level: 95
+    p_adjust: 0.00037
+  comparison:
+    type: two_group
+    comparator:
+      label: pooled PanIN epithelium
+  claim_id: PMC13605397.c118
+  context_id: c3
+- subject:
+    kind: rna
+    label: FCRL2
+    id: ENSG00000132704
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: invasive PDAC epithelium
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 8A
+    quote: 'Five of the 669 tested transcripts reached Benjamini-Yekutieli-adjusted significance (BY p < 0.05): ATG4B (1.46-fold
+      higher in invasive than PanIN epithelium, 95% CI 1.38-1.54, BY p = 0.00037), FCRL2 (8.79-fold higher, 95% CI 6.11-12.65,
+      BY p = 0.00086), SORD (2.50-fold higher in PanIN than invasive epithelium, 95% CI 2.01-3.11, BY p = 0.0145), CD19 (10.65-fold
+      higher in invasive epithelium, 95% CI 5.72-19.83, BY p = 0.0255), and MS4A1/CD20 (23.19-fold higher, 95% CI 9.83-54.71,
+      BY p = 0.0283).'
+  notes: Mixed model with patient random intercept, nine PanIN versus three invasive regions across six patients. BY-adjusted.
+    Signal may include associated immune cells.
+  reported_stats:
+    fold_change: 8.79
+    ci:
+      low: 6.11
+      high: 12.65
+      level: 95
+    p_adjust: 0.00086
+  comparison:
+    type: two_group
+    comparator:
+      label: pooled PanIN epithelium
+  claim_id: PMC13605397.c119
+  context_id: c3
+- subject:
+    kind: rna
+    label: SORD
+    id: ENSG00000140263
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: pooled PanIN epithelium
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 8A
+    quote: 'Five of the 669 tested transcripts reached Benjamini-Yekutieli-adjusted significance (BY p < 0.05): ATG4B (1.46-fold
+      higher in invasive than PanIN epithelium, 95% CI 1.38-1.54, BY p = 0.00037), FCRL2 (8.79-fold higher, 95% CI 6.11-12.65,
+      BY p = 0.00086), SORD (2.50-fold higher in PanIN than invasive epithelium, 95% CI 2.01-3.11, BY p = 0.0145), CD19 (10.65-fold
+      higher in invasive epithelium, 95% CI 5.72-19.83, BY p = 0.0255), and MS4A1/CD20 (23.19-fold higher, 95% CI 9.83-54.71,
+      BY p = 0.0283).'
+  notes: Mixed model with patient random intercept, nine PanIN versus three invasive regions across six patients. BY-adjusted.
+    Panel plots the reciprocal contrast.
+  reported_stats:
+    fold_change: 2.5
+    ci:
+      low: 2.01
+      high: 3.11
+      level: 95
+    p_adjust: 0.0145
+  comparison:
+    type: two_group
+    comparator:
+      label: invasive PDAC epithelium
+  claim_id: PMC13605397.c120
+  context_id: c3
+- subject:
+    kind: rna
+    label: CD19
+    id: ENSG00000177455
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: invasive PDAC epithelium
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 8A
+    quote: 'Five of the 669 tested transcripts reached Benjamini-Yekutieli-adjusted significance (BY p < 0.05): ATG4B (1.46-fold
+      higher in invasive than PanIN epithelium, 95% CI 1.38-1.54, BY p = 0.00037), FCRL2 (8.79-fold higher, 95% CI 6.11-12.65,
+      BY p = 0.00086), SORD (2.50-fold higher in PanIN than invasive epithelium, 95% CI 2.01-3.11, BY p = 0.0145), CD19 (10.65-fold
+      higher in invasive epithelium, 95% CI 5.72-19.83, BY p = 0.0255), and MS4A1/CD20 (23.19-fold higher, 95% CI 9.83-54.71,
+      BY p = 0.0283).'
+  notes: Mixed model with patient random intercept, nine PanIN versus three invasive regions across six patients. BY-adjusted.
+    Signal may include associated immune cells.
+  reported_stats:
+    fold_change: 10.65
+    ci:
+      low: 5.72
+      high: 19.83
+      level: 95
+    p_adjust: 0.0255
+  comparison:
+    type: two_group
+    comparator:
+      label: pooled PanIN epithelium
+  claim_id: PMC13605397.c121
+  context_id: c3
+- subject:
+    kind: rna
+    label: MS4A1
+    id: ENSG00000156738
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: invasive PDAC epithelium
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 8A
+    quote: 'Five of the 669 tested transcripts reached Benjamini-Yekutieli-adjusted significance (BY p < 0.05): ATG4B (1.46-fold
+      higher in invasive than PanIN epithelium, 95% CI 1.38-1.54, BY p = 0.00037), FCRL2 (8.79-fold higher, 95% CI 6.11-12.65,
+      BY p = 0.00086), SORD (2.50-fold higher in PanIN than invasive epithelium, 95% CI 2.01-3.11, BY p = 0.0145), CD19 (10.65-fold
+      higher in invasive epithelium, 95% CI 5.72-19.83, BY p = 0.0255), and MS4A1/CD20 (23.19-fold higher, 95% CI 9.83-54.71,
+      BY p = 0.0283).'
+  notes: Mixed model with patient random intercept, nine PanIN versus three invasive regions across six patients. BY-adjusted.
+    Signal may include associated immune cells.
+  reported_stats:
+    fold_change: 23.19
+    ci:
+      low: 9.83
+      high: 54.71
+      level: 95
+    p_adjust: 0.0283
+  comparison:
+    type: two_group
+    comparator:
+      label: pooled PanIN epithelium
+  claim_id: PMC13605397.c122
+  context_id: c3
+- subject:
+    kind: rna
+    label: CD19
+    id: ENSG00000177455
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: epithelial lesion grade
+  direction: increase
+  significance: not_reported
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 8B
+    quote: Expression of all three B-cell-associated transcripts increased in a step-wise manner from low-grade PanIN, through
+      high-grade PanIN, to invasive epithelium (Figure 8B), a pattern consistent across all six patients despite the very
+      small per-group sample size.
+  notes: Descriptive stepwise rise from low-grade to high-grade PanIN to invasive regions. No separate pairwise tests. Legend
+    disagrees on mean versus median.
+  comparison:
+    type: multi_level
+  claim_id: PMC13605397.c123
+  context_id: c3
+- subject:
+    kind: rna
+    label: MS4A1
+    id: ENSG00000156738
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: epithelial lesion grade
+  direction: increase
+  significance: not_reported
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 8B
+    quote: Expression of all three B-cell-associated transcripts increased in a step-wise manner from low-grade PanIN, through
+      high-grade PanIN, to invasive epithelium (Figure 8B), a pattern consistent across all six patients despite the very
+      small per-group sample size.
+  notes: Descriptive stepwise rise from low-grade to high-grade PanIN to invasive regions. No separate pairwise tests. Legend
+    disagrees on mean versus median.
+  comparison:
+    type: multi_level
+  claim_id: PMC13605397.c124
+  context_id: c3
+- subject:
+    kind: rna
+    label: FCRL2
+    id: ENSG00000132704
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: epithelial lesion grade
+  direction: increase
+  significance: not_reported
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 8B
+    quote: Expression of all three B-cell-associated transcripts increased in a step-wise manner from low-grade PanIN, through
+      high-grade PanIN, to invasive epithelium (Figure 8B), a pattern consistent across all six patients despite the very
+      small per-group sample size.
+  notes: Descriptive stepwise rise from low-grade to high-grade PanIN to invasive regions. No separate pairwise tests. Legend
+    disagrees on mean versus median.
+  comparison:
+    type: multi_level
+  claim_id: PMC13605397.c125
+  context_id: c3
+discrepancies:
+- discrepancy_id: d1
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: Overall, among patients with PDAC, 27.5% (11/40) exhibited a ≥1.25-fold PV gain, while 45% (18/40) showed a ≤0.75-fold
+      reduction, compared with 9.8% (6/61) and 11.5% (7/61), respectively, among control patients (p = 0.029 and p < 0.0001,
+      respectively).
+  - locator:
+      section: Results
+      figure_or_table: Figure 2A–B
+    quote: Arrows use strict inequalities and a percent sign at the upper 1.25 threshold on a ratio axis.
+    read_from_figure: true
+  claim_ids:
+  - PMC13605397.c16
+  - PMC13605397.c17
+  - PMC13605397.c18
+  - PMC13605397.c19
+- discrepancy_id: d2
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+      figure_or_table: Figure 7B
+    quote: 'Unsupervised clustering separated atrophic (FPPA) from adjacent normal-appearing parenchyma, indicating a transcriptional
+      state distinct to FPPA rather than a uniform continuum with normal tissue: two primary clusters were identified-Cluster
+      A, which consisted exclusively of normal tissues, and Cluster B, which included 75% of the FPPA samples (Figure 7B).'
+  - locator:
+      section: Results
+      figure_or_table: Figure 7B
+    quote: F vs N band places six FPPA regions among eight members of B, suggesting 75% describes the fraction of B rather
+      than of all FPPA.
+    read_from_figure: true
+  claim_ids:
+  - PMC13605397.c61
+- discrepancy_id: d3
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+      figure_or_table: Figure 8B
+    quote: (B) Expression (log2 normalized counts) of the three B-cell Function transcripts driving the enrichment result
+      (CD19, MS4A1, FCRL2) across low-grade PanIN, high-grade PanIN, and invasive epithelium regions; horizontal bars indicate
+      group means.
+  - locator:
+      section: Results
+      figure_or_table: Figure 8B
+    quote: Each point represents an individual sample, and point colour indicates lesion category (blue, low-grade PanIN;
+      orange, high-grade PanIN; dark red, invasion), corresponding to the groups shown on the x-axis (Low, High, Inv.); horizontal
+      bars denote the group median.
+  claim_ids:
+  - PMC13605397.c123
+  - PMC13605397.c124
+  - PMC13605397.c125
+- discrepancy_id: d4
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+      figure_or_table: Figure S6
+    quote: A scatter plot of age versus the PV change coefficient (Supplementary Figure S6) demonstrated that patients with
+      PDAC showed a wider distribution of PV change coefficients (−0.7 to 0.2) than control patients (−0.2 to 0.2).
+  - locator:
+      section: Results
+      figure_or_table: Figure S6
+    quote: A PDAC point is below −1.6 and control points exceed 0.2, beyond the ranges described in the Results.
+    read_from_figure: true
+  claim_ids: []
