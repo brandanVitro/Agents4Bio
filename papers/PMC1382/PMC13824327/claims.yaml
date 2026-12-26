@@ -1,0 +1,1630 @@
+schema_version: '0.4'
+paper_id: PMC13824327
+claims:
+- subject:
+    kind: measured_outcome
+    label: receipt of radiotherapy
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: screened population
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: Between August 2022 and June 2024, 48 eligible patients provided written informed consent and were enrolled in
+      this trial. Of these, 46 patients (35 men [76%] and 11 women [24%]; median age, 64 years) received first-line platinum-doublet
+      chemotherapy plus immunotherapy and at least one fraction of radiotherapy.
+  notes: Figure calls 48 screened and 46 enrolled. One ineligible and one with progression. Text calls 48 enrolled. Two additional
+    exclusions for per-protocol analysis.
+  reported_stats:
+    numerator: 46
+    denominator: 48
+  claim_id: PMC13824327.c01
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: irradiated target count
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: full analysis set
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e6
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table 1
+    quote: All 46 patients received stereotactic radiotherapy, encompassing 49 treatment targets. Five patients additionally
+      received conventionally fractionated radiotherapy (CFRT).
+  notes: 43 patients with one and three with two targets. Additional conventional irradiation in five. Supplement and Methods
+    differ on adrenal schedules. No comparative dose inference.
+  reported_stats:
+    total_targets: 49
+    primary_lung: 17
+    metastatic_lung: 7
+    bone: 8
+    adrenal: 2
+    brain: 15
+  claim_id: PMC13824327.c02
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: comprehensive irradiation
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: full analysis set
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e6
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table 2
+    quote: Comprehensive irradiation was delivered to 12 patients. 11 patients in this group had one or two residual lesions,
+      while one had three residual lesions. 5 of 12 patients received additional CFRT encompassing the primary lung tumor
+      and regional lymph nodes, whereas seven received stereotactic radiotherapy alone.
+  notes: Overlaps site groups. Eleven with one or two residual lesions and seven with induction CR or PR. Includes all five
+    with added conventional irradiation.
+  reported_stats:
+    numerator: 12
+    denominator: 46
+  claim_id: PMC13824327.c03
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: induction CR or PR
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: primary target
+  direction: not_stated
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e6
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table 2
+    quote: 5 of 12 patients received additional CFRT encompassing the primary lung tumor and regional lymph nodes, whereas
+      seven received stereotactic radiotherapy alone. (Supplementary Table 2).
+  notes: Counts among 17 vs 29 patients. Clinically selected groups, no formal comparison. Induction response differs from
+    full analysis response endpoint.
+  reported_stats:
+    primary_count: 10
+    metastatic_count: 13
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: metastatic target
+  claim_id: PMC13824327.c04
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: one or two residual lesions
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: primary target
+  direction: not_stated
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e6
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table 2
+    quote: 5 of 12 patients received additional CFRT encompassing the primary lung tumor and regional lymph nodes, whereas
+      seven received stereotactic radiotherapy alone. (Supplementary Table 2).
+  notes: Counts among 17 vs 29 patients. Clinically selected groups, no formal comparison. Induction response differs from
+    full analysis response endpoint.
+  reported_stats:
+    primary_count: 12
+    metastatic_count: 15
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: metastatic target
+  claim_id: PMC13824327.c05
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: unknown PD-L1 status
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: primary target
+  direction: not_stated
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e6
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table 2
+    quote: 5 of 12 patients received additional CFRT encompassing the primary lung tumor and regional lymph nodes, whereas
+      seven received stereotactic radiotherapy alone. (Supplementary Table 2).
+  notes: Counts among 17 vs 29 patients. Clinically selected groups, no formal comparison. Induction response differs from
+    full analysis response endpoint.
+  reported_stats:
+    primary_count: 12
+    metastatic_count: 10
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: metastatic target
+  claim_id: PMC13824327.c06
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: known PD-L1 status
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: full analysis set
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: PD-L1 results were available for 24 of 46 patients (52.2%). The reasons for missing results in the remaining 22
+      patients (47.8%) were not systematically documented.
+  notes: Eight at least 50%, sixteen below. Missingness mechanism unknown.
+  reported_stats:
+    numerator: 24
+    denominator: 46
+    percent: 52.2
+  claim_id: PMC13824327.c07
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: one or two residual lesions
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: known PD-L1 status
+  direction: not_stated
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e6
+  rests_on: figure
+  locator:
+    section: Discussion
+    figure_or_table: Supplementary Table 3
+    quote: To assess potential selection bias, we have added a comparison of baseline and relevant treatment characteristics
+      between patients with known and unknown PD-L1 status in Supplementary Table 3.
+  notes: Among 24 vs 22. Sum 29 vs 27 in Table S2 target strata. Bone involvement 13 vs 6, liver 1 vs 4. No test, potential
+    selection.
+  reported_stats:
+    known_count: 14
+    unknown_count: 15
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: unknown PD-L1 status
+  claim_id: PMC13824327.c08
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: objective response rate
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: full analysis set
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: text
+  locator:
+    section: Results
+    quote: In the FAS, the mPFS was 13.6 months (95% confidence interval [CI], 12.2-31.5), the mOS was 32.9 months (95% CI,
+      23.1-NE), and the ORR was 34.8% (16/46; 95% CI, 21.4%-50.2%).
+  notes: RECIST 1.1. No evidence for incremental effect of radiotherapy.
+  reported_stats:
+    numerator: 16
+    denominator: 46
+    percent: 34.8
+    ci:
+      low: 21.4
+      high: 50.2
+      level: 95
+  claim_id: PMC13824327.c09
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: progression-free survival
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: full analysis set
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2A
+    quote: In the FAS, the mPFS was 13.6 months (95% confidence interval [CI], 12.2-31.5), the mOS was 32.9 months (95% CI,
+      23.1-NE), and the ORR was 34.8% (16/46; 95% CI, 21.4%-50.2%).
+  notes: Months from induction. Guaranteed progression-free interval before radiotherapy. Median follow-up 24.4 months overall.
+  reported_stats:
+    median: 13.6
+    ci:
+      low: 12.2
+      high: 31.5
+      level: 95
+    n: 46
+  claim_id: PMC13824327.c10
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: full analysis set
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2C
+    quote: In the FAS, the mPFS was 13.6 months (95% confidence interval [CI], 12.2-31.5), the mOS was 32.9 months (95% CI,
+      23.1-NE), and the ORR was 34.8% (16/46; 95% CI, 21.4%-50.2%).
+  notes: Months from first study dose. 95% CI lower limit 23.1 months, upper limit not estimable. Sparse risk set.
+  reported_stats:
+    median: 32.9
+    n: 46
+  claim_id: PMC13824327.c11
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: progression-free survival
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: full analysis set
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2A
+    quote: The 2-year PFS and OS rates in the FAS were 34.8% (95% CI, 23.4-51.7) and 74.1% (95% CI, 61.8-88.8), respectively.
+  notes: 2 years. From induction, 12 at risk.
+  qualifiers:
+    landmark: 2 years
+  reported_stats:
+    percent: 34.8
+    n: 46
+    ci:
+      low: 23.4
+      high: 51.7
+      level: 95
+  claim_id: PMC13824327.c12
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: full analysis set
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2C
+    quote: The 2-year PFS and OS rates in the FAS were 34.8% (95% CI, 23.4-51.7) and 74.1% (95% CI, 61.8-88.8), respectively.
+  notes: 2 years. 24 at risk.
+  qualifiers:
+    landmark: 2 years
+  reported_stats:
+    percent: 74.1
+    n: 46
+    ci:
+      low: 61.8
+      high: 88.8
+      level: 95
+  claim_id: PMC13824327.c13
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: SBRT progression-free survival
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: full analysis set
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3A
+    quote: In the FAS and PPS, the median SBRT-PFS were 8.3 months (95% CI, 6.9-18.2) and 9 months (95% CI, 7.2-21.3) (Figure
+      3).
+  notes: Months from first SBRT day. Separate time origin, still subject to selection.
+  reported_stats:
+    median: 8.3
+    ci:
+      low: 6.9
+      high: 18.2
+      level: 95
+    n: 46
+  claim_id: PMC13824327.c14
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: progression-free survival
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: per-protocol set
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2B
+    quote: In the PPS, the mPFS was 13.8 months (95% CI, 12.4-33.1), the mOS was 37.3 months (95% CI, 28.4-NE).
+  notes: Months from induction. Guaranteed progression-free interval before radiotherapy. Median follow-up 24.4 months overall.
+  reported_stats:
+    median: 13.8
+    ci:
+      low: 12.4
+      high: 33.1
+      level: 95
+    n: 44
+  claim_id: PMC13824327.c15
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: per-protocol set
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2D
+    quote: In the PPS, the mPFS was 13.8 months (95% CI, 12.4-33.1), the mOS was 37.3 months (95% CI, 28.4-NE).
+  notes: Months from first study dose. 95% CI lower limit 28.4 months, upper limit not estimable. Sparse risk set.
+  reported_stats:
+    median: 37.3
+    n: 44
+  claim_id: PMC13824327.c16
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: progression-free survival
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: per-protocol set
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2B
+    quote: The 2-year PFS and OS rates in the PPS were 36.4% (95% CI, 24.6-53.8) and 77.4% (95% CI, 65.3-91.8), respectively
+      (Figure 2).
+  notes: 2 years. From induction, 12 at risk.
+  qualifiers:
+    landmark: 2 years
+  reported_stats:
+    percent: 36.4
+    n: 44
+    ci:
+      low: 24.6
+      high: 53.8
+      level: 95
+  claim_id: PMC13824327.c17
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: per-protocol set
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2D
+    quote: The 2-year PFS and OS rates in the PPS were 36.4% (95% CI, 24.6-53.8) and 77.4% (95% CI, 65.3-91.8), respectively
+      (Figure 2).
+  notes: 2 years. 24 at risk.
+  qualifiers:
+    landmark: 2 years
+  reported_stats:
+    percent: 77.4
+    n: 44
+    ci:
+      low: 65.3
+      high: 91.8
+      level: 95
+  claim_id: PMC13824327.c18
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: SBRT progression-free survival
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: per-protocol set
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3B
+    quote: In the FAS and PPS, the median SBRT-PFS were 8.3 months (95% CI, 6.9-18.2) and 9 months (95% CI, 7.2-21.3) (Figure
+      3).
+  notes: Months from first SBRT day. Separate time origin, still subject to selection.
+  reported_stats:
+    median: 9
+    ci:
+      low: 7.2
+      high: 21.3
+      level: 95
+    n: 44
+  claim_id: PMC13824327.c19
+  context_id: c1
+- subject:
+    kind: exposure
+    label: partial lesion irradiation
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: progression-free survival
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4A
+    quote: In exploratory subgroup analyses, median PFS was longer among patients receiving irradiation of all lesions than
+      among those receiving partial lesion irradiation (mPFS, 32.3 vs 12.3 months; hazard ratio [HR], 2.58; 95% CI, 1.06-6.29;
+      P = 0.031).
+  notes: 34 vs 12 patients. Median 12.3 vs 32.3 months. HR reference inferred from curve order and medians, coding not explicit.
+    Post hoc, nominal, nonrandomized.
+  reported_stats:
+    p_value: 0.031
+    hazard_ratio: 2.58
+    ci:
+      low: 1.06
+      high: 6.29
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: all residual sites
+  claim_id: PMC13824327.c20
+  context_id: c1
+- subject:
+    kind: exposure
+    label: metastatic target
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: progression-free survival
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4B
+    quote: Median PFS was also longer in the primary-tumor SBRT group than in the metastatic-lesion SBRT group (mPFS, 33.1
+      vs 12.2 months; HR, 2.37; 95% CI, 1.10-5.11; P = 0.023), and in the intrapulmonary SBRT group, including primary tumors
+      and intrapulmonary metastases, than in the extrapulmonary SBRT group (mPFS, 24.9 vs 11.7 months; HR, 2.36; 95% CI, 1.14-4.88;
+      P = 0.017).
+  notes: 29 vs 17 patients. Median 12.2 vs 33.1 months. HR reference inferred from curve order and medians, coding not explicit.
+    Post hoc, nominal, nonrandomized.
+  reported_stats:
+    p_value: 0.023
+    hazard_ratio: 2.37
+    ci:
+      low: 1.1
+      high: 5.11
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: primary target
+  claim_id: PMC13824327.c21
+  context_id: c1
+- subject:
+    kind: exposure
+    label: extrapulmonary target
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: progression-free survival
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4C
+    quote: Median PFS was also longer in the primary-tumor SBRT group than in the metastatic-lesion SBRT group (mPFS, 33.1
+      vs 12.2 months; HR, 2.37; 95% CI, 1.10-5.11; P = 0.023), and in the intrapulmonary SBRT group, including primary tumors
+      and intrapulmonary metastases, than in the extrapulmonary SBRT group (mPFS, 24.9 vs 11.7 months; HR, 2.36; 95% CI, 1.14-4.88;
+      P = 0.017).
+  notes: 22 vs 24 patients. Median 11.7 vs 24.9 months. Pulmonary includes metastases. HR reference inferred from curve order
+    and medians, coding not explicit. Post hoc, nominal, nonrandomized.
+  reported_stats:
+    p_value: 0.017
+    hazard_ratio: 2.36
+    ci:
+      low: 1.14
+      high: 4.88
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: pulmonary target
+  claim_id: PMC13824327.c22
+  context_id: c1
+- subject:
+    kind: exposure
+    label: one metastasis
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: progression-free survival
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4D
+    quote: Furthermore, no statistically significant difference in PFS was observed when comparing patients with intracranial
+      versus extracranial lesions (HR, 1.78; 95% CI, 0.86-3.69; P = 0.11), no statistically significant difference in PFS
+      was observed between patients with 1 and ≥2 metastatic lesions (HR, 0.67; 95% CI, 0.34-1.33; P = 0.24) (Figures 4A-F).
+  notes: 26 vs 20 patients. Curves cross late. HR reference inferred from curve order and medians, coding not explicit. Post
+    hoc, nominal, nonrandomized.
+  reported_stats:
+    p_value: 0.24
+    hazard_ratio: 0.67
+    ci:
+      low: 0.34
+      high: 1.33
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: at least two
+  claim_id: PMC13824327.c23
+  context_id: c1
+- subject:
+    kind: exposure
+    label: intracranial target
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: progression-free survival
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4E
+    quote: Furthermore, no statistically significant difference in PFS was observed when comparing patients with intracranial
+      versus extracranial lesions (HR, 1.78; 95% CI, 0.86-3.69; P = 0.11), no statistically significant difference in PFS
+      was observed between patients with 1 and ≥2 metastatic lesions (HR, 0.67; 95% CI, 0.34-1.33; P = 0.24) (Figures 4A-F).
+  notes: 15 vs 31 patients. HR reference inferred from curve order and medians, coding not explicit. Post hoc, nominal, nonrandomized.
+  reported_stats:
+    p_value: 0.11
+    hazard_ratio: 1.78
+    ci:
+      low: 0.86
+      high: 3.69
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: extracranial target
+  claim_id: PMC13824327.c24
+  context_id: c1
+- subject:
+    kind: exposure
+    label: PD-L1 at least 50%
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: progression-free survival
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4F
+    quote: In an exploratory analysis restricted to patients with available PD-L1 results, those with PD-L1 expression ≥50%
+      had a longer median PFS than those with expression <50% (31.5 vs 10.8 months; HR, 0.23; 95% CI, 0.07-0.82; P = 0.014).
+  notes: 8 vs 16 patients. Median 31.5 vs 10.8 months. Restricted to known status, no predictive interaction established.
+    HR reference inferred from curve order and medians, coding not explicit. Post hoc, nominal, nonrandomized.
+  reported_stats:
+    p_value: 0.014
+    hazard_ratio: 0.23
+    ci:
+      low: 0.07
+      high: 0.82
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: below 50%
+  claim_id: PMC13824327.c25
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: mortality
+    id: EFO:0004352
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: full analysis set
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: By the data cutoff, among the enrolled patients, 19 patients had died, 29 experienced disease progression, one
+      patient had progression of lung primary tumor, 15 had progression of pre-existing metastatic lesions, and 13 developed
+      new lesions.
+  notes: Deaths by cutoff. Figure lists discontinuations for progression in 16, toxicity in six and other reasons in two.
+    Categories may overlap.
+  reported_stats:
+    numerator: 19
+    denominator: 46
+  claim_id: PMC13824327.c26
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: disease progression
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: full analysis set
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: By the data cutoff, among the enrolled patients, 19 patients had died, 29 experienced disease progression, one
+      patient had progression of lung primary tumor, 15 had progression of pre-existing metastatic lesions, and 13 developed
+      new lesions.
+  notes: One primary, 15 existing metastases, 13 new lesions. Distinct from treatment discontinuation.
+  reported_stats:
+    numerator: 29
+    denominator: 46
+  claim_id: PMC13824327.c27
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: any subsequent therapy
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: patients with progression
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Any Subsequent Therapy 27 1 14 12
+  notes: Primary/existing metastasis/new lesion counts 1/14/12. Modalities may overlap.
+  reported_stats:
+    numerator: 27
+    denominator: 29
+  claim_id: PMC13824327.c28
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: repeat irradiation
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: patients with progression
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Re-irradiation (SBRT/CFRT) 10 0 3 7
+  notes: Primary/existing metastasis/new lesion counts 0/3/7. Modalities may overlap.
+  reported_stats:
+    numerator: 10
+    denominator: 29
+  claim_id: PMC13824327.c29
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: chemotherapy
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: patients with progression
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Chemotherapy 10 1 4 5
+  notes: Primary/existing metastasis/new lesion counts 1/4/5. Modalities may overlap.
+  reported_stats:
+    numerator: 10
+    denominator: 29
+  claim_id: PMC13824327.c30
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: immunotherapy
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: patients with progression
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Immunotherapy 7 0 4 3
+  notes: Primary/existing metastasis/new lesion counts 0/4/3. Modalities may overlap.
+  reported_stats:
+    numerator: 7
+    denominator: 29
+  claim_id: PMC13824327.c31
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: anti-angiogenic therapy
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: patients with progression
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Anti-angiogenic therapy 8 0 6 2
+  notes: Primary/existing metastasis/new lesion counts 0/6/2. Modalities may overlap.
+  reported_stats:
+    numerator: 8
+    denominator: 29
+  claim_id: PMC13824327.c32
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: trial enrollment
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: patients with progression
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Enrollment in a clinical trial 2 0 2 0
+  notes: Primary/existing metastasis/new lesion counts 0/2/0. Modalities may overlap.
+  reported_stats:
+    numerator: 2
+    denominator: 29
+  claim_id: PMC13824327.c33
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: supportive care
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: patients with progression
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Supportive Care 2 0 1 1
+  notes: Primary/existing metastasis/new lesion counts 0/1/1. Modalities may overlap.
+  reported_stats:
+    numerator: 2
+    denominator: 29
+  claim_id: PMC13824327.c34
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: maintenance treatment cycles
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: full analysis set
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: text
+  locator:
+    section: Results
+    quote: Following radiotherapy, all 46 patients received at least one dose of consolidation camrelizumab, with a median
+      of 7 treatment cycles administered (range, 2-20). Among the treated population, 19 patients (41.3%) completed 8 cycles
+      of therapy, and 9 patients (19.6%) completed 12 cycles.
+  notes: All received consolidation. 19 (41.3%) completed eight cycles and 9 (19.6%) completed twelve.
+  reported_stats:
+    median: 7
+    minimum: 2
+    maximum: 20
+  claim_id: PMC13824327.c35
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: interruption or discontinuation for adverse events
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: full analysis set
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: text
+  locator:
+    section: Results
+    quote: 7 patients experienced treatment interruptions or permanent discontinuations during immunotherapy due to adverse
+      events, including myelosuppression (n = 3), pneumonitis (n = 3), and peripheral neurotoxicity (n = 1).
+  notes: Three marrow suppression, three pneumonitis, one neurotoxicity. Broader endpoint than six discontinuations in Figure
+    1.
+  reported_stats:
+    numerator: 7
+    denominator: 46
+  claim_id: PMC13824327.c36
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: any treatment-related adverse event
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: full analysis set
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Any treatment-related adverse event 42 (91) 25 (54) 11 (24) 6 (13) 0
+  notes: CTCAE grade 1/2/3 counts 25/11/6. Toxicity categories may overlap.
+  reported_stats:
+    numerator: 42
+    denominator: 46
+    percent: 91
+  claim_id: PMC13824327.c37
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: reactive cutaneous capillary endothelial proliferation
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: full analysis set
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: RCCEP 21 (46) 12 (26) 9 (20) 0 0
+  notes: CTCAE grade 1/2/3 counts 12/9/0. Toxicity categories may overlap.
+  reported_stats:
+    numerator: 21
+    denominator: 46
+    percent: 46
+  claim_id: PMC13824327.c38
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: neutropenia
+    id: MP:0000222
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: full analysis set
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Neutropenia 15 (33) 7 (15) 4 (9) 4 (9) 0
+  notes: CTCAE grade 1/2/3 counts 7/4/4. Toxicity categories may overlap.
+  reported_stats:
+    numerator: 15
+    denominator: 46
+    percent: 33
+  claim_id: PMC13824327.c39
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: thrombocytopenia
+    id: MP:0003179
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: full analysis set
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Decreased platelet count 12 (26) 8 (17) 2 (4) 2 (4) 0
+  notes: CTCAE grade 1/2/3 counts 8/2/2. Toxicity categories may overlap.
+  reported_stats:
+    numerator: 12
+    denominator: 46
+    percent: 26
+  claim_id: PMC13824327.c40
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: anemia
+    id: MP:0001577
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: full analysis set
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Anaemia 11 (24) 5 (11) 5 (11) 1 (2) 0
+  notes: CTCAE grade 1/2/3 counts 5/5/1. Toxicity categories may overlap.
+  reported_stats:
+    numerator: 11
+    denominator: 46
+    percent: 24
+  claim_id: PMC13824327.c41
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: peripheral neurotoxicity
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: full analysis set
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Peripheral neurotoxicity 9 (20) 6 (13) 3 (7) 0 0
+  notes: CTCAE grade 1/2/3 counts 6/3/0. Toxicity categories may overlap.
+  reported_stats:
+    numerator: 9
+    denominator: 46
+    percent: 20
+  claim_id: PMC13824327.c42
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: fatigue
+    id: MP:0002899
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: full analysis set
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Fatigue 9 (20) 8 (17) 1 (2) 0 0
+  notes: CTCAE grade 1/2/3 counts 8/1/0. Toxicity categories may overlap.
+  reported_stats:
+    numerator: 9
+    denominator: 46
+    percent: 20
+  claim_id: PMC13824327.c43
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: skin rash
+    id: MP:0031103
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: full analysis set
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Rash 6 (13) 4 (9) 1 (2) 1 (2) 0
+  notes: CTCAE grade 1/2/3 counts 4/1/1. Toxicity categories may overlap.
+  reported_stats:
+    numerator: 6
+    denominator: 46
+    percent: 13
+  claim_id: PMC13824327.c44
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: immune-related pneumonitis
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: full analysis set
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: immune-related pneumonitis 8 (17) 3 (7) 2 (4) 3 (7) 0
+  notes: CTCAE grade 1/2/3 counts 3/2/3. Toxicity categories may overlap.
+  reported_stats:
+    numerator: 8
+    denominator: 46
+    percent: 17
+  claim_id: PMC13824327.c45
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: radiation pneumonitis
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: full analysis set
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: radiation pneumonitis 2 (4) 1 (2) 1 (2) 0 0
+  notes: CTCAE grade 1/2/3 counts 1/1/0. Toxicity categories may overlap.
+  reported_stats:
+    numerator: 2
+    denominator: 46
+    percent: 4
+  claim_id: PMC13824327.c46
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: aminotransferase elevation
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: full analysis set
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Increased aminotransferases 7 (15) 6 (13) 1 (2) 0 0
+  notes: CTCAE grade 1/2/3 counts 6/1/0. Toxicity categories may overlap.
+  reported_stats:
+    numerator: 7
+    denominator: 46
+    percent: 15
+  claim_id: PMC13824327.c47
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: hypothyroidism
+    id: MP:0003503
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: full analysis set
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Hypothyroidism 5 (11) 5 (11) 0 0 0
+  notes: CTCAE grade 1/2/3 counts 5/0/0. Toxicity categories may overlap.
+  reported_stats:
+    numerator: 5
+    denominator: 46
+    percent: 11
+  claim_id: PMC13824327.c48
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: adrenal insufficiency
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: full analysis set
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Adrenal insufficiency 5 (11) 3 (7) 2 (4) 0 0
+  notes: CTCAE grade 1/2/3 counts 3/2/0. Toxicity categories may overlap.
+  reported_stats:
+    numerator: 5
+    denominator: 46
+    percent: 11
+  claim_id: PMC13824327.c49
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: bilirubin elevation
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: full analysis set
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Increased bilirubin level 1 (2) 1 (2) 0 0 0
+  notes: CTCAE grade 1/2/3 counts 1/0/0. Toxicity categories may overlap.
+  reported_stats:
+    numerator: 1
+    denominator: 46
+    percent: 2
+  claim_id: PMC13824327.c50
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: hyperthyroidism
+    id: MP:0003502
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: full analysis set
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Hyperthyroidism 1 (2) 1 (2) 0 0 0
+  notes: CTCAE grade 1/2/3 counts 1/0/0. Toxicity categories may overlap.
+  reported_stats:
+    numerator: 1
+    denominator: 46
+    percent: 2
+  claim_id: PMC13824327.c51
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: myocardial enzyme elevation
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: full analysis set
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Elevated myocardial enzymes 1 (2) 1 (2) 0 0 0
+  notes: CTCAE grade 1/2/3 counts 1/0/0. Toxicity categories may overlap.
+  reported_stats:
+    numerator: 1
+    denominator: 46
+    percent: 2
+  claim_id: PMC13824327.c52
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: grade 3 treatment-related toxicity
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: full analysis set
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Among the 46 patients, 6 (13.0%) experienced grade 3 TRAEs, and no TRAEs of grade 4 or higher were observed.
+  notes: No grade 4 or higher events.
+  reported_stats:
+    numerator: 6
+    denominator: 46
+    percent: 13
+  claim_id: PMC13824327.c53
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: permanent immunotherapy discontinuation for grade 3 myelosuppression
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: full analysis set
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: text
+  locator:
+    section: Results
+    quote: Grade 3 myelosuppression led to the permanent discontinuation of immunotherapy in 3 patients.
+  notes: Subset of adverse event interruptions or stops.
+  reported_stats:
+    numerator: 3
+    denominator: 46
+  claim_id: PMC13824327.c54
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: pneumonitis
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: full analysis set
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Pneumonitis occurred in 10 patients (21.7%), including two cases classified as radiation pneumonitis and eight
+      as immune-related pneumonitis.
+  notes: Eight immune-related, two radiation-associated.
+  reported_stats:
+    numerator: 10
+    denominator: 46
+    percent: 21.7
+  claim_id: PMC13824327.c55
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: grade 3 immune pneumonitis with secondary infection
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: full analysis set
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Three patients experienced grade 3 immune-related pneumonitis and subsequently developed secondary pulmonary infections.
+  notes: Secondary pulmonary infections followed pneumonitis.
+  reported_stats:
+    numerator: 3
+    denominator: 46
+  claim_id: PMC13824327.c56
+  context_id: c1
+discrepancies:
+- discrepancy_id: PMC13824327.d01
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: Between August 2022 and June 2024, 48 eligible patients provided written informed consent and were enrolled in
+      this trial.
+  - locator:
+      section: Results
+      figure_or_table: Figure 1
+    read_from_figure: true
+    quote: Enrolled Patients N=46
+  claim_ids:
+  - PMC13824327.c01
+- discrepancy_id: PMC13824327.d02
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+      figure_or_table: Supplementary Table 2
+    read_from_figure: true
+    quote: Residual lesion number 1-2 12 15 11 3-5 5 14 1
+  - locator:
+      section: Results
+      figure_or_table: Supplementary Table 3
+    read_from_figure: true
+    quote: Number of residual lesions after induction, n (%) 1–2 14 15 3–5 10 7
+  claim_ids:
+  - PMC13824327.c08

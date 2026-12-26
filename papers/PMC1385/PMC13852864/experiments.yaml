@@ -1,0 +1,83 @@
+schema_version: '0.4'
+paper_id: PMC13852864
+models: []
+contexts:
+- context_id: c1
+  taxon: NCBITaxon:9606
+  model_system: human_in_vivo
+  anatomy:
+  - kind: anatomy
+    label: lung
+    id: UBERON:0002048
+  cell_type: []
+  sex: mixed
+  age_or_stage: adult
+  strain_or_population: Zhejiang stage IV NSCLC after failure of frontline chemoimmunotherapy
+  disease_state:
+    kind: disease
+    label: non-small cell lung carcinoma
+    id: MONDO:0005233
+experiments:
+- experiment_id: e1
+  locator: Table 2 and Figure 2 RECIST 1.1
+  assay: UNRESOLVED:radiographic tumor assessment
+  design: non_randomised_intervention
+  context_id: c1
+  reported_n: 36
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+  variable:
+    components:
+    - action: treatment
+      entity:
+        kind: chemical
+        label: docetaxel
+    - action: treatment
+      entity:
+        kind: chemical
+        label: anlotinib
+    delivery:
+      mode: not_stated
+- experiment_id: e2
+  locator: Figure 3
+  assay: OBI:0200194
+  design: non_randomised_intervention
+  context_id: c1
+  reported_n: 36
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+  variable:
+    components:
+    - action: treatment
+      entity:
+        kind: chemical
+        label: docetaxel
+    - action: treatment
+      entity:
+        kind: chemical
+        label: anlotinib
+    delivery:
+      mode: not_stated
+- experiment_id: e3
+  locator: Figure 4 CTCAE
+  assay: UNRESOLVED:clinical adverse event assessment
+  design: non_randomised_intervention
+  context_id: c1
+  reported_n: 36
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+  variable:
+    components:
+    - action: treatment
+      entity:
+        kind: chemical
+        label: docetaxel
+    - action: treatment
+      entity:
+        kind: chemical
+        label: anlotinib
+    delivery:
+      mode: not_stated

@@ -1,0 +1,1576 @@
+schema_version: '0.4'
+paper_id: PMC13885933
+claims:
+- subject:
+    kind: measured_outcome
+    label: proceeding to surgery
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Leeds derivation
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: text
+  locator:
+    section: Results
+    quote: Out of the 106 patients, 99 patients proceeded to surgery. The remaining 7 patients were unable to proceed due
+      to progressive disease (n = 3), patient being deemed unfit (n = 2), toxicity (n = 1), or patient declined surgery (n
+      = 1).
+  notes: Seven did not proceed. Reported reasons include three progression and two fitness, but drop subgroup alone lists
+    three fitness.
+  reported_stats:
+    numerator: 99
+    denominator: 106
+  claim_id: PMC13885933.c01
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: PD-L1 expression distribution
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Spanish validation
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: PD-L1 expression level (n, %) .002 <1% 8 (13.3%) 32 (30.1%) 1%-49% 31 (51.6%) 24 (22.7%) >49% 21 (35%) 36 (34.0%)
+      Unknown - 14 (13.2%)
+  notes: 14 unknown in derivation, none in validation.
+  reported_stats:
+    p_value: 0.002
+  comparison:
+    type: two_group
+    comparator:
+      label: Leeds derivation
+  claim_id: PMC13885933.c02
+  context_id: c3
+- subject:
+    kind: measured_outcome
+    label: clinical stage
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Spanish validation
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Clinical stage .025 Stage II 13 (22%) 39 (37%) Stage IIIA 31 (52%) 54 (51%) Stage IIIB 16 (26%) 13 (12%)
+  notes: Stage IIIB 26% vs 12%.
+  reported_stats:
+    p_value: 0.025
+  comparison:
+    type: two_group
+    comparator:
+      label: Leeds derivation
+  claim_id: PMC13885933.c03
+  context_id: c3
+- subject:
+    kind: measured_outcome
+    label: nivolumab receipt
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Spanish validation
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Immunotherapy agent .006 Nivolumab 56 (93%) 82 (77%) Pembrolizumab 4 (6.7%) 24 (23%)
+  notes: 56/60 vs 82/106.
+  reported_stats:
+    p_value: 0.006
+  comparison:
+    type: two_group
+    comparator:
+      label: Leeds derivation
+  claim_id: PMC13885933.c04
+  context_id: c3
+- subject:
+    kind: measured_outcome
+    label: forced expiratory volume in one second
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Leeds derivation
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: text
+  locator:
+    section: Results
+    quote: The median baseline FEV1 was 87% (IQR 72-95). The median change in FEV1 was calculated as the post-NCTIO value
+      minus the baseline value and was a decrease of 1 percentage point (IQR −4.5 to +5.5).
+  notes: Post minus pre percentage points, IQR −4.5 to +5.5. Baseline median 87% predicted.
+  reported_stats:
+    median: -1
+    n: 106
+  claim_id: PMC13885933.c05
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: diffusing capacity of the lung for carbon monoxide
+    id: EFO:0009369
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Leeds derivation
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: text
+  locator:
+    section: Results
+    quote: The median baseline DLCO was 81% (IQR 69-90). The median change in DLCO was similarly calculated as the post-NCTIO
+      value minus the baseline value and was a decrease of 11 percentage points (IQR −18 to −5).
+  notes: Post minus pre percentage points, IQR −18 to −5. Baseline median 81% predicted.
+  reported_stats:
+    median: -11
+    n: 106
+  claim_id: PMC13885933.c06
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: relative DLCO decline over 18%
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Leeds derivation
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: text
+  locator:
+    section: Results
+    quote: Patients who experienced a DLCO decrease >18%, corresponding to the 75th percentile or greater of the DLCO drop
+      distribution were categorized in the DLCO drop group. In the derivation set, 27 out of the 106 patients suffered such
+      a DLCO drop.
+  notes: Upper quartile threshold based on relative fall, distinct from percentage point change.
+  reported_stats:
+    numerator: 27
+    denominator: 106
+  claim_id: PMC13885933.c07
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: age
+    id: EFO:0000246
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: relative DLCO decline over 18%
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Age 67.1 (9.7) 65.3 (8.8) .28
+  notes: 67.1 vs 65.3
+  reported_stats:
+    p_value: 0.28
+  comparison:
+    type: two_group
+    comparator:
+      label: no such DLCO decline
+  claim_id: PMC13885933.c08
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: male sex
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: relative DLCO decline over 18%
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Sex male (n, %) 14 (51.8%) 46 (58.2%) .56
+  notes: 14 vs 46
+  reported_stats:
+    p_value: 0.56
+  comparison:
+    type: two_group
+    comparator:
+      label: no such DLCO decline
+  claim_id: PMC13885933.c09
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: diffusing capacity of the lung for carbon monoxide
+    id: EFO:0009369
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: relative DLCO decline over 18%
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Baseline DLCO% 82.7% (17.0) 78.9% (15.4) .20
+  notes: Baseline 82.7 vs 78.9%
+  reported_stats:
+    p_value: 0.2
+  comparison:
+    type: two_group
+    comparator:
+      label: no such DLCO decline
+  claim_id: PMC13885933.c10
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: baseline FEV1
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: relative DLCO decline over 18%
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Baseline FEV1% 86.5% (15.0) 85.8% (18.9) .86
+  notes: 86.5 vs 85.8%
+  reported_stats:
+    p_value: 0.86
+  comparison:
+    type: two_group
+    comparator:
+      label: no such DLCO decline
+  claim_id: PMC13885933.c11
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: moderate or severe COPD
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: relative DLCO decline over 18%
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Moderate to severe COPD (n, %) 7 (25.9%) 25 (31.6%) .63
+  notes: 7 vs 25
+  reported_stats:
+    p_value: 0.63
+  comparison:
+    type: two_group
+    comparator:
+      label: no such DLCO decline
+  claim_id: PMC13885933.c12
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: PD-L1 at least 50%
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: relative DLCO decline over 18%
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: PD-L1 ≥ 50% (n, %) 5 (18.5%) 31 (39.2%) .053
+  notes: 5/27 vs 31/79. S124 uses >50% with reversed conditioning.
+  reported_stats:
+    p_value: 0.053
+  comparison:
+    type: two_group
+    comparator:
+      label: no such DLCO decline
+  claim_id: PMC13885933.c13
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: current smoking
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: relative DLCO decline over 18%
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Current smokers (n, %) 14 (51.8%) 29 (36.7%) .17
+  notes: 14 vs 29
+  reported_stats:
+    p_value: 0.17
+  comparison:
+    type: two_group
+    comparator:
+      label: no such DLCO decline
+  claim_id: PMC13885933.c14
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: squamous histology
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: relative DLCO decline over 18%
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Histology squamous (as opposed to non-squamous) 13 (48%) 33 (42%) .56
+  notes: 13 vs 33
+  reported_stats:
+    p_value: 0.56
+  comparison:
+    type: two_group
+    comparator:
+      label: no such DLCO decline
+  claim_id: PMC13885933.c15
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: under three cycles
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: relative DLCO decline over 18%
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Number of cycles <3 2 (7.4%) 7 (8.9%) 1
+  notes: 2 vs 7
+  reported_stats:
+    p_value: 1
+  comparison:
+    type: two_group
+    comparator:
+      label: no such DLCO decline
+  claim_id: PMC13885933.c16
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: clinical stage
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: relative DLCO decline over 18%
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Clinical stage .31 Stage II 11(41%) 28 (35%) Stage IIIA 15 (56%) 39 (49%) Stage IIIB 1 (3.7%) 12 (15%)
+  notes: II, IIIA and IIIB distribution
+  reported_stats:
+    p_value: 0.31
+  comparison:
+    type: two_group
+    comparator:
+      label: no such DLCO decline
+  claim_id: PMC13885933.c17
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: minimally invasive approach
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: relative DLCO decline over 18%
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Minimally invasive approach 16 (59%) 55 (70%) .32
+  notes: 16 vs 55. Table uses all patients.
+  reported_stats:
+    p_value: 0.32
+  comparison:
+    type: two_group
+    comparator:
+      label: no such DLCO decline
+  claim_id: PMC13885933.c18
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: resection extent
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: relative DLCO decline over 18%
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Extent of resection .77 Lobectomy 19 (70%) 66 (84%) Bilobectomy 1 (3.7%) 4 (5.1%) Pneumonectomy 1 (3.7%) 4 (5.1%)
+      Wedge resection 1 (3.7%) 1 (1.2%)
+  notes: Rows sum to 22 vs 75, short of 99 total operations.
+  reported_stats:
+    p_value: 0.77
+  comparison:
+    type: two_group
+    comparator:
+      label: no such DLCO decline
+  claim_id: PMC13885933.c19
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: relative DLCO decline over 18%
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: nivolumab
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: text
+  locator:
+    section: Results
+    quote: There was no difference in the frequency of DLCO drop between patients who received Nivolumab corresponding to
+      38% of patients and those who received Pembrolizumab which was 21% of patients (P = .60).
+  notes: Reported 38% vs 21% inconsistent with total 27 drops and group sizes 82 and 24. No reconstructed counts.
+  reported_stats:
+    p_value: 0.6
+  comparison:
+    type: two_group
+    comparator:
+      label: pembrolizumab
+  claim_id: PMC13885933.c20
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: failure to reach surgery
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: relative DLCO decline over 18%
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: text
+  locator:
+    section: Results
+    quote: Among the patients with DLCO drop, 5 of them (19%) were unable to proceed to surgery (2 patients due to progressive
+      disease and 3 patients due to fitness), compared to an attrition rate of 2.5% among those without DLCO drop (2 patients)
+      (P = .011).
+  notes: 5/27 vs 2/79. Fitness count differs from overall summary.
+  reported_stats:
+    p_value: 0.011
+  comparison:
+    type: two_group
+    comparator:
+      label: no such DLCO decline
+  claim_id: PMC13885933.c21
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: delay to surgery
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: relative DLCO decline over 18%
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: text
+  locator:
+    section: Results
+    quote: The median delay to surgery was similar in patients who experienced a DLCO drop and in those who did not (5.3 weeks,
+      IQR 4.7-7 vs 5.3 weeks, IQR 4.7-6.1, P = .81).
+  notes: Median 5.3 weeks both.
+  reported_stats:
+    p_value: 0.81
+  comparison:
+    type: two_group
+    comparator:
+      label: no such DLCO decline
+  claim_id: PMC13885933.c22
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: lobectomy
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: relative DLCO decline over 18%
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: text
+  locator:
+    section: Results
+    quote: The most frequent operation was lobectomy in both the groups (86% lobectomy for patients with DLCO drop vs 88%
+      lobectomy for patients without a DLCO drop, P = .82).
+  notes: 86% vs 88%, denominators unclear.
+  reported_stats:
+    p_value: 0.82
+  comparison:
+    type: two_group
+    comparator:
+      label: no such DLCO decline
+  claim_id: PMC13885933.c23
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: cardiopulmonary complications
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: relative DLCO decline over 18%
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: The incidence of cardiopulmonary complications occurred in 4 patients (15%) in the DLCO drop group and in 19 patients
+      (24%) in those without drop (P = .42).
+  notes: 4 vs 19. Table uses all 27 and 79, including nonoperated patients.
+  reported_stats:
+    p_value: 0.42
+  comparison:
+    type: two_group
+    comparator:
+      label: no such DLCO decline
+  claim_id: PMC13885933.c24
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: pathological complete response
+    id: EFO:0009697
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: relative DLCO decline over 18%
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: text
+  locator:
+    section: Results
+    quote: The rates of pathological complete response (22% in DLCO drop group vs 24% in no DLCO drop group, P = 1) and major
+      pathological response (37% in DLCO drop group vs 48% in no DLCO drop group, P = .32) were similar in both the groups.
+  notes: 22% vs 24%
+  reported_stats:
+    p_value: 1
+  comparison:
+    type: two_group
+    comparator:
+      label: no such DLCO decline
+  claim_id: PMC13885933.c25
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: major pathological response
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: relative DLCO decline over 18%
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: text
+  locator:
+    section: Results
+    quote: The rates of pathological complete response (22% in DLCO drop group vs 24% in no DLCO drop group, P = 1) and major
+      pathological response (37% in DLCO drop group vs 48% in no DLCO drop group, P = .32) were similar in both the groups.
+  notes: 37% vs 48%, includes complete response.
+  reported_stats:
+    p_value: 0.32
+  comparison:
+    type: two_group
+    comparator:
+      label: no such DLCO decline
+  claim_id: PMC13885933.c26
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: conversion to open surgery
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: relative DLCO decline over 18%
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: text
+  locator:
+    section: Results
+    quote: The conversion rates were similar in both the groups (13% in DLCO drop group vs 22% in no DLCO drop group).
+  notes: Compared with 22 in reference group. Units are percent for conversion. No P supplied.
+  reported_stats:
+    percent: 13
+  claim_id: PMC13885933.c27
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: postoperative length of stay
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: relative DLCO decline over 18%
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: text
+  locator:
+    section: Results
+    quote: Median postoperative stay was similar in both the groups, 5.5 days (IQR 3-7) days in the DLCO drop group and 5
+      days (IQR 4-8) in the no DLCO drop group.
+  notes: Compared with 5 in reference group. Units are days for stay. No P supplied.
+  reported_stats:
+    median: 5.5
+  claim_id: PMC13885933.c28
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: any complication
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: relative DLCO decline over 18%
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Any complication 16 (59%) 46 (58%)
+  notes: Compared with 46/79. Printed denominators include nonoperated patients and complications may overlap.
+  reported_stats:
+    numerator: 16
+    denominator: 27
+  claim_id: PMC13885933.c29
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: pneumonia
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: relative DLCO decline over 18%
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Pneumonia 4 (15%) 7 (8.8%)
+  notes: Compared with 7/79. Printed denominators include nonoperated patients and complications may overlap.
+  reported_stats:
+    numerator: 4
+    denominator: 27
+  claim_id: PMC13885933.c30
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: atelectasis needing bronchoscopy
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: relative DLCO decline over 18%
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Atelectasis requiring bronchoscopy 0 1 (1.3%)
+  notes: Compared with 1/79. Printed denominators include nonoperated patients and complications may overlap.
+  reported_stats:
+    numerator: 0
+    denominator: 27
+  claim_id: PMC13885933.c31
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: prolonged air leak
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: relative DLCO decline over 18%
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: PAL 2 (7.4%) 9 (11%)
+  notes: Compared with 9/79. Printed denominators include nonoperated patients and complications may overlap.
+  reported_stats:
+    numerator: 2
+    denominator: 27
+  claim_id: PMC13885933.c32
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: atrial fibrillation
+    id: MP:0008543
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: relative DLCO decline over 18%
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: AF 1 (3.7%) 4
+  notes: Compared with 4/79. Printed denominators include nonoperated patients and complications may overlap.
+  reported_stats:
+    numerator: 1
+    denominator: 27
+  claim_id: PMC13885933.c33
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: respiratory failure or reintubation
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: relative DLCO decline over 18%
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Respiratory failure/reintubation 1 (3.7%) 0
+  notes: Compared with 0/79. Printed denominators include nonoperated patients and complications may overlap.
+  reported_stats:
+    numerator: 1
+    denominator: 27
+  claim_id: PMC13885933.c34
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: bronchopleural fistula
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: relative DLCO decline over 18%
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: BPF 0 2 (2.5%)
+  notes: Compared with 2/79. Printed denominators include nonoperated patients and complications may overlap.
+  reported_stats:
+    numerator: 0
+    denominator: 27
+  claim_id: PMC13885933.c35
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: ICU admission
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: relative DLCO decline over 18%
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: ICU admission 1 (3.7%) 1 (1.3%)
+  notes: Compared with 1/79. Printed denominators include nonoperated patients and complications may overlap.
+  reported_stats:
+    numerator: 1
+    denominator: 27
+  claim_id: PMC13885933.c36
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: other complications
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: relative DLCO decline over 18%
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Others 9 (33%) 20 (25%)
+  notes: Compared with 20/79. Printed denominators include nonoperated patients and complications may overlap.
+  reported_stats:
+    numerator: 9
+    denominator: 27
+  claim_id: PMC13885933.c37
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: 90-day mortality
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: relative DLCO decline over 18%
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 90-day mortality 1 (3.7%) 1 (1.3%)
+  notes: Compared with 1/79. Printed denominators include nonoperated patients and complications may overlap.
+  reported_stats:
+    numerator: 1
+    denominator: 27
+  claim_id: PMC13885933.c38
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: cardiopulmonary complications
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: post-treatment DLCO below 60%
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: text
+  locator:
+    section: Results
+    quote: The incidence of cardiopulmonary complications of patients with post-treatment DLCO < 60% was 17% compared to 25%
+      in those with a higher post-treatment DLCO, P = .55.
+  notes: 17% vs 25%
+  reported_stats:
+    p_value: 0.55
+  comparison:
+    type: two_group
+    comparator:
+      label: higher DLCO
+  claim_id: PMC13885933.c39
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: postoperative length of stay
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: post-treatment DLCO below 60%
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: text
+  locator:
+    section: Results
+    quote: 'We also found a similar median postoperative stay between the 2 groups: 5 days (IQR 3-9) in patients with post-treatment
+      DLCO < 60% vs 5 (IQR 4-8) in those with higher DLCO, P = .92.'
+  notes: Both medians 5 days
+  reported_stats:
+    p_value: 0.92
+  comparison:
+    type: two_group
+    comparator:
+      label: higher DLCO
+  claim_id: PMC13885933.c40
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: cardiopulmonary complications
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: DLCO decline at least 18%
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: text
+  locator:
+    section: Results
+    quote: To further explore the clinical relevance of post-treatment DLCO decline, an exploratory Firth penalized logistic
+      regression analysis was performed for postoperative cardiopulmonary complications. The model included DLCO decline ≥18%,
+      age, sex, minimally invasive surgery, extent of resection (lobectomy or greater), baseline FEV1, and baseline DLCO.
+      DLCO decline ≥18% was not independently associated with postoperative cardiopulmonary complications (OR 0.54, 95% CI
+      0.17-1.71; P = .295).
+  notes: Exploratory Firth fit. Inclusive boundary in regression differs from S96. Exact model n unclear. Other covariates
+    nonsignificant.
+  reported_stats:
+    p_value: 0.295
+    odds_ratio: 0.54
+    ci:
+      low: 0.17
+      high: 1.71
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: smaller decline
+    adjusted_for:
+    - label: age
+    - label: sex
+    - label: minimally invasive surgery
+    - label: extent
+    - label: baseline FEV1
+    - label: baseline DLCO
+  claim_id: PMC13885933.c41
+  context_id: c1
+- subject:
+    kind: exposure
+    label: baseline DLCO
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: diffusing capacity of the lung for carbon monoxide
+    id: EFO:0009369
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: text
+  locator:
+    section: Results
+    quote: 'The following variables were retained in the final model: baseline DLCO (P < .001), age (P < .001), PD-L1 expression
+      (P = .043), current smoker status (P = .10). The regression analysis led to the following equation to calculate post-treatment
+      DLCO:'
+  notes: Post-treatment DLCO % predicted. Coefficient from displayed equation. Current vs other smoking. Retention P<.15,
+    nominal significance .05. PD-L1 missing in 14, no imputation.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    beta: 0.747
+  comparison:
+    type: continuous
+    adjusted_for:
+    - label: age
+    - label: PD-L1 percentage
+    - label: current smoking
+    time:
+      label: post-treatment
+  claim_id: PMC13885933.c42
+  context_id: c1
+- subject:
+    kind: exposure
+    label: age
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: diffusing capacity of the lung for carbon monoxide
+    id: EFO:0009369
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: text
+  locator:
+    section: Results
+    quote: 'The following variables were retained in the final model: baseline DLCO (P < .001), age (P < .001), PD-L1 expression
+      (P = .043), current smoker status (P = .10). The regression analysis led to the following equation to calculate post-treatment
+      DLCO:'
+  notes: Post-treatment DLCO % predicted. Coefficient from displayed equation. Current vs other smoking. Retention P<.15,
+    nominal significance .05. PD-L1 missing in 14, no imputation.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    beta: -0.34
+  comparison:
+    type: continuous
+    adjusted_for:
+    - label: baseline DLCO
+    - label: PD-L1 percentage
+    - label: current smoking
+    time:
+      label: post-treatment
+  claim_id: PMC13885933.c43
+  context_id: c1
+- subject:
+    kind: exposure
+    label: PD-L1 percentage
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: diffusing capacity of the lung for carbon monoxide
+    id: EFO:0009369
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: text
+  locator:
+    section: Results
+    quote: 'The following variables were retained in the final model: baseline DLCO (P < .001), age (P < .001), PD-L1 expression
+      (P = .043), current smoker status (P = .10). The regression analysis led to the following equation to calculate post-treatment
+      DLCO:'
+  notes: Post-treatment DLCO % predicted. Coefficient from displayed equation. Current vs other smoking. Retention P<.15,
+    nominal significance .05. PD-L1 missing in 14, no imputation.
+  reported_stats:
+    p_value: 0.043
+    beta: 0.037
+  comparison:
+    type: continuous
+    adjusted_for:
+    - label: baseline DLCO
+    - label: age
+    - label: current smoking
+    time:
+      label: post-treatment
+  claim_id: PMC13885933.c44
+  context_id: c1
+- subject:
+    kind: exposure
+    label: current smoking
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: diffusing capacity of the lung for carbon monoxide
+    id: EFO:0009369
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: text
+  locator:
+    section: Results
+    quote: 'The following variables were retained in the final model: baseline DLCO (P < .001), age (P < .001), PD-L1 expression
+      (P = .043), current smoker status (P = .10). The regression analysis led to the following equation to calculate post-treatment
+      DLCO:'
+  notes: Post-treatment DLCO % predicted. Coefficient from displayed equation. Current vs other smoking. Retention P<.15,
+    nominal significance .05. PD-L1 missing in 14, no imputation.
+  reported_stats:
+    p_value: 0.1
+    beta: -2.55
+  comparison:
+    type: two_group
+    comparator:
+      label: non-current smoker
+    adjusted_for:
+    - label: baseline DLCO
+    - label: age
+    - label: PD-L1 percentage
+    time:
+      label: post-treatment
+  claim_id: PMC13885933.c45
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: observed minus predicted DLCO
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: external validation
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: The median predicted post-NCTIO DLCO was 66% (IQR 59-79) compared to an observed value of 73% (IQR 59-83). The
+      median difference between observed and predicted DLCO was 3.3% (IQR −2.7 + 8.8). Visual assessment of the calibration
+      plot demonstrated good agreement between observed and predicted post-treatment DLCO values, with the LOWESS curve closely
+      following the line of identity (Figure 1).
+  notes: Median difference IQR −2.7 to 8.8. Observed 73 vs predicted 66% medians. General underprediction, curves cross near
+    high end.
+  reported_stats:
+    n: 60
+    median: 3.3
+  claim_id: PMC13885933.c46
+  context_id: c2
+- claim_kind: method_performance
+  method:
+    kind: method
+    label: Four-variable post-treatment DLCO model
+  task:
+    label: post-treatment DLCO
+  comparison_outcome: standalone
+  metrics:
+  - name: R squared
+    method_value: 0.6
+    higher_is_better: true
+  - name: RMSE percentage points
+    method_value: 11.6
+    higher_is_better: false
+  significance: not_tested
+  evaluation_split: held_out_external
+  backed_by:
+  - e3
+  rests_on: text
+  locator:
+    section: Results
+    quote: In addition, the prediction model explained 60% of the variability in post-treatment DLCO (R2 = 0.60). The root
+      mean squared error was 11.6 percentage points.
+  notes: External validation, 60 patients. Figure shows calibration, metrics in text.
+  claim_id: PMC13885933.c47
+  context_id: c2
+- subject:
+    kind: measured_outcome
+    label: prediction below 60% given observed DLCO below 60%
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Spanish validation
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: text
+  locator:
+    section: Results
+    quote: There were 17 patients with an observed post-treatment DLCO of <60%. The model predicted the post-treatment DLCO
+      was lower than 60% in 14 of these patients (82%) and lower than 65% in all 17 patients (100%).
+  notes: Same cutoff.
+  reported_stats:
+    numerator: 14
+    denominator: 17
+    percent: 82
+  claim_id: PMC13885933.c48
+  context_id: c2
+- subject:
+    kind: measured_outcome
+    label: prediction below 65% given observed DLCO below 60%
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Spanish validation
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: text
+  locator:
+    section: Results
+    quote: There were 17 patients with an observed post-treatment DLCO of <60%. The model predicted the post-treatment DLCO
+      was lower than 60% in 14 of these patients (82%) and lower than 65% in all 17 patients (100%).
+  notes: Candidate cutoff.
+  reported_stats:
+    numerator: 17
+    denominator: 17
+    percent: 100
+  claim_id: PMC13885933.c49
+  context_id: c2
+- subject:
+    kind: measured_outcome
+    label: reported correct classification at 60%
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Spanish validation
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: text
+  locator:
+    section: Results
+    quote: The model correctly predicted 39 out of 41 patients (95%) with observed post-NCTIO DLCO ≥ 60% (the remaining 2
+      had a post-treatment DLCO of 59%).
+  notes: Ambiguous denominator. 17 below 60 would leave 43 of 60, and the stated two exceptions had 59%. No specificity inferred.
+  reported_stats:
+    numerator: 39
+    denominator: 41
+    percent: 95
+  claim_id: PMC13885933.c50
+  context_id: c2
+- subject:
+    kind: measured_outcome
+    label: predicted DLCO above 65%
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Spanish validation
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: text
+  locator:
+    section: Results
+    quote: Thirty-eight out 60 had a predicted DLCO > 65%, all patients with a predicted DLCO > 65% had an observed DLCO ≥
+      60%.
+  notes: All 38 had observed DLCO ≥60%. No validation of omission of testing.
+  reported_stats:
+    numerator: 38
+    denominator: 60
+  claim_id: PMC13885933.c51
+  context_id: c2
+- subject:
+    kind: measured_outcome
+    label: median paired DLCO difference
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: external paired measurements
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: text
+  locator:
+    section: Results
+    quote: In addition, the null hypothesis that the median paired difference was less than the predefined maximum clinically
+      acceptable threshold of 5 was tested using the Wilcoxon signed rank test showing no difference (P = .15).
+  notes: Signed-rank test as described. Does not establish equivalence.
+  reported_stats:
+    p_value: 0.15
+  comparison:
+    type: two_group
+    comparator:
+      label: five-point threshold
+  claim_id: PMC13885933.c52
+  context_id: c2
+- subject:
+    kind: measured_outcome
+    label: post-treatment DLCO below 60%
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: baseline DLCO over 80%
+  direction: present
+  significance: not_tested
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: text
+  locator:
+    section: Discussion
+    quote: Approximately 50% of the patients included in this study had normal baseline values of gas exchange (DLCO > 80%).
+      Among them only 1 patient experienced a post-treatment drop to lower than 60%.
+  notes: One patient crossed. Denominator and cohort unclear, prospectively testing selective omission remains open.
+  claim_id: PMC13885933.c53
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: relative DLCO decline over 18%
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: PD-L1 over 50%
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: text
+  locator:
+    section: Results
+    quote: Fewer patients with a tumour expressing PD-L1 > 50% experienced a DLCO drop (14% vs 32%, P = .053).
+  notes: 14% vs 32%. Text uses strict boundary unlike Table 2, with reverse conditioning and uncertain missingness.
+  reported_stats:
+    p_value: 0.053
+  comparison:
+    type: two_group
+    comparator:
+      label: other expression
+  claim_id: PMC13885933.c54
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: approximately linear relation of baseline DLCO to change
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Leeds derivation
+  direction: present
+  significance: not_tested
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: text
+  locator:
+    section: Results
+    quote: Visual inspection of the scatter plot with fitted linear and LOWESS curves suggested an approximately linear relationship
+      between baseline DLCO and the change in DLCO, with only minor deviation at the upper end of the predictor distribution
+      where observations were sparse.
+  notes: Visual assessment by authors, sparse high end. Separate from external calibration.
+  claim_id: PMC13885933.c55
+  context_id: c1
+discrepancies:
+- discrepancy_id: PMC13885933.d01
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: The remaining 7 patients were unable to proceed due to progressive disease (n = 3), patient being deemed unfit
+      (n = 2), toxicity (n = 1), or patient declined surgery (n = 1).
+  - locator:
+      section: Results
+    quote: Among the patients with DLCO drop, 5 of them (19%) were unable to proceed to surgery (2 patients due to progressive
+      disease and 3 patients due to fitness), compared to an attrition rate of 2.5% among those without DLCO drop (2 patients)
+      (P = .011).
+  claim_ids:
+  - PMC13885933.c21
+- discrepancy_id: PMC13885933.d02
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: The model slightly underpredicted the observed value across all value ranges.
+  - locator:
+      section: Results
+      figure_or_table: Figure 1
+    read_from_figure: true
+    quote: Predicted curve rises above observed at the right edge.
+  claim_ids:
+  - PMC13885933.c46
+- discrepancy_id: PMC13885933.d03
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: There were 17 patients with an observed post-treatment DLCO of <60%.
+  - locator:
+      section: Results
+    quote: The model correctly predicted 39 out of 41 patients (95%) with observed post-NCTIO DLCO ≥ 60% (the remaining 2
+      had a post-treatment DLCO of 59%).
+  claim_ids:
+  - PMC13885933.c50

@@ -1,0 +1,95 @@
+schema_version: '0.4'
+paper_id: PMC13885933
+models: []
+contexts:
+- context_id: c1
+  taxon: NCBITaxon:9606
+  model_system: human_in_vivo
+  anatomy:
+  - kind: anatomy
+    label: lung
+    id: UBERON:0002048
+  cell_type: []
+  sex: mixed
+  age_or_stage: adult
+  strain_or_population: Leeds stage IIA–IIIB after neoadjuvant chemoimmunotherapy
+  disease_state:
+    kind: disease
+    label: non-small cell lung carcinoma
+    id: MONDO:0005233
+- context_id: c2
+  taxon: NCBITaxon:9606
+  model_system: human_in_vivo
+  anatomy:
+  - kind: anatomy
+    label: lung
+    id: UBERON:0002048
+  cell_type: []
+  sex: mixed
+  age_or_stage: adult
+  strain_or_population: Two Spanish centers, external validation after neoadjuvant chemoimmunotherapy
+  disease_state:
+    kind: disease
+    label: non-small cell lung carcinoma
+    id: MONDO:0005233
+- context_id: c3
+  taxon: NCBITaxon:9606
+  model_system: human_in_vivo
+  anatomy:
+  - kind: anatomy
+    label: lung
+    id: UBERON:0002048
+  cell_type: []
+  sex: mixed
+  age_or_stage: adult
+  strain_or_population: Leeds and Spanish centers, resectable NSCLC
+  disease_state:
+    kind: disease
+    label: non-small cell lung carcinoma
+    id: MONDO:0005233
+experiments:
+- experiment_id: e1
+  locator: Results, Tables 2–3 and paired function
+  assay: UNRESOLVED:pulmonary function testing and chart review
+  design: retrospective_cohort
+  context_id: c1
+  reported_n: 106
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: e2
+  locator: Model development, starting cohort
+  assay: OBI:0200103
+  design: retrospective_cohort
+  context_id: c1
+  reported_n: 106
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: e3
+  locator: External validation, Figure 1
+  assay: UNRESOLVED:pulmonary function testing
+  design: retrospective_cohort
+  context_id: c2
+  reported_n: 60
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: e4
+  locator: Table 1 combined cohorts
+  assay: UNRESOLVED:clinical record review
+  design: retrospective_cohort
+  context_id: c3
+  reported_n: 166
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: e5
+  locator: Surgical outcomes, exploratory Firth regression, surgical cohort
+  assay: STATO:0000149
+  design: retrospective_cohort
+  context_id: c1
+  reported_n: 99
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
