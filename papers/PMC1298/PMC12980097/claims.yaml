@@ -1,0 +1,2329 @@
+schema_version: '0.4'
+paper_id: PMC12980097
+claims:
+- subject:
+    kind: measured_outcome
+    label: mortality
+    id: EFO:0004352
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: enrolled men at one year
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: Therefore, 101 patients were included in the study. During follow-up, three patients (3.0%) dropped out of the
+      observation. Of the remaining 98 patients 28 (27.7%) died. Seventy patients (69.3%) survived.
+  notes: Printed percentage uses enrollment denominator. Three lost, 28 died and 70 survived among 98 observed. One death
+    within 72 hours excluded before enrollment.
+  reported_stats:
+    numerator: 28
+    denominator: 101
+    percent: 27.7
+  claim_id: PMC12980097.c01
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: cardiac troponin I measurement
+    id: EFO:0010071
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: postoperative peak in all enrolled
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Preoperative 0.01 (0.01;0.02)b 0.01 (0.005;0.01)b 0.01 (0.01;0.02)b 0.95 [0.73-1.24]c 0.709 Postoperatived 0.02
+      (0.01;0.04) 0.03 (0.02;0.05) 0.02 (0.01;0.03) 1.05 [0.99-1.11]c 0.067
+  notes: Footnote b, medians in ng/mL. Peak of 24 and 48 hours.
+  reported_stats:
+    p_value:
+      value: 0.05
+      relation: below
+    median_post: 0.02
+    median_pre: 0.01
+  comparison:
+    type: two_group
+    comparator:
+      label: preoperative level in all enrolled
+  claim_id: PMC12980097.c02
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: cardiac troponin I measurement
+    id: EFO:0010071
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: postoperative peak in non-survivors
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Preoperative 0.01 (0.01;0.02)b 0.01 (0.005;0.01)b 0.01 (0.01;0.02)b 0.95 [0.73-1.24]c 0.709 Postoperatived 0.02
+      (0.01;0.04) 0.03 (0.02;0.05) 0.02 (0.01;0.03) 1.05 [0.99-1.11]c 0.067
+  notes: Footnote b, medians in ng/mL. Peak of 24 and 48 hours.
+  reported_stats:
+    p_value:
+      value: 0.05
+      relation: below
+    median_post: 0.03
+    median_pre: 0.01
+  comparison:
+    type: two_group
+    comparator:
+      label: preoperative level in non-survivors
+  claim_id: PMC12980097.c03
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: cardiac troponin I measurement
+    id: EFO:0010071
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: postoperative peak in survivors
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Preoperative 0.01 (0.01;0.02)b 0.01 (0.005;0.01)b 0.01 (0.01;0.02)b 0.95 [0.73-1.24]c 0.709 Postoperatived 0.02
+      (0.01;0.04) 0.03 (0.02;0.05) 0.02 (0.01;0.03) 1.05 [0.99-1.11]c 0.067
+  notes: Footnote b, medians in ng/mL. Peak of 24 and 48 hours.
+  reported_stats:
+    p_value:
+      value: 0.05
+      relation: below
+    median_post: 0.02
+    median_pre: 0.01
+  comparison:
+    type: two_group
+    comparator:
+      label: preoperative level in survivors
+  claim_id: PMC12980097.c04
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: NT-proBNP measurement
+    id: EFO:0004745
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: postoperative peak in all enrolled
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Preoperative 90 (29;244)b 105 (21;445)b 88 (33;234)b 1.08 [1.02-1.14]e 0.011 Postoperatived 529 (265;965) 809 (317;1491)a
+      450 (220;850) 1.05 [1.01-1.09]e 0.011
+  notes: Footnote b, medians in pg/mL. Peak of 24 and 48 hours.
+  reported_stats:
+    p_value:
+      value: 0.05
+      relation: below
+    median_post: 529
+    median_pre: 90
+  comparison:
+    type: two_group
+    comparator:
+      label: preoperative level in all enrolled
+  claim_id: PMC12980097.c05
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: NT-proBNP measurement
+    id: EFO:0004745
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: postoperative peak in non-survivors
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Preoperative 90 (29;244)b 105 (21;445)b 88 (33;234)b 1.08 [1.02-1.14]e 0.011 Postoperatived 529 (265;965) 809 (317;1491)a
+      450 (220;850) 1.05 [1.01-1.09]e 0.011
+  notes: Footnote b, medians in pg/mL. Peak of 24 and 48 hours.
+  reported_stats:
+    p_value:
+      value: 0.05
+      relation: below
+    median_post: 809
+    median_pre: 105
+  comparison:
+    type: two_group
+    comparator:
+      label: preoperative level in non-survivors
+  claim_id: PMC12980097.c06
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: NT-proBNP measurement
+    id: EFO:0004745
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: postoperative peak in survivors
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Preoperative 90 (29;244)b 105 (21;445)b 88 (33;234)b 1.08 [1.02-1.14]e 0.011 Postoperatived 529 (265;965) 809 (317;1491)a
+      450 (220;850) 1.05 [1.01-1.09]e 0.011
+  notes: Footnote b, medians in pg/mL. Peak of 24 and 48 hours.
+  reported_stats:
+    p_value:
+      value: 0.05
+      relation: below
+    median_post: 450
+    median_pre: 88
+  comparison:
+    type: two_group
+    comparator:
+      label: preoperative level in survivors
+  claim_id: PMC12980097.c07
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: advanced cancer stage
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: non-survivors
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: IIIB-IV 34 (33.7%) 14 (50.0%)a 19 (27.1%) 2.25 [1.07-4.73] 0.032
+  notes: 'Cross-group test, 28 vs 70. Values in percent. '
+  reported_stats:
+    p_value:
+      value: 0.05
+      relation: below
+    nonsurvivor_value: 50
+    survivor_value: 27.1
+  comparison:
+    type: two_group
+    comparator:
+      label: survivors
+    time:
+      label: one-year classification
+  claim_id: PMC12980097.c08
+  context_id: c1
+- subject:
+    kind: disease
+    label: atrial fibrillation
+    id: MONDO:0004981
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: non-survivors
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Atrial fibrillationb 10 (9.9%) 6 (21.4%)a 4 (5.7%) 2.77 [1.12-6.86] 0.027
+  notes: Cross-group test, 28 vs 70. Values in percent. Includes both historical and postoperative AF.
+  reported_stats:
+    p_value:
+      value: 0.05
+      relation: below
+    nonsurvivor_value: 21.4
+    survivor_value: 5.7
+  comparison:
+    type: two_group
+    comparator:
+      label: survivors
+    time:
+      label: one-year classification
+  claim_id: PMC12980097.c09
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: NT-proBNP measurement
+    id: EFO:0004745
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: non-survivors
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Postoperatived 529 (265;965) 809 (317;1491)a 450 (220;850) 1.05 [1.01-1.09]e 0.011
+  notes: Cross-group test, 28 vs 70. Peak postoperative median pg/mL.
+  reported_stats:
+    p_value:
+      value: 0.05
+      relation: below
+    nonsurvivor_value: 809
+    survivor_value: 450
+  comparison:
+    type: two_group
+    comparator:
+      label: survivors
+    time:
+      label: one-year classification
+  claim_id: PMC12980097.c10
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: adjuvant chemotherapy receipt
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: non-survivors
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Adjuvant chemotherapy 41 (40.6%) 6 (21.4%)a 33 (47.1%) 0.34 [0.14-0.84] 0.02
+  notes: 'Cross-group test, 28 vs 70. Values in percent. '
+  reported_stats:
+    p_value:
+      value: 0.05
+      relation: below
+    nonsurvivor_value: 21.4
+    survivor_value: 47.1
+  comparison:
+    type: two_group
+    comparator:
+      label: survivors
+    time:
+      label: one-year classification
+  claim_id: PMC12980097.c11
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: preoperative aspirin use
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: non-survivors
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Aspirin 14 (13.9%) 1 (3.6%)a 13 (18.6%) 0.20 [0.03-1.47] 0.113
+  notes: 'Cross-group test, 28 vs 70. Values in percent. '
+  reported_stats:
+    p_value:
+      value: 0.05
+      relation: below
+    nonsurvivor_value: 3.6
+    survivor_value: 18.6
+  comparison:
+    type: two_group
+    comparator:
+      label: survivors
+    time:
+      label: one-year classification
+  claim_id: PMC12980097.c12
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: myocardial injury after noncardiac surgery
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: men following NSCLC resection
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: text
+  locator:
+    section: Results
+    quote: MINS was diagnosed in 37 patients (36.6%).
+  notes: Presumed ischemic injury assessed with preoperative and 24 and 48 hour cTnI. Described as within 72 hours. No 30-day
+    surveillance. Later heart failure risk remains unresolved.
+  reported_stats:
+    numerator: 37
+    denominator: 101
+    percent: 36.6
+  claim_id: PMC12980097.c13
+  context_id: c1
+- subject:
+    kind: disease
+    label: myocardial infarction
+    id: MONDO:0005068
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: myocardial injury after noncardiac surgery
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: text
+  locator:
+    section: Results
+    quote: Within this group, postoperative MI occurred in 3 persons (8.1%), whereas the remaining 34 patients (91.9%) exhibited
+      perioperative cTnI elevation in the absence of clinical symptoms and ECG signs of acute myocardial ischemia.
+  notes: Remaining 34 had elevated troponin without symptoms or ischemic ECG changes.
+  reported_stats:
+    numerator: 3
+    denominator: 37
+    percent: 8.1
+  claim_id: PMC12980097.c14
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: mortality
+    id: EFO:0004352
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: myocardial injury after noncardiac surgery
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: text
+  locator:
+    section: Results
+    quote: At the end of the follow-up period, 15 out of 35 patients with MINS died, compared with 13 out of 63 patients without
+      MINS. Accordingly, 1-year mortality rate was significantly higher among patients who developed MINS (42.9% vs. 20.6%,
+      P = 0.02).
+  notes: 42.9% vs 20.6% among 98 with known outcome, all causes combined.
+  reported_stats:
+    p_value: 0.02
+    numerator: 15
+    denominator: 35
+    reference_deaths: 13
+    reference_total: 63
+  comparison:
+    type: two_group
+    comparator:
+      label: no postoperative myocardial injury
+    time:
+      label: one year
+  claim_id: PMC12980097.c15
+  context_id: c1
+- subject:
+    kind: exposure
+    label: age per year
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Age, years 63.0 (58;67) 62.5 (61;67) 63.0 (58;67) 1.0 [0.94-1.07] 0.971
+  notes: 'All-cause death HR, direction for overall survival. Univariate Cox model. '
+  reported_stats:
+    p_value: 0.971
+    hazard_ratio: 1
+    ci:
+      low: 0.94
+      high: 1.07
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: one year lower
+    time:
+      label: one year
+  claim_id: PMC12980097.c16
+  context_id: c1
+- subject:
+    kind: exposure
+    label: BMI per kg/m²
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: BMI, kg/m2 24.8 (23.0;29.1) 25.4 (23.0;29.6) 24.6 (23.0;28.7) 1.02 [0.95-1.09] 0.656
+  notes: 'All-cause death HR, direction for overall survival. Univariate Cox model. '
+  reported_stats:
+    p_value: 0.656
+    hazard_ratio: 1.02
+    ci:
+      low: 0.95
+      high: 1.09
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: one unit lower
+    time:
+      label: one year
+  claim_id: PMC12980097.c17
+  context_id: c1
+- subject:
+    kind: exposure
+    label: stage IIIB–IV
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: IIIB-IV 34 (33.7%) 14 (50.0%)a 19 (27.1%) 2.25 [1.07-4.73] 0.032
+  notes: 'All-cause death HR, direction for overall survival. Univariate Cox model. '
+  reported_stats:
+    p_value: 0.032
+    hazard_ratio: 2.25
+    ci:
+      low: 1.07
+      high: 4.73
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: stage I–IIIA
+    time:
+      label: one year
+  claim_id: PMC12980097.c18
+  context_id: c1
+- subject:
+    kind: disease
+    label: squamous cell lung carcinoma
+    id: MONDO:0005097
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Squamous cell carcinoma 78 (77.2%) 23 (82.1%) 52 (74.3%) 1.57 [0.60-4.12] 0.363
+  notes: 'All-cause death HR, direction for overall survival. Univariate Cox model. '
+  reported_stats:
+    p_value: 0.363
+    hazard_ratio: 1.57
+    ci:
+      low: 0.6
+      high: 4.12
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: other histologies
+    time:
+      label: one year
+  claim_id: PMC12980097.c19
+  context_id: c1
+- subject:
+    kind: disease
+    label: lung adenocarcinoma
+    id: MONDO:0005061
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Adenocarcinoma 15 (14.9%) 3 (10.7%) 12 (17.1%) 0.59 [0.18-1.96] 0.393
+  notes: 'All-cause death HR, direction for overall survival. Univariate Cox model. '
+  reported_stats:
+    p_value: 0.393
+    hazard_ratio: 0.59
+    ci:
+      low: 0.18
+      high: 1.96
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: other histologies
+    time:
+      label: one year
+  claim_id: PMC12980097.c20
+  context_id: c1
+- subject:
+    kind: exposure
+    label: smoking
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Smoking 99 (98.0%) 27 (96.4%) 69 (98.6%) 0.38 [0.05-2.78] 0.338
+  notes: 'All-cause death HR, direction for overall survival. Univariate Cox model. '
+  reported_stats:
+    p_value: 0.338
+    hazard_ratio: 0.38
+    ci:
+      low: 0.05
+      high: 2.78
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: no smoking
+    time:
+      label: one year
+  claim_id: PMC12980097.c21
+  context_id: c1
+- subject:
+    kind: exposure
+    label: hypertension
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Hypertension 22 (21.8%) 4 (14.3%) 17 (24.3%) 0.6 [0.21-1.74] 0.35
+  notes: 'All-cause death HR, direction for overall survival. Univariate Cox model. '
+  reported_stats:
+    p_value: 0.35
+    hazard_ratio: 0.6
+    ci:
+      low: 0.21
+      high: 1.74
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: no hypertension
+    time:
+      label: one year
+  claim_id: PMC12980097.c22
+  context_id: c1
+- subject:
+    kind: disease
+    label: chronic obstructive pulmonary disease
+    id: MONDO:0005002
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: COPD 55 (54.5%) 18 (64.3%) 36 (51.4%) 1.64 [0.76-3.55] 0.21
+  notes: 'All-cause death HR, direction for overall survival. Univariate Cox model. '
+  reported_stats:
+    p_value: 0.21
+    hazard_ratio: 1.64
+    ci:
+      low: 0.76
+      high: 3.55
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: no COPD
+    time:
+      label: one year
+  claim_id: PMC12980097.c23
+  context_id: c1
+- subject:
+    kind: exposure
+    label: previous myocardial infarction
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Previous MI 13 (12.9%) 3 (10.7%) 9 (12.9%) 0.89 [0.27-2.94] 0.843
+  notes: 'All-cause death HR, direction for overall survival. Univariate Cox model. '
+  reported_stats:
+    p_value: 0.843
+    hazard_ratio: 0.89
+    ci:
+      low: 0.27
+      high: 2.94
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: no previous infarction
+    time:
+      label: one year
+  claim_id: PMC12980097.c24
+  context_id: c1
+- subject:
+    kind: exposure
+    label: prior stroke or TIA
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Previous stroke/TIA 5 (5.0%) 3 (10.7%) 2 (2.9%) 3.17 [0.96-10.5] 0.059
+  notes: 'All-cause death HR, direction for overall survival. Univariate Cox model. '
+  reported_stats:
+    p_value: 0.059
+    hazard_ratio: 3.17
+    ci:
+      low: 0.96
+      high: 10.5
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: no prior stroke or TIA
+    time:
+      label: one year
+  claim_id: PMC12980097.c25
+  context_id: c1
+- subject:
+    kind: disease
+    label: diabetes mellitus
+    id: MONDO:0005015
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Diabetes 12 (11.9%) 5 (17.9%) 6 (8.6%) 2.24 [0.85-5.9] 0.103
+  notes: 'All-cause death HR, direction for overall survival. Univariate Cox model. '
+  reported_stats:
+    p_value: 0.103
+    hazard_ratio: 2.24
+    ci:
+      low: 0.85
+      high: 5.9
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: no diabetes
+    time:
+      label: one year
+  claim_id: PMC12980097.c26
+  context_id: c1
+- subject:
+    kind: disease
+    label: atrial fibrillation
+    id: MONDO:0004981
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Atrial fibrillationb 10 (9.9%) 6 (21.4%)a 4 (5.7%) 2.77 [1.12-6.86] 0.027
+  notes: All-cause death HR, direction for overall survival. Univariate Cox model. Includes three historical and seven postoperative
+    AF cases.
+  reported_stats:
+    p_value: 0.027
+    hazard_ratio: 2.77
+    ci:
+      low: 1.12
+      high: 6.86
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: no atrial fibrillation
+    time:
+      label: one year
+  claim_id: PMC12980097.c27
+  context_id: c1
+- subject:
+    kind: exposure
+    label: left ventricular ejection fraction per percentage point
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Left ventricular ejection fraction, % 69.0 (63;75) 68.5 (63;76) 70 (64;75) 1.01 [0.97-1.05] 0.789
+  notes: 'All-cause death HR, direction for overall survival. Univariate Cox model. '
+  reported_stats:
+    p_value: 0.789
+    hazard_ratio: 1.01
+    ci:
+      low: 0.97
+      high: 1.05
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: one point lower
+    time:
+      label: one year
+  claim_id: PMC12980097.c28
+  context_id: c1
+- subject:
+    kind: exposure
+    label: ACS NSQIP risk per percentage point
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: ACS NSQIP risk, % 25.1 (22.9;26.1) 25.7 (22.5;30.4) 24.8 (22.9;26.1) 1.05 [0.99-1.11] 0.103
+  notes: 'All-cause death HR, direction for overall survival. Univariate Cox model. '
+  reported_stats:
+    p_value: 0.103
+    hazard_ratio: 1.05
+    ci:
+      low: 0.99
+      high: 1.11
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: one point lower
+    time:
+      label: one year
+  claim_id: PMC12980097.c29
+  context_id: c1
+- subject:
+    kind: exposure
+    label: preoperative eGFR per mL/min/1.73 m²
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Preoperative eGFR, mL/min/1,73 m2 89.8 (83;97) 92.1 (86;97) 89.4 (79;97) 1.01 [0.98-1.03] 0.676
+  notes: 'All-cause death HR, direction for overall survival. Univariate Cox model. '
+  reported_stats:
+    p_value: 0.676
+    hazard_ratio: 1.01
+    ci:
+      low: 0.98
+      high: 1.03
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: one unit lower
+    time:
+      label: one year
+  claim_id: PMC12980097.c30
+  context_id: c1
+- subject:
+    kind: exposure
+    label: preoperative hemoglobin per g/L
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Preoperative hemoglobin, g/l 138.0 (125;150) 132.5 (121;147) 138.5 (126;152) 0.98 [0.96-1.00] 0.066
+  notes: 'All-cause death HR, direction for overall survival. Univariate Cox model. '
+  reported_stats:
+    p_value: 0.066
+    hazard_ratio: 0.98
+    ci:
+      low: 0.96
+      high: 1
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: one g/L lower
+    time:
+      label: one year
+  claim_id: PMC12980097.c31
+  context_id: c1
+- subject:
+    kind: exposure
+    label: preoperative troponin I per 0.01 ng/mL
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Preoperative 0.01 (0.01;0.02)b 0.01 (0.005;0.01)b 0.01 (0.01;0.02)b 0.95 [0.73-1.24]c 0.709
+  notes: 'All-cause death HR, direction for overall survival. Univariate Cox model. '
+  reported_stats:
+    p_value: 0.709
+    hazard_ratio: 0.95
+    ci:
+      low: 0.73
+      high: 1.24
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: 0.01 ng/mL lower
+    time:
+      label: one year
+  claim_id: PMC12980097.c32
+  context_id: c1
+- subject:
+    kind: exposure
+    label: peak postoperative troponin I per 0.01 ng/mL
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Postoperatived 0.02 (0.01;0.04) 0.03 (0.02;0.05) 0.02 (0.01;0.03) 1.05 [0.99-1.11]c 0.067
+  notes: 'All-cause death HR, direction for overall survival. Univariate Cox model. '
+  reported_stats:
+    p_value: 0.067
+    hazard_ratio: 1.05
+    ci:
+      low: 0.99
+      high: 1.11
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: 0.01 ng/mL lower
+    time:
+      label: one year
+  claim_id: PMC12980097.c33
+  context_id: c1
+- subject:
+    kind: exposure
+    label: preoperative NT-proBNP per 100 pg/mL
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Preoperative 90 (29;244)b 105 (21;445)b 88 (33;234)b 1.08 [1.02-1.14]e 0.011
+  notes: 'All-cause death HR, direction for overall survival. Univariate Cox model. '
+  reported_stats:
+    p_value: 0.011
+    hazard_ratio: 1.08
+    ci:
+      low: 1.02
+      high: 1.14
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: 100 pg/mL lower
+    time:
+      label: one year
+  claim_id: PMC12980097.c34
+  context_id: c1
+- subject:
+    kind: exposure
+    label: postoperative NT-proBNP per 100 pg/mL
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Postoperatived 529 (265;965) 809 (317;1491)a 450 (220;850) 1.05 [1.01-1.09]e 0.011
+  notes: 'All-cause death HR, direction for overall survival. Univariate Cox model. '
+  reported_stats:
+    p_value: 0.011
+    hazard_ratio: 1.05
+    ci:
+      low: 1.01
+      high: 1.09
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: 100 pg/mL lower
+    time:
+      label: one year
+  claim_id: PMC12980097.c35
+  context_id: c1
+- subject:
+    kind: exposure
+    label: pneumonectomy
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Pneumonectomy 68 (67.3%) 18 (64.3%) 48 (68.6%) 0.85 [0.39-1.83] 0.673
+  notes: 'All-cause death HR, direction for overall survival. Univariate Cox model. '
+  reported_stats:
+    p_value: 0.673
+    hazard_ratio: 0.85
+    ci:
+      low: 0.39
+      high: 1.83
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: other resection
+    time:
+      label: one year
+  claim_id: PMC12980097.c36
+  context_id: c1
+- subject:
+    kind: exposure
+    label: blood loss per mL
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Intraoperative blood loss, mL 300 (200;500) 300 (200;550) 300 (200;500) 1.0 [0.99-1.002] 0.398
+  notes: 'All-cause death HR, direction for overall survival. Univariate Cox model. '
+  reported_stats:
+    p_value: 0.398
+    hazard_ratio: 1
+    ci:
+      low: 0.99
+      high: 1.002
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: one mL lower
+    time:
+      label: one year
+  claim_id: PMC12980097.c37
+  context_id: c1
+- subject:
+    kind: exposure
+    label: surgical time per minute
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Surgery duration, min 135 (120;170) 140 (105;188) 130 (120;160) 1.002 [0.99-1.01] 0.633
+  notes: 'All-cause death HR, direction for overall survival. Univariate Cox model. '
+  reported_stats:
+    p_value: 0.633
+    hazard_ratio: 1.002
+    ci:
+      low: 0.99
+      high: 1.01
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: one minute shorter
+    time:
+      label: one year
+  claim_id: PMC12980097.c38
+  context_id: c1
+- subject:
+    kind: exposure
+    label: adjuvant chemotherapy
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Adjuvant chemotherapy 41 (40.6%) 6 (21.4%)a 33 (47.1%) 0.34 [0.14-0.84] 0.02
+  notes: 'All-cause death HR, direction for overall survival. Univariate Cox model. '
+  reported_stats:
+    p_value: 0.02
+    hazard_ratio: 0.34
+    ci:
+      low: 0.14
+      high: 0.84
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: no adjuvant chemotherapy
+    time:
+      label: one year
+  claim_id: PMC12980097.c39
+  context_id: c1
+- subject:
+    kind: exposure
+    label: postoperative radiotherapy
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Radiotherapy 14 (13.9%) 4 (14.3%) 10 (14.3%) 1.04 [0.36-2.99] 0.947
+  notes: 'All-cause death HR, direction for overall survival. Univariate Cox model. '
+  reported_stats:
+    p_value: 0.947
+    hazard_ratio: 1.04
+    ci:
+      low: 0.36
+      high: 2.99
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: no radiotherapy
+    time:
+      label: one year
+  claim_id: PMC12980097.c40
+  context_id: c1
+- subject:
+    kind: exposure
+    label: preoperative aspirin use
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Aspirin 14 (13.9%) 1 (3.6%)a 13 (18.6%) 0.20 [0.03-1.47] 0.113
+  notes: 'All-cause death HR, direction for overall survival. Univariate Cox model. '
+  reported_stats:
+    p_value: 0.113
+    hazard_ratio: 0.2
+    ci:
+      low: 0.03
+      high: 1.47
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: no aspirin
+    time:
+      label: one year
+  claim_id: PMC12980097.c41
+  context_id: c1
+- subject:
+    kind: exposure
+    label: preoperative statin
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Statin 7 (6.9%) 0 (0%) 7 (10.0%) 0.04 [0.00-16.01] 0.298
+  notes: All-cause death HR, direction for overall survival. Univariate Cox model. Printed lower CI rounded to zero. No deaths
+    among seven users.
+  reported_stats:
+    p_value: 0.298
+    hazard_ratio: 0.04
+    ci:
+      low: 0
+      high: 16.01
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: no statin
+    time:
+      label: one year
+  claim_id: PMC12980097.c42
+  context_id: c1
+- subject:
+    kind: exposure
+    label: preoperative beta blocker
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Beta-blocker 31 (30.7%) 10 (35.7%) 20 (28.6%) 1.35 [0.62-2.93] 0.446
+  notes: 'All-cause death HR, direction for overall survival. Univariate Cox model. '
+  reported_stats:
+    p_value: 0.446
+    hazard_ratio: 1.35
+    ci:
+      low: 0.62
+      high: 2.93
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: no beta blocker
+    time:
+      label: one year
+  claim_id: PMC12980097.c43
+  context_id: c1
+- subject:
+    kind: exposure
+    label: preoperative ACE inhibitor or ARB
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: ACEI/ARB 33 (32.7%) 7 (25.0%) 25 (35.7%) 0.64 [0.27-1.51] 0.311
+  notes: 'All-cause death HR, direction for overall survival. Univariate Cox model. '
+  reported_stats:
+    p_value: 0.311
+    hazard_ratio: 0.64
+    ci:
+      low: 0.27
+      high: 1.51
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: no ACE inhibitor or ARB
+    time:
+      label: one year
+  claim_id: PMC12980097.c44
+  context_id: c1
+- subject:
+    kind: exposure
+    label: myocardial injury after noncardiac surgery
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: MINS 2.45 [1.16-5.16] 0.018 2.43 [1.13-5.22] 0.023 2.98 [1.29-6.89] 0.011
+  notes: 'All-cause death HR, direction for overall survival. Univariate Cox model. '
+  reported_stats:
+    p_value: 0.018
+    hazard_ratio: 2.45
+    ci:
+      low: 1.16
+      high: 5.16
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: no postoperative myocardial injury
+    time:
+      label: one year
+  claim_id: PMC12980097.c45
+  context_id: c1
+- subject:
+    kind: exposure
+    label: myocardial injury after noncardiac surgery
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: MINS 2.45 [1.16-5.16] 0.018 2.43 [1.13-5.22] 0.023 2.98 [1.29-6.89] 0.011
+  notes: 'All-cause death HR, direction for overall survival. Adjusted Cox model. Model 1, 28 deaths, limited precision and
+    possible confounding. '
+  reported_stats:
+    p_value: 0.023
+    hazard_ratio: 2.43
+    ci:
+      low: 1.13
+      high: 5.22
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: no postoperative myocardial injury
+    adjusted_for:
+    - label: age per year
+    - label: BMI per kg/m²
+    - label: stage IIIB–IV
+    - label: ACS NSQIP risk per percentage point
+    time:
+      label: one year
+  claim_id: PMC12980097.c46
+  context_id: c1
+- subject:
+    kind: exposure
+    label: age per year
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Age, years - - 1.03 [0.95-1.10] 0.516 1.05 [0.97-1.15] 0.224
+  notes: 'All-cause death HR, direction for overall survival. Adjusted Cox model. Model 1, 28 deaths, limited precision and
+    possible confounding. '
+  reported_stats:
+    p_value: 0.516
+    hazard_ratio: 1.03
+    ci:
+      low: 0.95
+      high: 1.1
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: one year lower
+    adjusted_for:
+    - label: myocardial injury after noncardiac surgery
+    - label: BMI per kg/m²
+    - label: stage IIIB–IV
+    - label: ACS NSQIP risk per percentage point
+    time:
+      label: one year
+  claim_id: PMC12980097.c47
+  context_id: c1
+- subject:
+    kind: exposure
+    label: BMI per kg/m²
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: BMI, kg/m2 - - 1.02 [0.94-1.10] 0.694 1.07 [0.98-1.17] 0.151
+  notes: 'All-cause death HR, direction for overall survival. Adjusted Cox model. Model 1, 28 deaths, limited precision and
+    possible confounding. '
+  reported_stats:
+    p_value: 0.694
+    hazard_ratio: 1.02
+    ci:
+      low: 0.94
+      high: 1.1
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: one unit lower
+    adjusted_for:
+    - label: myocardial injury after noncardiac surgery
+    - label: age per year
+    - label: stage IIIB–IV
+    - label: ACS NSQIP risk per percentage point
+    time:
+      label: one year
+  claim_id: PMC12980097.c48
+  context_id: c1
+- subject:
+    kind: exposure
+    label: stage IIIB–IV
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: IIIB-IV cancer stage - - 2.15 [0.97-4.78] 0.059 3.21 [1.28-8.04] 0.013
+  notes: 'All-cause death HR, direction for overall survival. Adjusted Cox model. Model 1, 28 deaths, limited precision and
+    possible confounding. '
+  reported_stats:
+    p_value: 0.059
+    hazard_ratio: 2.15
+    ci:
+      low: 0.97
+      high: 4.78
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: stage I–IIIA
+    adjusted_for:
+    - label: myocardial injury after noncardiac surgery
+    - label: age per year
+    - label: BMI per kg/m²
+    - label: ACS NSQIP risk per percentage point
+    time:
+      label: one year
+  claim_id: PMC12980097.c49
+  context_id: c1
+- subject:
+    kind: exposure
+    label: ACS NSQIP risk per percentage point
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: ACS NSQIP risk, % - - 1.03 [0.97-1.09] 0.314 0.98 [0.93-1.04] 0.561
+  notes: 'All-cause death HR, direction for overall survival. Adjusted Cox model. Model 1, 28 deaths, limited precision and
+    possible confounding. '
+  reported_stats:
+    p_value: 0.314
+    hazard_ratio: 1.03
+    ci:
+      low: 0.97
+      high: 1.09
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: one point lower
+    adjusted_for:
+    - label: myocardial injury after noncardiac surgery
+    - label: age per year
+    - label: BMI per kg/m²
+    - label: stage IIIB–IV
+    time:
+      label: one year
+  claim_id: PMC12980097.c50
+  context_id: c1
+- subject:
+    kind: exposure
+    label: myocardial injury after noncardiac surgery
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: MINS 2.45 [1.16-5.16] 0.018 2.43 [1.13-5.22] 0.023 2.98 [1.29-6.89] 0.011
+  notes: 'All-cause death HR, direction for overall survival. Adjusted Cox model. Model 2, 28 deaths, limited precision and
+    possible confounding. '
+  reported_stats:
+    p_value: 0.011
+    hazard_ratio: 2.98
+    ci:
+      low: 1.29
+      high: 6.89
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: no postoperative myocardial injury
+    adjusted_for:
+    - label: age per year
+    - label: BMI per kg/m²
+    - label: stage IIIB–IV
+    - label: ACS NSQIP risk per percentage point
+    - label: atrial fibrillation
+    - label: preoperative NT-proBNP per 100 pg/mL
+    - label: postoperative NT-proBNP per 100 pg/mL
+    - label: adjuvant chemotherapy
+    - label: preoperative aspirin use
+    time:
+      label: one year
+  claim_id: PMC12980097.c51
+  context_id: c1
+- subject:
+    kind: exposure
+    label: age per year
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Age, years - - 1.03 [0.95-1.10] 0.516 1.05 [0.97-1.15] 0.224
+  notes: 'All-cause death HR, direction for overall survival. Adjusted Cox model. Model 2, 28 deaths, limited precision and
+    possible confounding. '
+  reported_stats:
+    p_value: 0.224
+    hazard_ratio: 1.05
+    ci:
+      low: 0.97
+      high: 1.15
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: one year lower
+    adjusted_for:
+    - label: myocardial injury after noncardiac surgery
+    - label: BMI per kg/m²
+    - label: stage IIIB–IV
+    - label: ACS NSQIP risk per percentage point
+    - label: atrial fibrillation
+    - label: preoperative NT-proBNP per 100 pg/mL
+    - label: postoperative NT-proBNP per 100 pg/mL
+    - label: adjuvant chemotherapy
+    - label: preoperative aspirin use
+    time:
+      label: one year
+  claim_id: PMC12980097.c52
+  context_id: c1
+- subject:
+    kind: exposure
+    label: BMI per kg/m²
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: BMI, kg/m2 - - 1.02 [0.94-1.10] 0.694 1.07 [0.98-1.17] 0.151
+  notes: 'All-cause death HR, direction for overall survival. Adjusted Cox model. Model 2, 28 deaths, limited precision and
+    possible confounding. '
+  reported_stats:
+    p_value: 0.151
+    hazard_ratio: 1.07
+    ci:
+      low: 0.98
+      high: 1.17
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: one unit lower
+    adjusted_for:
+    - label: myocardial injury after noncardiac surgery
+    - label: age per year
+    - label: stage IIIB–IV
+    - label: ACS NSQIP risk per percentage point
+    - label: atrial fibrillation
+    - label: preoperative NT-proBNP per 100 pg/mL
+    - label: postoperative NT-proBNP per 100 pg/mL
+    - label: adjuvant chemotherapy
+    - label: preoperative aspirin use
+    time:
+      label: one year
+  claim_id: PMC12980097.c53
+  context_id: c1
+- subject:
+    kind: exposure
+    label: stage IIIB–IV
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: IIIB-IV cancer stage - - 2.15 [0.97-4.78] 0.059 3.21 [1.28-8.04] 0.013
+  notes: 'All-cause death HR, direction for overall survival. Adjusted Cox model. Model 2, 28 deaths, limited precision and
+    possible confounding. '
+  reported_stats:
+    p_value: 0.013
+    hazard_ratio: 3.21
+    ci:
+      low: 1.28
+      high: 8.04
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: stage I–IIIA
+    adjusted_for:
+    - label: myocardial injury after noncardiac surgery
+    - label: age per year
+    - label: BMI per kg/m²
+    - label: ACS NSQIP risk per percentage point
+    - label: atrial fibrillation
+    - label: preoperative NT-proBNP per 100 pg/mL
+    - label: postoperative NT-proBNP per 100 pg/mL
+    - label: adjuvant chemotherapy
+    - label: preoperative aspirin use
+    time:
+      label: one year
+  claim_id: PMC12980097.c54
+  context_id: c1
+- subject:
+    kind: exposure
+    label: ACS NSQIP risk per percentage point
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: ACS NSQIP risk, % - - 1.03 [0.97-1.09] 0.314 0.98 [0.93-1.04] 0.561
+  notes: 'All-cause death HR, direction for overall survival. Adjusted Cox model. Model 2, 28 deaths, limited precision and
+    possible confounding. '
+  reported_stats:
+    p_value: 0.561
+    hazard_ratio: 0.98
+    ci:
+      low: 0.93
+      high: 1.04
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: one point lower
+    adjusted_for:
+    - label: myocardial injury after noncardiac surgery
+    - label: age per year
+    - label: BMI per kg/m²
+    - label: stage IIIB–IV
+    - label: atrial fibrillation
+    - label: preoperative NT-proBNP per 100 pg/mL
+    - label: postoperative NT-proBNP per 100 pg/mL
+    - label: adjuvant chemotherapy
+    - label: preoperative aspirin use
+    time:
+      label: one year
+  claim_id: PMC12980097.c55
+  context_id: c1
+- subject:
+    kind: disease
+    label: atrial fibrillation
+    id: MONDO:0004981
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Atrial fibrillation - - - - 2.64 [0.97-7.21] 0.059
+  notes: 'All-cause death HR, direction for overall survival. Adjusted Cox model. Model 2, 28 deaths, limited precision and
+    possible confounding. '
+  reported_stats:
+    p_value: 0.059
+    hazard_ratio: 2.64
+    ci:
+      low: 0.97
+      high: 7.21
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: no atrial fibrillation
+    adjusted_for:
+    - label: myocardial injury after noncardiac surgery
+    - label: age per year
+    - label: BMI per kg/m²
+    - label: stage IIIB–IV
+    - label: ACS NSQIP risk per percentage point
+    - label: preoperative NT-proBNP per 100 pg/mL
+    - label: postoperative NT-proBNP per 100 pg/mL
+    - label: adjuvant chemotherapy
+    - label: preoperative aspirin use
+    time:
+      label: one year
+  claim_id: PMC12980097.c56
+  context_id: c1
+- subject:
+    kind: exposure
+    label: preoperative NT-proBNP per 100 pg/mL
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Preoperative NT-proBNP, pg/mLb - - - - 1.18 [1.03-1.34]a 0.014
+  notes: All-cause death HR, direction for overall survival. Adjusted Cox model. Model 2, 28 deaths, limited precision and
+    possible confounding. Footnote b also attached to preoperative row despite one baseline measure. Postoperative value is
+    the peak.
+  reported_stats:
+    p_value: 0.014
+    hazard_ratio: 1.18
+    ci:
+      low: 1.03
+      high: 1.34
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: 100 pg/mL lower
+    adjusted_for:
+    - label: myocardial injury after noncardiac surgery
+    - label: age per year
+    - label: BMI per kg/m²
+    - label: stage IIIB–IV
+    - label: ACS NSQIP risk per percentage point
+    - label: atrial fibrillation
+    - label: postoperative NT-proBNP per 100 pg/mL
+    - label: adjuvant chemotherapy
+    - label: preoperative aspirin use
+    time:
+      label: one year
+  claim_id: PMC12980097.c57
+  context_id: c1
+- subject:
+    kind: exposure
+    label: postoperative NT-proBNP per 100 pg/mL
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Postoperative NT-proBNP, pg/mLb - - - - 0.98 [0.92-1.05]a 0.562
+  notes: All-cause death HR, direction for overall survival. Adjusted Cox model. Model 2, 28 deaths, limited precision and
+    possible confounding. Footnote b also attached to preoperative row despite one baseline measure. Postoperative value is
+    the peak.
+  reported_stats:
+    p_value: 0.562
+    hazard_ratio: 0.98
+    ci:
+      low: 0.92
+      high: 1.05
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: 100 pg/mL lower
+    adjusted_for:
+    - label: myocardial injury after noncardiac surgery
+    - label: age per year
+    - label: BMI per kg/m²
+    - label: stage IIIB–IV
+    - label: ACS NSQIP risk per percentage point
+    - label: atrial fibrillation
+    - label: preoperative NT-proBNP per 100 pg/mL
+    - label: adjuvant chemotherapy
+    - label: preoperative aspirin use
+    time:
+      label: one year
+  claim_id: PMC12980097.c58
+  context_id: c1
+- subject:
+    kind: exposure
+    label: adjuvant chemotherapy
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Adjuvant chemotherapy - - - - 0.22 [0.08-0.57] 0.002
+  notes: 'All-cause death HR, direction for overall survival. Adjusted Cox model. Model 2, 28 deaths, limited precision and
+    possible confounding. '
+  reported_stats:
+    p_value: 0.002
+    hazard_ratio: 0.22
+    ci:
+      low: 0.08
+      high: 0.57
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: no adjuvant chemotherapy
+    adjusted_for:
+    - label: myocardial injury after noncardiac surgery
+    - label: age per year
+    - label: BMI per kg/m²
+    - label: stage IIIB–IV
+    - label: ACS NSQIP risk per percentage point
+    - label: atrial fibrillation
+    - label: preoperative NT-proBNP per 100 pg/mL
+    - label: postoperative NT-proBNP per 100 pg/mL
+    - label: preoperative aspirin use
+    time:
+      label: one year
+  claim_id: PMC12980097.c59
+  context_id: c1
+- subject:
+    kind: exposure
+    label: preoperative aspirin use
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Aspirin therapy - - - - 0.09 [0.01-0.72] 0.024
+  notes: All-cause death HR, direction for overall survival. Adjusted Cox model. Model 2, 28 deaths, limited precision and
+    possible confounding. Medication ascertainment preoperative only.
+  reported_stats:
+    p_value: 0.024
+    hazard_ratio: 0.09
+    ci:
+      low: 0.01
+      high: 0.72
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: no aspirin
+    adjusted_for:
+    - label: myocardial injury after noncardiac surgery
+    - label: age per year
+    - label: BMI per kg/m²
+    - label: stage IIIB–IV
+    - label: ACS NSQIP risk per percentage point
+    - label: atrial fibrillation
+    - label: preoperative NT-proBNP per 100 pg/mL
+    - label: postoperative NT-proBNP per 100 pg/mL
+    - label: adjuvant chemotherapy
+    time:
+      label: one year
+  claim_id: PMC12980097.c60
+  context_id: c1
+- subject:
+    kind: exposure
+    label: myocardial injury after noncardiac surgery
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2
+    quote: As illustrated above, overall survival was significantly shorter in the MINS group compared with the non-MINS group
+      (log-rank P = 0.014).
+  notes: Kaplan–Meier log-rank comparison. Curve for injury ends lower at 52 weeks.
+  reported_stats:
+    p_value: 0.014
+  comparison:
+    type: survival
+    comparator:
+      label: no postoperative myocardial injury
+    time:
+      label: one year
+  claim_id: PMC12980097.c61
+  context_id: c1
+discrepancies:
+- discrepancy_id: PMC12980097.d01
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: Of the remaining 98 patients 28 (27.7%) died.
+  - locator:
+      section: Results
+      figure_or_table: Figure 1
+    read_from_figure: true
+    quote: 28 deaths among 98 analyzed after three losses from 101 enrolled.
+  claim_ids:
+  - PMC12980097.c01
+- discrepancy_id: PMC12980097.d02
+  kind: within_paper
+  statements:
+  - locator:
+      section: Methods
+    quote: Serum cardiac troponin I (cTnI) and N-terminal prohormone of brain natriuretic peptide (NT-proBNP) concentrations
+      were measured 1 hour before surgery, and at 24 and 48 hours postoperatively, using enzyme-linked immunosorbent assay
+      (Multiskan EX, Thermo Fisher Scientific, Finland) for cTnI and electrochemiluminescence immunoassay (Cobas e411, Roche
+      Diagnostics, Germany) for NT-proBNP.
+  - locator:
+      section: Results
+      figure_or_table: Table 4
+    read_from_figure: true
+    quote: Preoperative NT-proBNP marked b, footnote b denotes peak of two measurements.
+  claim_ids:
+  - PMC12980097.c57

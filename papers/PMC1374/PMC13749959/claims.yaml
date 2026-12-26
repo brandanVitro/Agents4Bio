@@ -1,0 +1,1941 @@
+schema_version: '0.4'
+paper_id: PMC13749959
+claims:
+- subject:
+    kind: measured_outcome
+    label: postoperative complication requiring intensive care
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: 45–64 years
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: During the study period, twelve patients dropped out for various reasons, including postoperative complications
+      requiring intensive care (middle-aged group n = 2; older group n = 5), refusal to continue the physiotherapy program
+      (n = 3), and transfer to another healthcare center for further treatment (n = 2).
+  notes: Loss before outcome analysis. All entrants received care, with 30 per age group completing.
+  reported_stats:
+    numerator: 2
+    denominator: 33
+  claim_id: PMC13749959.c01
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: postoperative complication requiring intensive care
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: 65–90 years
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: During the study period, twelve patients dropped out for various reasons, including postoperative complications
+      requiring intensive care (middle-aged group n = 2; older group n = 5), refusal to continue the physiotherapy program
+      (n = 3), and transfer to another healthcare center for further treatment (n = 2).
+  notes: Loss before outcome analysis. All entrants received care, with 30 per age group completing.
+  reported_stats:
+    numerator: 5
+    denominator: 39
+  claim_id: PMC13749959.c02
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: comorbidity count
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: 65–90 years
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: There were no significant differences between the groups in terms of demographic and clinical characteristics,
+      except for comorbidities (p > 0.05). Comorbidities were more frequent in the older group and included chronic obstructive
+      pulmonary disease, hypertension, diabetes mellitus, coronary artery disease, and chronic kidney failure.
+  notes: Higher burden despite similar surgery mix. ICU duration repeats these means and SDs but gives P=.256. Age itself
+    differs by design.
+  reported_stats:
+    p_value: 0.028
+    mean_older: 2.2
+    mean_younger: 1.4
+  comparison:
+    type: two_group
+    comparator:
+      label: 45–64 years
+  claim_id: PMC13749959.c03
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: baseline vital signs, symptoms and inflammatory markers
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: 65–90 years
+  direction: 'null'
+  significance: not_significant
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Baseline values of the clinical parameters, symptom-related outcomes, and inflammatory biomarkers showed no significant
+      differences between the groups (Table 3).
+  notes: All eleven baseline comparisons nonsignificant. Includes oxygen saturation, dyspnea, fatigue, pain, CRP, NLR and
+    albumin.
+  comparison:
+    type: two_group
+    comparator:
+      label: 45–64 years
+  claim_id: PMC13749959.c04
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: length of hospital stay
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: 65–90 years
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2
+    quote: There was no significant difference in LoS between the groups, with a median LoS of 7 days in both groups.
+  notes: Ward admission to discharge. Plot labels 7 [5–9] older and 7 [6–9] middle-aged differ from abstract. No untreated
+    arm or cost data. Excluded prolonged hospitalization and unstable patients.
+  reported_stats:
+    p_value: 0.34
+    median_days_older: 7
+    median_days_younger: 7
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: 45–64 years
+  claim_id: PMC13749959.c05
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: absence of observed adverse events or clinical instability
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: inpatient program participants
+  direction: present
+  significance: not_tested
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: text
+  locator:
+    section: Discussion
+    quote: Moreover, despite a significantly higher number of comorbidities in the older group, no adverse events or clinical
+      instability were observed during the program.
+  notes: Selected stable cohort. Seven ICU-related withdrawals complicate interpretation. No attribution of events to the
+    program. Intensity individualized, walking distance inconsistent between Methods and Table 1.
+  claim_id: PMC13749959.c06
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: systolic blood pressure
+    id: EFO:0006335
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: discharge in 45–64 years
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: SBP (mmHg) 117,67 ± 12,50 113,50 ± 11,829 p = 0,305 123,40 ± 17,13 120,83 ± 24,143 p = 0,526 p = 0,242η2 = 0,024f
+      = 1,400 p = 0,058η2 = 0,060f = 3,727 p = 0,780η2 = 0,052f = 0,079
+  notes: Paired comparison with Bonferroni correction, 30 participants, mmHg. Natural recovery possible. Interaction eta squared
+    .052 appears inconsistent with F=.079.
+  reported_stats:
+    p_value: 0.305
+    baseline_mean: 117.67
+    discharge_mean: 113.5
+  comparison:
+    type: two_group
+    comparator:
+      label: pre-program baseline in 45–64 years
+    time:
+      label: ward entry to discharge
+  claim_id: PMC13749959.c07
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: systolic blood pressure
+    id: EFO:0006335
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: discharge in 65–90 years
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: SBP (mmHg) 117,67 ± 12,50 113,50 ± 11,829 p = 0,305 123,40 ± 17,13 120,83 ± 24,143 p = 0,526 p = 0,242η2 = 0,024f
+      = 1,400 p = 0,058η2 = 0,060f = 3,727 p = 0,780η2 = 0,052f = 0,079
+  notes: Paired comparison with Bonferroni correction, 30 participants, mmHg. Natural recovery possible. Interaction eta squared
+    .052 appears inconsistent with F=.079.
+  reported_stats:
+    p_value: 0.526
+    baseline_mean: 123.4
+    discharge_mean: 120.83
+  comparison:
+    type: two_group
+    comparator:
+      label: pre-program baseline in 65–90 years
+    time:
+      label: ward entry to discharge
+  claim_id: PMC13749959.c08
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: systolic blood pressure
+    id: EFO:0006335
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: discharge across age groups
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: SBP (mmHg) 117,67 ± 12,50 113,50 ± 11,829 p = 0,305 123,40 ± 17,13 120,83 ± 24,143 p = 0,526 p = 0,242η2 = 0,024f
+      = 1,400 p = 0,058η2 = 0,060f = 3,727 p = 0,780η2 = 0,052f = 0,079
+  notes: Mixed ANOVA time effect in 60 completers. Interaction eta squared .052 appears inconsistent with F=.079.
+  reported_stats:
+    p_value: 0.242
+    partial_eta_squared: 0.024
+  comparison:
+    type: two_group
+    comparator:
+      label: ward baseline
+  claim_id: PMC13749959.c09
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: systolic blood pressure
+    id: EFO:0006335
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: 65–90 years
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: SBP (mmHg) 117,67 ± 12,50 113,50 ± 11,829 p = 0,305 123,40 ± 17,13 120,83 ± 24,143 p = 0,526 p = 0,242η2 = 0,024f
+      = 1,400 p = 0,058η2 = 0,060f = 3,727 p = 0,780η2 = 0,052f = 0,079
+  notes: Mixed ANOVA group effect across both assessments.
+  reported_stats:
+    p_value: 0.058
+  comparison:
+    type: two_group
+    comparator:
+      label: 45–64 years
+  claim_id: PMC13749959.c10
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: systolic blood pressure
+    id: EFO:0006335
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: change in 65–90 years
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: SBP (mmHg) 117,67 ± 12,50 113,50 ± 11,829 p = 0,305 123,40 ± 17,13 120,83 ± 24,143 p = 0,526 p = 0,242η2 = 0,024f
+      = 1,400 p = 0,058η2 = 0,060f = 3,727 p = 0,780η2 = 0,052f = 0,079
+  notes: Time by age interaction. Within-group significance does not establish a difference in change. Interaction eta squared
+    .052 appears inconsistent with F=.079.
+  reported_stats:
+    p_value: 0.78
+  comparison:
+    type: two_group
+    comparator:
+      label: change in 45–64 years
+  claim_id: PMC13749959.c11
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: diastolic blood pressure
+    id: EFO:0006336
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: discharge in 45–64 years
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: DBP (mmHg) 74,27 ± 13,27 73,50 ± 10,09 p = 0,721 72,20 ± 12,12 72,83 ± 7,95 p = 0,768 p = 0,965η2 < 0,001f = 0,002
+      p = 0,574η2 = 0,005f = 0,319 p = 0,645η2 = 0,004f = 0,215
+  notes: Paired comparison with Bonferroni correction, 30 participants, mmHg. Natural recovery possible. Time partial eta
+    squared <.001.
+  reported_stats:
+    p_value: 0.721
+    baseline_mean: 74.27
+    discharge_mean: 73.5
+  comparison:
+    type: two_group
+    comparator:
+      label: pre-program baseline in 45–64 years
+    time:
+      label: ward entry to discharge
+  claim_id: PMC13749959.c12
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: diastolic blood pressure
+    id: EFO:0006336
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: discharge in 65–90 years
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: DBP (mmHg) 74,27 ± 13,27 73,50 ± 10,09 p = 0,721 72,20 ± 12,12 72,83 ± 7,95 p = 0,768 p = 0,965η2 < 0,001f = 0,002
+      p = 0,574η2 = 0,005f = 0,319 p = 0,645η2 = 0,004f = 0,215
+  notes: Paired comparison with Bonferroni correction, 30 participants, mmHg. Natural recovery possible. Time partial eta
+    squared <.001.
+  reported_stats:
+    p_value: 0.768
+    baseline_mean: 72.2
+    discharge_mean: 72.83
+  comparison:
+    type: two_group
+    comparator:
+      label: pre-program baseline in 65–90 years
+    time:
+      label: ward entry to discharge
+  claim_id: PMC13749959.c13
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: diastolic blood pressure
+    id: EFO:0006336
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: discharge across age groups
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: DBP (mmHg) 74,27 ± 13,27 73,50 ± 10,09 p = 0,721 72,20 ± 12,12 72,83 ± 7,95 p = 0,768 p = 0,965η2 < 0,001f = 0,002
+      p = 0,574η2 = 0,005f = 0,319 p = 0,645η2 = 0,004f = 0,215
+  notes: Mixed ANOVA time effect in 60 completers. Time partial eta squared <.001.
+  reported_stats:
+    p_value: 0.965
+  comparison:
+    type: two_group
+    comparator:
+      label: ward baseline
+  claim_id: PMC13749959.c14
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: diastolic blood pressure
+    id: EFO:0006336
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: 65–90 years
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: DBP (mmHg) 74,27 ± 13,27 73,50 ± 10,09 p = 0,721 72,20 ± 12,12 72,83 ± 7,95 p = 0,768 p = 0,965η2 < 0,001f = 0,002
+      p = 0,574η2 = 0,005f = 0,319 p = 0,645η2 = 0,004f = 0,215
+  notes: Mixed ANOVA group effect across both assessments.
+  reported_stats:
+    p_value: 0.574
+  comparison:
+    type: two_group
+    comparator:
+      label: 45–64 years
+  claim_id: PMC13749959.c15
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: diastolic blood pressure
+    id: EFO:0006336
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: change in 65–90 years
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: DBP (mmHg) 74,27 ± 13,27 73,50 ± 10,09 p = 0,721 72,20 ± 12,12 72,83 ± 7,95 p = 0,768 p = 0,965η2 < 0,001f = 0,002
+      p = 0,574η2 = 0,005f = 0,319 p = 0,645η2 = 0,004f = 0,215
+  notes: Time by age interaction. Within-group significance does not establish a difference in change. Time partial eta squared
+    <.001.
+  reported_stats:
+    p_value: 0.645
+  comparison:
+    type: two_group
+    comparator:
+      label: change in 45–64 years
+  claim_id: PMC13749959.c16
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: resting heart rate
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: discharge in 45–64 years
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: HRrest (bpm) 93,53 ± 16,91 93,23 ± 14,48 p = 0,916 91,53 ± 16,77 84,93 ± 15,24 p = 0,023 p = 0,089η2 = 0,049f =
+      2,985 p = 0,156η2 = 0,034f = 2,065 p = 0,120η2 = 0,041f = 2,488
+  notes: 'Paired comparison with Bonferroni correction, 30 participants, bpm. Natural recovery possible. '
+  reported_stats:
+    p_value: 0.916
+    baseline_mean: 93.53
+    discharge_mean: 93.23
+  comparison:
+    type: two_group
+    comparator:
+      label: pre-program baseline in 45–64 years
+    time:
+      label: ward entry to discharge
+  claim_id: PMC13749959.c17
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: resting heart rate
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: discharge in 65–90 years
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: HRrest (bpm) 93,53 ± 16,91 93,23 ± 14,48 p = 0,916 91,53 ± 16,77 84,93 ± 15,24 p = 0,023 p = 0,089η2 = 0,049f =
+      2,985 p = 0,156η2 = 0,034f = 2,065 p = 0,120η2 = 0,041f = 2,488
+  notes: 'Paired comparison with Bonferroni correction, 30 participants, bpm. Natural recovery possible. '
+  reported_stats:
+    p_value: 0.023
+    baseline_mean: 91.53
+    discharge_mean: 84.93
+  comparison:
+    type: two_group
+    comparator:
+      label: pre-program baseline in 65–90 years
+    time:
+      label: ward entry to discharge
+  claim_id: PMC13749959.c18
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: resting heart rate
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: discharge across age groups
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: HRrest (bpm) 93,53 ± 16,91 93,23 ± 14,48 p = 0,916 91,53 ± 16,77 84,93 ± 15,24 p = 0,023 p = 0,089η2 = 0,049f =
+      2,985 p = 0,156η2 = 0,034f = 2,065 p = 0,120η2 = 0,041f = 2,488
+  notes: 'Mixed ANOVA time effect in 60 completers. '
+  reported_stats:
+    p_value: 0.089
+    partial_eta_squared: 0.049
+  comparison:
+    type: two_group
+    comparator:
+      label: ward baseline
+  claim_id: PMC13749959.c19
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: resting heart rate
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: 65–90 years
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: HRrest (bpm) 93,53 ± 16,91 93,23 ± 14,48 p = 0,916 91,53 ± 16,77 84,93 ± 15,24 p = 0,023 p = 0,089η2 = 0,049f =
+      2,985 p = 0,156η2 = 0,034f = 2,065 p = 0,120η2 = 0,041f = 2,488
+  notes: Mixed ANOVA group effect across both assessments.
+  reported_stats:
+    p_value: 0.156
+  comparison:
+    type: two_group
+    comparator:
+      label: 45–64 years
+  claim_id: PMC13749959.c20
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: resting heart rate
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: change in 65–90 years
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: HRrest (bpm) 93,53 ± 16,91 93,23 ± 14,48 p = 0,916 91,53 ± 16,77 84,93 ± 15,24 p = 0,023 p = 0,089η2 = 0,049f =
+      2,985 p = 0,156η2 = 0,034f = 2,065 p = 0,120η2 = 0,041f = 2,488
+  notes: 'Time by age interaction. Within-group significance does not establish a difference in change. '
+  reported_stats:
+    p_value: 0.12
+  comparison:
+    type: two_group
+    comparator:
+      label: change in 45–64 years
+  claim_id: PMC13749959.c21
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: oxygen saturation measurement
+    id: EFO:0005682
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: discharge in 45–64 years
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: SpO2 (%) 93,27 ± 14,02 94,00 ± 14,04 p = 0,089 94,30 ± 2,84 95,37 ± 2,39 p = 0,015 p = 0,004η2 = 0,134f = 8,985
+      p = 0,645η2 = 0,004f = 0,215 p = 0,581η2 = 0,005f = 0,308
+  notes: 'Paired comparison with Bonferroni correction, 30 participants, percent. Natural recovery possible. '
+  reported_stats:
+    p_value: 0.089
+    baseline_mean: 93.27
+    discharge_mean: 94
+  comparison:
+    type: two_group
+    comparator:
+      label: pre-program baseline in 45–64 years
+    time:
+      label: ward entry to discharge
+  claim_id: PMC13749959.c22
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: oxygen saturation measurement
+    id: EFO:0005682
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: discharge in 65–90 years
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: SpO2 (%) 93,27 ± 14,02 94,00 ± 14,04 p = 0,089 94,30 ± 2,84 95,37 ± 2,39 p = 0,015 p = 0,004η2 = 0,134f = 8,985
+      p = 0,645η2 = 0,004f = 0,215 p = 0,581η2 = 0,005f = 0,308
+  notes: 'Paired comparison with Bonferroni correction, 30 participants, percent. Natural recovery possible. '
+  reported_stats:
+    p_value: 0.015
+    baseline_mean: 94.3
+    discharge_mean: 95.37
+  comparison:
+    type: two_group
+    comparator:
+      label: pre-program baseline in 65–90 years
+    time:
+      label: ward entry to discharge
+  claim_id: PMC13749959.c23
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: oxygen saturation measurement
+    id: EFO:0005682
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: discharge across age groups
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: SpO2 (%) 93,27 ± 14,02 94,00 ± 14,04 p = 0,089 94,30 ± 2,84 95,37 ± 2,39 p = 0,015 p = 0,004η2 = 0,134f = 8,985
+      p = 0,645η2 = 0,004f = 0,215 p = 0,581η2 = 0,005f = 0,308
+  notes: 'Mixed ANOVA time effect in 60 completers. '
+  reported_stats:
+    p_value: 0.004
+    partial_eta_squared: 0.134
+  comparison:
+    type: two_group
+    comparator:
+      label: ward baseline
+  claim_id: PMC13749959.c24
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: oxygen saturation measurement
+    id: EFO:0005682
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: 65–90 years
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: SpO2 (%) 93,27 ± 14,02 94,00 ± 14,04 p = 0,089 94,30 ± 2,84 95,37 ± 2,39 p = 0,015 p = 0,004η2 = 0,134f = 8,985
+      p = 0,645η2 = 0,004f = 0,215 p = 0,581η2 = 0,005f = 0,308
+  notes: Mixed ANOVA group effect across both assessments.
+  reported_stats:
+    p_value: 0.645
+  comparison:
+    type: two_group
+    comparator:
+      label: 45–64 years
+  claim_id: PMC13749959.c25
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: oxygen saturation measurement
+    id: EFO:0005682
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: change in 65–90 years
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: SpO2 (%) 93,27 ± 14,02 94,00 ± 14,04 p = 0,089 94,30 ± 2,84 95,37 ± 2,39 p = 0,015 p = 0,004η2 = 0,134f = 8,985
+      p = 0,645η2 = 0,004f = 0,215 p = 0,581η2 = 0,005f = 0,308
+  notes: 'Time by age interaction. Within-group significance does not establish a difference in change. '
+  reported_stats:
+    p_value: 0.581
+  comparison:
+    type: two_group
+    comparator:
+      label: change in 45–64 years
+  claim_id: PMC13749959.c26
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: respiratory rate
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: discharge in 45–64 years
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: RR (breaths/min) 24,17 ± 7,20 22,80 ± 7,65 p = 0,274 24,23 ± 6,78 22,90 ± 6,66 p = 0,286 p = 0,129η2 = 0,039f =
+      2,376 P = 0,959η2 < 0,001f < 0,001 p = 0,985η2 < 0,001f < 0,001
+  notes: 'Paired comparison with Bonferroni correction, 30 participants, breaths/min. Natural recovery possible. '
+  reported_stats:
+    p_value: 0.274
+    baseline_mean: 24.17
+    discharge_mean: 22.8
+  comparison:
+    type: two_group
+    comparator:
+      label: pre-program baseline in 45–64 years
+    time:
+      label: ward entry to discharge
+  claim_id: PMC13749959.c27
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: respiratory rate
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: discharge in 65–90 years
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: RR (breaths/min) 24,17 ± 7,20 22,80 ± 7,65 p = 0,274 24,23 ± 6,78 22,90 ± 6,66 p = 0,286 p = 0,129η2 = 0,039f =
+      2,376 P = 0,959η2 < 0,001f < 0,001 p = 0,985η2 < 0,001f < 0,001
+  notes: 'Paired comparison with Bonferroni correction, 30 participants, breaths/min. Natural recovery possible. '
+  reported_stats:
+    p_value: 0.286
+    baseline_mean: 24.23
+    discharge_mean: 22.9
+  comparison:
+    type: two_group
+    comparator:
+      label: pre-program baseline in 65–90 years
+    time:
+      label: ward entry to discharge
+  claim_id: PMC13749959.c28
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: respiratory rate
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: discharge across age groups
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: RR (breaths/min) 24,17 ± 7,20 22,80 ± 7,65 p = 0,274 24,23 ± 6,78 22,90 ± 6,66 p = 0,286 p = 0,129η2 = 0,039f =
+      2,376 P = 0,959η2 < 0,001f < 0,001 p = 0,985η2 < 0,001f < 0,001
+  notes: 'Mixed ANOVA time effect in 60 completers. '
+  reported_stats:
+    p_value: 0.129
+    partial_eta_squared: 0.039
+  comparison:
+    type: two_group
+    comparator:
+      label: ward baseline
+  claim_id: PMC13749959.c29
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: respiratory rate
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: 65–90 years
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: RR (breaths/min) 24,17 ± 7,20 22,80 ± 7,65 p = 0,274 24,23 ± 6,78 22,90 ± 6,66 p = 0,286 p = 0,129η2 = 0,039f =
+      2,376 P = 0,959η2 < 0,001f < 0,001 p = 0,985η2 < 0,001f < 0,001
+  notes: Mixed ANOVA group effect across both assessments.
+  reported_stats:
+    p_value: 0.959
+  comparison:
+    type: two_group
+    comparator:
+      label: 45–64 years
+  claim_id: PMC13749959.c30
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: respiratory rate
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: change in 65–90 years
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: RR (breaths/min) 24,17 ± 7,20 22,80 ± 7,65 p = 0,274 24,23 ± 6,78 22,90 ± 6,66 p = 0,286 p = 0,129η2 = 0,039f =
+      2,376 P = 0,959η2 < 0,001f < 0,001 p = 0,985η2 < 0,001f < 0,001
+  notes: 'Time by age interaction. Within-group significance does not establish a difference in change. '
+  reported_stats:
+    p_value: 0.985
+  comparison:
+    type: two_group
+    comparator:
+      label: change in 45–64 years
+  claim_id: PMC13749959.c31
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: dyspnea
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: discharge in 45–64 years
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Dyspnea (modified Borg scale) 2,00 ± 2,44 1,13 ± 2,04 p = 0,025 2,53 ± 2,76 1,70 ± 2,03 p = 0,031 p = 0,002η2 =
+      0,149f = 10,153 p = 0,315η2 = 0,017f = 1,025 p = 0,950η2 < 0,001f = 0,004
+  notes: 'Paired comparison with Bonferroni correction, 30 participants, modified Borg. Natural recovery possible. '
+  reported_stats:
+    p_value: 0.025
+    baseline_mean: 2
+    discharge_mean: 1.13
+  comparison:
+    type: two_group
+    comparator:
+      label: pre-program baseline in 45–64 years
+    time:
+      label: ward entry to discharge
+  claim_id: PMC13749959.c32
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: dyspnea
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: discharge in 65–90 years
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Dyspnea (modified Borg scale) 2,00 ± 2,44 1,13 ± 2,04 p = 0,025 2,53 ± 2,76 1,70 ± 2,03 p = 0,031 p = 0,002η2 =
+      0,149f = 10,153 p = 0,315η2 = 0,017f = 1,025 p = 0,950η2 < 0,001f = 0,004
+  notes: 'Paired comparison with Bonferroni correction, 30 participants, modified Borg. Natural recovery possible. '
+  reported_stats:
+    p_value: 0.031
+    baseline_mean: 2.53
+    discharge_mean: 1.7
+  comparison:
+    type: two_group
+    comparator:
+      label: pre-program baseline in 65–90 years
+    time:
+      label: ward entry to discharge
+  claim_id: PMC13749959.c33
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: dyspnea
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: discharge across age groups
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Dyspnea (modified Borg scale) 2,00 ± 2,44 1,13 ± 2,04 p = 0,025 2,53 ± 2,76 1,70 ± 2,03 p = 0,031 p = 0,002η2 =
+      0,149f = 10,153 p = 0,315η2 = 0,017f = 1,025 p = 0,950η2 < 0,001f = 0,004
+  notes: 'Mixed ANOVA time effect in 60 completers. '
+  reported_stats:
+    p_value: 0.002
+    partial_eta_squared: 0.149
+  comparison:
+    type: two_group
+    comparator:
+      label: ward baseline
+  claim_id: PMC13749959.c34
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: dyspnea
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: 65–90 years
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Dyspnea (modified Borg scale) 2,00 ± 2,44 1,13 ± 2,04 p = 0,025 2,53 ± 2,76 1,70 ± 2,03 p = 0,031 p = 0,002η2 =
+      0,149f = 10,153 p = 0,315η2 = 0,017f = 1,025 p = 0,950η2 < 0,001f = 0,004
+  notes: Mixed ANOVA group effect across both assessments.
+  reported_stats:
+    p_value: 0.315
+  comparison:
+    type: two_group
+    comparator:
+      label: 45–64 years
+  claim_id: PMC13749959.c35
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: dyspnea
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: change in 65–90 years
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Dyspnea (modified Borg scale) 2,00 ± 2,44 1,13 ± 2,04 p = 0,025 2,53 ± 2,76 1,70 ± 2,03 p = 0,031 p = 0,002η2 =
+      0,149f = 10,153 p = 0,315η2 = 0,017f = 1,025 p = 0,950η2 < 0,001f = 0,004
+  notes: 'Time by age interaction. Within-group significance does not establish a difference in change. '
+  reported_stats:
+    p_value: 0.95
+  comparison:
+    type: two_group
+    comparator:
+      label: change in 45–64 years
+  claim_id: PMC13749959.c36
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: fatigue
+    id: MP:0002899
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: discharge in 45–64 years
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Fatigue (modified Borg scale) 3,40 ± 2,58 2,00 ± 2,25 p = 0,009 3,33 ± 2,604 3,10 ± 2,18 p = 0,656 p = 0,031η2
+      = 0,078f = 4,911 p = 0,309η2 = 0,018f = 1,055 p = 0,119η2 = 0,041f = 2,506
+  notes: 'Paired comparison with Bonferroni correction, 30 participants, modified Borg. Natural recovery possible. '
+  reported_stats:
+    p_value: 0.009
+    baseline_mean: 3.4
+    discharge_mean: 2
+  comparison:
+    type: two_group
+    comparator:
+      label: pre-program baseline in 45–64 years
+    time:
+      label: ward entry to discharge
+  claim_id: PMC13749959.c37
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: fatigue
+    id: MP:0002899
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: discharge in 65–90 years
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Fatigue (modified Borg scale) 3,40 ± 2,58 2,00 ± 2,25 p = 0,009 3,33 ± 2,604 3,10 ± 2,18 p = 0,656 p = 0,031η2
+      = 0,078f = 4,911 p = 0,309η2 = 0,018f = 1,055 p = 0,119η2 = 0,041f = 2,506
+  notes: 'Paired comparison with Bonferroni correction, 30 participants, modified Borg. Natural recovery possible. '
+  reported_stats:
+    p_value: 0.656
+    baseline_mean: 3.33
+    discharge_mean: 3.1
+  comparison:
+    type: two_group
+    comparator:
+      label: pre-program baseline in 65–90 years
+    time:
+      label: ward entry to discharge
+  claim_id: PMC13749959.c38
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: fatigue
+    id: MP:0002899
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: discharge across age groups
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Fatigue (modified Borg scale) 3,40 ± 2,58 2,00 ± 2,25 p = 0,009 3,33 ± 2,604 3,10 ± 2,18 p = 0,656 p = 0,031η2
+      = 0,078f = 4,911 p = 0,309η2 = 0,018f = 1,055 p = 0,119η2 = 0,041f = 2,506
+  notes: 'Mixed ANOVA time effect in 60 completers. '
+  reported_stats:
+    p_value: 0.031
+    partial_eta_squared: 0.078
+  comparison:
+    type: two_group
+    comparator:
+      label: ward baseline
+  claim_id: PMC13749959.c39
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: fatigue
+    id: MP:0002899
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: 65–90 years
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Fatigue (modified Borg scale) 3,40 ± 2,58 2,00 ± 2,25 p = 0,009 3,33 ± 2,604 3,10 ± 2,18 p = 0,656 p = 0,031η2
+      = 0,078f = 4,911 p = 0,309η2 = 0,018f = 1,055 p = 0,119η2 = 0,041f = 2,506
+  notes: Mixed ANOVA group effect across both assessments.
+  reported_stats:
+    p_value: 0.309
+  comparison:
+    type: two_group
+    comparator:
+      label: 45–64 years
+  claim_id: PMC13749959.c40
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: fatigue
+    id: MP:0002899
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: change in 65–90 years
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Fatigue (modified Borg scale) 3,40 ± 2,58 2,00 ± 2,25 p = 0,009 3,33 ± 2,604 3,10 ± 2,18 p = 0,656 p = 0,031η2
+      = 0,078f = 4,911 p = 0,309η2 = 0,018f = 1,055 p = 0,119η2 = 0,041f = 2,506
+  notes: 'Time by age interaction. Within-group significance does not establish a difference in change. '
+  reported_stats:
+    p_value: 0.119
+  comparison:
+    type: two_group
+    comparator:
+      label: change in 45–64 years
+  claim_id: PMC13749959.c41
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: incisional pain
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: discharge in 45–64 years
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Incision pain (VAS) 4,50 ± 2,89 2,00 ± 1,98 p < 0,001 3,60 ± 2,29 2,53 ± 2,41 p = 0,082 p < 0,001η2 = 0,232f =
+      17,529 p = 0,690η2 = 0,003f = 0,160 p = 0,098η2 = 0,047f = 2,831
+  notes: 'Paired comparison with Bonferroni correction, 30 participants, VAS. Natural recovery possible. '
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    baseline_mean: 4.5
+    discharge_mean: 2
+  comparison:
+    type: two_group
+    comparator:
+      label: pre-program baseline in 45–64 years
+    time:
+      label: ward entry to discharge
+  claim_id: PMC13749959.c42
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: incisional pain
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: discharge in 65–90 years
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Incision pain (VAS) 4,50 ± 2,89 2,00 ± 1,98 p < 0,001 3,60 ± 2,29 2,53 ± 2,41 p = 0,082 p < 0,001η2 = 0,232f =
+      17,529 p = 0,690η2 = 0,003f = 0,160 p = 0,098η2 = 0,047f = 2,831
+  notes: 'Paired comparison with Bonferroni correction, 30 participants, VAS. Natural recovery possible. '
+  reported_stats:
+    p_value: 0.082
+    baseline_mean: 3.6
+    discharge_mean: 2.53
+  comparison:
+    type: two_group
+    comparator:
+      label: pre-program baseline in 65–90 years
+    time:
+      label: ward entry to discharge
+  claim_id: PMC13749959.c43
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: incisional pain
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: discharge across age groups
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Incision pain (VAS) 4,50 ± 2,89 2,00 ± 1,98 p < 0,001 3,60 ± 2,29 2,53 ± 2,41 p = 0,082 p < 0,001η2 = 0,232f =
+      17,529 p = 0,690η2 = 0,003f = 0,160 p = 0,098η2 = 0,047f = 2,831
+  notes: 'Mixed ANOVA time effect in 60 completers. '
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    partial_eta_squared: 0.232
+  comparison:
+    type: two_group
+    comparator:
+      label: ward baseline
+  claim_id: PMC13749959.c44
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: incisional pain
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: 65–90 years
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Incision pain (VAS) 4,50 ± 2,89 2,00 ± 1,98 p < 0,001 3,60 ± 2,29 2,53 ± 2,41 p = 0,082 p < 0,001η2 = 0,232f =
+      17,529 p = 0,690η2 = 0,003f = 0,160 p = 0,098η2 = 0,047f = 2,831
+  notes: Mixed ANOVA group effect across both assessments.
+  reported_stats:
+    p_value: 0.69
+  comparison:
+    type: two_group
+    comparator:
+      label: 45–64 years
+  claim_id: PMC13749959.c45
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: incisional pain
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: change in 65–90 years
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Incision pain (VAS) 4,50 ± 2,89 2,00 ± 1,98 p < 0,001 3,60 ± 2,29 2,53 ± 2,41 p = 0,082 p < 0,001η2 = 0,232f =
+      17,529 p = 0,690η2 = 0,003f = 0,160 p = 0,098η2 = 0,047f = 2,831
+  notes: 'Time by age interaction. Within-group significance does not establish a difference in change. '
+  reported_stats:
+    p_value: 0.098
+  comparison:
+    type: two_group
+    comparator:
+      label: change in 45–64 years
+  claim_id: PMC13749959.c46
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: C-reactive protein measurement
+    id: EFO:0004458
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: discharge in 45–64 years
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: CRP (mg/L) 141,14 ± 86,05 61,21 ± 59,51 p < 0,001 145,64 ± 75,05 83,84 ± 65,86 p < 0,001 p < 0,001η2 = 0,426f =
+      42,985 p = 0,378η2 = 0,013f = 0,791 p = 0,405η2 = 0,012f = 0,703
+  notes: 'Paired comparison with Bonferroni correction, 30 participants, mg/L. Natural recovery possible. '
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    baseline_mean: 141.14
+    discharge_mean: 61.21
+  comparison:
+    type: two_group
+    comparator:
+      label: pre-program baseline in 45–64 years
+    time:
+      label: ward entry to discharge
+  claim_id: PMC13749959.c47
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: C-reactive protein measurement
+    id: EFO:0004458
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: discharge in 65–90 years
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: CRP (mg/L) 141,14 ± 86,05 61,21 ± 59,51 p < 0,001 145,64 ± 75,05 83,84 ± 65,86 p < 0,001 p < 0,001η2 = 0,426f =
+      42,985 p = 0,378η2 = 0,013f = 0,791 p = 0,405η2 = 0,012f = 0,703
+  notes: 'Paired comparison with Bonferroni correction, 30 participants, mg/L. Natural recovery possible. '
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    baseline_mean: 145.64
+    discharge_mean: 83.84
+  comparison:
+    type: two_group
+    comparator:
+      label: pre-program baseline in 65–90 years
+    time:
+      label: ward entry to discharge
+  claim_id: PMC13749959.c48
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: C-reactive protein measurement
+    id: EFO:0004458
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: discharge across age groups
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: CRP (mg/L) 141,14 ± 86,05 61,21 ± 59,51 p < 0,001 145,64 ± 75,05 83,84 ± 65,86 p < 0,001 p < 0,001η2 = 0,426f =
+      42,985 p = 0,378η2 = 0,013f = 0,791 p = 0,405η2 = 0,012f = 0,703
+  notes: 'Mixed ANOVA time effect in 60 completers. '
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    partial_eta_squared: 0.426
+  comparison:
+    type: two_group
+    comparator:
+      label: ward baseline
+  claim_id: PMC13749959.c49
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: C-reactive protein measurement
+    id: EFO:0004458
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: 65–90 years
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: CRP (mg/L) 141,14 ± 86,05 61,21 ± 59,51 p < 0,001 145,64 ± 75,05 83,84 ± 65,86 p < 0,001 p < 0,001η2 = 0,426f =
+      42,985 p = 0,378η2 = 0,013f = 0,791 p = 0,405η2 = 0,012f = 0,703
+  notes: Mixed ANOVA group effect across both assessments.
+  reported_stats:
+    p_value: 0.378
+  comparison:
+    type: two_group
+    comparator:
+      label: 45–64 years
+  claim_id: PMC13749959.c50
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: C-reactive protein measurement
+    id: EFO:0004458
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: change in 65–90 years
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: CRP (mg/L) 141,14 ± 86,05 61,21 ± 59,51 p < 0,001 145,64 ± 75,05 83,84 ± 65,86 p < 0,001 p < 0,001η2 = 0,426f =
+      42,985 p = 0,378η2 = 0,013f = 0,791 p = 0,405η2 = 0,012f = 0,703
+  notes: 'Time by age interaction. Within-group significance does not establish a difference in change. '
+  reported_stats:
+    p_value: 0.405
+  comparison:
+    type: two_group
+    comparator:
+      label: change in 45–64 years
+  claim_id: PMC13749959.c51
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: neutrophil to lymphocyte ratio
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: discharge in 45–64 years
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: NLR 10,20 ± 9,96 5,50 ± 3,33 p = 0,006 11,75 ± 9,28 5,48 ± 3,10 p < 0,001 p < 0,001η2 = 0,276f = 22,089 p = 0,598η2
+      = 0,005f = 0,281 p = 0,505η2 = 0,008f = 0,450
+  notes: 'Paired comparison with Bonferroni correction, 30 participants, ratio. Natural recovery possible. '
+  reported_stats:
+    p_value: 0.006
+    baseline_mean: 10.2
+    discharge_mean: 5.5
+  comparison:
+    type: two_group
+    comparator:
+      label: pre-program baseline in 45–64 years
+    time:
+      label: ward entry to discharge
+  claim_id: PMC13749959.c52
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: neutrophil to lymphocyte ratio
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: discharge in 65–90 years
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: NLR 10,20 ± 9,96 5,50 ± 3,33 p = 0,006 11,75 ± 9,28 5,48 ± 3,10 p < 0,001 p < 0,001η2 = 0,276f = 22,089 p = 0,598η2
+      = 0,005f = 0,281 p = 0,505η2 = 0,008f = 0,450
+  notes: 'Paired comparison with Bonferroni correction, 30 participants, ratio. Natural recovery possible. '
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    baseline_mean: 11.75
+    discharge_mean: 5.48
+  comparison:
+    type: two_group
+    comparator:
+      label: pre-program baseline in 65–90 years
+    time:
+      label: ward entry to discharge
+  claim_id: PMC13749959.c53
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: neutrophil to lymphocyte ratio
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: discharge across age groups
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: NLR 10,20 ± 9,96 5,50 ± 3,33 p = 0,006 11,75 ± 9,28 5,48 ± 3,10 p < 0,001 p < 0,001η2 = 0,276f = 22,089 p = 0,598η2
+      = 0,005f = 0,281 p = 0,505η2 = 0,008f = 0,450
+  notes: 'Mixed ANOVA time effect in 60 completers. '
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    partial_eta_squared: 0.276
+  comparison:
+    type: two_group
+    comparator:
+      label: ward baseline
+  claim_id: PMC13749959.c54
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: neutrophil to lymphocyte ratio
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: 65–90 years
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: NLR 10,20 ± 9,96 5,50 ± 3,33 p = 0,006 11,75 ± 9,28 5,48 ± 3,10 p < 0,001 p < 0,001η2 = 0,276f = 22,089 p = 0,598η2
+      = 0,005f = 0,281 p = 0,505η2 = 0,008f = 0,450
+  notes: Mixed ANOVA group effect across both assessments.
+  reported_stats:
+    p_value: 0.598
+  comparison:
+    type: two_group
+    comparator:
+      label: 45–64 years
+  claim_id: PMC13749959.c55
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: neutrophil to lymphocyte ratio
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: change in 65–90 years
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: NLR 10,20 ± 9,96 5,50 ± 3,33 p = 0,006 11,75 ± 9,28 5,48 ± 3,10 p < 0,001 p < 0,001η2 = 0,276f = 22,089 p = 0,598η2
+      = 0,005f = 0,281 p = 0,505η2 = 0,008f = 0,450
+  notes: 'Time by age interaction. Within-group significance does not establish a difference in change. '
+  reported_stats:
+    p_value: 0.505
+  comparison:
+    type: two_group
+    comparator:
+      label: change in 45–64 years
+  claim_id: PMC13749959.c56
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: albumin concentration
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: discharge in 45–64 years
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Albumin (g/dL) 6,17 ± 8,43 13,64 ± 33,27 p = 0,220 7,86 ± 10,75 13,93 ± 33,29 p = 0,318 p = 0,117η2 = 0,042f =
+      2,528 p = 0,833η2 = 0,001f = 0,045 p = 0,870η2 < 0,001f = 0,027
+  notes: Paired comparison with Bonferroni correction, 30 participants, g/dL. Natural recovery possible. Unusually high values
+    and SDs as printed, units uncertain.
+  reported_stats:
+    p_value: 0.22
+    baseline_mean: 6.17
+    discharge_mean: 13.64
+  comparison:
+    type: two_group
+    comparator:
+      label: pre-program baseline in 45–64 years
+    time:
+      label: ward entry to discharge
+  claim_id: PMC13749959.c57
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: albumin concentration
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: discharge in 65–90 years
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Albumin (g/dL) 6,17 ± 8,43 13,64 ± 33,27 p = 0,220 7,86 ± 10,75 13,93 ± 33,29 p = 0,318 p = 0,117η2 = 0,042f =
+      2,528 p = 0,833η2 = 0,001f = 0,045 p = 0,870η2 < 0,001f = 0,027
+  notes: Paired comparison with Bonferroni correction, 30 participants, g/dL. Natural recovery possible. Unusually high values
+    and SDs as printed, units uncertain.
+  reported_stats:
+    p_value: 0.318
+    baseline_mean: 7.86
+    discharge_mean: 13.93
+  comparison:
+    type: two_group
+    comparator:
+      label: pre-program baseline in 65–90 years
+    time:
+      label: ward entry to discharge
+  claim_id: PMC13749959.c58
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: albumin concentration
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: discharge across age groups
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Albumin (g/dL) 6,17 ± 8,43 13,64 ± 33,27 p = 0,220 7,86 ± 10,75 13,93 ± 33,29 p = 0,318 p = 0,117η2 = 0,042f =
+      2,528 p = 0,833η2 = 0,001f = 0,045 p = 0,870η2 < 0,001f = 0,027
+  notes: Mixed ANOVA time effect in 60 completers. Unusually high values and SDs as printed, units uncertain.
+  reported_stats:
+    p_value: 0.117
+    partial_eta_squared: 0.042
+  comparison:
+    type: two_group
+    comparator:
+      label: ward baseline
+  claim_id: PMC13749959.c59
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: albumin concentration
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: 65–90 years
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Albumin (g/dL) 6,17 ± 8,43 13,64 ± 33,27 p = 0,220 7,86 ± 10,75 13,93 ± 33,29 p = 0,318 p = 0,117η2 = 0,042f =
+      2,528 p = 0,833η2 = 0,001f = 0,045 p = 0,870η2 < 0,001f = 0,027
+  notes: Mixed ANOVA group effect across both assessments.
+  reported_stats:
+    p_value: 0.833
+  comparison:
+    type: two_group
+    comparator:
+      label: 45–64 years
+  claim_id: PMC13749959.c60
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: albumin concentration
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: change in 65–90 years
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Albumin (g/dL) 6,17 ± 8,43 13,64 ± 33,27 p = 0,220 7,86 ± 10,75 13,93 ± 33,29 p = 0,318 p = 0,117η2 = 0,042f =
+      2,528 p = 0,833η2 = 0,001f = 0,045 p = 0,870η2 < 0,001f = 0,027
+  notes: Time by age interaction. Within-group significance does not establish a difference in change. Unusually high values
+    and SDs as printed, units uncertain.
+  reported_stats:
+    p_value: 0.87
+  comparison:
+    type: two_group
+    comparator:
+      label: change in 45–64 years
+  claim_id: PMC13749959.c61
+  context_id: c1
+discrepancies:
+- discrepancy_id: PMC13749959.d01
+  kind: within_paper
+  statements:
+  - locator:
+      section: Abstract
+    quote: Median LoS was 7 [5-10] days in the middle-aged group and 7 [6-10] days in the older group, with no significant
+      difference between groups.
+  - locator:
+      section: Results
+      figure_or_table: Figure 2
+    read_from_figure: true
+    quote: Middle-aged group 7 [6–9] Older group 7 [5–9]
+  claim_ids:
+  - PMC13749959.c05
+- discrepancy_id: PMC13749959.d02
+  kind: within_paper
+  statements:
+  - locator:
+      section: Methods
+    quote: Early mobilization progressively advanced from in-room mobilization to corridor ambulation up to 300 m depending
+      on patient tolerance.
+  - locator:
+      section: Methods
+    quote: Early Mobilization Progressive mobilization from bedside and in-room walking to corridor ambulation up to 100 m
+  claim_ids:
+  - PMC13749959.c06

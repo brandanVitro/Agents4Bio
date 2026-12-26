@@ -1,0 +1,1670 @@
+schema_version: '0.4'
+paper_id: PMC12301953
+claims:
+- subject:
+    kind: measured_outcome
+    label: postoperative exercise-induced hypoxemia
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: analyzed surgical cohort
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: After applying the exclusion criteria, a total of 157 patients were ultimately included and divided into two groups
+      according to the presence or absence of postoperative EIH. The study cohort comprised 124 patients in the non-EIH group
+      and 33 in the EIH group (Figure 1).
+  notes: At least 4% SpO2 decline during a pre-discharge six-minute walk, median postoperative day 7, even when final saturation
+    remained above 90%. Excluded 43 of 200.
+  reported_stats:
+    numerator: 33
+    denominator: 157
+  claim_id: PMC12301953.c01
+  context_id: c1
+- subject:
+    kind: disease
+    label: chronic obstructive pulmonary disease
+    id: MONDO:0005002
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: postoperative exercise-induced hypoxemia
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: COPD 8 (6.4%) 4 (12.1%) N/A 0.279
+  notes: 33 with EIH vs 124 without, cases.
+  reported_stats:
+    p_value: 0.279
+    EIH_value: 4
+    non_EIH_value: 8
+  comparison:
+    type: two_group
+    comparator:
+      label: no postoperative exercise-induced hypoxemia
+    time:
+      label: preoperative
+  claim_id: PMC12301953.c02
+  context_id: c1
+- subject:
+    kind: disease
+    label: interstitial lung disease
+    id: MONDO:0015925
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: postoperative exercise-induced hypoxemia
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: ILD 1 (0.8%) 3 (9.0%) N/A 0.029
+  notes: 33 with EIH vs 124 without, cases.
+  reported_stats:
+    p_value: 0.029
+    EIH_value: 3
+    non_EIH_value: 1
+  comparison:
+    type: two_group
+    comparator:
+      label: no postoperative exercise-induced hypoxemia
+    time:
+      label: preoperative
+  claim_id: PMC12301953.c03
+  context_id: c1
+- subject:
+    kind: disease
+    label: cardiovascular disease
+    id: MONDO:0004995
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: postoperative exercise-induced hypoxemia
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Cardiovascular disease 20 (16.1%) 2 (6.0%) N/A 0.168
+  notes: 33 with EIH vs 124 without, cases.
+  reported_stats:
+    p_value: 0.168
+    EIH_value: 2
+    non_EIH_value: 20
+  comparison:
+    type: two_group
+    comparator:
+      label: no postoperative exercise-induced hypoxemia
+    time:
+      label: preoperative
+  claim_id: PMC12301953.c04
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: Brinkmann index
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: postoperative exercise-induced hypoxemia
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Brinkmann's index, median (IQR) 400 (0-905) 860 (495-1480) U=1346.0 0.002
+  notes: 33 with EIH vs 124 without, median.
+  reported_stats:
+    p_value: 0.002
+    EIH_value: 860
+    non_EIH_value: 400
+  comparison:
+    type: two_group
+    comparator:
+      label: no postoperative exercise-induced hypoxemia
+    time:
+      label: preoperative
+  claim_id: PMC12301953.c05
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: open surgery
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: postoperative exercise-induced hypoxemia
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: VATS 118 (95.1%) 30 (90.9%) Open 6 (4.8%) 3 (9.0%) N/A 0.398
+  notes: 33 with EIH vs 124 without, cases.
+  reported_stats:
+    p_value: 0.398
+    EIH_value: 3
+    non_EIH_value: 6
+  comparison:
+    type: two_group
+    comparator:
+      label: no postoperative exercise-induced hypoxemia
+    time:
+      label: intraoperative
+  claim_id: PMC12301953.c06
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: resection extent
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: postoperative exercise-induced hypoxemia
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Partial resection 15 (12.0%) 7 (21.2%) Segmentectomy 4 (3.2%) 3 (9.0%) Lobectomy 105 (84.6%) 23 (69.6%) N/A 0.103
+  notes: 33 with EIH vs 124 without, lobectomy counts, overall test including partial and segmental resections.
+  reported_stats:
+    p_value: 0.103
+    EIH_value: 23
+    non_EIH_value: 105
+  comparison:
+    type: two_group
+    comparator:
+      label: no postoperative exercise-induced hypoxemia
+    time:
+      label: intraoperative
+  claim_id: PMC12301953.c07
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: surgery duration
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: postoperative exercise-induced hypoxemia
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Surgical duration (minutes), mean±SD 179.5±62.2 181.2±63.2 t=-0.142 0.887
+  notes: 33 with EIH vs 124 without, mean minutes.
+  reported_stats:
+    p_value: 0.887
+    EIH_value: 181.2
+    non_EIH_value: 179.5
+  comparison:
+    type: two_group
+    comparator:
+      label: no postoperative exercise-induced hypoxemia
+    time:
+      label: intraoperative
+  claim_id: PMC12301953.c08
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: intraoperative bleeding
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: postoperative exercise-induced hypoxemia
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Intraoperative bleeding (ml), median (IQR) 20.0 (10.0-33.2) 12.0 (9.0-30.0) U=2283.0 0.307
+  notes: 33 with EIH vs 124 without, median mL.
+  reported_stats:
+    p_value: 0.307
+    EIH_value: 12
+    non_EIH_value: 20
+  comparison:
+    type: two_group
+    comparator:
+      label: no postoperative exercise-induced hypoxemia
+    time:
+      label: intraoperative
+  claim_id: PMC12301953.c09
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: vital capacity
+    id: EFO:0004312
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: postoperative exercise-induced hypoxemia
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: VC (L), median (IQR) 3.1 (2.6-3.6) 3.0 (2.6-3.4) U=2119.5 0.753
+  notes: 33 with EIH vs 124 without, median L.
+  reported_stats:
+    p_value: 0.753
+    EIH_value: 3
+    non_EIH_value: 3.1
+  comparison:
+    type: two_group
+    comparator:
+      label: no postoperative exercise-induced hypoxemia
+    time:
+      label: preoperative
+  claim_id: PMC12301953.c10
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: predicted vital capacity percentage
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: postoperative exercise-induced hypoxemia
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: '%VC (%), mean±SD 102.7±16.0 102.0±16.3 t=0.221 0.825'
+  notes: 33 with EIH vs 124 without, mean percent.
+  reported_stats:
+    p_value: 0.825
+    EIH_value: 102
+    non_EIH_value: 102.7
+  comparison:
+    type: two_group
+    comparator:
+      label: no postoperative exercise-induced hypoxemia
+    time:
+      label: preoperative
+  claim_id: PMC12301953.c11
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: forced expiratory volume in one second
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: postoperative exercise-induced hypoxemia
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: FEV1 (L), median (IQR) 2.3 (1.9-2.6) 2.0 (1.6-2.4) U=2565.5 0.025
+  notes: 33 with EIH vs 124 without, median L.
+  reported_stats:
+    p_value: 0.025
+    EIH_value: 2
+    non_EIH_value: 2.3
+  comparison:
+    type: two_group
+    comparator:
+      label: no postoperative exercise-induced hypoxemia
+    time:
+      label: preoperative
+  claim_id: PMC12301953.c12
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: FEV1 to FVC ratio
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: postoperative exercise-induced hypoxemia
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: FEV1/FVC (%), median (IQR) 76.1 (71.3-81.0) 68.7 (61.6-78.5) U=2505.5 0.048
+  notes: 33 with EIH vs 124 without, median percent.
+  reported_stats:
+    p_value: 0.048
+    EIH_value: 68.7
+    non_EIH_value: 76.1
+  comparison:
+    type: two_group
+    comparator:
+      label: no postoperative exercise-induced hypoxemia
+    time:
+      label: preoperative
+  claim_id: PMC12301953.c13
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: percent predicted DLCO
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: postoperative exercise-induced hypoxemia
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: '%DLCO (%), median (IQR) 113.0 (100.2-133.6) 100.1 (81.1-114.2) U=2873.0 <0.001'
+  notes: 33 with EIH vs 124 without, median percent.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    EIH_value: 100.1
+    non_EIH_value: 113
+  comparison:
+    type: two_group
+    comparator:
+      label: no postoperative exercise-induced hypoxemia
+    time:
+      label: preoperative
+  claim_id: PMC12301953.c14
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: knee extension strength
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: postoperative exercise-induced hypoxemia
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Knee extension strength (kgf/kg), mean±SD 0.4±0.1 0.5±0.1 t=-0.396 0.692
+  notes: 33 with EIH vs 124 without, mean kgf/kg.
+  reported_stats:
+    p_value: 0.692
+    EIH_value: 0.5
+    non_EIH_value: 0.4
+  comparison:
+    type: two_group
+    comparator:
+      label: no postoperative exercise-induced hypoxemia
+    time:
+      label: preoperative
+  claim_id: PMC12301953.c15
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: hand grip strength
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: postoperative exercise-induced hypoxemia
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Hand grip strength (kg), median (IQR) 30.0 (24.0-35.5) 30.0 (24.0-37.0) U=2072.0 0.855
+  notes: 33 with EIH vs 124 without, median kg.
+  reported_stats:
+    p_value: 0.855
+    EIH_value: 30
+    non_EIH_value: 30
+  comparison:
+    type: two_group
+    comparator:
+      label: no postoperative exercise-induced hypoxemia
+    time:
+      label: preoperative
+  claim_id: PMC12301953.c16
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: skeletal muscle index
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: postoperative exercise-induced hypoxemia
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: SMI (kg/m2), mean±SD 7.3±1.1 7.1±1.1 t=0.827 0.409
+  notes: 33 with EIH vs 124 without, mean kg/m².
+  reported_stats:
+    p_value: 0.409
+    EIH_value: 7.1
+    non_EIH_value: 7.3
+  comparison:
+    type: two_group
+    comparator:
+      label: no postoperative exercise-induced hypoxemia
+    time:
+      label: preoperative
+  claim_id: PMC12301953.c17
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: short physical performance battery score
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: postoperative exercise-induced hypoxemia
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: SPPB, median (IQR) 12.0 (11.0-12.0) 12.0 (12.0-12.0) U=1676.5 0.053
+  notes: 33 with EIH vs 124 without, median points.
+  reported_stats:
+    p_value: 0.053
+    EIH_value: 12
+    non_EIH_value: 12
+  comparison:
+    type: two_group
+    comparator:
+      label: no postoperative exercise-induced hypoxemia
+    time:
+      label: preoperative
+  claim_id: PMC12301953.c18
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: sarcopenia
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: postoperative exercise-induced hypoxemia
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Sarcopenia, n (%) 8 (6.4%) 1 (3.0%) N/A 0.686
+  notes: 33 with EIH vs 124 without, cases, AWGS2019.
+  reported_stats:
+    p_value: 0.686
+    EIH_value: 1
+    non_EIH_value: 8
+  comparison:
+    type: two_group
+    comparator:
+      label: no postoperative exercise-induced hypoxemia
+    time:
+      label: preoperative
+  claim_id: PMC12301953.c19
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: six-minute walk distance
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: postoperative exercise-induced hypoxemia
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: 6MD (m), median (IQR) 462.5 (411.4-507.5) 456.3 (403.0-511.7) U=2017.0 0.902
+  notes: 33 with EIH vs 124 without, median m.
+  reported_stats:
+    p_value: 0.902
+    EIH_value: 456.3
+    non_EIH_value: 462.5
+  comparison:
+    type: two_group
+    comparator:
+      label: no postoperative exercise-induced hypoxemia
+    time:
+      label: preoperative
+  claim_id: PMC12301953.c20
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: oxygen saturation measurement
+    id: EFO:0005682
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: postoperative exercise-induced hypoxemia
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Pre-6MWT SpO2 ( %), median (IQR) 98.0 (97.0-98.0) 97.0 (97.0-98.0) U=2499.5 0.034
+  notes: 33 with EIH vs 124 without, pre-walk median percent.
+  reported_stats:
+    p_value: 0.034
+    EIH_value: 97
+    non_EIH_value: 98
+  comparison:
+    type: two_group
+    comparator:
+      label: no postoperative exercise-induced hypoxemia
+    time:
+      label: preoperative before walk
+  claim_id: PMC12301953.c21
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: oxygen saturation measurement
+    id: EFO:0005682
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: postoperative exercise-induced hypoxemia
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Post-6MWT SpO2 (%), median (IQR) 97.0 (96.0-98.0) 97.0 (96.0-98.0) U=2376.5 0.137
+  notes: 33 with EIH vs 124 without, post-walk median percent.
+  reported_stats:
+    p_value: 0.137
+    EIH_value: 97
+    non_EIH_value: 97
+  comparison:
+    type: two_group
+    comparator:
+      label: no postoperative exercise-induced hypoxemia
+    time:
+      label: preoperative after walk
+  claim_id: PMC12301953.c22
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: oxygen saturation decline
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: postoperative exercise-induced hypoxemia
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: ΔSpO2 (%), median (IQR) 0.0 (0.0-1.0) 1.0 (0.0-1.0) U=1810.5 0.286
+  notes: 33 with EIH vs 124 without, median percentage points.
+  reported_stats:
+    p_value: 0.286
+    EIH_value: 1
+    non_EIH_value: 0
+  comparison:
+    type: two_group
+    comparator:
+      label: no postoperative exercise-induced hypoxemia
+    time:
+      label: preoperative
+  claim_id: PMC12301953.c23
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: exercise-induced hypoxemia
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: postoperative exercise-induced hypoxemia
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Preoperative EIH, n (%) 3 (2.4%) 2 (6.0%) N/A 0.283
+  notes: 33 with EIH vs 124 without, cases.
+  reported_stats:
+    p_value: 0.283
+    EIH_value: 2
+    non_EIH_value: 3
+  comparison:
+    type: two_group
+    comparator:
+      label: no postoperative exercise-induced hypoxemia
+    time:
+      label: preoperative
+  claim_id: PMC12301953.c24
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: time to sitting
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: postoperative exercise-induced hypoxemia
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Sitting (days), median (IQR) 1.0 (1.0-1.0) 1.0 (1.0-1.0) U=2062.5 0.617
+  notes: 33 with EIH vs 124 without, median days.
+  reported_stats:
+    p_value: 0.617
+    EIH_value: 1
+    non_EIH_value: 1
+  comparison:
+    type: two_group
+    comparator:
+      label: no postoperative exercise-induced hypoxemia
+    time:
+      label: postoperative
+  claim_id: PMC12301953.c25
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: time to standing
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: postoperative exercise-induced hypoxemia
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Standing (days), median (IQR) 1.0 (1.0-1.0) 1.0 (1.0-1.0) U=2062.5 0.686
+  notes: 33 with EIH vs 124 without, median days.
+  reported_stats:
+    p_value: 0.686
+    EIH_value: 1
+    non_EIH_value: 1
+  comparison:
+    type: two_group
+    comparator:
+      label: no postoperative exercise-induced hypoxemia
+    time:
+      label: postoperative
+  claim_id: PMC12301953.c26
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: time to walking
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: postoperative exercise-induced hypoxemia
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Gait (days), median (IQR) 1.0 (1.0-1.0) 1.0 (1.0-1.0) U=1928.0 0.272
+  notes: 33 with EIH vs 124 without, median days.
+  reported_stats:
+    p_value: 0.272
+    EIH_value: 1
+    non_EIH_value: 1
+  comparison:
+    type: two_group
+    comparator:
+      label: no postoperative exercise-induced hypoxemia
+    time:
+      label: postoperative
+  claim_id: PMC12301953.c27
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: six-minute walk distance
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: postoperative exercise-induced hypoxemia
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 6MD (m), median (IQR) 416.4 (368.5-461.0) 433.0 (350.0-465.0) U=1960.0 0.713
+  notes: 33 with EIH vs 124 without, median m.
+  reported_stats:
+    p_value: 0.713
+    EIH_value: 433
+    non_EIH_value: 416.4
+  comparison:
+    type: two_group
+    comparator:
+      label: no postoperative exercise-induced hypoxemia
+    time:
+      label: postoperative
+  claim_id: PMC12301953.c28
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: oxygen saturation measurement
+    id: EFO:0005682
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: postoperative exercise-induced hypoxemia
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Pre-6MWT SpO2 (%), median (IQR) 97 (96-98) 97 (95-97) U=2310.0 0.232
+  notes: 33 with EIH vs 124 without, pre-walk median percent.
+  reported_stats:
+    p_value: 0.232
+    EIH_value: 97
+    non_EIH_value: 97
+  comparison:
+    type: two_group
+    comparator:
+      label: no postoperative exercise-induced hypoxemia
+    time:
+      label: postoperative before walk
+  claim_id: PMC12301953.c29
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: oxygen saturation measurement
+    id: EFO:0005682
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: postoperative exercise-induced hypoxemia
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Post-6MWT SpO2 (%), median (IQR) 97 (95.7-97) 91 (89.0-92.0) U=4024.5 <0.001
+  notes: 33 with EIH vs 124 without, post-walk median percent, part of grouping definition.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    EIH_value: 91
+    non_EIH_value: 97
+  comparison:
+    type: two_group
+    comparator:
+      label: no postoperative exercise-induced hypoxemia
+    time:
+      label: postoperative after walk
+  claim_id: PMC12301953.c30
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: oxygen saturation decline
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: postoperative exercise-induced hypoxemia
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: ΔSpO2 (%), median (IQR) 0 (0-1) 5 (4-6) U=0 <0.001
+  notes: 33 with EIH vs 124 without, median percentage points defining groups.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    EIH_value: 5
+    non_EIH_value: 0
+  comparison:
+    type: two_group
+    comparator:
+      label: no postoperative exercise-induced hypoxemia
+    time:
+      label: postoperative
+  claim_id: PMC12301953.c31
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: postoperative complications
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: postoperative exercise-induced hypoxemia
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Complications, n, % 12 (9.6%) 6 (18.1%) N/A 0.216
+  notes: 33 with EIH vs 124 without, cases.
+  reported_stats:
+    p_value: 0.216
+    EIH_value: 6
+    non_EIH_value: 12
+  comparison:
+    type: two_group
+    comparator:
+      label: no postoperative exercise-induced hypoxemia
+    time:
+      label: postoperative
+  claim_id: PMC12301953.c32
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: pleural drainage duration
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: postoperative exercise-induced hypoxemia
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Duration of pleural drainage (days), median (IQR) 2.0 (2.0-3.0) 2.0 (2.0-3.0) U=2234.0 0.382
+  notes: 33 with EIH vs 124 without, median days.
+  reported_stats:
+    p_value: 0.382
+    EIH_value: 2
+    non_EIH_value: 2
+  comparison:
+    type: two_group
+    comparator:
+      label: no postoperative exercise-induced hypoxemia
+    time:
+      label: postoperative
+  claim_id: PMC12301953.c33
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: length of hospital stay
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: postoperative exercise-induced hypoxemia
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Length of hospital stay (days), median (IQR) 8.0 (6.0-9.0) 8.0 (7.0-10.0) U=1756.0 0.205
+  notes: 33 with EIH vs 124 without, median days.
+  reported_stats:
+    p_value: 0.205
+    EIH_value: 8
+    non_EIH_value: 8
+  comparison:
+    type: two_group
+    comparator:
+      label: no postoperative exercise-induced hypoxemia
+    time:
+      label: postoperative
+  claim_id: PMC12301953.c34
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: home oxygen requirement
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: study participants
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: text
+  locator:
+    section: Results
+    quote: Only one patient required home oxygen therapy.
+  notes: No subgroup analysis or later outcome validation.
+  reported_stats:
+    numerator: 1
+    denominator: 157
+  claim_id: PMC12301953.c35
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: postoperative exercise-induced hypoxemia
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Brinkmann index per 100
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Brinkmann's index/100 1.110 1.040-1.180 <0.001
+  notes: Univariable table used. Figure 2 duplicates the multivariable image despite its caption.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    odds_ratio: 1.11
+    ci:
+      low: 1.04
+      high: 1.18
+      level: 95
+  comparison:
+    type: continuous
+  claim_id: PMC12301953.c36
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: postoperative exercise-induced hypoxemia
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Brinkmann index per 100
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 5 and Figure 3
+    quote: Brinkmann's index/100 1.110 1.030-1.170 0.003
+  notes: Forced entry, 33 events. Model chi-square 24.980 P<.001, Hosmer–Lemeshow 8.214 P=.412. Table retained where Figure
+    3 differs.
+  reported_stats:
+    p_value: 0.003
+    odds_ratio: 1.11
+    ci:
+      low: 1.03
+      high: 1.17
+      level: 95
+  comparison:
+    type: continuous
+    adjusted_for:
+    - label: percent predicted DLCO
+    - label: sarcopenia
+    - label: resection extent
+  claim_id: PMC12301953.c37
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: postoperative exercise-induced hypoxemia
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: percent predicted DLCO
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: '%DLCO 0.974 0.958-0.990 0.001'
+  notes: Univariable table used. Figure 2 duplicates the multivariable image despite its caption.
+  reported_stats:
+    p_value: 0.001
+    odds_ratio: 0.974
+    ci:
+      low: 0.958
+      high: 0.99
+      level: 95
+  comparison:
+    type: continuous
+  claim_id: PMC12301953.c38
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: postoperative exercise-induced hypoxemia
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: percent predicted DLCO
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 5 and Figure 3
+    quote: '%DLCO 0.976 0.960-0.992 0.004'
+  notes: Forced entry, 33 events. Model chi-square 24.980 P<.001, Hosmer–Lemeshow 8.214 P=.412. Table retained where Figure
+    3 differs.
+  reported_stats:
+    p_value: 0.004
+    odds_ratio: 0.976
+    ci:
+      low: 0.96
+      high: 0.992
+      level: 95
+  comparison:
+    type: continuous
+    adjusted_for:
+    - label: Brinkmann index per 100
+    - label: sarcopenia
+    - label: resection extent
+  claim_id: PMC12301953.c39
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: postoperative exercise-induced hypoxemia
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: sarcopenia
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Sarcopenia (present) 0.453 0.054-3.760 0.460
+  notes: Univariable table used. Figure 2 duplicates the multivariable image despite its caption.
+  reported_stats:
+    p_value: 0.46
+    odds_ratio: 0.453
+    ci:
+      low: 0.054
+      high: 3.76
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: no sarcopenia
+  claim_id: PMC12301953.c40
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: postoperative exercise-induced hypoxemia
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: sarcopenia
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 5 and Figure 3
+    quote: Sarcopenia (present) 0.696 0.065-7.360 0.763
+  notes: Forced entry, 33 events. Model chi-square 24.980 P<.001, Hosmer–Lemeshow 8.214 P=.412. Table retained where Figure
+    3 differs.
+  reported_stats:
+    p_value: 0.763
+    odds_ratio: 0.696
+    ci:
+      low: 0.065
+      high: 7.36
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: no sarcopenia
+    adjusted_for:
+    - label: Brinkmann index per 100
+    - label: percent predicted DLCO
+    - label: resection extent
+  claim_id: PMC12301953.c41
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: postoperative exercise-induced hypoxemia
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: segmentectomy
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Segmentectomy 1.610 0.281-9.200 0.594
+  notes: Univariable table used. Figure 2 duplicates the multivariable image despite its caption.
+  reported_stats:
+    p_value: 0.594
+    odds_ratio: 1.61
+    ci:
+      low: 0.281
+      high: 9.2
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: partial resection
+  claim_id: PMC12301953.c42
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: postoperative exercise-induced hypoxemia
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: segmentectomy
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 5 and Figure 3
+    quote: Segmentectomy 0.749 0.114-4.900 0.763
+  notes: Forced entry, 33 events. Model chi-square 24.980 P<.001, Hosmer–Lemeshow 8.214 P=.412. Table retained where Figure
+    3 differs.
+  reported_stats:
+    p_value: 0.763
+    odds_ratio: 0.749
+    ci:
+      low: 0.114
+      high: 4.9
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: partial resection
+    adjusted_for:
+    - label: Brinkmann index per 100
+    - label: percent predicted DLCO
+    - label: sarcopenia
+  claim_id: PMC12301953.c43
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: postoperative exercise-induced hypoxemia
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: lobectomy
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Lobectomy 0.469 0.172-1.280 0.140
+  notes: Univariable table used. Figure 2 duplicates the multivariable image despite its caption.
+  reported_stats:
+    p_value: 0.14
+    odds_ratio: 0.469
+    ci:
+      low: 0.172
+      high: 1.28
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: partial resection
+  claim_id: PMC12301953.c44
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: postoperative exercise-induced hypoxemia
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: lobectomy
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 5 and Figure 3
+    quote: Lobectomy 0.386 0.129-1.150 0.088
+  notes: Forced entry, 33 events. Model chi-square 24.980 P<.001, Hosmer–Lemeshow 8.214 P=.412. Table retained where Figure
+    3 differs.
+  reported_stats:
+    p_value: 0.088
+    odds_ratio: 0.386
+    ci:
+      low: 0.129
+      high: 1.15
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: partial resection
+    adjusted_for:
+    - label: Brinkmann index per 100
+    - label: percent predicted DLCO
+    - label: sarcopenia
+  claim_id: PMC12301953.c45
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: Brinkmann index per 100
+  predicate: predicts
+  object:
+    kind: measured_outcome
+    label: postoperative exercise-induced hypoxemia
+  direction: present
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4
+    quote: 'ROC curve analysis demonstrated that Brinkmann''s index/100 predicted postoperative EIH with an AUC of 0.671 (95%CI:
+      0.566-0.776). The optimal cutoff value identified using the Youden index was 7.50, with a sensitivity of 66.9% and specificity
+      of 66.7% (Figure 4).'
+  notes: In-sample only. Results and Discussion agree but abstract reverses AUCs. Printed sensitivity and specificity appear
+    reversed against the plotted axes and group sizes. Limits section states optimal cutoffs undetermined.
+  reported_stats:
+    auc: 0.671
+    ci:
+      low: 0.566
+      high: 0.776
+      level: 95
+    cutoff: 7.5
+    sensitivity_percent: 66.9
+    specificity_percent: 66.7
+  comparison:
+    type: two_group
+    comparator:
+      label: absence of postoperative EIH
+  claim_id: PMC12301953.c46
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: percent predicted DLCO
+  predicate: predicts
+  object:
+    kind: measured_outcome
+    label: postoperative exercise-induced hypoxemia
+  direction: present
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5
+    quote: 'Similarly, %DLCO showed predictive ability for EIH, with an AUC of 0.702 (95%CI: 0.606-0.798). The optimal cutoff
+      value was 103.8%, corresponding to a sensitivity of 69.4% and specificity of 63.6% (Figure 5).'
+  notes: In-sample only. Results and Discussion agree but abstract reverses AUCs. Printed sensitivity and specificity appear
+    reversed against the plotted axes and group sizes. Limits section states optimal cutoffs undetermined.
+  reported_stats:
+    auc: 0.702
+    ci:
+      low: 0.606
+      high: 0.798
+      level: 95
+    cutoff: 103.8
+    sensitivity_percent: 69.4
+    specificity_percent: 63.6
+  comparison:
+    type: two_group
+    comparator:
+      label: absence of postoperative EIH
+  claim_id: PMC12301953.c47
+  context_id: c1
+discrepancies:
+- discrepancy_id: PMC12301953.d01
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: Brinkmann's index/100 1.110 1.030-1.170 0.003
+  - locator:
+      section: Results
+      figure_or_table: Figure 3
+    read_from_figure: true
+    quote: Smoking index OR 1.100, same limits and P as Table 5.
+  claim_ids:
+  - PMC12301953.c37
+- discrepancy_id: PMC12301953.d02
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: Sarcopenia (present) 0.696 0.065-7.360 0.763
+  - locator:
+      section: Results
+      figure_or_table: Figure 3
+    read_from_figure: true
+    quote: Sarcopenia CI starts at .066 instead of .065.
+  claim_ids:
+  - PMC12301953.c41
+- discrepancy_id: PMC12301953.d03
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: 'Among these, Brinkmann''s index/100 (OR: 1.110, 95% CI: 1.040-1.180, p < 0.001) and %DLco (OR: 0.974, 95% CI:
+      0.958-0.990, p = 0.001) were significantly associated with postoperative EIH.'
+  - locator:
+      section: Results
+      figure_or_table: Figure 2
+    read_from_figure: true
+    quote: Plot captioned univariate duplicates Figure 3, including smoking OR 1.100, DLCO .976, sarcopenia .696, segmentectomy
+      .749 and lobectomy .386.
+  claim_ids:
+  - PMC12301953.c36
+  - PMC12301953.c38
+  - PMC12301953.c40
+  - PMC12301953.c42
+  - PMC12301953.c44
+- discrepancy_id: PMC12301953.d04
+  kind: within_paper
+  statements:
+  - locator:
+      section: Abstract
+    quote: ROC analysis showed that Brinkmann's index/100 had an area under the curve (AUC) of 0.702 and %DLco an AUC of 0.671,
+      with cutoff values of 7.50 and 103.8%, respectively.
+  - locator:
+      section: Results
+    quote: 'ROC curve analysis demonstrated that Brinkmann''s index/100 predicted postoperative EIH with an AUC of 0.671 (95%CI:
+      0.566-0.776).'
+  claim_ids:
+  - PMC12301953.c46
+- discrepancy_id: PMC12301953.d05
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: The optimal cutoff value identified using the Youden index was 7.50, with a sensitivity of 66.9% and specificity
+      of 66.7% (Figure 4).
+  - locator:
+      section: Results
+      figure_or_table: Figure 4
+    read_from_figure: true
+    quote: The point is at approximately 0.669 specificity and 0.667 sensitivity.
+  claim_ids:
+  - PMC12301953.c46
+- discrepancy_id: PMC12301953.d06
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: The optimal cutoff value identified using the Youden index was 7.50, with a sensitivity of 66.9% and specificity
+      of 66.7% (Figure 4).
+  - locator:
+      section: Discussion
+    quote: Third, optimal cutoff values for predicting EIH were not determined.
+  claim_ids:
+  - PMC12301953.c46
+- discrepancy_id: PMC12301953.d07
+  kind: within_paper
+  statements:
+  - locator:
+      section: Abstract
+    quote: ROC analysis showed that Brinkmann's index/100 had an area under the curve (AUC) of 0.702 and %DLco an AUC of 0.671,
+      with cutoff values of 7.50 and 103.8%, respectively.
+  - locator:
+      section: Results
+    quote: 'Similarly, %DLCO showed predictive ability for EIH, with an AUC of 0.702 (95%CI: 0.606-0.798).'
+  claim_ids:
+  - PMC12301953.c47
+- discrepancy_id: PMC12301953.d08
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: The optimal cutoff value was 103.8%, corresponding to a sensitivity of 69.4% and specificity of 63.6% (Figure 5).
+  - locator:
+      section: Results
+      figure_or_table: Figure 5
+    read_from_figure: true
+    quote: The point is at approximately 0.694 specificity and 0.636 sensitivity.
+  claim_ids:
+  - PMC12301953.c47
+- discrepancy_id: PMC12301953.d09
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: The optimal cutoff value was 103.8%, corresponding to a sensitivity of 69.4% and specificity of 63.6% (Figure 5).
+  - locator:
+      section: Discussion
+    quote: Third, optimal cutoff values for predicting EIH were not determined.
+  claim_ids:
+  - PMC12301953.c47

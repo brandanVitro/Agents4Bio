@@ -1,0 +1,1347 @@
+schema_version: '0.4'
+paper_id: PMC12342984
+claims:
+- subject:
+    kind: measured_outcome
+    label: cancellation within 24 hours
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: all bookings
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: text
+  locator:
+    section: Results
+    quote: One-hundred and ninety-seven patients of 1587 (12%) sustained a LMC; 156 (79.1%) were PR and 41(20.8%) were for
+      PTR cancellations.
+  notes: Hospital process or clinical and patient choice reasons.
+  reported_stats:
+    numerator: 197
+    denominator: 1587
+    percent: 12
+  claim_id: PMC12342984.c01
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: process-related cancellation
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: cancellation within 24 hours
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: text
+  locator:
+    section: Results
+    quote: One-hundred and ninety-seven patients of 1587 (12%) sustained a LMC; 156 (79.1%) were PR and 41(20.8%) were for
+      PTR cancellations.
+  notes: Broad reason classification from heterogeneous records.
+  reported_stats:
+    numerator: 156
+    denominator: 197
+    percent: 79.1
+  claim_id: PMC12342984.c02
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: patient-related cancellation
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: cancellation within 24 hours
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: text
+  locator:
+    section: Results
+    quote: One-hundred and ninety-seven patients of 1587 (12%) sustained a LMC; 156 (79.1%) were PR and 41(20.8%) were for
+      PTR cancellations.
+  notes: Broad reason classification from heterogeneous records.
+  reported_stats:
+    numerator: 41
+    denominator: 197
+    percent: 20.8
+  claim_id: PMC12342984.c03
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: failure to receive surgery
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: patient-related cancellation
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: text
+  locator:
+    section: Results
+    quote: Twenty-one (11%) of the cancelled patients never received surgery; 3% (5/156) of PR cancelled patients did not
+      receive surgery and 39% (16/41) of those cancelled for PTR reasons did not receive surgery, P < 0.0001.
+  notes: 21 of 197 never underwent surgery, 39% vs 3%.
+  reported_stats:
+    p_value:
+      value: 0.0001
+      relation: below
+    numerator: 16
+    denominator: 41
+    reference_events: 5
+    reference_total: 156
+  comparison:
+    type: two_group
+    comparator:
+      label: process-related cancellation
+  claim_id: PMC12342984.c04
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: age, sex, BMI, function and comorbidity profile
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: no cancellation, process-related and patient-related cancellation
+  direction: 'null'
+  significance: not_significant
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: There were no significant differences in patients' comorbidities, fitness test and performance status.
+  notes: No significant baseline differences except ASA. FEV1 P=.09, DLCO P=.31 and performance status P=.58.
+  comparison:
+    type: multi_level
+  claim_id: PMC12342984.c05
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: ASA score above 2
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: no cancellation, process-related and patient-related cancellation
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: 'The American Society of Anesthesiologists score was higher in the patients who were cancelled: ASA was higher
+      than 2 in 318/1390 (23%) in the non-cancelled group, in 63/146 (40%) in PR and 22/41 (54%) in PTR group.'
+  notes: 318, 63 and 22 respectively. Text gives 146 as process denominator vs table 156. General baseline null statement
+    has this exception.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    none_percent: 23
+    process_percent: 40
+    patient_percent: 54
+  comparison:
+    type: multi_level
+  claim_id: PMC12342984.c06
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: ICU or high-dependency bed unavailable
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: process-related cancellation
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: ICU/HDU bed unavailable 40 (26%)
+  notes: Printed reason values. Rows sum to 153 process and 40 patient cases, short of 156 and 41. Percentages may use different
+    denominators.
+  reported_stats:
+    cases: 40
+    percent: 26
+  claim_id: PMC12342984.c07
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: ward bed unavailable
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: process-related cancellation
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Ward bed unavailable 21 (14%)
+  notes: Printed reason values. Rows sum to 153 process and 40 patient cases, short of 156 and 41. Percentages may use different
+    denominators.
+  reported_stats:
+    cases: 21
+    percent: 14
+  claim_id: PMC12342984.c08
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: urgent case priority
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: process-related cancellation
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Urgent case took priority 16 (10.5%)
+  notes: Printed reason values. Rows sum to 153 process and 40 patient cases, short of 156 and 41. Percentages may use different
+    denominators.
+  reported_stats:
+    cases: 16
+    percent: 10.5
+  claim_id: PMC12342984.c09
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: theatre overrun
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: process-related cancellation
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Theatre overran 42 (27.5%)
+  notes: Printed reason values. Rows sum to 153 process and 40 patient cases, short of 156 and 41. Percentages may use different
+    denominators.
+  reported_stats:
+    cases: 42
+    percent: 27.5
+  claim_id: PMC12342984.c10
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: management change
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: process-related cancellation
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Management change 7 (4.5%)
+  notes: Printed reason values. Rows sum to 153 process and 40 patient cases, short of 156 and 41. Percentages may use different
+    denominators.
+  reported_stats:
+    cases: 7
+    percent: 4.5
+  claim_id: PMC12342984.c11
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: staff unavailable
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: process-related cancellation
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Staff unavailable 23 (15%)
+  notes: Printed reason values. Rows sum to 153 process and 40 patient cases, short of 156 and 41. Percentages may use different
+    denominators.
+  reported_stats:
+    cases: 23
+    percent: 15
+  claim_id: PMC12342984.c12
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: theatre ventilation failure
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: process-related cancellation
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Theatre ventilation failure 3 (1.9%)
+  notes: Printed reason values. Rows sum to 153 process and 40 patient cases, short of 156 and 41. Percentages may use different
+    denominators.
+  reported_stats:
+    cases: 3
+    percent: 1.9
+  claim_id: PMC12342984.c13
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: administrative error
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: process-related cancellation
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Admin error 1 (0.6%)
+  notes: Printed reason values. Rows sum to 153 process and 40 patient cases, short of 156 and 41. Percentages may use different
+    denominators.
+  reported_stats:
+    cases: 1
+    percent: 0.6
+  claim_id: PMC12342984.c14
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: unfit on surgery day
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: patient-related cancellation
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Deemed unfit for surgery 26 (65%)
+  notes: Printed reason values. Rows sum to 153 process and 40 patient cases, short of 156 and 41. Percentages may use different
+    denominators.
+  reported_stats:
+    cases: 26
+    percent: 65
+  claim_id: PMC12342984.c15
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: patient decision
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: patient-related cancellation
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Patient's decision 8 (20%)
+  notes: Printed reason values. Rows sum to 153 process and 40 patient cases, short of 156 and 41. Percentages may use different
+    denominators.
+  reported_stats:
+    cases: 8
+    percent: 20
+  claim_id: PMC12342984.c16
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: additional tests required
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: patient-related cancellation
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Additional tests required 6 (15%)
+  notes: Printed reason values. Rows sum to 153 process and 40 patient cases, short of 156 and 41. Percentages may use different
+    denominators.
+  reported_stats:
+    cases: 6
+    percent: 15
+  claim_id: PMC12342984.c17
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: mortality
+    id: EFO:0004352
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: cancellation within 24 hours
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: text
+  locator:
+    section: Results
+    quote: 'The 90-day mortality rate was similar between cancelled and non-cancelled patients: 9/197 (4.6%) vs 66/1390 (4.7%),
+      P = 1.'
+  notes: Reported full group denominators, including patients without surgery. Observational comparisons.
+  reported_stats:
+    p_value: 1
+    numerator: 9
+    denominator: 197
+    reference_events: 66
+    reference_total: 1390
+  comparison:
+    type: two_group
+    comparator:
+      label: no cancellation
+    time:
+      label: 90 days
+  claim_id: PMC12342984.c18
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: mortality
+    id: EFO:0004352
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: patient-related cancellation
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: text
+  locator:
+    section: Results
+    quote: The 90-day mortality rate of those patients who were cancelled for PTR reasons was 4.9% (2/41) vs 4.5% (7/156)
+      in those cancelled for PR reasons (P = 1).
+  notes: Reported full group denominators, including patients without surgery. Observational comparisons.
+  reported_stats:
+    p_value: 1
+    numerator: 2
+    denominator: 41
+    reference_events: 7
+    reference_total: 156
+  comparison:
+    type: two_group
+    comparator:
+      label: process-related cancellation
+    time:
+      label: 90 days
+  claim_id: PMC12342984.c19
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: T upstaging from T1 to above T1
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: cancellation within 24 hours
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: text
+  locator:
+    section: Results
+    quote: Fifty of 197 (25%) cancelled patients were T upstaged from T1 to >T1 (vs 243/1390, 17% of non-cancelled patients)
+      (P = 0.007).
+  notes: Reported full group denominators, including patients without surgery. Observational comparisons.
+  reported_stats:
+    p_value: 0.007
+    numerator: 50
+    denominator: 197
+    reference_events: 243
+    reference_total: 1390
+  comparison:
+    type: two_group
+    comparator:
+      label: no cancellation
+  claim_id: PMC12342984.c20
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: N upstaging from N0 to N1 or N2
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: cancellation within 24 hours
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: text
+  locator:
+    section: Results
+    quote: Fifty-eight of 197 (29%) cancelled patients were N upstaged from N0 to N1 or N2 (vs 277/1390, 20% of non-cancelled
+      patients, P = 0.002).
+  notes: Reported full group denominators, including patients without surgery. Observational comparisons.
+  reported_stats:
+    p_value: 0.002
+    numerator: 58
+    denominator: 197
+    reference_events: 277
+    reference_total: 1390
+  comparison:
+    type: two_group
+    comparator:
+      label: no cancellation
+  claim_id: PMC12342984.c21
+  context_id: c1
+- subject:
+    kind: exposure
+    label: cancellation within 24 hours
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: Five-year OS in patients without cancellation was 69% (95% CI 66-71) vs 58% (95% CI 49-66) among those who had
+      a cancellation (Fig. 1). The difference in survival between these 2 groups was statistically significant (P = 0.022).
+  notes: Kaplan–Meier. CIs 49–66% vs 66–71%. Initial cancelled risk set 178 vs 197 booked. Median follow-up 41 months without
+    cancellation, 48 process and 38 patient. Methods start at surgery or cancellation if never rescheduled.
+  reported_stats:
+    p_value: 0.022
+    cancelled_percent: 58
+    uncancelled_percent: 69
+  comparison:
+    type: survival
+    comparator:
+      label: no cancellation
+    time:
+      label: 5 years
+  claim_id: PMC12342984.c22
+  context_id: c1
+- subject:
+    kind: exposure
+    label: patient-related cancellation
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2
+    quote: In particular, the 5-year OS of those cancelled for organizational reason was 61% (95% CI 52-60) vs 35% (95% CI
+      14-58) in those cancelled for PTR reasons (adjusted P value for multiple comparisons = 0.14).
+  notes: Bonferroni log rank. Initial risk sets 25 vs 153. Patient CI 14–58%, process interval 52–60% excludes estimate and
+    differs from next sentence. Discussion asserts significance. Patient curve ends before 60 months despite four shown at
+    risk.
+  reported_stats:
+    p_value: 0.14
+    patient_percent: 35
+    process_percent: 61
+  comparison:
+    type: survival
+    comparator:
+      label: process-related cancellation
+    time:
+      label: 5 years
+  claim_id: PMC12342984.c23
+  context_id: c1
+- subject:
+    kind: exposure
+    label: process-related cancellation
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2
+    quote: On the other hand, there was no difference in survival between patients without cancellation (69%, 95% CI 66-71)
+      and those with PR cancellation (63%, 95% CI 54-71) (adjusted P value for multiple comparisons = 0.33).
+  notes: Bonferroni, process CI 54–71% vs 66–71%. Alternate process estimate in preceding sentence.
+  reported_stats:
+    p_value: 0.33
+    process_percent: 63
+    reference_percent: 69
+  comparison:
+    type: survival
+    comparator:
+      label: no cancellation
+    time:
+      label: 5 years
+  claim_id: PMC12342984.c24
+  context_id: c1
+- subject:
+    kind: exposure
+    label: patient-related cancellation
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2
+    quote: The survival of patients with PTR cancellation was significantly poorer than those without cancellation (adjusted
+      P value for multiple comparisons = 0.0072) (Fig.
+  notes: Bonferroni. Small patient-related group and short visible curve, only four at risk shown at 60 months.
+  reported_stats:
+    p_value: 0.0072
+    patient_percent: 35
+    reference_percent: 69
+  comparison:
+    type: survival
+    comparator:
+      label: no cancellation
+    time:
+      label: 5 years
+  claim_id: PMC12342984.c25
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: median overall survival by reason
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: cancellation within 24 hours
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: text
+  locator:
+    section: Results
+    quote: The median survival for those with process-based cancellation was 74 months versus 48 months in those with PTR
+      cancellations.
+  notes: Process median beyond displayed period. No separate median test.
+  reported_stats:
+    process_months: 74
+    patient_months: 48
+  claim_id: PMC12342984.c26
+  context_id: c1
+- subject:
+    kind: exposure
+    label: increasing age
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Age 1.03 <0.001 1.02-1.05
+  notes: Robust Cox mortality HR, direction for survival. Backward selection, no-surgery term considered but absent from table.
+    Process P=.17 exceeds stated retention cutoff, category shown jointly. Continuous scaling not explicit.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    hazard_ratio: 1.03
+    ci:
+      low: 1.02
+      high: 1.05
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: one year lower
+    adjusted_for:
+    - label: male sex
+    - label: DLCO
+    - label: clinical T stage above 1
+    - label: open surgery
+    - label: cancellation category
+  claim_id: PMC12342984.c27
+  context_id: c1
+- subject:
+    kind: exposure
+    label: male sex
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Gender male 1.51 <0.001 1.23-1.86
+  notes: Robust Cox mortality HR, direction for survival. Backward selection, no-surgery term considered but absent from table.
+    Process P=.17 exceeds stated retention cutoff, category shown jointly. Continuous scaling not explicit.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    hazard_ratio: 1.51
+    ci:
+      low: 1.23
+      high: 1.86
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: female sex
+    adjusted_for:
+    - label: age
+    - label: DLCO
+    - label: clinical T stage above 1
+    - label: open surgery
+    - label: cancellation category
+  claim_id: PMC12342984.c28
+  context_id: c1
+- subject:
+    kind: exposure
+    label: higher DLCO
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: DLCO 0.98 <0.001 0.97-0.98
+  notes: Robust Cox mortality HR, direction for survival. Backward selection, no-surgery term considered but absent from table.
+    Process P=.17 exceeds stated retention cutoff, category shown jointly. Continuous scaling not explicit.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    hazard_ratio: 0.98
+    ci:
+      low: 0.97
+      high: 0.98
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: one unit lower
+    adjusted_for:
+    - label: age
+    - label: male sex
+    - label: clinical T stage above 1
+    - label: open surgery
+    - label: cancellation category
+  claim_id: PMC12342984.c29
+  context_id: c1
+- subject:
+    kind: exposure
+    label: clinical T stage above 1
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Clinical T stage > 1 1.64 <0.001 1.31-2.05
+  notes: Robust Cox mortality HR, direction for survival. Backward selection, no-surgery term considered but absent from table.
+    Process P=.17 exceeds stated retention cutoff, category shown jointly. Continuous scaling not explicit.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    hazard_ratio: 1.64
+    ci:
+      low: 1.31
+      high: 2.05
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: clinical T stage at most 1
+    adjusted_for:
+    - label: age
+    - label: male sex
+    - label: DLCO
+    - label: open surgery
+    - label: cancellation category
+  claim_id: PMC12342984.c30
+  context_id: c1
+- subject:
+    kind: exposure
+    label: open surgery
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Open approach 1.83 <0.001 1.42-2.37
+  notes: Robust Cox mortality HR, direction for survival. Backward selection, no-surgery term considered but absent from table.
+    Process P=.17 exceeds stated retention cutoff, category shown jointly. Continuous scaling not explicit.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    hazard_ratio: 1.83
+    ci:
+      low: 1.42
+      high: 2.37
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: minimally invasive approach
+    adjusted_for:
+    - label: age
+    - label: male sex
+    - label: DLCO
+    - label: clinical T stage above 1
+    - label: cancellation category
+  claim_id: PMC12342984.c31
+  context_id: c1
+- subject:
+    kind: exposure
+    label: process-related cancellation
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Process-related cancellation (ref. no cancellation) 1.22 0.17 0.91-1.63
+  notes: Robust Cox mortality HR, direction for survival. Backward selection, no-surgery term considered but absent from table.
+    Process P=.17 exceeds stated retention cutoff, category shown jointly. Continuous scaling not explicit.
+  reported_stats:
+    p_value: 0.17
+    hazard_ratio: 1.22
+    ci:
+      low: 0.91
+      high: 1.63
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: no cancellation
+    adjusted_for:
+    - label: age
+    - label: male sex
+    - label: DLCO
+    - label: clinical T stage above 1
+    - label: open surgery
+  claim_id: PMC12342984.c32
+  context_id: c1
+- subject:
+    kind: exposure
+    label: patient-related cancellation
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Patient-related cancellation (ref no cancellation) 1.87 0.043 1.02-3.42
+  notes: Robust Cox mortality HR, direction for survival. Backward selection, no-surgery term considered but absent from table.
+    Process P=.17 exceeds stated retention cutoff, category shown jointly. Continuous scaling not explicit.
+  reported_stats:
+    p_value: 0.043
+    hazard_ratio: 1.87
+    ci:
+      low: 1.02
+      high: 3.42
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: no cancellation
+    adjusted_for:
+    - label: age
+    - label: male sex
+    - label: DLCO
+    - label: clinical T stage above 1
+    - label: open surgery
+  claim_id: PMC12342984.c33
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: surgical rescheduling
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: patient-related cancellation
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Rescheduled surgery, n (%) 151 (97%) 25 (61%) <0.001
+  notes: 61% vs 97%. Related to the nonreceipt comparison with a different printed P bound.
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    numerator: 25
+    denominator: 41
+    reference_events: 151
+    reference_total: 156
+  comparison:
+    type: two_group
+    comparator:
+      label: process-related cancellation
+  claim_id: PMC12342984.c34
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: time to rescheduled surgery
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: patient-related cancellation
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: The median delay from cancellation to surgery was 12 days (5-21 days range) for process-based cancellations and
+      16 days (10-35) for PTR reasons, P = 0.012 (Table 4).
+  notes: Overall median 13 days. 10–35 and 5–21 labelled IQR in table, range in text. Discussion calls the comparison nonsignificant.
+  reported_stats:
+    p_value: 0.012
+    patient_median_days: 16
+    process_median_days: 12
+  comparison:
+    type: two_group
+    comparator:
+      label: process-related cancellation
+  claim_id: PMC12342984.c35
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: mortality
+    id: EFO:0004352
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: no cancellation, process-related and patient-related cancellation
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: 30-day deaths 48 (3.4%) 5 (3.2%) 2 (4.9%) 0.87*
+  notes: Trend test. All individual comparisons P > .5, denominators 1390, 156 and 41.
+  reported_stats:
+    p_value: 0.87
+    no_cancellation_deaths: 48
+    process_deaths: 5
+    patient_deaths: 2
+  comparison:
+    type: multi_level
+    time:
+      label: 30 days
+  claim_id: PMC12342984.c36
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: mortality
+    id: EFO:0004352
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: no cancellation, process-related and patient-related cancellation
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: 1-year deaths 138 (9.9%) 13 (8.3%) 5 (12%) 0.70*
+  notes: Trend test. All individual comparisons P > .5, denominators 1390, 156 and 41.
+  reported_stats:
+    p_value: 0.7
+    no_cancellation_deaths: 138
+    process_deaths: 13
+    patient_deaths: 5
+  comparison:
+    type: multi_level
+    time:
+      label: 1 year
+  claim_id: PMC12342984.c37
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: mortality
+    id: EFO:0004352
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: no cancellation, process-related and patient-related cancellation
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: 3-year deaths 276 (20%) 35 (22%) 9 (22%) 0.66*
+  notes: Trend test. All individual comparisons P > .5, denominators 1390, 156 and 41.
+  reported_stats:
+    p_value: 0.66
+    no_cancellation_deaths: 276
+    process_deaths: 35
+    patient_deaths: 9
+  comparison:
+    type: multi_level
+    time:
+      label: 3 years
+  claim_id: PMC12342984.c38
+  context_id: c1
+- subject:
+    kind: exposure
+    label: time from cancellation to surgery
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: text
+  locator:
+    section: Results
+    quote: The surgical delay from cancellation was not associated with poorer OS when tested in a Cox proportional hazard
+      model using three-knots restricted cubic splines.
+  notes: Three-knot restricted cubic spline Cox analysis in applicable subgroup. No effect estimate or analysis n given. Initial
+    consultation interval unavailable.
+  comparison:
+    type: survival
+    comparator:
+      label: shorter delay
+  claim_id: PMC12342984.c39
+  context_id: c1
+discrepancies:
+- discrepancy_id: PMC12342984.d01
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: 'The American Society of Anesthesiologists score was higher in the patients who were cancelled: ASA was higher
+      than 2 in 318/1390 (23%) in the non-cancelled group, in 63/146 (40%) in PR and 22/41 (54%) in PTR group.'
+  - locator:
+      section: Results
+      figure_or_table: Table 1
+    read_from_figure: true
+    quote: Process group 156, ASA above 2 in 63 (40%).
+  claim_ids:
+  - PMC12342984.c06
+- discrepancy_id: PMC12342984.d02
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: One-hundred and ninety-seven patients of 1587 (12%) sustained a LMC; 156 (79.1%) were PR and 41(20.8%) were for
+      PTR cancellations.
+  - locator:
+      section: Results
+      figure_or_table: Table 2
+    read_from_figure: true
+    quote: Reason counts total 153 process cases and 40 patient cases.
+  claim_ids:
+  - PMC12342984.c07
+  - PMC12342984.c08
+  - PMC12342984.c09
+  - PMC12342984.c10
+  - PMC12342984.c11
+  - PMC12342984.c12
+  - PMC12342984.c13
+  - PMC12342984.c14
+  - PMC12342984.c15
+  - PMC12342984.c16
+  - PMC12342984.c17
+- discrepancy_id: PMC12342984.d03
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: One-hundred and ninety-seven patients of 1587 (12%) sustained a LMC; 156 (79.1%) were PR and 41(20.8%) were for
+      PTR cancellations.
+  - locator:
+      section: Results
+      figure_or_table: Figure 1
+    read_from_figure: true
+    quote: Initial risk sets 1390 without cancellation and 178 cancelled.
+  claim_ids:
+  - PMC12342984.c22
+- discrepancy_id: PMC12342984.d04
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: In particular, the 5-year OS of those cancelled for organizational reason was 61% (95% CI 52-60) vs 35% (95% CI
+      14-58) in those cancelled for PTR reasons (adjusted P value for multiple comparisons = 0.14).
+  - locator:
+      section: Results
+    quote: On the other hand, there was no difference in survival between patients without cancellation (69%, 95% CI 66-71)
+      and those with PR cancellation (63%, 95% CI 54-71) (adjusted P value for multiple comparisons = 0.33).
+  claim_ids:
+  - PMC12342984.c23
+  - PMC12342984.c24
+- discrepancy_id: PMC12342984.d05
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: In particular, the 5-year OS of those cancelled for organizational reason was 61% (95% CI 52-60) vs 35% (95% CI
+      14-58) in those cancelled for PTR reasons (adjusted P value for multiple comparisons = 0.14).
+  - locator:
+      section: Discussion
+    quote: The OS difference was statistically significant between cancelled patient and non-cancelled patient, and it was
+      also significant between hospital-related cancellation and PTR cancellation.
+  claim_ids:
+  - PMC12342984.c23
+- discrepancy_id: PMC12342984.d06
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: The median delay from cancellation to surgery was 12 days (5-21 days range) for process-based cancellations and
+      16 days (10-35) for PTR reasons, P = 0.012 (Table 4).
+  - locator:
+      section: Discussion
+    quote: In the patients who were rescheduled, there was not statistically significance in the delay time between the 2
+      groups.
+  claim_ids:
+  - PMC12342984.c35
+- discrepancy_id: PMC12342984.d07
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: The median delay from cancellation to surgery was 12 days (5-21 days range) for process-based cancellations and
+      16 days (10-35) for PTR reasons, P = 0.012 (Table 4).
+  - locator:
+      section: Results
+    quote: Days till surgery, median (IQR) 12 (5-21) 16 (10-35) 0.012
+  claim_ids:
+  - PMC12342984.c35
