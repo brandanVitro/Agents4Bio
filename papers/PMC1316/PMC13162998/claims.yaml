@@ -1,0 +1,1016 @@
+schema_version: '0.4'
+paper_id: PMC13162998
+claims:
+- subject:
+    kind: measured_outcome
+    label: serum CA19-9
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: pancreatic diagnostic category
+  direction: not_stated
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: From Table 1, among benign conditions, acute recurrent pancreatitis (13.3 U/mL), and acute pancreatitis (15.9 U/mL)
+      showed similar median CA19-9 levels compared to the normal control groups. In contrast, CP (22.6 U/mL) and IPMN (24.7
+      U/mL) exhibited modestly higher CA19-9 levels than normal controls yet remained lower than PDAC.
+  notes: Median U/mL. Chronic pancreatitis and IPMN had modestly higher levels than normal controls but lower than PDAC. Overall
+    median differs between Table 1 (27.7) and Table S2 (27.9).
+  reported_stats:
+    healthy: 15
+    hereditary_familial: 12.5
+    acute_pancreatitis: 15.9
+    recurrent_acute_pancreatitis: 13.3
+    chronic_pancreatitis: 22.6
+    IPMN: 24.7
+    resected_stage_1: 91.3
+    resected_stage_2: 104.2
+    resected_stage_3: 273
+    unresected_late: 547.2
+  comparison:
+    type: multi_level
+  claim_id: PMC13162998.c01
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: quantified protein count
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: COF-enriched plasma specimens
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: text
+  locator:
+    section: Results
+    quote: Building on these advances, we applied them to plasma protein enrichment in the AUTO-SP workflow [34,35] followed
+      by LC-MS/MS analysis on an Evosep-timsTOF-HT platform, which enabled quantification of more than 5000 plasma proteins,
+      including many proteins previously implicated in pancreatic cancer in our prior studies [18,19,20].
+  notes: More than 5000 proteins quantified across the analysis, not necessarily in every sample.
+  reported_stats:
+    lower_bound_exclusive: 5000
+  claim_id: PMC13162998.c02
+  context_id: c1
+- claim_kind: method_performance
+  method:
+    kind: method
+    label: CA19-9, ITIH3 and CEACAM1 radial SVM
+  task:
+    label: PDAC versus all controls in training
+  metrics:
+  - name: AUC
+    method_value: 0.893
+    higher_is_better: true
+    read_from_figure: false
+    uncertainty:
+      ci:
+        low: 0.848
+        high: 0.938
+        level: 95
+  evaluation_split: authors_own_data
+  comparison_outcome: standalone
+  significance: not_reported
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1A
+    quote: 'In the training subset, CA19-9 was the best performing single marker (AUC 0.857; 95% CI: 0.799-0.916), while the
+      three-marker MDL provided improved discrimination (AUC 0.893; 95% CI: 0.848-0.938) compared with CA19-9 alone.'
+  backed_by:
+  - e2
+  notes: Training subset used for model selection and cutoff. No formal AUC difference test reported.
+  claim_id: PMC13162998.c03
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: serum CA19-9
+  predicate: predicts
+  object:
+    kind: disease
+    label: pancreatic ductal adenocarcinoma
+    id: MONDO:0005184
+  direction: present
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1A
+    quote: 'In the training subset, CA19-9 was the best performing single marker (AUC 0.857; 95% CI: 0.799-0.916), while the
+      three-marker MDL provided improved discrimination (AUC 0.893; 95% CI: 0.848-0.938) compared with CA19-9 alone.'
+  notes: Training subset used for model selection and cutoff. Single-marker discrimination. PDAC versus all controls in training.
+  reported_stats:
+    auc: 0.857
+    ci:
+      low: 0.799
+      high: 0.916
+      level: 95
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: all controls in training
+  claim_id: PMC13162998.c04
+  context_id: c1
+- subject:
+    kind: protein
+    label: CEACAM1
+    id: ENSG00000079385
+  predicate: predicts
+  object:
+    kind: disease
+    label: pancreatic ductal adenocarcinoma
+    id: MONDO:0005184
+  direction: present
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 1A
+    quote: 'In the training subset, CA19-9 was the best performing single marker (AUC 0.857; 95% CI: 0.799-0.916), while the
+      three-marker MDL provided improved discrimination (AUC 0.893; 95% CI: 0.848-0.938) compared with CA19-9 alone.'
+  notes: Training subset used for model selection and cutoff. Single-marker discrimination. PDAC versus all controls in training.
+  reported_stats:
+    auc: 0.721
+    ci:
+      low: 0.652
+      high: 0.79
+      level: 95
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: all controls in training
+  claim_id: PMC13162998.c05
+  context_id: c1
+- subject:
+    kind: protein
+    label: ITIH3
+    id: ENSG00000162267
+  predicate: predicts
+  object:
+    kind: disease
+    label: pancreatic ductal adenocarcinoma
+    id: MONDO:0005184
+  direction: present
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 1A
+    quote: 'In the training subset, CA19-9 was the best performing single marker (AUC 0.857; 95% CI: 0.799-0.916), while the
+      three-marker MDL provided improved discrimination (AUC 0.893; 95% CI: 0.848-0.938) compared with CA19-9 alone.'
+  notes: Training subset used for model selection and cutoff. Single-marker discrimination. PDAC versus all controls in training.
+  reported_stats:
+    auc: 0.666
+    ci:
+      low: 0.59
+      high: 0.742
+      level: 95
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: all controls in training
+  claim_id: PMC13162998.c06
+  context_id: c1
+- claim_kind: method_performance
+  method:
+    kind: method
+    label: CA19-9, ITIH3 and CEACAM1 radial SVM
+  task:
+    label: PDAC versus all controls in blinded validation
+  metrics:
+  - name: AUC
+    method_value: 0.917
+    higher_is_better: true
+    read_from_figure: false
+    uncertainty:
+      ci:
+        low: 0.888
+        high: 0.946
+        level: 95
+  evaluation_split: held_out_internal
+  comparison_outcome: standalone
+  significance: not_reported
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1B
+    quote: 'When the MDL was applied to the independent blinded validation subset (Table 1 and Figure 1B), the MDL maintained
+      a strong performance (AUC 0.917; 95% CI: 0.888-0.946), comparable to CA19-9 (AUC 0.902; 95% CI: 0.866-0.938) alone.'
+  backed_by:
+  - e3
+  notes: Single site, blinded internal validation. No formal AUC difference test reported.
+  claim_id: PMC13162998.c07
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: serum CA19-9
+  predicate: predicts
+  object:
+    kind: disease
+    label: pancreatic ductal adenocarcinoma
+    id: MONDO:0005184
+  direction: present
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1B
+    quote: 'When the MDL was applied to the independent blinded validation subset (Table 1 and Figure 1B), the MDL maintained
+      a strong performance (AUC 0.917; 95% CI: 0.888-0.946), comparable to CA19-9 (AUC 0.902; 95% CI: 0.866-0.938) alone.'
+  notes: Single site, blinded internal validation. Single-marker discrimination. PDAC versus all controls in blinded validation.
+  reported_stats:
+    auc: 0.902
+    ci:
+      low: 0.866
+      high: 0.938
+      level: 95
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: all controls in blinded validation
+  claim_id: PMC13162998.c08
+  context_id: c1
+- subject:
+    kind: protein
+    label: CEACAM1
+    id: ENSG00000079385
+  predicate: predicts
+  object:
+    kind: disease
+    label: pancreatic ductal adenocarcinoma
+    id: MONDO:0005184
+  direction: present
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 1B
+    quote: 'When the MDL was applied to the independent blinded validation subset (Table 1 and Figure 1B), the MDL maintained
+      a strong performance (AUC 0.917; 95% CI: 0.888-0.946), comparable to CA19-9 (AUC 0.902; 95% CI: 0.866-0.938) alone.'
+  notes: Single site, blinded internal validation. Single-marker discrimination. PDAC versus all controls in blinded validation.
+  reported_stats:
+    auc: 0.655
+    ci:
+      low: 0.598
+      high: 0.712
+      level: 95
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: all controls in blinded validation
+  claim_id: PMC13162998.c09
+  context_id: c1
+- subject:
+    kind: protein
+    label: ITIH3
+    id: ENSG00000162267
+  predicate: predicts
+  object:
+    kind: disease
+    label: pancreatic ductal adenocarcinoma
+    id: MONDO:0005184
+  direction: present
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 1B
+    quote: 'When the MDL was applied to the independent blinded validation subset (Table 1 and Figure 1B), the MDL maintained
+      a strong performance (AUC 0.917; 95% CI: 0.888-0.946), comparable to CA19-9 (AUC 0.902; 95% CI: 0.866-0.938) alone.'
+  notes: Single site, blinded internal validation. Single-marker discrimination. PDAC versus all controls in blinded validation.
+  reported_stats:
+    auc: 0.677
+    ci:
+      low: 0.625
+      high: 0.73
+      level: 95
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: all controls in blinded validation
+  claim_id: PMC13162998.c10
+  context_id: c1
+- claim_kind: method_performance
+  method:
+    kind: method
+    label: CA19-9, ITIH3 and CEACAM1 radial SVM
+  task:
+    label: PDAC versus healthy and normal-pancreas controls
+  metrics:
+  - name: AUC
+    method_value: 0.933
+    higher_is_better: true
+    read_from_figure: false
+    uncertainty:
+      ci:
+        low: 0.905
+        high: 0.961
+        level: 95
+  evaluation_split: held_out_internal
+  comparison_outcome: standalone
+  significance: not_reported
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2A
+    quote: 'When limiting controls to healthy controls plus normal pancreas participants (Table 1), the three-marker MDL showed
+      better performance (AUC 0.933; 95% CI: 0.905-0.961; Figure 2A).'
+  backed_by:
+  - e3
+  notes: Single site, blinded internal validation. No formal AUC difference test reported.
+  claim_id: PMC13162998.c11
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: serum CA19-9
+  predicate: predicts
+  object:
+    kind: disease
+    label: pancreatic ductal adenocarcinoma
+    id: MONDO:0005184
+  direction: present
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 2A
+    quote: 'When limiting controls to healthy controls plus normal pancreas participants (Table 1), the three-marker MDL showed
+      better performance (AUC 0.933; 95% CI: 0.905-0.961; Figure 2A).'
+  notes: Single site, blinded internal validation. Single-marker discrimination. PDAC versus healthy and normal-pancreas controls.
+  reported_stats:
+    auc: 0.913
+    ci:
+      low: 0.877
+      high: 0.948
+      level: 95
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: healthy and normal-pancreas controls
+  claim_id: PMC13162998.c12
+  context_id: c1
+- subject:
+    kind: protein
+    label: CEACAM1
+    id: ENSG00000079385
+  predicate: predicts
+  object:
+    kind: disease
+    label: pancreatic ductal adenocarcinoma
+    id: MONDO:0005184
+  direction: present
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 2A
+    quote: 'When limiting controls to healthy controls plus normal pancreas participants (Table 1), the three-marker MDL showed
+      better performance (AUC 0.933; 95% CI: 0.905-0.961; Figure 2A).'
+  notes: Single site, blinded internal validation. Single-marker discrimination. PDAC versus healthy and normal-pancreas controls.
+  reported_stats:
+    auc: 0.659
+    ci:
+      low: 0.599
+      high: 0.72
+      level: 95
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: healthy and normal-pancreas controls
+  claim_id: PMC13162998.c13
+  context_id: c1
+- subject:
+    kind: protein
+    label: ITIH3
+    id: ENSG00000162267
+  predicate: predicts
+  object:
+    kind: disease
+    label: pancreatic ductal adenocarcinoma
+    id: MONDO:0005184
+  direction: present
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 2A
+    quote: 'When limiting controls to healthy controls plus normal pancreas participants (Table 1), the three-marker MDL showed
+      better performance (AUC 0.933; 95% CI: 0.905-0.961; Figure 2A).'
+  notes: Single site, blinded internal validation. Single-marker discrimination. PDAC versus healthy and normal-pancreas controls.
+  reported_stats:
+    auc: 0.702
+    ci:
+      low: 0.645
+      high: 0.758
+      level: 95
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: healthy and normal-pancreas controls
+  claim_id: PMC13162998.c14
+  context_id: c1
+- claim_kind: method_performance
+  method:
+    kind: method
+    label: CA19-9, ITIH3 and CEACAM1 radial SVM
+  task:
+    label: PDAC versus benign pancreatic conditions
+  metrics:
+  - name: AUC
+    method_value: 0.917
+    higher_is_better: true
+    read_from_figure: false
+    uncertainty:
+      ci:
+        low: 0.888
+        high: 0.946
+        level: 95
+  evaluation_split: held_out_internal
+  comparison_outcome: standalone
+  significance: not_reported
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2C
+    quote: 'Although overall discrimination of MDL and CA19-9 was similar in this setting (AUC 0.917, 95% CI: 0.888-0.946
+      vs. AUC 0.902, 95% CI: 0.866-0.938; Figure 2C), the MDL maintained a higher specificity at the same fixed sensitivity
+      (49.4% vs.'
+  backed_by:
+  - e3
+  notes: Single site, blinded internal validation. Figure 2C repeats Figure 1B AUC labels despite differing control definitions.
+    Values retained as printed. No formal AUC difference test reported.
+  claim_id: PMC13162998.c15
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: serum CA19-9
+  predicate: predicts
+  object:
+    kind: disease
+    label: pancreatic ductal adenocarcinoma
+    id: MONDO:0005184
+  direction: present
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2C
+    quote: 'Although overall discrimination of MDL and CA19-9 was similar in this setting (AUC 0.917, 95% CI: 0.888-0.946
+      vs. AUC 0.902, 95% CI: 0.866-0.938; Figure 2C), the MDL maintained a higher specificity at the same fixed sensitivity
+      (49.4% vs.'
+  notes: Single site, blinded internal validation. Figure 2C repeats Figure 1B AUC labels despite differing control definitions.
+    Values retained as printed. Single-marker discrimination. PDAC versus benign pancreatic conditions.
+  reported_stats:
+    auc: 0.902
+    ci:
+      low: 0.866
+      high: 0.938
+      level: 95
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: benign pancreatic conditions
+  claim_id: PMC13162998.c16
+  context_id: c1
+- subject:
+    kind: protein
+    label: CEACAM1
+    id: ENSG00000079385
+  predicate: predicts
+  object:
+    kind: disease
+    label: pancreatic ductal adenocarcinoma
+    id: MONDO:0005184
+  direction: present
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 2C
+    quote: 'Although overall discrimination of MDL and CA19-9 was similar in this setting (AUC 0.917, 95% CI: 0.888-0.946
+      vs. AUC 0.902, 95% CI: 0.866-0.938; Figure 2C), the MDL maintained a higher specificity at the same fixed sensitivity
+      (49.4% vs.'
+  notes: Single site, blinded internal validation. Figure 2C repeats Figure 1B AUC labels despite differing control definitions.
+    Values retained as printed. Single-marker discrimination. PDAC versus benign pancreatic conditions.
+  reported_stats:
+    auc: 0.655
+    ci:
+      low: 0.598
+      high: 0.712
+      level: 95
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: benign pancreatic conditions
+  claim_id: PMC13162998.c17
+  context_id: c1
+- subject:
+    kind: protein
+    label: ITIH3
+    id: ENSG00000162267
+  predicate: predicts
+  object:
+    kind: disease
+    label: pancreatic ductal adenocarcinoma
+    id: MONDO:0005184
+  direction: present
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 2C
+    quote: 'Although overall discrimination of MDL and CA19-9 was similar in this setting (AUC 0.917, 95% CI: 0.888-0.946
+      vs. AUC 0.902, 95% CI: 0.866-0.938; Figure 2C), the MDL maintained a higher specificity at the same fixed sensitivity
+      (49.4% vs.'
+  notes: Single site, blinded internal validation. Figure 2C repeats Figure 1B AUC labels despite differing control definitions.
+    Values retained as printed. Single-marker discrimination. PDAC versus benign pancreatic conditions.
+  reported_stats:
+    auc: 0.677
+    ci:
+      low: 0.625
+      high: 0.73
+      level: 95
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: benign pancreatic conditions
+  claim_id: PMC13162998.c18
+  context_id: c1
+- claim_kind: method_performance
+  method:
+    kind: method
+    label: CA19-9, ITIH3 and CEACAM1 radial SVM
+  task:
+    label: Stage I–II PDAC versus healthy and normal-pancreas controls
+  metrics:
+  - name: AUC
+    method_value: 0.927
+    higher_is_better: true
+    read_from_figure: true
+    uncertainty:
+      ci:
+        low: 0.894
+        high: 0.96
+        level: 95
+  evaluation_split: held_out_internal
+  comparison_outcome: standalone
+  significance: not_reported
+  rests_on: figure
+  locator:
+    section: Figure legend
+    figure_or_table: Figure 2E
+    quote: (E) ROC curves between healthy control/normal pancreas and stage 1/2 PDAC cases; (F) At the preset cutoff, MDL
+      had a sensitivity of 96.6% to detect stage 1/2 PDAC in blinded validation, at the same sensitivity comparison of specificity
+      between MDL and CA19-9 alone with healthy control/normal pancreas and stage 1/2 PDAC cases.
+  backed_by:
+  - e3
+  notes: Single site, blinded internal validation. No formal AUC difference test reported.
+  claim_id: PMC13162998.c19
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: serum CA19-9
+  predicate: predicts
+  object:
+    kind: measured_outcome
+    label: stage I–II PDAC
+  direction: present
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Figure legend
+    figure_or_table: Figure 2E
+    quote: (E) ROC curves between healthy control/normal pancreas and stage 1/2 PDAC cases; (F) At the preset cutoff, MDL
+      had a sensitivity of 96.6% to detect stage 1/2 PDAC in blinded validation, at the same sensitivity comparison of specificity
+      between MDL and CA19-9 alone with healthy control/normal pancreas and stage 1/2 PDAC cases.
+  notes: Single site, blinded internal validation. Single-marker discrimination. Stage I–II PDAC versus healthy and normal-pancreas
+    controls.
+  reported_stats:
+    auc: 0.912
+    ci:
+      low: 0.869
+      high: 0.955
+      level: 95
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: healthy and normal-pancreas controls
+  claim_id: PMC13162998.c20
+  context_id: c1
+- subject:
+    kind: protein
+    label: CEACAM1
+    id: ENSG00000079385
+  predicate: predicts
+  object:
+    kind: measured_outcome
+    label: stage I–II PDAC
+  direction: present
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Figure legend
+    figure_or_table: Figure 2E
+    quote: (E) ROC curves between healthy control/normal pancreas and stage 1/2 PDAC cases; (F) At the preset cutoff, MDL
+      had a sensitivity of 96.6% to detect stage 1/2 PDAC in blinded validation, at the same sensitivity comparison of specificity
+      between MDL and CA19-9 alone with healthy control/normal pancreas and stage 1/2 PDAC cases.
+  notes: Single site, blinded internal validation. Single-marker discrimination. Stage I–II PDAC versus healthy and normal-pancreas
+    controls.
+  reported_stats:
+    auc: 0.654
+    ci:
+      low: 0.576
+      high: 0.733
+      level: 95
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: healthy and normal-pancreas controls
+  claim_id: PMC13162998.c21
+  context_id: c1
+- subject:
+    kind: protein
+    label: ITIH3
+    id: ENSG00000162267
+  predicate: predicts
+  object:
+    kind: measured_outcome
+    label: stage I–II PDAC
+  direction: present
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Figure legend
+    figure_or_table: Figure 2E
+    quote: (E) ROC curves between healthy control/normal pancreas and stage 1/2 PDAC cases; (F) At the preset cutoff, MDL
+      had a sensitivity of 96.6% to detect stage 1/2 PDAC in blinded validation, at the same sensitivity comparison of specificity
+      between MDL and CA19-9 alone with healthy control/normal pancreas and stage 1/2 PDAC cases.
+  notes: Single site, blinded internal validation. Single-marker discrimination. Stage I–II PDAC versus healthy and normal-pancreas
+    controls.
+  reported_stats:
+    auc: 0.657
+    ci:
+      low: 0.585
+      high: 0.729
+      level: 95
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: healthy and normal-pancreas controls
+  claim_id: PMC13162998.c22
+  context_id: c1
+- claim_kind: method_performance
+  method:
+    kind: method
+    label: CA19-9, ITIH3 and CEACAM1 radial SVM
+  task:
+    label: All-stage PDAC versus all 260 non-PDAC controls
+  metrics:
+  - name: specificity_percent
+    method_value: 53.3
+    higher_is_better: true
+    comparator_value: 14.5
+    uncertainty:
+      ci:
+        low: 46.8
+        high: 59.7
+        level: 95
+    p_value:
+      value: 0.0001
+      relation: below
+  - name: sensitivity_percent
+    method_value: 95.7
+    higher_is_better: true
+    comparator_value: 95.7
+  evaluation_split: held_out_internal
+  comparison_outcome: outperforms
+  significance: significant
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1C
+    quote: 'At the prefixed cutoff of blinded validation (Figure 1C), the MDL achieved a sensitivity of 95.7% (Figure 1B,
+      horizontal dashed line) and a higher specificity than CA19-9 alone (53.3% [95% CI: 46.8-59.7%] vs. 14.5% [95% CI: 10.4-19.7%]).'
+  backed_by:
+  - e3
+  notes: Training cutoff targeted 95% sensitivity. Significance refers to specificity at matched sensitivity. McNemar test
+    reported in Discussion. Comparator specificity 95% CI 10.4–19.7%.
+  comparator:
+    kind: method
+    label: serum CA19-9 alone
+  claim_id: PMC13162998.c23
+  context_id: c1
+- claim_kind: method_performance
+  method:
+    kind: method
+    label: CA19-9, ITIH3 and CEACAM1 radial SVM
+  task:
+    label: All-stage PDAC versus 167 healthy and normal-pancreas controls
+  metrics:
+  - name: specificity_percent
+    method_value: 55.6
+    higher_is_better: true
+    comparator_value: 13.7
+  - name: sensitivity_percent
+    method_value: 95.7
+    higher_is_better: true
+    comparator_value: 95.7
+  evaluation_split: held_out_internal
+  comparison_outcome: outperforms
+  significance: significant
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2B
+    quote: 'When limiting controls to healthy controls plus normal pancreas participants (Table 1), the three-marker MDL showed
+      better performance (AUC 0.933; 95% CI: 0.905-0.961; Figure 2A). At the prefixed cutoff, MDL had a sensitivity of 95.7%,
+      delivering a substantially higher specificity than CA19-9 alone at the same sensitivity (55.6% vs. 13.7%; Figure 2B).'
+  backed_by:
+  - e3
+  notes: Training cutoff targeted 95% sensitivity. Significance refers to specificity at matched sensitivity. Significance
+    stated across comparisons without exact subgroup p.
+  comparator:
+    kind: method
+    label: serum CA19-9 alone
+  claim_id: PMC13162998.c24
+  context_id: c1
+- claim_kind: method_performance
+  method:
+    kind: method
+    label: CA19-9, ITIH3 and CEACAM1 radial SVM
+  task:
+    label: All-stage PDAC versus 93 benign pancreatic controls
+  metrics:
+  - name: specificity_percent
+    method_value: 49.4
+    higher_is_better: true
+    comparator_value: 15.7
+  - name: sensitivity_percent
+    method_value: 95.7
+    higher_is_better: true
+    comparator_value: 95.7
+  evaluation_split: held_out_internal
+  comparison_outcome: outperforms
+  significance: significant
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2D
+    quote: 'Although overall discrimination of MDL and CA19-9 was similar in this setting (AUC 0.917, 95% CI: 0.888-0.946
+      vs. AUC 0.902, 95% CI: 0.866-0.938; Figure 2C), the MDL maintained a higher specificity at the same fixed sensitivity
+      (49.4% vs. 15.7%; Figure 2D), with the improvement remaining statistically significant at the prespecified cutoff.'
+  backed_by:
+  - e3
+  notes: Training cutoff targeted 95% sensitivity. Significance refers to specificity at matched sensitivity. Significant
+    per authors without an exact subgroup p.
+  comparator:
+    kind: method
+    label: serum CA19-9 alone
+  claim_id: PMC13162998.c25
+  context_id: c1
+- claim_kind: method_performance
+  method:
+    kind: method
+    label: CA19-9, ITIH3 and CEACAM1 radial SVM
+  task:
+    label: Stage I–II PDAC versus 167 healthy and normal-pancreas controls
+  metrics:
+  - name: specificity_percent
+    method_value: 55.6
+    higher_is_better: true
+    comparator_value: 43.1
+    p_value: 0.0015
+  - name: sensitivity_percent
+    method_value: 96.6
+    higher_is_better: true
+    comparator_value: 96.6
+    uncertainty:
+      ci:
+        low: 89.5
+        high: 99.1
+        level: 95
+  evaluation_split: held_out_internal
+  comparison_outcome: outperforms
+  significance: significant
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2F
+    quote: 'Finally, we evaluated the ability of the three-marker MDL to detect stage I and II PDACs from normal controls
+      (Figure 2E,F). The MDL similarly had improved specificity at the high sensitivity range of the ROC curve. At the prefixed
+      cutoff, the MDL had a sensitivity of 96.6% (95% CI: 89.5-99.1%) and a specificity of 55.6%. At the same sensitivity,
+      CA19-9 had a specificity of 43.1%. The improvement in specificity over CA19-9 in the above comparisons were all statistically
+      significant. For Figure 2F, even though the 95% CIs overlap, the difference was still statistically significant in a
+      paired test (p = 0.0015, McNemar''s chi-squared).'
+  backed_by:
+  - e3
+  notes: Training cutoff targeted 95% sensitivity. Significance refers to specificity at matched sensitivity. Paired McNemar
+    test despite overlapping intervals. Early-stage group includes 49 stage I and 39 stage II cases.
+  comparator:
+    kind: method
+    label: serum CA19-9 alone
+  claim_id: PMC13162998.c26
+  context_id: c1
+- claim_kind: method_performance
+  method:
+    kind: method
+    label: CA19-9, ITIH3 and CEACAM1 radial SVM
+  task:
+    label: PDAC versus controls without familial history or mutation
+  metrics:
+  - name: AUC
+    method_value: 0.91
+    higher_is_better: true
+    uncertainty:
+      ci:
+        low: 0.878
+        high: 0.941
+        level: 95
+  - name: specificity_percent
+    method_value: 51.1
+    higher_is_better: true
+    uncertainty:
+      ci:
+        low: 45.5
+        high: 58.8
+        level: 95
+  - name: sensitivity_percent
+    method_value: 95.7
+    higher_is_better: true
+  evaluation_split: held_out_internal
+  comparison_outcome: standalone
+  significance: not_reported
+  rests_on: text
+  locator:
+    section: Results
+    quote: 'Finally, the blinded validation samples included 77 non-PDAC controls that had familiar pancreatic cancer history
+      or PDAC-associated mutations (FPC/Mut). The performance of the model-using controls with and without FPC/Mut were comparable:
+      ROC AUCs were 0.910 95% CI [0.878, 0.941] vs. 0.935 95% CI [0.905, 0.965] with controls without and with FPC/Mut, respectively;
+      at the cutoff preset in training and a corresponding sensitivity of 95.7%, the specificities were 51.1% 95% CI [45.5%,
+      58.8%] and 58.6% 95% CI [46.2%, 70.0%] with controls without and with FPC/Mut, respectively.'
+  backed_by:
+  - e3
+  notes: Authors describe comparable performance. No formal equivalence test. The familial or mutation-positive control subset
+    numbered 77.
+  claim_id: PMC13162998.c27
+  context_id: c1
+- claim_kind: method_performance
+  method:
+    kind: method
+    label: CA19-9, ITIH3 and CEACAM1 radial SVM
+  task:
+    label: PDAC versus controls with familial history or mutation
+  metrics:
+  - name: AUC
+    method_value: 0.935
+    higher_is_better: true
+    uncertainty:
+      ci:
+        low: 0.905
+        high: 0.965
+        level: 95
+  - name: specificity_percent
+    method_value: 58.6
+    higher_is_better: true
+    uncertainty:
+      ci:
+        low: 46.2
+        high: 70
+        level: 95
+  - name: sensitivity_percent
+    method_value: 95.7
+    higher_is_better: true
+  evaluation_split: held_out_internal
+  comparison_outcome: standalone
+  significance: not_reported
+  rests_on: text
+  locator:
+    section: Results
+    quote: 'Finally, the blinded validation samples included 77 non-PDAC controls that had familiar pancreatic cancer history
+      or PDAC-associated mutations (FPC/Mut). The performance of the model-using controls with and without FPC/Mut were comparable:
+      ROC AUCs were 0.910 95% CI [0.878, 0.941] vs. 0.935 95% CI [0.905, 0.965] with controls without and with FPC/Mut, respectively;
+      at the cutoff preset in training and a corresponding sensitivity of 95.7%, the specificities were 51.1% 95% CI [45.5%,
+      58.8%] and 58.6% 95% CI [46.2%, 70.0%] with controls without and with FPC/Mut, respectively.'
+  backed_by:
+  - e3
+  notes: Authors describe comparable performance. No formal equivalence test. The familial or mutation-positive control subset
+    numbered 77.
+  claim_id: PMC13162998.c28
+  context_id: c1
+discrepancies:
+- discrepancy_id: d1
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+      figure_or_table: Table 1
+    quote: All 975.8, [97.0; 1854.6] 27.7 223 (34.4%) 426 (65.6%) 649 (100.0%)
+  - locator:
+      section: Results
+      figure_or_table: Supplementary Table S2
+    quote: The all-groups CA19-9 median is listed as 27.9 U/mL.
+    read_from_figure: true
+  claim_ids:
+  - PMC13162998.c01

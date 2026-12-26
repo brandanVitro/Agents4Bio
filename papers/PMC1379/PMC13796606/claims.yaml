@@ -1,0 +1,1922 @@
+schema_version: '0.4'
+paper_id: PMC13796606
+claims:
+- subject:
+    kind: measured_outcome
+    label: major pathologic response
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: pancreatic ductal adenocarcinoma
+    id: MONDO:0005184
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: A major PR was infrequent and seen in only 13.1% (n = 29) of patients (Fig. 2).
+  notes: Major response defined by CAP grades 0–1. Restriction to resected patients excludes progression before surgery.
+  reported_stats:
+    numerator: 29
+    denominator: 222
+    percent: 13.1
+  claim_id: PMC13796606.c01
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: rural residence
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: surgical resection
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: text
+  locator:
+    section: Results
+    quote: 'In a subgroup of patients diagnosed with Stage I-III PDAC on presentation, we compared frequency of rural residence
+      between patients who underwent surgical resection versus not, finding no significant difference (OR: 0.90 [95% CI 0.59-1.36]).'
+  notes: Separate analysis of stage I–III presentations including nonresected patients.
+  reported_stats:
+    odds_ratio: 0.9
+    ci:
+      low: 0.59
+      high: 1.36
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: no resection
+  claim_id: PMC13796606.c02
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: major pathologic response
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: rural residence
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Residence Rural 89 (40.3%) 6 (6.7%) 83 (93.3%) 0.021 Urban 132 (59.7%) 23 (17.4%) 109 (82.6%) Missing 1 0 1
+  notes: One record missing residence. Census-based measures do not describe all individual barriers.
+  reported_stats:
+    numerator: 6
+    denominator: 89
+    urban_responses: 23
+    urban_total: 132
+    p_value: 0.021
+  comparison:
+    type: two_group
+    comparator:
+      label: urban residence
+  claim_id: PMC13796606.c03
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: major pathologic response
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: clinical stage
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Stage I 128 (58.4%) 14 (10.9%) 114 (89.1%) 0.001 II 65 (29.7%) 5 (7.7%) 60 (92.3%) III 26 (11.9%) 10 (38.5%) 16
+      (61.5%)
+  notes: Omnibus comparison with three missing stages.
+  reported_stats:
+    stage_I_percent: 10.9
+    stage_II_percent: 7.7
+    stage_III_percent: 38.5
+    p_value: 0.001
+  comparison:
+    type: multi_level
+  claim_id: PMC13796606.c04
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: major pathologic response
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: neoadjuvant radiotherapy
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Receipt of neoadjuvant radiotherapy No 171 (77.0%) 18 (10.5%) 153 (89.5%) 0.040 Yes 51 (23.0%) 11 (21.6%) 40 (78.4%)
+  notes: Unadjusted frequencies.
+  reported_stats:
+    numerator: 11
+    denominator: 51
+    reference_events: 18
+    reference_total: 171
+    p_value: 0.04
+  comparison:
+    type: two_group
+    comparator:
+      label: no neoadjuvant radiotherapy
+  claim_id: PMC13796606.c05
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: major pathologic response
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: duration of dominant regimen
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Duration of dominant regimen < 3 months 35 (16.7%) 7 (20.0%) 28 (80.0%) 0.162 3-<6 months 155 (73.8%) 16 (10.3%)
+      139 (89.7%) ≥ 6 months 20 (9.5%) 4 (20.0%) 16 (80.0%)
+  notes: Table 2 prints an OR of 0.11 with interval 0.28–4.05 for the longest versus shortest duration. Estimate lies outside
+    its interval and cannot be reconciled.
+  reported_stats:
+    under_3_months_percent: 20
+    three_to_under_six_percent: 10.3
+    at_least_six_percent: 20
+    p_value: 0.162
+  comparison:
+    type: multi_level
+  claim_id: PMC13796606.c06
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: pathologic nodal positivity
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: rural residence
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: text
+  locator:
+    section: Results
+    quote: 'As an additional marker of response, rural patients had a numerically higher rate of pathologic nodal positivity
+      than non-rural patients (45/84 [53.6%] vs. 53/122 [43.4%]; OR: 1.50 [95% CI 0.86-2.63], p = 0.15), including a higher
+      rate of occult nodal disease among those clinically node-negative before NACT (34/68 [50.0%] vs.'
+  notes: Available nodal data.
+  reported_stats:
+    numerator: 45
+    denominator: 84
+    reference_events: 53
+    reference_total: 122
+    odds_ratio: 1.5
+    ci:
+      low: 0.86
+      high: 2.63
+      level: 95
+    p_value: 0.15
+  comparison:
+    type: two_group
+    comparator:
+      label: non-rural residence
+  claim_id: PMC13796606.c07
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: occult nodal disease
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: rural residence
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: text
+  locator:
+    section: Results
+    quote: '53/122 [43.4%]; OR: 1.50 [95% CI 0.86-2.63], p = 0.15), including a higher rate of occult nodal disease among
+      those clinically node-negative before NACT (34/68 [50.0%] vs. 37/91 [40.7%]; OR: 1.46 [95% CI 0.78-2.75], p = 0.24).'
+  notes: Clinically node-negative before chemotherapy.
+  reported_stats:
+    numerator: 34
+    denominator: 68
+    reference_events: 37
+    reference_total: 91
+    odds_ratio: 1.46
+    ci:
+      low: 0.78
+      high: 2.75
+      level: 95
+    p_value: 0.24
+  comparison:
+    type: two_group
+    comparator:
+      label: non-rural residence
+  claim_id: PMC13796606.c08
+  context_id: c1
+- subject:
+    kind: phenotype
+    label: age
+    id: EFO:0000246
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: major pathologic response
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: text
+  locator:
+    section: Results
+    quote: 'Among patients who did not undergo NXRT (n = 171), major PR occurred in 10.5% (n = 18), with age the only significant
+      predictor (OR 0.94, CI: [0.89-0.99]).'
+  notes: Age was the only significant predictor in the chemotherapy-only sensitivity analysis.
+  reported_stats:
+    odds_ratio: 0.94
+    ci:
+      low: 0.89
+      high: 0.99
+      level: 95
+    major_responses: 18
+  comparison:
+    type: continuous
+  claim_id: PMC13796606.c09
+  context_id: c1
+- subject:
+    kind: phenotype
+    label: age
+    id: EFO:0000246
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: major pathologic response
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Age at diagnosis Continuous 0.96 (0.92-1.00) 0.97 (0.93-1.02)
+  notes: Univariable. Marked significant in bold and described as associated. Rounded interval touches unity and exact p is
+    unavailable.
+  reported_stats:
+    odds_ratio: 0.96
+    ci:
+      low: 0.92
+      high: 1
+      level: 95
+  comparison:
+    type: continuous
+  claim_id: PMC13796606.c10
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: major pathologic response
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: age
+    id: EFO:0000246
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Age at diagnosis Continuous 0.96 (0.92-1.00) 0.97 (0.93-1.02)
+  notes: Adjusted. Used clinical stage per Methods and table footnote despite conflicting Results wording.
+  reported_stats:
+    odds_ratio: 0.97
+    ci:
+      low: 0.93
+      high: 1.02
+      level: 95
+  comparison:
+    type: continuous
+    adjusted_for:
+    - label: surgery period
+    - label: residence
+    - label: clinical stage
+    - label: radiation
+  claim_id: PMC13796606.c11
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: major pathologic response
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: male sex
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: 'Sex (ref: Female) Male 1.38 (0.63-3.11)'
+  notes: Univariable.
+  reported_stats:
+    odds_ratio: 1.38
+    ci:
+      low: 0.63
+      high: 3.11
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: female sex
+  claim_id: PMC13796606.c12
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: major pathologic response
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: surgery 2020–2021
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: 'Period of surgery (ref: 2017-2019) 2020-2021 0.57 (0.22-1.45) 0.45 (0.16-1.24)'
+  notes: Univariable.
+  reported_stats:
+    odds_ratio: 0.57
+    ci:
+      low: 0.22
+      high: 1.45
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: surgery 2017–2019
+  claim_id: PMC13796606.c13
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: major pathologic response
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: surgery 2020–2021
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: 'Period of surgery (ref: 2017-2019) 2020-2021 0.57 (0.22-1.45) 0.45 (0.16-1.24)'
+  notes: Adjusted. Used clinical stage per Methods and table footnote despite conflicting Results wording.
+  reported_stats:
+    odds_ratio: 0.45
+    ci:
+      low: 0.16
+      high: 1.24
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: surgery 2017–2019
+    adjusted_for:
+    - label: age
+    - label: residence
+    - label: clinical stage
+    - label: radiation
+  claim_id: PMC13796606.c14
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: major pathologic response
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: surgery 2022–2024
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: 2022-2024 0.33 (0.12-0.87) 0.43 (0.15-1.22)
+  notes: Univariable.
+  reported_stats:
+    odds_ratio: 0.33
+    ci:
+      low: 0.12
+      high: 0.87
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: surgery 2017–2019
+  claim_id: PMC13796606.c15
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: major pathologic response
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: surgery 2022–2024
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: 2022-2024 0.33 (0.12-0.87) 0.43 (0.15-1.22)
+  notes: Adjusted. Used clinical stage per Methods and table footnote despite conflicting Results wording.
+  reported_stats:
+    odds_ratio: 0.43
+    ci:
+      low: 0.15
+      high: 1.22
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: surgery 2017–2019
+    adjusted_for:
+    - label: age
+    - label: residence
+    - label: clinical stage
+    - label: radiation
+  claim_id: PMC13796606.c16
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: major pathologic response
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Medicare
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: 'Insurance (ref: Private) Medicare 1.39 (0.60-3.23)'
+  notes: Univariable.
+  reported_stats:
+    odds_ratio: 1.39
+    ci:
+      low: 0.6
+      high: 3.23
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: private insurance
+  claim_id: PMC13796606.c17
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: major pathologic response
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Medicaid, self-pay or other
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Medicaid/Self/Other 0.72 (0.21-2.13)
+  notes: Univariable.
+  reported_stats:
+    odds_ratio: 0.72
+    ci:
+      low: 0.21
+      high: 2.13
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: private insurance
+  claim_id: PMC13796606.c18
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: major pathologic response
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: rural residence
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: 'Residence (ref: Urban) Rural 0.36 (0.13-0.86) 0.33 (0.12-0.82)'
+  notes: Univariable. Whether allostatic load mediates this relation remains open. Delivered dose intensity was unavailable.
+  reported_stats:
+    odds_ratio: 0.36
+    ci:
+      low: 0.13
+      high: 0.86
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: urban residence
+  claim_id: PMC13796606.c19
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: major pathologic response
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: rural residence
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: 'Residence (ref: Urban) Rural 0.36 (0.13-0.86) 0.33 (0.12-0.82)'
+  notes: Adjusted. Used clinical stage per Methods and table footnote despite conflicting Results wording. Whether allostatic
+    load mediates this relation remains open. Delivered dose intensity was unavailable.
+  reported_stats:
+    odds_ratio: 0.33
+    ci:
+      low: 0.12
+      high: 0.82
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: urban residence
+    adjusted_for:
+    - label: age
+    - label: surgery period
+    - label: clinical stage
+    - label: radiation
+  claim_id: PMC13796606.c20
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: major pathologic response
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: national ADI 44–63
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: 'National-rank ADI (ref: ≤ 43) 44-63 0.92 (0.35-2.37)'
+  notes: Univariable.
+  reported_stats:
+    odds_ratio: 0.92
+    ci:
+      low: 0.35
+      high: 2.37
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: national ADI ≤43
+  claim_id: PMC13796606.c21
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: major pathologic response
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: national ADI >64
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: '> 64 1.06 (0.42-2.71)'
+  notes: Univariable.
+  reported_stats:
+    odds_ratio: 1.06
+    ci:
+      low: 0.42
+      high: 2.71
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: national ADI ≤43
+  claim_id: PMC13796606.c22
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: major pathologic response
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: median income >85625 to 99893 USD
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: 'Median income in dollars (ref: ≤ 85,625) > 85,625-≤ 99,893 1.47 (0.57-3.93)'
+  notes: Univariable.
+  reported_stats:
+    odds_ratio: 1.47
+    ci:
+      low: 0.57
+      high: 3.93
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: median income ≤85625 USD
+  claim_id: PMC13796606.c23
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: major pathologic response
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: median income >99893 USD
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: '> 99,893 1.02 (0.36-2.84)'
+  notes: Univariable.
+  reported_stats:
+    odds_ratio: 1.02
+    ci:
+      low: 0.36
+      high: 2.84
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: median income ≤85625 USD
+  claim_id: PMC13796606.c24
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: major pathologic response
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: education >92.9 to 96.2 percent
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: 'Education level (ref: ≤ 92.9%) > 92.9%-≤ 96.2% 1.31 (0.47-3.74)'
+  notes: Univariable.
+  reported_stats:
+    odds_ratio: 1.31
+    ci:
+      low: 0.47
+      high: 3.74
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: education ≤92.9 percent
+  claim_id: PMC13796606.c25
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: major pathologic response
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: education >96.2 percent
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: '> 96.2% 1.64 (0.62-4.57)'
+  notes: Univariable.
+  reported_stats:
+    odds_ratio: 1.64
+    ci:
+      low: 0.62
+      high: 4.57
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: education ≤92.9 percent
+  claim_id: PMC13796606.c26
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: major pathologic response
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: stage II
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: 'Stage (ref: I) II 0.72 (0.23-1.92) 0.63 (0.20-1.73)'
+  notes: Univariable.
+  reported_stats:
+    odds_ratio: 0.72
+    ci:
+      low: 0.23
+      high: 1.92
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: stage I
+  claim_id: PMC13796606.c27
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: major pathologic response
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: stage II
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: 'Stage (ref: I) II 0.72 (0.23-1.92) 0.63 (0.20-1.73)'
+  notes: Adjusted. Used clinical stage per Methods and table footnote despite conflicting Results wording.
+  reported_stats:
+    odds_ratio: 0.63
+    ci:
+      low: 0.2
+      high: 1.73
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: stage I
+    adjusted_for:
+    - label: age
+    - label: surgery period
+    - label: residence
+    - label: radiation
+  claim_id: PMC13796606.c28
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: major pathologic response
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: stage III
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: III 5.02 (1.93-13.03) 4.03 (1.38-11.82)
+  notes: Univariable. Selection for resection may enrich stage III responders.
+  reported_stats:
+    odds_ratio: 5.02
+    ci:
+      low: 1.93
+      high: 13.03
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: stage I
+  claim_id: PMC13796606.c29
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: major pathologic response
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: stage III
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: III 5.02 (1.93-13.03) 4.03 (1.38-11.82)
+  notes: Adjusted. Used clinical stage per Methods and table footnote despite conflicting Results wording. Selection for resection
+    may enrich stage III responders.
+  reported_stats:
+    odds_ratio: 4.03
+    ci:
+      low: 1.38
+      high: 11.82
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: stage I
+    adjusted_for:
+    - label: age
+    - label: surgery period
+    - label: residence
+    - label: radiation
+  claim_id: PMC13796606.c30
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: major pathologic response
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: dominant regimen 3 to under 6 months
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: 'Duration of dominant regimen (ref: <3 months) 3-<6 months 0.48 (0.19-1.31)'
+  notes: Univariable.
+  reported_stats:
+    odds_ratio: 0.48
+    ci:
+      low: 0.19
+      high: 1.31
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: under 3 months
+  claim_id: PMC13796606.c31
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: major pathologic response
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: at least six cycles
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: 'Total number of cycles (ref: <6 cycles) ≥ 6 cycles 0.89 (0.40-2.16)'
+  notes: Univariable.
+  reported_stats:
+    odds_ratio: 0.89
+    ci:
+      low: 0.4
+      high: 2.16
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: under six cycles
+  claim_id: PMC13796606.c32
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: major pathologic response
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: gemcitabine-based chemotherapy
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: 'Dominant chemotherapy (ref: mFOLFIRINOX-based) Gemcitabine-based 0.51 (0.19-1.21)'
+  notes: Univariable.
+  reported_stats:
+    odds_ratio: 0.51
+    ci:
+      low: 0.19
+      high: 1.21
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: mFOLFIRINOX-based chemotherapy
+  claim_id: PMC13796606.c33
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: major pathologic response
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: neoadjuvant radiotherapy
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: 'Receipt of neoadjuvant radiotherapy (ref: No) Yes 2.36 (1.02-5.27) 1.39 (0.53-3.47)'
+  notes: Univariable. Confounding by indication limits inference about incremental benefit.
+  reported_stats:
+    odds_ratio: 2.36
+    ci:
+      low: 1.02
+      high: 5.27
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: no neoadjuvant radiotherapy
+  claim_id: PMC13796606.c34
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: major pathologic response
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: neoadjuvant radiotherapy
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: 'Receipt of neoadjuvant radiotherapy (ref: No) Yes 2.36 (1.02-5.27) 1.39 (0.53-3.47)'
+  notes: Adjusted. Used clinical stage per Methods and table footnote despite conflicting Results wording. Confounding by
+    indication limits inference about incremental benefit.
+  reported_stats:
+    odds_ratio: 1.39
+    ci:
+      low: 0.53
+      high: 3.47
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: no neoadjuvant radiotherapy
+    adjusted_for:
+    - label: age
+    - label: surgery period
+    - label: residence
+    - label: clinical stage
+  claim_id: PMC13796606.c35
+  context_id: c1
+- subject:
+    kind: phenotype
+    label: age
+    id: EFO:0000246
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: receipt of at least six neoadjuvant chemotherapy cycles
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Age at diagnosis Continuous 0.97 (0.93-1.00) 0.96 (0.92-0.99)
+  notes: Univariable. Cycle counts available for 211 patients. Marked significant in bold and described as associated. Rounded
+    interval touches unity and exact p is unavailable.
+  reported_stats:
+    odds_ratio: 0.97
+    ci:
+      low: 0.93
+      high: 1
+      level: 95
+  comparison:
+    type: continuous
+  claim_id: PMC13796606.c36
+  context_id: c1
+- subject:
+    kind: phenotype
+    label: age
+    id: EFO:0000246
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: receipt of at least six neoadjuvant chemotherapy cycles
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Age at diagnosis Continuous 0.97 (0.93-1.00) 0.96 (0.92-0.99)
+  notes: Adjusted. Cycle counts available for 211 patients.
+  reported_stats:
+    odds_ratio: 0.96
+    ci:
+      low: 0.92
+      high: 0.99
+      level: 95
+  comparison:
+    type: continuous
+    adjusted_for:
+    - label: surgery period
+    - label: national ADI
+  claim_id: PMC13796606.c37
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: receipt of at least six neoadjuvant chemotherapy cycles
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: male sex
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 'Sex (ref: Female) Male 0.67 (0.38-1.19)'
+  notes: Univariable. Cycle counts available for 211 patients.
+  reported_stats:
+    odds_ratio: 0.67
+    ci:
+      low: 0.38
+      high: 1.19
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: female sex
+  claim_id: PMC13796606.c38
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: receipt of at least six neoadjuvant chemotherapy cycles
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: surgery 2020–2021
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 'Period of surgery (ref: 2017-2019) 2020-2021 2.00 (0.96-4.24) 1.85 (0.84-4.13)'
+  notes: Univariable. Cycle counts available for 211 patients.
+  reported_stats:
+    odds_ratio: 2
+    ci:
+      low: 0.96
+      high: 4.24
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: surgery 2017–2019
+  claim_id: PMC13796606.c39
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: receipt of at least six neoadjuvant chemotherapy cycles
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: surgery 2020–2021
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 'Period of surgery (ref: 2017-2019) 2020-2021 2.00 (0.96-4.24) 1.85 (0.84-4.13)'
+  notes: Adjusted. Cycle counts available for 211 patients.
+  reported_stats:
+    odds_ratio: 1.85
+    ci:
+      low: 0.84
+      high: 4.13
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: surgery 2017–2019
+    adjusted_for:
+    - label: age
+    - label: national ADI
+  claim_id: PMC13796606.c40
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: receipt of at least six neoadjuvant chemotherapy cycles
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: surgery 2022–2024
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 2022-2024 5.48 (2.59-12.01) 5.46 (2.38-12.99)
+  notes: Univariable. Cycle counts available for 211 patients.
+  reported_stats:
+    odds_ratio: 5.48
+    ci:
+      low: 2.59
+      high: 12.01
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: surgery 2017–2019
+  claim_id: PMC13796606.c41
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: receipt of at least six neoadjuvant chemotherapy cycles
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: surgery 2022–2024
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 2022-2024 5.48 (2.59-12.01) 5.46 (2.38-12.99)
+  notes: Adjusted. Cycle counts available for 211 patients.
+  reported_stats:
+    odds_ratio: 5.46
+    ci:
+      low: 2.38
+      high: 12.99
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: surgery 2017–2019
+    adjusted_for:
+    - label: age
+    - label: national ADI
+  claim_id: PMC13796606.c42
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: receipt of at least six neoadjuvant chemotherapy cycles
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Medicare
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 'Insurance (ref: Private) Medicare 1.03 (0.54-1.98)'
+  notes: Univariable. Cycle counts available for 211 patients.
+  reported_stats:
+    odds_ratio: 1.03
+    ci:
+      low: 0.54
+      high: 1.98
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: private insurance
+  claim_id: PMC13796606.c43
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: receipt of at least six neoadjuvant chemotherapy cycles
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Medicaid, self-pay or other
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Medicaid/Self/Other 0.78 (0.37-1.63)
+  notes: Univariable. Cycle counts available for 211 patients.
+  reported_stats:
+    odds_ratio: 0.78
+    ci:
+      low: 0.37
+      high: 1.63
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: private insurance
+  claim_id: PMC13796606.c44
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: receipt of at least six neoadjuvant chemotherapy cycles
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: rural residence
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 'Residence (ref: Urban) Rural 0.97 (0.54-1.73)'
+  notes: Univariable. Cycle counts available for 211 patients.
+  reported_stats:
+    odds_ratio: 0.97
+    ci:
+      low: 0.54
+      high: 1.73
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: urban residence
+  claim_id: PMC13796606.c45
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: receipt of at least six neoadjuvant chemotherapy cycles
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: national ADI 44–63
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 'National-rank ADI (ref: ≤ 43) 44-63 1.29 (0.65-2.56) 0.71 (0.31-1.61)'
+  notes: Univariable. Cycle counts available for 211 patients.
+  reported_stats:
+    odds_ratio: 1.29
+    ci:
+      low: 0.65
+      high: 2.56
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: national ADI ≤43
+  claim_id: PMC13796606.c46
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: receipt of at least six neoadjuvant chemotherapy cycles
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: national ADI 44–63
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 'National-rank ADI (ref: ≤ 43) 44-63 1.29 (0.65-2.56) 0.71 (0.31-1.61)'
+  notes: Adjusted. Cycle counts available for 211 patients.
+  reported_stats:
+    odds_ratio: 0.71
+    ci:
+      low: 0.31
+      high: 1.61
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: national ADI ≤43
+    adjusted_for:
+    - label: age
+    - label: surgery period
+  claim_id: PMC13796606.c47
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: receipt of at least six neoadjuvant chemotherapy cycles
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: national ADI >64
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: '> 64 2.00 (1.00-4.10) 0.88 (0.34-2.22)'
+  notes: Univariable. Cycle counts available for 211 patients. Marked significant in bold and described as associated. Rounded
+    interval touches unity and exact p is unavailable.
+  reported_stats:
+    odds_ratio: 2
+    ci:
+      low: 1
+      high: 4.1
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: national ADI ≤43
+  claim_id: PMC13796606.c48
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: receipt of at least six neoadjuvant chemotherapy cycles
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: national ADI >64
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: '> 64 2.00 (1.00-4.10) 0.88 (0.34-2.22)'
+  notes: Adjusted. Cycle counts available for 211 patients.
+  reported_stats:
+    odds_ratio: 0.88
+    ci:
+      low: 0.34
+      high: 2.22
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: national ADI ≤43
+    adjusted_for:
+    - label: age
+    - label: surgery period
+  claim_id: PMC13796606.c49
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: receipt of at least six neoadjuvant chemotherapy cycles
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: median income >85625 to 99893 USD
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 'Median income in dollars (ref: ≤ 85,625) > 85,625-≤ 99,893 0.72 (0.35-1.47)'
+  notes: Univariable. Cycle counts available for 211 patients.
+  reported_stats:
+    odds_ratio: 0.72
+    ci:
+      low: 0.35
+      high: 1.47
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: median income ≤85625 USD
+  claim_id: PMC13796606.c50
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: receipt of at least six neoadjuvant chemotherapy cycles
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: median income >99893 USD
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: '> 99,893 0.73 (0.35-1.50)'
+  notes: Univariable. Cycle counts available for 211 patients.
+  reported_stats:
+    odds_ratio: 0.73
+    ci:
+      low: 0.35
+      high: 1.5
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: median income ≤85625 USD
+  claim_id: PMC13796606.c51
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: receipt of at least six neoadjuvant chemotherapy cycles
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: education >92.9 to 96.2 percent
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 'Education level (ref: ≤ 92.9%) > 92.9%-≤ 96.2% 1.33 (0.65-2.75)'
+  notes: Univariable. Cycle counts available for 211 patients.
+  reported_stats:
+    odds_ratio: 1.33
+    ci:
+      low: 0.65
+      high: 2.75
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: education ≤92.9 percent
+  claim_id: PMC13796606.c52
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: receipt of at least six neoadjuvant chemotherapy cycles
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: education >96.2 percent
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: '> 96.2% 0.93 (0.46-1.86)'
+  notes: Univariable. Cycle counts available for 211 patients.
+  reported_stats:
+    odds_ratio: 0.93
+    ci:
+      low: 0.46
+      high: 1.86
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: education ≤92.9 percent
+  claim_id: PMC13796606.c53
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: receipt of at least six neoadjuvant chemotherapy cycles
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: stage II
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 'Stage (ref: I) II 1.20 (0.63-2.32)'
+  notes: Univariable. Cycle counts available for 211 patients.
+  reported_stats:
+    odds_ratio: 1.2
+    ci:
+      low: 0.63
+      high: 2.32
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: stage I
+  claim_id: PMC13796606.c54
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: receipt of at least six neoadjuvant chemotherapy cycles
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: stage III
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: III 1.04 (0.43-2.64)
+  notes: Univariable. Cycle counts available for 211 patients.
+  reported_stats:
+    odds_ratio: 1.04
+    ci:
+      low: 0.43
+      high: 2.64
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: stage I
+  claim_id: PMC13796606.c55
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: hypoalbuminemia
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: rural residence
+  direction: 'null'
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: text
+  locator:
+    section: Discussion
+    quote: However, our center offers nutritional counseling to all patients, in particular in the inpatient setting, and
+      we observed no difference in hypoalbuminemia between rural and non-rural patients (41.2% vs. 42.2%).
+  notes: Authors report no difference but give no test statistic.
+  reported_stats:
+    rural_percent: 41.2
+    nonrural_percent: 42.2
+  comparison:
+    type: two_group
+    comparator:
+      label: non-rural residence
+  claim_id: PMC13796606.c56
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: all care at the study institution
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: urban residence
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: text
+  locator:
+    section: Discussion
+    quote: 'In our patient cohort, patients in urban areas were twice as likely to receive all their treatment within our
+      institution compared to rural counterparts (OR: 1.95 [95% CI: 1.11-3.40]).'
+  notes: Reported in discussion. Mediation by fragmentation was not tested.
+  reported_stats:
+    odds_ratio: 1.95
+    ci:
+      low: 1.11
+      high: 3.4
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: rural residence
+  claim_id: PMC13796606.c57
+  context_id: c1
+discrepancies:
+- discrepancy_id: d1
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: Most patients had early-stage disease (Stage I/II) (n = 193), and self-identified as non-Hispanic White (n = 193).
+  - locator:
+      section: Results
+      figure_or_table: Table 1
+    quote: Race/Ethnicity Non-Hispanic White 212 (95.5%) 28 (13.2%) 184 (86.8%) 1.000
+  claim_ids: []
+- discrepancy_id: d2
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: 'The median age was 66 years (IQR: 60-72), and 45.0% were female.'
+  - locator:
+      section: Results
+      figure_or_table: Table 1
+    quote: Age at diagnosis Continuous 66.5 (60.0-72.0) 65.0 (56.0-69.0) 67.0 (60.0-73.0) 0.071
+  claim_ids: []
+- discrepancy_id: d3
+  kind: within_paper
+  statements:
+  - locator:
+      section: Methods
+    quote: 'In addition to SDoH, the following variables were included in statistical analysis: age, sex, stage using the
+      8th edition of the TNM staging system (based on clinical stage at diagnosis), and primary insurance payor (private insurer
+      versus Medicare versus Medicaid/uninsured/other).'
+  - locator:
+      section: Results
+    quote: In the multivariable model for PR including age at diagnosis, period of surgery, residence, pathological stage,
+      and receipt of NXRT, rural residence and Stage III at diagnosis remained significant predictors of major PR (Table 2).
+  claim_ids:
+  - PMC13796606.c11
+  - PMC13796606.c14
+  - PMC13796606.c16
+  - PMC13796606.c20
+  - PMC13796606.c28
+  - PMC13796606.c30
+  - PMC13796606.c35

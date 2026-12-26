@@ -1,0 +1,2020 @@
+schema_version: '0.4'
+paper_id: PMC13464726
+claims:
+- subject:
+    kind: phenotype
+    label: distant metastases at diagnosis
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: pancreatic ductal adenocarcinoma
+    id: MONDO:0005184
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e10
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: Among 32,824 patients diagnosed with pancreatic cancer between 2015 and 2023 in the participating registries, 25,855
+      presented with distant metastases at initial diagnosis.
+  notes: Registry screening population before restriction to nonmetastatic disease. Of 6969 remaining patients, 3953 lacked
+    required data.
+  reported_stats:
+    numerator: 25855
+    denominator: 32824
+  claim_id: PMC13464726.c01
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: upfront surgery
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: post-exclusion cohort
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e10
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table S1
+    quote: To assess the potential selection bias resulting from these exclusions, baseline demographic and histopathological
+      characteristics, as well as overall survival, were compared before and after exclusion. No significant differences were
+      observed, except for a decrease in the proportion of patients undergoing upfront surgery from 67.1% to 63.6% after exclusion
+      (p = 0.007; Supplementary Figure S1 and Supplementary Table S1).
+  notes: P for overall treatment distribution in nested cohorts. Other baseline characteristics showed no significant differences.
+  reported_stats:
+    before_percent: 67.1
+    after_percent: 63.6
+    p_value: 0.007
+  comparison:
+    type: two_group
+    comparator:
+      label: before missing-data exclusion
+  claim_id: PMC13464726.c02
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: post-exclusion cohort
+  direction: 'null'
+  significance: not_significant
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e10
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure S1
+    quote: To assess the potential selection bias resulting from these exclusions, baseline demographic and histopathological
+      characteristics, as well as overall survival, were compared before and after exclusion. No significant differences were
+      observed, except for a decrease in the proportion of patients undergoing upfront surgery from 67.1% to 63.6% after exclusion
+      (p = 0.007; Supplementary Figure S1 and Supplementary Table S1).
+  notes: Curves by age. No precise log-rank p reported. Substantial missing DFS and stage data remain in S2.
+  comparison:
+    type: two_group
+    comparator:
+      label: before exclusions
+  claim_id: PMC13464726.c03
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: share aged 80 or older
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: diagnosis year 2023
+  direction: increase
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2
+    quote: We observed a steady annual increase in the proportion of octogenarians among all patients, raising from 15% in
+      2015 to 32% in 2023 (Figure 2).
+  notes: All PDAC registrations, different denominators from analytic sample. Delayed submissions reduce the 2023 count.
+  reported_stats:
+    percent_2015: 15
+    percent_2023: 32
+  comparison:
+    type: two_group
+    comparator:
+      label: '2015'
+  claim_id: PMC13464726.c04
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: clinical tumor stage
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: age
+    id: EFO:0000246
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Regarding clinical tumor characteristics, increasing age was associated with smaller tumors as reflected by the
+      cT-status and less lymph node involvement (Table 1).
+  notes: Values in age order ≤65, 66–79, ≥80 years (944, 1535, 537 before further exclusions). Global test. cT4 percentages.
+  reported_stats:
+    younger_percent: 31.6
+    middle_percent: 24.7
+    older_percent: 22.7
+    p_value: 0.001
+  comparison:
+    type: multi_level
+  claim_id: PMC13464726.c05
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: clinically negative nodes
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: age
+    id: EFO:0000246
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Regarding clinical tumor characteristics, increasing age was associated with smaller tumors as reflected by the
+      cT-status and less lymph node involvement (Table 1).
+  notes: Values in age order ≤65, 66–79, ≥80 years (944, 1535, 537 before further exclusions). Global test. cN0 percentages.
+  reported_stats:
+    younger_percent: 48.5
+    middle_percent: 52.6
+    older_percent: 60.5
+    p_value:
+      value: 0.001
+      relation: below
+  comparison:
+    type: multi_level
+  claim_id: PMC13464726.c06
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: ECOG 2–4
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: age
+    id: EFO:0000246
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: ECOG † (%) 0/1 90.3 94.7 90.0 83.4 <0.001 2-4 9.7 5.3 10.0 16.6
+  notes: Values in age order ≤65, 66–79, ≥80 years (944, 1535, 537 before further exclusions). Global test. Poor performance
+    status percentages.
+  reported_stats:
+    younger_percent: 5.3
+    middle_percent: 10
+    older_percent: 16.6
+    p_value:
+      value: 0.001
+      relation: below
+  comparison:
+    type: multi_level
+  claim_id: PMC13464726.c07
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: adjuvant chemotherapy
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: age
+    id: EFO:0000246
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Of those octogenarians undergoing surgery, 24.3% received adjuvant treatment, compared to 57.5% for ≤65-year-olds
+      and 47.6% for 66-79-year-olds (p < 0.001) (Table 1/Figure 4).
+  notes: Values in age order ≤65, 66–79, ≥80 years (944, 1535, 537 before further exclusions). Global test. Resected cases
+    only. Causes of treatment omission unavailable.
+  reported_stats:
+    younger_percent: 57.5
+    middle_percent: 47.6
+    older_percent: 24.3
+    p_value:
+      value: 0.001
+      relation: below
+  comparison:
+    type: multi_level
+  claim_id: PMC13464726.c08
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: initial treatment distribution
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: age
+    id: EFO:0000246
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3, Table 1
+    quote: Octogenarians more often received upfront surgery or palliative chemotherapy; whereas only 18% of patients aged
+      ≤65 years received palliative treatment, 28% of octogenarians did (p < 0.001) (Figure 3).
+  notes: Values in age order ≤65, 66–79, ≥80 years (944, 1535, 537 before further exclusions). Global test. Both palliative
+    chemotherapy and upfront surgery more frequent with age. Percentages, initial intent distinguishes chemotherapy without
+    resection. Surgery alone in Figure 3 was 22%, 34%, 52%.
+  reported_stats:
+    palliative_young: 17.7
+    palliative_middle: 18.8
+    palliative_old: 28.3
+    upfront_young: 57.6
+    upfront_middle: 65.7
+    upfront_old: 68.3
+    p_value:
+      value: 0.001
+      relation: below
+  comparison:
+    type: multi_level
+  claim_id: PMC13464726.c09
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: neoadjuvant chemotherapy
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: patients aged 80 or above
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4
+    quote: Only 3.4% of octogenarians underwent neoadjuvant treatment, and almost 60% of these patients did not advance to
+      surgery.
+  notes: Results report 3.4%, flow diagram 3.2%. Discussion gives 41% proceeding to resection. All-cohort surgery 69.5% and
+    adjuvant treatment 16.9% in flow diagram. Reasons for omission unknown.
+  reported_stats:
+    percent: 3.4
+    approximate_nonprogression_to_surgery_percent: 60
+  claim_id: PMC13464726.c10
+  context_id: c2
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: age
+    id: EFO:0000246
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5
+    quote: The median OS was 19.3 months (95% confidence interval [95%CI] 17.8-20.4) for patients aged ≤65 years, 15.6 months
+      (95%CI 14.7-16.9) for those aged 66-79 years, and 10.9 months (95%CI 9.6-12.6) for those aged ≥80 years (log-rank p
+      < 0.001) (Figure 5).
+  notes: Values in age order ≤65, 66–79, ≥80 years (944, 1535, 537 before further exclusions). Global test. 95% CIs 17.8–20.4,
+    14.7–16.9 and 9.6–12.6 months. More precise log-rank bound from panel.
+  reported_stats:
+    young_median_months: 19.3
+    middle_median_months: 15.6
+    old_median_months: 10.9
+    p_value:
+      value: 0.0001
+      relation: below
+  comparison:
+    type: multi_level
+  claim_id: PMC13464726.c11
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: 90-day postoperative mortality
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: age
+    id: EFO:0000246
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure S3a
+    quote: The 90-day mortality after PD was 5.3% for patients aged ≤65 years, 8.6% for patients aged 66-79 years, and 16.9%
+      for patients aged ≥80 years (p < 0.001).
+  notes: Values in age order ≤65, 66–79, ≥80 years (944, 1535, 537 before further exclusions). Global test. pancreatic head
+    resection. Pairwise annotations also significant, strongest separation for ≥80.
+  reported_stats:
+    young_percent: 5.3
+    middle_percent: 8.6
+    old_percent: 16.9
+    p_value:
+      value: 0.0001
+      relation: below
+  comparison:
+    type: multi_level
+  claim_id: PMC13464726.c12
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: 90-day postoperative mortality
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: age
+    id: EFO:0000246
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure S3b
+    quote: After DPR, the 90-day mortality was 5.8% for patients aged ≤65 years, 4.0% for patients aged 66-79 years, and 12.2%
+      for patients aged ≥80 years (p = 0.11).
+  notes: Values in age order ≤65, 66–79, ≥80 years (944, 1535, 537 before further exclusions). Global test. distal pancreatectomy.
+    No significant pairwise differences indicated.
+  reported_stats:
+    young_percent: 5.8
+    middle_percent: 4
+    old_percent: 12.2
+    p_value: 0.11
+  comparison:
+    type: multi_level
+  claim_id: PMC13464726.c13
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: 90-day postoperative mortality
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: age
+    id: EFO:0000246
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure S3c
+    quote: After TPE, the 90-day mortality was 14.7% for patients aged ≤65 years, 21.9% for patients aged 66-79 years, and
+      27.3% for patients aged ≥80 years (p = 0.27) (Supplementary Figure S3a-c).
+  notes: Values in age order ≤65, 66–79, ≥80 years (944, 1535, 537 before further exclusions). Global test. total pancreatectomy.
+    No significant pairwise differences indicated.
+  reported_stats:
+    young_percent: 14.7
+    middle_percent: 21.9
+    old_percent: 27.3
+    p_value: 0.27
+  comparison:
+    type: multi_level
+  claim_id: PMC13464726.c14
+  context_id: c1
+- subject:
+    kind: phenotype
+    label: age 66–79
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: 90-day postoperative mortality
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure S4
+    quote: To further assess the influence of age on patients undergoing surgery, we performed a multivariable logistic regression
+      analysis.
+  notes: Adjusted odds of death within 90 days of surgery. Frailty and comorbidity data unavailable.
+  reported_stats:
+    odds_ratio: 1.46
+    ci:
+      low: 0.98
+      high: 2.22
+      level: 95
+    p_value: 0.068
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: age ≤65
+    adjusted_for:
+    - label: sex
+    - label: pT
+    - label: pN
+    - label: neoadjuvant therapy
+    - label: ECOG
+    - label: procedure
+  claim_id: PMC13464726.c15
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: 90-day postoperative mortality
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: age ≥80
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure S4
+    quote: In this model, age ≥ 80 years was a strong predictor of 90-day mortality with an odds ratio (OR) of 3.00 (95%CI
+      1.89-4.83, p < 0.001) compared to patients ≤ 65 years.
+  notes: Adjusted odds of death within 90 days of surgery. Frailty and comorbidity data unavailable.
+  reported_stats:
+    odds_ratio: 3
+    ci:
+      low: 1.89
+      high: 4.83
+      level: 95
+    p_value:
+      value: 0.001
+      relation: below
+    read_from_figure: false
+  comparison:
+    type: two_group
+    comparator:
+      label: age ≤65
+    adjusted_for:
+    - label: sex
+    - label: pT
+    - label: pN
+    - label: neoadjuvant therapy
+    - label: ECOG
+    - label: procedure
+  claim_id: PMC13464726.c16
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: 90-day postoperative mortality
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: female sex
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure S4
+    quote: Female sex was associated with decreased 90-day mortality compared to male sex (OR 0.61 [95%CI 0.44-0.84], p =
+      0.002) (Supplementary Figure S4).
+  notes: Adjusted odds of death within 90 days of surgery. Frailty and comorbidity data unavailable.
+  reported_stats:
+    odds_ratio: 0.61
+    ci:
+      low: 0.44
+      high: 0.84
+      level: 95
+    p_value: 0.002
+    read_from_figure: false
+  comparison:
+    type: two_group
+    comparator:
+      label: male sex
+    adjusted_for:
+    - label: age category
+    - label: pT
+    - label: pN
+    - label: neoadjuvant therapy
+    - label: ECOG
+    - label: procedure
+  claim_id: PMC13464726.c17
+  context_id: c1
+- subject:
+    kind: phenotype
+    label: pT2
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: 90-day postoperative mortality
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure S4
+    quote: To further assess the influence of age on patients undergoing surgery, we performed a multivariable logistic regression
+      analysis.
+  notes: Adjusted odds of death within 90 days of surgery. Frailty and comorbidity data unavailable.
+  reported_stats:
+    odds_ratio: 1.02
+    ci:
+      low: 0.57
+      high: 1.95
+      level: 95
+    p_value: 0.954
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: pT1
+    adjusted_for:
+    - label: age category
+    - label: sex
+    - label: pN
+    - label: neoadjuvant therapy
+    - label: ECOG
+    - label: procedure
+  claim_id: PMC13464726.c18
+  context_id: c1
+- subject:
+    kind: phenotype
+    label: pT3
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: 90-day postoperative mortality
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure S4
+    quote: To further assess the influence of age on patients undergoing surgery, we performed a multivariable logistic regression
+      analysis.
+  notes: Adjusted odds of death within 90 days of surgery. Frailty and comorbidity data unavailable.
+  reported_stats:
+    odds_ratio: 1.24
+    ci:
+      low: 0.68
+      high: 2.39
+      level: 95
+    p_value: 0.502
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: pT1
+    adjusted_for:
+    - label: age category
+    - label: sex
+    - label: pN
+    - label: neoadjuvant therapy
+    - label: ECOG
+    - label: procedure
+  claim_id: PMC13464726.c19
+  context_id: c1
+- subject:
+    kind: phenotype
+    label: pT4
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: 90-day postoperative mortality
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure S4
+    quote: To further assess the influence of age on patients undergoing surgery, we performed a multivariable logistic regression
+      analysis.
+  notes: Adjusted odds of death within 90 days of surgery. Frailty and comorbidity data unavailable.
+  reported_stats:
+    odds_ratio: 1.49
+    ci:
+      low: 0.51
+      high: 4.01
+      level: 95
+    p_value: 0.443
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: pT1
+    adjusted_for:
+    - label: age category
+    - label: sex
+    - label: pN
+    - label: neoadjuvant therapy
+    - label: ECOG
+    - label: procedure
+  claim_id: PMC13464726.c20
+  context_id: c1
+- subject:
+    kind: phenotype
+    label: pN+
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: 90-day postoperative mortality
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure S4
+    quote: To further assess the influence of age on patients undergoing surgery, we performed a multivariable logistic regression
+      analysis.
+  notes: Adjusted odds of death within 90 days of surgery. Frailty and comorbidity data unavailable.
+  reported_stats:
+    odds_ratio: 1.39
+    ci:
+      low: 0.97
+      high: 2.03
+      level: 95
+    p_value: 0.079
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: pN0
+    adjusted_for:
+    - label: age category
+    - label: sex
+    - label: pT
+    - label: neoadjuvant therapy
+    - label: ECOG
+    - label: procedure
+  claim_id: PMC13464726.c21
+  context_id: c1
+- subject:
+    kind: exposure
+    label: neoadjuvant treatment then surgery
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: 90-day postoperative mortality
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure S4
+    quote: To further assess the influence of age on patients undergoing surgery, we performed a multivariable logistic regression
+      analysis.
+  notes: Adjusted odds of death within 90 days of surgery. Frailty and comorbidity data unavailable.
+  reported_stats:
+    odds_ratio: 0.96
+    ci:
+      low: 0.53
+      high: 1.64
+      level: 95
+    p_value: 0.881
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: upfront surgery
+    adjusted_for:
+    - label: age category
+    - label: sex
+    - label: pT
+    - label: pN
+    - label: ECOG
+    - label: procedure
+  claim_id: PMC13464726.c22
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: 90-day postoperative mortality
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: ECOG 2–4
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure S4
+    quote: Furthermore, poorer ECOG performance status (2-4) was associated with higher 90-day mortality compared to ECOG
+      0-1 (OR 2.26 [95%CI 1.47-3.42], p < 0.001).
+  notes: Adjusted odds of death within 90 days of surgery. Frailty and comorbidity data unavailable.
+  reported_stats:
+    odds_ratio: 2.26
+    ci:
+      low: 1.47
+      high: 3.42
+      level: 95
+    p_value:
+      value: 0.001
+      relation: below
+    read_from_figure: false
+  comparison:
+    type: two_group
+    comparator:
+      label: ECOG 0–1
+    adjusted_for:
+    - label: age category
+    - label: sex
+    - label: pT
+    - label: pN
+    - label: neoadjuvant therapy
+    - label: procedure
+  claim_id: PMC13464726.c23
+  context_id: c1
+- subject:
+    kind: exposure
+    label: distal pancreatectomy
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: 90-day postoperative mortality
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure S4
+    quote: Among the types of surgery, TPE carried a significantly higher 90-day mortality risk compared to PD (OR 2.82 [95%CI
+      1.92-4.09], p < 0.001), while DPR did not (p = 0.213).
+  notes: Adjusted odds of death within 90 days of surgery. Frailty and comorbidity data unavailable.
+  reported_stats:
+    odds_ratio: 0.71
+    ci:
+      low: 0.39
+      high: 1.19
+      level: 95
+    p_value: 0.213
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: pancreatic head resection
+    adjusted_for:
+    - label: age category
+    - label: sex
+    - label: pT
+    - label: pN
+    - label: neoadjuvant therapy
+    - label: ECOG
+  claim_id: PMC13464726.c24
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: 90-day postoperative mortality
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: total pancreatectomy
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure S4
+    quote: Among the types of surgery, TPE carried a significantly higher 90-day mortality risk compared to PD (OR 2.82 [95%CI
+      1.92-4.09], p < 0.001), while DPR did not (p = 0.213).
+  notes: Adjusted odds of death within 90 days of surgery. Frailty and comorbidity data unavailable.
+  reported_stats:
+    odds_ratio: 2.82
+    ci:
+      low: 1.92
+      high: 4.09
+      level: 95
+    p_value:
+      value: 0.001
+      relation: below
+    read_from_figure: false
+  comparison:
+    type: two_group
+    comparator:
+      label: pancreatic head resection
+    adjusted_for:
+    - label: age category
+    - label: sex
+    - label: pT
+    - label: pN
+    - label: neoadjuvant therapy
+    - label: ECOG
+  claim_id: PMC13464726.c25
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: disease free survival
+    id: EFO:0000409
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: age
+    id: EFO:0000246
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure S5
+    quote: DFS data were available for 1618 patients who underwent surgery. DFS differed significantly between the age groups
+      (p < 0.001). The median DFS was 13.7 months (95%CI 12.9-15.3) for those ≤65 years and 14.5 months (95%CI 13.6-15.4)
+      for those 66-79 years. Patients aged ≥80 years had a markedly shorter DFS, with a median of 10.4 months (95%CI 9.3-13.2,
+      p < 0.001) (Supplementary Figure S5).
+  notes: Values in age order ≤65, 66–79, ≥80 years (944, 1535, 537 before further exclusions). Global test. Postoperative
+    cases with DFS available (528, 840, 250). Shortest in oldest group. 95% CIs 12.9–15.3, 13.6–15.4 and 9.3–13.2 months.
+  reported_stats:
+    young_median_months: 13.7
+    middle_median_months: 14.5
+    old_median_months: 10.4
+    p_value: 0.00088
+    read_from_figure: true
+  comparison:
+    type: multi_level
+  claim_id: PMC13464726.c26
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: clinical T4 disease
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treatment modality at age ≥80
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Patients receiving palliative treatment had a more advanced tumor stage (p < 0.001), and the tumor was more often
+      localized in the corpus or tail (p = 0.004).
+  notes: Higher proportion with palliative intent. Overall comparison across 95, 290 and 152 patients, respectively. Stage
+    test across all cT categories.
+  reported_stats:
+    multimodal_percent: 7.9
+    monomodal_percent: 5
+    palliative_percent: 56.8
+    p_value:
+      value: 0.001
+      relation: below
+  comparison:
+    type: multi_level
+  claim_id: PMC13464726.c27
+  context_id: c2
+- subject:
+    kind: measured_outcome
+    label: body or tail location
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treatment modality at age ≥80
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e5
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Patients receiving palliative treatment had a more advanced tumor stage (p < 0.001), and the tumor was more often
+      localized in the corpus or tail (p = 0.004).
+  notes: Higher proportion with palliative intent. Overall comparison across 95, 290 and 152 patients, respectively. Stage
+    test across all cT categories.
+  reported_stats:
+    multimodal_percent: 14.7
+    monomodal_percent: 14.8
+    palliative_percent: 27
+    p_value: 0.004
+  comparison:
+    type: multi_level
+  claim_id: PMC13464726.c28
+  context_id: c2
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treatment modality at age ≥80
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e6
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6
+    quote: Octogenarians receiving non-multimodal treatment had a median OS of 12.6 months (95%CI 9.6-15.1) and were therefore
+      comparable to those with palliative treatment (median OS 9.6 months [95%CI 8.8-11.8]). Octogenarians receiving multimodal
+      treatment had a median OS of 18.1 months (95%CI 14.8-23.7) (p < 0.001) (Figure 6). Analyses repeated after excluding
+      cases treated with neoadjuvant therapy produced consistent results.
+  notes: Median months, respective 95% CIs 14.8–23.7, 9.6–15.1 and 8.8–11.8. Global log-rank after excluding early postoperative
+    deaths. Single modality described as comparable to palliation without equivalence test. Similar sensitivity analysis excluding
+    neoadjuvant treatment. Treatment selection may confound.
+  reported_stats:
+    multimodal_months: 18.1
+    monomodal_months: 12.6
+    palliative_months: 9.6
+    p_value:
+      value: 0.0001
+      relation: below
+  comparison:
+    type: multi_level
+  claim_id: PMC13464726.c29
+  context_id: c2
+- subject:
+    kind: exposure
+    label: monomodal treatment below age 80
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: increase
+  significance: not_reported
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure S6
+    quote: In the younger cohorts, however, patients benefited more from monomodal over palliative treatment (Supplementary
+      Figure S6).
+  notes: Both younger groups showed more separation than in octogenarians by author description. No formal age interaction
+    reported.
+  comparison:
+    type: survival
+    comparator:
+      label: palliative treatment
+  claim_id: PMC13464726.c30
+  context_id: c1
+- subject:
+    kind: exposure
+    label: no treatment yet
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e7
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure S7
+    quote: To control for potentially confounding factors, we performed a time-dependent Cox regression analysis including
+      only octogenarians.
+  notes: Age ≥80. Time-dependent categories from diagnosis, 324 events. Pre-treatment time is a temporary state. Frailty and
+    treatment selection unmeasured.
+  reported_stats:
+    hazard_ratio: 0.317
+    ci:
+      low: 0.128
+      high: 0.788
+      level: 95
+    p_value: 0.0134
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: palliative treatment
+    adjusted_for:
+    - label: sex
+    - label: age
+    - label: ECOG
+    - label: clinical nodal status
+  claim_id: PMC13464726.c31
+  context_id: c2
+- subject:
+    kind: exposure
+    label: single modality with curative intent
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e7
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure S7
+    quote: In the resulting model, multimodal treatment (hazard ratio [HR] 0.63 [95%CI 0.45-0.90], p = 0.01) had a positive
+      impact on survival compared to palliative care, whereas monomodal treatment did not (HR 1.07 [95%CI 0.83-1.36], p =
+      0.61).
+  notes: Age ≥80. Time-dependent categories from diagnosis, 324 events. Pre-treatment time is a temporary state. Frailty and
+    treatment selection unmeasured.
+  reported_stats:
+    hazard_ratio: 1.065
+    ci:
+      low: 0.833
+      high: 1.361
+      level: 95
+    p_value: 0.6147
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: palliative treatment
+    adjusted_for:
+    - label: sex
+    - label: age
+    - label: ECOG
+    - label: clinical nodal status
+  claim_id: PMC13464726.c32
+  context_id: c2
+- subject:
+    kind: exposure
+    label: surgery and perioperative chemotherapy
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e7
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure S7
+    quote: In the resulting model, multimodal treatment (hazard ratio [HR] 0.63 [95%CI 0.45-0.90], p = 0.01) had a positive
+      impact on survival compared to palliative care, whereas monomodal treatment did not (HR 1.07 [95%CI 0.83-1.36], p =
+      0.61).
+  notes: Age ≥80. Time-dependent categories from diagnosis, 324 events. Pre-treatment time is a temporary state. Frailty and
+    treatment selection unmeasured.
+  reported_stats:
+    hazard_ratio: 0.633
+    ci:
+      low: 0.446
+      high: 0.898
+      level: 95
+    p_value: 0.0105
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: palliative treatment
+    adjusted_for:
+    - label: sex
+    - label: age
+    - label: ECOG
+    - label: clinical nodal status
+  claim_id: PMC13464726.c33
+  context_id: c2
+- subject:
+    kind: phenotype
+    label: female sex
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e7
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure S7
+    quote: To control for potentially confounding factors, we performed a time-dependent Cox regression analysis including
+      only octogenarians.
+  notes: Age ≥80. Time-dependent categories from diagnosis, 324 events. Pre-treatment time is a temporary state. Frailty and
+    treatment selection unmeasured.
+  reported_stats:
+    hazard_ratio: 0.809
+    ci:
+      low: 0.649
+      high: 1.007
+      level: 95
+    p_value: 0.0579
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: male sex
+    adjusted_for:
+    - label: time-updated treatment
+    - label: age
+    - label: ECOG
+    - label: clinical nodal status
+  claim_id: PMC13464726.c34
+  context_id: c2
+- subject:
+    kind: phenotype
+    label: age
+    id: EFO:0000246
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e7
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure S7
+    quote: Besides this, lymph node involvement, older age, and poorer ECOG performance status were associated with worse
+      OS (Supplementary Figure S7).
+  notes: Age ≥80. Time-dependent categories from diagnosis, 324 events. Pre-treatment time is a temporary state. Frailty and
+    treatment selection unmeasured.
+  reported_stats:
+    hazard_ratio: 1.069
+    ci:
+      low: 1.019
+      high: 1.12
+      level: 95
+    p_value: 0.0059
+    read_from_figure: true
+  comparison:
+    type: survival
+    adjusted_for:
+    - label: time-updated treatment
+    - label: sex
+    - label: ECOG
+    - label: clinical nodal status
+  claim_id: PMC13464726.c35
+  context_id: c2
+- subject:
+    kind: phenotype
+    label: ECOG 2–4
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e7
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure S7
+    quote: Besides this, lymph node involvement, older age, and poorer ECOG performance status were associated with worse
+      OS (Supplementary Figure S7).
+  notes: Age ≥80. Time-dependent categories from diagnosis, 324 events. Pre-treatment time is a temporary state. Frailty and
+    treatment selection unmeasured.
+  reported_stats:
+    hazard_ratio: 1.572
+    ci:
+      low: 1.18
+      high: 2.096
+      level: 95
+    p_value: 0.002
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: ECOG 0–1
+    adjusted_for:
+    - label: time-updated treatment
+    - label: sex
+    - label: age
+    - label: clinical nodal status
+  claim_id: PMC13464726.c36
+  context_id: c2
+- subject:
+    kind: phenotype
+    label: cN+
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e7
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure S7
+    quote: Besides this, lymph node involvement, older age, and poorer ECOG performance status were associated with worse
+      OS (Supplementary Figure S7).
+  notes: Age ≥80. Time-dependent categories from diagnosis, 324 events. Pre-treatment time is a temporary state. Frailty and
+    treatment selection unmeasured.
+  reported_stats:
+    hazard_ratio: 1.275
+    ci:
+      low: 1.014
+      high: 1.603
+      level: 95
+    p_value: 0.0378
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: cN0
+    adjusted_for:
+    - label: time-updated treatment
+    - label: sex
+    - label: age
+    - label: ECOG
+  claim_id: PMC13464726.c37
+  context_id: c2
+- subject:
+    kind: phenotype
+    label: cT1–2
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: top quartile of survival after surgery alone
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e8
+  rests_on: text
+  locator:
+    section: Results
+    quote: 'To identify patients who might benefit from surgery alone, we stratified octogenarians undergoing surgery without
+      (neo-)adjuvant treatment by the third quartile of OS (15.7 months) and compared tumor histopathology, location, and
+      the surgical procedure performed. Patients with a longer OS had a more favorable histopathology in terms of tumor size
+      (cT1/2: 84.5% vs. 60.9%, p = 0.08; pT1/2: 64.7% vs. 54.1%, p = 0.03; upper 25% vs. remaining patients, respectively)
+      and rates of lymph node involvement (cN0: 79.5% vs. 56.7%, p = 0.01; pN0: 50.0% vs. 32.5%, p = 0.02; upper 25% vs. remaining
+      patients, respectively).'
+  notes: Stratified retrospectively at 15.7 months. Age ≥80, no perioperative chemotherapy.
+  reported_stats:
+    top_percent: 84.5
+    other_percent: 60.9
+    p_value: 0.08
+  comparison:
+    type: two_group
+    comparator:
+      label: remaining three quartiles
+  claim_id: PMC13464726.c38
+  context_id: c2
+- subject:
+    kind: phenotype
+    label: pT1–2
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: top quartile of survival after surgery alone
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e8
+  rests_on: text
+  locator:
+    section: Results
+    quote: 'To identify patients who might benefit from surgery alone, we stratified octogenarians undergoing surgery without
+      (neo-)adjuvant treatment by the third quartile of OS (15.7 months) and compared tumor histopathology, location, and
+      the surgical procedure performed. Patients with a longer OS had a more favorable histopathology in terms of tumor size
+      (cT1/2: 84.5% vs. 60.9%, p = 0.08; pT1/2: 64.7% vs. 54.1%, p = 0.03; upper 25% vs. remaining patients, respectively)
+      and rates of lymph node involvement (cN0: 79.5% vs. 56.7%, p = 0.01; pN0: 50.0% vs. 32.5%, p = 0.02; upper 25% vs. remaining
+      patients, respectively).'
+  notes: Stratified retrospectively at 15.7 months. Age ≥80, no perioperative chemotherapy.
+  reported_stats:
+    top_percent: 64.7
+    other_percent: 54.1
+    p_value: 0.03
+  comparison:
+    type: two_group
+    comparator:
+      label: remaining three quartiles
+  claim_id: PMC13464726.c39
+  context_id: c2
+- subject:
+    kind: phenotype
+    label: cN0
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: top quartile of survival after surgery alone
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e8
+  rests_on: text
+  locator:
+    section: Results
+    quote: 'To identify patients who might benefit from surgery alone, we stratified octogenarians undergoing surgery without
+      (neo-)adjuvant treatment by the third quartile of OS (15.7 months) and compared tumor histopathology, location, and
+      the surgical procedure performed. Patients with a longer OS had a more favorable histopathology in terms of tumor size
+      (cT1/2: 84.5% vs. 60.9%, p = 0.08; pT1/2: 64.7% vs. 54.1%, p = 0.03; upper 25% vs. remaining patients, respectively)
+      and rates of lymph node involvement (cN0: 79.5% vs. 56.7%, p = 0.01; pN0: 50.0% vs. 32.5%, p = 0.02; upper 25% vs. remaining
+      patients, respectively).'
+  notes: Stratified retrospectively at 15.7 months. Age ≥80, no perioperative chemotherapy.
+  reported_stats:
+    top_percent: 79.5
+    other_percent: 56.7
+    p_value: 0.01
+  comparison:
+    type: two_group
+    comparator:
+      label: remaining three quartiles
+  claim_id: PMC13464726.c40
+  context_id: c2
+- subject:
+    kind: phenotype
+    label: pN0
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: top quartile of survival after surgery alone
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e8
+  rests_on: text
+  locator:
+    section: Results
+    quote: 'To identify patients who might benefit from surgery alone, we stratified octogenarians undergoing surgery without
+      (neo-)adjuvant treatment by the third quartile of OS (15.7 months) and compared tumor histopathology, location, and
+      the surgical procedure performed. Patients with a longer OS had a more favorable histopathology in terms of tumor size
+      (cT1/2: 84.5% vs. 60.9%, p = 0.08; pT1/2: 64.7% vs. 54.1%, p = 0.03; upper 25% vs. remaining patients, respectively)
+      and rates of lymph node involvement (cN0: 79.5% vs. 56.7%, p = 0.01; pN0: 50.0% vs. 32.5%, p = 0.02; upper 25% vs. remaining
+      patients, respectively).'
+  notes: Stratified retrospectively at 15.7 months. Age ≥80, no perioperative chemotherapy.
+  reported_stats:
+    top_percent: 50
+    other_percent: 32.5
+    p_value: 0.02
+  comparison:
+    type: two_group
+    comparator:
+      label: remaining three quartiles
+  claim_id: PMC13464726.c41
+  context_id: c2
+- subject:
+    kind: measured_outcome
+    label: ECOG performance status
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: top quartile of survival after surgery alone
+  direction: 'null'
+  significance: not_significant
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e8
+  rests_on: text
+  locator:
+    section: Results
+    quote: No differences were observed in ECOG performance status, sex, tumor location, or the type of surgery performed.
+  notes: Surgery alone, split at 15.7 months. Exact p not given.
+  comparison:
+    type: two_group
+    comparator:
+      label: remaining patients
+  claim_id: PMC13464726.c42
+  context_id: c2
+- subject:
+    kind: measured_outcome
+    label: sex
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: top quartile of survival after surgery alone
+  direction: 'null'
+  significance: not_significant
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e8
+  rests_on: text
+  locator:
+    section: Results
+    quote: No differences were observed in ECOG performance status, sex, tumor location, or the type of surgery performed.
+  notes: Surgery alone, split at 15.7 months. Exact p not given.
+  comparison:
+    type: two_group
+    comparator:
+      label: remaining patients
+  claim_id: PMC13464726.c43
+  context_id: c2
+- subject:
+    kind: measured_outcome
+    label: tumor location
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: top quartile of survival after surgery alone
+  direction: 'null'
+  significance: not_significant
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e8
+  rests_on: text
+  locator:
+    section: Results
+    quote: No differences were observed in ECOG performance status, sex, tumor location, or the type of surgery performed.
+  notes: Surgery alone, split at 15.7 months. Exact p not given.
+  comparison:
+    type: two_group
+    comparator:
+      label: remaining patients
+  claim_id: PMC13464726.c44
+  context_id: c2
+- subject:
+    kind: measured_outcome
+    label: surgical procedure
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: top quartile of survival after surgery alone
+  direction: 'null'
+  significance: not_significant
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e8
+  rests_on: text
+  locator:
+    section: Results
+    quote: No differences were observed in ECOG performance status, sex, tumor location, or the type of surgery performed.
+  notes: Surgery alone, split at 15.7 months. Exact p not given.
+  comparison:
+    type: two_group
+    comparator:
+      label: remaining patients
+  claim_id: PMC13464726.c45
+  context_id: c2
+- subject:
+    kind: phenotype
+    label: ECOG 2–4
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: receipt of multimodal treatment
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e9
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure S8
+    quote: Patients treated with palliative intent were excluded. Age (always above 80, as only octogenarians were included
+      in this analysis) was included as a continuous variable. In the resulting model, no independent variable besides age
+      (p = 0.005) was associated with the endpoint (Supplementary Figure S8).
+  notes: Octogenarians treated with curative intent. CI excludes unity despite p above .05. Significance follows printed p
+    and Results.
+  reported_stats:
+    odds_ratio: 0.44
+    ci:
+      low: 0.18
+      high: 0.96
+      level: 95
+    p_value: 0.053
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: ECOG 0–1
+    adjusted_for:
+    - label: sex
+    - label: age
+    - label: cT
+    - label: cN
+    - label: location
+  claim_id: PMC13464726.c46
+  context_id: c2
+- subject:
+    kind: phenotype
+    label: female sex
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: receipt of multimodal treatment
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e9
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure S8
+    quote: Patients treated with palliative intent were excluded. Age (always above 80, as only octogenarians were included
+      in this analysis) was included as a continuous variable. In the resulting model, no independent variable besides age
+      (p = 0.005) was associated with the endpoint (Supplementary Figure S8).
+  notes: Octogenarians treated with curative intent. Age modeled continuously. Clinical benefit of choosing preoperative treatment
+    remains uncertain.
+  reported_stats:
+    odds_ratio: 1
+    ci:
+      low: 0.55
+      high: 1.8
+      level: 95
+    p_value: 0.995
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: male sex
+    adjusted_for:
+    - label: ECOG
+    - label: age
+    - label: cT
+    - label: cN
+    - label: location
+  claim_id: PMC13464726.c47
+  context_id: c2
+- subject:
+    kind: phenotype
+    label: age
+    id: EFO:0000246
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: receipt of multimodal treatment
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e9
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure S8
+    quote: Patients treated with palliative intent were excluded. Age (always above 80, as only octogenarians were included
+      in this analysis) was included as a continuous variable. In the resulting model, no independent variable besides age
+      (p = 0.005) was associated with the endpoint (Supplementary Figure S8).
+  notes: Octogenarians treated with curative intent. Age modeled continuously. Clinical benefit of choosing preoperative treatment
+    remains uncertain.
+  reported_stats:
+    odds_ratio: 0.81
+    ci:
+      low: 0.69
+      high: 0.93
+      level: 95
+    p_value: 0.005
+    read_from_figure: true
+  comparison:
+    type: continuous
+    adjusted_for:
+    - label: ECOG
+    - label: sex
+    - label: cT
+    - label: cN
+    - label: location
+  claim_id: PMC13464726.c48
+  context_id: c2
+- subject:
+    kind: phenotype
+    label: cT2
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: receipt of multimodal treatment
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e9
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure S8
+    quote: Patients treated with palliative intent were excluded. Age (always above 80, as only octogenarians were included
+      in this analysis) was included as a continuous variable. In the resulting model, no independent variable besides age
+      (p = 0.005) was associated with the endpoint (Supplementary Figure S8).
+  notes: Octogenarians treated with curative intent. Age modeled continuously. Clinical benefit of choosing preoperative treatment
+    remains uncertain.
+  reported_stats:
+    odds_ratio: 0.6
+    ci:
+      low: 0.26
+      high: 1.39
+      level: 95
+    p_value: 0.22
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: cT1
+    adjusted_for:
+    - label: ECOG
+    - label: sex
+    - label: age
+    - label: cN
+    - label: location
+  claim_id: PMC13464726.c49
+  context_id: c2
+- subject:
+    kind: phenotype
+    label: cT3
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: receipt of multimodal treatment
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e9
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure S8
+    quote: Patients treated with palliative intent were excluded. Age (always above 80, as only octogenarians were included
+      in this analysis) was included as a continuous variable. In the resulting model, no independent variable besides age
+      (p = 0.005) was associated with the endpoint (Supplementary Figure S8).
+  notes: Octogenarians treated with curative intent. Age modeled continuously. Clinical benefit of choosing preoperative treatment
+    remains uncertain.
+  reported_stats:
+    odds_ratio: 0.48
+    ci:
+      low: 0.19
+      high: 1.26
+      level: 95
+    p_value: 0.134
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: cT1
+    adjusted_for:
+    - label: ECOG
+    - label: sex
+    - label: age
+    - label: cN
+    - label: location
+  claim_id: PMC13464726.c50
+  context_id: c2
+- subject:
+    kind: phenotype
+    label: cT4
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: receipt of multimodal treatment
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e9
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure S8
+    quote: Patients treated with palliative intent were excluded. Age (always above 80, as only octogenarians were included
+      in this analysis) was included as a continuous variable. In the resulting model, no independent variable besides age
+      (p = 0.005) was associated with the endpoint (Supplementary Figure S8).
+  notes: Octogenarians treated with curative intent. Age modeled continuously. Clinical benefit of choosing preoperative treatment
+    remains uncertain.
+  reported_stats:
+    odds_ratio: 0.99
+    ci:
+      low: 0.24
+      high: 3.79
+      level: 95
+    p_value: 0.984
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: cT1
+    adjusted_for:
+    - label: ECOG
+    - label: sex
+    - label: age
+    - label: cN
+    - label: location
+  claim_id: PMC13464726.c51
+  context_id: c2
+- subject:
+    kind: phenotype
+    label: cN+
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: receipt of multimodal treatment
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e9
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure S8
+    quote: Patients treated with palliative intent were excluded. Age (always above 80, as only octogenarians were included
+      in this analysis) was included as a continuous variable. In the resulting model, no independent variable besides age
+      (p = 0.005) was associated with the endpoint (Supplementary Figure S8).
+  notes: Octogenarians treated with curative intent. Age modeled continuously. Clinical benefit of choosing preoperative treatment
+    remains uncertain.
+  reported_stats:
+    odds_ratio: 0.93
+    ci:
+      low: 0.5
+      high: 1.72
+      level: 95
+    p_value: 0.82
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: cN0
+    adjusted_for:
+    - label: ECOG
+    - label: sex
+    - label: age
+    - label: cT
+    - label: location
+  claim_id: PMC13464726.c52
+  context_id: c2
+- subject:
+    kind: phenotype
+    label: corpus or tail location
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: receipt of multimodal treatment
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e9
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure S8
+    quote: Patients treated with palliative intent were excluded. Age (always above 80, as only octogenarians were included
+      in this analysis) was included as a continuous variable. In the resulting model, no independent variable besides age
+      (p = 0.005) was associated with the endpoint (Supplementary Figure S8).
+  notes: Octogenarians treated with curative intent. Age modeled continuously. Clinical benefit of choosing preoperative treatment
+    remains uncertain.
+  reported_stats:
+    odds_ratio: 0.8
+    ci:
+      low: 0.33
+      high: 1.8
+      level: 95
+    p_value: 0.6
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: pancreatic head
+    adjusted_for:
+    - label: ECOG
+    - label: sex
+    - label: age
+    - label: cT
+    - label: cN
+  claim_id: PMC13464726.c53
+  context_id: c2
+discrepancies:
+- discrepancy_id: d1
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: Among 32,824 patients diagnosed with pancreatic cancer between 2015 and 2023 in the participating registries, 25,855
+      presented with distant metastases at initial diagnosis.
+  - locator:
+      section: Figure legend
+      figure_or_table: Figure 1
+    quote: Inclusion flowchart of patients in the participating registries diagnosed with pancreatic adenocarcinoma (PDAC)
+      after 2015.
+  claim_ids:
+  - PMC13464726.c01
+- discrepancy_id: d2
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: Only 3.4% of octogenarians underwent neoadjuvant treatment, and almost 60% of these patients did not advance to
+      surgery.
+  - locator:
+      section: Results
+      figure_or_table: Figure 4
+    quote: Neoadjuvant chemotherapy accounts for 3.2% of the octogenarian cohort.
+    read_from_figure: true
+  claim_ids:
+  - PMC13464726.c10
+- discrepancy_id: d3
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+      figure_or_table: Table 1
+    quote: Palliative Cx 20.1 17.7 18.8 28.3
+  - locator:
+      section: Results
+      figure_or_table: Figure 4
+    quote: Palliative care is marked 28.5% in octogenarians, with surgery or chemotherapy included in the label.
+    read_from_figure: true
+  claim_ids:
+  - PMC13464726.c09
+- discrepancy_id: d4
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+      figure_or_table: Figure S8
+    quote: ECOG odds ratio 0.44 with interval 0.18 to 0.96.
+    read_from_figure: true
+  - locator:
+      section: Results
+      figure_or_table: Figure S8
+    quote: The same ECOG row displays p = 0.053.
+    read_from_figure: true
+  claim_ids:
+  - PMC13464726.c46

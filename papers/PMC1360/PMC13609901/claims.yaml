@@ -1,0 +1,1445 @@
+schema_version: '0.4'
+paper_id: PMC13609901
+claims:
+- subject:
+    kind: measured_outcome
+    label: clinically relevant post-pancreatectomy acute pancreatitis
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: pancreatic ductal adenocarcinoma
+    id: MONDO:0005184
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Postoperative hyperamylasemia (POH) was found in one-third of patients; however, the CR-PPAP was diagnosed in 13.1%
+      of patients (PPAP-B in 9.6% and PPAP-C in 3.5%). Table 2 presents the postoperative data for patients, divided into
+      the CR-PPAP group (n = 37; 13.1%) and the group without CR-PPAP (n = 245; 86.9%).
+  notes: Fourteen incomplete records excluded. Serum amylase at 48 hours was used because day-one measures were inconsistent,
+    limiting assessment of sustained elevation.
+  reported_stats:
+    numerator: 37
+    denominator: 282
+    percent: 13.1
+    grade_B: 27
+    grade_C: 10
+    postoperative_hyperamylasemia: 86
+    biochemical_only: 49
+  claim_id: PMC13609901.c01
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: serum C-reactive protein concentration
+    measures:
+      kind: protein
+      label: CRP
+      id: ENSG00000132693
+    unit: mg/L
+  predicate: differs_between
+  object:
+    kind: measured_outcome
+    label: clinically relevant post-pancreatectomy acute pancreatitis
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: 'The CR-PPAP group had significantly higher CRP 48h after surgery (median: 219 mg/L (95; 34-345) vs. 42 mg/L (30;
+      8-218)), significantly more often had elevated drain amylase activity (97.3% vs.'
+  notes: After surgery. Inflammatory markers influenced diagnostic workup.
+  reported_stats:
+    median: 219
+    reference_median: 42
+    p_value:
+      value: 0.001
+      relation: below
+  comparison:
+    type: two_group
+    time:
+      value: 48
+      unit: hours
+    comparator:
+      label: no CR-PPAP
+  claim_id: PMC13609901.c02
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: elevated drain amylase activity
+  predicate: differs_between
+  object:
+    kind: measured_outcome
+    label: clinically relevant post-pancreatectomy acute pancreatitis
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Elevated drain amylase 80 (28.4%) 36 (97.3%) 44 (18%) <0.001
+  notes: Measured 48 hours after surgery.
+  reported_stats:
+    cases: 36
+    case_total: 37
+    controls: 44
+    control_total: 245
+    p_value:
+      value: 0.001
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: no clinically relevant post-pancreatectomy acute pancreatitis
+  claim_id: PMC13609901.c03
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: intra-abdominal fluid collection
+  predicate: differs_between
+  object:
+    kind: measured_outcome
+    label: clinically relevant post-pancreatectomy acute pancreatitis
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: -intra-abdominal fluid collection 54 (19.1%) 36 (97.3%) 18 (7.3%) <0.001
+  notes: Selective CT and incorporation of imaging into the diagnosis limit comparison.
+  reported_stats:
+    cases: 36
+    case_total: 37
+    controls: 18
+    control_total: 245
+    p_value:
+      value: 0.001
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: no clinically relevant post-pancreatectomy acute pancreatitis
+  claim_id: PMC13609901.c04
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: pancreatic stump edema
+  predicate: differs_between
+  object:
+    kind: measured_outcome
+    label: clinically relevant post-pancreatectomy acute pancreatitis
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: -pancreatic stump edema 45 (16%) 32 (86.5%) 13 (5.3%) <0.001
+  notes: Imaging was clinically selected and part of case ascertainment.
+  reported_stats:
+    cases: 32
+    case_total: 37
+    controls: 13
+    control_total: 245
+    p_value:
+      value: 0.001
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: no clinically relevant post-pancreatectomy acute pancreatitis
+  claim_id: PMC13609901.c05
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: inflammation of pancreatic stump
+  predicate: differs_between
+  object:
+    kind: measured_outcome
+    label: clinically relevant post-pancreatectomy acute pancreatitis
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: -inflammation of the pancreatic stump 29 (10.3%) 28 (75.7%) 1 (0.4%) <0.001
+  notes: CT was not universal in controls.
+  reported_stats:
+    cases: 28
+    case_total: 37
+    controls: 1
+    control_total: 245
+    p_value:
+      value: 0.001
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: no clinically relevant post-pancreatectomy acute pancreatitis
+  claim_id: PMC13609901.c06
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: pancreatic necrosis
+  predicate: differs_between
+  object:
+    kind: measured_outcome
+    label: clinically relevant post-pancreatectomy acute pancreatitis
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: -pancreatic necrosis 6 (2.1%) 5 (13.5%) 1 (0.4%) <0.001
+  notes: Selective CT may bias detection.
+  reported_stats:
+    cases: 5
+    case_total: 37
+    controls: 1
+    control_total: 245
+    p_value:
+      value: 0.001
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: no clinically relevant post-pancreatectomy acute pancreatitis
+  claim_id: PMC13609901.c07
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: delayed gastric emptying
+  predicate: differs_between
+  object:
+    kind: measured_outcome
+    label: clinically relevant post-pancreatectomy acute pancreatitis
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Delayed gastric emptying (yes) 67 (23.8%) 27 (73%) 40 (16.3%) <0.001
+  notes: Postoperative association.
+  reported_stats:
+    cases: 27
+    case_total: 37
+    controls: 40
+    control_total: 245
+    p_value:
+      value: 0.001
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: no clinically relevant post-pancreatectomy acute pancreatitis
+  claim_id: PMC13609901.c08
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: clinically relevant pancreatic fistula
+  predicate: differs_between
+  object:
+    kind: measured_outcome
+    label: clinically relevant post-pancreatectomy acute pancreatitis
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: CR-POPF (yes) 38 (13.5%) 36 (97.3%) 2 (0.8%) <0.001
+  notes: Extensive overlap may confound other complication associations.
+  reported_stats:
+    cases: 36
+    case_total: 37
+    controls: 2
+    control_total: 245
+    p_value:
+      value: 0.001
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: no clinically relevant post-pancreatectomy acute pancreatitis
+  claim_id: PMC13609901.c09
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: postoperative hemorrhage
+  predicate: differs_between
+  object:
+    kind: measured_outcome
+    label: clinically relevant post-pancreatectomy acute pancreatitis
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Hemorrhage (yes) 10 (3.5%) 8 (21.6%) 2 (0.8%) <0.001
+  notes: Unadjusted.
+  reported_stats:
+    cases: 8
+    case_total: 37
+    controls: 2
+    control_total: 245
+    p_value:
+      value: 0.001
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: no clinically relevant post-pancreatectomy acute pancreatitis
+  claim_id: PMC13609901.c10
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: antibiotic administration
+  predicate: differs_between
+  object:
+    kind: measured_outcome
+    label: clinically relevant post-pancreatectomy acute pancreatitis
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Antibiotics administration (yes) 48 (17%) 32 (86.5%) 16 (6.5%) <0.001
+  notes: Treatment selected clinically.
+  reported_stats:
+    cases: 32
+    case_total: 37
+    controls: 16
+    control_total: 245
+    p_value:
+      value: 0.001
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: no clinically relevant post-pancreatectomy acute pancreatitis
+  claim_id: PMC13609901.c11
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: octreotide administration
+  predicate: differs_between
+  object:
+    kind: measured_outcome
+    label: clinically relevant post-pancreatectomy acute pancreatitis
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Sandostatin administration (yes) 65 (23%) 23 (62.2%) 42 (17.1%) <0.001
+  notes: Timing relative to diagnosis unclear.
+  reported_stats:
+    cases: 23
+    case_total: 37
+    controls: 42
+    control_total: 245
+    p_value:
+      value: 0.001
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: no clinically relevant post-pancreatectomy acute pancreatitis
+  claim_id: PMC13609901.c12
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: somatostatin administration
+  predicate: differs_between
+  object:
+    kind: measured_outcome
+    label: clinically relevant post-pancreatectomy acute pancreatitis
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Somatostatin administration (yes) 37 (13.1%) 37 (100%) 0 <0.001
+  notes: No untreated comparator within CR-PPAP.
+  reported_stats:
+    cases: 37
+    case_total: 37
+    controls: 0
+    control_total: 245
+    p_value:
+      value: 0.001
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: no clinically relevant post-pancreatectomy acute pancreatitis
+  claim_id: PMC13609901.c13
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: reoperation
+  predicate: differs_between
+  object:
+    kind: measured_outcome
+    label: clinically relevant post-pancreatectomy acute pancreatitis
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Reoperation (yes) - distal pancreatectomy with splenectomy - drainage of a hematoma - suturing of biliary anastomosis
+      - drainage of intra-abdominal fluid collections - repair of evisceration - repair of evisceration with drainage of intra-abdominal
+      collections - reduction of the intussuscepted bowel loop - retroperitoneal space abscess drainage 22 (7.8%) 10 (3.5%)
+      3 (1.1%) 2 (0.7%) 2 (0.7%) 2 (0.7%) 1 (0.4%) 1 (0.4%) 1 (0.4%) 14 (37.8%) 10 (27%) 1 (2.7%) 0 2 (5.4%) 0 0 0 1 (2.7%)
+      8 (3.3%) 0 2 (0.8%) 2 (0.8%) 0 2 (0.8%) 1 (0.4%) 1 (0.4%) 0 <0.001
+  notes: Ten of fourteen reoperations in cases involved completion pancreatectomy versus none in controls.
+  reported_stats:
+    cases: 14
+    case_total: 37
+    controls: 8
+    control_total: 245
+    p_value:
+      value: 0.001
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: no clinically relevant post-pancreatectomy acute pancreatitis
+  claim_id: PMC13609901.c14
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: postoperative length of stay
+  predicate: differs_between
+  object:
+    kind: measured_outcome
+    label: clinically relevant post-pancreatectomy acute pancreatitis
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Hospitalization was significantly longer in the CR-PPAP group (median 15 days (7; 11-38) vs. 13 days (3; 8-25)).
+  notes: After index surgery.
+  reported_stats:
+    median_days: 15
+    reference_days: 13
+    p_value:
+      value: 0.001
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: no clinically relevant post-pancreatectomy acute pancreatitis
+  claim_id: PMC13609901.c15
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: 30-day mortality
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: clinically relevant post-pancreatectomy acute pancreatitis
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: 30-day mortality 1 (0.4%) 1 (2.7%) 0 0.131
+  notes: One death in total precludes firm inference.
+  reported_stats:
+    deaths: 1
+    reference_deaths: 0
+    p_value: 0.131
+  comparison:
+    type: two_group
+    comparator:
+      label: no clinically relevant post-pancreatectomy acute pancreatitis
+  claim_id: PMC13609901.c16
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: serum C-reactive protein concentration
+    measures:
+      kind: protein
+      label: CRP
+      id: ENSG00000132693
+    unit: mg/L
+  predicate: predicts
+  object:
+    kind: measured_outcome
+    label: clinically relevant post-pancreatectomy acute pancreatitis
+  direction: present
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2
+    quote: The cut-off value of CRP concentration 48 h after surgery with the highest predictive value for CR-PPAP in our
+      cohort was 98.5mg/L (sensitivity 89.2%, specificity 94.3%) (Figure 2).
+  notes: AUC and p printed on ROC plot. Threshold selected in the same cohort, with diagnostic workup influenced by inflammatory
+    markers. No external validation.
+  reported_stats:
+    auc: 0.962
+    p_value:
+      value: 0.001
+      relation: below
+    cutoff_mg_L: 98.5
+    sensitivity_percent: 89.2
+    specificity_percent: 94.3
+    read_from_figure: true
+  comparison:
+    type: two_group
+    time:
+      value: 48
+      unit: hours
+    comparator:
+      label: no CR-PPAP
+  claim_id: PMC13609901.c17
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: Clavien-Dindo grade 3–5 complications
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: octreotide
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Severe complications (CD grade 3-5) 9 (39.1%) 8 (57.1%) 0.286
+  notes: Within CR-PPAP. Clinical selection and small subgroups preclude efficacy inference.
+  reported_stats:
+    treated: 9
+    treated_total: 23
+    untreated: 8
+    untreated_total: 14
+    p_value: 0.286
+  comparison:
+    type: two_group
+    comparator:
+      label: no octreotide
+  claim_id: PMC13609901.c18
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: reoperation
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: octreotide
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Reoperation (yes) 8 (34.8%) 6 (42.9%) 0.623
+  notes: Within CR-PPAP. Clinical selection and small subgroups preclude efficacy inference.
+  reported_stats:
+    treated: 8
+    treated_total: 23
+    untreated: 6
+    untreated_total: 14
+    p_value: 0.623
+  comparison:
+    type: two_group
+    comparator:
+      label: no octreotide
+  claim_id: PMC13609901.c19
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: abdominal fluid collection
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: octreotide
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: '- intra-abdominal fluid collection 22 (95.7%) 14 (100%) 1.000'
+  notes: Within CR-PPAP. Clinical selection and small subgroups preclude efficacy inference.
+  reported_stats:
+    treated: 22
+    treated_total: 23
+    untreated: 14
+    untreated_total: 14
+    p_value: 1
+  comparison:
+    type: two_group
+    comparator:
+      label: no octreotide
+  claim_id: PMC13609901.c20
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: stump edema
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: octreotide
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: '- pancreatic stump edema 20 (87%) 12 (85.7%) 1.000'
+  notes: Within CR-PPAP. Clinical selection and small subgroups preclude efficacy inference.
+  reported_stats:
+    treated: 20
+    treated_total: 23
+    untreated: 12
+    untreated_total: 14
+    p_value: 1
+  comparison:
+    type: two_group
+    comparator:
+      label: no octreotide
+  claim_id: PMC13609901.c21
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: pancreatic stump inflammation
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: octreotide
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: '- inflammation of the pancreatic stump 17 (73.9%) 11 (78.6%) 1.000'
+  notes: Within CR-PPAP. Clinical selection and small subgroups preclude efficacy inference.
+  reported_stats:
+    treated: 17
+    treated_total: 23
+    untreated: 11
+    untreated_total: 14
+    p_value: 1
+  comparison:
+    type: two_group
+    comparator:
+      label: no octreotide
+  claim_id: PMC13609901.c22
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: pancreatic necrosis
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: octreotide
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: '- pancreatic necrosis 3 (13%) 2 (14.3%) 1.000'
+  notes: Within CR-PPAP. Clinical selection and small subgroups preclude efficacy inference.
+  reported_stats:
+    treated: 3
+    treated_total: 23
+    untreated: 2
+    untreated_total: 14
+    p_value: 1
+  comparison:
+    type: two_group
+    comparator:
+      label: no octreotide
+  claim_id: PMC13609901.c23
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: 30-day mortality
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: octreotide
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 30-day mortality 1 (4.3%) 0 1.000
+  notes: Within CR-PPAP. Clinical selection and small subgroups preclude efficacy inference.
+  reported_stats:
+    treated: 1
+    treated_total: 23
+    untreated: 0
+    untreated_total: 14
+    p_value: 1
+  comparison:
+    type: two_group
+    comparator:
+      label: no octreotide
+  claim_id: PMC13609901.c24
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: Clavien-Dindo grade 3–5 complications
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: antibiotics
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Severe complications (CD grade 3-5) 14 (43.8%) 3 (60%) 0.644
+  notes: Within CR-PPAP. Clinical selection and small subgroups preclude efficacy inference.
+  reported_stats:
+    treated: 14
+    treated_total: 32
+    untreated: 3
+    untreated_total: 5
+    p_value: 0.644
+  comparison:
+    type: two_group
+    comparator:
+      label: no antibiotics
+  claim_id: PMC13609901.c25
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: reoperation
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: antibiotics
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Reoperation (yes) 11 (34.4%) 3 (60%) 0.346
+  notes: Within CR-PPAP. Clinical selection and small subgroups preclude efficacy inference.
+  reported_stats:
+    treated: 11
+    treated_total: 32
+    untreated: 3
+    untreated_total: 5
+    p_value: 0.346
+  comparison:
+    type: two_group
+    comparator:
+      label: no antibiotics
+  claim_id: PMC13609901.c26
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: abdominal fluid collection
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: antibiotics
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: '- intra-abdominal fluid collection 31 (96.9%) 5 (100%) 1.000'
+  notes: Within CR-PPAP. Clinical selection and small subgroups preclude efficacy inference.
+  reported_stats:
+    treated: 31
+    treated_total: 32
+    untreated: 5
+    untreated_total: 5
+    p_value: 1
+  comparison:
+    type: two_group
+    comparator:
+      label: no antibiotics
+  claim_id: PMC13609901.c27
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: stump edema
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: antibiotics
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: '- pancreatic stump edema 27 (84.4%) 5 (100%) 1.000'
+  notes: Within CR-PPAP. Clinical selection and small subgroups preclude efficacy inference.
+  reported_stats:
+    treated: 27
+    treated_total: 32
+    untreated: 5
+    untreated_total: 5
+    p_value: 1
+  comparison:
+    type: two_group
+    comparator:
+      label: no antibiotics
+  claim_id: PMC13609901.c28
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: pancreatic stump inflammation
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: antibiotics
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: '- inflammation of the pancreatic stump 24 (75%) 4 (80%) 1.000'
+  notes: Within CR-PPAP. Clinical selection and small subgroups preclude efficacy inference.
+  reported_stats:
+    treated: 24
+    treated_total: 32
+    untreated: 4
+    untreated_total: 5
+    p_value: 1
+  comparison:
+    type: two_group
+    comparator:
+      label: no antibiotics
+  claim_id: PMC13609901.c29
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: pancreatic necrosis
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: antibiotics
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: '- pancreatic necrosis 3 (9.4%) 2 (40%) 0.126'
+  notes: Within CR-PPAP. Clinical selection and small subgroups preclude efficacy inference.
+  reported_stats:
+    treated: 3
+    treated_total: 32
+    untreated: 2
+    untreated_total: 5
+    p_value: 0.126
+  comparison:
+    type: two_group
+    comparator:
+      label: no antibiotics
+  claim_id: PMC13609901.c30
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: 30-day mortality
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: antibiotics
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: 30-day mortality 1 (3.1%) 0 1.000
+  notes: Within CR-PPAP. Clinical selection and small subgroups preclude efficacy inference.
+  reported_stats:
+    treated: 1
+    treated_total: 32
+    untreated: 0
+    untreated_total: 5
+    p_value: 1
+  comparison:
+    type: two_group
+    comparator:
+      label: no antibiotics
+  claim_id: PMC13609901.c31
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: postoperative length of stay
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: octreotide
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Duration of hospitalization after surgery (days) 15 (3, 11-23) 19 (9, 12-38) 0.257
+  notes: Within CR-PPAP, timing relative to onset unclear.
+  reported_stats:
+    median_days: 15
+    reference_days: 19
+    p_value: 0.257
+  comparison:
+    type: two_group
+    comparator:
+      label: no octreotide
+  claim_id: PMC13609901.c32
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: postoperative length of stay
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: antibiotics
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: In the CR-PPAP group, antibiotics were administered to most patients (86.5%), and these patients had significantly
+      shorter hospital stay (14 vs. 20 days, p = 0.028).
+  notes: Within CR-PPAP. The small untreated group and confounding by indication prevent causal conclusions.
+  reported_stats:
+    median_days: 14
+    reference_days: 20
+    p_value: 0.028
+    treated: 32
+    untreated: 5
+  comparison:
+    type: two_group
+    comparator:
+      label: no antibiotics
+  claim_id: PMC13609901.c33
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: postoperative length of stay
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: reoperation
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: CR-PPAP (+) Yes 15 (12-38, 10) 0.817 No 14 (11-29, 5)
+  conditions:
+  - role: only_in
+    entity:
+      kind: phenotype
+      label: CR-PPAP
+  notes: Stratum with CR-PPAP.
+  reported_stats:
+    median_days: 15
+    reference_days: 14
+    p_value: 0.817
+  comparison:
+    type: two_group
+    comparator:
+      label: no reoperation
+  claim_id: PMC13609901.c34
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: postoperative length of stay
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: reoperation
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: CR-PPAP (-) Yes 14 (11-22, 8) 0.132 No 13 (8-25, 3)
+  conditions:
+  - role: only_in
+    entity:
+      kind: phenotype
+      label: no CR-PPAP
+  notes: Stratum with no CR-PPAP.
+  reported_stats:
+    median_days: 14
+    reference_days: 13
+    p_value: 0.132
+  comparison:
+    type: two_group
+    comparator:
+      label: no reoperation
+  claim_id: PMC13609901.c35
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: clinically relevant post-pancreatectomy acute pancreatitis
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: neoadjuvant chemotherapy
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 6
+    quote: Neoadjuvant (−)(n = 146, 51.8%) 124 (84.9%) 22 (15.1%) 0.315 Neoadjuvant (+)(n = 136, 48.2%) 121 (89.0%) 15 (11.0%)
+  notes: Unadjusted incidence was 11.0% versus 15.1%.
+  reported_stats:
+    numerator: 15
+    denominator: 136
+    reference_events: 22
+    reference_total: 146
+    p_value: 0.315
+  comparison:
+    type: two_group
+    comparator:
+      label: no neoadjuvant chemotherapy
+  claim_id: PMC13609901.c36
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: clinically relevant post-pancreatectomy acute pancreatitis
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: body mass index
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 7
+    quote: BMI 0.993 1.001 0.890-1.125
+  notes: Adjusted estimate from 37 events. Model excludes blood loss and neoadjuvant therapy. BMI in kg/m².
+  reported_stats:
+    odds_ratio: 1.001
+    ci:
+      low: 0.89
+      high: 1.125
+      level: 95
+    p_value: 0.993
+  comparison:
+    type: continuous
+    adjusted_for:
+    - label: main pancreatic duct diameter
+    - label: female sex
+    - label: soft pancreatic tissue
+    - label: surgery duration
+  claim_id: PMC13609901.c37
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: clinically relevant post-pancreatectomy acute pancreatitis
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: main pancreatic duct diameter
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 7
+    quote: MPD diameter <0.001 0.328 0.195-0.551
+  notes: Adjusted estimate from 37 events. Model excludes blood loss and neoadjuvant therapy. Larger intraoperative diameter
+    (mm) associated with lower odds.
+  reported_stats:
+    odds_ratio: 0.328
+    ci:
+      low: 0.195
+      high: 0.551
+      level: 95
+    p_value:
+      value: 0.001
+      relation: below
+  comparison:
+    type: continuous
+    adjusted_for:
+    - label: body mass index
+    - label: female sex
+    - label: soft pancreatic tissue
+    - label: surgery duration
+  claim_id: PMC13609901.c38
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: clinically relevant post-pancreatectomy acute pancreatitis
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: female sex
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 7
+    quote: Female sex 0.560 1.263 0.576-2.772
+  notes: Adjusted estimate from 37 events. Model excludes blood loss and neoadjuvant therapy. Sex contrast.
+  reported_stats:
+    odds_ratio: 1.263
+    ci:
+      low: 0.576
+      high: 2.772
+      level: 95
+    p_value: 0.56
+  comparison:
+    type: two_group
+    comparator:
+      label: male sex
+    adjusted_for:
+    - label: body mass index
+    - label: main pancreatic duct diameter
+    - label: soft pancreatic tissue
+    - label: surgery duration
+  claim_id: PMC13609901.c39
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: clinically relevant post-pancreatectomy acute pancreatitis
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: soft pancreatic tissue
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 7
+    quote: Soft pancreatic tissue 0.918 1.040 0.490-2.210
+  notes: Adjusted estimate from 37 events. Model excludes blood loss and neoadjuvant therapy. Surgeon-assessed texture.
+  reported_stats:
+    odds_ratio: 1.04
+    ci:
+      low: 0.49
+      high: 2.21
+      level: 95
+    p_value: 0.918
+  comparison:
+    type: two_group
+    comparator:
+      label: non-soft pancreatic tissue
+    adjusted_for:
+    - label: body mass index
+    - label: main pancreatic duct diameter
+    - label: female sex
+    - label: surgery duration
+  claim_id: PMC13609901.c40
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: clinically relevant post-pancreatectomy acute pancreatitis
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: surgery duration
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e4
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 7
+    quote: Surgery duration 0.169 1.005 0.998-1.012
+  notes: Adjusted estimate from 37 events. Model excludes blood loss and neoadjuvant therapy. Surgery time in minutes.
+  reported_stats:
+    odds_ratio: 1.005
+    ci:
+      low: 0.998
+      high: 1.012
+      level: 95
+    p_value: 0.169
+  comparison:
+    type: continuous
+    adjusted_for:
+    - label: body mass index
+    - label: main pancreatic duct diameter
+    - label: female sex
+    - label: soft pancreatic tissue
+  claim_id: PMC13609901.c41
+  context_id: c1
+- subject:
+    kind: chemical
+    label: antibiotic
+    id: CHEBI:33281
+  predicate: associated_with
+  object:
+    kind: disease
+    label: acute pancreatitis
+    id: MONDO:0006515
+  direction: not_stated
+  claim_type: open_question
+  asserted_strength: associational
+  author_certainty: speculated
+  backed_by:
+  - e3
+  rests_on: text
+  locator:
+    section: Discussion
+    quote: Prospective studies are needed to determine which CR-PPAP patients may benefit from antibiotics and under what
+      clinical circumstances.
+  notes: Which patients with clinically relevant postoperative acute pancreatitis might benefit from antibiotics, and in what
+    circumstances?
+  claim_id: PMC13609901.c42
+  context_id: c1
+- subject:
+    kind: chemical
+    label: anticoagulant
+    id: CHEBI:50249
+  predicate: associated_with
+  object:
+    kind: disease
+    label: acute pancreatitis
+    id: MONDO:0006515
+  direction: not_stated
+  claim_type: open_question
+  asserted_strength: associational
+  author_certainty: speculated
+  backed_by:
+  - e1
+  rests_on: text
+  locator:
+    section: Discussion
+    quote: It suggests that the use of anticoagulants may play a key role in the PPAP prevention strategy [2], and prospective
+      studies are needed to determine whether anticoagulation has a role in PPAP prevention.
+  notes: The authors ask whether anticoagulation could prevent postoperative acute pancreatitis. All patients here received
+    prophylaxis, so the question was not tested.
+  claim_id: PMC13609901.c43
+  context_id: c1

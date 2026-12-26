@@ -1,0 +1,872 @@
+schema_version: '0.4'
+paper_id: PMC13875721
+claims:
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: stage IV outpatient cohort
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: All patients were treated as outpatients, and the mean overall survival was 10.8±7.37 months.
+  notes: Mean observed duration since definitive stage IV diagnosis, distinct from Kaplan-Meier medians. High loss to follow-up.
+  reported_stats:
+    mean_months: 10.8
+    sd_months: 7.37
+    min_months: 1
+    max_months: 37
+  claim_id: PMC13875721.c01
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: receipt of radiotherapy
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: stage IV outpatient cohort
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Radiotherapy was administered to 36.3% (n=49) of patients, and chemotherapy was administered to 94.1% (n=127).
+  notes: Concurrent treatment varied by group.
+  reported_stats:
+    numerator: 49
+    denominator: 135
+    percent: 36.3
+  claim_id: PMC13875721.c02
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: receipt of chemotherapy
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: stage IV outpatient cohort
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Radiotherapy was administered to 36.3% (n=49) of patients, and chemotherapy was administered to 94.1% (n=127).
+      Some patients did not receive chemotherapy because of advanced age and/or patient preference. Patients received one
+      or more anticancer agents, most commonly gemcitabine and nanoparticle albumin-bound paclitaxel, followed by S-1.
+  notes: Overall count conflicts with group totals. Most common was gemcitabine with nab-paclitaxel (80), followed by S-1
+    (45). Regimens overlap.
+  reported_stats:
+    numerator: 127
+    denominator: 135
+    percent: 94.1
+  claim_id: PMC13875721.c03
+  context_id: c1
+- subject:
+    kind: disease
+    label: peripheral neuropathy
+    id: MONDO:0005244
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: stage IV outpatient cohort
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: text
+  locator:
+    section: Results
+    quote: Peripheral neuropathy manifesting as numbness was observed in 31.1% of patients based on outpatient interviews
+      and neurological examinations. All cases were classified as Grade 2 according to the Common Terminology Criteria for
+      Adverse Events (CTCAE), version 5.0 [22], and no Grade 3 or higher adverse events were observed.
+  notes: Numbness assessed clinically and by interview, all grade 2 by CTCAE v5.0. No specific attribution established.
+  reported_stats:
+    percent: 31.1
+  claim_id: PMC13875721.c04
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: grade 3 or higher adverse events
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: stage IV outpatient cohort
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: text
+  locator:
+    section: Results
+    quote: All cases were classified as Grade 2 according to the Common Terminology Criteria for Adverse Events (CTCAE), version
+      5.0 [22], and no Grade 3 or higher adverse events were observed.
+  notes: No severe event reported in this retrospective sample. Incomplete follow-up limits safety inference.
+  reported_stats:
+    numerator: 0
+    denominator: 135
+  claim_id: PMC13875721.c05
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: treatment duration
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: outpatient regimen
+  direction: not_stated
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: The mean treatment duration was longer in group D/C (9.63±5.91 months) and group DC (10.3±9.17 months) than in
+      group D (5.09±3.64 months) and group DX (5.41±4.29 months).
+  notes: Order D (dichloroacetate, 45), alternating D/C (with citrate, 16), concurrent DC (with citrate, 42), DX (with tamoxifen
+    and ivermectin, 32). Unadjusted. Means in months. SDs 3.64, 5.91, 9.17, 4.29.
+  reported_stats:
+    D: 5.09
+    alternating: 9.63
+    DC: 10.3
+    DX: 5.41
+  comparison:
+    type: multi_level
+  claim_id: PMC13875721.c06
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: outpatient regimen
+  direction: not_stated
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: The mean survival time was longest in the DC group (13.71 ± 9.33 months), followed by the D/C group (11.8 ± 6.69
+      months) and DX group (9.72 ± 6.19 months), and was shortest in the D group (8.40 ± 5.19 months).
+  notes: Order D (dichloroacetate, 45), alternating D/C (with citrate, 16), concurrent DC (with citrate, 42), DX (with tamoxifen
+    and ivermectin, 32). Unadjusted. Means in months. SDs 5.19, 6.69, 9.33, 6.19.
+  reported_stats:
+    D: 8.4
+    alternating: 11.8
+    DC: 13.71
+    DX: 9.72
+  comparison:
+    type: multi_level
+  claim_id: PMC13875721.c07
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: time to treatment from diagnosis
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: outpatient regimen
+  direction: not_stated
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: The mean time from diagnosis to treatment initiation was 4.31 ± 4.80 months in the DX group, 3.45 ± 4.37 months
+      in the DC group, 3.31 ± 3.70 months in the D group, and 2.19 ± 3.31 months in the D/C group.
+  notes: Order D (dichloroacetate, 45), alternating D/C (with citrate, 16), concurrent DC (with citrate, 42), DX (with tamoxifen
+    and ivermectin, 32). Unadjusted. Means in months. SDs 3.7, 3.31, 4.37, 4.8.
+  reported_stats:
+    D: 3.31
+    alternating: 2.19
+    DC: 3.45
+    DX: 4.31
+  comparison:
+    type: multi_level
+  claim_id: PMC13875721.c08
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: radiotherapy receipt
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: outpatient regimen
+  direction: not_stated
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Radiotherapy was administered to 31.3%, 62.5%, 23.8%, and 46.9% of patients in the D, D/C, DC, and DX groups, respectively.
+  notes: Order D (dichloroacetate, 45), alternating D/C (with citrate, 16), concurrent DC (with citrate, 42), DX (with tamoxifen
+    and ivermectin, 32). Unadjusted. Percent per group.
+  reported_stats:
+    D: 31.3
+    alternating: 62.5
+    DC: 23.8
+    DX: 46.9
+  comparison:
+    type: multi_level
+  claim_id: PMC13875721.c09
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: chemotherapy receipt
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: outpatient regimen
+  direction: not_stated
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Chemotherapy was administered to 80.0%, 100%, 100%, and 87.5% of patients, respectively.
+  notes: Order D (dichloroacetate, 45), alternating D/C (with citrate, 16), concurrent DC (with citrate, 42), DX (with tamoxifen
+    and ivermectin, 32). Unadjusted. Percent per group.
+  reported_stats:
+    D: 80
+    alternating: 100
+    DC: 100
+    DX: 87.5
+  comparison:
+    type: multi_level
+  claim_id: PMC13875721.c10
+  context_id: c1
+- subject:
+    kind: exposure
+    label: concurrent dichloroacetate and citrate
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: The median survival times were 14 months in the D group, 16 months in the D/C group, 26 months in the DC group,
+      and 12 months in the DX group. In pairwise comparisons, survival was significantly longer in the DC group than in the
+      D group (Bonferroni-adjusted P = 0.0049) and the DX group (Bonferroni-adjusted P = 0.000186).
+  notes: Survival since diagnosis. Log-rank with Bonferroni adjustment only. Selection bias, treatment timing and high attrition
+    limit inference.
+  reported_stats:
+    median_months: 26
+    reference_median_months: 14
+    p_adjust: 0.0049
+  comparison:
+    type: survival
+    comparator:
+      label: dichloroacetate alone
+  claim_id: PMC13875721.c11
+  context_id: c1
+- subject:
+    kind: exposure
+    label: concurrent dichloroacetate and citrate
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: The median survival times were 14 months in the D group, 16 months in the D/C group, 26 months in the DC group,
+      and 12 months in the DX group. In pairwise comparisons, survival was significantly longer in the DC group than in the
+      D group (Bonferroni-adjusted P = 0.0049) and the DX group (Bonferroni-adjusted P = 0.000186).
+  notes: Survival since diagnosis. Log-rank with Bonferroni adjustment only. Selection bias, treatment timing and high attrition
+    limit inference.
+  reported_stats:
+    median_months: 26
+    reference_median_months: 12
+    p_adjust: 0.000186
+  comparison:
+    type: survival
+    comparator:
+      label: dichloroacetate with tamoxifen and ivermectin
+  claim_id: PMC13875721.c12
+  context_id: c1
+- subject:
+    kind: exposure
+    label: alternating dichloroacetate and citrate
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: The median survival times were 14 months in the D group, 16 months in the D/C group, 26 months in the DC group,
+      and 12 months in the DX group. In pairwise comparisons, survival was significantly longer in the DC group than in the
+      D group (Bonferroni-adjusted P = 0.0049) and the DX group (Bonferroni-adjusted P = 0.000186). No significant differences
+      were observed between the D and D/C groups (Bonferroni-adjusted P = 0.804), the D and DX groups (Bonferroni-adjusted
+      P = 1.00), the D/C and DC groups (Bonferroni-adjusted P = 0.164), and the D/C and DX groups (Bonferroni-adjusted P =
+      0.978).
+  notes: Survival since diagnosis. Log-rank with Bonferroni adjustment only. Selection bias, treatment timing and high attrition
+    limit inference.
+  reported_stats:
+    median_months: 16
+    reference_median_months: 14
+    p_adjust: 0.804
+  comparison:
+    type: survival
+    comparator:
+      label: dichloroacetate alone
+  claim_id: PMC13875721.c13
+  context_id: c1
+- subject:
+    kind: exposure
+    label: dichloroacetate with tamoxifen and ivermectin
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: The median survival times were 14 months in the D group, 16 months in the D/C group, 26 months in the DC group,
+      and 12 months in the DX group. In pairwise comparisons, survival was significantly longer in the DC group than in the
+      D group (Bonferroni-adjusted P = 0.0049) and the DX group (Bonferroni-adjusted P = 0.000186). No significant differences
+      were observed between the D and D/C groups (Bonferroni-adjusted P = 0.804), the D and DX groups (Bonferroni-adjusted
+      P = 1.00), the D/C and DC groups (Bonferroni-adjusted P = 0.164), and the D/C and DX groups (Bonferroni-adjusted P =
+      0.978).
+  notes: Survival since diagnosis. Log-rank with Bonferroni adjustment only. Selection bias, treatment timing and high attrition
+    limit inference.
+  reported_stats:
+    median_months: 12
+    reference_median_months: 14
+    p_adjust: 1
+  comparison:
+    type: survival
+    comparator:
+      label: dichloroacetate alone
+  claim_id: PMC13875721.c14
+  context_id: c1
+- subject:
+    kind: exposure
+    label: alternating dichloroacetate and citrate
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: The median survival times were 14 months in the D group, 16 months in the D/C group, 26 months in the DC group,
+      and 12 months in the DX group. In pairwise comparisons, survival was significantly longer in the DC group than in the
+      D group (Bonferroni-adjusted P = 0.0049) and the DX group (Bonferroni-adjusted P = 0.000186). No significant differences
+      were observed between the D and D/C groups (Bonferroni-adjusted P = 0.804), the D and DX groups (Bonferroni-adjusted
+      P = 1.00), the D/C and DC groups (Bonferroni-adjusted P = 0.164), and the D/C and DX groups (Bonferroni-adjusted P =
+      0.978).
+  notes: Survival since diagnosis. Log-rank with Bonferroni adjustment only. Selection bias, treatment timing and high attrition
+    limit inference.
+  reported_stats:
+    median_months: 16
+    reference_median_months: 26
+    p_adjust: 0.164
+  comparison:
+    type: survival
+    comparator:
+      label: concurrent dichloroacetate and citrate
+  claim_id: PMC13875721.c15
+  context_id: c1
+- subject:
+    kind: exposure
+    label: dichloroacetate with tamoxifen and ivermectin
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: The median survival times were 14 months in the D group, 16 months in the D/C group, 26 months in the DC group,
+      and 12 months in the DX group. In pairwise comparisons, survival was significantly longer in the DC group than in the
+      D group (Bonferroni-adjusted P = 0.0049) and the DX group (Bonferroni-adjusted P = 0.000186). No significant differences
+      were observed between the D and D/C groups (Bonferroni-adjusted P = 0.804), the D and DX groups (Bonferroni-adjusted
+      P = 1.00), the D/C and DC groups (Bonferroni-adjusted P = 0.164), and the D/C and DX groups (Bonferroni-adjusted P =
+      0.978).
+  notes: Survival since diagnosis. Log-rank with Bonferroni adjustment only. Selection bias, treatment timing and high attrition
+    limit inference.
+  reported_stats:
+    median_months: 12
+    reference_median_months: 16
+    p_adjust: 0.978
+  comparison:
+    type: survival
+    comparator:
+      label: alternating dichloroacetate and citrate
+  claim_id: PMC13875721.c16
+  context_id: c1
+- subject:
+    kind: phenotype
+    label: male sex
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 'In contrast, sex (male: HR, 0.982; Bonferroni-adjusted P = 1.00), time from diagnosis to treatment initiation
+      (HR, 1.59; 95% CI, 1.12-2.25; Bonferroni-adjusted P = 0.073), and radiotherapy (HR, 0.702; Bonferroni-adjusted P = 0.413)
+      were not statistically significant.'
+  notes: Time-dependent Cox, Bonferroni-adjusted p. Performance status, burden of metastasis and attrition may confound. No
+    efficacy or tumor pH change established.
+  reported_stats:
+    hazard_ratio: 0.982
+    ci:
+      low: 0.703
+      high: 1.37
+      level: 95
+    p_adjust: 1
+  comparison:
+    type: survival
+    comparator:
+      label: female sex
+    adjusted_for:
+    - label: age
+    - label: time to initiation
+    - label: radiotherapy
+    - label: chemotherapy
+    - label: treatment group
+  claim_id: PMC13875721.c17
+  context_id: c1
+- subject:
+    kind: phenotype
+    label: age
+    id: EFO:0000246
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: In the multivariable time-dependent Cox proportional hazards analysis, age was significantly associated with overall
+      survival (HR, 1.03; 95% CI, 1.01-1.05; Bonferroni-adjusted P = 0.032).
+  notes: Time-dependent Cox, Bonferroni-adjusted p. Per year. Performance status, burden of metastasis and attrition may confound.
+    No efficacy or tumor pH change established.
+  reported_stats:
+    hazard_ratio: 1.03
+    ci:
+      low: 1.01
+      high: 1.05
+      level: 95
+    p_adjust: 0.032
+  comparison:
+    type: survival
+    adjusted_for:
+    - label: sex
+    - label: time to initiation
+    - label: radiotherapy
+    - label: chemotherapy
+    - label: treatment group
+  claim_id: PMC13875721.c18
+  context_id: c1
+- subject:
+    kind: measured_outcome
+    label: time to treatment from diagnosis
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 'In contrast, sex (male: HR, 0.982; Bonferroni-adjusted P = 1.00), time from diagnosis to treatment initiation
+      (HR, 1.59; 95% CI, 1.12-2.25; Bonferroni-adjusted P = 0.073), and radiotherapy (HR, 0.702; Bonferroni-adjusted P = 0.413)
+      were not statistically significant.'
+  notes: Time-dependent Cox, Bonferroni-adjusted p. Per month. CI excludes unity but corrected p exceeds .05. Performance
+    status, burden of metastasis and attrition may confound. No efficacy or tumor pH change established.
+  reported_stats:
+    hazard_ratio: 1.59
+    ci:
+      low: 1.12
+      high: 2.25
+      level: 95
+    p_adjust: 0.073
+  comparison:
+    type: survival
+    adjusted_for:
+    - label: sex
+    - label: age
+    - label: radiotherapy
+    - label: chemotherapy
+    - label: treatment group
+  claim_id: PMC13875721.c19
+  context_id: c1
+- subject:
+    kind: exposure
+    label: radiotherapy
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 'In contrast, sex (male: HR, 0.982; Bonferroni-adjusted P = 1.00), time from diagnosis to treatment initiation
+      (HR, 1.59; 95% CI, 1.12-2.25; Bonferroni-adjusted P = 0.073), and radiotherapy (HR, 0.702; Bonferroni-adjusted P = 0.413)
+      were not statistically significant.'
+  notes: Time-dependent Cox, Bonferroni-adjusted p. Performance status, burden of metastasis and attrition may confound. No
+    efficacy or tumor pH change established.
+  reported_stats:
+    hazard_ratio: 0.702
+    ci:
+      low: 0.491
+      high: 1
+      level: 95
+    p_adjust: 0.413
+  comparison:
+    type: survival
+    comparator:
+      label: no radiotherapy
+    adjusted_for:
+    - label: sex
+    - label: age
+    - label: time to initiation
+    - label: chemotherapy
+    - label: treatment group
+  claim_id: PMC13875721.c20
+  context_id: c1
+- subject:
+    kind: exposure
+    label: chemotherapy
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Chemotherapy was also significantly associated with overall survival (HR, 0.342; Bonferroni-adjusted P = 0.00026).
+  notes: Time-dependent Cox, Bonferroni-adjusted p. Group treatment counts conflict with cohort total. Performance status,
+    burden of metastasis and attrition may confound. No efficacy or tumor pH change established.
+  reported_stats:
+    hazard_ratio: 0.342
+    ci:
+      low: 0.206
+      high: 0.567
+      level: 95
+    p_adjust: 0.00026
+  comparison:
+    type: survival
+    comparator:
+      label: no chemotherapy
+    adjusted_for:
+    - label: sex
+    - label: age
+    - label: time to initiation
+    - label: radiotherapy
+    - label: treatment group
+  claim_id: PMC13875721.c21
+  context_id: c1
+- subject:
+    kind: exposure
+    label: dichloroacetate alone
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Compared with the DC group, the D, D/C, and DX groups showed significantly higher hazards of death, with HRs of
+      3.02, 3.53, and 3.41, respectively (Bonferroni-adjusted P = 0.00028, 0.00078, and 0.00002, respectively).
+  notes: Time-dependent Cox, Bonferroni-adjusted p. Contrasts use concurrent DC as reference. Alternating versus concurrent
+    differs from crude log-rank after adjustment. Performance status, burden of metastasis and attrition may confound. No
+    efficacy or tumor pH change established.
+  reported_stats:
+    hazard_ratio: 3.02
+    ci:
+      low: 1.79
+      high: 5.09
+      level: 95
+    p_adjust: 0.00028
+  comparison:
+    type: survival
+    comparator:
+      label: concurrent dichloroacetate and citrate
+    adjusted_for:
+    - label: sex
+    - label: age
+    - label: time to initiation
+    - label: radiotherapy
+    - label: chemotherapy
+  claim_id: PMC13875721.c22
+  context_id: c1
+- subject:
+    kind: exposure
+    label: alternating dichloroacetate and citrate
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: In contrast, the multivariable time-dependent Cox regression analysis showed a significantly higher hazard in the
+      D/C group than in the DC group (hazard ratio, 3.53; 95% confidence interval, 1.87-6.66; Bonferroni-adjusted P = 0.00078).
+  notes: Time-dependent Cox, Bonferroni-adjusted p. Contrasts use concurrent DC as reference. Alternating versus concurrent
+    differs from crude log-rank after adjustment. Performance status, burden of metastasis and attrition may confound. No
+    efficacy or tumor pH change established.
+  reported_stats:
+    hazard_ratio: 3.53
+    ci:
+      low: 1.87
+      high: 6.66
+      level: 95
+    p_adjust: 0.00078
+  comparison:
+    type: survival
+    comparator:
+      label: concurrent dichloroacetate and citrate
+    adjusted_for:
+    - label: sex
+    - label: age
+    - label: time to initiation
+    - label: radiotherapy
+    - label: chemotherapy
+  claim_id: PMC13875721.c23
+  context_id: c1
+- subject:
+    kind: exposure
+    label: dichloroacetate with tamoxifen and ivermectin
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Compared with the DC group, the D, D/C, and DX groups showed significantly higher hazards of death, with HRs of
+      3.02, 3.53, and 3.41, respectively (Bonferroni-adjusted P = 0.00028, 0.00078, and 0.00002, respectively).
+  notes: Time-dependent Cox, Bonferroni-adjusted p. Contrasts use concurrent DC as reference. Alternating versus concurrent
+    differs from crude log-rank after adjustment. Performance status, burden of metastasis and attrition may confound. No
+    efficacy or tumor pH change established.
+  reported_stats:
+    hazard_ratio: 3.41
+    ci:
+      low: 2.05
+      high: 5.69
+      level: 95
+    p_adjust: 2.0e-05
+  comparison:
+    type: survival
+    comparator:
+      label: concurrent dichloroacetate and citrate
+    adjusted_for:
+    - label: sex
+    - label: age
+    - label: time to initiation
+    - label: radiotherapy
+    - label: chemotherapy
+  claim_id: PMC13875721.c24
+  context_id: c1
+discrepancies:
+- discrepancy_id: d1
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+      figure_or_table: Table 1
+    quote: Chemotherapy, n (%) Total 127 (94.1%)
+  - locator:
+      section: Results
+      figure_or_table: Table 2
+    quote: Chemotherapy, n (%) 36 (80.0%) 16 (100%) 42 (100%) 28 (87.5%)
+  claim_ids:
+  - PMC13875721.c03
+  - PMC13875721.c10
+- discrepancy_id: d2
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+      figure_or_table: Table 1
+    quote: Sex, n (%) Male 74 (54.8%) Female 61 (45.2%)
+  - locator:
+      section: Results
+      figure_or_table: Table 2
+    quote: Sex, n (%) Male 24 (53.3%) 9 (56.3%) 25 (59.5%) 17 (53.1%) Female 21 (46.7%) 7 (43.7%) 17 (40.5%) 15 (46.9%)
+  claim_ids: []

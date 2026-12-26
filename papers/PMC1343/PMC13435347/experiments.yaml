@@ -1,0 +1,62 @@
+schema_version: '0.4'
+paper_id: PMC13435347
+models: []
+contexts:
+- context_id: c1
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: pancreas
+    id: UBERON:0001264
+  cell_type: []
+  model_system: human_in_vivo
+  sex: mixed
+  age_or_stage: adult
+  strain_or_population: UK Biobank adults free of pancreatic cancer at entry in 2006–2010, complete data, followed
+    through 2022
+  disease_state: null
+experiments:
+- experiment_id: e1
+  locator: Figures 1 and 2, Tables 1 and 2
+  assay: UNRESOLVED:registry-linked competing-risk analysis
+  design: prospective_cohort
+  context_id: c1
+  reported_n: 326148
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+  datasets:
+  - repository: UK Biobank
+    use: reused
+    described_as: UK Biobank linked cancer and death registries, application required
+    source_kind: consortium
+    locatable: false
+- experiment_id: e2
+  locator: Figure 3
+  assay: UNRESOLVED:stratified Fine-Gray regression
+  design: prospective_cohort
+  context_id: c1
+  reported_n: 326148
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: e3
+  locator: Supplementary Table S8
+  assay: UNRESOLVED:Cox regression of all-cause mortality
+  design: prospective_cohort
+  context_id: c1
+  reported_n: 357 operated and 844 non-operated cases at stages 1–4
+  reported_unit: patient
+  data_availability:
+    kind: supplementary_table
+    accession_or_file: DMRR-42-e70214-s001.docx
+- experiment_id: e4
+  locator: Supplementary Tables S7, S9 and S10
+  assay: UNRESOLVED:sensitivity analyses of Fine-Gray models
+  design: prospective_cohort
+  context_id: c1
+  reported_n: varies by exclusion and stratum
+  reported_unit: patient
+  data_availability:
+    kind: supplementary_table
+    accession_or_file: DMRR-42-e70214-s001.docx
