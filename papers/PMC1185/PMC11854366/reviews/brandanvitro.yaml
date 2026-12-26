@@ -1,0 +1,66 @@
+schema_version: review-0.1
+paper_id: PMC11854366
+claims_sha256: b6de07f0773632d2ab6e9bf3a72204f43f62c3731e326dac3c0cf95320bb6555
+claims_content_sha256: 477aa3edb8e9617848845e0a372460605bb2533f85c8e61e6f0d44fb0194f398
+experiments_sha256: 716d4d2342dcef50262efa214d1630c441590ca5708b07915a007edb635fbc3c
+provenance:
+  reviewer: brandanVitro
+  reviewer_id: 207126911
+  model: gpt-6.3-astra
+  reviewed_at: '2026-12-26'
+verdicts:
+- claim_id: C10
+  verdict: agrees
+  where: Results 3.4 and Figure 2
+  quote: Data concerning anti-EGFR TKI treatment initiation were available for 16 patients. Among these 16 patients, it is important
+    to highlight that seven (43.7%) started TKI based on ctDNA result and before tissue biopsy (Figure 2).
+  note: The narrative specifies biopsy. The chart uses tissue result dates, so the procedure date cannot be verified from that plot.
+- claim_id: C09
+  verdict: agrees
+  where: Results 3.4, cerebral metastasis subgroup
+  quote: Of the patients with EGFR mutation and cerebral metastasis, only 22.2% of patients underwent brain radiotherapy in the ctDNA-positive
+    group, whereas this number increased to 37.5% in the tissue NGS-positive group.
+- claim_id: C05
+  verdict: agrees
+  where: Results 3.4, tissue reference as defined in section 2.3
+  quote: ctDNA demonstrated 100% specificity and 65% sensitivity for EGFR status.
+- claim_id: PMC11854366.c3de0
+  verdict: conflicts
+  where: Results 3.3 and Figure 1A
+  quote: The median TAT for plasma testing from blood draw to result was 3 days (0-49 days) compared to 26 days (3-225 days) with tissue
+    NGS, which was measured from the tissue test request to reporting (p-value < 0.001).
+  note: The Wilcoxon comparison is significant at the stated 0.05 threshold. Both text and panel give p below 0.001.
+- claim_id: C11
+  verdict: agrees
+  where: Results 3.2, pathology reporting interval
+  quote: The median time from tissue biopsy to pathology result was 10 days (3-72 days).
+- claim_id: C04
+  verdict: agrees
+  where: Results 3.4
+  quote: ctDNA demonstrated 100% specificity and 65% sensitivity for EGFR status.
+- claim_id: C12
+  verdict: agrees
+  where: Results 3.4, cerebral metastasis subgroup
+  quote: Of the patients with EGFR mutation and cerebral metastasis, only 22.2% of patients underwent brain radiotherapy in the ctDNA-positive
+    group, whereas this number increased to 37.5% in the tissue NGS-positive group.
+- claim_id: C02
+  verdict: agrees
+  where: Results 3.3, Table 1 and Figure 1B
+  quote: Among the patients who underwent molecular testing (either LBx or tissue NGS), EGFR mutations were detected in 31 (8.5%) and
+    40 (10.9%) of cases by ctDNA and tissue biopsy, respectively.
+  note: The reported percentage uses the scale of the recruited cohort. It is not a positivity rate among the 237 tested on tissue.
+- claim_id: C13
+  verdict: agrees
+  where: Results 3.3 and Figure 1A
+  quote: The median TAT for plasma testing from blood draw to result was 3 days (0-49 days) compared to 26 days (3-225 days) with tissue
+    NGS, which was measured from the tissue test request to reporting (p-value < 0.001).
+  note: Results use request to report for tissue. The endpoint definition also mentions timing from biopsy.
+- claim_id: C06
+  verdict: agrees
+  where: Results 3.4
+  quote: The positive predictive value was 100%, and the negative predictive value was 95%.
+- claim_id: C01
+  verdict: agrees
+  where: Results 3.3, Table 1 and Figure 1B
+  quote: Among the patients who underwent molecular testing (either LBx or tissue NGS), EGFR mutations were detected in 31 (8.5%) and
+    40 (10.9%) of cases by ctDNA and tissue biopsy, respectively.
