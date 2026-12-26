@@ -1,0 +1,578 @@
+schema_version: '0.4'
+paper_id: PMC13851258
+claims:
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: ypT0/is 81 (40.9%)
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: pathologic complete response measurement
+    id: EFO:0007771
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Women initially cN0
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    numerator: 81
+    denominator: 198
+    percent: 40.9
+  notes: Breast-only endpoint ypT0/is.
+  claim_id: PMC13851258.c01
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: ypN0 without post-treatment changes 163 (82.3%) ypN0 with post-treatment changes 17 (8.6%) ypN+ 18 (9.1%)
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Residual nodal disease
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Women initially cN0
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    numerator: 18
+    denominator: 198
+    percent: 9.1
+    ypN0_with_changes: 17
+    ypN0_without_changes: 163
+  notes: Histologic regression in negative nodes need not prove previous metastasis.
+  claim_id: PMC13851258.c02
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: There was a statistically significant association between tumor subtype and ypN status (χ2(4) = 17.26, p = 0.002;
+      Fisher's exact test p = 0.003; Table 2).
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Three-category nodal status
+  predicate: associated_with
+  object:
+    kind: exposure
+    label: Tumor subtype
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.002
+    chi_square: 17.26
+    df: 4
+    fisher_p: 0.003
+  notes: Across luminal HER2-negative, HER2-positive and triple-negative.
+  comparison:
+    type: multi_level
+  claim_id: PMC13851258.c03
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Luminal HER2- 38 (71.7%) 4 (7.5%) 11 (20.8%)*
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Residual nodal disease
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Luminal HER2-negative
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    numerator: 11
+    denominator: 53
+    percent: 20.8
+    negative_unchanged: 38
+    negative_with_changes: 4
+  notes: Within subtype.
+  claim_id: PMC13851258.c04
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: HER2+ 47 (81.0%) 9 (15.5%)* 2 (3.4%)
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Residual nodal disease
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: HER2-positive
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    numerator: 2
+    denominator: 58
+    percent: 3.4
+    negative_unchanged: 47
+    negative_with_changes: 9
+  notes: Within subtype.
+  claim_id: PMC13851258.c05
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: TN 78 (89.7%) 4 (4.6%) 5 (5.7%)
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Residual nodal disease
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Triple-negative
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    numerator: 5
+    denominator: 87
+    percent: 5.7
+    negative_unchanged: 78
+    negative_with_changes: 4
+  notes: Within subtype.
+  claim_id: PMC13851258.c06
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: HER2-positive tumors were overrepresented among ypN0 with post-treatment changes (9/17, 52.9% vs 29.3% of all patients),
+      whereas luminal HER2-negative tumors were more common among ypN+ (11/18, 61.1% vs 26.8%) (Table 2).
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: HER2-positive subtype
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: ypN0 with changes
+  direction: increase
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    numerator: 9
+    denominator: 17
+    percent: 52.9
+    cohort_percent: 29.3
+  notes: Descriptive enrichment. Table marks unadjusted differences between column proportions, without naming a specific
+    pair.
+  comparison:
+    type: two_group
+    comparator:
+      label: Entire cohort
+  claim_id: PMC13851258.c07
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: HER2-positive tumors were overrepresented among ypN0 with post-treatment changes (9/17, 52.9% vs 29.3% of all patients),
+      whereas luminal HER2-negative tumors were more common among ypN+ (11/18, 61.1% vs 26.8%) (Table 2).
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Luminal HER2-negative subtype
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: ypN+
+  direction: increase
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    numerator: 11
+    denominator: 18
+    percent: 61.1
+    cohort_percent: 26.8
+  notes: Descriptive enrichment. Table marks unadjusted differences between column proportions, without naming a specific
+    pair.
+  comparison:
+    type: two_group
+    comparator:
+      label: Entire cohort
+  claim_id: PMC13851258.c08
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: In addition, breast pCR was significantly associated with nodal status (χ2(2) = 13.82, p < 0.001; Table 3). Among
+      patients with residual invasive disease in the breast, 15.4% had residual nodal disease (ypN+), whereas no cases of
+      ypN+ were observed among patients achieving breast pCR.
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Three-category nodal status
+  predicate: associated_with
+  object:
+    kind: exposure
+    label: Breast complete response
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    chi_square: 13.82
+    df: 2
+  notes: Omnibus test.
+  comparison:
+    type: multi_level
+  claim_id: PMC13851258.c09
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Breast pCR 74 (91.4%) 7 (8.6%) 0 Residual disease 89 (76.1%) 10 (8.5%) 18 (15.4%)
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Residual nodal disease
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Residual breast disease
+  direction: increase
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    numerator: 18
+    denominator: 117
+    percent: 15.4
+    reference_n: 81
+    reference_events: 0
+    negative_with_changes: 10
+    reference_negative_with_changes: 7
+  notes: Crude binary contrast. Zero events with pCR precluded stable adjusted estimation.
+  comparison:
+    type: two_group
+    comparator:
+      label: Breast pCR
+  claim_id: PMC13851258.c10
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    quote: Tumor sub-type remained independently associated with ypN+ (p = 0.005).
+  rests_on: text
+  subject:
+    kind: measured_outcome
+    label: Residual nodal disease
+  predicate: associated_with
+  object:
+    kind: exposure
+    label: Tumor subtype
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.005
+  notes: Dichotomized ypN+ vs ypN0.
+  comparison:
+    type: multi_level
+    adjusted_for:
+    - label: Tumor size
+  claim_id: PMC13851258.c11
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    quote: Compared with luminal HER2-negative tumors, HER2-positive (OR 0.134, 95% CI 0.028-0.638, p = 0.012) and TN tumors
+      (OR 0.220, 95% CI 0.071-0.686, p = 0.009) had significantly lower odds of ypN+.
+  rests_on: text
+  subject:
+    kind: measured_outcome
+    label: Residual nodal disease
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: HER2-positive
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.012
+    odds_ratio: 0.134
+    ci:
+      low: 0.028
+      high: 0.638
+      level: 95
+  notes: Limited to 18 events. Breast pCR excluded.
+  comparison:
+    type: two_group
+    comparator:
+      label: Luminal HER2-negative
+    adjusted_for:
+    - label: Tumor size
+  claim_id: PMC13851258.c12
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    quote: Compared with luminal HER2-negative tumors, HER2-positive (OR 0.134, 95% CI 0.028-0.638, p = 0.012) and TN tumors
+      (OR 0.220, 95% CI 0.071-0.686, p = 0.009) had significantly lower odds of ypN+.
+  rests_on: text
+  subject:
+    kind: measured_outcome
+    label: Residual nodal disease
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Triple-negative
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.009
+    odds_ratio: 0.22
+    ci:
+      low: 0.071
+      high: 0.686
+      level: 95
+  notes: Limited to 18 events. Breast pCR excluded.
+  comparison:
+    type: two_group
+    comparator:
+      label: Luminal HER2-negative
+    adjusted_for:
+    - label: Tumor size
+  claim_id: PMC13851258.c13
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    quote: Tumor size was not associated with nodal status (p = 0.737).
+  rests_on: text
+  subject:
+    kind: measured_outcome
+    label: Residual nodal disease
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: tumor size
+    id: EFO:0004134
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.737
+  notes: Scale of size term unspecified.
+  comparison:
+    type: continuous
+    adjusted_for:
+    - label: Tumor subtype
+  claim_id: PMC13851258.c14
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    quote: 'After a median observation time of 65 months, 31 DFS events (recurrences or deaths) were recorded. Median DFS
+      was not reached. The estimated 5-year DFS for the entire cohort was 87.1% (95% CI: 82.3-91.8%).'
+  rests_on: text
+  subject:
+    kind: measured_outcome
+    label: disease free survival
+    id: EFO:0000409
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Women initially cN0
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    events: 31
+    median_observation_months: 65
+    five_year_percent: 87.1
+    ci:
+      low: 82.3
+      high: 91.8
+      level: 95
+  notes: DFS median unreached. Recurrence or death from diagnosis.
+  claim_id: PMC13851258.c15
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: 'By subgroup, 5-year DFS was 89.4% (95% CI: 84.7-94.2%) for group 1, 81.6% (95% CI: 62.7-100%) for group 2, and
+      71.8% (95% CI: 50.8-92.8%) for group 3.'
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: disease free survival
+    id: EFO:0000409
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: ypN0 without changes
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    five_year_percent: 89.4
+    ci:
+      low: 84.7
+      high: 94.2
+      level: 95
+  notes: Five years from diagnosis. Estimates from text.
+  claim_id: PMC13851258.c16
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: 'By subgroup, 5-year DFS was 89.4% (95% CI: 84.7-94.2%) for group 1, 81.6% (95% CI: 62.7-100%) for group 2, and
+      71.8% (95% CI: 50.8-92.8%) for group 3.'
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: disease free survival
+    id: EFO:0000409
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: ypN0 with changes
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    five_year_percent: 81.6
+    ci:
+      low: 62.7
+      high: 100
+      level: 95
+  notes: Five years from diagnosis. Estimates from text.
+  claim_id: PMC13851258.c17
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: 'By subgroup, 5-year DFS was 89.4% (95% CI: 84.7-94.2%) for group 1, 81.6% (95% CI: 62.7-100%) for group 2, and
+      71.8% (95% CI: 50.8-92.8%) for group 3.'
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: disease free survival
+    id: EFO:0000409
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: ypN+
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    five_year_percent: 71.8
+    ci:
+      low: 50.8
+      high: 92.8
+      level: 95
+  notes: Five years from diagnosis. Estimates from text.
+  claim_id: PMC13851258.c18
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: The log-rank test showed no statistically significant difference among groups (p = 0.080), although a trend toward
+      poorer outcomes in ypN+ patients was observed (Figure 1).
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: disease free survival
+    id: EFO:0000409
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Nodal group
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.08
+  notes: Global log-rank. Lower ypN+ curve. Small groups, no adjusted survival model, independent prognosis unresolved.
+  comparison:
+    type: survival
+  claim_id: PMC13851258.c19
+  context_id: ctx1

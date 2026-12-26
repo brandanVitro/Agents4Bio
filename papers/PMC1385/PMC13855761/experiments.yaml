@@ -1,0 +1,85 @@
+schema_version: '0.4'
+paper_id: PMC13855761
+models: []
+contexts:
+- context_id: ctx1
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: breast
+    id: UBERON:0000310
+  cell_type: []
+  model_system: human_in_vivo
+  sex: mixed
+  age_or_stage: Adults, median 56 years at start
+  strain_or_population: HR positive HER2 negative metastatic disease at two Tunisian centers 2019–25, 283 women
+    and 3 men on CDK4/6 inhibitors with endocrine therapy, ECOG 0–2. Minimum six months on treatment excludes early
+    discontinuations and can inflate estimates.
+  disease_state:
+    kind: disease
+    label: breast cancer
+    id: MONDO:0007254
+experiments:
+- experiment_id: e1
+  locator: Presentation, access and treatment history
+  assay: UNRESOLVED:Chart abstraction
+  design: retrospective_cohort
+  context_id: ctx1
+  reported_n: 286
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: e2
+  locator: Adverse events and changes
+  assay: UNRESOLVED:CTCAE 5
+  design: retrospective_cohort
+  context_id: ctx1
+  reported_n: 286
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: e3
+  locator: First response including eight unspecified
+  assay: UNRESOLVED:RECIST 1.1
+  design: retrospective_cohort
+  context_id: ctx1
+  reported_n: 286
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: e4
+  locator: Overall survival from CDK4/6 inhibitor initiation
+  assay: OBI:0200194
+  design: retrospective_cohort
+  context_id: ctx1
+  reported_n: 286
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: e5
+  locator: Progression-free survival from initiation to progression or death
+  assay: OBI:0200194
+  design: retrospective_cohort
+  context_id: ctx1
+  reported_n: 286
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: e6
+  locator: Metastatic Ki-67 subset
+  assay: OBI:0200194
+  design: retrospective_cohort
+  context_id: ctx1
+  reported_n: 125
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: e7
+  locator: Endocrine resistance subgroup
+  assay: OBI:0200194
+  design: retrospective_cohort
+  context_id: ctx1
+  reported_n: 114
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited

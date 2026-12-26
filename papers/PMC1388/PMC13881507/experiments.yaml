@@ -1,0 +1,93 @@
+schema_version: '0.4'
+paper_id: PMC13881507
+models: []
+contexts:
+- context_id: ctx1
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: breast
+    id: UBERON:0000310
+  cell_type: []
+  model_system: human_in_vivo
+  sex: female
+  age_or_stage: 18–40 at diagnosis per eligibility, actual range 18.6–40.9 years
+  strain_or_population: Levine Cancer, Charlotte 2011–20, stage 0–III. Chart review of prospectively maintained
+    database, 1061 of 1170. Variable missingness. Social categories as recorded, area measures are ecological proxies.
+  disease_state:
+    kind: disease
+    label: breast cancer
+    id: MONDO:0007254
+experiments:
+- experiment_id: e1
+  locator: Clinical characteristics and outcomes
+  assay: UNRESOLVED:Chart review
+  design: retrospective_cohort
+  context_id: ctx1
+  reported_n: 1061
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: e2
+  locator: Chemotherapy receipt, available cases
+  assay: STATO:0000149
+  design: retrospective_cohort
+  context_id: ctx1
+  reported_n: 1061
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: e3
+  locator: Hormone receptor positive subgroup, available cases
+  assay: STATO:0000149
+  design: retrospective_cohort
+  context_id: ctx1
+  reported_n: 801
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: e4
+  locator: Chemotherapy use sensitivity analysis
+  assay: UNRESOLVED:Modified Poisson with robust standard errors
+  design: retrospective_cohort
+  context_id: ctx1
+  reported_n: 1061
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: e5
+  locator: Endocrine use sensitivity analysis
+  assay: UNRESOLVED:Modified Poisson with robust standard errors
+  design: retrospective_cohort
+  context_id: ctx1
+  reported_n: 801
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: e6
+  locator: Adherence, chemotherapy only
+  assay: STATO:0000149
+  design: retrospective_cohort
+  context_id: ctx1
+  reported_n: 72
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: e7
+  locator: Adherence, endocrine only
+  assay: STATO:0000149
+  design: retrospective_cohort
+  context_id: ctx1
+  reported_n: 75
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: e8
+  locator: Time from diagnosis to death or recurrence endpoints, model sample sizes unclear
+  assay: OBI:0200194
+  design: retrospective_cohort
+  context_id: ctx1
+  reported_n: 1061
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited

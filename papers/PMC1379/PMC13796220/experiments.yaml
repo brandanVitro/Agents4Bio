@@ -1,0 +1,109 @@
+schema_version: '0.4'
+paper_id: PMC13796220
+models: []
+contexts:
+- context_id: ctx1
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: breast
+    id: UBERON:0000310
+  cell_type: []
+  model_system: human_in_vivo
+  sex: female
+  age_or_stage: Adults
+  strain_or_population: Chongqing hospital TNBC, 2015–2025, initial PHQ-9 assessment
+  disease_state:
+    kind: disease
+    label: triple-negative breast carcinoma
+    id: MONDO:0005494
+- context_id: ctx2
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: breast
+    id: UBERON:0000310
+  cell_type: []
+  model_system: human_in_vivo
+  sex: not_reported
+  age_or_stage: All with available data
+  strain_or_population: Chongqing breast cancer patients with recorded subtype and PHQ-9
+  disease_state:
+    kind: disease
+    label: breast cancer
+    id: MONDO:0007254
+- context_id: ctx3
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  model_system: human_in_vivo
+  sex: mixed
+  age_or_stage: 20 years or older
+  strain_or_population: US NHANES 2009–2018 survey
+  disease_state: null
+- context_id: ctx4
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  model_system: human_in_vivo
+  sex: female
+  age_or_stage: 20 years or older
+  strain_or_population: US NHANES 2009–2018 survey
+  disease_state: null
+experiments:
+- experiment_id: e1
+  locator: Supplementary Table S1, self-reported history
+  assay: STATO:0000149
+  design: cross_sectional
+  context_id: ctx3
+  reported_n: 28815
+  reported_unit: not_reported
+  data_availability:
+    kind: supplementary_table
+    accession_or_file: DataSheet1.pdf
+- experiment_id: e2
+  locator: Supplementary Table S1, self-reported history
+  assay: STATO:0000149
+  design: cross_sectional
+  context_id: ctx4
+  reported_n: 13819
+  reported_unit: not_reported
+  data_availability:
+    kind: supplementary_table
+    accession_or_file: DataSheet1.pdf
+- experiment_id: e3
+  locator: Subtype and symptom distribution
+  assay: UNRESOLVED:PHQ-9 and pathology
+  design: retrospective_cohort
+  context_id: ctx2
+  reported_n: 19113
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: e4
+  locator: Clinicopathological features
+  assay: UNRESOLVED:PHQ-9 and clinical assessment
+  design: retrospective_cohort
+  context_id: ctx1
+  reported_n: 4060
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: e5
+  locator: No baseline distant metastasis, survival from diagnosis
+  assay: OBI:0200194
+  design: retrospective_cohort
+  context_id: ctx1
+  reported_n: 3878
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: e6
+  locator: Nonmetastatic neoadjuvant chemotherapy recipients with available response
+  assay: STATO:0000149
+  design: retrospective_cohort
+  context_id: ctx1
+  reported_n: 1689
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited

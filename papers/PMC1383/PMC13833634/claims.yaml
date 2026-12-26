@@ -1,0 +1,3054 @@
+schema_version: '0.4'
+paper_id: PMC13833634
+claims:
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Platinum-based NAC, n (%) <0.001 No 806 (63.67) 606 (60.12) 200 (77.52) Yes 460 (36.33) 402 (39.88) 58 (22.48)
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Platinum neoadjuvant chemotherapy
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: ER-low
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    numerator: 58
+    denominator: 258
+    percent: 22.48
+    reference_count: 402
+    reference_n: 1008
+    reference_percent: 39.88
+  notes: Crude. Response requires ypT0/is ypN0. No central ER review.
+  comparison:
+    type: two_group
+    comparator:
+      label: ER-0
+  claim_id: PMC13833634.c01
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Endocrine therapy <0.001 No 1080 (85.31) 919 (91.17) 161 (62.40) Yes 186 (14.69) 89 (8.83) 97 (37.60)
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Adjuvant endocrine therapy
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: ER-low
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    numerator: 97
+    denominator: 258
+    percent: 37.6
+    reference_count: 89
+    reference_n: 1008
+    reference_percent: 8.83
+  notes: Crude. Response requires ypT0/is ypN0. No central ER review.
+  comparison:
+    type: two_group
+    comparator:
+      label: ER-0
+  claim_id: PMC13833634.c02
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: pCR, n (%) 0.726 No 857 (67.69) 680 (67.46) 177 (68.60) Yes 409 (32.31) 328 (32.54) 81 (31.40)
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: pathologic complete response measurement
+    id: EFO:0007771
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: ER-low
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.726
+    numerator: 81
+    denominator: 258
+    percent: 31.4
+    reference_count: 328
+    reference_n: 1008
+    reference_percent: 32.54
+  notes: Crude. Response requires ypT0/is ypN0. No central ER review.
+  comparison:
+    type: two_group
+    comparator:
+      label: ER-0
+  claim_id: PMC13833634.c03
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: The two groups were generally comparable with respect to age, body mass index, menopausal status, clinical tumor
+      stage, clinical nodal stage, Ki-67 index, type of breast surgery, and receipt of adjuvant radiotherapy (all P > 0.05).
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Other clinical characteristics
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: ER-low
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value:
+      value: 0.05
+      relation: above
+  notes: Age, BMI, menstrual status, tumor and nodal stage, Ki67, surgery and radiotherapy.
+  comparison:
+    type: two_group
+    comparator:
+      label: ER-0
+  claim_id: PMC13833634.c04
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: ER-low 0.95 (0.71 ~ 1.27) 0.726
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: pathologic complete response measurement
+    id: EFO:0007771
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: ER-low
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.726
+    odds_ratio: 0.95
+    ci:
+      low: 0.71
+      high: 1.27
+      level: 95
+  notes: Adjusted. Treatment allocation subject to selection bias.
+  comparison:
+    type: two_group
+    comparator:
+      label: ER-0
+    adjusted_for:
+    - label: Age
+    - label: BMI
+    - label: cT
+    - label: cN
+    - label: PR
+    - label: Ki67
+    - label: Platinum
+  claim_id: PMC13833634.c05
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: 41-50y 0.90 (0.66 ~ 1.23) 0.504
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: pathologic complete response measurement
+    id: EFO:0007771
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Age 41–50
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.504
+    odds_ratio: 0.9
+    ci:
+      low: 0.66
+      high: 1.23
+      level: 95
+  notes: Adjusted. Treatment allocation subject to selection bias.
+  comparison:
+    type: two_group
+    comparator:
+      label: Age ≤40
+    adjusted_for:
+    - label: ER
+    - label: BMI
+    - label: cT
+    - label: cN
+    - label: PR
+    - label: Ki67
+    - label: Platinum
+  claim_id: PMC13833634.c06
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: '>50y 0.72 (0.54 ~ 0.97) 0.031'
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: pathologic complete response measurement
+    id: EFO:0007771
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Age >50
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.031
+    odds_ratio: 0.72
+    ci:
+      low: 0.54
+      high: 0.97
+      level: 95
+  notes: Adjusted. Treatment allocation subject to selection bias.
+  comparison:
+    type: two_group
+    comparator:
+      label: Age ≤40
+    adjusted_for:
+    - label: ER
+    - label: BMI
+    - label: cT
+    - label: cN
+    - label: PR
+    - label: Ki67
+    - label: Platinum
+  claim_id: PMC13833634.c07
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: ≥24kg/m² 0.89 (0.71 ~ 1.13) 0.350
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: pathologic complete response measurement
+    id: EFO:0007771
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: BMI ≥24
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.35
+    odds_ratio: 0.89
+    ci:
+      low: 0.71
+      high: 1.13
+      level: 95
+  notes: Adjusted. Treatment allocation subject to selection bias.
+  comparison:
+    type: two_group
+    comparator:
+      label: BMI <24 kg/m²
+    adjusted_for:
+    - label: ER
+    - label: Age
+    - label: cT
+    - label: cN
+    - label: PR
+    - label: Ki67
+    - label: Platinum
+  claim_id: PMC13833634.c08
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: 3-4 0.56 (0.41 ~ 0.78) <0.001
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: pathologic complete response measurement
+    id: EFO:0007771
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: cT3–4
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    odds_ratio: 0.56
+    ci:
+      low: 0.41
+      high: 0.78
+      level: 95
+  notes: Adjusted. Treatment allocation subject to selection bias.
+  comparison:
+    type: two_group
+    comparator:
+      label: cT1–2
+    adjusted_for:
+    - label: ER
+    - label: Age
+    - label: BMI
+    - label: cN
+    - label: PR
+    - label: Ki67
+    - label: Platinum
+  claim_id: PMC13833634.c09
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: 1-3 0.59 (0.47 ~ 0.75) <0.001
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: pathologic complete response measurement
+    id: EFO:0007771
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: cN1–3
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    odds_ratio: 0.59
+    ci:
+      low: 0.47
+      high: 0.75
+      level: 95
+  notes: Adjusted. Treatment allocation subject to selection bias.
+  comparison:
+    type: two_group
+    comparator:
+      label: cN0
+    adjusted_for:
+    - label: ER
+    - label: Age
+    - label: BMI
+    - label: cT
+    - label: PR
+    - label: Ki67
+    - label: Platinum
+  claim_id: PMC13833634.c10
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: positive 0.76 (0.56 ~ 1.03) 0.074
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: pathologic complete response measurement
+    id: EFO:0007771
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: PR positive
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.074
+    odds_ratio: 0.76
+    ci:
+      low: 0.56
+      high: 1.03
+      level: 95
+  notes: Adjusted. Treatment allocation subject to selection bias.
+  comparison:
+    type: two_group
+    comparator:
+      label: PR negative
+    adjusted_for:
+    - label: ER
+    - label: Age
+    - label: BMI
+    - label: cT
+    - label: cN
+    - label: Ki67
+    - label: Platinum
+  claim_id: PMC13833634.c11
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: ≥30% 3.71 (2.13 ~ 6.45) <0.001
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: pathologic complete response measurement
+    id: EFO:0007771
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Ki67 ≥30%
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    odds_ratio: 3.71
+    ci:
+      low: 2.13
+      high: 6.45
+      level: 95
+  notes: Adjusted. Treatment allocation subject to selection bias.
+  comparison:
+    type: two_group
+    comparator:
+      label: Ki67 <30%
+    adjusted_for:
+    - label: ER
+    - label: Age
+    - label: BMI
+    - label: cT
+    - label: cN
+    - label: PR
+    - label: Platinum
+  claim_id: PMC13833634.c12
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Yes 1.67 (1.31 ~ 2.13) <0.001
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: pathologic complete response measurement
+    id: EFO:0007771
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Platinum-based NAC
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    odds_ratio: 1.67
+    ci:
+      low: 1.31
+      high: 2.13
+      level: 95
+  notes: Adjusted. Treatment allocation subject to selection bias.
+  comparison:
+    type: two_group
+    comparator:
+      label: Nonplatinum NAC
+    adjusted_for:
+    - label: ER
+    - label: Age
+    - label: BMI
+    - label: cT
+    - label: cN
+    - label: PR
+    - label: Ki67
+  claim_id: PMC13833634.c13
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Yes 1.77 (0.97 ~ 3.25) 0.065 1.69 (0.90 ~ 3.19) 0.104
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: pathologic complete response measurement
+    id: EFO:0007771
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Platinum-based NAC
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.065
+    odds_ratio: 1.77
+    ci:
+      low: 0.97
+      high: 3.25
+      level: 95
+  notes: ER-low only, univariable.
+  comparison:
+    type: two_group
+    comparator:
+      label: Nonplatinum NAC
+  claim_id: PMC13833634.c14
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Yes 1.77 (0.97 ~ 3.25) 0.065 1.69 (0.90 ~ 3.19) 0.104
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: pathologic complete response measurement
+    id: EFO:0007771
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Platinum-based NAC
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.104
+    odds_ratio: 1.69
+    ci:
+      low: 0.9
+      high: 3.19
+      level: 95
+  notes: Exploratory ER-low subset, 58 platinum recipients. No formal interaction reported.
+  comparison:
+    type: two_group
+    comparator:
+      label: Nonplatinum NAC
+    adjusted_for:
+    - label: Age
+    - label: BMI
+    - label: cT
+    - label: cN
+    - label: PR
+    - label: Ki67
+  claim_id: PMC13833634.c15
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 41-50y 2.06 (1.01 ~ 4.21) 0.048 1.91 (0.91 ~ 4.01) 0.089
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: pathologic complete response measurement
+    id: EFO:0007771
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Age 41–50
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.048
+    odds_ratio: 2.06
+    ci:
+      low: 1.01
+      high: 4.21
+      level: 95
+  notes: ER-low only, univariable.
+  comparison:
+    type: two_group
+    comparator:
+      label: Age ≤40
+  claim_id: PMC13833634.c16
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 41-50y 2.06 (1.01 ~ 4.21) 0.048 1.91 (0.91 ~ 4.01) 0.089
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: pathologic complete response measurement
+    id: EFO:0007771
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Age 41–50
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.089
+    odds_ratio: 1.91
+    ci:
+      low: 0.91
+      high: 4.01
+      level: 95
+  notes: Exploratory ER-low subset, 58 platinum recipients. No formal interaction reported.
+  comparison:
+    type: two_group
+    comparator:
+      label: Age ≤40
+    adjusted_for:
+    - label: BMI
+    - label: cT
+    - label: cN
+    - label: PR
+    - label: Ki67
+    - label: Platinum
+  claim_id: PMC13833634.c17
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: '>50y 1.75 (0.88 ~ 3.48) 0.111 1.90 (0.93 ~ 3.87) 0.080'
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: pathologic complete response measurement
+    id: EFO:0007771
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Age >50
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.111
+    odds_ratio: 1.75
+    ci:
+      low: 0.88
+      high: 3.48
+      level: 95
+  notes: ER-low only, univariable.
+  comparison:
+    type: two_group
+    comparator:
+      label: Age ≤40
+  claim_id: PMC13833634.c18
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: '>50y 1.75 (0.88 ~ 3.48) 0.111 1.90 (0.93 ~ 3.87) 0.080'
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: pathologic complete response measurement
+    id: EFO:0007771
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Age >50
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.08
+    odds_ratio: 1.9
+    ci:
+      low: 0.93
+      high: 3.87
+      level: 95
+  notes: Exploratory ER-low subset, 58 platinum recipients. No formal interaction reported.
+  comparison:
+    type: two_group
+    comparator:
+      label: Age ≤40
+    adjusted_for:
+    - label: BMI
+    - label: cT
+    - label: cN
+    - label: PR
+    - label: Ki67
+    - label: Platinum
+  claim_id: PMC13833634.c19
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: ≥24kg/m² 0.55 (0.32 ~ 0.94) 0.030 0.53 (0.30 ~ 0.94) 0.029
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: pathologic complete response measurement
+    id: EFO:0007771
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: BMI ≥24
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.03
+    odds_ratio: 0.55
+    ci:
+      low: 0.32
+      high: 0.94
+      level: 95
+  notes: ER-low only, univariable.
+  comparison:
+    type: two_group
+    comparator:
+      label: BMI <24 kg/m²
+  claim_id: PMC13833634.c20
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: ≥24kg/m² 0.55 (0.32 ~ 0.94) 0.030 0.53 (0.30 ~ 0.94) 0.029
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: pathologic complete response measurement
+    id: EFO:0007771
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: BMI ≥24
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.029
+    odds_ratio: 0.53
+    ci:
+      low: 0.3
+      high: 0.94
+      level: 95
+  notes: Exploratory ER-low subset, 58 platinum recipients. No formal interaction reported.
+  comparison:
+    type: two_group
+    comparator:
+      label: BMI <24 kg/m²
+    adjusted_for:
+    - label: Age
+    - label: cT
+    - label: cN
+    - label: PR
+    - label: Ki67
+    - label: Platinum
+  claim_id: PMC13833634.c21
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 3-4 0.47 (0.22 ~ 1.03) 0.061 0.58 (0.26 ~ 1.33) 0.199
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: pathologic complete response measurement
+    id: EFO:0007771
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: cT3–4
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.061
+    odds_ratio: 0.47
+    ci:
+      low: 0.22
+      high: 1.03
+      level: 95
+  notes: ER-low only, univariable.
+  comparison:
+    type: two_group
+    comparator:
+      label: cT1–2
+  claim_id: PMC13833634.c22
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 3-4 0.47 (0.22 ~ 1.03) 0.061 0.58 (0.26 ~ 1.33) 0.199
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: pathologic complete response measurement
+    id: EFO:0007771
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: cT3–4
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.199
+    odds_ratio: 0.58
+    ci:
+      low: 0.26
+      high: 1.33
+      level: 95
+  notes: Exploratory ER-low subset, 58 platinum recipients. No formal interaction reported.
+  comparison:
+    type: two_group
+    comparator:
+      label: cT1–2
+    adjusted_for:
+    - label: Age
+    - label: BMI
+    - label: cN
+    - label: PR
+    - label: Ki67
+    - label: Platinum
+  claim_id: PMC13833634.c23
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 1-3 0.61 (0.36 ~ 1.04) 0.068 0.58 (0.33 ~ 1.01) 0.055
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: pathologic complete response measurement
+    id: EFO:0007771
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: cN1–3
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.068
+    odds_ratio: 0.61
+    ci:
+      low: 0.36
+      high: 1.04
+      level: 95
+  notes: ER-low only, univariable.
+  comparison:
+    type: two_group
+    comparator:
+      label: cN0
+  claim_id: PMC13833634.c24
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 1-3 0.61 (0.36 ~ 1.04) 0.068 0.58 (0.33 ~ 1.01) 0.055
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: pathologic complete response measurement
+    id: EFO:0007771
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: cN1–3
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.055
+    odds_ratio: 0.58
+    ci:
+      low: 0.33
+      high: 1.01
+      level: 95
+  notes: Exploratory ER-low subset, 58 platinum recipients. No formal interaction reported.
+  comparison:
+    type: two_group
+    comparator:
+      label: cN0
+    adjusted_for:
+    - label: Age
+    - label: BMI
+    - label: cT
+    - label: PR
+    - label: Ki67
+    - label: Platinum
+  claim_id: PMC13833634.c25
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: positive 0.70 (0.41 ~ 1.18) 0.179 0.64 (0.37 ~ 1.13) 0.123
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: pathologic complete response measurement
+    id: EFO:0007771
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: PR positive
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.179
+    odds_ratio: 0.7
+    ci:
+      low: 0.41
+      high: 1.18
+      level: 95
+  notes: ER-low only, univariable.
+  comparison:
+    type: two_group
+    comparator:
+      label: PR negative
+  claim_id: PMC13833634.c26
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: positive 0.70 (0.41 ~ 1.18) 0.179 0.64 (0.37 ~ 1.13) 0.123
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: pathologic complete response measurement
+    id: EFO:0007771
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: PR positive
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.123
+    odds_ratio: 0.64
+    ci:
+      low: 0.37
+      high: 1.13
+      level: 95
+  notes: Exploratory ER-low subset, 58 platinum recipients. No formal interaction reported.
+  comparison:
+    type: two_group
+    comparator:
+      label: PR negative
+    adjusted_for:
+    - label: Age
+    - label: BMI
+    - label: cT
+    - label: cN
+    - label: Ki67
+    - label: Platinum
+  claim_id: PMC13833634.c27
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: ≥30% 1.27 (0.51 ~ 3.16) 0.605 1.10 (0.42 ~ 2.87) 0.850
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: pathologic complete response measurement
+    id: EFO:0007771
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Ki67 ≥30%
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.605
+    odds_ratio: 1.27
+    ci:
+      low: 0.51
+      high: 3.16
+      level: 95
+  notes: ER-low only, univariable.
+  comparison:
+    type: two_group
+    comparator:
+      label: Ki67 <30%
+  claim_id: PMC13833634.c28
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: ≥30% 1.27 (0.51 ~ 3.16) 0.605 1.10 (0.42 ~ 2.87) 0.850
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: pathologic complete response measurement
+    id: EFO:0007771
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Ki67 ≥30%
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.85
+    odds_ratio: 1.1
+    ci:
+      low: 0.42
+      high: 2.87
+      level: 95
+  notes: Exploratory ER-low subset, 58 platinum recipients. No formal interaction reported.
+  comparison:
+    type: two_group
+    comparator:
+      label: Ki67 <30%
+    adjusted_for:
+    - label: Age
+    - label: BMI
+    - label: cT
+    - label: cN
+    - label: PR
+    - label: Platinum
+  claim_id: PMC13833634.c29
+  context_id: ctx1
+- backed_by:
+  - e4
+  locator:
+    section: Results
+    figure_or_table: Figure 1A
+    quote: Kaplan-Meier analyses showed no statistically significant differences in DFS or BCSS between patients with ER-0
+      and ER-low tumors in the overall cohort (log-rank P = 0.223 and P = 0.206, respectively; Figure 1).
+  rests_on: both
+  subject:
+    kind: exposure
+    label: ER-low
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: disease free survival
+    id: EFO:0000409
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.223
+    hazard_ratio: 1.212
+    ci:
+      low: 0.889
+      high: 1.652
+      level: 95
+    read_from_figure: true
+  notes: Overall median follow-up 38 months. Log-rank p, HR from panel. From surgery. DFS includes second primary malignancies
+    and all deaths.
+  comparison:
+    type: survival
+    comparator:
+      label: ER-0
+  claim_id: PMC13833634.c30
+  context_id: ctx1
+- backed_by:
+  - e4
+  locator:
+    section: Results
+    figure_or_table: Figure 1B
+    quote: Kaplan-Meier analyses showed no statistically significant differences in DFS or BCSS between patients with ER-0
+      and ER-low tumors in the overall cohort (log-rank P = 0.223 and P = 0.206, respectively; Figure 1).
+  rests_on: both
+  subject:
+    kind: exposure
+    label: ER-low
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Breast cancer specific survival
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.206
+    hazard_ratio: 1.332
+    ci:
+      low: 0.853
+      high: 2.08
+      level: 95
+    read_from_figure: true
+  notes: Overall median follow-up 38 months. Log-rank p, HR from panel. From surgery. DFS includes second primary malignancies
+    and all deaths.
+  comparison:
+    type: survival
+    comparator:
+      label: ER-0
+  claim_id: PMC13833634.c31
+  context_id: ctx1
+- backed_by:
+  - e5
+  locator:
+    section: Results
+    figure_or_table: Figure 2A
+    quote: Kaplan-Meier analyses in the matched cohort likewise showed no statistically significant differences in DFS or
+      BCSS between the ER-0 and ER-low groups (log-rank P = 0.829 and P = 0.616, respectively; Figure 2).
+  rests_on: both
+  subject:
+    kind: exposure
+    label: ER-low
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: disease free survival
+    id: EFO:0000409
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.829
+    hazard_ratio: 1.042
+    ci:
+      low: 0.717
+      high: 1.516
+      level: 95
+    read_from_figure: true
+  notes: 258 matched pairs. Supplementary Table S1 shows balance in age, BMI, cT, cN and Ki67 only. Log-rank p, HR from panel.
+    From surgery. DFS includes second primary malignancies and all deaths.
+  comparison:
+    type: survival
+    comparator:
+      label: ER-0
+  claim_id: PMC13833634.c32
+  context_id: ctx1
+- backed_by:
+  - e5
+  locator:
+    section: Results
+    figure_or_table: Figure 2B
+    quote: Kaplan-Meier analyses in the matched cohort likewise showed no statistically significant differences in DFS or
+      BCSS between the ER-0 and ER-low groups (log-rank P = 0.829 and P = 0.616, respectively; Figure 2).
+  rests_on: both
+  subject:
+    kind: exposure
+    label: ER-low
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Breast cancer specific survival
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.616
+    hazard_ratio: 1.151
+    ci:
+      low: 0.664
+      high: 1.995
+      level: 95
+    read_from_figure: true
+  notes: 258 matched pairs. Supplementary Table S1 shows balance in age, BMI, cT, cN and Ki67 only. Log-rank p, HR from panel.
+    From surgery. DFS includes second primary malignancies and all deaths.
+  comparison:
+    type: survival
+    comparator:
+      label: ER-0
+  claim_id: PMC13833634.c33
+  context_id: ctx1
+- backed_by:
+  - e6
+  locator:
+    section: Results
+    figure_or_table: Figure 3A
+    quote: In the ER-0 cohort, patients who achieved pCR had significantly longer DFS and BCSS than those who did not (both
+      log-rank P < 0.001; Figures 3A, B).
+  rests_on: both
+  subject:
+    kind: exposure
+    label: Pathologic complete response
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: disease free survival
+    id: EFO:0000409
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    hazard_ratio: 0.283
+    ci:
+      low: 0.171
+      high: 0.468
+      level: 95
+    read_from_figure: true
+  notes: ER-0. Sparse late risk set. Log-rank p, HR from panel. From surgery. DFS includes second primary malignancies and
+    all deaths.
+  comparison:
+    type: survival
+    comparator:
+      label: Residual invasive disease
+  claim_id: PMC13833634.c34
+  context_id: ctx1
+- backed_by:
+  - e6
+  locator:
+    section: Results
+    figure_or_table: Figure 3B
+    quote: In the ER-0 cohort, patients who achieved pCR had significantly longer DFS and BCSS than those who did not (both
+      log-rank P < 0.001; Figures 3A, B).
+  rests_on: both
+  subject:
+    kind: exposure
+    label: Pathologic complete response
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: Breast cancer specific survival
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    hazard_ratio: 0.187
+    ci:
+      low: 0.075
+      high: 0.464
+      level: 95
+    read_from_figure: true
+  notes: ER-0. Sparse late risk set. Log-rank p, HR from panel. From surgery. DFS includes second primary malignancies and
+    all deaths.
+  comparison:
+    type: survival
+    comparator:
+      label: Residual invasive disease
+  claim_id: PMC13833634.c35
+  context_id: ctx1
+- backed_by:
+  - e7
+  locator:
+    section: Results
+    figure_or_table: Figure 3C
+    quote: Similarly, in the ER-low cohort, pCR was associated with improved DFS (log-rank P = 0.006) and BCSS (log-rank P
+      = 0.009; Figures 3C, D).
+  rests_on: both
+  subject:
+    kind: exposure
+    label: Pathologic complete response
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: disease free survival
+    id: EFO:0000409
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.006
+    hazard_ratio: 0.345
+    ci:
+      low: 0.156
+      high: 0.764
+      level: 95
+    read_from_figure: true
+  notes: ER-low. Limited follow-up. Log-rank p, HR from panel. From surgery. DFS includes second primary malignancies and
+    all deaths.
+  comparison:
+    type: survival
+    comparator:
+      label: Residual invasive disease
+  claim_id: PMC13833634.c36
+  context_id: ctx1
+- backed_by:
+  - e7
+  locator:
+    section: Results
+    figure_or_table: Figure 3D
+    quote: Similarly, in the ER-low cohort, pCR was associated with improved DFS (log-rank P = 0.006) and BCSS (log-rank P
+      = 0.009; Figures 3C, D).
+  rests_on: both
+  subject:
+    kind: exposure
+    label: Pathologic complete response
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: Breast cancer specific survival
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.009
+    hazard_ratio: 0.182
+    ci:
+      low: 0.043
+      high: 0.769
+      level: 95
+    read_from_figure: true
+  notes: ER-low. Limited follow-up. Log-rank p, HR from panel. From surgery. DFS includes second primary malignancies and
+    all deaths.
+  comparison:
+    type: survival
+    comparator:
+      label: Residual invasive disease
+  claim_id: PMC13833634.c37
+  context_id: ctx1
+- backed_by:
+  - e4
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: ER-low 1.27 (0.88-1.83) 0.198 1.58 (0.93 ~ 2.70) 0.090
+  rests_on: both
+  subject:
+    kind: exposure
+    label: ER-low
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: disease free survival
+    id: EFO:0000409
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.198
+    hazard_ratio: 1.27
+    ci:
+      low: 0.88
+      high: 1.83
+      level: 95
+  notes: Full cohort Cox regression. Short follow-up.
+  comparison:
+    type: survival
+    comparator:
+      label: ER-0
+    adjusted_for:
+    - label: Age
+    - label: BMI
+    - label: cT
+    - label: cN
+    - label: PR
+    - label: Ki67
+    - label: Platinum
+    - label: RT
+    - label: ET
+  claim_id: PMC13833634.c38
+  context_id: ctx1
+- backed_by:
+  - e4
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: ER-low 1.27 (0.88-1.83) 0.198 1.58 (0.93 ~ 2.70) 0.090
+  rests_on: both
+  subject:
+    kind: exposure
+    label: ER-low
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Breast cancer specific survival
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.09
+    hazard_ratio: 1.58
+    ci:
+      low: 0.93
+      high: 2.7
+      level: 95
+  notes: Full cohort Cox regression. Short follow-up.
+  comparison:
+    type: survival
+    comparator:
+      label: ER-0
+    adjusted_for:
+    - label: Age
+    - label: BMI
+    - label: cT
+    - label: cN
+    - label: PR
+    - label: Ki67
+    - label: Platinum
+    - label: RT
+    - label: ET
+  claim_id: PMC13833634.c39
+  context_id: ctx1
+- backed_by:
+  - e4
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: 41-50y 0.90 (0.63-1.30) 0.588 1.10 (0.62 ~ 1.94) 0.742
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Age 41–50
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: disease free survival
+    id: EFO:0000409
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.588
+    hazard_ratio: 0.9
+    ci:
+      low: 0.63
+      high: 1.3
+      level: 95
+  notes: Full cohort Cox regression. Short follow-up.
+  comparison:
+    type: survival
+    comparator:
+      label: Age ≤40
+    adjusted_for:
+    - label: ER
+    - label: BMI
+    - label: cT
+    - label: cN
+    - label: PR
+    - label: Ki67
+    - label: Platinum
+    - label: RT
+    - label: ET
+  claim_id: PMC13833634.c40
+  context_id: ctx1
+- backed_by:
+  - e4
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: 41-50y 0.90 (0.63-1.30) 0.588 1.10 (0.62 ~ 1.94) 0.742
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Age 41–50
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Breast cancer specific survival
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.742
+    hazard_ratio: 1.1
+    ci:
+      low: 0.62
+      high: 1.94
+      level: 95
+  notes: Full cohort Cox regression. Short follow-up.
+  comparison:
+    type: survival
+    comparator:
+      label: Age ≤40
+    adjusted_for:
+    - label: ER
+    - label: BMI
+    - label: cT
+    - label: cN
+    - label: PR
+    - label: Ki67
+    - label: Platinum
+    - label: RT
+    - label: ET
+  claim_id: PMC13833634.c41
+  context_id: ctx1
+- backed_by:
+  - e4
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: '>50y 0.91 (0.65-1.28) 0.6 1.10 (0.65 ~ 1.87) 0.718'
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Age >50
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: disease free survival
+    id: EFO:0000409
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.6
+    hazard_ratio: 0.91
+    ci:
+      low: 0.65
+      high: 1.28
+      level: 95
+  notes: Full cohort Cox regression. Short follow-up.
+  comparison:
+    type: survival
+    comparator:
+      label: Age ≤40
+    adjusted_for:
+    - label: ER
+    - label: BMI
+    - label: cT
+    - label: cN
+    - label: PR
+    - label: Ki67
+    - label: Platinum
+    - label: RT
+    - label: ET
+  claim_id: PMC13833634.c42
+  context_id: ctx1
+- backed_by:
+  - e4
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: '>50y 0.91 (0.65-1.28) 0.6 1.10 (0.65 ~ 1.87) 0.718'
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Age >50
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Breast cancer specific survival
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.718
+    hazard_ratio: 1.1
+    ci:
+      low: 0.65
+      high: 1.87
+      level: 95
+  notes: Full cohort Cox regression. Short follow-up.
+  comparison:
+    type: survival
+    comparator:
+      label: Age ≤40
+    adjusted_for:
+    - label: ER
+    - label: BMI
+    - label: cT
+    - label: cN
+    - label: PR
+    - label: Ki67
+    - label: Platinum
+    - label: RT
+    - label: ET
+  claim_id: PMC13833634.c43
+  context_id: ctx1
+- backed_by:
+  - e4
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: ≥24kg/m² 1.14 (0.87-1.49) 0.354 0.92 (0.61 ~ 1.38) 0.685
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: BMI ≥24
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: disease free survival
+    id: EFO:0000409
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.354
+    hazard_ratio: 1.14
+    ci:
+      low: 0.87
+      high: 1.49
+      level: 95
+  notes: Full cohort Cox regression. Short follow-up.
+  comparison:
+    type: survival
+    comparator:
+      label: BMI <24 kg/m²
+    adjusted_for:
+    - label: ER
+    - label: Age
+    - label: cT
+    - label: cN
+    - label: PR
+    - label: Ki67
+    - label: Platinum
+    - label: RT
+    - label: ET
+  claim_id: PMC13833634.c44
+  context_id: ctx1
+- backed_by:
+  - e4
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: ≥24kg/m² 1.14 (0.87-1.49) 0.354 0.92 (0.61 ~ 1.38) 0.685
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: BMI ≥24
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Breast cancer specific survival
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.685
+    hazard_ratio: 0.92
+    ci:
+      low: 0.61
+      high: 1.38
+      level: 95
+  notes: Full cohort Cox regression. Short follow-up.
+  comparison:
+    type: survival
+    comparator:
+      label: BMI <24 kg/m²
+    adjusted_for:
+    - label: ER
+    - label: Age
+    - label: cT
+    - label: cN
+    - label: PR
+    - label: Ki67
+    - label: Platinum
+    - label: RT
+    - label: ET
+  claim_id: PMC13833634.c45
+  context_id: ctx1
+- backed_by:
+  - e4
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: 3-4 1.59 (1.18-2.13) 0.002 1.53 (0.98 ~ 2.39) 0.060
+  rests_on: both
+  subject:
+    kind: exposure
+    label: cT3–4
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: disease free survival
+    id: EFO:0000409
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.002
+    hazard_ratio: 1.59
+    ci:
+      low: 1.18
+      high: 2.13
+      level: 95
+  notes: Full cohort Cox regression. Short follow-up.
+  comparison:
+    type: survival
+    comparator:
+      label: cT1–2
+    adjusted_for:
+    - label: ER
+    - label: Age
+    - label: BMI
+    - label: cN
+    - label: PR
+    - label: Ki67
+    - label: Platinum
+    - label: RT
+    - label: ET
+  claim_id: PMC13833634.c46
+  context_id: ctx1
+- backed_by:
+  - e4
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: 3-4 1.59 (1.18-2.13) 0.002 1.53 (0.98 ~ 2.39) 0.060
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: cT3–4
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Breast cancer specific survival
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.06
+    hazard_ratio: 1.53
+    ci:
+      low: 0.98
+      high: 2.39
+      level: 95
+  notes: Full cohort Cox regression. Short follow-up.
+  comparison:
+    type: survival
+    comparator:
+      label: cT1–2
+    adjusted_for:
+    - label: ER
+    - label: Age
+    - label: BMI
+    - label: cN
+    - label: PR
+    - label: Ki67
+    - label: Platinum
+    - label: RT
+    - label: ET
+  claim_id: PMC13833634.c47
+  context_id: ctx1
+- backed_by:
+  - e4
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: 1-3 1.76 (1.29-2.40) <0.001 1.98 (1.23 ~ 3.19) 0.005
+  rests_on: both
+  subject:
+    kind: exposure
+    label: cN1–3
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: disease free survival
+    id: EFO:0000409
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    hazard_ratio: 1.76
+    ci:
+      low: 1.29
+      high: 2.4
+      level: 95
+  notes: Full cohort Cox regression. Short follow-up.
+  comparison:
+    type: survival
+    comparator:
+      label: cN0
+    adjusted_for:
+    - label: ER
+    - label: Age
+    - label: BMI
+    - label: cT
+    - label: PR
+    - label: Ki67
+    - label: Platinum
+    - label: RT
+    - label: ET
+  claim_id: PMC13833634.c48
+  context_id: ctx1
+- backed_by:
+  - e4
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: 1-3 1.76 (1.29-2.40) <0.001 1.98 (1.23 ~ 3.19) 0.005
+  rests_on: both
+  subject:
+    kind: exposure
+    label: cN1–3
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: Breast cancer specific survival
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.005
+    hazard_ratio: 1.98
+    ci:
+      low: 1.23
+      high: 3.19
+      level: 95
+  notes: Full cohort Cox regression. Short follow-up.
+  comparison:
+    type: survival
+    comparator:
+      label: cN0
+    adjusted_for:
+    - label: ER
+    - label: Age
+    - label: BMI
+    - label: cT
+    - label: PR
+    - label: Ki67
+    - label: Platinum
+    - label: RT
+    - label: ET
+  claim_id: PMC13833634.c49
+  context_id: ctx1
+- backed_by:
+  - e4
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: positive 0.95 (0.65-1.39) 0.803 0.86 (0.49 ~ 1.51) 0.594
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: PR positive
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: disease free survival
+    id: EFO:0000409
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.803
+    hazard_ratio: 0.95
+    ci:
+      low: 0.65
+      high: 1.39
+      level: 95
+  notes: Full cohort Cox regression. Short follow-up.
+  comparison:
+    type: survival
+    comparator:
+      label: PR negative
+    adjusted_for:
+    - label: ER
+    - label: Age
+    - label: BMI
+    - label: cT
+    - label: cN
+    - label: Ki67
+    - label: Platinum
+    - label: RT
+    - label: ET
+  claim_id: PMC13833634.c50
+  context_id: ctx1
+- backed_by:
+  - e4
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: positive 0.95 (0.65-1.39) 0.803 0.86 (0.49 ~ 1.51) 0.594
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: PR positive
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Breast cancer specific survival
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.594
+    hazard_ratio: 0.86
+    ci:
+      low: 0.49
+      high: 1.51
+      level: 95
+  notes: Full cohort Cox regression. Short follow-up.
+  comparison:
+    type: survival
+    comparator:
+      label: PR negative
+    adjusted_for:
+    - label: ER
+    - label: Age
+    - label: BMI
+    - label: cT
+    - label: cN
+    - label: Ki67
+    - label: Platinum
+    - label: RT
+    - label: ET
+  claim_id: PMC13833634.c51
+  context_id: ctx1
+- backed_by:
+  - e4
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: ≥30% 0.91 (0.60 ~ 1.37) 0.645 0.55 (0.33 ~ 0.94) 0.028
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Ki67 ≥30%
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: disease free survival
+    id: EFO:0000409
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.645
+    hazard_ratio: 0.91
+    ci:
+      low: 0.6
+      high: 1.37
+      level: 95
+  notes: Full cohort Cox regression. Short follow-up.
+  comparison:
+    type: survival
+    comparator:
+      label: Ki67 <30%
+    adjusted_for:
+    - label: ER
+    - label: Age
+    - label: BMI
+    - label: cT
+    - label: cN
+    - label: PR
+    - label: Platinum
+    - label: RT
+    - label: ET
+  claim_id: PMC13833634.c52
+  context_id: ctx1
+- backed_by:
+  - e4
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: ≥30% 0.91 (0.60 ~ 1.37) 0.645 0.55 (0.33 ~ 0.94) 0.028
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Ki67 ≥30%
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: Breast cancer specific survival
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.028
+    hazard_ratio: 0.55
+    ci:
+      low: 0.33
+      high: 0.94
+      level: 95
+  notes: Full cohort Cox regression. Short follow-up.
+  comparison:
+    type: survival
+    comparator:
+      label: Ki67 <30%
+    adjusted_for:
+    - label: ER
+    - label: Age
+    - label: BMI
+    - label: cT
+    - label: cN
+    - label: PR
+    - label: Platinum
+    - label: RT
+    - label: ET
+  claim_id: PMC13833634.c53
+  context_id: ctx1
+- backed_by:
+  - e4
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Yes 0.89 (0.65 ~ 1.22) 0.46 0.85 (0.53 ~ 1.37) 0.496
+  rests_on: both
+  subject:
+    kind: exposure
+    label: Platinum-based NAC
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: disease free survival
+    id: EFO:0000409
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.46
+    hazard_ratio: 0.89
+    ci:
+      low: 0.65
+      high: 1.22
+      level: 95
+  notes: Full cohort Cox regression. Short follow-up.
+  comparison:
+    type: survival
+    comparator:
+      label: Nonplatinum NAC
+    adjusted_for:
+    - label: ER
+    - label: Age
+    - label: BMI
+    - label: cT
+    - label: cN
+    - label: PR
+    - label: Ki67
+    - label: RT
+    - label: ET
+  claim_id: PMC13833634.c54
+  context_id: ctx1
+- backed_by:
+  - e4
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Yes 0.89 (0.65 ~ 1.22) 0.46 0.85 (0.53 ~ 1.37) 0.496
+  rests_on: both
+  subject:
+    kind: exposure
+    label: Platinum-based NAC
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Breast cancer specific survival
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.496
+    hazard_ratio: 0.85
+    ci:
+      low: 0.53
+      high: 1.37
+      level: 95
+  notes: Full cohort Cox regression. Short follow-up.
+  comparison:
+    type: survival
+    comparator:
+      label: Nonplatinum NAC
+    adjusted_for:
+    - label: ER
+    - label: Age
+    - label: BMI
+    - label: cT
+    - label: cN
+    - label: PR
+    - label: Ki67
+    - label: RT
+    - label: ET
+  claim_id: PMC13833634.c55
+  context_id: ctx1
+- backed_by:
+  - e4
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Yes 0.75 (0.56 ~ 1.01) 0.061 0.64 (0.42 ~ 0.99) 0.049
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Adjuvant radiotherapy
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: disease free survival
+    id: EFO:0000409
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.061
+    hazard_ratio: 0.75
+    ci:
+      low: 0.56
+      high: 1.01
+      level: 95
+  notes: Full cohort Cox regression. Short follow-up.
+  comparison:
+    type: survival
+    comparator:
+      label: No adjuvant radiotherapy
+    adjusted_for:
+    - label: ER
+    - label: Age
+    - label: BMI
+    - label: cT
+    - label: cN
+    - label: PR
+    - label: Ki67
+    - label: Platinum
+    - label: ET
+  claim_id: PMC13833634.c56
+  context_id: ctx1
+- backed_by:
+  - e4
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Yes 0.75 (0.56 ~ 1.01) 0.061 0.64 (0.42 ~ 0.99) 0.049
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Adjuvant radiotherapy
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: Breast cancer specific survival
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.049
+    hazard_ratio: 0.64
+    ci:
+      low: 0.42
+      high: 0.99
+      level: 95
+  notes: Full cohort Cox regression. Short follow-up.
+  comparison:
+    type: survival
+    comparator:
+      label: No adjuvant radiotherapy
+    adjusted_for:
+    - label: ER
+    - label: Age
+    - label: BMI
+    - label: cT
+    - label: cN
+    - label: PR
+    - label: Ki67
+    - label: Platinum
+    - label: ET
+  claim_id: PMC13833634.c57
+  context_id: ctx1
+- backed_by:
+  - e4
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Yes 0.94 (0.63 ~ 1.40) 0.749 0.77 (0.41 ~ 1.42) 0.399
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Endocrine therapy
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: disease free survival
+    id: EFO:0000409
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.749
+    hazard_ratio: 0.94
+    ci:
+      low: 0.63
+      high: 1.4
+      level: 95
+  notes: Full cohort Cox regression. Short follow-up.
+  comparison:
+    type: survival
+    comparator:
+      label: No endocrine therapy
+    adjusted_for:
+    - label: ER
+    - label: Age
+    - label: BMI
+    - label: cT
+    - label: cN
+    - label: PR
+    - label: Ki67
+    - label: Platinum
+    - label: RT
+  claim_id: PMC13833634.c58
+  context_id: ctx1
+- backed_by:
+  - e4
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Yes 0.94 (0.63 ~ 1.40) 0.749 0.77 (0.41 ~ 1.42) 0.399
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Endocrine therapy
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Breast cancer specific survival
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.399
+    hazard_ratio: 0.77
+    ci:
+      low: 0.41
+      high: 1.42
+      level: 95
+  notes: Full cohort Cox regression. Short follow-up.
+  comparison:
+    type: survival
+    comparator:
+      label: No endocrine therapy
+    adjusted_for:
+    - label: ER
+    - label: Age
+    - label: BMI
+    - label: cT
+    - label: cN
+    - label: PR
+    - label: Ki67
+    - label: Platinum
+    - label: RT
+  claim_id: PMC13833634.c59
+  context_id: ctx1
+- backed_by:
+  - e7
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: pCR 0.33 (0.15 ~ 0.75) 0.008 0.18 (0.04 ~ 0.78) 0.022
+  rests_on: both
+  subject:
+    kind: exposure
+    label: Pathologic complete response
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: disease free survival
+    id: EFO:0000409
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.008
+    hazard_ratio: 0.33
+    ci:
+      low: 0.15
+      high: 0.75
+      level: 95
+  notes: ER-low model. Value of response-guided postoperative care unknown.
+  comparison:
+    type: survival
+    comparator:
+      label: Residual invasive disease
+    adjusted_for:
+    - label: Age
+    - label: BMI
+    - label: cT
+    - label: cN
+    - label: PR
+    - label: Ki67
+  claim_id: PMC13833634.c60
+  context_id: ctx1
+- backed_by:
+  - e7
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: pCR 0.33 (0.15 ~ 0.75) 0.008 0.18 (0.04 ~ 0.78) 0.022
+  rests_on: both
+  subject:
+    kind: exposure
+    label: Pathologic complete response
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: Breast cancer specific survival
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.022
+    hazard_ratio: 0.18
+    ci:
+      low: 0.04
+      high: 0.78
+      level: 95
+  notes: ER-low model. Value of response-guided postoperative care unknown.
+  comparison:
+    type: survival
+    comparator:
+      label: Residual invasive disease
+    adjusted_for:
+    - label: Age
+    - label: BMI
+    - label: cT
+    - label: cN
+    - label: PR
+    - label: Ki67
+  claim_id: PMC13833634.c61
+  context_id: ctx1
+- backed_by:
+  - e7
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: 41-50y 0.96 (0.50 ~ 1.86) 0.908 1.37 (0.53 ~ 3.54) 0.517
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Age 41–50
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: disease free survival
+    id: EFO:0000409
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.908
+    hazard_ratio: 0.96
+    ci:
+      low: 0.5
+      high: 1.86
+      level: 95
+  notes: ER-low model. Value of response-guided postoperative care unknown.
+  comparison:
+    type: survival
+    comparator:
+      label: Age ≤40
+    adjusted_for:
+    - label: Response
+    - label: BMI
+    - label: cT
+    - label: cN
+    - label: PR
+    - label: Ki67
+  claim_id: PMC13833634.c62
+  context_id: ctx1
+- backed_by:
+  - e7
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: 41-50y 0.96 (0.50 ~ 1.86) 0.908 1.37 (0.53 ~ 3.54) 0.517
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Age 41–50
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Breast cancer specific survival
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.517
+    hazard_ratio: 1.37
+    ci:
+      low: 0.53
+      high: 3.54
+      level: 95
+  notes: ER-low model. Value of response-guided postoperative care unknown.
+  comparison:
+    type: survival
+    comparator:
+      label: Age ≤40
+    adjusted_for:
+    - label: Response
+    - label: BMI
+    - label: cT
+    - label: cN
+    - label: PR
+    - label: Ki67
+  claim_id: PMC13833634.c63
+  context_id: ctx1
+- backed_by:
+  - e7
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: '>50y 0.60 (0.31 ~ 1.20) 0.148 0.70 (0.26 ~ 1.92) 0.495'
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Age >50
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: disease free survival
+    id: EFO:0000409
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.148
+    hazard_ratio: 0.6
+    ci:
+      low: 0.31
+      high: 1.2
+      level: 95
+  notes: ER-low model. Value of response-guided postoperative care unknown.
+  comparison:
+    type: survival
+    comparator:
+      label: Age ≤40
+    adjusted_for:
+    - label: Response
+    - label: BMI
+    - label: cT
+    - label: cN
+    - label: PR
+    - label: Ki67
+  claim_id: PMC13833634.c64
+  context_id: ctx1
+- backed_by:
+  - e7
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: '>50y 0.60 (0.31 ~ 1.20) 0.148 0.70 (0.26 ~ 1.92) 0.495'
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Age >50
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Breast cancer specific survival
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.495
+    hazard_ratio: 0.7
+    ci:
+      low: 0.26
+      high: 1.92
+      level: 95
+  notes: ER-low model. Value of response-guided postoperative care unknown.
+  comparison:
+    type: survival
+    comparator:
+      label: Age ≤40
+    adjusted_for:
+    - label: Response
+    - label: BMI
+    - label: cT
+    - label: cN
+    - label: PR
+    - label: Ki67
+  claim_id: PMC13833634.c65
+  context_id: ctx1
+- backed_by:
+  - e7
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: ≥24kg/m² 0.69 (0.39 ~ 1.19) 0.182 0.88 (0.41 ~ 1.90) 0.753
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: BMI ≥24
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: disease free survival
+    id: EFO:0000409
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.182
+    hazard_ratio: 0.69
+    ci:
+      low: 0.39
+      high: 1.19
+      level: 95
+  notes: ER-low model. Value of response-guided postoperative care unknown.
+  comparison:
+    type: survival
+    comparator:
+      label: BMI <24 kg/m²
+    adjusted_for:
+    - label: Response
+    - label: Age
+    - label: cT
+    - label: cN
+    - label: PR
+    - label: Ki67
+  claim_id: PMC13833634.c66
+  context_id: ctx1
+- backed_by:
+  - e7
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: ≥24kg/m² 0.69 (0.39 ~ 1.19) 0.182 0.88 (0.41 ~ 1.90) 0.753
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: BMI ≥24
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Breast cancer specific survival
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.753
+    hazard_ratio: 0.88
+    ci:
+      low: 0.41
+      high: 1.9
+      level: 95
+  notes: ER-low model. Value of response-guided postoperative care unknown.
+  comparison:
+    type: survival
+    comparator:
+      label: BMI <24 kg/m²
+    adjusted_for:
+    - label: Response
+    - label: Age
+    - label: cT
+    - label: cN
+    - label: PR
+    - label: Ki67
+  claim_id: PMC13833634.c67
+  context_id: ctx1
+- backed_by:
+  - e7
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: 3-4 0.83 (0.41 ~ 1.69) 0.611 0.67 (0.22 ~ 2.02) 0.474
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: cT3–4
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: disease free survival
+    id: EFO:0000409
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.611
+    hazard_ratio: 0.83
+    ci:
+      low: 0.41
+      high: 1.69
+      level: 95
+  notes: ER-low model. Value of response-guided postoperative care unknown.
+  comparison:
+    type: survival
+    comparator:
+      label: cT1–2
+    adjusted_for:
+    - label: Response
+    - label: Age
+    - label: BMI
+    - label: cN
+    - label: PR
+    - label: Ki67
+  claim_id: PMC13833634.c68
+  context_id: ctx1
+- backed_by:
+  - e7
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: 3-4 0.83 (0.41 ~ 1.69) 0.611 0.67 (0.22 ~ 2.02) 0.474
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: cT3–4
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Breast cancer specific survival
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.474
+    hazard_ratio: 0.67
+    ci:
+      low: 0.22
+      high: 2.02
+      level: 95
+  notes: ER-low model. Value of response-guided postoperative care unknown.
+  comparison:
+    type: survival
+    comparator:
+      label: cT1–2
+    adjusted_for:
+    - label: Response
+    - label: Age
+    - label: BMI
+    - label: cN
+    - label: PR
+    - label: Ki67
+  claim_id: PMC13833634.c69
+  context_id: ctx1
+- backed_by:
+  - e7
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: 1-3 1.59 (0.87 ~ 2.90) 0.134 1.80 (0.75 ~ 4.32) 0.187
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: cN1–3
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: disease free survival
+    id: EFO:0000409
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.134
+    hazard_ratio: 1.59
+    ci:
+      low: 0.87
+      high: 2.9
+      level: 95
+  notes: ER-low model. Value of response-guided postoperative care unknown.
+  comparison:
+    type: survival
+    comparator:
+      label: cN0
+    adjusted_for:
+    - label: Response
+    - label: Age
+    - label: BMI
+    - label: cT
+    - label: PR
+    - label: Ki67
+  claim_id: PMC13833634.c70
+  context_id: ctx1
+- backed_by:
+  - e7
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: 1-3 1.59 (0.87 ~ 2.90) 0.134 1.80 (0.75 ~ 4.32) 0.187
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: cN1–3
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Breast cancer specific survival
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.187
+    hazard_ratio: 1.8
+    ci:
+      low: 0.75
+      high: 4.32
+      level: 95
+  notes: ER-low model. Value of response-guided postoperative care unknown.
+  comparison:
+    type: survival
+    comparator:
+      label: cN0
+    adjusted_for:
+    - label: Response
+    - label: Age
+    - label: BMI
+    - label: cT
+    - label: PR
+    - label: Ki67
+  claim_id: PMC13833634.c71
+  context_id: ctx1
+- backed_by:
+  - e7
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: positive 0.88 (0.51 ~ 1.51) 0.647 1.28 (0.58 ~ 2.83) 0.534
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: PR positive
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: disease free survival
+    id: EFO:0000409
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.647
+    hazard_ratio: 0.88
+    ci:
+      low: 0.51
+      high: 1.51
+      level: 95
+  notes: ER-low model. Value of response-guided postoperative care unknown.
+  comparison:
+    type: survival
+    comparator:
+      label: PR negative
+    adjusted_for:
+    - label: Response
+    - label: Age
+    - label: BMI
+    - label: cT
+    - label: cN
+    - label: Ki67
+  claim_id: PMC13833634.c72
+  context_id: ctx1
+- backed_by:
+  - e7
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: positive 0.88 (0.51 ~ 1.51) 0.647 1.28 (0.58 ~ 2.83) 0.534
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: PR positive
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Breast cancer specific survival
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.534
+    hazard_ratio: 1.28
+    ci:
+      low: 0.58
+      high: 2.83
+      level: 95
+  notes: ER-low model. Value of response-guided postoperative care unknown.
+  comparison:
+    type: survival
+    comparator:
+      label: PR negative
+    adjusted_for:
+    - label: Response
+    - label: Age
+    - label: BMI
+    - label: cT
+    - label: cN
+    - label: Ki67
+  claim_id: PMC13833634.c73
+  context_id: ctx1
+- backed_by:
+  - e7
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: ≥30% 0.90 (0.38 ~ 2.15) 0.816 2.70 (0.36 ~ 20.22) 0.334
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Ki67 ≥30%
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: disease free survival
+    id: EFO:0000409
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.816
+    hazard_ratio: 0.9
+    ci:
+      low: 0.38
+      high: 2.15
+      level: 95
+  notes: ER-low model. Value of response-guided postoperative care unknown.
+  comparison:
+    type: survival
+    comparator:
+      label: Ki67 <30%
+    adjusted_for:
+    - label: Response
+    - label: Age
+    - label: BMI
+    - label: cT
+    - label: cN
+    - label: PR
+  claim_id: PMC13833634.c74
+  context_id: ctx1
+- backed_by:
+  - e7
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: ≥30% 0.90 (0.38 ~ 2.15) 0.816 2.70 (0.36 ~ 20.22) 0.334
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Ki67 ≥30%
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Breast cancer specific survival
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.334
+    hazard_ratio: 2.7
+    ci:
+      low: 0.36
+      high: 20.22
+      level: 95
+  notes: ER-low model. Value of response-guided postoperative care unknown.
+  comparison:
+    type: survival
+    comparator:
+      label: Ki67 <30%
+    adjusted_for:
+    - label: Response
+    - label: Age
+    - label: BMI
+    - label: cT
+    - label: cN
+    - label: PR
+  claim_id: PMC13833634.c75
+  context_id: ctx1
+- backed_by:
+  - e8
+  locator:
+    section: Discussion
+    quote: To evaluate the potential impact of this treatment heterogeneity, we performed sensitivity analyses after excluding
+      these 89 patients received immunotherapy in combination with neoadjuvant chemotherapy. The results remained consistent
+      with those of the primary analyses, suggesting that the main findings were not materially affected by the inclusion
+      of patients receiving neoadjuvant immunotherapy.
+  rests_on: text
+  subject:
+    kind: measured_outcome
+    label: Qualitative stability of primary analyses
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Cohort excluding immunotherapy recipients
+  direction: present
+  significance: not_tested
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  notes: No revised estimates reported. Final subset size not stated.
+  claim_id: PMC13833634.c76
+  context_id: ctx1

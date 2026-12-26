@@ -1,0 +1,1044 @@
+schema_version: '0.4'
+paper_id: PMC13788382
+claims:
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Figure 2
+    quote: 'Among the 93 patients eligible for TTMR analysis, the median TTMR was 4.57 months (95% CI: 3.73-5.60) (Fig.'
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Time to maximal response
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Patients with measurable shrinkage
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    median_months: 4.57
+    ci:
+      low: 3.73
+      high: 5.6
+      level: 95
+  notes: Time to RECIST nadir. Figure is a swimmer plot despite the curve description. Excludes primary progression, lack
+    of shrinkage or evaluable targets, and insufficient imaging.
+  claim_id: PMC13788382.c01
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    quote: 'When stratified by treatment line, no statistically significant difference in TTMR was observed between patients
+      treated in the first or second line (n = 32) and those treated in the third line or later (n = 61) (median 4.37 months
+      [95% CI: 2.80-6.07] vs. 4.60 months [95% CI: 3.27-6.20]; log-rank p = 0.548).'
+  rests_on: text
+  subject:
+    kind: exposure
+    label: First or second line
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Time to maximal response
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.548
+    median_months: 4.37
+    ci:
+      low: 2.8
+      high: 6.07
+      level: 95
+    reference_months: 4.6
+    reference_ci_low: 3.27
+    reference_ci_high: 6.2
+  notes: Log-rank. Reference interval also 95%.
+  comparison:
+    type: survival
+    comparator:
+      label: Third or later
+  claim_id: PMC13788382.c02
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    quote: 'Similarly, no significant difference in TTMR was observed between patients with hormone receptor-positive and
+      hormone receptor-negative disease (median 4.60 months [95% CI: 3.27-6.77] vs. 4.57 months [95% CI: 3.27-6.07]; log-rank
+      p = 0.805), and between HER2 (2+, ISH+) vs.'
+  rests_on: text
+  subject:
+    kind: exposure
+    label: HR positive
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Time to maximal response
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.805
+    median_months: 4.6
+    ci:
+      low: 3.27
+      high: 6.77
+      level: 95
+    reference_months: 4.57
+    reference_ci_low: 3.27
+    reference_ci_high: 6.07
+  notes: Log-rank. Reference interval also 95%.
+  comparison:
+    type: survival
+    comparator:
+      label: HR negative
+  claim_id: PMC13788382.c03
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    quote: '4.57 months [95% CI: 3.27-6.07]; log-rank p = 0.805), and between HER2 (2+, ISH+) vs. HER2 (3+) disease (median
+      4.20 [95% CI: 2.57-7.50] vs. 4.58 [95% CI: 3.27-5.60]; p = 0.906).'
+  rests_on: text
+  subject:
+    kind: exposure
+    label: IHC 2+ ISH positive
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Time to maximal response
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.906
+    median_months: 4.2
+    ci:
+      low: 2.57
+      high: 7.5
+      level: 95
+    reference_months: 4.58
+    reference_ci_low: 3.27
+    reference_ci_high: 5.6
+  notes: Log-rank. Reference interval also 95%.
+  comparison:
+    type: survival
+    comparator:
+      label: IHC 3+
+  claim_id: PMC13788382.c04
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    quote: 'The median interval between consecutive restaging CT scans was 13.8 weeks (IQR: 10.1-20.0 weeks; range: 1.0-58.1
+      weeks), corresponding to approximately every 3-4 cycles of T-DXd.Fig.'
+  rests_on: text
+  subject:
+    kind: measured_outcome
+    label: Restaging CT interval
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Patients with measurable shrinkage
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    median_weeks: 13.8
+    q1: 10.1
+    q3: 20
+    minimum: 1
+    maximum: 58.1
+  notes: Variable intervals limit TTMR precision.
+  claim_id: PMC13788382.c05
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    quote: 'Among the 93 patients included in the TTMR analysis, the best overall response distribution was as follows: complete
+      response (CR) in 8 patients (8.6%), partial response (PR) in 69 patients (74.2%), and stable disease with tumor shrinkage
+      (SD) in 16 patients (17.2%). The objective response rate (ORR; CR + PR) was 82.8% (77/93).'
+  rests_on: text
+  subject:
+    kind: measured_outcome
+    label: Objective response
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Patients with measurable shrinkage
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    numerator: 77
+    denominator: 93
+    percent: 82.8
+    complete: 8
+    partial: 69
+    stable: 16
+    progressive: 0
+    not_assessable: 0
+  notes: Stable disease requires some shrinkage only for the selected analysis. Flow groups imaging and lesion exclusions
+    differently.
+  claim_id: PMC13788382.c06
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    quote: 'In the full cohort of 125 patients, the BOR distribution was as follows: CR in 8 patients (6.4%), PR in 69 patients
+      (55.2%), SD in 32 patients (25.6%, including patients without tumor shrinkage), PD in 8 patients (6.4%), and not assessable
+      in 8 patients (6.4%), yielding an ORR of 61.6% (77/125).'
+  rests_on: text
+  subject:
+    kind: measured_outcome
+    label: Objective response
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: All identified patients
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    numerator: 77
+    denominator: 125
+    percent: 61.6
+    complete: 8
+    partial: 69
+    stable: 32
+    progressive: 8
+    not_assessable: 8
+  notes: Stable disease requires some shrinkage only for the selected analysis. Flow groups imaging and lesion exclusions
+    differently.
+  claim_id: PMC13788382.c07
+  context_id: ctx2
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    quote: Of the 8 CR patients, 3 (37.5%) experienced an initial PR that subsequently deepened to CR, while 5 (62.5%) achieved
+      CR without a preceding PR.
+  rests_on: text
+  subject:
+    kind: measured_outcome
+    label: Partial response before complete response
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Complete responders
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    numerator: 3
+    denominator: 8
+    percent: 37.5
+    direct: 5
+  claim_id: PMC13788382.c08
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    quote: 'The median TTMR of the PR→CR patients was 6.1 months (95% CI: 4.7-10.9 months), compared with 2.7 months (95%
+      CI: 1.4-8.0 months) in the direct-CR patients.'
+  rests_on: text
+  subject:
+    kind: measured_outcome
+    label: Time to maximal response
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Partial then complete response
+  direction: increase
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    median_months: 6.1
+    ci:
+      low: 4.7
+      high: 10.9
+      level: 95
+    reference_months: 2.7
+    reference_low: 1.4
+    reference_high: 8
+  notes: Three versus five cases. Both intervals 95%.
+  comparison:
+    type: two_group
+    comparator:
+      label: Direct complete response
+  claim_id: PMC13788382.c09
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    quote: All direct-CR patients had HER2 (3+) disease, compared with 67% of PR→CR patients.
+  rests_on: text
+  subject:
+    kind: measured_outcome
+    label: HER2 IHC 3+
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Partial then complete response
+  direction: decrease
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    percent: 67
+  notes: All direct responders were 3+. Biological basis uncertain.
+  comparison:
+    type: two_group
+    comparator:
+      label: Direct complete response
+  claim_id: PMC13788382.c10
+  context_id: ctx1
+- backed_by:
+  - e4
+  locator:
+    section: Results
+    figure_or_table: Figure 3A
+    quote: 'Among the 93 patients in the primary analysis population, the median TTF was 18.2 months (95% CI: 10.7-21.8) (Fig.
+      3A).'
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Time to treatment failure
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Patients with measurable shrinkage
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    median_months: 18.2
+    ci:
+      low: 10.7
+      high: 21.8
+      level: 95
+  notes: Any discontinuation, including toxicity.
+  claim_id: PMC13788382.c11
+  context_id: ctx1
+- backed_by:
+  - e4
+  locator:
+    section: Results
+    quote: 'When patients were stratified by median TTMR (4.57 months), those with longer TTMR (≥4.57 months; n = 46) had
+      a significantly longer TTF compared with those with shorter TTMR (<4.57 months; n = 47) (median 25.6 months [95% CI:
+      19.1-62.1] vs. 8.4 months [95% CI: 6.4-11.7]; log-rank p < 0.0001) (figure not shown).'
+  rests_on: text
+  subject:
+    kind: exposure
+    label: TTMR ≥4.57 months
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: Time to treatment failure
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value:
+      value: 0.0001
+      relation: below
+    median_months: 25.6
+    ci:
+      low: 19.1
+      high: 62.1
+      level: 95
+    reference_months: 8.4
+    reference_low: 6.4
+    reference_high: 11.7
+    n: 46
+    reference_n: 47
+  notes: From initiation. Immortal time bias. Log-rank. Both intervals 95%.
+  comparison:
+    type: survival
+    comparator:
+      label: TTMR <4.57 months
+  claim_id: PMC13788382.c12
+  context_id: ctx1
+- backed_by:
+  - e5
+  locator:
+    section: Results
+    quote: 'Among the 85 patients who remained on treatment at 4.5 months, the short TTMR group (n = 37) had a median TTF
+      from the landmark of 6.1 months (95% CI: 3.1-15.3), compared with 21.1 months (95% CI: 12.7-57.6) in the long TTMR group
+      (n = 48; log-rank p = 0.0023) (figure not shown).Fig.'
+  rests_on: text
+  subject:
+    kind: exposure
+    label: Long TTMR at landmark analysis
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: Time to treatment failure
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.0023
+    median_months: 21.1
+    ci:
+      low: 12.7
+      high: 57.6
+      level: 95
+    reference_months: 6.1
+    reference_low: 3.1
+    reference_high: 15.3
+    n: 48
+    reference_n: 37
+  notes: From 4.5 months. Group sizes differ from initial split. Classification still uses future information, underlying
+    biological determinants unclear. Log-rank. Both intervals 95%.
+  comparison:
+    type: survival
+    comparator:
+      label: Short TTMR at landmark analysis
+  claim_id: PMC13788382.c13
+  context_id: ctx1
+- backed_by:
+  - e4
+  locator:
+    section: Results
+    figure_or_table: Figure 3B
+    quote: 'Among all 93 patients, the reasons for T-DXd discontinuation were as follows: PD, n = 39 (42%); interstitial lung
+      disease (ILD), n = 10 (11%); adverse events other than ILD (AE), n = 6 (6%); other reasons, n = 13 (14%) and ongoing
+      treatment/censored, n = 25 (27%).'
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Discontinuation for progression
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Patients with measurable shrinkage
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    numerator: 39
+    denominator: 93
+    percent: 42
+    interstitial_lung_disease: 10
+    other_adverse_events: 6
+    other_reasons: 13
+    ongoing_or_censored: 25
+  notes: Counts from text. Bars appear ordered by TTMR despite legend. Adverse events not comprehensively collected.
+  claim_id: PMC13788382.c14
+  context_id: ctx1
+- backed_by:
+  - e4
+  locator:
+    section: Results
+    quote: When stratified by TTMR group, PD was the most frequent reason for discontinuation in the short TTMR group (n =
+      25, 53%) compared with the long TTMR group (n = 14, 30%), consistent with the inferior TTF observed in short TTMR patients.
+  rests_on: text
+  subject:
+    kind: measured_outcome
+    label: Discontinuation for progression
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Long TTMR
+  direction: decrease
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    n: 14
+    percent: 30
+    reference_n: 25
+    reference_percent: 53
+  notes: Descriptive, guarantee time bias.
+  comparison:
+    type: two_group
+    comparator:
+      label: Short TTMR
+  claim_id: PMC13788382.c15
+  context_id: ctx1
+- backed_by:
+  - e4
+  locator:
+    section: Results
+    quote: Conversely, a greater proportion of long TTMR patients remained on treatment or were censored (n = 19, 41% vs.
+      n = 6, 13%).
+  rests_on: text
+  subject:
+    kind: measured_outcome
+    label: Ongoing or censored treatment
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Long TTMR
+  direction: increase
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    n: 19
+    percent: 41
+    reference_n: 6
+    reference_percent: 13
+  notes: Descriptive, guarantee time bias.
+  comparison:
+    type: two_group
+    comparator:
+      label: Short TTMR
+  claim_id: PMC13788382.c16
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Figure 4A
+    quote: (A) Overall tumor shrinkage trajectory in the primary analysis population (n = 93).
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Variable shrinkage and subsequent regrowth
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Patients with measurable shrinkage
+  direction: present
+  significance: not_tested
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  notes: Some trajectories rebound. Month scale extends beyond study period, no durations inferred.
+  claim_id: PMC13788382.c17
+  context_id: ctx1
+- backed_by:
+  - e6
+  locator:
+    section: Results
+    figure_or_table: Figure 4B
+    quote: 'Among the 56 patients with at least one imaging assessment at or after 18 weeks (±1 week) from T-DXd initiation,
+      the median maximum change in tumor burden from the 18-week assessment onwards was −2.7% (range: −93.8% to +88.2%; IQR:
+      −17.2% to +15.8%) (Fig. 4B), indicating that, beyond 18 weeks, most patients experienced either stable tumor burden
+      or only modest additional shrinkage, though some patients continued to show meaningful tumor reduction.Fig.'
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Maximum tumor change from 18 weeks
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Imaged at or beyond 18 weeks ±1 week
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    median_percent: -2.7
+    q1: -17.2
+    q3: 15.8
+    minimum: -93.8
+    maximum: 88.2
+  notes: Variable changes. Time axis inconsistent with calendar span. Impact of switching to maintenance unknown.
+  claim_id: PMC13788382.c18
+  context_id: ctx1
+- backed_by:
+  - e7
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Age (per 1 year) 1.002 0.986-1.018 0.833
+  rests_on: both
+  subject:
+    kind: exposure
+    label: Age per year
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Time to maximal response
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.833
+    hazard_ratio: 1.002
+    ci:
+      low: 0.986
+      high: 1.018
+      level: 95
+  notes: Exploratory Cox model. Wald test.
+  comparison:
+    type: survival
+    comparator:
+      label: One year younger
+  claim_id: PMC13788382.c19
+  context_id: ctx1
+- backed_by:
+  - e7
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Treatment line (1st-2nd vs. 3rd+) 0.936 0.749-1.159 0.551
+  rests_on: both
+  subject:
+    kind: exposure
+    label: First or second line
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Time to maximal response
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.551
+    hazard_ratio: 0.936
+    ci:
+      low: 0.749
+      high: 1.159
+      level: 95
+  notes: Exploratory Cox model. Wald test.
+  comparison:
+    type: survival
+    comparator:
+      label: Third or later
+  claim_id: PMC13788382.c20
+  context_id: ctx1
+- backed_by:
+  - e7
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: HR status (positive vs. negative) 1.027 0.828-1.266 0.807
+  rests_on: both
+  subject:
+    kind: exposure
+    label: HR positive
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Time to maximal response
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.807
+    hazard_ratio: 1.027
+    ci:
+      low: 0.828
+      high: 1.266
+      level: 95
+  notes: Exploratory Cox model. Wald test.
+  comparison:
+    type: survival
+    comparator:
+      label: HR negative
+  claim_id: PMC13788382.c21
+  context_id: ctx1
+- backed_by:
+  - e7
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: HER2 status (2+, ISH + vs. 3+) 0.970 0.584-1.611 0.907
+  rests_on: both
+  subject:
+    kind: exposure
+    label: IHC 2+ ISH positive
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Time to maximal response
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.907
+    hazard_ratio: 0.97
+    ci:
+      low: 0.584
+      high: 1.611
+      level: 95
+  notes: Exploratory Cox model. Wald test.
+  comparison:
+    type: survival
+    comparator:
+      label: IHC 3+
+  claim_id: PMC13788382.c22
+  context_id: ctx1
+- backed_by:
+  - e7
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: CNS metastasis (yes vs. no) 1.028 0.802-1.341 0.833
+  rests_on: both
+  subject:
+    kind: exposure
+    label: CNS metastasis
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Time to maximal response
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.833
+    hazard_ratio: 1.028
+    ci:
+      low: 0.802
+      high: 1.341
+      level: 95
+  notes: Exploratory Cox model. Wald test.
+  comparison:
+    type: survival
+    comparator:
+      label: None
+  claim_id: PMC13788382.c23
+  context_id: ctx1
+- backed_by:
+  - e7
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Liver metastasis (yes vs. no) 1.094 0.874-1.383 0.439
+  rests_on: both
+  subject:
+    kind: exposure
+    label: Liver metastasis
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Time to maximal response
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.439
+    hazard_ratio: 1.094
+    ci:
+      low: 0.874
+      high: 1.383
+      level: 95
+  notes: Exploratory Cox model. Wald test.
+  comparison:
+    type: survival
+    comparator:
+      label: None
+  claim_id: PMC13788382.c24
+  context_id: ctx1
+- backed_by:
+  - e7
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Bone metastasis (yes vs. no) 0.805 0.649-1.007 0.054
+  rests_on: both
+  subject:
+    kind: exposure
+    label: Bone metastasis
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Time to maximal response
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.054
+    hazard_ratio: 0.805
+    ci:
+      low: 0.649
+      high: 1.007
+      level: 95
+  notes: Exploratory Cox model. Text suggests shorter time but interval spans one and event coding is unclear.
+  comparison:
+    type: survival
+    comparator:
+      label: None
+  claim_id: PMC13788382.c25
+  context_id: ctx1
+- backed_by:
+  - e7
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Lung metastasis (yes vs. no) 1.125 0.914-1.397 0.273
+  rests_on: both
+  subject:
+    kind: exposure
+    label: Lung metastasis
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Time to maximal response
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.273
+    hazard_ratio: 1.125
+    ci:
+      low: 0.914
+      high: 1.397
+      level: 95
+  notes: Exploratory Cox model. Wald test.
+  comparison:
+    type: survival
+    comparator:
+      label: None
+  claim_id: PMC13788382.c26
+  context_id: ctx1
+- backed_by:
+  - e7
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Disease status (de novo Stage IV vs. recurrent) 0.970 0.786-1.192 0.773
+  rests_on: both
+  subject:
+    kind: exposure
+    label: De novo stage IV
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Time to maximal response
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.773
+    hazard_ratio: 0.97
+    ci:
+      low: 0.786
+      high: 1.192
+      level: 95
+  notes: Exploratory Cox model. Wald test.
+  comparison:
+    type: survival
+    comparator:
+      label: Recurrent
+  claim_id: PMC13788382.c27
+  context_id: ctx1
+- backed_by:
+  - e7
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Hormone-receptor status (positive vs. negative) 1.036 0.833-1.279 0.749
+  rests_on: both
+  subject:
+    kind: exposure
+    label: HR positive
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Time to maximal response
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.749
+    hazard_ratio: 1.036
+    ci:
+      low: 0.833
+      high: 1.279
+      level: 95
+  notes: Exploratory Cox model. Wald test.
+  comparison:
+    type: survival
+    comparator:
+      label: HR negative
+    adjusted_for:
+    - label: Treatment line
+    - label: Disease status
+  claim_id: PMC13788382.c28
+  context_id: ctx1
+- backed_by:
+  - e7
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Treatment line (1st-2nd vs. 3rd+) 0.940 0.744-1.177 0.594
+  rests_on: both
+  subject:
+    kind: exposure
+    label: First or second line
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Time to maximal response
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.594
+    hazard_ratio: 0.94
+    ci:
+      low: 0.744
+      high: 1.177
+      level: 95
+  notes: Exploratory Cox model. Wald test.
+  comparison:
+    type: survival
+    comparator:
+      label: Third or later
+    adjusted_for:
+    - label: HR status
+    - label: Disease status
+  claim_id: PMC13788382.c29
+  context_id: ctx1
+- backed_by:
+  - e7
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Disease status (de novo Stage IV vs. recurrent) 0.988 0.793-1.227 0.916
+  rests_on: both
+  subject:
+    kind: exposure
+    label: De novo stage IV
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Time to maximal response
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.916
+    hazard_ratio: 0.988
+    ci:
+      low: 0.793
+      high: 1.227
+      level: 95
+  notes: Exploratory Cox model. Wald test.
+  comparison:
+    type: survival
+    comparator:
+      label: Recurrent
+    adjusted_for:
+    - label: HR status
+    - label: Treatment line
+  claim_id: PMC13788382.c30
+  context_id: ctx1
+discrepancies:
+- discrepancy_id: PMC13788382.d01
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+      figure_or_table: Figure 2
+    quote: 2Swimmer plot for time to maximal response (TTMR) Kaplan-Meier curve for time to maximal response (TTMR) in the
+      primary analysis population (n = 93).
+  - read_from_figure: true
+    quote: The chart shows individual horizontal duration bars by response and a median line, not a Kaplan–Meier step curve.
+    locator:
+      section: Results
+      figure_or_table: Figure 2
+  claim_ids:
+  - PMC13788382.c01
+- discrepancy_id: PMC13788382.d02
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+      figure_or_table: Figure 3B
+    quote: (B) Each horizontal bar represents one patient (n = 93), sorted in descending order of TTF.
+  - read_from_figure: true
+    quote: Red TTMR markers progress from left to right, while lengths to treatment failure are not descending.
+    locator:
+      section: Results
+      figure_or_table: Figure 3B
+  claim_ids:
+  - PMC13788382.c14
+- discrepancy_id: PMC13788382.d03
+  kind: within_paper
+  statements:
+  - locator:
+      section: Methods
+    quote: The study period covered T-DXd treatment initiated between 2020 and 2025. Data collection was completed in 2025,
+      and statistical analyses were performed in early 2026.
+  - read_from_figure: true
+    quote: Trajectories extend past 144 on an axis labeled in months, beyond the 2020–2025 observation window.
+    locator:
+      section: Results
+      figure_or_table: Figure 4A
+  claim_ids:
+  - PMC13788382.c17
+- discrepancy_id: PMC13788382.d04
+  kind: within_paper
+  statements:
+  - locator:
+      section: Methods
+    quote: The study period covered T-DXd treatment initiated between 2020 and 2025. Data collection was completed in 2025,
+      and statistical analyses were performed in early 2026.
+  - read_from_figure: true
+    quote: Trajectories extend past 144 on an axis labeled in months, beyond the 2020–2025 observation window.
+    locator:
+      section: Results
+      figure_or_table: Figure 4B
+  claim_ids:
+  - PMC13788382.c18

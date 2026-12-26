@@ -1,0 +1,2056 @@
+schema_version: '0.4'
+paper_id: PMC13855761
+claims:
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Recurrent (relapsed) disease 117 (40.9%) - Relapse during adjuvant ET 81/117 (69.4%) - Relapse after completing
+      adjuvant ET 36/117 (30.6%)
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Relapse on adjuvant endocrine therapy
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Recurrent disease
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    numerator: 81
+    denominator: 117
+    percent: 69.4
+    after_completion: 36
+  notes: Percentages as printed, differ slightly from count fractions.
+  claim_id: PMC13855761.c01
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Endocrine-sensitive 172 60% Endocrine-resistant 114 40% secondary resistance 85 29.8% primary resistance 29 10.2%
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Endocrine resistance
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Selected cohort
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    numerator: 114
+    denominator: 286
+    percent: 40
+    primary: 29
+    secondary: 85
+  claim_id: PMC13855761.c02
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Visceral metastases 174 60.8% Bone-only metastases 93 32.5% Non-visceral/non-bone 19 6.6% Liver involvement 68
+      23.8%
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Visceral involvement
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Selected cohort
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    numerator: 174
+    denominator: 286
+    percent: 60.8
+    liver: 68
+    bone_only: 93
+    other: 19
+  claim_id: PMC13855761.c03
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    quote: The median delay between metastatic diagnosis and CDKi initiation was 3 months. CDKi was administered predominantly
+      as first-line therapy (68.5%, n = 196), second-line in 28.7% (n = 82), and third-line in 2.8% (n = 8). Ribociclib was
+      prescribed to 77.6% of patients (n = 222) and palbociclib to 22.4% (n = 64). The endocrine partner was a non-steroidal
+      aromatase inhibitor (NSAI) in 61.5% (n = 176), fulvestrant in 15.7% (n = 45), a steroidal aromatase inhibitor (SAI)
+      in 17.8% (n = 51), and tamoxifen in 4.9% (n = 14). Before CDKi initiation, 71.7% of patients had received no prior line
+      of ET, 25.1% one line, and 3.2% two lines. Local treatment of metastases was performed in 19.2% (n = 55).
+  rests_on: text
+  subject:
+    kind: measured_outcome
+    label: First-line CDK4/6 inhibitor use
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Selected cohort
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    numerator: 196
+    denominator: 286
+    percent: 68.5
+    second: 82
+    third: 8
+    median_delay_months: 3
+    ribociclib: 222
+    palbociclib: 64
+    nonsteroidal_ai: 176
+    fulvestrant: 45
+    steroidal_ai: 51
+    tamoxifen: 14
+    local_therapy: 55
+    no_prior_endocrine_line_percent: 71.7
+  claim_id: PMC13855761.c04
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    quote: From a healthcare access perspective in Tunisia, treatment was fully covered by the National Health Insurance Fund
+      (CNAM) in 77.3% of patients (n = 221); an indigent care program enabled access in 17.1% (n = 49); 5.6% (n = 16) required
+      a combination/transition of both pathways.
+  rests_on: text
+  subject:
+    kind: measured_outcome
+    label: Combined or transitional funding
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Selected cohort
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    numerator: 16
+    denominator: 286
+    percent: 5.6
+    cnam_only: 221
+    assistance_only: 49
+  claim_id: PMC13855761.c05
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    quote: 'Temporary treatment interruptions ≤ 3 months occurred in 76.9% of cases, versus > 3 months in 23.1%. Interruption
+      duration was significantly associated with the access pathway: interruptions > 3 months were more frequent among patients
+      on the access program, whereas shorter interruptions (≤ 3 months) predominated among CNAM-insured patients (p < 0.001).
+      These interruptions were mainly attributable to delays in obtaining CDKi, whether through insurance procedures or drug-supply
+      delays within the indigent access program.'
+  rests_on: text
+  subject:
+    kind: measured_outcome
+    label: Treatment interruption exceeding three months
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Assistance program
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    overall_long_percent: 23.1
+    overall_short_percent: 76.9
+  notes: Access pathway test. No group denominators for interruptions. Delays attributed mainly to procurement and reimbursement.
+  comparison:
+    type: two_group
+    comparator:
+      label: National insurance (CNAM)
+  claim_id: PMC13855761.c06
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    quote: Neutropenia was the leading biological adverse event; grade 3 neutropenia occurred in 46.2% of patients (n = 132),
+      and febrile neutropenia (complicated G3) in 2.4% (n = 7).
+  rests_on: text
+  subject:
+    kind: measured_outcome
+    label: Grade 3 neutropenia
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Selected cohort
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    numerator: 132
+    denominator: 286
+    percent: 46.2
+    febrile_count: 7
+  claim_id: PMC13855761.c07
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    quote: Anemia was documented in 54 patients (G1, n = 35; G2, n = 14; G3, n = 4; G4, n = 1).
+  rests_on: text
+  subject:
+    kind: measured_outcome
+    label: anemia
+    id: MP:0001577
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Selected cohort
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    numerator: 54
+    denominator: 286
+    g1: 35
+    g2: 14
+    g3: 4
+    g4: 1
+  claim_id: PMC13855761.c08
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    quote: Thrombocytopenia occurred in 13 patients (G1, n = 5; G2, n = 6; G3, n = 2).
+  rests_on: text
+  subject:
+    kind: measured_outcome
+    label: thrombocytopenia
+    id: MP:0003179
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Selected cohort
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    numerator: 13
+    denominator: 286
+    g1: 5
+    g2: 6
+    g3: 2
+  claim_id: PMC13855761.c09
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    quote: Hepatotoxicity (cytolysis/cholestasis) occurred in 27 patients (G1, n = 5; G2, n = 7; G3, n = 11; G4, n = 4).
+  rests_on: text
+  subject:
+    kind: measured_outcome
+    label: Hepatotoxicity
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Selected cohort
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    numerator: 27
+    denominator: 286
+    g1: 5
+    g2: 7
+    g3: 11
+    g4: 4
+  claim_id: PMC13855761.c10
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    quote: Cutaneous toxicity occurred in 35 patients (G1, n = 13; G2, n = 15; G3, n = 7).
+  rests_on: text
+  subject:
+    kind: measured_outcome
+    label: Cutaneous toxicity
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Selected cohort
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    numerator: 35
+    denominator: 286
+    g1: 13
+    g2: 15
+    g3: 7
+  claim_id: PMC13855761.c11
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    quote: Cardiotoxicity with QT prolongation occurred in 4 patients (G1, n = 1; G2, n = 1; G3, n = 2).
+  rests_on: text
+  subject:
+    kind: measured_outcome
+    label: QT prolongation with cardiotoxicity
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Selected cohort
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    numerator: 4
+    denominator: 286
+    g1: 1
+    g2: 1
+    g3: 2
+  claim_id: PMC13855761.c12
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    quote: Dose reduction was required in 23.1% of patients (n = 66).
+  rests_on: text
+  subject:
+    kind: measured_outcome
+    label: Dose reduction
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Selected cohort
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    numerator: 66
+    denominator: 286
+    percent: 23.1
+  claim_id: PMC13855761.c13
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    quote: An intra-class CDKi switch was performed in 3 patients.
+  rests_on: text
+  subject:
+    kind: measured_outcome
+    label: Switch within drug class
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Selected cohort
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    numerator: 3
+    denominator: 286
+  claim_id: PMC13855761.c14
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    quote: Grade 4 neutropenia occurred in only 7 of 286 patients (2.4%).Given this very small number of events, no meaningful
+      correlation with OS could be assessed for this subgroup.
+  rests_on: text
+  subject:
+    kind: measured_outcome
+    label: Grade 4 neutropenia
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Selected cohort
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    numerator: 7
+    denominator: 286
+    percent: 2.4
+  notes: No OS test for grade 4. Relationship to seven febrile cases labeled complicated grade 3 unclear.
+  claim_id: PMC13855761.c15
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    quote: 'The first RECIST evaluation was available for 278 patients: stable disease (SD) in 47.2% (n = 135), partial response
+      (PR) in 34.3% (n = 98), complete response (CR) in 2.4% (n = 7), and early progression in 13.3% (n = 38). The RECIST
+      evaluation was not specified for the remaining 8 patients (2.8%).The mean number of CDKi cycles administered was 15.'
+  rests_on: text
+  subject:
+    kind: measured_outcome
+    label: First RECIST assessment
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Selected cohort
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    assessed: 278
+    stable: 135
+    stable_percent: 47.2
+    partial: 98
+    partial_percent: 34.3
+    complete: 7
+    complete_percent: 2.4
+    progressive: 38
+    progressive_percent: 13.3
+    unspecified: 8
+  notes: Percentages use all 286 despite 278 with specified outcomes. No derived response rate.
+  claim_id: PMC13855761.c16
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    quote: The RECIST evaluation was not specified for the remaining 8 patients (2.8%).The mean number of CDKi cycles administered
+      was 15. By end of follow-up, permanent CDKi discontinuation was recorded in 60% of patients.
+  rests_on: text
+  subject:
+    kind: measured_outcome
+    label: Permanent discontinuation
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Selected cohort
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    percent: 60
+    mean_cycles: 15
+  claim_id: PMC13855761.c17
+  context_id: ctx1
+- backed_by:
+  - e4
+  locator:
+    section: Results
+    quote: Overall mortality was 30.8% (n = 88), with 69.2% (n = 198) of patients alive at analysis.
+  rests_on: text
+  subject:
+    kind: measured_outcome
+    label: Death by analysis
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Selected cohort
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    numerator: 88
+    denominator: 286
+    percent: 30.8
+  notes: Limited maturity.
+  claim_id: PMC13855761.c18
+  context_id: ctx1
+- backed_by:
+  - e4
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: Kaplan-Meier analysis estimated a mean OS of 45.48 months (95% CI, 40.71-50.26; SE = 2.44) and a median OS of 35.00
+      months (95% CI, 27.61-42.39; SE = 3.77) (Figure 1).
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Selected cohort
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    median_months: 35
+    ci:
+      low: 27.61
+      high: 42.39
+      level: 95
+    median_se: 3.77
+    mean_months: 45.48
+    mean_lower: 40.71
+    mean_upper: 50.26
+    mean_se: 2.44
+  notes: KM from initiation. Interval for median. Cohort selection may inflate survival.
+  claim_id: PMC13855761.c19
+  context_id: ctx1
+- backed_by:
+  - e5
+  locator:
+    section: Results
+    figure_or_table: Figure 4
+    quote: The mean PFS for the overall cohort was 28.98 months (95% CI, 25.69-32.27; SE = 1.68), with a median PFS of 25.00
+      months (95% CI, 21.74-28.26; SE = 1.66) (Figure 4).
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: progression free survival
+    id: EFO:0004920
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Selected cohort
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    median_months: 25
+    ci:
+      low: 21.74
+      high: 28.26
+      level: 95
+    median_se: 1.66
+    mean_months: 28.98
+    mean_lower: 25.69
+    mean_upper: 32.27
+    mean_se: 1.68
+  notes: KM from initiation. Interval for median. Cohort selection may inflate survival.
+  claim_id: PMC13855761.c20
+  context_id: ctx1
+- backed_by:
+  - e7
+  locator:
+    section: Results
+    quote: Mean OS was 28.22 months in patients with primary endocrine resistance versus 39.81 months in those with secondary
+      resistance, without reaching statistical significance (p = 0.162).
+  rests_on: text
+  subject:
+    kind: exposure
+    label: Primary endocrine resistance
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.162
+    mean_months: 28.22
+    reference_months: 39.81
+  notes: Mean comparison. Figure 3 gives separate Cox p=.174 with HR below one despite shorter mean.
+  comparison:
+    type: survival
+    comparator:
+      label: Secondary endocrine resistance
+  claim_id: PMC13855761.c21
+  context_id: ctx1
+- backed_by:
+  - e4
+  locator:
+    section: Results
+    figure_or_table: Figure 2
+    quote: 'In univariate Cox regression, treatment line was the only factor significantly associated with OS: each additional
+      line of CDKi therapy was associated with a 63% increase in the risk of death (HR = 1.63, 95% CI 1.12-2.38, p = 0.011),
+      consistent with the Kaplan-Meier comparison across treatment lines (Figure 2).'
+  rests_on: both
+  subject:
+    kind: exposure
+    label: Per later treatment line
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.011
+    hazard_ratio: 1.63
+    ci:
+      low: 1.12
+      high: 2.38
+      level: 95
+  notes: Cox per line. Figure 2 stratifies by line, third line only eight patients.
+  comparison:
+    type: survival
+    comparator:
+      label: One line earlier
+  claim_id: PMC13855761.c22
+  context_id: ctx1
+- backed_by:
+  - e4
+  locator:
+    section: Results
+    figure_or_table: Figure 3
+    quote: Grade 3 neutropenia showed a non-significant trend toward improved OS (HR = 0.68, 95% CI 0.44-1.05, p = 0.079).
+  rests_on: both
+  subject:
+    kind: exposure
+    label: Grade 3 neutropenia
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.079
+    hazard_ratio: 0.68
+    ci:
+      low: 0.44
+      high: 1.05
+      level: 95
+  notes: Univariate Cox.
+  comparison:
+    type: survival
+    comparator:
+      label: No grade 3 neutropenia
+  claim_id: PMC13855761.c23
+  context_id: ctx1
+- backed_by:
+  - e4
+  locator:
+    section: Results
+    figure_or_table: Figure 3
+    quote: No other factor reached statistical significance for OS in univariate analysis, including liver metastases (HR
+      = 1.35, 95% CI 0.84-2.16, p = 0.215), high metastatic Ki-67 expression (HR = 1.79, 95% CI 0.74-4.35, p = 0.200), de
+      novo versus recurrent presentation (HR = 0.76, 95% CI 0.50-1.17, p = 0.216), metastatic pattern (visceral vs.
+  rests_on: both
+  subject:
+    kind: exposure
+    label: De novo metastases
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.216
+    hazard_ratio: 0.76
+    ci:
+      low: 0.5
+      high: 1.17
+      level: 95
+  notes: Univariate Cox.
+  comparison:
+    type: survival
+    comparator:
+      label: Recurrent disease
+  claim_id: PMC13855761.c24
+  context_id: ctx1
+- backed_by:
+  - e4
+  locator:
+    section: Results
+    figure_or_table: Figure 3
+    quote: No other factor reached statistical significance for OS in univariate analysis, including liver metastases (HR
+      = 1.35, 95% CI 0.84-2.16, p = 0.215), high metastatic Ki-67 expression (HR = 1.79, 95% CI 0.74-4.35, p = 0.200), de
+      novo versus recurrent presentation (HR = 0.76, 95% CI 0.50-1.17, p = 0.216), metastatic pattern (visceral vs.
+  rests_on: both
+  subject:
+    kind: exposure
+    label: Liver metastases
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.215
+    hazard_ratio: 1.35
+    ci:
+      low: 0.84
+      high: 2.16
+      level: 95
+  notes: Univariate Cox.
+  comparison:
+    type: survival
+    comparator:
+      label: No liver metastases
+  claim_id: PMC13855761.c25
+  context_id: ctx1
+- backed_by:
+  - e6
+  locator:
+    section: Results
+    figure_or_table: Figure 3
+    quote: No other factor reached statistical significance for OS in univariate analysis, including liver metastases (HR
+      = 1.35, 95% CI 0.84-2.16, p = 0.215), high metastatic Ki-67 expression (HR = 1.79, 95% CI 0.74-4.35, p = 0.200), de
+      novo versus recurrent presentation (HR = 0.76, 95% CI 0.50-1.17, p = 0.216), metastatic pattern (visceral vs.
+  rests_on: both
+  subject:
+    kind: exposure
+    label: Metastatic Ki-67 ≥20%
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.2
+    hazard_ratio: 1.79
+    ci:
+      low: 0.74
+      high: 4.35
+      level: 95
+  notes: Univariate Cox.
+  comparison:
+    type: survival
+    comparator:
+      label: Below 20%
+  claim_id: PMC13855761.c26
+  context_id: ctx1
+- backed_by:
+  - e4
+  locator:
+    section: Results
+    figure_or_table: Figure 3
+    quote: 'No other factor reached statistical significance for OS in univariate analysis, including liver metastases (HR
+      = 1.35, 95% CI 0.84-2.16, p = 0.215), high metastatic Ki-67 expression (HR = 1.79, 95% CI 0.74-4.35, p = 0.200), de
+      novo versus recurrent presentation (HR = 0.76, 95% CI 0.50-1.17, p = 0.216), metastatic pattern (visceral vs. bone-only:
+      HR = 1.16, 95% CI 0.74-1.83, p = 0.515; non-visceral vs.'
+  rests_on: both
+  subject:
+    kind: exposure
+    label: Visceral metastases
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.515
+    hazard_ratio: 1.16
+    ci:
+      low: 0.74
+      high: 1.83
+      level: 95
+  notes: Univariate Cox.
+  comparison:
+    type: survival
+    comparator:
+      label: Bone only
+  claim_id: PMC13855761.c27
+  context_id: ctx1
+- backed_by:
+  - e4
+  locator:
+    section: Results
+    figure_or_table: Figure 3
+    quote: 'bone-only: HR = 1.16, 95% CI 0.74-1.83, p = 0.515; non-visceral vs. bone-only: HR = 1.11, 95% CI 0.43-2.88, p
+      = 0.827), age at diagnosis (HR = 0.994, 95% CI 0.975-1.013, p = 0.515), and treatment access pathway (p = 0.974).'
+  rests_on: both
+  subject:
+    kind: exposure
+    label: Other non-visceral metastases
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.827
+    hazard_ratio: 1.11
+    ci:
+      low: 0.43
+      high: 2.88
+      level: 95
+  notes: Univariate Cox.
+  comparison:
+    type: survival
+    comparator:
+      label: Bone only
+  claim_id: PMC13855761.c28
+  context_id: ctx1
+- backed_by:
+  - e4
+  locator:
+    section: Results
+    figure_or_table: Figure 3
+    quote: 'bone-only: HR = 1.11, 95% CI 0.43-2.88, p = 0.827), age at diagnosis (HR = 0.994, 95% CI 0.975-1.013, p = 0.515),
+      and treatment access pathway (p = 0.974).'
+  rests_on: both
+  subject:
+    kind: exposure
+    label: Per year of age at diagnosis
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.515
+    hazard_ratio: 0.994
+    ci:
+      low: 0.975
+      high: 1.013
+      level: 95
+  notes: Higher precision from prose.
+  comparison:
+    type: survival
+    comparator:
+      label: One year younger
+  claim_id: PMC13855761.c29
+  context_id: ctx1
+- backed_by:
+  - e4
+  locator:
+    section: Results
+    figure_or_table: Figure 3
+    quote: 'bone-only: HR = 1.11, 95% CI 0.43-2.88, p = 0.827), age at diagnosis (HR = 0.994, 95% CI 0.975-1.013, p = 0.515),
+      and treatment access pathway (p = 0.974).'
+  rests_on: both
+  subject:
+    kind: exposure
+    label: Funding pathway
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.974
+    hazard_ratio: 0.99
+    ci:
+      low: 0.73
+      high: 1.36
+      level: 95
+    read_from_figure: true
+  notes: Forest plot gives one estimate for three pathways.
+  comparison:
+    type: survival
+    comparator:
+      label: Reference coding unspecified
+  claim_id: PMC13855761.c30
+  context_id: ctx1
+- backed_by:
+  - e4
+  locator:
+    section: Results
+    figure_or_table: Figure 3
+    quote: No significant OS differences were found according to dose reduction (p = 0.587) or treatment interruption duration
+      (p = 0.652).
+  rests_on: both
+  subject:
+    kind: exposure
+    label: Dose reduction
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.592
+    hazard_ratio: 0.87
+    ci:
+      low: 0.53
+      high: 1.44
+      level: 95
+    read_from_figure: true
+  notes: Figure 3 Cox p=.592. Text gives .587, possibly a different test.
+  comparison:
+    type: survival
+    comparator:
+      label: None
+  claim_id: PMC13855761.c31
+  context_id: ctx1
+- backed_by:
+  - e4
+  locator:
+    section: Results
+    figure_or_table: Figure 3
+    quote: No significant OS differences were found according to dose reduction (p = 0.587) or treatment interruption duration
+      (p = 0.652).
+  rests_on: both
+  subject:
+    kind: exposure
+    label: Interruption ≤3 months
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.656
+    hazard_ratio: 0.9
+    ci:
+      low: 0.55
+      high: 1.46
+      level: 95
+    read_from_figure: true
+  notes: Figure 3 Cox p=.656. Text gives .652. Treatment gaps treated as fixed, subject to immortal time bias.
+  comparison:
+    type: survival
+    comparator:
+      label: Over three months
+  claim_id: PMC13855761.c32
+  context_id: ctx1
+- backed_by:
+  - e7
+  locator:
+    section: Results
+    figure_or_table: Figure 3
+    quote: Forest Plot Univariate Cox Regression for Overall survival.
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Primary endocrine resistance
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.174
+    hazard_ratio: 0.61
+    ci:
+      low: 0.3
+      high: 1.25
+      level: 95
+    read_from_figure: true
+  notes: Forest estimate has opposite numerical tendency to reported mean contrast. Both inconclusive.
+  comparison:
+    type: survival
+    comparator:
+      label: Secondary endocrine resistance
+  claim_id: PMC13855761.c33
+  context_id: ctx1
+- backed_by:
+  - e7
+  locator:
+    section: Results
+    quote: PFS was numerically shorter in patients with primary endocrine resistance (mean 17.57 months) compared with secondary
+      resistance (mean 26.61 months), but this difference did not reach statistical significance (p = 0.629).
+  rests_on: text
+  subject:
+    kind: exposure
+    label: Primary endocrine resistance
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: progression free survival
+    id: EFO:0004920
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.629
+    mean_months: 17.57
+    reference_months: 26.61
+  notes: Mean comparison.
+  comparison:
+    type: survival
+    comparator:
+      label: Secondary endocrine resistance
+  claim_id: PMC13855761.c34
+  context_id: ctx1
+- backed_by:
+  - e5
+  locator:
+    section: Results
+    figure_or_table: Figure 5
+    quote: In univariate Cox regression, PFS was significantly shorter in patients with liver metastases (HR = 1.82, 95% CI
+      1.29-2.58, p = 0.001)(Figure 5), high metastatic Ki-67 expression ≥ 20% (HR = 3.03, 95% CI 1.27-7.19, p = 0.012, versus
+      Ki-67 < 20%).
+  rests_on: both
+  subject:
+    kind: exposure
+    label: Liver metastases
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: progression free survival
+    id: EFO:0004920
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.001
+    hazard_ratio: 1.82
+    ci:
+      low: 1.29
+      high: 2.58
+      level: 95
+  notes: Also shown in Table 3.
+  comparison:
+    type: survival
+    comparator:
+      label: No liver metastases
+  claim_id: PMC13855761.c35
+  context_id: ctx1
+- backed_by:
+  - e5
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Liver metastases (HR = 1.89, 95% CI 1.26-2.83, p = 0.002), grade 3 neutropenia (HR = 0.62, 95% CI 0.45-0.87, p
+      = 0.006), and treatment access pathway (overall p = 0.005) remained independently associated with PFS after adjustment.
+  rests_on: both
+  subject:
+    kind: exposure
+    label: Liver metastases
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: progression free survival
+    id: EFO:0004920
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.002
+    hazard_ratio: 1.89
+    ci:
+      low: 1.26
+      high: 2.83
+      level: 95
+  notes: Adjusted Cox.
+  comparison:
+    type: survival
+    comparator:
+      label: No liver metastases
+    adjusted_for:
+    - label: Grade 3 neutropenia
+    - label: Metastatic pattern
+    - label: Presentation
+    - label: Funding pathway
+  claim_id: PMC13855761.c36
+  context_id: ctx1
+- backed_by:
+  - e6
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: In univariate Cox regression, PFS was significantly shorter in patients with liver metastases (HR = 1.82, 95% CI
+      1.29-2.58, p = 0.001)(Figure 5), high metastatic Ki-67 expression ≥ 20% (HR = 3.03, 95% CI 1.27-7.19, p = 0.012, versus
+      Ki-67 < 20%).
+  rests_on: both
+  subject:
+    kind: exposure
+    label: Metastatic Ki-67 ≥20%
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: progression free survival
+    id: EFO:0004920
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.012
+    hazard_ratio: 3.03
+    ci:
+      low: 1.27
+      high: 7.19
+      level: 95
+  notes: Only 125 measured. Excluded from adjustment.
+  comparison:
+    type: survival
+    comparator:
+      label: Below 20%
+  claim_id: PMC13855761.c37
+  context_id: ctx1
+- backed_by:
+  - e5
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: De novo metastatic presentation was independently associated with significantly longer PFS, corresponding to a
+      37% reduction in the risk of progression (HR = 0.63, 95% CI 0.46-0.87, p = 0.006).
+  rests_on: both
+  subject:
+    kind: exposure
+    label: De novo metastases
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: progression free survival
+    id: EFO:0004920
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.006
+    hazard_ratio: 0.63
+    ci:
+      low: 0.46
+      high: 0.87
+      level: 95
+  notes: Reversal on adjustment, possibly residual confounding. Use Table 3 as univariate despite wording.
+  comparison:
+    type: survival
+    comparator:
+      label: Recurrent disease
+  claim_id: PMC13855761.c38
+  context_id: ctx1
+- backed_by:
+  - e5
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: 'Notably, disease presentation showed a reversal of effect direction between univariate and multivariate analysis:
+      whereas de novo presentation was associated with longer PFS in univariate analysis (HR = 0.63, 95% CI 0.46-0.87, p =
+      0.006), it was independently associated with a higher risk of progression after adjustment for liver metastases, neutropenia,
+      metastatic pattern, and treatment access pathway (HR = 1.56, 95% CI 1.13-2.17, p = 0.008) (Table 4).'
+  rests_on: both
+  subject:
+    kind: exposure
+    label: De novo metastases
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: progression free survival
+    id: EFO:0004920
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.008
+    hazard_ratio: 1.56
+    ci:
+      low: 1.13
+      high: 2.17
+      level: 95
+  notes: Direction reverses after adjustment. Unmeasured burden possible.
+  comparison:
+    type: survival
+    comparator:
+      label: Recurrent disease
+    adjusted_for:
+    - label: Liver metastases
+    - label: Grade 3 neutropenia
+    - label: Metastatic pattern
+    - label: Funding pathway
+  claim_id: PMC13855761.c39
+  context_id: ctx1
+- backed_by:
+  - e5
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: The occurrence of grade 3 neutropenia was associated with a significantly reduced risk of progression (HR = 0.67,
+      95% CI 0.48-0.93, p = 0.015).
+  rests_on: both
+  subject:
+    kind: exposure
+    label: Grade 3 neutropenia
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: progression free survival
+    id: EFO:0004920
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.015
+    hazard_ratio: 0.67
+    ci:
+      low: 0.48
+      high: 0.93
+      level: 95
+  notes: Longer exposure may increase opportunity for toxicity. Reverse causality possible.
+  comparison:
+    type: survival
+    comparator:
+      label: No grade 3 neutropenia
+  claim_id: PMC13855761.c40
+  context_id: ctx1
+- backed_by:
+  - e5
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Liver metastases (HR = 1.89, 95% CI 1.26-2.83, p = 0.002), grade 3 neutropenia (HR = 0.62, 95% CI 0.45-0.87, p
+      = 0.006), and treatment access pathway (overall p = 0.005) remained independently associated with PFS after adjustment.
+  rests_on: both
+  subject:
+    kind: exposure
+    label: Grade 3 neutropenia
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: progression free survival
+    id: EFO:0004920
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.006
+    hazard_ratio: 0.62
+    ci:
+      low: 0.45
+      high: 0.87
+      level: 95
+  notes: Potential reverse causation.
+  comparison:
+    type: survival
+    comparator:
+      label: No grade 3 neutropenia
+    adjusted_for:
+    - label: Liver metastases
+    - label: Metastatic pattern
+    - label: Presentation
+    - label: Funding pathway
+  claim_id: PMC13855761.c41
+  context_id: ctx1
+- backed_by:
+  - e5
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Metastatic pattern was also significantly associated with PFS overall (p = 0.044), with visceral metastases associated
+      with a 56% increase in the risk of progression compared with bone-only disease (HR = 1.56, 95% CI 1.09-2.24, p = 0.016);
+      the non-visceral versus bone-only comparison did not reach significance (HR = 1.07, 95% CI 0.50-2.28, p = 0.869), likely
+      reflecting the small size of this subgroup (n = 19).
+  rests_on: both
+  subject:
+    kind: exposure
+    label: Visceral metastases
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: progression free survival
+    id: EFO:0004920
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.016
+    hazard_ratio: 1.56
+    ci:
+      low: 1.09
+      high: 2.24
+      level: 95
+  notes: Univariate Cox.
+  comparison:
+    type: survival
+    comparator:
+      label: Bone only
+  claim_id: PMC13855761.c42
+  context_id: ctx1
+- backed_by:
+  - e5
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Visceral vs. bone-only 1.12 (0.52-2.41) 0.767
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Visceral metastases
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: progression free survival
+    id: EFO:0004920
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.767
+    hazard_ratio: 1.12
+    ci:
+      low: 0.52
+      high: 2.41
+      level: 95
+  notes: Adjusted Cox.
+  comparison:
+    type: survival
+    comparator:
+      label: Bone only
+    adjusted_for:
+    - label: Liver metastases
+    - label: Grade 3 neutropenia
+    - label: Presentation
+    - label: Funding pathway
+  claim_id: PMC13855761.c43
+  context_id: ctx1
+- backed_by:
+  - e5
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Metastatic pattern was also significantly associated with PFS overall (p = 0.044), with visceral metastases associated
+      with a 56% increase in the risk of progression compared with bone-only disease (HR = 1.56, 95% CI 1.09-2.24, p = 0.016);
+      the non-visceral versus bone-only comparison did not reach significance (HR = 1.07, 95% CI 0.50-2.28, p = 0.869), likely
+      reflecting the small size of this subgroup (n = 19).
+  rests_on: both
+  subject:
+    kind: exposure
+    label: Other non-visceral metastases
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: progression free survival
+    id: EFO:0004920
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.869
+    hazard_ratio: 1.07
+    ci:
+      low: 0.5
+      high: 2.28
+      level: 95
+  notes: Univariate Cox.
+  comparison:
+    type: survival
+    comparator:
+      label: Bone only
+  claim_id: PMC13855761.c44
+  context_id: ctx1
+- backed_by:
+  - e5
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Non-visceral vs. bone-only 1.31 (0.62-2.75) 0.479
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Other non-visceral metastases
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: progression free survival
+    id: EFO:0004920
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.479
+    hazard_ratio: 1.31
+    ci:
+      low: 0.62
+      high: 2.75
+      level: 95
+  notes: Adjusted Cox.
+  comparison:
+    type: survival
+    comparator:
+      label: Bone only
+    adjusted_for:
+    - label: Liver metastases
+    - label: Grade 3 neutropenia
+    - label: Presentation
+    - label: Funding pathway
+  claim_id: PMC13855761.c45
+  context_id: ctx1
+- backed_by:
+  - e5
+  locator:
+    section: Results
+    figure_or_table: Figure 6
+    quote: 'The treatment access pathway was also significantly associated with PFS (overall p = 0.009): patients who required
+      a combination/transition of both CNAM and the indigent access program had a significantly increased risk of progression
+      compared with those covered by CNAM alone (HR = 2.65, 95% CI 1.26-5.59, p = 0.010), while the access-program-only group
+      did not differ significantly from CNAM (HR = 1.51, 95% CI 0.77-2.96, p = 0.228) (Figure 6).'
+  rests_on: both
+  subject:
+    kind: exposure
+    label: Combined or transitional funding
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: progression free survival
+    id: EFO:0004920
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.01
+    hazard_ratio: 2.65
+    ci:
+      low: 1.26
+      high: 5.59
+      level: 95
+  notes: Combined group n=16. Crude HR from text and Table 3 conflicts with apparent ordering of curves in Figure 6.
+  comparison:
+    type: survival
+    comparator:
+      label: CNAM only
+  claim_id: PMC13855761.c46
+  context_id: ctx1
+- backed_by:
+  - e5
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Within the access pathway variable, patients requiring a combination/transition of both CNAM and the indigent access
+      program had an almost 3.3-fold increase in the risk of progression compared with CNAM alone (HR = 3.29, 95% CI 1.54-7.07,
+      p = 0.002); the access-program-only group showed a similar trend that approached significance (HR = 1.97, 95% CI 0.99-3.92,
+      p = 0.054).
+  rests_on: both
+  subject:
+    kind: exposure
+    label: Combined or transitional funding
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: progression free survival
+    id: EFO:0004920
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.002
+    hazard_ratio: 3.29
+    ci:
+      low: 1.54
+      high: 7.07
+      level: 95
+  notes: Funding transitions may occur during follow-up. Crude curve and crude HR in tension.
+  comparison:
+    type: survival
+    comparator:
+      label: CNAM only
+    adjusted_for:
+    - label: Liver metastases
+    - label: Grade 3 neutropenia
+    - label: Metastatic pattern
+    - label: Presentation
+  claim_id: PMC13855761.c47
+  context_id: ctx1
+- backed_by:
+  - e5
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 'The treatment access pathway was also significantly associated with PFS (overall p = 0.009): patients who required
+      a combination/transition of both CNAM and the indigent access program had a significantly increased risk of progression
+      compared with those covered by CNAM alone (HR = 2.65, 95% CI 1.26-5.59, p = 0.010), while the access-program-only group
+      did not differ significantly from CNAM (HR = 1.51, 95% CI 0.77-2.96, p = 0.228) (Figure 6).'
+  rests_on: both
+  subject:
+    kind: exposure
+    label: Assistance program only
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: progression free survival
+    id: EFO:0004920
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.228
+    hazard_ratio: 1.51
+    ci:
+      low: 0.77
+      high: 2.96
+      level: 95
+  notes: Univariate Cox.
+  comparison:
+    type: survival
+    comparator:
+      label: CNAM only
+  claim_id: PMC13855761.c48
+  context_id: ctx1
+- backed_by:
+  - e5
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Within the access pathway variable, patients requiring a combination/transition of both CNAM and the indigent access
+      program had an almost 3.3-fold increase in the risk of progression compared with CNAM alone (HR = 3.29, 95% CI 1.54-7.07,
+      p = 0.002); the access-program-only group showed a similar trend that approached significance (HR = 1.97, 95% CI 0.99-3.92,
+      p = 0.054).
+  rests_on: both
+  subject:
+    kind: exposure
+    label: Assistance program only
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: progression free survival
+    id: EFO:0004920
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.054
+    hazard_ratio: 1.97
+    ci:
+      low: 0.99
+      high: 3.92
+      level: 95
+  notes: Does not reach .05.
+  comparison:
+    type: survival
+    comparator:
+      label: CNAM only
+    adjusted_for:
+    - label: Liver metastases
+    - label: Grade 3 neutropenia
+    - label: Metastatic pattern
+    - label: Presentation
+  claim_id: PMC13855761.c49
+  context_id: ctx1
+- backed_by:
+  - e5
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Age at diagnosis Continuous variable 0.99 (0.98-1.00) 0.157
+  rests_on: both
+  subject:
+    kind: exposure
+    label: Per year of age at diagnosis
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: progression free survival
+    id: EFO:0004920
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.157
+    hazard_ratio: 0.99
+    ci:
+      low: 0.98
+      high: 1
+      level: 95
+  notes: Despite stated candidate cutoff p<.2 age is absent from Table 4.
+  comparison:
+    type: survival
+    comparator:
+      label: One year younger
+  claim_id: PMC13855761.c50
+  context_id: ctx1
+- backed_by:
+  - e7
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Endocrine resistance Primary vs. secondary resistance 1.14(0.66-1.99) 0.629
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Primary endocrine resistance
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: progression free survival
+    id: EFO:0004920
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.629
+    hazard_ratio: 1.14
+    ci:
+      low: 0.66
+      high: 1.99
+      level: 95
+  notes: Univariate Cox.
+  comparison:
+    type: survival
+    comparator:
+      label: Secondary endocrine resistance
+  claim_id: PMC13855761.c51
+  context_id: ctx1
+- backed_by:
+  - e5
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Time to CDK4/6i initiation Continuous variable 0.99 (0.93-1.05) 0.72
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Increasing time to initiation
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: progression free survival
+    id: EFO:0004920
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.72
+    hazard_ratio: 0.99
+    ci:
+      low: 0.93
+      high: 1.05
+      level: 95
+  notes: Unit of continuous Cox contrast not explicit.
+  comparison:
+    type: survival
+    comparator:
+      label: Shorter delay
+  claim_id: PMC13855761.c52
+  context_id: ctx1
+- backed_by:
+  - e5
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Metastatic pattern was also significantly associated with PFS overall (p = 0.044), with visceral metastases associated
+      with a 56% increase in the risk of progression compared with bone-only disease (HR = 1.56, 95% CI 1.09-2.24, p = 0.016);
+      the non-visceral versus bone-only comparison did not reach significance (HR = 1.07, 95% CI 0.50-2.28, p = 0.869), likely
+      reflecting the small size of this subgroup (n = 19).
+  rests_on: both
+  subject:
+    kind: exposure
+    label: Metastatic pattern
+  predicate: associated_with
+  object:
+    kind: measured_outcome
+    label: progression free survival
+    id: EFO:0004920
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.044
+  notes: Global test.
+  comparison:
+    type: survival
+    comparator:
+      label: All three levels
+  claim_id: PMC13855761.c53
+  context_id: ctx1
+- backed_by:
+  - e5
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Metastatic pattern was no longer significantly associated with PFS after adjustment (overall p = 0.655).
+  rests_on: both
+  subject:
+    kind: exposure
+    label: Metastatic pattern
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: progression free survival
+    id: EFO:0004920
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.655
+  notes: Global test.
+  comparison:
+    type: survival
+    comparator:
+      label: All three levels
+    adjusted_for:
+    - label: Liver metastases
+    - label: Grade 3 neutropenia
+    - label: Presentation
+    - label: Funding pathway
+  claim_id: PMC13855761.c54
+  context_id: ctx1
+- backed_by:
+  - e5
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 'The treatment access pathway was also significantly associated with PFS (overall p = 0.009): patients who required
+      a combination/transition of both CNAM and the indigent access program had a significantly increased risk of progression
+      compared with those covered by CNAM alone (HR = 2.65, 95% CI 1.26-5.59, p = 0.010), while the access-program-only group
+      did not differ significantly from CNAM (HR = 1.51, 95% CI 0.77-2.96, p = 0.228) (Figure 6).'
+  rests_on: both
+  subject:
+    kind: exposure
+    label: Funding pathway
+  predicate: associated_with
+  object:
+    kind: measured_outcome
+    label: progression free survival
+    id: EFO:0004920
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.009
+  notes: Global test.
+  comparison:
+    type: survival
+    comparator:
+      label: All three levels
+  claim_id: PMC13855761.c55
+  context_id: ctx1
+- backed_by:
+  - e5
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Liver metastases (HR = 1.89, 95% CI 1.26-2.83, p = 0.002), grade 3 neutropenia (HR = 0.62, 95% CI 0.45-0.87, p
+      = 0.006), and treatment access pathway (overall p = 0.005) remained independently associated with PFS after adjustment.
+  rests_on: both
+  subject:
+    kind: exposure
+    label: Funding pathway
+  predicate: associated_with
+  object:
+    kind: measured_outcome
+    label: progression free survival
+    id: EFO:0004920
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.005
+  notes: Global test.
+  comparison:
+    type: survival
+    comparator:
+      label: All three levels
+    adjusted_for:
+    - label: Liver metastases
+    - label: Grade 3 neutropenia
+    - label: Metastatic pattern
+    - label: Presentation
+  claim_id: PMC13855761.c56
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    quote: Exploratory cross-tabulations did not identify a significant imbalance in treatment access pathway (χ² = 1.80,
+      df = 2, p = 0.407) or liver metastases (χ² = 1.40, df = 1, p = 0.237) according to disease presentation, suggesting
+      that this reversal may reflect a more complex, multivariable confounding pattern rather than a single dominant confounder.
+  rests_on: text
+  subject:
+    kind: measured_outcome
+    label: Funding pathway
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: De novo metastases
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.407
+    chi_square: 1.8
+    df: 2
+  notes: Exploratory cross-tabulation after change in direction of presentation estimate.
+  comparison:
+    type: two_group
+    comparator:
+      label: Recurrent disease
+  claim_id: PMC13855761.c57
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    quote: Exploratory cross-tabulations did not identify a significant imbalance in treatment access pathway (χ² = 1.80,
+      df = 2, p = 0.407) or liver metastases (χ² = 1.40, df = 1, p = 0.237) according to disease presentation, suggesting
+      that this reversal may reflect a more complex, multivariable confounding pattern rather than a single dominant confounder.
+  rests_on: text
+  subject:
+    kind: measured_outcome
+    label: Liver metastases
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: De novo metastases
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.237
+    chi_square: 1.4
+    df: 1
+  notes: Exploratory cross-tabulation after change in direction of presentation estimate.
+  comparison:
+    type: two_group
+    comparator:
+      label: Recurrent disease
+  claim_id: PMC13855761.c58
+  context_id: ctx1
+- backed_by:
+  - e4
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: Treatment line remained the strongest predictor, with each additional line of CDKi therapy associated with a 70%
+      increase in the risk of death (HR = 1.70, 95% CI 1.16-2.49, p = 0.006).
+  rests_on: both
+  subject:
+    kind: exposure
+    label: Per later treatment line
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.006
+    hazard_ratio: 1.7
+    ci:
+      low: 1.16
+      high: 2.49
+      level: 95
+  notes: Two-variable OS model with entry threshold .10.
+  comparison:
+    type: survival
+    comparator:
+      label: One line earlier
+    adjusted_for:
+    - label: Grade 3 neutropenia
+  claim_id: PMC13855761.c59
+  context_id: ctx1
+- backed_by:
+  - e4
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: Grade 3 neutropenia reached statistical significance in the adjusted model (HR = 0.64, 95% CI 0.42-0.99, p = 0.047),
+      with its occurrence associated with a 36% reduction in the risk of death, independently of treatment line (Table 5).
+  rests_on: both
+  subject:
+    kind: exposure
+    label: Grade 3 neutropenia
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.047
+    hazard_ratio: 0.64
+    ci:
+      low: 0.42
+      high: 0.99
+      level: 95
+  notes: Only significant after adjustment. Exposure duration can confound this association.
+  comparison:
+    type: survival
+    comparator:
+      label: No grade 3 neutropenia
+    adjusted_for:
+    - label: Per later treatment line
+  claim_id: PMC13855761.c60
+  context_id: ctx1
+discrepancies:
+- discrepancy_id: PMC13855761.d01
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: No significant OS differences were found according to dose reduction (p = 0.587) or treatment interruption duration
+      (p = 0.652).
+  - read_from_figure: true
+    quote: Dose reduction Cox P is .592 in figure.
+    locator:
+      section: Results
+      figure_or_table: Figure 3
+  claim_ids:
+  - PMC13855761.c31
+- discrepancy_id: PMC13855761.d02
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: No significant OS differences were found according to dose reduction (p = 0.587) or treatment interruption duration
+      (p = 0.652).
+  - read_from_figure: true
+    quote: Interruption duration Cox P is .656 in figure.
+    locator:
+      section: Results
+      figure_or_table: Figure 3
+  claim_ids:
+  - PMC13855761.c32
+- discrepancy_id: PMC13855761.d03
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: 'The treatment access pathway was also significantly associated with PFS (overall p = 0.009): patients who required
+      a combination/transition of both CNAM and the indigent access program had a significantly increased risk of progression
+      compared with those covered by CNAM alone (HR = 2.65, 95% CI 1.26-5.59, p = 0.010), while the access-program-only group
+      did not differ significantly from CNAM (HR = 1.51, 95% CI 0.77-2.96, p = 0.228) (Figure 6).'
+  - read_from_figure: true
+    quote: Green combined coverage curve lies above blue CNAM for much of follow-up despite reported higher progression hazard.
+    locator:
+      section: Results
+      figure_or_table: Figure 6
+  claim_ids:
+  - PMC13855761.c46

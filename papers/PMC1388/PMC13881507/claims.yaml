@@ -1,0 +1,1749 @@
+schema_version: '0.4'
+paper_id: PMC13881507
+claims:
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: <45,000 44 (4.1%) 45,000-79,999 601 (56.6%) 80,000-119,999 304 (28.7%) ≥120,000 112 (10.6%)
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Neighborhood household income category
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Eligible women
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    under_45000: 44
+    from_45000: 601
+    from_80000: 304
+    from_120000: 112
+    percent_80000_to_119999: 28.7
+  notes: ZIP code proxy. Text assigns 39% to $80,000–119,999. Table gives 28.7% in that bracket and 10.6% above.
+  claim_id: PMC13881507.c01
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table S1
+    quote: Stage III disease at diagnosis was more common in young women with Medicaid or Medicare (25.8%) as compared to
+      private insurance (9.6%) or uninsured/self-pay (13.7%) (Supplementary Table S1).
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Stage III at diagnosis
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Medicaid or Medicare
+  direction: increase
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    public_count: 41
+    public_percent: 25.8
+    private_count: 78
+    private_percent: 9.6
+    self_pay_count: 10
+    self_pay_percent: 13.7
+  notes: Descriptive only. Among public coverage records with respective fields available, 31.1% were ADI Q4, 59.7% unemployed
+    and 55.3% single.
+  comparison:
+    type: two_group
+    comparator:
+      label: Private insurance
+  claim_id: PMC13881507.c02
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: With a median follow-up of 5.2 years (95% CI 4.8-5.6), 10.6% of patients experienced a recurrence.
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Same receptor type recurrence confirmed by pathology
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Eligible women
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    recurrences: 112
+    percent: 10.6
+    no_recurrence: 941
+    followup_years: 5.2
+  notes: Median follow-up 95% CI 4.8–5.6 years. Counts omit eight women.
+  claim_id: PMC13881507.c03
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Alive 868 (81.8%) Dead 101 (9.5%) Lost to follow up 92 (8.7%)
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Mortality
+    id: EFO:0004352
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Eligible women
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    numerator: 101
+    denominator: 1061
+    percent: 9.5
+    alive: 868
+    lost: 92
+  claim_id: PMC13881507.c04
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Yes 702 (67.1%) No 344 (32.9%)
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Chemotherapy receipt
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Eligible women
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    'yes': 702
+    'no': 344
+    percent: 67.1
+  notes: Available cases only.
+  claim_id: PMC13881507.c05
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Despite 78% (801/1034) of patients with complete receptor information in our total study cohort having hormone
+      receptor positive breast cancer, only 57% (590/1041) received endocrine therapy of the 1,041 patients with recorded
+      information on endocrine therapy use.
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Endocrine therapy receipt
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Endocrine use recorded
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    numerator: 590
+    denominator: 1041
+    percent: 57
+  notes: Table reports 56.7%. Receptor information complete in 1034, including 801 positive.
+  claim_id: PMC13881507.c06
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    quote: When accounting for hormone receptor positive patients only, 75% (597/801) received endocrine therapy.
+  rests_on: text
+  subject:
+    kind: measured_outcome
+    label: Endocrine therapy receipt
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Hormone receptor positive
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    numerator: 597
+    denominator: 801
+    percent: 75
+  notes: Reported subset exceeds overall treated count. Possible DCIS and low expression. The positive cohort includes 18
+    with isolated PR positivity.
+  claim_id: PMC13881507.c07
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Figure 1A and Table S2
+    quote: 'Univariate logistic regression analysis indicated that patients with Medicaid and those who were self-pay or uninsured
+      were significantly more likely to receive chemotherapy as compared to patients with private insurance (OR Medicaid vs
+      Private: 2.04, 95% CI, 1.33-3.11; OR Self-pay or Uninsured vs Private: 1.74, 95% CI 1.00-3.01; overall p=0.003) (Figure
+      1).'
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Chemotherapy receipt
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Medicaid
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.001
+    odds_ratio: 2.036
+    ci:
+      low: 1.334
+      high: 3.106
+      level: 95
+    global_p: 0.0026
+    read_from_figure: true
+  notes: Figure shows 113/114 against 521/812, inconsistent with reported odds ratio and counts cannot be reconciled. Univariate
+    logistic. Exact estimates, contrast and global P from Table S2.
+  comparison:
+    type: two_group
+    comparator:
+      label: Private insurance
+  claim_id: PMC13881507.c08
+  context_id: ctx1
+- backed_by:
+  - e4
+  locator:
+    section: Results
+    figure_or_table: Table S2
+    quote: In sensitivity analyses using univariate modified Poisson regression with robust standard errors, the directions
+      of the associations were consistent with those observed in univariate logistic regression; however, insurance status,
+      marital status, and ADI quartile were not statistically significant in the modified Poisson analysis (Supplementary
+      Table S2).
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Chemotherapy receipt
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Medicaid
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.0524
+    risk_ratio: 1.223
+    ci:
+      low: 0.998
+      high: 1.499
+      level: 95
+  notes: Univariate modified Poisson sensitivity analysis with robust standard errors.
+  comparison:
+    type: two_group
+    comparator:
+      label: Private insurance
+  claim_id: PMC13881507.c09
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Figure 1A and Table S2
+    quote: 'Univariate logistic regression analysis indicated that patients with Medicaid and those who were self-pay or uninsured
+      were significantly more likely to receive chemotherapy as compared to patients with private insurance (OR Medicaid vs
+      Private: 2.04, 95% CI, 1.33-3.11; OR Self-pay or Uninsured vs Private: 1.74, 95% CI 1.00-3.01; overall p=0.003) (Figure
+      1).'
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Chemotherapy receipt
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Medicare
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.3751
+    odds_ratio: 1.676
+    ci:
+      low: 0.536
+      high: 5.243
+      level: 95
+    global_p: 0.0026
+    read_from_figure: true
+  notes: Figure 12/16 versus 521/812. Univariate logistic. Exact estimates, contrast and global P from Table S2.
+  comparison:
+    type: two_group
+    comparator:
+      label: Private insurance
+  claim_id: PMC13881507.c10
+  context_id: ctx1
+- backed_by:
+  - e4
+  locator:
+    section: Results
+    figure_or_table: Table S2
+    quote: In sensitivity analyses using univariate modified Poisson regression with robust standard errors, the directions
+      of the associations were consistent with those observed in univariate logistic regression; however, insurance status,
+      marital status, and ADI quartile were not statistically significant in the modified Poisson analysis (Supplementary
+      Table S2).
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Chemotherapy receipt
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Medicare
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.593
+    risk_ratio: 1.1689
+    ci:
+      low: 0.66
+      high: 2.072
+      level: 95
+  notes: Univariate modified Poisson sensitivity analysis with robust standard errors.
+  comparison:
+    type: two_group
+    comparator:
+      label: Private insurance
+  claim_id: PMC13881507.c11
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Figure 1A and Table S2
+    quote: 'Univariate logistic regression analysis indicated that patients with Medicaid and those who were self-pay or uninsured
+      were significantly more likely to receive chemotherapy as compared to patients with private insurance (OR Medicaid vs
+      Private: 2.04, 95% CI, 1.33-3.11; OR Self-pay or Uninsured vs Private: 1.74, 95% CI 1.00-3.01; overall p=0.003) (Figure
+      1).'
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Chemotherapy receipt
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Self-pay or uninsured
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.049
+    odds_ratio: 1.738
+    ci:
+      low: 1.002
+      high: 3.012
+      level: 95
+    global_p: 0.0026
+    read_from_figure: true
+  notes: 56/74 versus 521/812. Lower limit rounds to 1.00 in figure. Univariate logistic. Exact estimates, contrast and global
+    P from Table S2.
+  comparison:
+    type: two_group
+    comparator:
+      label: Private insurance
+  claim_id: PMC13881507.c12
+  context_id: ctx1
+- backed_by:
+  - e4
+  locator:
+    section: Results
+    figure_or_table: Table S2
+    quote: In sensitivity analyses using univariate modified Poisson regression with robust standard errors, the directions
+      of the associations were consistent with those observed in univariate logistic regression; however, insurance status,
+      marital status, and ADI quartile were not statistically significant in the modified Poisson analysis (Supplementary
+      Table S2).
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Chemotherapy receipt
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Self-pay or uninsured
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.2406
+    risk_ratio: 1.1794
+    ci:
+      low: 0.895
+      high: 1.554
+      level: 95
+  notes: Univariate modified Poisson sensitivity analysis with robust standard errors.
+  comparison:
+    type: two_group
+    comparator:
+      label: Private insurance
+  claim_id: PMC13881507.c13
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Figure 1B and Table S2
+    quote: Patients who were divorced, separated, or widowed were significantly more likely to receive chemotherapy than patients
+      who were married (OR 1.85, 95% CI 1.03-3.30; p=0.049).
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Chemotherapy receipt
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Divorced, separated or widowed
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.0388
+    odds_ratio: 1.846
+    ci:
+      low: 1.032
+      high: 3.302
+      level: 95
+    global_p: 0.0498
+    read_from_figure: true
+  notes: 54/70 versus 402/622. Abstract uses broader unmarried label, single women separately modeled. Univariate logistic.
+    Exact estimates, contrast and global P from Table S2.
+  comparison:
+    type: two_group
+    comparator:
+      label: Married
+  claim_id: PMC13881507.c14
+  context_id: ctx1
+- backed_by:
+  - e4
+  locator:
+    section: Results
+    figure_or_table: Table S2
+    quote: In sensitivity analyses using univariate modified Poisson regression with robust standard errors, the directions
+      of the associations were consistent with those observed in univariate logistic regression; however, insurance status,
+      marital status, and ADI quartile were not statistically significant in the modified Poisson analysis (Supplementary
+      Table S2).
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Chemotherapy receipt
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Divorced, separated or widowed
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.2221
+    risk_ratio: 1.1936
+    ci:
+      low: 0.898
+      high: 1.586
+      level: 95
+  notes: Univariate modified Poisson sensitivity analysis with robust standard errors.
+  comparison:
+    type: two_group
+    comparator:
+      label: Married
+  claim_id: PMC13881507.c15
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Figure 1B and Table S2
+    quote: Patients who were divorced, separated, or widowed were significantly more likely to receive chemotherapy than patients
+      who were married (OR 1.85, 95% CI 1.03-3.30; p=0.049).
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Chemotherapy receipt
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Single
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.1011
+    odds_ratio: 1.265
+    ci:
+      low: 0.955
+      high: 1.675
+      level: 95
+    global_p: 0.0498
+    read_from_figure: true
+  notes: 245/351 versus 402/622. Univariate logistic. Exact estimates, contrast and global P from Table S2.
+  comparison:
+    type: two_group
+    comparator:
+      label: Married
+  claim_id: PMC13881507.c16
+  context_id: ctx1
+- backed_by:
+  - e4
+  locator:
+    section: Results
+    figure_or_table: Table S2
+    quote: In sensitivity analyses using univariate modified Poisson regression with robust standard errors, the directions
+      of the associations were consistent with those observed in univariate logistic regression; however, insurance status,
+      marital status, and ADI quartile were not statistically significant in the modified Poisson analysis (Supplementary
+      Table S2).
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Chemotherapy receipt
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Single
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.3424
+    risk_ratio: 1.08
+    ci:
+      low: 0.921
+      high: 1.266
+      level: 95
+  notes: Univariate modified Poisson sensitivity analysis with robust standard errors.
+  comparison:
+    type: two_group
+    comparator:
+      label: Married
+  claim_id: PMC13881507.c17
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Figure 1C and Table S2
+    quote: Patients residing in neighborhoods with high socioeconomic status (1st or 2nd ADI quartile) were significantly
+      less likely to receive chemotherapy than those in neighborhoods with low socioeconomic status (4th ADI quartile) (OR
+      1st vs 4th ADI quartile 0.45, 95% CI 0.28-0.72; OR 2nd vs 4th ADI quartile 0.53, 95% CI 0.34-0.81; overall p=0.003).
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Chemotherapy receipt
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: ADI Q1 least disadvantaged
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.0008
+    odds_ratio: 0.452
+    ci:
+      low: 0.283
+      high: 0.72
+      level: 95
+    global_p: 0.0031
+    read_from_figure: true
+  notes: 129/213 versus 119/154. Univariate logistic. Exact estimates, contrast and global P from Table S2.
+  comparison:
+    type: two_group
+    comparator:
+      label: ADI Q4 most disadvantaged
+  claim_id: PMC13881507.c18
+  context_id: ctx1
+- backed_by:
+  - e4
+  locator:
+    section: Results
+    figure_or_table: Table S2
+    quote: In sensitivity analyses using univariate modified Poisson regression with robust standard errors, the directions
+      of the associations were consistent with those observed in univariate logistic regression; however, insurance status,
+      marital status, and ADI quartile were not statistically significant in the modified Poisson analysis (Supplementary
+      Table S2).
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Chemotherapy receipt
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: ADI Q1 least disadvantaged
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.0552
+    risk_ratio: 0.7838
+    ci:
+      low: 0.611
+      high: 1.006
+      level: 95
+  notes: Univariate modified Poisson sensitivity analysis with robust standard errors.
+  comparison:
+    type: two_group
+    comparator:
+      label: ADI Q4 most disadvantaged
+  claim_id: PMC13881507.c19
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Figure 1C and Table S2
+    quote: Patients residing in neighborhoods with high socioeconomic status (1st or 2nd ADI quartile) were significantly
+      less likely to receive chemotherapy than those in neighborhoods with low socioeconomic status (4th ADI quartile) (OR
+      1st vs 4th ADI quartile 0.45, 95% CI 0.28-0.72; OR 2nd vs 4th ADI quartile 0.53, 95% CI 0.34-0.81; overall p=0.003).
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Chemotherapy receipt
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: ADI Q2
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.0038
+    odds_ratio: 0.528
+    ci:
+      low: 0.342
+      high: 0.814
+      level: 95
+    global_p: 0.0031
+    read_from_figure: true
+  notes: 235/366 versus 119/154. Univariate logistic. Exact estimates, contrast and global P from Table S2.
+  comparison:
+    type: two_group
+    comparator:
+      label: ADI Q4 most disadvantaged
+  claim_id: PMC13881507.c20
+  context_id: ctx1
+- backed_by:
+  - e4
+  locator:
+    section: Results
+    figure_or_table: Table S2
+    quote: In sensitivity analyses using univariate modified Poisson regression with robust standard errors, the directions
+      of the associations were consistent with those observed in univariate logistic regression; however, insurance status,
+      marital status, and ADI quartile were not statistically significant in the modified Poisson analysis (Supplementary
+      Table S2).
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Chemotherapy receipt
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: ADI Q2
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.0997
+    risk_ratio: 0.8309
+    ci:
+      low: 0.667
+      high: 1.036
+      level: 95
+  notes: Univariate modified Poisson sensitivity analysis with robust standard errors.
+  comparison:
+    type: two_group
+    comparator:
+      label: ADI Q4 most disadvantaged
+  claim_id: PMC13881507.c21
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Figure 1C and Table S2
+    quote: Patients residing in neighborhoods with high socioeconomic status (1st or 2nd ADI quartile) were significantly
+      less likely to receive chemotherapy than those in neighborhoods with low socioeconomic status (4th ADI quartile) (OR
+      1st vs 4th ADI quartile 0.45, 95% CI 0.28-0.72; OR 2nd vs 4th ADI quartile 0.53, 95% CI 0.34-0.81; overall p=0.003).
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Chemotherapy receipt
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: ADI Q3
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.1082
+    odds_ratio: 0.693
+    ci:
+      low: 0.442
+      high: 1.084
+      level: 95
+    global_p: 0.0031
+    read_from_figure: true
+  notes: 218/312 versus 119/154. Figure prints 1.36 upper OR limit. S2 gives 1.084. Univariate logistic. Exact estimates,
+    contrast and global P from Table S2.
+  comparison:
+    type: two_group
+    comparator:
+      label: ADI Q4 most disadvantaged
+  claim_id: PMC13881507.c22
+  context_id: ctx1
+- backed_by:
+  - e4
+  locator:
+    section: Results
+    figure_or_table: Table S2
+    quote: In sensitivity analyses using univariate modified Poisson regression with robust standard errors, the directions
+      of the associations were consistent with those observed in univariate logistic regression; however, insurance status,
+      marital status, and ADI quartile were not statistically significant in the modified Poisson analysis (Supplementary
+      Table S2).
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Chemotherapy receipt
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: ADI Q3
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.3987
+    risk_ratio: 0.9084
+    ci:
+      low: 0.727
+      high: 1.136
+      level: 95
+  notes: Univariate modified Poisson sensitivity analysis with robust standard errors.
+  comparison:
+    type: two_group
+    comparator:
+      label: ADI Q4 most disadvantaged
+  claim_id: PMC13881507.c23
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Figure 2 and Table S3
+    quote: On univariate logistic regression analysis of SDH factors and endocrine therapy utilization, divorced, separated,
+      or widowed patients with hormone receptor-positive disease were less likely to receive endocrine treatment than married
+      patients (OR 0.48, 95% CI 0.25-0.91; p=0.039) (Figure 2).
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Endocrine therapy receipt
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Divorced, separated or widowed
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.0241
+    odds_ratio: 0.475
+    ci:
+      low: 0.248
+      high: 0.907
+      level: 95
+    global_p: 0.0394
+    read_from_figure: true
+  notes: 33/49 versus 326/401. HR positive. Single women modeled separately. Univariate logistic. Exact estimates, contrast
+    and global P from Table S3.
+  comparison:
+    type: two_group
+    comparator:
+      label: Married
+  claim_id: PMC13881507.c24
+  context_id: ctx1
+- backed_by:
+  - e5
+  locator:
+    section: Results
+    figure_or_table: Table S3
+    quote: However, the association between marital status and endocrine therapy utilization was not statistically significant
+      in the modified Poisson analysis (Supplementary Table S3).
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Endocrine therapy receipt
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Divorced, separated or widowed
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.3028
+    risk_ratio: 0.8284
+    ci:
+      low: 0.579
+      high: 1.185
+      level: 95
+  notes: Univariate modified Poisson sensitivity analysis with robust standard errors.
+  comparison:
+    type: two_group
+    comparator:
+      label: Married
+  claim_id: PMC13881507.c25
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Figure 2 and Table S3
+    quote: On univariate logistic regression analysis of SDH factors and endocrine therapy utilization, divorced, separated,
+      or widowed patients with hormone receptor-positive disease were less likely to receive endocrine treatment than married
+      patients (OR 0.48, 95% CI 0.25-0.91; p=0.039) (Figure 2).
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Endocrine therapy receipt
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Single
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.0901
+    odds_ratio: 0.711
+    ci:
+      low: 0.479
+      high: 1.055
+      level: 95
+    global_p: 0.0394
+    read_from_figure: true
+  notes: 170/225 versus 326/401. HR positive. Univariate logistic. Exact estimates, contrast and global P from Table S3.
+  comparison:
+    type: two_group
+    comparator:
+      label: Married
+  claim_id: PMC13881507.c26
+  context_id: ctx1
+- backed_by:
+  - e5
+  locator:
+    section: Results
+    figure_or_table: Table S3
+    quote: However, the association between marital status and endocrine therapy utilization was not statistically significant
+      in the modified Poisson analysis (Supplementary Table S3).
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Endocrine therapy receipt
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Single
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.4388
+    risk_ratio: 0.9294
+    ci:
+      low: 0.772
+      high: 1.119
+      level: 95
+  notes: Univariate modified Poisson sensitivity analysis with robust standard errors.
+  comparison:
+    type: two_group
+    comparator:
+      label: Married
+  claim_id: PMC13881507.c27
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    quote: Race, median household income, and employment status were not significantly associated with chemotherapy therapy
+      utilization.
+  rests_on: text
+  subject:
+    kind: measured_outcome
+    label: Chemotherapy receipt
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Race, household income and employment
+  direction: 'null'
+  significance: not_significant
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  notes: Grouped univariate nulls. No contrast estimates reported.
+  comparison:
+    type: multi_level
+  claim_id: PMC13881507.c28
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    quote: Race, insurance type, median household income, and employment status were not significantly associated with endocrine
+      therapy utilization.
+  rests_on: text
+  subject:
+    kind: measured_outcome
+    label: Endocrine therapy receipt
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Race, insurance, household income and employment
+  direction: 'null'
+  significance: not_significant
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  notes: Grouped univariate nulls. No contrast estimates reported.
+  comparison:
+    type: multi_level
+  claim_id: PMC13881507.c29
+  context_id: ctx1
+- backed_by:
+  - e6
+  locator:
+    section: Results
+    figure_or_table: Table S4
+    quote: Univariate logistic regression analysis of SDH factors and adherence to therapy in patients receiving chemotherapy
+      only (without endocrine therapy) did not show a significant effect on adherence to prescribed systemic therapy for each
+      individual socioeconomic factor (Supplementary Table S4).
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Chemotherapy adherence
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Race
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.576
+  notes: Exploratory univariate logistic test of ≥80% completion, single modality subset. Wide intervals.
+  comparison:
+    type: multi_level
+  claim_id: PMC13881507.c30
+  context_id: ctx1
+- backed_by:
+  - e6
+  locator:
+    section: Results
+    figure_or_table: Table S4
+    quote: Univariate logistic regression analysis of SDH factors and adherence to therapy in patients receiving chemotherapy
+      only (without endocrine therapy) did not show a significant effect on adherence to prescribed systemic therapy for each
+      individual socioeconomic factor (Supplementary Table S4).
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Chemotherapy adherence
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Ethnicity
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.976
+  notes: Exploratory univariate logistic test of ≥80% completion, single modality subset. Wide intervals. Extreme OR above
+    999.999 with essentially unbounded CI, no precise magnitude.
+  comparison:
+    type: multi_level
+  claim_id: PMC13881507.c31
+  context_id: ctx1
+- backed_by:
+  - e6
+  locator:
+    section: Results
+    figure_or_table: Table S4
+    quote: Univariate logistic regression analysis of SDH factors and adherence to therapy in patients receiving chemotherapy
+      only (without endocrine therapy) did not show a significant effect on adherence to prescribed systemic therapy for each
+      individual socioeconomic factor (Supplementary Table S4).
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Chemotherapy adherence
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Insurance
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.1774
+  notes: Exploratory univariate logistic test of ≥80% completion, single modality subset. Wide intervals. Public category
+    combines Medicare and Medicaid.
+  comparison:
+    type: multi_level
+  claim_id: PMC13881507.c32
+  context_id: ctx1
+- backed_by:
+  - e6
+  locator:
+    section: Results
+    figure_or_table: Table S4
+    quote: Univariate logistic regression analysis of SDH factors and adherence to therapy in patients receiving chemotherapy
+      only (without endocrine therapy) did not show a significant effect on adherence to prescribed systemic therapy for each
+      individual socioeconomic factor (Supplementary Table S4).
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Chemotherapy adherence
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Area deprivation quartile
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.8877
+  notes: Exploratory univariate logistic test of ≥80% completion, single modality subset. Wide intervals.
+  comparison:
+    type: multi_level
+  claim_id: PMC13881507.c33
+  context_id: ctx1
+- backed_by:
+  - e6
+  locator:
+    section: Results
+    figure_or_table: Table S4
+    quote: Univariate logistic regression analysis of SDH factors and adherence to therapy in patients receiving chemotherapy
+      only (without endocrine therapy) did not show a significant effect on adherence to prescribed systemic therapy for each
+      individual socioeconomic factor (Supplementary Table S4).
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Chemotherapy adherence
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Household income
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.4985
+  notes: Exploratory univariate logistic test of ≥80% completion, single modality subset. Wide intervals.
+  comparison:
+    type: multi_level
+  claim_id: PMC13881507.c34
+  context_id: ctx1
+- backed_by:
+  - e6
+  locator:
+    section: Results
+    figure_or_table: Table S4
+    quote: Univariate logistic regression analysis of SDH factors and adherence to therapy in patients receiving chemotherapy
+      only (without endocrine therapy) did not show a significant effect on adherence to prescribed systemic therapy for each
+      individual socioeconomic factor (Supplementary Table S4).
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Chemotherapy adherence
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Employment
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.3433
+  notes: Exploratory univariate logistic test of ≥80% completion, single modality subset. Wide intervals.
+  comparison:
+    type: multi_level
+  claim_id: PMC13881507.c35
+  context_id: ctx1
+- backed_by:
+  - e6
+  locator:
+    section: Results
+    figure_or_table: Table S4
+    quote: Univariate logistic regression analysis of SDH factors and adherence to therapy in patients receiving chemotherapy
+      only (without endocrine therapy) did not show a significant effect on adherence to prescribed systemic therapy for each
+      individual socioeconomic factor (Supplementary Table S4).
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Chemotherapy adherence
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Marital status
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.07
+  notes: Exploratory univariate logistic test of ≥80% completion, single modality subset. Wide intervals.
+  comparison:
+    type: multi_level
+  claim_id: PMC13881507.c36
+  context_id: ctx1
+- backed_by:
+  - e7
+  locator:
+    section: Results
+    figure_or_table: Table S5
+    quote: Univariate logistic regression analysis of SDH factors on endocrine therapy adherence (in patients who received
+      endocrine therapy alone without chemotherapy) revealed similar results (Supplementary Table S5).
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Endocrine adherence
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Race
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.13
+  notes: Exploratory univariate logistic test of ≥80% completion, single modality subset. Wide intervals.
+  comparison:
+    type: multi_level
+  claim_id: PMC13881507.c37
+  context_id: ctx1
+- backed_by:
+  - e7
+  locator:
+    section: Results
+    figure_or_table: Table S5
+    quote: Univariate logistic regression analysis of SDH factors on endocrine therapy adherence (in patients who received
+      endocrine therapy alone without chemotherapy) revealed similar results (Supplementary Table S5).
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Endocrine adherence
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Ethnicity
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.69
+  notes: Exploratory univariate logistic test of ≥80% completion, single modality subset. Wide intervals.
+  comparison:
+    type: multi_level
+  claim_id: PMC13881507.c38
+  context_id: ctx1
+- backed_by:
+  - e7
+  locator:
+    section: Results
+    figure_or_table: Table S5
+    quote: Univariate logistic regression analysis of SDH factors on endocrine therapy adherence (in patients who received
+      endocrine therapy alone without chemotherapy) revealed similar results (Supplementary Table S5).
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Endocrine adherence
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Insurance
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.11
+  notes: Exploratory univariate logistic test of ≥80% completion, single modality subset. Wide intervals. Public category
+    labeled Medicaid only.
+  comparison:
+    type: multi_level
+  claim_id: PMC13881507.c39
+  context_id: ctx1
+- backed_by:
+  - e7
+  locator:
+    section: Results
+    figure_or_table: Table S5
+    quote: Univariate logistic regression analysis of SDH factors on endocrine therapy adherence (in patients who received
+      endocrine therapy alone without chemotherapy) revealed similar results (Supplementary Table S5).
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Endocrine adherence
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Area deprivation quartile
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.25
+  notes: Exploratory univariate logistic test of ≥80% completion, single modality subset. Wide intervals.
+  comparison:
+    type: multi_level
+  claim_id: PMC13881507.c40
+  context_id: ctx1
+- backed_by:
+  - e7
+  locator:
+    section: Results
+    figure_or_table: Table S5
+    quote: Univariate logistic regression analysis of SDH factors on endocrine therapy adherence (in patients who received
+      endocrine therapy alone without chemotherapy) revealed similar results (Supplementary Table S5).
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Endocrine adherence
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Household income
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.48
+  notes: Exploratory univariate logistic test of ≥80% completion, single modality subset. Wide intervals. Extreme OR above
+    999.999 with essentially unbounded CI, no precise magnitude.
+  comparison:
+    type: multi_level
+  claim_id: PMC13881507.c41
+  context_id: ctx1
+- backed_by:
+  - e7
+  locator:
+    section: Results
+    figure_or_table: Table S5
+    quote: Univariate logistic regression analysis of SDH factors on endocrine therapy adherence (in patients who received
+      endocrine therapy alone without chemotherapy) revealed similar results (Supplementary Table S5).
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Endocrine adherence
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Employment
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.61
+  notes: Exploratory univariate logistic test of ≥80% completion, single modality subset. Wide intervals.
+  comparison:
+    type: multi_level
+  claim_id: PMC13881507.c42
+  context_id: ctx1
+- backed_by:
+  - e7
+  locator:
+    section: Results
+    figure_or_table: Table S5
+    quote: Univariate logistic regression analysis of SDH factors on endocrine therapy adherence (in patients who received
+      endocrine therapy alone without chemotherapy) revealed similar results (Supplementary Table S5).
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Endocrine adherence
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Marital status
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.84
+  notes: Exploratory univariate logistic test of ≥80% completion, single modality subset. Wide intervals.
+  comparison:
+    type: multi_level
+  claim_id: PMC13881507.c43
+  context_id: ctx1
+- backed_by:
+  - e8
+  locator:
+    section: Results
+    figure_or_table: Figure 3A
+    quote: The analysis demonstrated worse OS for patients with race categorized as Other compared to White patients (HR 2.77,
+      95% CI 1.30-5.90 p=0.019).
+  rests_on: both
+  subject:
+    kind: exposure
+    label: Other including Asian
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    hazard_ratio: 2.77
+    ci:
+      low: 1.3
+      high: 5.9
+      level: 95
+    global_p: 0.019
+  notes: Heterogeneous pooled group. Black curve also below White later, no separate HR supplied. Global P across categories,
+    separate contrast P unavailable. Residual confounding possible.
+  comparison:
+    type: survival
+    comparator:
+      label: White
+    adjusted_for:
+    - label: Clinical stage
+    - label: Breast cancer subtype
+  claim_id: PMC13881507.c44
+  context_id: ctx1
+- backed_by:
+  - e8
+  locator:
+    section: Results
+    figure_or_table: Figure 3C
+    quote: Additionally, an assessment of outcomes related to employment status by multivariable analysis adjusted for breast
+      cancer subtype and clinical stage revealed patients who were unemployed exhibited worse OS than employed patients (HR
+      2.66, 95% CI 1.68-4.21; p<.0001).
+  rests_on: both
+  subject:
+    kind: exposure
+    label: Unemployed
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value:
+      value: 0.0001
+      relation: below
+    hazard_ratio: 2.66
+    ci:
+      low: 1.68
+      high: 4.21
+      level: 95
+  notes: Discussion cites 2.49 with unclear model. 180 missing employment. Residual confounding possible.
+  comparison:
+    type: survival
+    comparator:
+      label: Employed
+    adjusted_for:
+    - label: Clinical stage
+    - label: Breast cancer subtype
+  claim_id: PMC13881507.c45
+  context_id: ctx1
+- backed_by:
+  - e8
+  locator:
+    section: Results
+    figure_or_table: Figure 3B
+    quote: Insurance status also impacted outcomes, as patients with Medicaid and self-pay or uninsured had worse OS than
+      those who were privately insured (HR 1.76, 95% CI 1.03-3.00 and HR 1.92, 95% CI 1.02-3.60, respectively, p=0.038).
+  rests_on: both
+  subject:
+    kind: exposure
+    label: Medicaid
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    hazard_ratio: 1.76
+    ci:
+      low: 1.03
+      high: 3
+      level: 95
+    global_p: 0.038
+  notes: Figure also shows lower Medicare curve. Discussion gives Medicare HR 2.81 without CI or clear model. Global P across
+    categories, separate contrast P unavailable. Residual confounding possible.
+  comparison:
+    type: survival
+    comparator:
+      label: Private insurance
+    adjusted_for:
+    - label: Clinical stage
+    - label: Breast cancer subtype
+  claim_id: PMC13881507.c46
+  context_id: ctx1
+- backed_by:
+  - e8
+  locator:
+    section: Results
+    figure_or_table: Figure 3B
+    quote: Insurance status also impacted outcomes, as patients with Medicaid and self-pay or uninsured had worse OS than
+      those who were privately insured (HR 1.76, 95% CI 1.03-3.00 and HR 1.92, 95% CI 1.02-3.60, respectively, p=0.038).
+  rests_on: both
+  subject:
+    kind: exposure
+    label: Self-pay or uninsured
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    hazard_ratio: 1.92
+    ci:
+      low: 1.02
+      high: 3.6
+      level: 95
+    global_p: 0.038
+  notes: ' Global P across categories, separate contrast P unavailable. Residual confounding possible.'
+  comparison:
+    type: survival
+    comparator:
+      label: Private insurance
+    adjusted_for:
+    - label: Clinical stage
+    - label: Breast cancer subtype
+  claim_id: PMC13881507.c47
+  context_id: ctx1
+- backed_by:
+  - e8
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Patients with Medicaid and Self-pay/Uninsured insurance status experienced worse RFS compared to those with private
+      insurance (HR 1.61, 95% CI 1.02-2.521; p=0.0421 and HR 1.88, 95% CI 1.10-3.24; p=0.0421, respectively).
+  rests_on: both
+  subject:
+    kind: exposure
+    label: Medicaid
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: Recurrence-free survival
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    hazard_ratio: 1.61
+    ci:
+      low: 1.02
+      high: 2.521
+      level: 95
+    global_p: 0.0421
+  notes: Table gives 1.605 and upper 2.52. Recurrence or death. Global P across categories, separate contrast P unavailable.
+    Residual confounding possible.
+  comparison:
+    type: survival
+    comparator:
+      label: Private insurance
+    adjusted_for:
+    - label: Clinical stage
+    - label: Breast cancer subtype
+  claim_id: PMC13881507.c48
+  context_id: ctx1
+- backed_by:
+  - e8
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Patients with Medicaid and Self-pay/Uninsured insurance status experienced worse RFS compared to those with private
+      insurance (HR 1.61, 95% CI 1.02-2.521; p=0.0421 and HR 1.88, 95% CI 1.10-3.24; p=0.0421, respectively).
+  rests_on: both
+  subject:
+    kind: exposure
+    label: Self-pay or uninsured
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: Recurrence-free survival
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    hazard_ratio: 1.88
+    ci:
+      low: 1.1
+      high: 3.24
+      level: 95
+    global_p: 0.0421
+  notes: ' Recurrence or death. Global P across categories, separate contrast P unavailable. Residual confounding possible.'
+  comparison:
+    type: survival
+    comparator:
+      label: Private insurance
+    adjusted_for:
+    - label: Clinical stage
+    - label: Breast cancer subtype
+  claim_id: PMC13881507.c49
+  context_id: ctx1
+- backed_by:
+  - e8
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Additionally, unemployed patients experienced worse RFS compared to employed patients (HR 2.22, 95% CI 1.51-3.259;
+      p<.0001).
+  rests_on: both
+  subject:
+    kind: exposure
+    label: Unemployed
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: Recurrence-free survival
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value:
+      value: 0.0001
+      relation: below
+    hazard_ratio: 2.22
+    ci:
+      low: 1.51
+      high: 3.259
+      level: 95
+  notes: Table upper 3.25. Recurrence or death. Residual confounding possible.
+  comparison:
+    type: survival
+    comparator:
+      label: Employed
+    adjusted_for:
+    - label: Clinical stage
+    - label: Breast cancer subtype
+  claim_id: PMC13881507.c50
+  context_id: ctx1
+- backed_by:
+  - e8
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Medicare vs Private 1.67 (0.53-5.34)
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Medicare
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Recurrence-free survival
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    hazard_ratio: 1.67
+    ci:
+      low: 0.53
+      high: 5.34
+      level: 95
+    global_p: 0.0421
+  notes: CI spans one. P is for all insurance categories. Recurrence or death.
+  comparison:
+    type: survival
+    comparator:
+      label: Private insurance
+    adjusted_for:
+    - label: Clinical stage
+    - label: Breast cancer subtype
+  claim_id: PMC13881507.c51
+  context_id: ctx1
+discrepancies:
+- discrepancy_id: PMC13881507.d01
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: Median household income primarily ranged from $45,000-$79,999 (57%), followed by $80,000-$119,999 (39%).
+  - locator:
+      section: Results
+      figure_or_table: Table 1
+    quote: 80,000-119,999 304 (28.7%) ≥120,000 112 (10.6%)
+  claim_ids:
+  - PMC13881507.c01
+- discrepancy_id: PMC13881507.d02
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: Despite 78% (801/1034) of patients with complete receptor information in our total study cohort having hormone
+      receptor positive breast cancer, only 57% (590/1041) received endocrine therapy of the 1,041 patients with recorded
+      information on endocrine therapy use.
+  - locator:
+      section: Results
+    quote: When accounting for hormone receptor positive patients only, 75% (597/801) received endocrine therapy.
+  claim_ids:
+  - PMC13881507.c06
+  - PMC13881507.c07
+- discrepancy_id: PMC13881507.d03
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: 'Univariate logistic regression analysis indicated that patients with Medicaid and those who were self-pay or uninsured
+      were significantly more likely to receive chemotherapy as compared to patients with private insurance (OR Medicaid vs
+      Private: 2.04, 95% CI, 1.33-3.11; OR Self-pay or Uninsured vs Private: 1.74, 95% CI 1.00-3.01; overall p=0.003) (Figure
+      1).'
+  - read_from_figure: true
+    quote: Printed counts 113/114 and 521/812 imply a much larger odds ratio than 2.04 shown alongside.
+    locator:
+      section: Results
+      figure_or_table: Figure 1A
+  claim_ids:
+  - PMC13881507.c08
+- discrepancy_id: PMC13881507.d04
+  kind: within_paper
+  statements:
+  - read_from_figure: true
+    quote: ADI Q3 upper limit printed as 1.36.
+    locator:
+      section: Results
+      figure_or_table: Figure 1C
+  - read_from_figure: true
+    quote: Logistic model interval for Q3 has upper limit 1.084.
+    locator:
+      section: Results
+      figure_or_table: Table S2
+  claim_ids:
+  - PMC13881507.c22
+- discrepancy_id: PMC13881507.d05
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: Additionally, an assessment of outcomes related to employment status by multivariable analysis adjusted for breast
+      cancer subtype and clinical stage revealed patients who were unemployed exhibited worse OS than employed patients (HR
+      2.66, 95% CI 1.68-4.21; p<.0001).
+  - locator:
+      section: Discussion
+    quote: Overall, Medicare insurance status was the single most influential SDH factor with a HR of 2.81 followed by unemployed
+      employment status (HR 2.49).
+  claim_ids:
+  - PMC13881507.c45

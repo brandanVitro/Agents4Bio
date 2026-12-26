@@ -1,0 +1,1615 @@
+schema_version: '0.4'
+paper_id: PMC13890101
+claims:
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    quote: Of the 139 included patients, 23 (16.5%) were classified as gBRCA1/2m and 116 (83.5%) as gBRCA1/2wt.
+  rests_on: text
+  subject:
+    kind: measured_outcome
+    label: Germline BRCA1/2 variant classified pathogenic or likely pathogenic
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Tested subset
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    numerator: 23
+    denominator: 139
+    percent: 16.5
+  notes: 39 of 178 lacked documentation. No separate gene estimates.
+  claim_id: PMC13890101.c01
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Age at treatment initiation, years Median (quartiles) 56.3 (49.3-66.8) 51.5 (38.4-61.5) 0.038*
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: age
+    id: EFO:0000246
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Pathogenic or likely pathogenic germline BRCA1/2 variant
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.038
+    median_years: 51.5
+    q1: 38.4
+    q3: 61.5
+    reference_years: 56.3
+    reference_q1: 49.3
+    reference_q3: 66.8
+  notes: At initiation.
+  comparison:
+    type: two_group
+    comparator:
+      label: No pathogenic or likely pathogenic germline BRCA1/2 variant
+  claim_id: PMC13890101.c02
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: The chemotherapy backbone was comparable between groups, with carboplatin plus gemcitabine administered to 56.5%
+      of patients in the gBRCA1/2m group and 56.0% of those in the gBRCA1/2wt group, whereas taxane monotherapy was used in
+      34.8% and 40.5% of patients, respectively (p = 0.867).
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Chemotherapy backbone
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Pathogenic or likely pathogenic germline BRCA1/2 variant
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.867
+    platinum_percent: 56.5
+    reference_platinum_percent: 56
+    taxane_percent: 34.8
+    reference_taxane_percent: 40.5
+  notes: Platinum uncertain for six patients.
+  comparison:
+    type: two_group
+    comparator:
+      label: No pathogenic or likely pathogenic germline BRCA1/2 variant
+  claim_id: PMC13890101.c03
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: No significant differences were observed between groups with respect to ECOG performance status, comorbidities,
+      chemotherapy backbone, initial disease presentation (de novo metastatic versus recurrent disease) or the presence of
+      lung, liver, or CNS metastases.
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Other baseline characteristics
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Pathogenic or likely pathogenic germline BRCA1/2 variant
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    ecog_p: 0.386
+    comorbidity_p: 0.621
+    metastatic_sites_p: 0.851
+  notes: Initial presentation also similar (p>0.999).
+  comparison:
+    type: two_group
+    comparator:
+      label: No pathogenic or likely pathogenic germline BRCA1/2 variant
+  claim_id: PMC13890101.c04
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    quote: Among patients with an evaluable best response (n = 138), ORR was 78.3% (18/23) in the gBRCA1/2m group and 52.2%
+      (60/115) in the gBRCA1/2wt group (p = 0.038; Cramér's V = 0.20, 95% CI 0.02-0.36).
+  rests_on: text
+  subject:
+    kind: measured_outcome
+    label: Objective response
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Pathogenic or likely pathogenic germline BRCA1/2 variant
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.038
+    numerator: 18
+    denominator: 23
+    percent: 78.3
+    reference_count: 60
+    reference_n: 115
+    reference_percent: 52.2
+    cramers_v: 0.2
+    ci:
+      low: 0.02
+      high: 0.36
+      level: 95
+  notes: Interval for Cramér V. One unevaluable noncarrier. Cannot separate chemotherapy sensitivity from immunotherapy contribution.
+  comparison:
+    type: two_group
+    comparator:
+      label: No pathogenic or likely pathogenic germline BRCA1/2 variant
+  claim_id: PMC13890101.c05
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Figure 2
+    quote: Median PFS was 11.1 months in the gBRCA1/2m group and 8.3 months in the gBRCA1/2wt group, with no significant difference
+      between survival curves (log-rank p = 0.181) (Fig. 2).
+  rests_on: both
+  subject:
+    kind: exposure
+    label: Pathogenic or likely pathogenic germline BRCA1/2 variant
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: progression free survival
+    id: EFO:0004920
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.181
+    median_months: 11.1
+    reference_months: 8.3
+  notes: Log-rank, median follow-up 17.8 vs 12.3 months. Few at risk late.
+  comparison:
+    type: survival
+    comparator:
+      label: No pathogenic or likely pathogenic germline BRCA1/2 variant
+  claim_id: PMC13890101.c06
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Figure 3
+    quote: Median OS was 26.1 months in the gBRCA1/2m group and 20.4 months in the gBRCA1/2wt group, with no significant difference
+      between survival curves (log-rank p = 0.244) (Fig. 3).
+  rests_on: both
+  subject:
+    kind: exposure
+    label: Pathogenic or likely pathogenic germline BRCA1/2 variant
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.244
+    median_months: 26.1
+    reference_months: 20.4
+  notes: Log-rank, median follow-up 17.8 vs 12.3 months. Few at risk late.
+  comparison:
+    type: survival
+    comparator:
+      label: No pathogenic or likely pathogenic germline BRCA1/2 variant
+  claim_id: PMC13890101.c07
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Gastrointestinal 24 (20.7%) 7 (30.4%) 0.466
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Gastrointestinal adverse events grade ≥2
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Pathogenic or likely pathogenic germline BRCA1/2 variant
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.466
+    numerator: 7
+    denominator: 23
+    percent: 30.4
+    reference_count: 24
+    reference_percent: 20.7
+    reference_n: 116
+  notes: Retrospective including post-discontinuation reports, limited precision.
+  comparison:
+    type: two_group
+    comparator:
+      label: No pathogenic or likely pathogenic germline BRCA1/2 variant
+  claim_id: PMC13890101.c08
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Haematological 59 (50.9%) 16 (69.6%) 0.169
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Hematological adverse events grade ≥2
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Pathogenic or likely pathogenic germline BRCA1/2 variant
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.169
+    numerator: 16
+    denominator: 23
+    percent: 69.6
+    reference_count: 59
+    reference_percent: 50.9
+    reference_n: 116
+  notes: Retrospective including post-discontinuation reports, limited precision.
+  comparison:
+    type: two_group
+    comparator:
+      label: No pathogenic or likely pathogenic germline BRCA1/2 variant
+  claim_id: PMC13890101.c09
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Cardiovascular 2 (1.7%) 0 (0.0%) >0.999
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Cardiovascular adverse events grade ≥2
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Pathogenic or likely pathogenic germline BRCA1/2 variant
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value:
+      value: 0.999
+      relation: above
+    numerator: 0
+    denominator: 23
+    percent: 0
+    reference_count: 2
+    reference_percent: 1.7
+    reference_n: 116
+  notes: Retrospective including post-discontinuation reports, limited precision.
+  comparison:
+    type: two_group
+    comparator:
+      label: No pathogenic or likely pathogenic germline BRCA1/2 variant
+  claim_id: PMC13890101.c10
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Pulmonary 6 (5.2%) 0 (0.0%) 0.589
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Pulmonary adverse events grade ≥2
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Pathogenic or likely pathogenic germline BRCA1/2 variant
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.589
+    numerator: 0
+    denominator: 23
+    percent: 0
+    reference_count: 6
+    reference_percent: 5.2
+    reference_n: 116
+  notes: Retrospective including post-discontinuation reports, limited precision.
+  comparison:
+    type: two_group
+    comparator:
+      label: No pathogenic or likely pathogenic germline BRCA1/2 variant
+  claim_id: PMC13890101.c11
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Neurological 9 (7.8%) 0 (0.0%) 0.356
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Neurological adverse events grade ≥2
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Pathogenic or likely pathogenic germline BRCA1/2 variant
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.356
+    numerator: 0
+    denominator: 23
+    percent: 0
+    reference_count: 9
+    reference_percent: 7.8
+    reference_n: 116
+  notes: Retrospective including post-discontinuation reports, limited precision.
+  comparison:
+    type: two_group
+    comparator:
+      label: No pathogenic or likely pathogenic germline BRCA1/2 variant
+  claim_id: PMC13890101.c12
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Renal 1 (0.9%) 0 (0.0%) >0.999
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Renal adverse events grade ≥2
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Pathogenic or likely pathogenic germline BRCA1/2 variant
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value:
+      value: 0.999
+      relation: above
+    numerator: 0
+    denominator: 23
+    percent: 0
+    reference_count: 1
+    reference_percent: 0.9
+    reference_n: 116
+  notes: Retrospective including post-discontinuation reports, limited precision.
+  comparison:
+    type: two_group
+    comparator:
+      label: No pathogenic or likely pathogenic germline BRCA1/2 variant
+  claim_id: PMC13890101.c13
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Cutaneous 4 (3.5%) 1 (4.3%) >0.999
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Cutaneous adverse events grade ≥2
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Pathogenic or likely pathogenic germline BRCA1/2 variant
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value:
+      value: 0.999
+      relation: above
+    numerator: 1
+    denominator: 23
+    percent: 4.3
+    reference_count: 4
+    reference_percent: 3.5
+    reference_n: 116
+  notes: Retrospective including post-discontinuation reports, limited precision.
+  comparison:
+    type: two_group
+    comparator:
+      label: No pathogenic or likely pathogenic germline BRCA1/2 variant
+  claim_id: PMC13890101.c14
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Musculoskeletal 1 (0.9%) 0 (0.0%) >0.999
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Musculoskeletal adverse events grade ≥2
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Pathogenic or likely pathogenic germline BRCA1/2 variant
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value:
+      value: 0.999
+      relation: above
+    numerator: 0
+    denominator: 23
+    percent: 0
+    reference_count: 1
+    reference_percent: 0.9
+    reference_n: 116
+  notes: Retrospective including post-discontinuation reports, limited precision.
+  comparison:
+    type: two_group
+    comparator:
+      label: No pathogenic or likely pathogenic germline BRCA1/2 variant
+  claim_id: PMC13890101.c15
+  context_id: ctx1
+- backed_by:
+  - e4
+  locator:
+    section: Results
+    figure_or_table: Table S1
+    quote: In multivariable logistic regression, germline BRCA1/2 mutation status was associated with increased odds of objective
+      response (OR 6.172, 95% CI 1.581-24.091; p = 0.009).
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Objective response
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Pathogenic or likely pathogenic germline BRCA1/2 variant
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.009
+    odds_ratio: 6.172
+    ci:
+      low: 1.581
+      high: 24.091
+      level: 95
+  notes: Complete cases with 77 responses. Two unknown chemotherapy cases retained, coefficient not estimable. Treatment-specific
+    prediction unresolved.
+  comparison:
+    type: two_group
+    comparator:
+      label: No pathogenic or likely pathogenic germline BRCA1/2 variant
+    adjusted_for:
+    - label: Age
+    - label: ECOG
+    - label: Comorbidities
+    - label: Chemotherapy
+    - label: Initial stage
+    - label: Lung, liver or CNS involvement
+  claim_id: PMC13890101.c16
+  context_id: ctx1
+- backed_by:
+  - e5
+  locator:
+    section: Results
+    figure_or_table: Table S2
+    quote: In the multivariable Cox model for OS, germline BRCA1/2 mutation status was associated with a lower risk of death
+      (HR 0.427, 95% CI 0.183-0.996; p = 0.049).
+  rests_on: both
+  subject:
+    kind: exposure
+    label: Pathogenic or likely pathogenic germline BRCA1/2 variant
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.049
+    hazard_ratio: 0.427
+    ci:
+      low: 0.183
+      high: 0.996
+      level: 95
+  notes: Exploratory. Only 52 deaths for ten reported parameters. Global PH p=.160. Adjusted germline result borderline despite
+    crude null.
+  comparison:
+    type: survival
+    comparator:
+      label: No pathogenic or likely pathogenic germline BRCA1/2 variant
+    adjusted_for:
+    - label: Age
+    - label: ECOG
+    - label: Comorbidities
+    - label: Chemotherapy
+    - label: Initial stage
+    - label: Lung, liver or CNS involvement
+  claim_id: PMC13890101.c17
+  context_id: ctx1
+- backed_by:
+  - e5
+  locator:
+    section: Results
+    figure_or_table: Table S3
+    quote: Germline BRCA1/2 mutation status was not significantly associated with PFS in the multivariable Cox model (HR 0.602,
+      95% CI 0.331-1.096; p = 0.097).
+  rests_on: both
+  subject:
+    kind: exposure
+    label: Pathogenic or likely pathogenic germline BRCA1/2 variant
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: progression free survival
+    id: EFO:0004920
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.097
+    hazard_ratio: 0.602
+    ci:
+      low: 0.331
+      high: 1.096
+      level: 95
+  notes: 91 events. Global PH p=.097. Four missing backbones excluded, two remain in unknown category.
+  comparison:
+    type: survival
+    comparator:
+      label: No pathogenic or likely pathogenic germline BRCA1/2 variant
+    adjusted_for:
+    - label: Age
+    - label: ECOG
+    - label: Comorbidities
+    - label: Chemotherapy
+    - label: Initial stage
+    - label: Lung, liver or CNS involvement
+  claim_id: PMC13890101.c18
+  context_id: ctx1
+- backed_by:
+  - e4
+  locator:
+    section: Results
+    figure_or_table: Table S1
+    quote: In addition, de novo metastatic disease was associated with a higher likelihood of response (OR 5.254, 95% CI 2.113-13.067;
+      p < 0.001) (Table S1).
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Objective response
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Per additional year
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.601
+    odds_ratio: 0.989
+    ci:
+      low: 0.951
+      high: 1.03
+      level: 95
+  notes: Complete cases with 77 responses. Two unknown chemotherapy cases retained, coefficient not estimable. Treatment-specific
+    prediction unresolved.
+  comparison:
+    type: two_group
+    comparator:
+      label: One year younger
+    adjusted_for:
+    - label: Germline status
+    - label: ECOG
+    - label: Comorbidities
+    - label: Chemotherapy
+    - label: Initial stage
+    - label: Lung, liver or CNS involvement
+  claim_id: PMC13890101.c19
+  context_id: ctx1
+- backed_by:
+  - e5
+  locator:
+    section: Results
+    figure_or_table: Table S2
+    quote: No statistically significant evidence of violation of the proportional-hazards assumption was detected by the global
+      Schoenfeld residual-based test (p = 0.160) (Table S2).
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Per additional year
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.203
+    hazard_ratio: 0.98
+    ci:
+      low: 0.95
+      high: 1.011
+      level: 95
+  notes: Exploratory. Only 52 deaths for ten reported parameters. Global PH p=.160. Adjusted germline result borderline despite
+    crude null.
+  comparison:
+    type: survival
+    comparator:
+      label: One year younger
+    adjusted_for:
+    - label: Germline status
+    - label: ECOG
+    - label: Comorbidities
+    - label: Chemotherapy
+    - label: Initial stage
+    - label: Lung, liver or CNS involvement
+  claim_id: PMC13890101.c20
+  context_id: ctx1
+- backed_by:
+  - e5
+  locator:
+    section: Results
+    figure_or_table: Table S3
+    quote: No statistically significant evidence of violation of the proportional-hazards assumption was detected by the global
+      Schoenfeld residual-based test (p = 0.097) (Table S3).
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Per additional year
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: progression free survival
+    id: EFO:0004920
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.205
+    hazard_ratio: 0.986
+    ci:
+      low: 0.964
+      high: 1.008
+      level: 95
+  notes: 91 events. Global PH p=.097. Four missing backbones excluded, two remain in unknown category.
+  comparison:
+    type: survival
+    comparator:
+      label: One year younger
+    adjusted_for:
+    - label: Germline status
+    - label: ECOG
+    - label: Comorbidities
+    - label: Chemotherapy
+    - label: Initial stage
+    - label: Lung, liver or CNS involvement
+  claim_id: PMC13890101.c21
+  context_id: ctx1
+- backed_by:
+  - e4
+  locator:
+    section: Results
+    figure_or_table: Table S1
+    quote: In addition, de novo metastatic disease was associated with a higher likelihood of response (OR 5.254, 95% CI 2.113-13.067;
+      p < 0.001) (Table S1).
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Objective response
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: ECOG 1
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.956
+    odds_ratio: 0.976
+    ci:
+      low: 0.405
+      high: 2.347
+      level: 95
+  notes: Complete cases with 77 responses. Two unknown chemotherapy cases retained, coefficient not estimable. Treatment-specific
+    prediction unresolved.
+  comparison:
+    type: two_group
+    comparator:
+      label: ECOG 0
+    adjusted_for:
+    - label: Germline status
+    - label: Age
+    - label: Comorbidities
+    - label: Chemotherapy
+    - label: Initial stage
+    - label: Lung, liver or CNS involvement
+  claim_id: PMC13890101.c22
+  context_id: ctx1
+- backed_by:
+  - e5
+  locator:
+    section: Results
+    figure_or_table: Table S2
+    quote: No statistically significant evidence of violation of the proportional-hazards assumption was detected by the global
+      Schoenfeld residual-based test (p = 0.160) (Table S2).
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: ECOG 1
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.016
+    hazard_ratio: 2.22
+    ci:
+      low: 1.16
+      high: 4.25
+      level: 95
+  notes: Exploratory. Only 52 deaths for ten reported parameters. Global PH p=.160. Adjusted germline result borderline despite
+    crude null.
+  comparison:
+    type: survival
+    comparator:
+      label: ECOG 0
+    adjusted_for:
+    - label: Germline status
+    - label: Age
+    - label: Comorbidities
+    - label: Chemotherapy
+    - label: Initial stage
+    - label: Lung, liver or CNS involvement
+  claim_id: PMC13890101.c23
+  context_id: ctx1
+- backed_by:
+  - e5
+  locator:
+    section: Results
+    figure_or_table: Table S3
+    quote: No statistically significant evidence of violation of the proportional-hazards assumption was detected by the global
+      Schoenfeld residual-based test (p = 0.097) (Table S3).
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: ECOG 1
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: progression free survival
+    id: EFO:0004920
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.694
+    hazard_ratio: 1.101
+    ci:
+      low: 0.683
+      high: 1.773
+      level: 95
+  notes: 91 events. Global PH p=.097. Four missing backbones excluded, two remain in unknown category.
+  comparison:
+    type: survival
+    comparator:
+      label: ECOG 0
+    adjusted_for:
+    - label: Germline status
+    - label: Age
+    - label: Comorbidities
+    - label: Chemotherapy
+    - label: Initial stage
+    - label: Lung, liver or CNS involvement
+  claim_id: PMC13890101.c24
+  context_id: ctx1
+- backed_by:
+  - e4
+  locator:
+    section: Results
+    figure_or_table: Table S1
+    quote: In addition, de novo metastatic disease was associated with a higher likelihood of response (OR 5.254, 95% CI 2.113-13.067;
+      p < 0.001) (Table S1).
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Objective response
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: ECOG 2
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.813
+    odds_ratio: 1.369
+    ci:
+      low: 0.101
+      high: 18.493
+      level: 95
+  notes: Complete cases with 77 responses. Two unknown chemotherapy cases retained, coefficient not estimable. Treatment-specific
+    prediction unresolved.
+  comparison:
+    type: two_group
+    comparator:
+      label: ECOG 0
+    adjusted_for:
+    - label: Germline status
+    - label: Age
+    - label: Comorbidities
+    - label: Chemotherapy
+    - label: Initial stage
+    - label: Lung, liver or CNS involvement
+  claim_id: PMC13890101.c25
+  context_id: ctx1
+- backed_by:
+  - e5
+  locator:
+    section: Results
+    figure_or_table: Table S2
+    quote: No statistically significant evidence of violation of the proportional-hazards assumption was detected by the global
+      Schoenfeld residual-based test (p = 0.160) (Table S2).
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: ECOG 2
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.023
+    hazard_ratio: 6.51
+    ci:
+      low: 1.287
+      high: 32.917
+      level: 95
+  notes: Exploratory. Only 52 deaths for ten reported parameters. Global PH p=.160. Adjusted germline result borderline despite
+    crude null.
+  comparison:
+    type: survival
+    comparator:
+      label: ECOG 0
+    adjusted_for:
+    - label: Germline status
+    - label: Age
+    - label: Comorbidities
+    - label: Chemotherapy
+    - label: Initial stage
+    - label: Lung, liver or CNS involvement
+  claim_id: PMC13890101.c26
+  context_id: ctx1
+- backed_by:
+  - e5
+  locator:
+    section: Results
+    figure_or_table: Table S3
+    quote: No statistically significant evidence of violation of the proportional-hazards assumption was detected by the global
+      Schoenfeld residual-based test (p = 0.097) (Table S3).
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: ECOG 2
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: progression free survival
+    id: EFO:0004920
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.668
+    hazard_ratio: 1.387
+    ci:
+      low: 0.31
+      high: 6.2
+      level: 95
+  notes: 91 events. Global PH p=.097. Four missing backbones excluded, two remain in unknown category.
+  comparison:
+    type: survival
+    comparator:
+      label: ECOG 0
+    adjusted_for:
+    - label: Germline status
+    - label: Age
+    - label: Comorbidities
+    - label: Chemotherapy
+    - label: Initial stage
+    - label: Lung, liver or CNS involvement
+  claim_id: PMC13890101.c27
+  context_id: ctx1
+- backed_by:
+  - e4
+  locator:
+    section: Results
+    figure_or_table: Table S1
+    quote: In addition, de novo metastatic disease was associated with a higher likelihood of response (OR 5.254, 95% CI 2.113-13.067;
+      p < 0.001) (Table S1).
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Objective response
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Any comorbidity
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.136
+    odds_ratio: 0.473
+    ci:
+      low: 0.177
+      high: 1.264
+      level: 95
+  notes: Complete cases with 77 responses. Two unknown chemotherapy cases retained, coefficient not estimable. Treatment-specific
+    prediction unresolved.
+  comparison:
+    type: two_group
+    comparator:
+      label: None
+    adjusted_for:
+    - label: Germline status
+    - label: Age
+    - label: ECOG
+    - label: Chemotherapy
+    - label: Initial stage
+    - label: Lung, liver or CNS involvement
+  claim_id: PMC13890101.c28
+  context_id: ctx1
+- backed_by:
+  - e5
+  locator:
+    section: Results
+    figure_or_table: Table S2
+    quote: No statistically significant evidence of violation of the proportional-hazards assumption was detected by the global
+      Schoenfeld residual-based test (p = 0.160) (Table S2).
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Any comorbidity
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.992
+    hazard_ratio: 0.996
+    ci:
+      low: 0.493
+      high: 2.014
+      level: 95
+  notes: Exploratory. Only 52 deaths for ten reported parameters. Global PH p=.160. Adjusted germline result borderline despite
+    crude null.
+  comparison:
+    type: survival
+    comparator:
+      label: None
+    adjusted_for:
+    - label: Germline status
+    - label: Age
+    - label: ECOG
+    - label: Chemotherapy
+    - label: Initial stage
+    - label: Lung, liver or CNS involvement
+  claim_id: PMC13890101.c29
+  context_id: ctx1
+- backed_by:
+  - e5
+  locator:
+    section: Results
+    figure_or_table: Table S3
+    quote: No statistically significant evidence of violation of the proportional-hazards assumption was detected by the global
+      Schoenfeld residual-based test (p = 0.097) (Table S3).
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Any comorbidity
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: progression free survival
+    id: EFO:0004920
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.419
+    hazard_ratio: 1.246
+    ci:
+      low: 0.731
+      high: 2.122
+      level: 95
+  notes: 91 events. Global PH p=.097. Four missing backbones excluded, two remain in unknown category.
+  comparison:
+    type: survival
+    comparator:
+      label: None
+    adjusted_for:
+    - label: Germline status
+    - label: Age
+    - label: ECOG
+    - label: Chemotherapy
+    - label: Initial stage
+    - label: Lung, liver or CNS involvement
+  claim_id: PMC13890101.c30
+  context_id: ctx1
+- backed_by:
+  - e4
+  locator:
+    section: Results
+    figure_or_table: Table S1
+    quote: In addition, de novo metastatic disease was associated with a higher likelihood of response (OR 5.254, 95% CI 2.113-13.067;
+      p < 0.001) (Table S1).
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Objective response
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Taxane
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.739
+    odds_ratio: 1.155
+    ci:
+      low: 0.495
+      high: 2.694
+      level: 95
+  notes: Complete cases with 77 responses. Two unknown chemotherapy cases retained, coefficient not estimable. Treatment-specific
+    prediction unresolved.
+  comparison:
+    type: two_group
+    comparator:
+      label: Carboplatin and gemcitabine
+    adjusted_for:
+    - label: Germline status
+    - label: Age
+    - label: ECOG
+    - label: Comorbidities
+    - label: Initial stage
+    - label: Lung, liver or CNS involvement
+  claim_id: PMC13890101.c31
+  context_id: ctx1
+- backed_by:
+  - e5
+  locator:
+    section: Results
+    figure_or_table: Table S2
+    quote: No statistically significant evidence of violation of the proportional-hazards assumption was detected by the global
+      Schoenfeld residual-based test (p = 0.160) (Table S2).
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Taxane
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.781
+    hazard_ratio: 1.092
+    ci:
+      low: 0.586
+      high: 2.035
+      level: 95
+  notes: Exploratory. Only 52 deaths for ten reported parameters. Global PH p=.160. Adjusted germline result borderline despite
+    crude null.
+  comparison:
+    type: survival
+    comparator:
+      label: Carboplatin and gemcitabine
+    adjusted_for:
+    - label: Germline status
+    - label: Age
+    - label: ECOG
+    - label: Comorbidities
+    - label: Initial stage
+    - label: Lung, liver or CNS involvement
+  claim_id: PMC13890101.c32
+  context_id: ctx1
+- backed_by:
+  - e5
+  locator:
+    section: Results
+    figure_or_table: Table S3
+    quote: No statistically significant evidence of violation of the proportional-hazards assumption was detected by the global
+      Schoenfeld residual-based test (p = 0.097) (Table S3).
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Taxane
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: progression free survival
+    id: EFO:0004920
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.924
+    hazard_ratio: 1.023
+    ci:
+      low: 0.637
+      high: 1.645
+      level: 95
+  notes: 91 events. Global PH p=.097. Four missing backbones excluded, two remain in unknown category.
+  comparison:
+    type: survival
+    comparator:
+      label: Carboplatin and gemcitabine
+    adjusted_for:
+    - label: Germline status
+    - label: Age
+    - label: ECOG
+    - label: Comorbidities
+    - label: Initial stage
+    - label: Lung, liver or CNS involvement
+  claim_id: PMC13890101.c33
+  context_id: ctx1
+- backed_by:
+  - e5
+  locator:
+    section: Results
+    figure_or_table: Table S2
+    quote: No statistically significant evidence of violation of the proportional-hazards assumption was detected by the global
+      Schoenfeld residual-based test (p = 0.160) (Table S2).
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Unknown backbone category
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.591
+    hazard_ratio: 1.813
+    ci:
+      low: 0.208
+      high: 15.834
+      level: 95
+  notes: Exploratory. Only 52 deaths for ten reported parameters. Global PH p=.160. Adjusted germline result borderline despite
+    crude null.
+  comparison:
+    type: survival
+    comparator:
+      label: Carboplatin and gemcitabine
+    adjusted_for:
+    - label: Germline status
+    - label: Age
+    - label: ECOG
+    - label: Comorbidities
+    - label: Initial stage
+    - label: Lung, liver or CNS involvement
+  claim_id: PMC13890101.c34
+  context_id: ctx1
+- backed_by:
+  - e5
+  locator:
+    section: Results
+    figure_or_table: Table S3
+    quote: No statistically significant evidence of violation of the proportional-hazards assumption was detected by the global
+      Schoenfeld residual-based test (p = 0.097) (Table S3).
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Unknown backbone category
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: progression free survival
+    id: EFO:0004920
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.864
+    hazard_ratio: 1.143
+    ci:
+      low: 0.248
+      high: 5.273
+      level: 95
+  notes: 91 events. Global PH p=.097. Four missing backbones excluded, two remain in unknown category.
+  comparison:
+    type: survival
+    comparator:
+      label: Carboplatin and gemcitabine
+    adjusted_for:
+    - label: Germline status
+    - label: Age
+    - label: ECOG
+    - label: Comorbidities
+    - label: Initial stage
+    - label: Lung, liver or CNS involvement
+  claim_id: PMC13890101.c35
+  context_id: ctx1
+- backed_by:
+  - e4
+  locator:
+    section: Results
+    figure_or_table: Table S1
+    quote: In addition, de novo metastatic disease was associated with a higher likelihood of response (OR 5.254, 95% CI 2.113-13.067;
+      p < 0.001) (Table S1).
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Objective response
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: De novo metastatic
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    odds_ratio: 5.254
+    ci:
+      low: 2.113
+      high: 13.067
+      level: 95
+  notes: Complete cases with 77 responses. Two unknown chemotherapy cases retained, coefficient not estimable. Treatment-specific
+    prediction unresolved.
+  comparison:
+    type: two_group
+    comparator:
+      label: Initially M0 then recurrent
+    adjusted_for:
+    - label: Germline status
+    - label: Age
+    - label: ECOG
+    - label: Comorbidities
+    - label: Chemotherapy
+    - label: Lung, liver or CNS involvement
+  claim_id: PMC13890101.c36
+  context_id: ctx1
+- backed_by:
+  - e5
+  locator:
+    section: Results
+    figure_or_table: Table S2
+    quote: No statistically significant evidence of violation of the proportional-hazards assumption was detected by the global
+      Schoenfeld residual-based test (p = 0.160) (Table S2).
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: De novo metastatic
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.167
+    hazard_ratio: 0.605
+    ci:
+      low: 0.296
+      high: 1.233
+      level: 95
+  notes: Exploratory. Only 52 deaths for ten reported parameters. Global PH p=.160. Adjusted germline result borderline despite
+    crude null.
+  comparison:
+    type: survival
+    comparator:
+      label: Initially M0 then recurrent
+    adjusted_for:
+    - label: Germline status
+    - label: Age
+    - label: ECOG
+    - label: Comorbidities
+    - label: Chemotherapy
+    - label: Lung, liver or CNS involvement
+  claim_id: PMC13890101.c37
+  context_id: ctx1
+- backed_by:
+  - e5
+  locator:
+    section: Results
+    figure_or_table: Table S3
+    quote: No statistically significant evidence of violation of the proportional-hazards assumption was detected by the global
+      Schoenfeld residual-based test (p = 0.097) (Table S3).
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: De novo metastatic
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: progression free survival
+    id: EFO:0004920
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.141
+    hazard_ratio: 0.685
+    ci:
+      low: 0.414
+      high: 1.133
+      level: 95
+  notes: 91 events. Global PH p=.097. Four missing backbones excluded, two remain in unknown category.
+  comparison:
+    type: survival
+    comparator:
+      label: Initially M0 then recurrent
+    adjusted_for:
+    - label: Germline status
+    - label: Age
+    - label: ECOG
+    - label: Comorbidities
+    - label: Chemotherapy
+    - label: Lung, liver or CNS involvement
+  claim_id: PMC13890101.c38
+  context_id: ctx1
+- backed_by:
+  - e4
+  locator:
+    section: Results
+    figure_or_table: Table S1
+    quote: In addition, de novo metastatic disease was associated with a higher likelihood of response (OR 5.254, 95% CI 2.113-13.067;
+      p < 0.001) (Table S1).
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Objective response
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Lung, liver or CNS metastasis
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.979
+    odds_ratio: 0.989
+    ci:
+      low: 0.428
+      high: 2.286
+      level: 95
+  notes: Complete cases with 77 responses. Two unknown chemotherapy cases retained, coefficient not estimable. Treatment-specific
+    prediction unresolved.
+  comparison:
+    type: two_group
+    comparator:
+      label: None of these sites
+    adjusted_for:
+    - label: Germline status
+    - label: Age
+    - label: ECOG
+    - label: Comorbidities
+    - label: Chemotherapy
+    - label: Initial stage
+  claim_id: PMC13890101.c39
+  context_id: ctx1
+- backed_by:
+  - e5
+  locator:
+    section: Results
+    figure_or_table: Table S2
+    quote: No statistically significant evidence of violation of the proportional-hazards assumption was detected by the global
+      Schoenfeld residual-based test (p = 0.160) (Table S2).
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Lung, liver or CNS metastasis
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.041
+    hazard_ratio: 2.063
+    ci:
+      low: 1.03
+      high: 4.128
+      level: 95
+  notes: Exploratory. Only 52 deaths for ten reported parameters. Global PH p=.160. Adjusted germline result borderline despite
+    crude null.
+  comparison:
+    type: survival
+    comparator:
+      label: None of these sites
+    adjusted_for:
+    - label: Germline status
+    - label: Age
+    - label: ECOG
+    - label: Comorbidities
+    - label: Chemotherapy
+    - label: Initial stage
+  claim_id: PMC13890101.c40
+  context_id: ctx1
+- backed_by:
+  - e5
+  locator:
+    section: Results
+    figure_or_table: Table S3
+    quote: No statistically significant evidence of violation of the proportional-hazards assumption was detected by the global
+      Schoenfeld residual-based test (p = 0.097) (Table S3).
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Lung, liver or CNS metastasis
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: progression free survival
+    id: EFO:0004920
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.066
+    hazard_ratio: 1.546
+    ci:
+      low: 0.972
+      high: 2.458
+      level: 95
+  notes: 91 events. Global PH p=.097. Four missing backbones excluded, two remain in unknown category.
+  comparison:
+    type: survival
+    comparator:
+      label: None of these sites
+    adjusted_for:
+    - label: Germline status
+    - label: Age
+    - label: ECOG
+    - label: Comorbidities
+    - label: Chemotherapy
+    - label: Initial stage
+  claim_id: PMC13890101.c41
+  context_id: ctx1
