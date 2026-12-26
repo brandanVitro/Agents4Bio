@@ -1,0 +1,2217 @@
+schema_version: '0.4'
+paper_id: PMC13857746
+claims:
+- subject:
+    kind: measured_outcome
+    label: referral after starting therapy elsewhere
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: adult T-cell leukemia/lymphoma
+    id: MONDO:0019471
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1 and Figure 3
+    quote: Nineteen patients (39%) were untreated at their first visit to our center or received their first cycle here; 17
+      (35%) had started first-line therapy elsewhere and were first seen before progression; and 13 (27%) were first evaluated
+      at our tertiary center only after developing relapsed or refractory disease. The first visit occurred a median of 50
+      days after diagnosis (interquartile range [IQR], 9-176).
+  backed_by:
+  - e01
+  notes: Another 19 were untreated or first treated at the center. Median time to first visit 50 days.
+  reported_stats:
+    before_progression: 17
+    at_or_after_progression: 13
+  claim_id: PMC13857746.c01
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: transformation from indolent or chronic disease
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: adult T-cell leukemia/lymphoma
+    id: MONDO:0019471
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Nine patients (18%) had disease transformation from an antecedent indolent or chronic phase (median interval 26.5
+      months, range 7-114, recorded in eight).
+  backed_by:
+  - e01
+  notes: Median interval 26.5 months based on eight observations.
+  reported_stats:
+    numerator: 9
+    denominator: 49
+    percent: 18
+  claim_id: PMC13857746.c02
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: alternative initial lymphoma diagnosis
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: adult T-cell leukemia/lymphoma
+    id: MONDO:0019471
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1 and Table 1
+    quote: Thirteen patients (27%) had initially been diagnosed with another T-cell neoplasm (peripheral T-cell lymphoma,
+      5; mycosis fungoides, Sézary syndrome, or cutaneous T-cell lymphoma, 4; other T-cell lymphoma, 4) before HTLV-1 testing
+      established ATLL, which was confirmed by testing and pathology review at our center.
+  backed_by:
+  - e01
+  notes: Different T-cell neoplasm recorded before confirmation.
+  reported_stats:
+    numerator: 13
+    denominator: 49
+    percent: 27
+  claim_id: PMC13857746.c03
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: allogeneic transplantation
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: alternative initial diagnosis
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: Allogeneic HCT was performed in 2 of the 13 (15%) and in 6 of the 36 other patients (17%; p = 1.00), and survival
+      did not differ (median 14.0 versus 8.0 months; HR 0.86, 95% CI 0.44-1.69; p = 0.67).
+  backed_by:
+  - e01
+  notes: Two of 13 versus six of 36.
+  reported_stats:
+    first_percent: 15
+    other_percent: 17
+    p_value: 1
+  comparison:
+    type: two_group
+    comparator:
+      label: other patients
+  claim_id: PMC13857746.c04
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: alternative initial diagnosis
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: Allogeneic HCT was performed in 2 of the 13 (15%) and in 6 of the 36 other patients (17%; p = 1.00), and survival
+      did not differ (median 14.0 versus 8.0 months; HR 0.86, 95% CI 0.44-1.69; p = 0.67).
+  backed_by:
+  - e01
+  notes: Median 14 versus eight months. Origin includes the prior diagnosis date.
+  reported_stats:
+    hazard_ratio: 0.86
+    ci:
+      low: 0.44
+      high: 1.69
+      level: 95
+    p_value: 0.67
+  comparison:
+    type: survival
+    comparator:
+      label: other patients
+  claim_id: PMC13857746.c05
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: interval to first therapy
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: alternative initial diagnosis
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: 'Because the date of diagnosis for these patients is that of the initial diagnosis, the interval to first therapy
+      partly reflected that definition: the median was 24.0 days (IQR 5.0-85.0) versus 14.5 days (6.5-22.0; p = 0.34), and
+      an interval longer than one month occurred in 6 of 13 (46%) versus 4 of 36 (11%; odds ratio 6.5, 95% CI 1.2-41.0; p
+      = 0.014).'
+  backed_by:
+  - e01
+  notes: Mann-Whitney comparison from initial diagnosis.
+  reported_stats:
+    first_median_days: 24
+    other_median_days: 14.5
+    p_value: 0.34
+  comparison:
+    type: two_group
+    comparator:
+      label: other patients
+  claim_id: PMC13857746.c06
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: interval exceeding one month to first therapy
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: alternative initial diagnosis
+  direction: increase
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: 'Because the date of diagnosis for these patients is that of the initial diagnosis, the interval to first therapy
+      partly reflected that definition: the median was 24.0 days (IQR 5.0-85.0) versus 14.5 days (6.5-22.0; p = 0.34), and
+      an interval longer than one month occurred in 6 of 13 (46%) versus 4 of 36 (11%; odds ratio 6.5, 95% CI 1.2-41.0; p
+      = 0.014).'
+  backed_by:
+  - e01
+  notes: Six of 13 versus four of 36. Depends on date definition.
+  reported_stats:
+    odds_ratio: 6.5
+    ci:
+      low: 1.2
+      high: 41
+      level: 95
+    p_value: 0.014
+  comparison:
+    type: two_group
+    comparator:
+      label: other patients
+  claim_id: PMC13857746.c07
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: first-line zidovudine plus interferon exposure
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: adult T-cell leukemia/lymphoma
+    id: MONDO:0019471
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: Nine patients (18%) received first-line AZT/IFN-based therapy, seven without concurrent chemotherapy. This subgroup
+      was enriched for acute-subtype disease (8 of 9) and for transformation from antecedent indolent disease (4 of 9, 44%,
+      versus 18% cohort-wide).
+  backed_by:
+  - e01
+  notes: Seven without concurrent chemotherapy. Eight acute cases and four transformed. Median two lines of treatment across
+    the entire cohort.
+  reported_stats:
+    numerator: 9
+    denominator: 49
+    percent: 18
+  claim_id: PMC13857746.c08
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: first-line zidovudine plus interferon
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: increase
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: Unadjusted median OS was numerically longer in patients receiving first-line AZT/IFN than in other patients (21.0
+      versus 9.0 months; HR 0.64, 95% CI 0.28-1.47; p = 0.28); the difference did not persist after adjustment for transformation
+      status (HR 1.26, 95% CI 0.49-3.24).
+  backed_by:
+  - e01
+  notes: Median 21 versus nine months. The four longest survivors in this group had transformed disease.
+  reported_stats:
+    hazard_ratio: 0.64
+    ci:
+      low: 0.28
+      high: 1.47
+      level: 95
+    p_value: 0.28
+  comparison:
+    type: survival
+    comparator:
+      label: other first-line therapy
+  claim_id: PMC13857746.c09
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: first-line zidovudine plus interferon
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: not_reported
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: Unadjusted median OS was numerically longer in patients receiving first-line AZT/IFN than in other patients (21.0
+      versus 9.0 months; HR 0.64, 95% CI 0.28-1.47; p = 0.28); the difference did not persist after adjustment for transformation
+      status (HR 1.26, 95% CI 0.49-3.24).
+  backed_by:
+  - e01
+  notes: Estimate reversed with adjustment. Wide interval includes unity.
+  reported_stats:
+    hazard_ratio: 1.26
+    ci:
+      low: 0.49
+      high: 3.24
+      level: 95
+  comparison:
+    type: survival
+    adjusted_for:
+    - label: transformation
+    comparator:
+      label: other first-line therapy
+  claim_id: PMC13857746.c10
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: mortality
+    id: EFO:0004352
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: adult T-cell leukemia/lymphoma
+    id: MONDO:0019471
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1 and Figure 1
+    quote: At a median follow-up of 31.4 months among survivors (range 2-212), 41 of 49 patients (84%) had died.
+  backed_by:
+  - e01
+  notes: Median survivor follow-up 31.4 months. Five alive and three lost to follow-up.
+  reported_stats:
+    numerator: 41
+    denominator: 49
+    percent: 84
+  claim_id: PMC13857746.c11
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: adult T-cell leukemia/lymphoma
+    id: MONDO:0019471
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2A
+    quote: The median overall survival (OS) from diagnosis was 11.0 months (95% CI 6.0-15.0), with 24- and 60-month OS rates
+      of 18% and 12%.
+  backed_by:
+  - e01
+  notes: Conventional estimate from aggressive-phase diagnosis. Deaths before referral are missing.
+  reported_stats:
+    median_months: 11
+    ci:
+      low: 6
+      high: 15
+      level: 95
+    month24_percent: 18
+    month60_percent: 12
+  claim_id: PMC13857746.c12
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: lymphomatous subtype
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2A and Table 3
+    quote: The median OS was 11.0 months for acute and 9.0 months for lymphomatous disease (HR 1.59, 95% CI 0.85-3.01; p =
+      0.15; Figure 2A), with survival by subtype, first-line AZT/IFN, and first-line response summarized in Table S1.
+  backed_by:
+  - e01
+  notes: From diagnosis, median nine versus eleven months.
+  reported_stats:
+    hazard_ratio: 1.59
+    ci:
+      low: 0.85
+      high: 3.01
+      level: 95
+    p_value: 0.15
+  comparison:
+    type: survival
+    comparator:
+      label: acute subtype
+  claim_id: PMC13857746.c13
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: adult T-cell leukemia/lymphoma
+    id: MONDO:0019471
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2B
+    quote: With delayed entry at the first visit to our center, the median OS was 5.3 months (95% CI 3.4-8.2; n = 48, one
+      patient having no follow-up after the first visit; Figure 2B); measured from the first visit it was 5.1 months (3.6-8.3).
+  backed_by:
+  - e02
+  notes: Delayed entry at first visit. One excluded without further observation. Resetting time zero to first visit instead
+    gave 5.1 months (3.6–8.3).
+  reported_stats:
+    median_months: 5.3
+    ci:
+      low: 3.4
+      high: 8.2
+      level: 95
+  claim_id: PMC13857746.c14
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: lymphomatous subtype
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2B
+    quote: For lymphomatous versus acute disease, the delayed-entry hazard ratio was 1.90 (95% CI 1.00-3.62; p = 0.052).
+  backed_by:
+  - e02
+  notes: Delayed-entry estimate. Despite higher death hazard the subtype medians are 6.3 versus 5.1 months.
+  reported_stats:
+    hazard_ratio: 1.9
+    ci:
+      low: 1
+      high: 3.62
+      level: 95
+    p_value: 0.052
+  comparison:
+    type: survival
+    comparator:
+      label: acute subtype
+  claim_id: PMC13857746.c15
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: referred before progression after outside treatment
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: By timing of the first visit, delayed-entry median OS was 5.0 months (3.3-21.5) in patients untreated at first
+      visit or first treated at our center, 11.1 months (2.1-15.2) in those who had started first-line therapy elsewhere and
+      were first seen before progression, and 6.2 months (5.1-8.2) in those first seen at or after progression (HR versus
+      the first group 1.11, 95% CI 0.52-2.38, and 2.01, 95% CI 0.90-4.50).
+  backed_by:
+  - e02
+  notes: Delayed entry. Median 11.1 versus five months. Discussion reports no significant difference.
+  reported_stats:
+    hazard_ratio: 1.11
+    ci:
+      low: 0.52
+      high: 2.38
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: untreated at first visit or first treated at center
+  claim_id: PMC13857746.c16
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: referred at or after progression
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: By timing of the first visit, delayed-entry median OS was 5.0 months (3.3-21.5) in patients untreated at first
+      visit or first treated at our center, 11.1 months (2.1-15.2) in those who had started first-line therapy elsewhere and
+      were first seen before progression, and 6.2 months (5.1-8.2) in those first seen at or after progression (HR versus
+      the first group 1.11, 95% CI 0.52-2.38, and 2.01, 95% CI 0.90-4.50).
+  backed_by:
+  - e02
+  notes: Delayed entry. Median 6.2 versus five months. Discussion reports no significant difference.
+  reported_stats:
+    hazard_ratio: 2.01
+    ci:
+      low: 0.9
+      high: 4.5
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: untreated at first visit or first treated at center
+  claim_id: PMC13857746.c17
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: first-line response by time of referral
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: adult T-cell leukemia/lymphoma
+    id: MONDO:0019471
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: 'The second group was selected for response: first-line response among evaluable patients was 12 of 15 (80%), compared
+      with 7 of 17 (41%) and 5 of 13 (38%) in the other two groups.'
+  backed_by:
+  - e01
+  notes: Among evaluable patients treated outside and referred before progression 12/15 responded versus 7/17 first seen untreated
+    or treated locally and 5/13 seen at or after progression. Referral selection likely.
+  reported_stats:
+    preprogression_percent: 80
+    first_local_percent: 41
+    late_percent: 38
+  claim_id: PMC13857746.c18
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: allogeneic transplantation
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: adult T-cell leukemia/lymphoma
+    id: MONDO:0019471
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3
+    quote: Eight patients (16%) underwent allogeneic HCT at a median of 12.7 months from diagnosis (range 7.0-19.7).
+  backed_by:
+  - e01
+  notes: Six first CR, one second CR and one partial response. Six first-line responders and two initial nonresponders.
+  reported_stats:
+    numerator: 8
+    denominator: 49
+    percent: 16
+    median_months: 12.7
+  claim_id: PMC13857746.c19
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: allogeneic transplantation
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: With HCT modeled as a time-dependent covariate, there was no significant association with survival (HR 0.83, 95%
+      CI 0.29-2.43; p = 0.74).
+  backed_by:
+  - e01
+  notes: Time-dependent exposure. Underpowered to assess benefit.
+  reported_stats:
+    hazard_ratio: 0.83
+    ci:
+      low: 0.29
+      high: 2.43
+      level: 95
+    p_value: 0.74
+  comparison:
+    type: survival
+    comparator:
+      label: not yet transplanted
+  claim_id: PMC13857746.c20
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: post-transplant relapse
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: adult T-cell leukemia/lymphoma
+    id: MONDO:0019471
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3
+    quote: Five of eight subsequently relapsed, four with lymphomatous disease; post-transplant relapse was rapidly fatal,
+      with median survival from relapse of 2.1 months (95% CI 0.9-4.3) and all five died within approximately four months.
+  backed_by:
+  - e03
+  notes: Four had lymphomatous disease. All five died within about four months, median post-relapse survival 2.1 months (95%
+    CI 0.9–4.3).
+  reported_stats:
+    numerator: 5
+    denominator: 8
+  claim_id: PMC13857746.c21
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: first-line response
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: adult T-cell leukemia/lymphoma
+    id: MONDO:0019471
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3
+    quote: 'On a per-patient basis, 24 patients (49%) responded to first-line therapy (CR 15, PR 9) and 21 (43%) had primary
+      refractory disease, comprising 19 with progressive disease documented at a response assessment and 2 who died within
+      60 days without one. Four were not evaluable: 2 were lost to follow-up before a response assessment, and in 2 first-line
+      AZT/IFN was stopped for toxicity before one.'
+  backed_by:
+  - e01
+  notes: 15 complete and nine partial. Four unevaluable due to loss or toxicity. Supplementary Table S1 shows median survival
+    of 14 months for responders and five for nonresponders.
+  reported_stats:
+    numerator: 24
+    denominator: 49
+    percent: 49
+  claim_id: PMC13857746.c22
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: primary refractory disease
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: adult T-cell leukemia/lymphoma
+    id: MONDO:0019471
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3
+    quote: On a per-patient basis, 24 patients (49%) responded to first-line therapy (CR 15, PR 9) and 21 (43%) had primary
+      refractory disease, comprising 19 with progressive disease documented at a response assessment and 2 who died within
+      60 days without one.
+  backed_by:
+  - e01
+  notes: Nineteen progressed and two died within 60 days without assessment.
+  reported_stats:
+    numerator: 21
+    denominator: 49
+    percent: 43
+  claim_id: PMC13857746.c23
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: salvage therapy without subsequent transplant
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: adult T-cell leukemia/lymphoma
+    id: MONDO:0019471
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3
+    quote: Among the 41 patients who were never transplanted, 28 received salvage therapy for relapsed or refractory disease,
+      11 died after first-line therapy without further treatment, and 2 were lost to follow-up after first-line therapy.
+  backed_by:
+  - e04
+  notes: Eleven died without further treatment and two were lost.
+  reported_stats:
+    numerator: 28
+    denominator: 41
+  claim_id: PMC13857746.c24
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: potential transplant eligibility without transplant
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: adult T-cell leukemia/lymphoma
+    id: MONDO:0019471
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3
+    quote: Twenty-one met the operational definition of potential transplant eligibility, 18 after a first-line response and
+      3 after a later-line response (19 with an age limit of 70 years, 21 with 75 years, and 22 with no age limit; 14 using
+      a 180-day threshold).
+  backed_by:
+  - e04
+  notes: Response plus survival at least 90 days and age at most 72. Counts 19, 21 and 22 at age limits 70, 75 and none. Longer
+    survival requirement reduced count to 14.
+  reported_stats:
+    numerator: 21
+    denominator: 41
+  claim_id: PMC13857746.c25
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: referral among potentially eligible nonrecipients
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: adult T-cell leukemia/lymphoma
+    id: MONDO:0019471
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table S3
+    quote: A transplant referral or consultation was documented in 15 of the 21 (71%). The reasons for not proceeding to transplantation
+      (Table S3) were relapse, progression, or death before an end-of-treatment complete response in 5; social or insurance
+      barriers, or care continued elsewhere, in 4; management as PTCL with relapse before transplantation in 3; medical ineligibility
+      in 3; no suitable donor in 2; arrival at our center or the transplant service only after first remission had passed
+      in 2; no referral by treating-physician judgment in 1; and patient preference in 1. The shortest interval from diagnosis
+      to transplantation was 7.0 months, and all five patients in the first category relapsed or died before that point.
+  backed_by:
+  - e04
+  notes: Leading barriers were relapse, progression or death before final response in five, and social, insurance or outside
+    care factors in four. All five events preceded earliest transplant at seven months.
+  reported_stats:
+    numerator: 15
+    denominator: 21
+    percent: 71
+  claim_id: PMC13857746.c26
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: response by line of therapy
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: adult T-cell leukemia/lymphoma
+    id: MONDO:0019471
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: By line, overall and complete response rates were 24 of 45 (53%) and 15 of 45 (33%) in first line and 13 of 46
+      (28%) and 8 of 46 (17%) in later lines; for anthracycline-based chemotherapy they were 20 of 36 (56%) and 15 of 36 (42%)
+      in first line and 2 of 5 and 2 of 5 in later lines (Table 2).
+  backed_by:
+  - e07
+  notes: Complete responses 15/45 first and 8/46 later. Records were not rescored by uniform criteria. Patients could contribute
+    multiple courses.
+  reported_stats:
+    first_orr_percent: 53
+    later_orr_percent: 28
+  claim_id: PMC13857746.c27
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: overall response on anthracycline-based chemotherapy
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: adult T-cell leukemia/lymphoma
+    id: MONDO:0019471
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Anthracycline-based chemotherapy produced an overall response rate (ORR) of 54% (complete response [CR] 41%) among
+      41 evaluable courses; non-anthracycline chemotherapy produced an ORR of 37% (CR 16%); AZT/IFN alone an ORR of 29% (CR
+      0%) among seven courses, many administered briefly and late; PTCL-directed or novel agents an ORR of 15% (CR 0%); and
+      mogamulizumab monotherapy responses in 3 of 7 evaluable courses (ORR 43%, CR 29%).
+  backed_by:
+  - e07
+  notes: Evaluable courses across all lines. Complete responses included in the total.
+  reported_stats:
+    numerator: 22
+    denominator: 41
+    complete: 17
+    read_from_figure: true
+  claim_id: PMC13857746.c28
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: time to next treatment on anthracycline-based chemotherapy
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: adult T-cell leukemia/lymphoma
+    id: MONDO:0019471
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Time to next treatment (TTNT) was examined across 103 counted treatment lines and analyzed descriptively, stratified
+      by line group, because treatment class was confounded by line of therapy and disease tempo.
+  backed_by:
+  - e06
+  notes: From start to next line or death. Descriptive only, with different denominators than response. Treatment class confounded
+    by line and disease tempo.
+  reported_stats:
+    later_courses: 7
+    later_median_months: 2.4
+    read_from_figure: true
+    first_courses: 38
+    first_median_months: 4.8
+  claim_id: PMC13857746.c29
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: overall response on non-anthracycline chemotherapy
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: adult T-cell leukemia/lymphoma
+    id: MONDO:0019471
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Anthracycline-based chemotherapy produced an overall response rate (ORR) of 54% (complete response [CR] 41%) among
+      41 evaluable courses; non-anthracycline chemotherapy produced an ORR of 37% (CR 16%); AZT/IFN alone an ORR of 29% (CR
+      0%) among seven courses, many administered briefly and late; PTCL-directed or novel agents an ORR of 15% (CR 0%); and
+      mogamulizumab monotherapy responses in 3 of 7 evaluable courses (ORR 43%, CR 29%).
+  backed_by:
+  - e07
+  notes: Evaluable courses across all lines. Complete responses included in the total.
+  reported_stats:
+    numerator: 7
+    denominator: 19
+    complete: 3
+    read_from_figure: true
+  claim_id: PMC13857746.c30
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: time to next treatment on non-anthracycline chemotherapy
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: adult T-cell leukemia/lymphoma
+    id: MONDO:0019471
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Time to next treatment (TTNT) was examined across 103 counted treatment lines and analyzed descriptively, stratified
+      by line group, because treatment class was confounded by line of therapy and disease tempo.
+  backed_by:
+  - e06
+  notes: From start to next line or death. Descriptive only, with different denominators than response. Treatment class confounded
+    by line and disease tempo.
+  reported_stats:
+    later_courses: 19
+    later_median_months: 2.2
+    read_from_figure: true
+    first_courses: 1
+    first_median_months: 3.3
+  claim_id: PMC13857746.c31
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: overall response on zidovudine plus interferon alone
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: adult T-cell leukemia/lymphoma
+    id: MONDO:0019471
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Anthracycline-based chemotherapy produced an overall response rate (ORR) of 54% (complete response [CR] 41%) among
+      41 evaluable courses; non-anthracycline chemotherapy produced an ORR of 37% (CR 16%); AZT/IFN alone an ORR of 29% (CR
+      0%) among seven courses, many administered briefly and late; PTCL-directed or novel agents an ORR of 15% (CR 0%); and
+      mogamulizumab monotherapy responses in 3 of 7 evaluable courses (ORR 43%, CR 29%).
+  backed_by:
+  - e07
+  notes: Evaluable courses across all lines. Complete responses included in the total.
+  reported_stats:
+    numerator: 2
+    denominator: 7
+    complete: 0
+    read_from_figure: true
+  claim_id: PMC13857746.c32
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: time to next treatment on zidovudine plus interferon alone
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: adult T-cell leukemia/lymphoma
+    id: MONDO:0019471
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Time to next treatment (TTNT) was examined across 103 counted treatment lines and analyzed descriptively, stratified
+      by line group, because treatment class was confounded by line of therapy and disease tempo.
+  backed_by:
+  - e06
+  notes: From start to next line or death. Descriptive only, with different denominators than response. Treatment class confounded
+    by line and disease tempo.
+  reported_stats:
+    later_courses: 7
+    later_median_months: 0.7
+    read_from_figure: true
+    first_courses: 7
+    first_median_months: 12.2
+  claim_id: PMC13857746.c33
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: overall response on mogamulizumab monotherapy
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: adult T-cell leukemia/lymphoma
+    id: MONDO:0019471
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Anthracycline-based chemotherapy produced an overall response rate (ORR) of 54% (complete response [CR] 41%) among
+      41 evaluable courses; non-anthracycline chemotherapy produced an ORR of 37% (CR 16%); AZT/IFN alone an ORR of 29% (CR
+      0%) among seven courses, many administered briefly and late; PTCL-directed or novel agents an ORR of 15% (CR 0%); and
+      mogamulizumab monotherapy responses in 3 of 7 evaluable courses (ORR 43%, CR 29%).
+  backed_by:
+  - e07
+  notes: Evaluable courses across all lines. Complete responses included in the total.
+  reported_stats:
+    numerator: 3
+    denominator: 7
+    complete: 2
+    read_from_figure: true
+  claim_id: PMC13857746.c34
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: time to next treatment on mogamulizumab monotherapy
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: adult T-cell leukemia/lymphoma
+    id: MONDO:0019471
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Time to next treatment (TTNT) was examined across 103 counted treatment lines and analyzed descriptively, stratified
+      by line group, because treatment class was confounded by line of therapy and disease tempo.
+  backed_by:
+  - e06
+  notes: From start to next line or death. Descriptive only, with different denominators than response. Treatment class confounded
+    by line and disease tempo.
+  reported_stats:
+    later_courses: 7
+    later_median_months: 2.3
+    read_from_figure: true
+  claim_id: PMC13857746.c35
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: overall response on PTCL-directed or novel agents
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: adult T-cell leukemia/lymphoma
+    id: MONDO:0019471
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Anthracycline-based chemotherapy produced an overall response rate (ORR) of 54% (complete response [CR] 41%) among
+      41 evaluable courses; non-anthracycline chemotherapy produced an ORR of 37% (CR 16%); AZT/IFN alone an ORR of 29% (CR
+      0%) among seven courses, many administered briefly and late; PTCL-directed or novel agents an ORR of 15% (CR 0%); and
+      mogamulizumab monotherapy responses in 3 of 7 evaluable courses (ORR 43%, CR 29%).
+  backed_by:
+  - e07
+  notes: Evaluable courses across all lines. Complete responses included in the total.
+  reported_stats:
+    numerator: 2
+    denominator: 13
+    complete: 0
+    read_from_figure: true
+  claim_id: PMC13857746.c36
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: time to next treatment on PTCL-directed or novel agents
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: adult T-cell leukemia/lymphoma
+    id: MONDO:0019471
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Time to next treatment (TTNT) was examined across 103 counted treatment lines and analyzed descriptively, stratified
+      by line group, because treatment class was confounded by line of therapy and disease tempo.
+  backed_by:
+  - e06
+  notes: From start to next line or death. Descriptive only, with different denominators than response. Treatment class confounded
+    by line and disease tempo.
+  reported_stats:
+    later_courses: 10
+    later_median_months: 3
+    read_from_figure: true
+    first_courses: 3
+    first_median_months: 6
+  claim_id: PMC13857746.c37
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: overall response on alemtuzumab
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: adult T-cell leukemia/lymphoma
+    id: MONDO:0019471
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+  backed_by:
+  - e07
+  notes: Evaluable courses across all lines. Complete responses included in the total.
+  reported_stats:
+    numerator: 1
+    denominator: 3
+    complete: 1
+    read_from_figure: true
+  claim_id: PMC13857746.c38
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: time to next treatment on alemtuzumab
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: adult T-cell leukemia/lymphoma
+    id: MONDO:0019471
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Time to next treatment (TTNT) was examined across 103 counted treatment lines and analyzed descriptively, stratified
+      by line group, because treatment class was confounded by line of therapy and disease tempo.
+  backed_by:
+  - e06
+  notes: From start to next line or death. Descriptive only, with different denominators than response. Treatment class confounded
+    by line and disease tempo.
+  reported_stats:
+    later_courses: 3
+    later_median_months: 0.8
+    read_from_figure: true
+  claim_id: PMC13857746.c39
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: overall response on CNS-directed therapy
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: adult T-cell leukemia/lymphoma
+    id: MONDO:0019471
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+  backed_by:
+  - e07
+  notes: Evaluable courses across all lines. Complete responses included in the total.
+  reported_stats:
+    numerator: 0
+    denominator: 1
+    complete: 0
+    read_from_figure: true
+  claim_id: PMC13857746.c40
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: time to next treatment on CNS-directed therapy
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: adult T-cell leukemia/lymphoma
+    id: MONDO:0019471
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Time to next treatment (TTNT) was examined across 103 counted treatment lines and analyzed descriptively, stratified
+      by line group, because treatment class was confounded by line of therapy and disease tempo.
+  backed_by:
+  - e06
+  notes: From start to next line or death. Descriptive only, with different denominators than response. Treatment class confounded
+    by line and disease tempo.
+  reported_stats:
+    later_courses: 1
+    later_median_months: 0.9
+    read_from_figure: true
+  claim_id: PMC13857746.c41
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: time to next therapy after first-line zidovudine plus interferon alone
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: adult T-cell leukemia/lymphoma
+    id: MONDO:0019471
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure S1
+    quote: In the first line, anthracycline-based regimens were most common (n = 38, median TTNT 4.8 months), whereas AZT/IFN
+      alone had a markedly longer median TTNT of 12.2 months (n = 7); it was 12.2 months in the four patients with transformed
+      disease and 0.8 months in the three without, and 16.0 months (n = 5) when two transformed patients whose notes at the
+      start of AZT/IFN still described chronic or smoldering features were excluded.
+  backed_by:
+  - e06
+  notes: Four transformed versus three other patients. Median 16 months after excluding two with potentially indolent features.
+    S211 leaves benefit of earlier use in transformed disease open. No independent treatment effect can be separated.
+  reported_stats:
+    transformed_months: 12.2
+    other_months: 0.8
+  claim_id: PMC13857746.c42
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: later courses with at least a year without further treatment
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: adult T-cell leukemia/lymphoma
+    id: MONDO:0019471
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: 'Four later-line courses were followed by 12 months or more without further treatment: AZT/IFN in two patients
+      who also underwent allogeneic HCT (141.0 and 13.8 months, both ongoing), and mogamulizumab in two who were not transplanted
+      (38.2 months, ongoing, after CR; 20.0 months after PR).'
+  backed_by:
+  - e06
+  notes: Two involved subsequent transplant and two followed mogamulizumab without transplant.
+  reported_stats:
+    courses: 4
+  claim_id: PMC13857746.c43
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: ECOG 2–4
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: On univariable analysis, elevated LDH (>2× ULN), B symptoms, skin involvement, transformation from antecedent indolent
+      disease, and CNS involvement were each associated with survival; age, sex, race, performance status, hypoalbuminemia,
+      hypercalcemia, and subtype were not.
+  backed_by:
+  - e01
+  notes: Univariable death hazard without multiplicity adjustment. Exploratory.
+  reported_stats:
+    hazard_ratio: 1.62
+    ci:
+      low: 0.78
+      high: 3.35
+      level: 95
+    p_value: 0.2
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: ECOG 0–1
+  claim_id: PMC13857746.c44
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: LDH above twice upper limit
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: On univariable analysis, elevated LDH (>2× ULN), B symptoms, skin involvement, transformation from antecedent indolent
+      disease, and CNS involvement were each associated with survival; age, sex, race, performance status, hypoalbuminemia,
+      hypercalcemia, and subtype were not.
+  backed_by:
+  - e01
+  notes: Univariable death hazard without multiplicity adjustment. Seven missing excluded.
+  reported_stats:
+    hazard_ratio: 2.57
+    ci:
+      low: 1.22
+      high: 5.42
+      level: 95
+    p_value: 0.013
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: lower LDH
+  claim_id: PMC13857746.c45
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: transformed disease
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: increase
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: On univariable analysis, elevated LDH (>2× ULN), B symptoms, skin involvement, transformation from antecedent indolent
+      disease, and CNS involvement were each associated with survival; age, sex, race, performance status, hypoalbuminemia,
+      hypercalcemia, and subtype were not.
+  backed_by:
+  - e01
+  notes: Univariable death hazard without multiplicity adjustment. Exploratory.
+  reported_stats:
+    hazard_ratio: 0.32
+    ci:
+      low: 0.13
+      high: 0.77
+      level: 95
+    p_value: 0.011
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: no transformation
+  claim_id: PMC13857746.c46
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: CNS involvement
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: On univariable analysis, elevated LDH (>2× ULN), B symptoms, skin involvement, transformation from antecedent indolent
+      disease, and CNS involvement were each associated with survival; age, sex, race, performance status, hypoalbuminemia,
+      hypercalcemia, and subtype were not.
+  backed_by:
+  - e01
+  notes: Univariable death hazard without multiplicity adjustment. Median survival three versus twelve months.
+  reported_stats:
+    hazard_ratio: 3.58
+    ci:
+      low: 1.44
+      high: 8.87
+      level: 95
+    p_value: 0.006
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: no CNS involvement
+  claim_id: PMC13857746.c47
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: skin involvement
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: increase
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: On univariable analysis, elevated LDH (>2× ULN), B symptoms, skin involvement, transformation from antecedent indolent
+      disease, and CNS involvement were each associated with survival; age, sex, race, performance status, hypoalbuminemia,
+      hypercalcemia, and subtype were not.
+  backed_by:
+  - e01
+  notes: Univariable death hazard without multiplicity adjustment. Exploratory.
+  reported_stats:
+    hazard_ratio: 0.35
+    ci:
+      low: 0.17
+      high: 0.73
+      level: 95
+    p_value: 0.005
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: no skin involvement
+  claim_id: PMC13857746.c48
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: age over 60
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: increase
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: On univariable analysis, elevated LDH (>2× ULN), B symptoms, skin involvement, transformation from antecedent indolent
+      disease, and CNS involvement were each associated with survival; age, sex, race, performance status, hypoalbuminemia,
+      hypercalcemia, and subtype were not.
+  backed_by:
+  - e01
+  notes: Univariable death hazard without multiplicity adjustment. Exploratory.
+  reported_stats:
+    hazard_ratio: 0.77
+    ci:
+      low: 0.4
+      high: 1.51
+      level: 95
+    p_value: 0.45
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: age at most 60
+  claim_id: PMC13857746.c49
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: male sex
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: increase
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: On univariable analysis, elevated LDH (>2× ULN), B symptoms, skin involvement, transformation from antecedent indolent
+      disease, and CNS involvement were each associated with survival; age, sex, race, performance status, hypoalbuminemia,
+      hypercalcemia, and subtype were not.
+  backed_by:
+  - e01
+  notes: Univariable death hazard without multiplicity adjustment. Exploratory.
+  reported_stats:
+    hazard_ratio: 0.99
+    ci:
+      low: 0.53
+      high: 1.84
+      level: 95
+    p_value: 0.97
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: female sex
+  claim_id: PMC13857746.c50
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: race other than Black
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: increase
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: On univariable analysis, elevated LDH (>2× ULN), B symptoms, skin involvement, transformation from antecedent indolent
+      disease, and CNS involvement were each associated with survival; age, sex, race, performance status, hypoalbuminemia,
+      hypercalcemia, and subtype were not.
+  backed_by:
+  - e01
+  notes: Univariable death hazard without multiplicity adjustment. Exploratory.
+  reported_stats:
+    hazard_ratio: 0.97
+    ci:
+      low: 0.45
+      high: 2.12
+      level: 95
+    p_value: 0.95
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: Black
+  claim_id: PMC13857746.c51
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: albumin below 3.5 g/dL
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: On univariable analysis, elevated LDH (>2× ULN), B symptoms, skin involvement, transformation from antecedent indolent
+      disease, and CNS involvement were each associated with survival; age, sex, race, performance status, hypoalbuminemia,
+      hypercalcemia, and subtype were not.
+  backed_by:
+  - e01
+  notes: Univariable death hazard without multiplicity adjustment. 45 with values.
+  reported_stats:
+    hazard_ratio: 1.42
+    ci:
+      low: 0.73
+      high: 2.74
+      level: 95
+    p_value: 0.3
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: albumin at least 3.5 g/dL
+  claim_id: PMC13857746.c52
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: calcium over 10.5 mg/dL
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: On univariable analysis, elevated LDH (>2× ULN), B symptoms, skin involvement, transformation from antecedent indolent
+      disease, and CNS involvement were each associated with survival; age, sex, race, performance status, hypoalbuminemia,
+      hypercalcemia, and subtype were not.
+  backed_by:
+  - e01
+  notes: Univariable death hazard without multiplicity adjustment. 44 with values.
+  reported_stats:
+    hazard_ratio: 1.39
+    ci:
+      low: 0.74
+      high: 2.61
+      level: 95
+    p_value: 0.31
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: calcium at most 10.5 mg/dL
+  claim_id: PMC13857746.c53
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: B symptoms
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: On univariable analysis, elevated LDH (>2× ULN), B symptoms, skin involvement, transformation from antecedent indolent
+      disease, and CNS involvement were each associated with survival; age, sex, race, performance status, hypoalbuminemia,
+      hypercalcemia, and subtype were not.
+  backed_by:
+  - e01
+  notes: Univariable death hazard without multiplicity adjustment. Two missing coded absent.
+  reported_stats:
+    hazard_ratio: 1.93
+    ci:
+      low: 1.03
+      high: 3.62
+      level: 95
+    p_value: 0.04
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: no B symptoms
+  claim_id: PMC13857746.c54
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: ECOG 2–4
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 'In the multivariable model, no variable reached statistical significance: the hazard ratio was 2.09 for elevated
+      LDH (95% CI 0.97-4.50; p = 0.059), 0.40 for transformation from antecedent indolent disease (0.16-1.00; p = 0.050),
+      2.39 for CNS involvement (0.93-6.14; p = 0.071), and 1.23 for ECOG performance status 2-4 (0.57-2.65; p = 0.59).'
+  backed_by:
+  - e01
+  notes: Four-factor model with seven missing LDH values treated as non-elevated. Authors used P below .05. Sensitivity analyses
+    similar.
+  reported_stats:
+    hazard_ratio: 1.23
+    ci:
+      low: 0.57
+      high: 2.65
+      level: 95
+    p_value: 0.59
+  comparison:
+    type: survival
+    adjusted_for:
+    - label: LDH above twice upper limit
+    - label: transformed disease
+    - label: CNS involvement
+    comparator:
+      label: ECOG 0–1
+  claim_id: PMC13857746.c55
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: LDH above twice upper limit
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 'In the multivariable model, no variable reached statistical significance: the hazard ratio was 2.09 for elevated
+      LDH (95% CI 0.97-4.50; p = 0.059), 0.40 for transformation from antecedent indolent disease (0.16-1.00; p = 0.050),
+      2.39 for CNS involvement (0.93-6.14; p = 0.071), and 1.23 for ECOG performance status 2-4 (0.57-2.65; p = 0.59).'
+  backed_by:
+  - e01
+  notes: Four-factor model with seven missing LDH values treated as non-elevated. Authors used P below .05. Sensitivity analyses
+    similar.
+  reported_stats:
+    hazard_ratio: 2.09
+    ci:
+      low: 0.97
+      high: 4.5
+      level: 95
+    p_value: 0.059
+  comparison:
+    type: survival
+    adjusted_for:
+    - label: ECOG 2–4
+    - label: transformed disease
+    - label: CNS involvement
+    comparator:
+      label: lower LDH
+  claim_id: PMC13857746.c56
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: transformed disease
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: increase
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 'In the multivariable model, no variable reached statistical significance: the hazard ratio was 2.09 for elevated
+      LDH (95% CI 0.97-4.50; p = 0.059), 0.40 for transformation from antecedent indolent disease (0.16-1.00; p = 0.050),
+      2.39 for CNS involvement (0.93-6.14; p = 0.071), and 1.23 for ECOG performance status 2-4 (0.57-2.65; p = 0.59).'
+  backed_by:
+  - e01
+  notes: Four-factor model with seven missing LDH values treated as non-elevated. Authors used P below .05. Sensitivity analyses
+    similar.
+  reported_stats:
+    hazard_ratio: 0.4
+    ci:
+      low: 0.16
+      high: 1
+      level: 95
+    p_value: 0.05
+  comparison:
+    type: survival
+    adjusted_for:
+    - label: ECOG 2–4
+    - label: LDH above twice upper limit
+    - label: CNS involvement
+    comparator:
+      label: no transformation
+  claim_id: PMC13857746.c57
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: CNS involvement
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 'In the multivariable model, no variable reached statistical significance: the hazard ratio was 2.09 for elevated
+      LDH (95% CI 0.97-4.50; p = 0.059), 0.40 for transformation from antecedent indolent disease (0.16-1.00; p = 0.050),
+      2.39 for CNS involvement (0.93-6.14; p = 0.071), and 1.23 for ECOG performance status 2-4 (0.57-2.65; p = 0.59).'
+  backed_by:
+  - e01
+  notes: Four-factor model with seven missing LDH values treated as non-elevated. Authors used P below .05. Sensitivity analyses
+    similar.
+  reported_stats:
+    hazard_ratio: 2.39
+    ci:
+      low: 0.93
+      high: 6.14
+      level: 95
+    p_value: 0.071
+  comparison:
+    type: survival
+    adjusted_for:
+    - label: ECOG 2–4
+    - label: LDH above twice upper limit
+    - label: transformed disease
+    comparator:
+      label: no CNS involvement
+  claim_id: PMC13857746.c58
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: skin involvement
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: increase
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: When skin involvement was added, its hazard ratio was 0.44 (0.18-1.07; p = 0.072) and that for transformation moved
+      to 0.60 (0.22-1.64); the two overlapped, with skin involvement in 7 of 9 transformed patients and 9 of 40 others (p
+      = 0.003).
+  backed_by:
+  - e01
+  notes: Additional skin term shifted the transformation HR to 0.60 (0.22–1.64).
+  reported_stats:
+    hazard_ratio: 0.44
+    ci:
+      low: 0.18
+      high: 1.07
+      level: 95
+    p_value: 0.072
+  comparison:
+    type: survival
+    adjusted_for:
+    - label: ECOG 2–4
+    - label: LDH above twice upper limit
+    - label: transformed disease
+    - label: CNS involvement
+    comparator:
+      label: no skin involvement
+  claim_id: PMC13857746.c59
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: skin involvement
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: transformed disease
+  direction: increase
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: When skin involvement was added, its hazard ratio was 0.44 (0.18-1.07; p = 0.072) and that for transformation moved
+      to 0.60 (0.22-1.64); the two overlapped, with skin involvement in 7 of 9 transformed patients and 9 of 40 others (p
+      = 0.003).
+  backed_by:
+  - e01
+  notes: Seven of nine versus nine of 40.
+  reported_stats:
+    transformed_cases: 7
+    other_cases: 9
+    p_value: 0.003
+  comparison:
+    type: two_group
+    comparator:
+      label: others
+  claim_id: PMC13857746.c60
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: US birth
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure S2
+    quote: In an exploratory two-group comparison, US-born patients had shorter median OS than patients born outside the United
+      States (5.0 versus 13.0 months; HR 2.26, 95% CI 1.04-4.89; p = 0.039; Figure S2).
+  backed_by:
+  - e05
+  notes: Exploratory comparison of 11 versus 24. Median survival five versus thirteen months.
+  reported_stats:
+    hazard_ratio: 2.26
+    ci:
+      low: 1.04
+      high: 4.89
+      level: 95
+    p_value: 0.039
+  comparison:
+    type: survival
+    comparator:
+      label: birth outside the US
+  claim_id: PMC13857746.c61
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: unrecorded birthplace
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: increase
+  significance: not_reported
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure S2
+    quote: The median OS was 11.0 months in the 14 patients with unrecorded region, who did not differ from patients born
+      outside the United States (HR 0.76, 95% CI 0.35-1.66).
+  backed_by:
+  - e01
+  notes: Median eleven months among 14 missing origins. Interval includes unity.
+  reported_stats:
+    hazard_ratio: 0.76
+    ci:
+      low: 0.35
+      high: 1.66
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: birth outside the US
+  claim_id: PMC13857746.c62
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: mainland US birth
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: When the two patients born in Puerto Rico and the US Virgin Islands were grouped with those born outside the mainland
+      United States, the difference was not significant (9 versus 26 patients; HR 1.81, 95% CI 0.81-4.05; p = 0.15).
+  backed_by:
+  - e05
+  notes: Reclassifying two US territory births leaves nine versus 26.
+  reported_stats:
+    hazard_ratio: 1.81
+    ci:
+      low: 0.81
+      high: 4.05
+      level: 95
+    p_value: 0.15
+  comparison:
+    type: survival
+    comparator:
+      label: other recorded birthplace
+  claim_id: PMC13857746.c63
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: allogeneic transplantation
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: 2016–2024
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: First-line therapy was anthracycline-based in 24 (83%) and 14 (70%) and AZT/IFN alone in 3 (10%) and 4 (20%); allogeneic
+      HCT was performed in 6 (21%) and 2 (10%) (p = 0.45); and median OS was 14.0 months (95% CI 6.0-17.0) and 7.0 months
+      (3.0-14.0), with a hazard ratio for the later era of 1.52 (95% CI 0.81-2.85; p = 0.20).
+  backed_by:
+  - e01
+  notes: Two of 20 versus six of 29. More acute disease and less anthracycline use in the later era.
+  reported_stats:
+    later_percent: 10
+    earlier_percent: 21
+    p_value: 0.45
+  comparison:
+    type: two_group
+    comparator:
+      label: 2006–2015
+  claim_id: PMC13857746.c64
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: 2016–2024
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: First-line therapy was anthracycline-based in 24 (83%) and 14 (70%) and AZT/IFN alone in 3 (10%) and 4 (20%); allogeneic
+      HCT was performed in 6 (21%) and 2 (10%) (p = 0.45); and median OS was 14.0 months (95% CI 6.0-17.0) and 7.0 months
+      (3.0-14.0), with a hazard ratio for the later era of 1.52 (95% CI 0.81-2.85; p = 0.20).
+  backed_by:
+  - e01
+  notes: Median seven versus fourteen months. Case mix differed between eras.
+  reported_stats:
+    hazard_ratio: 1.52
+    ci:
+      low: 0.81
+      high: 2.85
+      level: 95
+    p_value: 0.2
+  comparison:
+    type: survival
+    comparator:
+      label: 2006–2015
+  claim_id: PMC13857746.c65
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: survival at least 36 months
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: adult T-cell leukemia/lymphoma
+    id: MONDO:0019471
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3
+    quote: Six patients survived 36 months or more (Table S2), with OS ranging from 39 to 212 months; four had acute and two
+      lymphomatous disease. Three of the six underwent consolidative allogeneic HCT, including the two most durable survivors
+      (212 and 144.5 months), and two had transformed disease treated with first-line AZT/IFN.
+  backed_by:
+  - e01
+  notes: Four acute and two lymphomatous. Three transplanted including both longest survivors. Table S2 corroborates the aggregate.
+  reported_stats:
+    numerator: 6
+    denominator: 49
+    percent: 12
+  claim_id: PMC13857746.c66
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: survival at last follow-up after initial nonresponse
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: adult T-cell leukemia/lymphoma
+    id: MONDO:0019471
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: Two of the 21 first-line non-responders were alive at last follow-up after later-line therapy and allogeneic HCT
+      (at 144.5 and 30.0 months), which accounts for the plateau in their survival curve (Table S1).
+  backed_by:
+  - e01
+  notes: Two remained alive after later treatment and allogeneic transplantation.
+  reported_stats:
+    numerator: 2
+    denominator: 21
+  claim_id: PMC13857746.c67
+  context_id: ctx1
+- claim_kind: method_performance
+  method:
+    kind: method
+    label: Four-factor Cox model for aggressive ATLL
+  task:
+    label: Discrimination of overall survival
+  comparison_outcome: standalone
+  metrics:
+  - name: Apparent concordance index
+    higher_is_better: true
+    method_value: 0.73
+  - name: Optimism-corrected concordance index
+    higher_is_better: true
+    method_value: 0.7
+  significance: not_reported
+  evaluation_split: authors_own_data
+  context_id: ctx1
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: The concordance index was 0.73 (0.70 after correction for optimism).
+  notes: Internal correction by 200 bootstrap resamples. No independent validation.
+  claim_id: PMC13857746.c68

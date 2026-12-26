@@ -1,0 +1,1240 @@
+schema_version: '0.4'
+paper_id: PMC13259705
+claims:
+- subject:
+    kind: disease
+    label: B-cell acute lymphoblastic leukemia
+    id: MONDO:0004947
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: acute lymphoblastic leukemia
+    id: MONDO:0004967
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: B-cell ALL was predominant, accounting for 89.0% (65), while T-ALL accounted for 11.0% (8).
+  backed_by:
+  - e01
+  notes: Remaining eight had T-ALL.
+  reported_stats:
+    numerator: 65
+    denominator: 73
+    percent: 89
+  claim_id: PMC13259705.c01
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: high relapse risk classification
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: acute lymphoblastic leukemia
+    id: MONDO:0004967
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Slightly more than half of the patients were classified as high risk at diagnosis, 50.7% (37).
+  backed_by:
+  - e01
+  notes: Table 1 and Table 6 assign 36 to high risk versus 37 in the text.
+  reported_stats:
+    numerator: 36
+    denominator: 73
+    percent: 49.3
+    read_from_figure: true
+  claim_id: PMC13259705.c02
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: traumatic lumbar puncture with blasts
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: acute lymphoblastic leukemia
+    id: MONDO:0004967
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1A and Table 1
+    quote: Four patients (5.5%) had a TLP with blasts; clinically, they were treated as CNS-3, but the analysis of CNS involvement
+      at diagnosis included only patients with non-traumatic lumbar puncture (n =69).
+  backed_by:
+  - e01
+  notes: Managed as CNS-3 but excluded from baseline classification. Retained in the relapse risk set.
+  reported_stats:
+    numerator: 4
+    denominator: 73
+    percent: 5.5
+  claim_id: PMC13259705.c03
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: CNS-2 status
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: acute lymphoblastic leukemia
+    id: MONDO:0004967
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1B and Table 2
+    quote: CNS status at diagnosis was evaluable in 69 patients with a non-traumatic lumbar puncture; among these patients,
+      63.8% (44) were classified as CNS-1, 33.3% (23) as CNS-2, and 2.9% (2) as CNS-3.
+  backed_by:
+  - e02
+  notes: Among 69 with nontraumatic samples, 44 were CNS-1. Low-level blasts were not classified as overt disease.
+  reported_stats:
+    numerator: 23
+    denominator: 69
+    percent: 33.3
+  claim_id: PMC13259705.c04
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: CNS involvement at diagnosis
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: acute lymphoblastic leukemia
+    id: MONDO:0004967
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3 and Figure 1B
+    quote: 'Overall, CNS involvement at diagnosis was 2.9% (n =2/69; 95% CI: 0.8-9.5%).'
+  backed_by:
+  - e02
+  notes: Both CNS-3 cases had B-ALL. Used 69 evaluable children, despite methods referring to all and inconsistent nontraumatic
+    percentages in Table 3.
+  reported_stats:
+    numerator: 2
+    denominator: 69
+    percent: 2.9
+    ci:
+      low: 0.8
+      high: 9.5
+      level: 95
+  claim_id: PMC13259705.c05
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: early mortality
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: acute lymphoblastic leukemia
+    id: MONDO:0004967
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: The early death (defined as mortality within 30 days of diagnosis) occurred in 21.9% patients (n =16).
+  backed_by:
+  - e01
+  notes: Sixteen early deaths among all children.
+  reported_stats:
+    numerator: 16
+    denominator: 73
+    percent: 21.9
+  claim_id: PMC13259705.c06
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: early mortality
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: CNS-3
+  direction: increase
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: As shown in Table 4, early mortality occurred more frequently in patients with CNS involvement at diagnosis (p
+      = 0.009).
+  backed_by:
+  - e02
+  notes: Both CNS-3 cases died early. Negative column header gives 66 despite 14 early deaths and 53 survivors in its rows.
+  reported_stats:
+    cns3_deaths: 2
+    other_deaths: 14
+    p_value: 0.009
+  comparison:
+    type: two_group
+    comparator:
+      label: CNS-1 or CNS-2
+  claim_id: PMC13259705.c07
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: CNS relapse
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: acute lymphoblastic leukemia
+    id: MONDO:0004967
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1C and Table 3
+    quote: During follow-up, CNS relapse occurred in 17.5% (10/57; 95% CI, 9.4-28.9), with variation across leukemia subtypes.
+  backed_by:
+  - e03
+  notes: At risk after induction. Excludes 16 early deaths, including both CNS-3 patients.
+  reported_stats:
+    numerator: 10
+    denominator: 57
+    percent: 17.5
+    ci:
+      low: 9.4
+      high: 28.9
+      level: 95
+  claim_id: PMC13259705.c08
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: CNS relapse
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: CNS-2
+  direction: increase
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: CNS relapse was more frequent among patients classified as CNS-2 at diagnosis (5/19, 26.3%) than those classified
+      as CNS-1 at diagnosis (4/34, 11.8%).
+  backed_by:
+  - e04
+  notes: Five of ten relapses had initial CNS-2. The two rows cover only 53 of the 57 at risk, with nine events. N uses the
+    footnote. Counts are 5 of 19 and 4 of 34. The meaning of low-level blasts remains uncertain.
+  reported_stats:
+    cns2_percent: 26.3
+    cns1_percent: 11.8
+    p_value: 0.165
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: CNS-1
+  claim_id: PMC13259705.c09
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: cumulative CNS involvement
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: acute lymphoblastic leukemia
+    id: MONDO:0004967
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1D and Table 6
+    quote: The cumulative proportion of CNS involvement-defined as CNS disease at diagnosis or during follow-up-was 16.4%
+      (12/73; 95% CI, 9.3-26.2) (Figure 1).
+  backed_by:
+  - e01
+  notes: Two at diagnosis plus ten during follow-up. Proportion only, no competing risk analysis.
+  reported_stats:
+    numerator: 12
+    denominator: 73
+    percent: 16.4
+    ci:
+      low: 9.3
+      high: 26.2
+      level: 95
+  claim_id: PMC13259705.c10
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: sex
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: three-category baseline CNS status
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Sex, age group, risk group classification, initial white blood cell count, hemoglobin levels, and platelet count
+      at diagnosis were not significantly associated with CNS status.
+  backed_by:
+  - e02
+  notes: Unadjusted contingency test. Small cells limit interpretation.
+  reported_stats:
+    p_value: 0.525
+    read_from_figure: true
+  comparison:
+    type: multi_level
+  claim_id: PMC13259705.c11
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: age group
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: three-category baseline CNS status
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Sex, age group, risk group classification, initial white blood cell count, hemoglobin levels, and platelet count
+      at diagnosis were not significantly associated with CNS status.
+  backed_by:
+  - e02
+  notes: Unadjusted contingency test. Small cells limit interpretation.
+  reported_stats:
+    p_value: 0.775
+    read_from_figure: true
+  comparison:
+    type: multi_level
+  claim_id: PMC13259705.c12
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: B or T lineage
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: three-category baseline CNS status
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+  backed_by:
+  - e02
+  notes: Unadjusted contingency test. Small cells limit interpretation.
+  reported_stats:
+    p_value: 0.856
+    read_from_figure: true
+  comparison:
+    type: multi_level
+  claim_id: PMC13259705.c13
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: risk classification
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: three-category baseline CNS status
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Sex, age group, risk group classification, initial white blood cell count, hemoglobin levels, and platelet count
+      at diagnosis were not significantly associated with CNS status.
+  backed_by:
+  - e02
+  notes: Unadjusted contingency test. Small cells limit interpretation.
+  reported_stats:
+    p_value: 0.19
+    read_from_figure: true
+  comparison:
+    type: multi_level
+  claim_id: PMC13259705.c14
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: leukocyte category
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: three-category baseline CNS status
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Sex, age group, risk group classification, initial white blood cell count, hemoglobin levels, and platelet count
+      at diagnosis were not significantly associated with CNS status.
+  backed_by:
+  - e02
+  notes: Unadjusted contingency test. Small cells limit interpretation.
+  reported_stats:
+    p_value: 0.24
+    read_from_figure: true
+  comparison:
+    type: multi_level
+  claim_id: PMC13259705.c15
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: hemoglobin category
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: three-category baseline CNS status
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Sex, age group, risk group classification, initial white blood cell count, hemoglobin levels, and platelet count
+      at diagnosis were not significantly associated with CNS status.
+  backed_by:
+  - e02
+  notes: Unadjusted contingency test. Small cells limit interpretation.
+  reported_stats:
+    p_value: 0.982
+    read_from_figure: true
+  comparison:
+    type: multi_level
+  claim_id: PMC13259705.c16
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: platelet category
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: three-category baseline CNS status
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Sex, age group, risk group classification, initial white blood cell count, hemoglobin levels, and platelet count
+      at diagnosis were not significantly associated with CNS status.
+  backed_by:
+  - e02
+  notes: Unadjusted contingency test. Small cells limit interpretation.
+  reported_stats:
+    p_value: 0.381
+    read_from_figure: true
+  comparison:
+    type: multi_level
+  claim_id: PMC13259705.c17
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: sex
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overt CNS involvement at diagnosis
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+  backed_by:
+  - e02
+  notes: Unadjusted contingency test. Small cells limit interpretation.
+  reported_stats:
+    p_value: 0.577
+    read_from_figure: true
+  comparison:
+    type: multi_level
+  claim_id: PMC13259705.c18
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: age group
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overt CNS involvement at diagnosis
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+  backed_by:
+  - e02
+  notes: Unadjusted contingency test. Small cells limit interpretation.
+  reported_stats:
+    p_value: 0.484
+    read_from_figure: true
+  comparison:
+    type: multi_level
+  claim_id: PMC13259705.c19
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: B or T lineage
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overt CNS involvement at diagnosis
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+  backed_by:
+  - e02
+  notes: Unadjusted contingency test. Small cells limit interpretation.
+  reported_stats:
+    p_value: 0.603
+    read_from_figure: true
+  comparison:
+    type: multi_level
+  claim_id: PMC13259705.c20
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: risk classification
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overt CNS involvement at diagnosis
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+  backed_by:
+  - e02
+  notes: Unadjusted contingency test. Small cells limit interpretation.
+  reported_stats:
+    p_value: 0.169
+    read_from_figure: true
+  comparison:
+    type: multi_level
+  claim_id: PMC13259705.c21
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: leukocyte category
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overt CNS involvement at diagnosis
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+  backed_by:
+  - e02
+  notes: Unadjusted contingency test. Small cells limit interpretation.
+  reported_stats:
+    p_value: 0.453
+    read_from_figure: true
+  comparison:
+    type: multi_level
+  claim_id: PMC13259705.c22
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: hemoglobin category
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overt CNS involvement at diagnosis
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+  backed_by:
+  - e02
+  notes: Unadjusted contingency test. Small cells limit interpretation.
+  reported_stats:
+    p_value: 0.886
+    read_from_figure: true
+  comparison:
+    type: multi_level
+  claim_id: PMC13259705.c23
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: platelet category
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overt CNS involvement at diagnosis
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+  backed_by:
+  - e02
+  notes: Unadjusted contingency test. Small cells limit interpretation.
+  reported_stats:
+    p_value: 0.724
+    read_from_figure: true
+  comparison:
+    type: multi_level
+  claim_id: PMC13259705.c24
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: sex
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: CNS relapse
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 5
+  backed_by:
+  - e03
+  notes: Unadjusted contingency test. Small cells limit interpretation.
+  reported_stats:
+    p_value: 0.478
+    read_from_figure: true
+  comparison:
+    type: multi_level
+  claim_id: PMC13259705.c25
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: age group
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: CNS relapse
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: Patients aged 1-4 years had a lower proportion of CNS relapse (3/28, 10.7%) than those aged 5-9 years (5/19, 26.3%)
+      or ≥10 years (2/8, 25.0%).
+  backed_by:
+  - e03
+  notes: Age 1–4 had 3/28 relapses, 5–9 had 5/19 and oldest had 2/8. Omnibus test includes infants.
+  reported_stats:
+    p_value: 0.449
+    read_from_figure: true
+  comparison:
+    type: multi_level
+  claim_id: PMC13259705.c26
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: CNS relapse
+  predicate: differs_between
+  object:
+    kind: disease
+    label: T-cell acute lymphoblastic leukemia
+    id: MONDO:0004963
+  direction: increase
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: Patients with T-ALL had a higher proportion of CNS relapse than those with B-ALL (2/5, 40.0% vs 8/52, 15.4%) (Table
+      5).
+  backed_by:
+  - e03
+  notes: Only two T-lineage events. Denominators are five and 52 for relapse, eight and 65 for cumulative involvement.
+  reported_stats:
+    t_percent: 40
+    b_percent: 15.4
+    p_value: 0.208
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: B-cell acute lymphoblastic leukemia
+  claim_id: PMC13259705.c27
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: risk classification
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: CNS relapse
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 5
+  backed_by:
+  - e03
+  notes: Unadjusted contingency test. Small cells limit interpretation.
+  reported_stats:
+    p_value: 0.054
+    read_from_figure: true
+  comparison:
+    type: multi_level
+  claim_id: PMC13259705.c28
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: leukocyte category
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: CNS relapse
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 5
+  backed_by:
+  - e03
+  notes: Unadjusted contingency test. Small cells limit interpretation.
+  reported_stats:
+    p_value: 0.973
+    read_from_figure: true
+  comparison:
+    type: multi_level
+  claim_id: PMC13259705.c29
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: hemoglobin category
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: CNS relapse
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 5
+  backed_by:
+  - e03
+  notes: Low hemoglobin row counts do not sum to the displayed total. P value as printed.
+  reported_stats:
+    p_value: 0.678
+    read_from_figure: true
+  comparison:
+    type: multi_level
+  claim_id: PMC13259705.c30
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: platelet category
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: CNS relapse
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 5
+  backed_by:
+  - e03
+  notes: Unadjusted contingency test. Small cells limit interpretation.
+  reported_stats:
+    p_value: 0.143
+    read_from_figure: true
+  comparison:
+    type: multi_level
+  claim_id: PMC13259705.c31
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: sex
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: cumulative CNS involvement
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 6
+  backed_by:
+  - e01
+  notes: Unadjusted contingency test. Small cells limit interpretation.
+  reported_stats:
+    p_value: 0.525
+    read_from_figure: true
+  comparison:
+    type: multi_level
+  claim_id: PMC13259705.c32
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: age group
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: cumulative CNS involvement
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 6
+    quote: Higher proportions of CNS involvement were observed among patients aged 5-9 years (6/21, 28.6%) and ≥10 years (3/14,
+      21.4%) compared with those aged 1-4 years (3/35, 8.6%), and among T-ALL (2/8, 25.0% vs 10/65, 15.4% in B-ALL), although
+      the difference was not statistically significant.
+  backed_by:
+  - e01
+  notes: Age 1–4 had 8.6%, 5–9 had 28.6% and oldest had 21.4%. Omnibus test.
+  reported_stats:
+    p_value: 0.197
+    read_from_figure: true
+  comparison:
+    type: multi_level
+  claim_id: PMC13259705.c33
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: cumulative CNS involvement
+  predicate: differs_between
+  object:
+    kind: disease
+    label: T-cell acute lymphoblastic leukemia
+    id: MONDO:0004963
+  direction: increase
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 6
+    quote: Higher proportions of CNS involvement were observed among patients aged 5-9 years (6/21, 28.6%) and ≥10 years (3/14,
+      21.4%) compared with those aged 1-4 years (3/35, 8.6%), and among T-ALL (2/8, 25.0% vs 10/65, 15.4% in B-ALL), although
+      the difference was not statistically significant.
+  backed_by:
+  - e01
+  notes: Only two T-lineage events. Denominators are five and 52 for relapse, eight and 65 for cumulative involvement.
+  reported_stats:
+    t_percent: 25
+    b_percent: 15.4
+    p_value: 0.391
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: B-cell acute lymphoblastic leukemia
+  claim_id: PMC13259705.c34
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: risk classification
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: cumulative CNS involvement
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 6
+  backed_by:
+  - e01
+  notes: Nine of 36 high-risk versus three of 37 standard-risk children. Printed P equals the strict significance threshold.
+  reported_stats:
+    p_value: 0.05
+    read_from_figure: true
+  comparison:
+    type: multi_level
+  claim_id: PMC13259705.c35
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: leukocyte category
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: cumulative CNS involvement
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 6
+  backed_by:
+  - e01
+  notes: Unadjusted contingency test. Small cells limit interpretation.
+  reported_stats:
+    p_value: 0.725
+    read_from_figure: true
+  comparison:
+    type: multi_level
+  claim_id: PMC13259705.c36
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: hemoglobin category
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: cumulative CNS involvement
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 6
+  backed_by:
+  - e01
+  notes: Unadjusted contingency test. Small cells limit interpretation.
+  reported_stats:
+    p_value: 0.588
+    read_from_figure: true
+  comparison:
+    type: multi_level
+  claim_id: PMC13259705.c37
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: platelet category
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: cumulative CNS involvement
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 6
+  backed_by:
+  - e01
+  notes: Unadjusted contingency test. Small cells limit interpretation.
+  reported_stats:
+    p_value: 0.157
+    read_from_figure: true
+  comparison:
+    type: multi_level
+  claim_id: PMC13259705.c38
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: CNS category at diagnosis
+  predicate: associated_with
+  object:
+    kind: measured_outcome
+    label: cumulative CNS involvement
+  direction: not_stated
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 6
+    quote: Notably, patients with CNS-2 status at diagnosis had a higher proportion of CNS involvement during follow-up than
+      those classified as CNS-1 (21.7% vs 9.1%) (Table 6).
+  backed_by:
+  - e02
+  notes: Omnibus association includes both baseline CNS-3 cases as events by definition. CNS-2 21.7% versus CNS-1 9.1% is
+    descriptive only.
+  reported_stats:
+    p_value: 0.002
+    read_from_figure: true
+  comparison:
+    type: multi_level
+  claim_id: PMC13259705.c39
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: acute lymphoblastic leukemia
+    id: MONDO:0004967
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2
+    quote: 'During the five-year follow-up period, 48 deaths were recorded, while 25 patients (34.2%) were censored. The median
+      overall survival for the entire cohort was 2.9 years (95% CI: 1.7-4.2) (Figure 2), and Kaplan-Meier analysis showed
+      an estimated five-year overall survival of 34.2%.'
+  backed_by:
+  - e01
+  notes: From diagnosis with 48 deaths and 25 censored. Interval for median in years.
+  reported_stats:
+    median_years: 2.9
+    ci:
+      low: 1.7
+      high: 4.2
+      level: 95
+    five_year_percent: 34.2
+  claim_id: PMC13259705.c40
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: CNS category at diagnosis
+  predicate: associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: not_stated
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3
+    quote: 'Significant differences in overall survival were observed across CNS categories (log-rank, p < 0.006) (Figure
+      3). Patients classified as CNS-3 at diagnosis showed inferior survival compared with the CNS-1 and CNS-2 groups, with
+      a median overall survival of 0.062 years. In contrast, median overall survival was 2.69 years (95% CI: 2.07-3.30) for
+      CNS-1 patients and 2.94 years (95% CI: 2.11-3.78) for CNS-2 patients.'
+  backed_by:
+  - e02
+  notes: CNS-3 had shortest survival but only two children. Median 95% intervals 2.07–3.30 and 2.11–3.78 years for CNS-1 and
+    CNS-2. Global test only. Results use <.006, plot .006 and abstract .007.
+  reported_stats:
+    cns1_median_years: 2.69
+    cns2_median_years: 2.94
+    cns3_median_years: 0.062
+    p_value:
+      value: 0.006
+      relation: below
+  comparison:
+    type: multi_level
+  claim_id: PMC13259705.c41
+  context_id: ctx1
+discrepancies:
+- discrepancy_id: d01
+  kind: within_paper
+  claim_ids:
+  - PMC13259705.c02
+  statements:
+  - locator:
+      section: Results
+    quote: Slightly more than half of the patients were classified as high risk at diagnosis, 50.7% (37).
+  - locator:
+      section: Table 1
+    quote: High risk 36 49.3%
+- discrepancy_id: d02
+  kind: within_paper
+  claim_ids:
+  - PMC13259705.c05
+  statements:
+  - locator:
+      section: Methods
+    quote: The incidence of CNS involvement at diagnosis was calculated as the proportion of patients with CNS involvement
+      identified at diagnosis, divided by the total number of patients included in the study.
+  - locator:
+      section: Results
+    quote: 'Overall, CNS involvement at diagnosis was 2.9% (n =2/69; 95% CI: 0.8-9.5%).'
+- discrepancy_id: d03
+  kind: within_paper
+  claim_ids:
+  - PMC13259705.c05
+  statements:
+  - locator:
+      section: Table 1
+    quote: Non-TLP 69 94.5%
+  - locator:
+      section: Table 3
+    quote: ALL 73 4 5.5% 69 93.2% 2 2.9% 57 10 17.5% 12 16.4%
+- discrepancy_id: d04
+  kind: within_paper
+  claim_ids:
+  - PMC13259705.c07
+  statements:
+  - locator:
+      section: Table 4
+    quote: 69 100.0 2 2.9 66 97.1
+  - locator:
+      section: Table 4
+    quote: Yes 16 23.2% 2 100.0% 14 20.9% 0.009 No 53 76.8% 0 0.0% 53 79.1%
+- discrepancy_id: d05
+  kind: within_paper
+  claim_ids:
+  - PMC13259705.c09
+  statements:
+  - locator:
+      section: Table 5
+    quote: CNS-1 34 64.2% 4 44.4% 30 68.2% 0.165a CNS-2 19 35.8% 5 55.6% 14 31.8%
+  - locator:
+      section: Table 5
+    quote: '*Analysis restricted to patients without CNS involvement at diagnosis who survived induction therapy (n =57).'
+- discrepancy_id: d06
+  kind: within_paper
+  claim_ids:
+  - PMC13259705.c41
+  statements:
+  - locator:
+      section: Abstract
+    quote: CNS-3 status at diagnosis was associated with significantly inferior overall survival (log-rank, p = 0.007).
+  - locator:
+      section: Results
+    quote: Significant differences in overall survival were observed across CNS categories (log-rank, p < 0.006) (Figure 3).
+- discrepancy_id: d07
+  kind: within_paper
+  claim_ids:
+  - PMC13259705.c41
+  statements:
+  - locator:
+      section: Results
+    quote: Significant differences in overall survival were observed across CNS categories (log-rank, p < 0.006) (Figure 3).
+  - locator:
+      section: Results
+      figure_or_table: Figure 3
+    read_from_figure: true
+    quote: The plot prints a log-rank probability of 0.006 with an equality sign.

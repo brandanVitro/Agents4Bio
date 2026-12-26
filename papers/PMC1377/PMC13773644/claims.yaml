@@ -1,0 +1,1326 @@
+schema_version: '0.4'
+paper_id: PMC13773644
+claims:
+- subject:
+    kind: measured_outcome
+    label: additional cytogenetic abnormalities
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: acute myeloid leukemia, t(8;21)(q22; q22.1)
+    id: MONDO:0850492
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Of the patients, 31% had a WBC greater than 20 × 109/L, and 63.7% had additional cytogenetic abnormalities.
+  backed_by:
+  - e01
+  notes: Recorded in 58 patients. White count exceeded 20 × 10⁹/L in 18/58.
+  reported_stats:
+    numerator: 37
+    denominator: 58
+    percent: 63.7
+  claim_id: PMC13773644.c01
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: KIT positivity
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: acute myeloid leukemia, t(8;21)(q22; q22.1)
+    id: MONDO:0850492
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: c-KIT mutation status was only available in 21 patients and was mutated in three of these 21 cases (14%).
+  backed_by:
+  - e01
+  notes: Limited molecular testing, no inference to untested cases.
+  reported_stats:
+    numerator: 3
+    denominator: 21
+    percent: 14
+  claim_id: PMC13773644.c02
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: FLT3 internal tandem duplication positivity
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: acute myeloid leukemia, t(8;21)(q22; q22.1)
+    id: MONDO:0850492
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: FLT3[ASOA2]-ITD mutation analysis was available in only 14 patients and was positive in only one out of these 14
+      cases (7%).
+  backed_by:
+  - e01
+  notes: Limited molecular testing, no inference to untested cases.
+  reported_stats:
+    numerator: 1
+    denominator: 14
+    percent: 7
+  claim_id: PMC13773644.c03
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: age
+    id: EFO:0000246
+  predicate: associated_with
+  object:
+    kind: measured_outcome
+    label: post-remission arm
+  direction: not_stated
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Baseline characteristics stratified by PRT arm are shown in Table 2; the three arms were broadly similar with respect
+      to WBC > 20 × 109/L, EMD, CD56 positivity, additional cytogenetic abnormalities, del(9q), and sex (all P > 0.05), although
+      patients receiving autoHCT were older on average than those receiving alloHCT (median 31 vs. 20.5 years, P = 0.029).
+  backed_by:
+  - e02
+  notes: Global Kruskal-Wallis test, not a pairwise comparison. Median years by modality.
+  reported_stats:
+    auto: 31
+    allo: 20.5
+    chemo: 24
+    p_value: 0.029
+  comparison:
+    type: multi_level
+  claim_id: PMC13773644.c04
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: white count over 20 × 10⁹/L
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: post-remission arm
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Baseline characteristics stratified by PRT arm are shown in Table 2; the three arms were broadly similar with respect
+      to WBC > 20 × 109/L, EMD, CD56 positivity, additional cytogenetic abnormalities, del(9q), and sex (all P > 0.05), although
+      patients receiving autoHCT were older on average than those receiving alloHCT (median 31 vs.
+  backed_by:
+  - e02
+  notes: Three-arm baseline comparison using available data.
+  reported_stats:
+    p_value: 0.81
+    read_from_figure: true
+  comparison:
+    type: multi_level
+  claim_id: PMC13773644.c05
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: extramedullary disease
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: post-remission arm
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Baseline characteristics stratified by PRT arm are shown in Table 2; the three arms were broadly similar with respect
+      to WBC > 20 × 109/L, EMD, CD56 positivity, additional cytogenetic abnormalities, del(9q), and sex (all P > 0.05), although
+      patients receiving autoHCT were older on average than those receiving alloHCT (median 31 vs.
+  backed_by:
+  - e02
+  notes: Three-arm baseline comparison using available data.
+  reported_stats:
+    p_value: 0.58
+    read_from_figure: true
+  comparison:
+    type: multi_level
+  claim_id: PMC13773644.c06
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: CD56 positivity
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: post-remission arm
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Baseline characteristics stratified by PRT arm are shown in Table 2; the three arms were broadly similar with respect
+      to WBC > 20 × 109/L, EMD, CD56 positivity, additional cytogenetic abnormalities, del(9q), and sex (all P > 0.05), although
+      patients receiving autoHCT were older on average than those receiving alloHCT (median 31 vs.
+  backed_by:
+  - e02
+  notes: Three-arm baseline comparison using available data.
+  reported_stats:
+    p_value: 0.22
+    read_from_figure: true
+  comparison:
+    type: multi_level
+  claim_id: PMC13773644.c07
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: additional cytogenetic abnormality
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: post-remission arm
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Baseline characteristics stratified by PRT arm are shown in Table 2; the three arms were broadly similar with respect
+      to WBC > 20 × 109/L, EMD, CD56 positivity, additional cytogenetic abnormalities, del(9q), and sex (all P > 0.05), although
+      patients receiving autoHCT were older on average than those receiving alloHCT (median 31 vs.
+  backed_by:
+  - e02
+  notes: Three-arm baseline comparison using available data.
+  reported_stats:
+    p_value: 0.26
+    read_from_figure: true
+  comparison:
+    type: multi_level
+  claim_id: PMC13773644.c08
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: 9q deletion
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: post-remission arm
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Baseline characteristics stratified by PRT arm are shown in Table 2; the three arms were broadly similar with respect
+      to WBC > 20 × 109/L, EMD, CD56 positivity, additional cytogenetic abnormalities, del(9q), and sex (all P > 0.05), although
+      patients receiving autoHCT were older on average than those receiving alloHCT (median 31 vs.
+  backed_by:
+  - e02
+  notes: Three-arm baseline comparison using available data.
+  reported_stats:
+    p_value: 0.18
+    read_from_figure: true
+  comparison:
+    type: multi_level
+  claim_id: PMC13773644.c09
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: sex
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: post-remission arm
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Baseline characteristics stratified by PRT arm are shown in Table 2; the three arms were broadly similar with respect
+      to WBC > 20 × 109/L, EMD, CD56 positivity, additional cytogenetic abnormalities, del(9q), and sex (all P > 0.05), although
+      patients receiving autoHCT were older on average than those receiving alloHCT (median 31 vs.
+  backed_by:
+  - e02
+  notes: Three-arm baseline comparison using available data.
+  reported_stats:
+    p_value: 0.44
+    read_from_figure: true
+  comparison:
+    type: multi_level
+  claim_id: PMC13773644.c10
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: remission after induction
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: acute myeloid leukemia, t(8;21)(q22; q22.1)
+    id: MONDO:0850492
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: Of all treated patients, 84% achieved a CR or complete remission incomplete count recovery (CRi), after a single
+      cycle of induction. The overall remission rate after 1-2 cycles of chemotherapy was 93%. Two additional patients achieved
+      a CR after three cycles of chemotherapy and were included in the analysis of PRT. There were no induction deaths in
+      this cohort.
+  backed_by:
+  - e01
+  notes: CR or CRi after one cycle. Two further responses after three cycles and no induction deaths. Induction counts differ
+    between text and Table 1.
+  reported_stats:
+    one_cycle_percent: 84
+    one_to_two_cycles_percent: 93
+  claim_id: PMC13773644.c11
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: residual disease after morphologic remission
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: acute myeloid leukemia, t(8;21)(q22; q22.1)
+    id: MONDO:0850492
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: Of the 55 patients achieving morphological remission after 1-2 cycles, three patients though being in morphological
+      CR, had FISH positivity; all three had equivocal immature myeloid cells by flow cytometry. Six of 55 (11%) patients
+      in CR were deemed positive by flow cytometry and none of these were FISH positive.
+  backed_by:
+  - e01
+  notes: Six flow positives did not overlap the three FISH positives with equivocal flow.
+  reported_stats:
+    evaluable: 55
+    flow_positive: 6
+    fish_positive: 3
+  claim_id: PMC13773644.c12
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: RUNX1/ETO transcript reduction exceeding two logs
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: acute myeloid leukemia, t(8;21)(q22; q22.1)
+    id: MONDO:0850492
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: Molecular responses, assessed by RT-PCR of RUNX1/ETO transcripts, were available from 2012 onward on a limited
+      number of patients (n = 12). Of these, nine (75%) patients had > 2 log reduction in transcript levels.
+  backed_by:
+  - e01
+  notes: Only assessed in a recent subset.
+  reported_stats:
+    numerator: 9
+    denominator: 12
+    percent: 75
+  claim_id: PMC13773644.c13
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: event-free survival
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: acute myeloid leukemia, t(8;21)(q22; q22.1)
+    id: MONDO:0850492
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: The 10-year EFS for the entire cohort was 47% (± 7).
+  backed_by:
+  - e01
+  notes: Reported for all patients with unspecified ±7. Figure 2 instead labels disease-free survival among responders, so
+    it does not independently verify this endpoint.
+  reported_stats:
+    ten_year_percent: 47
+  claim_id: PMC13773644.c14
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: acute myeloid leukemia, t(8;21)(q22; q22.1)
+    id: MONDO:0850492
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: The 10-year OS was 50% (± 7.6) (Fig. 1 and 2).
+  backed_by:
+  - e01
+  notes: Entire cohort. Uncertainty reported as ±7.6 without type.
+  reported_stats:
+    ten_year_percent: 50
+  claim_id: PMC13773644.c15
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: white blood cell count under 20 × 10⁹/L
+  direction: increase
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3
+    quote: On univariate analysis, WBC < 20 × 109/L (Fig. 3), year of diagnosis after 2005 (Fig. 4), and the presence of EMD
+      (Fig. 5) were associated with an improved OS; patients with EMD had an OS of 100%.
+  backed_by:
+  - e01
+  notes: Unadjusted survival. P printed on plot. Boundary handling unclear.
+  reported_stats:
+    p_value: 0.02
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: above 20 × 10⁹/L
+  claim_id: PMC13773644.c16
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: white blood cell count under 20 × 10⁹/L
+  direction: increase
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: In multivariate analysis, only a WBC of < 20 and diagnosis after 2005 retained significance in predicting a better
+      outcome (P = 0.005 and 0.028, respectively).
+  backed_by:
+  - e01
+  notes: Retained in multivariable analysis. Full covariate list and effect estimate not given.
+  reported_stats:
+    p_value: 0.005
+  comparison:
+    type: two_group
+    comparator:
+      label: above 20 × 10⁹/L
+  claim_id: PMC13773644.c17
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: diagnosis after 2005
+  direction: increase
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4
+    quote: On univariate analysis, WBC < 20 × 109/L (Fig. 3), year of diagnosis after 2005 (Fig. 4), and the presence of EMD
+      (Fig. 5) were associated with an improved OS; patients with EMD had an OS of 100%.
+  backed_by:
+  - e01
+  notes: Unadjusted survival. P printed on plot. Boundary handling unclear.
+  reported_stats:
+    p_value: 0.02
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: diagnosis before 2005
+  claim_id: PMC13773644.c18
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: diagnosis after 2005
+  direction: increase
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: In multivariate analysis, only a WBC of < 20 and diagnosis after 2005 retained significance in predicting a better
+      outcome (P = 0.005 and 0.028, respectively).
+  backed_by:
+  - e01
+  notes: Retained in multivariable analysis. Full covariate list and effect estimate not given.
+  reported_stats:
+    p_value: 0.028
+  comparison:
+    type: two_group
+    comparator:
+      label: diagnosis before 2005
+  claim_id: PMC13773644.c19
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: reported survival with extramedullary disease
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: acute myeloid leukemia, t(8;21)(q22; q22.1)
+    id: MONDO:0850492
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: 4), and the presence of EMD (Fig. 5) were associated with an improved OS; patients with EMD had an OS of 100%.
+  backed_by:
+  - e01
+  notes: Narrative reports 100% in this subgroup, not independently significant after adjustment. Figure 5 assigns the flat
+    curve to absence and labels 99 and 38 participants, incompatible with the cohort. Direction unreliable.
+  reported_stats:
+    reported_percent: 100
+  claim_id: PMC13773644.c20
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: additional cytogenetic abnormalities
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: 'Additional cytogenetic abnormalities, present in 63.7% of the cohort, were also formally tested: on univariate
+      analysis, they were not associated with OS (log-rank P = 0.96, comparing 36 patients with vs. 20 without an additional
+      abnormality), and on multivariable analysis adjusting for WBC and era of diagnosis, they remained non-significant (hazard
+      ratio (HR) 1.24, 95% confidence interval (CI) 0.53-2.92, P = 0.63).'
+  backed_by:
+  - e01
+  notes: Unadjusted log-rank comparison among 36 versus 20 evaluable cases.
+  reported_stats:
+    p_value: 0.96
+  comparison:
+    type: two_group
+    comparator:
+      label: none
+  claim_id: PMC13773644.c21
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: additional cytogenetic abnormalities
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: 'Additional cytogenetic abnormalities, present in 63.7% of the cohort, were also formally tested: on univariate
+      analysis, they were not associated with OS (log-rank P = 0.96, comparing 36 patients with vs. 20 without an additional
+      abnormality), and on multivariable analysis adjusting for WBC and era of diagnosis, they remained non-significant (hazard
+      ratio (HR) 1.24, 95% confidence interval (CI) 0.53-2.92, P = 0.63).'
+  backed_by:
+  - e01
+  notes: Death hazard adjusted for white count and diagnosis era.
+  reported_stats:
+    hazard_ratio: 1.24
+    ci:
+      low: 0.53
+      high: 2.92
+      level: 95
+    p_value: 0.63
+  comparison:
+    type: survival
+    adjusted_for:
+    - label: white count
+    - label: diagnosis era
+    comparator:
+      label: no additional abnormality
+  claim_id: PMC13773644.c22
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: adequate first-remission consolidation
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: acute myeloid leukemia, t(8;21)(q22; q22.1)
+    id: MONDO:0850492
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6
+    quote: Of the 49 patients achieving a sustained first remission and receiving adequate PRT, 15 received an autoHCT, 20
+      received an alloHCT, and 14 received chemotherapy.
+  backed_by:
+  - e01
+  notes: Six lacked adequate consolidation. Four others described as early relapses are grouped with refractory disease in
+    the diagram.
+  reported_stats:
+    total: 49
+    auto: 15
+    allo: 20
+    chemotherapy: 14
+  claim_id: PMC13773644.c23
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: cerebellar toxicity
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: acute myeloid leukemia, t(8;21)(q22; q22.1)
+    id: MONDO:0850492
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: Seven patients had an attempt at mobilization with either HAM or HIDAC but failed and proceeded with further course
+      of chemotherapy. There were no treatment-related deaths in the HIDAC arm. Only one patient (7%) developed central nervous
+      system (CNS) toxicity in the form of cerebellar syndrome after the second cycle of HIDAC, complicating only one in 37
+      (2.7%) administered cycles.
+  backed_by:
+  - e03
+  notes: One of 37 cycles. No treatment-related deaths. Seven had failed mobilization attempts in this group.
+  reported_stats:
+    numerator: 1
+    denominator: 14
+    percent: 7
+  claim_id: PMC13773644.c24
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: absence of procedural deaths or recorded CNS toxicity
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: acute myeloid leukemia, t(8;21)(q22; q22.1)
+    id: MONDO:0850492
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: There were no procedure-related deaths in this cohort (NRM 0%), and there were no incidences of CNS toxicity in
+      these patients in whom 21 cumulative cycles of HIDAC were administered.
+  backed_by:
+  - e04
+  notes: Autograft arm, 21 cumulative high-dose cytarabine cycles.
+  reported_stats:
+    nonrelapse_mortality_percent: 0
+  claim_id: PMC13773644.c25
+  context_id: ctx1
+- subject:
+    kind: disease
+    label: acute graft versus host disease
+    id: MONDO:0020546
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: acute myeloid leukemia, t(8;21)(q22; q22.1)
+    id: MONDO:0850492
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: Probability of acute GVHD (aGVHD) (all grades) was 30%; probability of cGVHD at 5 years was 45%.
+  backed_by:
+  - e05
+  notes: Allograft recipients. Acute estimate includes all grades and chronic estimate is at five years.
+  reported_stats:
+    percent: 30
+  claim_id: PMC13773644.c26
+  context_id: ctx1
+- subject:
+    kind: disease
+    label: chronic graft versus host disease
+    id: MONDO:0020547
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: acute myeloid leukemia, t(8;21)(q22; q22.1)
+    id: MONDO:0850492
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: Probability of acute GVHD (aGVHD) (all grades) was 30%; probability of cGVHD at 5 years was 45%.
+  backed_by:
+  - e05
+  notes: Allograft recipients. Acute estimate includes all grades and chronic estimate is at five years.
+  reported_stats:
+    percent: 45
+  claim_id: PMC13773644.c27
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: graft-versus-host disease and relapse-free survival
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: acute myeloid leukemia, t(8;21)(q22; q22.1)
+    id: MONDO:0850492
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: The 5- and 10-year OS were 64.6% in this cohort, and GRFS was 20% at 5 years.
+  backed_by:
+  - e05
+  notes: Allograft recipients.
+  reported_stats:
+    five_year_percent: 20
+  claim_id: PMC13773644.c28
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: event-free survival
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: acute myeloid leukemia, t(8;21)(q22; q22.1)
+    id: MONDO:0850492
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: The 5-year and 10-year EFS for this cohort were both 29%.
+  backed_by:
+  - e03
+  notes: Chemotherapy arm, reported as event-free survival.
+  reported_stats:
+    five_year_percent: 29
+    ten_year_percent: 29
+  claim_id: PMC13773644.c29
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: event-free survival
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: acute myeloid leukemia, t(8;21)(q22; q22.1)
+    id: MONDO:0850492
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: EFS was 64.6% and 50.5% at 5 and 10 years, respectively.
+  backed_by:
+  - e04
+  notes: Autograft arm, reported as event-free survival.
+  reported_stats:
+    five_year_percent: 64.6
+    ten_year_percent: 50.5
+  claim_id: PMC13773644.c30
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: event-free survival
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: acute myeloid leukemia, t(8;21)(q22; q22.1)
+    id: MONDO:0850492
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: The 5- and 10-year EFS were 55%.
+  backed_by:
+  - e05
+  notes: Allograft arm, reported as event-free survival.
+  reported_stats:
+    five_year_percent: 55
+    ten_year_percent: 55
+  claim_id: PMC13773644.c31
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: acute myeloid leukemia, t(8;21)(q22; q22.1)
+    id: MONDO:0850492
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7
+    quote: The 5-year and 10-year OS were 55.9% and 37.3%, respectively.
+  backed_by:
+  - e03
+  notes: Chemotherapy arm. Text estimates retained. Autograft curve appears closer to 65% at ten years.
+  reported_stats:
+    five_year_percent: 55.9
+    ten_year_percent: 37.3
+  claim_id: PMC13773644.c32
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: acute myeloid leukemia, t(8;21)(q22; q22.1)
+    id: MONDO:0850492
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7
+    quote: OS was 77.5% and 62% at 5 and 10 years, respectively.
+  backed_by:
+  - e04
+  notes: Autograft arm. Text estimates retained. Autograft curve appears closer to 65% at ten years.
+  reported_stats:
+    five_year_percent: 77.5
+    ten_year_percent: 62
+  claim_id: PMC13773644.c33
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: acute myeloid leukemia, t(8;21)(q22; q22.1)
+    id: MONDO:0850492
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7
+    quote: The 5- and 10-year OS were 64.6% in this cohort, and GRFS was 20% at 5 years.
+  backed_by:
+  - e05
+  notes: Allograft arm. Text estimates retained. Autograft curve appears closer to 65% at ten years.
+  reported_stats:
+    five_year_percent: 64.6
+    ten_year_percent: 64.6
+  claim_id: PMC13773644.c34
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: post-remission treatment
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7
+    quote: While there was a trend towards better OS and EFS in the transplant arms, there was no statistical difference in
+      OS or EFS between the three arms (Fig.
+  backed_by:
+  - e02
+  notes: Three-arm comparison. Numerical trends favor transplant, with selection by risk and changing practice.
+  reported_stats:
+    p_value: 0.7
+    read_from_figure: true
+  comparison:
+    type: multi_level
+  claim_id: PMC13773644.c35
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: post-remission treatment
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: event-free survival
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: qualitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: While there was a trend towards better OS and EFS in the transplant arms, there was no statistical difference in
+      OS or EFS between the three arms (Fig.
+  backed_by:
+  - e02
+  notes: Three-arm comparison. Numerical trends favor transplant, with selection by risk and changing practice.
+  comparison:
+    type: multi_level
+  claim_id: PMC13773644.c36
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: cumulative incidence of relapse
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: chemotherapy alone
+  direction: increase
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 8
+    quote: 'The CIR was significantly higher for patients receiving chemotherapy versus those who received any form of HCT
+      (autoHCT + alloHCT): 5-year CIR for HCT arm was 31.6% versus 71.1% for the chemo arm (P = 0.04).'
+  backed_by:
+  - e02
+  notes: Five-year estimates agree with the plot. Table 3 instead prints probabilities 0.64 and 0.28 with P=.044 and uninterpretable
+    confidence limits.
+  reported_stats:
+    chemotherapy_percent: 71.1
+    hct_percent: 31.6
+    p_value: 0.04
+  comparison:
+    type: two_group
+    comparator:
+      label: pooled transplantation
+  claim_id: PMC13773644.c37
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: cumulative incidence of relapse
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: acute myeloid leukemia, t(8;21)(q22; q22.1)
+    id: MONDO:0850492
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: The CIR at 5 years was 35.8%.
+  backed_by:
+  - e04
+  notes: Autograft recipients. Table 3 reports 0.33 without a clear horizon.
+  reported_stats:
+    five_year_percent: 35.8
+  claim_id: PMC13773644.c38
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: discordant reported allograft relapse incidence
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: acute myeloid leukemia, t(8;21)(q22; q22.1)
+    id: MONDO:0850492
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: The CIR at 5 years was 41% (found to be 28% in the new results).
+  backed_by:
+  - e05
+  notes: Five-year text gives 41% and 28% in the same sentence. Table 3 gives 0.15. No single estimate adopted.
+  reported_stats:
+    first_percent: 41
+    revised_percent: 28
+  claim_id: PMC13773644.c39
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: non-relapse mortality
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: acute myeloid leukemia, t(8;21)(q22; q22.1)
+    id: MONDO:0850492
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: NRM at 5 years was 20%.
+  backed_by:
+  - e05
+  notes: Allograft arm. Table gives 0.20 with limits 0.0236 to 0.376.
+  reported_stats:
+    five_year_percent: 20
+  claim_id: PMC13773644.c40
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: non-relapse mortality
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: pooled transplantation
+  direction: increase
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: The 5-year NRM for the HCT arm was 12%, compared with 0% for chemotherapy arm (P = 0.1) (Fig.
+  backed_by:
+  - e02
+  notes: Five years. Table 3 gives P=.16 rather than .1. Lower rows show .109 for relapse and .19 for mortality without clearly
+    specifying contrast.
+  reported_stats:
+    hct_percent: 12
+    chemotherapy_percent: 0
+    p_value: 0.1
+  comparison:
+    type: two_group
+    comparator:
+      label: chemotherapy alone
+  claim_id: PMC13773644.c41
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: first-year direct charges
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: autologous transplantation
+  direction: decrease
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: Notably, autoHCT emerges as the most cost-effective option, showing significant reductions in overall expenses
+      compared to the other modalities (P = 0.05).
+  backed_by:
+  - e02
+  notes: Authors call the reduction significant. Billing system available from 2011, no inflation adjustment or analytic denominator.
+    No formal quality-of-life analysis.
+  reported_stats:
+    p_value: 0.05
+  comparison:
+    type: two_group
+    comparator:
+      label: other post-remission therapies
+  claim_id: PMC13773644.c42
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: hospitalization burden
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: autologous transplantation
+  direction: decrease
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: In the first year, autoHCT showed fewer admissions and shorter durations of inpatient stays, a trend that persisted,
+      albeit marginally, over the following 2 years (P = 0.06).
+  backed_by:
+  - e02
+  notes: Fewer admissions and shorter stays, marginal trend over subsequent two years. Test attribution not fully specified.
+    No formal quality-of-life analysis.
+  reported_stats:
+    p_value: 0.06
+  comparison:
+    type: two_group
+    comparator:
+      label: other post-remission therapies
+  claim_id: PMC13773644.c43
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: first-year inpatient duration
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: autologous transplantation
+  direction: decrease
+  significance: not_reported
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: The reduction in inpatient stay for autoHCT was particularly notable in the first year (P = 0.05), and while these
+      numbers saw a slight increase over 3 years, the differences remained non-significant (P = NS).
+  backed_by:
+  - e02
+  notes: Printed at the boundary of .05. Three-year differences described as nonsignificant. No formal quality-of-life analysis.
+  reported_stats:
+    p_value: 0.05
+  comparison:
+    type: two_group
+    comparator:
+      label: other post-remission therapies
+  claim_id: PMC13773644.c44
+  context_id: ctx1
+discrepancies:
+- discrepancy_id: d01
+  kind: within_paper
+  claim_ids:
+  - PMC13773644.c11
+  statements:
+  - locator:
+      section: Results
+    quote: Thirty-nine (66%) patients received ICE and 17 (29%) received 3+7 induction; one patient each received induction
+      with FLAG-Ida, FA, and HIDAC (n = 3, 5%).
+  - locator:
+      section: Table 1
+    quote: Induction treatment ICE 39 (66%) 3+7 16 (27%) FA/FLAG-IDA 2 (3%) ARAC 1 (2%) Other 2 (3%)
+- discrepancy_id: d02
+  kind: within_paper
+  claim_ids:
+  - PMC13773644.c14
+  statements:
+  - locator:
+      section: Results
+    quote: The 10-year EFS for the entire cohort was 47% (± 7).
+  - locator:
+      section: Figure 2 caption
+    quote: Disease-free survival for patients achieving remission.
+- discrepancy_id: d03
+  kind: within_paper
+  claim_ids:
+  - PMC13773644.c20
+  statements:
+  - locator:
+      section: Results
+    quote: 5) were associated with an improved OS; patients with EMD had an OS of 100%.
+  - locator:
+      section: Results
+      figure_or_table: Figure 5
+    read_from_figure: true
+    quote: The curve marked as having no extramedullary disease stays at unity. The legend totals 137.
+- discrepancy_id: d04
+  kind: within_paper
+  claim_ids:
+  - PMC13773644.c33
+  statements:
+  - locator:
+      section: Results
+    quote: OS was 77.5% and 62% at 5 and 10 years, respectively.
+  - locator:
+      section: Results
+      figure_or_table: Figure 7
+    read_from_figure: true
+    quote: The solid autograft curve lies close to the allograft plateau at 120 months.
+- discrepancy_id: d05
+  kind: within_paper
+  claim_ids:
+  - PMC13773644.c37
+  statements:
+  - locator:
+      section: Results
+    quote: 'The CIR was significantly higher for patients receiving chemotherapy versus those who received any form of HCT
+      (autoHCT + alloHCT): 5-year CIR for HCT arm was 31.6% versus 71.1% for the chemo arm (P = 0.04).'
+  - locator:
+      section: Table 3
+    quote: HCT 0.28 21.875 148.00 233.75 0.044 0.12 0.058 0.0071 0.232 0.16 CHEMO 0.64 15.24 17.92 77.69 0 0 0 0
+- discrepancy_id: d06
+  kind: within_paper
+  claim_ids:
+  - PMC13773644.c38
+  statements:
+  - locator:
+      section: Results
+    quote: The CIR at 5 years was 35.8%.
+  - locator:
+      section: Table 3
+    quote: AutoHCT 0.33 34.361 111.74 246.442 0 0 0 0
+- discrepancy_id: d07
+  kind: within_paper
+  claim_ids:
+  - PMC13773644.c39
+  statements:
+  - locator:
+      section: Results
+    quote: The CIR at 5 years was 41% (found to be 28% in the new results).
+  - locator:
+      section: Table 3
+    quote: AlloHCT 0.15 19.130 105.29 180.28 0.109 0.2 0.09 0.0236 0.376 0.19
+- discrepancy_id: d08
+  kind: within_paper
+  claim_ids:
+  - PMC13773644.c41
+  statements:
+  - locator:
+      section: Results
+    quote: The 5-year NRM for the HCT arm was 12%, compared with 0% for chemotherapy arm (P = 0.1) (Fig.
+  - locator:
+      section: Table 3
+    quote: HCT 0.28 21.875 148.00 233.75 0.044 0.12 0.058 0.0071 0.232 0.16

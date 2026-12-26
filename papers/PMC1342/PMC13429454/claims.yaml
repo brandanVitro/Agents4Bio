@@ -1,0 +1,547 @@
+schema_version: '0.4'
+paper_id: PMC13429454
+claims:
+- subject:
+    kind: measured_outcome
+    label: evaluable first-line response
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: acute leukemia
+    id: MONDO:0010643
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2 and Table 3
+    quote: Of the 41 included patients, 26 patients (63.4%) were evaluable after first-line therapy, including 17 patients
+      with ALL (70.8%) and 9 patients with AML (52.9%). The remaining 15 patients (36.6%) were not evaluable for first-line
+      treatment response because formal post-treatment response assessment was not sufficiently documented in the retrospective
+      medical records.
+  backed_by:
+  - e01
+  notes: 17/24 ALL and 9/17 AML. Insufficient documentation in 15 infants may bias response estimates. All 41 had survival
+    data.
+  reported_stats:
+    numerator: 26
+    denominator: 41
+    percent: 63.4
+  claim_id: PMC13429454.c01
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: first complete remission
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: acute leukemia
+    id: MONDO:0010643
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Among evaluable patients, 20 of 26 patients (76.9%) achieved first complete remission (CR-1). The proportion achieving
+      CR-1 was 14 of 17 patients (82.4%) among those with ALL and 6 of 9 patients (66.7%) among those with AML.
+  backed_by:
+  - e02
+  notes: First-line therapy. Evaluable infants only, 17 with ALL and nine with AML.
+  reported_stats:
+    numerator: 20
+    denominator: 26
+    percent: 76.9
+    all_cases: 14
+    aml_cases: 6
+  claim_id: PMC13429454.c02
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: first-line failure or progression
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: acute leukemia
+    id: MONDO:0010643
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: First-line therapy failure or progressive disease occurred in 5 of 26 evaluable patients (19.2%), including 2 patients
+      with ALL (11.8%) and 3 patients with AML (33.3%).
+  backed_by:
+  - e02
+  notes: Separate from refractory disease in the full-cohort event classification. Evaluable infants only, 17 with ALL and
+    nine with AML.
+  reported_stats:
+    numerator: 5
+    denominator: 26
+    percent: 19.2
+    all_cases: 2
+    aml_cases: 3
+  claim_id: PMC13429454.c03
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: early death following first-line therapy
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: acute leukemia
+    id: MONDO:0010643
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Early death after first-line therapy was reported in 1 of 26 evaluable patients (3.8%), who belonged to the ALL
+      group.
+  backed_by:
+  - e02
+  notes: Observed in ALL only. Evaluable infants only, 17 with ALL and nine with AML.
+  reported_stats:
+    numerator: 1
+    denominator: 26
+    percent: 3.8
+    all_cases: 1
+    aml_cases: 0
+  claim_id: PMC13429454.c04
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: documented stem cell transplantation
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: acute myeloid leukemia
+    id: MONDO:0018874
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2 and Table 3
+    quote: Stem cell transplantation data were incompletely documented for the total cohort; however, 7 patients with AML
+      (41.2%) were reported to have undergone stem cell transplantation (Table 3).
+  backed_by:
+  - e01
+  notes: Seven AML recipients recorded. Incomplete transplant information precludes estimating overall uptake.
+  reported_stats:
+    numerator: 7
+    denominator: 17
+    percent: 41.2
+  claim_id: PMC13429454.c05
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: mortality
+    id: EFO:0004352
+  predicate: not_associated_with
+  object:
+    kind: disease
+    label: acute lymphoblastic leukemia
+    id: MONDO:0004967
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1 and Table 4
+    quote: Death occurred in 19 patients (46.3%), including 11 patients with ALL (45.8%) and 8 patients with AML (47.1%).
+      There was no statistically significant association between leukemia subtype and death, OR = 0.952, p = 1.000.
+  backed_by:
+  - e01
+  notes: Exploratory Fisher exact test, ALL (24) versus AML (17). Total percentage uses all 41 infants. No multivariable adjustment.
+  reported_stats:
+    total_count: 19
+    total_percent: 46.3
+    all_cases: 11
+    aml_cases: 8
+    odds_ratio: 0.952
+    p_value: 1
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: acute myeloid leukemia
+  claim_id: PMC13429454.c06
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: any event-free survival event
+  predicate: not_associated_with
+  object:
+    kind: disease
+    label: acute lymphoblastic leukemia
+    id: MONDO:0004967
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Any event-free survival event occurred in 23 patients (56.1%), including 14 patients with ALL (58.3%) and 9 patients
+      with AML (52.9%). The association between leukemia subtype and any event-free survival event was not statistically significant,
+      OR = 1.244, p = .760.
+  backed_by:
+  - e01
+  notes: Exploratory Fisher exact test, ALL (24) versus AML (17). Total percentage uses all 41 infants. No multivariable adjustment.
+  reported_stats:
+    total_count: 23
+    total_percent: 56.1
+    all_cases: 14
+    aml_cases: 9
+    odds_ratio: 1.244
+    p_value: 0.76
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: acute myeloid leukemia
+  claim_id: PMC13429454.c07
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: disease recurrence
+    id: EFO:0004952
+  predicate: not_associated_with
+  object:
+    kind: disease
+    label: acute lymphoblastic leukemia
+    id: MONDO:0004967
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1 and Table 4
+    quote: Disease reactivation or relapse occurred in 11 patients (26.8%) overall, including 7 patients with ALL (29.2%)
+      and 4 patients with AML (23.5%).
+  backed_by:
+  - e01
+  notes: Exploratory Fisher exact test, ALL (24) versus AML (17). Total percentage uses all 41 infants. No multivariable adjustment.
+  reported_stats:
+    total_count: 11
+    total_percent: 26.8
+    all_cases: 7
+    aml_cases: 4
+    odds_ratio: 1.338
+    p_value: 0.736
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: acute myeloid leukemia
+  claim_id: PMC13429454.c08
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: death in remission
+  predicate: not_associated_with
+  object:
+    kind: disease
+    label: acute lymphoblastic leukemia
+    id: MONDO:0004967
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1 and Table 4
+    quote: Death in remission was reported in 6 patients (14.6%), comprising 4 patients with ALL (16.7%) and 2 patients with
+      AML (11.8%).
+  backed_by:
+  - e01
+  notes: Exploratory Fisher exact test, ALL (24) versus AML (17). Total percentage uses all 41 infants. No multivariable adjustment.
+  reported_stats:
+    total_count: 6
+    total_percent: 14.6
+    all_cases: 4
+    aml_cases: 2
+    odds_ratio: 1.5
+    p_value: 1
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: acute myeloid leukemia
+  claim_id: PMC13429454.c09
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: treatment failure or refractory disease
+  predicate: not_associated_with
+  object:
+    kind: disease
+    label: acute lymphoblastic leukemia
+    id: MONDO:0004967
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1 and Table 4
+    quote: Treatment failure or refractory disease was documented in 6 patients (14.6%), including 3 patients with ALL (12.5%)
+      and 3 patients with AML (17.6%).
+  backed_by:
+  - e01
+  notes: Exploratory Fisher exact test, ALL (24) versus AML (17). Total percentage uses all 41 infants. No multivariable adjustment.
+  reported_stats:
+    total_count: 6
+    total_percent: 14.6
+    all_cases: 3
+    aml_cases: 3
+    odds_ratio: 0.667
+    p_value: 0.679
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: acute myeloid leukemia
+  claim_id: PMC13429454.c10
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: alive without an event
+  predicate: not_associated_with
+  object:
+    kind: disease
+    label: acute lymphoblastic leukemia
+    id: MONDO:0004967
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1 and Table 4
+    quote: At last follow-up, 18 patients (43.9%) were alive with no event, including 10 patients with ALL (41.7%) and 8 patients
+      with AML (47.1%).
+  backed_by:
+  - e01
+  notes: Exploratory Fisher exact test, ALL (24) versus AML (17). Total percentage uses all 41 infants. No multivariable adjustment.
+  reported_stats:
+    total_count: 18
+    total_percent: 43.9
+    all_cases: 10
+    aml_cases: 8
+    odds_ratio: 0.804
+    p_value: 0.76
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: acute myeloid leukemia
+  claim_id: PMC13429454.c11
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: distribution of event-free survival categories
+  predicate: not_associated_with
+  object:
+    kind: disease
+    label: acute lymphoblastic leukemia
+    id: MONDO:0004967
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: The overall distribution of event-free survival outcomes, categorized as alive with no event, disease reactivation/relapse,
+      death in remission, and treatment failure/refractory disease, did not differ significantly between patients with ALL
+      and AML, Pearson χ²(3, N = 41) = 0.527, p = .913.
+  backed_by:
+  - e01
+  notes: Four categories distinguished relapse, death in remission, treatment failure and no event.
+  reported_stats:
+    chi_square: 0.527
+    df: 3
+    p_value: 0.913
+  comparison:
+    type: two_group
+    comparator:
+      label: acute myeloid leukemia
+  claim_id: PMC13429454.c12
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: acute leukemia
+    id: MONDO:0010643
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: For overall survival, 19 deaths occurred in the total cohort (including 6 deaths in remission, comprising 4 patients
+      with ALL and 2 patients with AML; the remaining deaths occurred outside documented remission and should be further classified,
+      where data are available, as relapse-related, refractory/progressive disease-related, or unclear), while 22 patients
+      (53.7%) were censored. The median overall survival was not reached for the total cohort or for patients with ALL, while
+      the median overall survival among patients with AML was 33.53 months. The mean overall survival estimate was 82.58 months
+      for the total cohort, 79.04 months for patients with ALL, and 81.43 months for patients with AML.
+  backed_by:
+  - e01
+  notes: Median not reached. Twenty-two censored. Means are sensitive to censoring and duration of observation.
+  reported_stats:
+    mean_months: 82.58
+    ci:
+      low: 60.51
+      high: 104.65
+      level: 95
+    read_from_figure: true
+  claim_id: PMC13429454.c13
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  object:
+    kind: disease
+    label: acute lymphoblastic leukemia
+    id: MONDO:0004967
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1 and Table 5
+    quote: The median overall survival was not reached for the total cohort or for patients with ALL, while the median overall
+      survival among patients with AML was 33.53 months. The mean overall survival estimate was 82.58 months for the total
+      cohort, 79.04 months for patients with ALL, and 81.43 months for patients with AML. However, because survival data were
+      censored, interpretation focused primarily on median survival and survival distribution. There was no statistically
+      significant difference in overall survival between patients with ALL and AML using the log-rank test, χ²(1, N = 41)
+      = 0.008, p = .930.
+  backed_by:
+  - e01
+  notes: Survival from diagnosis. Median not reached in ALL. Similar curves with substantial censoring, insufficient power
+    to establish equivalence.
+  reported_stats:
+    aml_median_months: 33.53
+    all_mean_months: 79.04
+    aml_mean_months: 81.43
+    chi_square: 0.008
+    p_value: 0.93
+  comparison:
+    type: two_group
+    comparator:
+      label: acute myeloid leukemia
+  claim_id: PMC13429454.c14
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: event-free survival
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: acute leukemia
+    id: MONDO:0010643
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: The median event-free survival was 23.27 months for the total cohort, 12.33 months for patients with ALL, and 30.30
+      months for patients with AML.
+  backed_by:
+  - e01
+  notes: From diagnosis to failure, relapse or death in remission. Eighteen censored. Interval applies to the mean.
+  reported_stats:
+    median_months: 23.27
+    mean_months: 68.06
+    ci:
+      low: 45.92
+      high: 90.2
+      level: 95
+    read_from_figure: true
+  claim_id: PMC13429454.c15
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: event-free survival
+  predicate: differs_between
+  object:
+    kind: disease
+    label: acute lymphoblastic leukemia
+    id: MONDO:0004967
+  direction: decrease
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2 and Table 5
+    quote: The median event-free survival was 23.27 months for the total cohort, 12.33 months for patients with ALL, and 30.30
+      months for patients with AML. Although patients with AML had a numerically longer median EFS than patients with ALL,
+      this difference was not statistically significant, log-rank χ²(1, N = 41) = 0.080, p = .778 (Table 5).
+  backed_by:
+  - e01
+  notes: Early decline in both curves. Median numerically shorter in ALL. Unadjusted log-rank test.
+  reported_stats:
+    all_median_months: 12.33
+    aml_median_months: 30.3
+    chi_square: 0.08
+    p_value: 0.778
+  comparison:
+    type: two_group
+    comparator:
+      label: acute myeloid leukemia
+  claim_id: PMC13429454.c16
+  context_id: ctx1

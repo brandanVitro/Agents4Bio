@@ -1,0 +1,1306 @@
+schema_version: '0.4'
+paper_id: PMC13604275
+claims:
+- subject:
+    kind: measured_outcome
+    label: secondary presentation
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: acute promyelocytic leukemia
+    id: MONDO:0012883
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: Out of 437 patients in the database, 29 patients with sAPL (6.70%) were identified.
+  backed_by:
+  - e02
+  notes: Registry fraction as printed, distinct from the 58 matched patients.
+  reported_stats:
+    numerator: 29
+    denominator: 437
+    percent: 6.7
+  claim_id: PMC13604275.c01
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: previous cancer treatment
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: acute promyelocytic leukemia
+    id: MONDO:0012883
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: All reported cases of sAPL occurred after previous exposure to chemo- and/or radiotherapy. Among the sAPL patients,
+      disease onset followed neoplasm treatment in 28 cases (96.55%), and multiple sclerosis therapy in the remaining case
+      (3.45%). sAPL was most often diagnosed following treatment for breast cancer (n = 8, 26.6%), although some cases were
+      noted after endometrial (n = 4, 13.32%), testicular (n = 2, 6.66%), lung (n = 2, 6.66%) and colon cancers (n = 2, 6.66%).
+  backed_by:
+  - e03
+  notes: All had prior chemotherapy or radiotherapy. One was treated for multiple sclerosis. Breast cancer most common. Reported
+    primary site percentages do not consistently use 29, so counts retained.
+  reported_stats:
+    numerator: 28
+    denominator: 29
+    breast: 8
+    endometrial: 4
+    testicular: 2
+    lung: 2
+    colon: 2
+  claim_id: PMC13604275.c02
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: time from first malignancy to secondary APL
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: acute promyelocytic leukemia
+    id: MONDO:0012883
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: 'The median time from initial diagnosis of malignancy to sAPL was 56 months (95% CI: 38.00-135.43).'
+  backed_by:
+  - e03
+  notes: Median months. Number with evaluable intervals unspecified.
+  reported_stats:
+    median_months: 56
+    ci:
+      low: 38
+      high: 135.43
+      level: 95
+  claim_id: PMC13604275.c03
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: platelet count
+    id: EFO:0004309
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: secondary APL
+  direction: decrease
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: 'However, the sAPL group tended to have a lower platelet count at diagnosis (median 26.5 G/L, IQR: 16-54 vs. 37
+      G/L, IQR: 25-57) and was more likely to present ECOG stage ≥ 3 (22.2% vs. 6.9%); however, neither difference was statistically
+      significant (p = 0.19 and p = 0.14, respectively).'
+  backed_by:
+  - e01
+  notes: Median G/L. Interquartile ranges 16–54 versus 25–57.
+  reported_stats:
+    secondary: 26.5
+    de_novo: 37
+    p_value: 0.19
+  comparison:
+    type: two_group
+    comparator:
+      label: de novo APL
+  claim_id: PMC13604275.c04
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: ECOG performance status at least three
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: secondary APL
+  direction: increase
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: '37 G/L, IQR: 25-57) and was more likely to present ECOG stage ≥ 3 (22.2% vs. 6.9%); however, neither difference
+      was statistically significant (p = 0.19 and p = 0.14, respectively).'
+  backed_by:
+  - e01
+  notes: Percentages. Six and two cases, respectively. Secondary denominator appears incomplete.
+  reported_stats:
+    secondary: 22.2
+    de_novo: 6.9
+    p_value: 0.14
+  comparison:
+    type: two_group
+    comparator:
+      label: de novo APL
+  claim_id: PMC13604275.c05
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: CD15 expression
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: secondary APL
+  direction: increase
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure S1
+    quote: 'The sAPL patients exhibited significantly greater CD15 expression compared to de novo APL (median 27.6%, IQR:
+      2.43-51.50 vs. 7%, IQR: 0.62-26.00, p = 0.04) (Supplementary Figure S1).'
+  backed_by:
+  - e01
+  notes: Median percentage of blasts. IQR 2.43–51.50 versus 0.62–26.00. Results round the secondary median to 27.6.
+  reported_stats:
+    secondary: 27.56
+    de_novo: 7
+    p_value: 0.04
+  comparison:
+    type: two_group
+    comparator:
+      label: de novo APL
+  claim_id: PMC13604275.c06
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: CD15 positivity above 20%
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: secondary APL
+  direction: increase
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: They were also more frequently CD15 positive (>20%) than de novo APL (48.3% sAPL vs. 34.5% de novo); however, the
+      difference was not statistically significant.
+  backed_by:
+  - e01
+  notes: Percent positive. No exact P for this threshold contrast.
+  reported_stats:
+    secondary: 48.3
+    de_novo: 34.5
+  comparison:
+    type: two_group
+    comparator:
+      label: de novo APL
+  claim_id: PMC13604275.c07
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: additional cytogenetic abnormalities
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: secondary APL
+  direction: decrease
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: No significant differences in the frequency of additional cytogenetic abnormalities (20.7% vs. 27.6%; p = 0.21)
+      or FLT3-ITD co-mutation (28.6% and 29.4%; p = 1.0) were observed between the two groups.
+  backed_by:
+  - e01
+  notes: Percentages as reported.
+  reported_stats:
+    secondary: 20.7
+    de_novo: 27.6
+    p_value: 0.21
+  comparison:
+    type: two_group
+    comparator:
+      label: de novo APL
+  claim_id: PMC13604275.c08
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: FLT3 internal tandem duplication
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: secondary APL
+  direction: decrease
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: No significant differences in the frequency of additional cytogenetic abnormalities (20.7% vs. 27.6%; p = 0.21)
+      or FLT3-ITD co-mutation (28.6% and 29.4%; p = 1.0) were observed between the two groups.
+  backed_by:
+  - e01
+  notes: Percentages among assessed patients. Testing denominators unclear.
+  reported_stats:
+    secondary: 28.6
+    de_novo: 29.4
+    p_value: 1
+  comparison:
+    type: two_group
+    comparator:
+      label: de novo APL
+  claim_id: PMC13604275.c09
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: bleeding at diagnosis
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: secondary APL
+  direction: increase
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: Bleeding at diagnosis was more common in sAPL (66.7% vs. 44.8%, p = 0.19) than in de novo APL.
+  backed_by:
+  - e01
+  notes: Percentages, predominantly mucocutaneous.
+  reported_stats:
+    secondary: 66.7
+    de_novo: 44.8
+    p_value: 0.19
+  comparison:
+    type: two_group
+    comparator:
+      label: de novo APL
+  claim_id: PMC13604275.c10
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: thrombotic complications
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: secondary APL
+  direction: decrease
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: 'Similarly, no significant difference in the frequency of thrombotic complications was found between the groups
+      (sAPL: 11.5% vs. de novo APL: 20.7%, p = 0.47).'
+  backed_by:
+  - e01
+  notes: Percentages. Evaluable denominators not specified.
+  reported_stats:
+    secondary: 11.5
+    de_novo: 20.7
+    p_value: 0.47
+  comparison:
+    type: two_group
+    comparator:
+      label: de novo APL
+  claim_id: PMC13604275.c11
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: differentiation syndrome
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: secondary APL
+  direction: decrease
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: The incidence of differentiation syndrome (DS) did not differ significantly between the sAPL and de novo APL groups
+      (19.1% vs. 32%; p = 0.5), neither did CR rate after induction (sAPL 82.8% vs.
+  backed_by:
+  - e01
+  notes: Percentages. Evaluable denominators unspecified.
+  reported_stats:
+    secondary: 19.1
+    de_novo: 32
+    p_value: 0.5
+  comparison:
+    type: two_group
+    comparator:
+      label: de novo APL
+  claim_id: PMC13604275.c12
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: complete remission
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: secondary APL
+  direction: increase
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: 32%; p = 0.5), neither did CR rate after induction (sAPL 82.8% vs. de novo APL 75.9%, p = 0.75) nor early mortality,
+      i.e., up to 30 days (sAPL 17.2% vs.
+  backed_by:
+  - e01
+  notes: Postinduction percentages. No formal equivalence test.
+  reported_stats:
+    secondary: 82.8
+    de_novo: 75.9
+    p_value: 0.75
+  comparison:
+    type: two_group
+    comparator:
+      label: de novo APL
+  claim_id: PMC13604275.c13
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: early death
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: secondary APL
+  direction: decrease
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: de novo APL 75.9%, p = 0.75) nor early mortality, i.e., up to 30 days (sAPL 17.2% vs. 20.7%, p = 1.0).
+  backed_by:
+  - e01
+  notes: Percent through day 30.
+  reported_stats:
+    secondary: 17.2
+    de_novo: 20.7
+    p_value: 1
+  comparison:
+    type: two_group
+    comparator:
+      label: de novo APL
+  claim_id: PMC13604275.c14
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: follow-up duration
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: secondary APL
+  direction: decrease
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: Using the reverse Kaplan-Meier method, the median follow-up was 31.5 months for the overall cohort, 30.7 months
+      for the sAPL group, and 31.5 months for the de novo APL group. Follow-up duration did not differ significantly between
+      the groups (log-rank p = 0.722).
+  backed_by:
+  - e01
+  notes: Reverse Kaplan-Meier medians in months. Overall median 31.5.
+  reported_stats:
+    secondary: 30.7
+    de_novo: 31.5
+    p_value: 0.722
+  comparison:
+    type: two_group
+    comparator:
+      label: de novo APL
+  claim_id: PMC13604275.c15
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: disease recurrence
+    id: EFO:0004952
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: acute promyelocytic leukemia
+    id: MONDO:0012883
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: Overall, four (16.7%) patients in the sAPL group and one (4.35%) in the de novo APL group relapsed.
+  backed_by:
+  - e05
+  notes: Four secondary (reported 16.7%) and one de novo (reported 4.35%) relapses. The de novo percentage is inconsistent
+    with the 22 at risk in Figure 1. Use counts only.
+  reported_stats:
+    secondary_events: 4
+    de_novo_events: 1
+  claim_id: PMC13604275.c16
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: secondary APL
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: relapse-free survival
+  direction: decrease
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: 'The median relapse-free survival (RFS) was not reached (NR) for the APL group as a whole. However, the sAPL patients
+      had significantly shorter RFS (HR 7.23, 95% CI: 1.63-32.02) compared to de novo APL: median RFS was 94.7 months in the
+      sAPL group (95% CI: 35.1 -NR) but was not reached in the de novo APL group (p = 0.030) (Figure 1).'
+  backed_by:
+  - e04
+  notes: Initial risk sets 24 and 22. Median 94.7 months (35.1 to unreached) versus unreached. Log-rank P from panel. Sparse
+    late risk sets and incompletely defined event composite.
+  reported_stats:
+    hazard_ratio: 7.23
+    ci:
+      low: 1.63
+      high: 32.02
+      level: 95
+    p_value: 0.0301
+    read_from_figure: true
+    secondary_median_months: 94.7
+  comparison:
+    type: survival
+    comparator:
+      label: de novo APL
+  claim_id: PMC13604275.c17
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: documented second remission
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: acute promyelocytic leukemia
+    id: MONDO:0012883
+  direction: present
+  significance: not_tested
+  asserted_strength: descriptive
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: The single patient with relapsed de novo APL received ATO-ATRA and intrathecal treatment for combined hematological
+      and extramedullary relapse and was alive in CR2 at the last recorded follow-up. Among the four patients with sAPL who
+      relapsed, one received IDA-ATRA reinduction, achieved CR2, and subsequently received ATO-ATRA followed by autologous
+      HSCT (autoHSCT). One achieved CR2 after ATO-ATRA regimen, followed by autoHSCT, and subsequently died in a second APL
+      relapse. One patient with CNS relapse received intrathecal methotrexate, cytarabine, and dexamethasone and died shortly
+      thereafter. Salvage treatment was not documented for one patient who died from hemorrhage 21 days after relapse. Overall,
+      CR2 was explicitly documented in three patients.
+  backed_by:
+  - e05
+  notes: One de novo and two secondary cases. Both secondary remitters subsequently underwent autologous transplantation.
+  reported_stats:
+    numerator: 3
+    denominator: 5
+  claim_id: PMC13604275.c18
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: death after relapse
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: secondary APL
+  direction: increase
+  significance: not_tested
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: text
+  locator:
+    section: Results
+    quote: At the database cutoff, the relapsed patient with de novo APL was alive, whereas all four patients with relapsed
+      sAPL were recorded as deceased.
+  backed_by:
+  - e05
+  notes: At database cutoff all four secondary cases were deceased. The single de novo case was alive in second remission.
+    Descriptive only.
+  reported_stats:
+    secondary_deaths: 4
+    secondary_n: 4
+    de_novo_deaths: 0
+    de_novo_n: 1
+  comparison:
+    type: two_group
+    comparator:
+      label: de novo APL
+  claim_id: PMC13604275.c19
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: secondary APL
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2 and Figure 2
+    quote: 'The median OS was 97.4 months in the sAPL group (95% CI: 26.9-NR), while median OS was not reached in the de novo
+      APL group (p = 0.360; Figure 2) nor in the group as a whole.'
+  backed_by:
+  - e01
+  notes: Univariable death hazard. Table 2 Cox estimate retained. Figure 2 prints 1.56 (0.60–4.04) with log-rank P=.360. Median
+    97.4 months (26.9 to unreached) versus unreached.
+  reported_stats:
+    hazard_ratio: 1.57
+    ci:
+      low: 0.59
+      high: 4.13
+      level: 95
+    p_value: 0.36
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: de novo APL
+  claim_id: PMC13604275.c20
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: age at diagnosis
+    id: EFO:0004918
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+  backed_by:
+  - e01
+  notes: Univariable death hazard. Testing denominators not specified.
+  reported_stats:
+    hazard_ratio: 1.02
+    ci:
+      low: 0.98
+      high: 1.06
+      level: 95
+    p_value: 0.34
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: per year
+  claim_id: PMC13604275.c21
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: high Sanz risk
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: 'In the univariable analysis, inferior OS was associated with high-risk APL according to the Sanz score (HR 3.76,
+      95% CI 1.44-9.81; p = 0.0067), ECOG performance status ≥ 3 (HR 8.06, 95% CI 3.01-21.61; p < 0.001), grade 4 thrombocytopenia
+      (HR 3.08, 95% CI 1.14-8.30; p = 0.0264), and CD15 > 20% (HR 3.23, 95% CI: 1.19-8.75; p = 0.02) (Table 2).'
+  backed_by:
+  - e01
+  notes: Univariable death hazard. Text P=.0067, table displays .006.
+  reported_stats:
+    hazard_ratio: 3.76
+    ci:
+      low: 1.44
+      high: 9.81
+      level: 95
+    p_value: 0.0067
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: low or intermediate risk
+  claim_id: PMC13604275.c22
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: ECOG performance status 3–4
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: 'In the univariable analysis, inferior OS was associated with high-risk APL according to the Sanz score (HR 3.76,
+      95% CI 1.44-9.81; p = 0.0067), ECOG performance status ≥ 3 (HR 8.06, 95% CI 3.01-21.61; p < 0.001), grade 4 thrombocytopenia
+      (HR 3.08, 95% CI 1.14-8.30; p = 0.0264), and CD15 > 20% (HR 3.23, 95% CI: 1.19-8.75; p = 0.02) (Table 2).'
+  backed_by:
+  - e01
+  notes: Univariable death hazard. Text gives tighter bound than table.
+  reported_stats:
+    hazard_ratio: 8.06
+    ci:
+      low: 3.01
+      high: 21.61
+      level: 95
+    p_value:
+      value: 0.001
+      relation: below
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: ECOG 0–2
+  claim_id: PMC13604275.c23
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: marrow blast percentage
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: increase
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+  backed_by:
+  - e01
+  notes: Univariable death hazard. Testing denominators not specified.
+  reported_stats:
+    hazard_ratio: 0.99
+    ci:
+      low: 0.96
+      high: 1.01
+      level: 95
+    p_value: 0.25
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: per percentage point
+  claim_id: PMC13604275.c24
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: hemoglobin
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+  backed_by:
+  - e01
+  notes: Univariable death hazard. Rounded to unity in table.
+  reported_stats:
+    hazard_ratio: 1
+    ci:
+      low: 1
+      high: 1
+      level: 95
+    p_value: 0.57
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: per g/dL
+  claim_id: PMC13604275.c25
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: white blood cell count
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+  backed_by:
+  - e01
+  notes: Univariable death hazard. Rounded to unity in table.
+  reported_stats:
+    hazard_ratio: 1
+    ci:
+      low: 1
+      high: 1
+      level: 95
+    p_value: 0.54
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: per G/L
+  claim_id: PMC13604275.c26
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: grade 4 thrombocytopenia
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: 'In the univariable analysis, inferior OS was associated with high-risk APL according to the Sanz score (HR 3.76,
+      95% CI 1.44-9.81; p = 0.0067), ECOG performance status ≥ 3 (HR 8.06, 95% CI 3.01-21.61; p < 0.001), grade 4 thrombocytopenia
+      (HR 3.08, 95% CI 1.14-8.30; p = 0.0264), and CD15 > 20% (HR 3.23, 95% CI: 1.19-8.75; p = 0.02) (Table 2).'
+  backed_by:
+  - e01
+  notes: Univariable death hazard. More precise P from text.
+  reported_stats:
+    hazard_ratio: 3.08
+    ci:
+      low: 1.14
+      high: 8.3
+      level: 95
+    p_value: 0.0264
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: no grade 4 thrombocytopenia
+  claim_id: PMC13604275.c27
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: fibrinogen
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: increase
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+  backed_by:
+  - e01
+  notes: Univariable death hazard. Testing denominators not specified.
+  reported_stats:
+    hazard_ratio: 0.62
+    ci:
+      low: 0.24
+      high: 1.6
+      level: 95
+    p_value: 0.32
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: per g/L
+  claim_id: PMC13604275.c28
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: CD15 expression above 20%
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: 'In the univariable analysis, inferior OS was associated with high-risk APL according to the Sanz score (HR 3.76,
+      95% CI 1.44-9.81; p = 0.0067), ECOG performance status ≥ 3 (HR 8.06, 95% CI 3.01-21.61; p < 0.001), grade 4 thrombocytopenia
+      (HR 3.08, 95% CI 1.14-8.30; p = 0.0264), and CD15 > 20% (HR 3.23, 95% CI: 1.19-8.75; p = 0.02) (Table 2).'
+  backed_by:
+  - e01
+  notes: Univariable death hazard. Testing denominators not specified.
+  reported_stats:
+    hazard_ratio: 3.23
+    ci:
+      low: 1.19
+      high: 8.75
+      level: 95
+    p_value: 0.02
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: at most 20%
+  claim_id: PMC13604275.c29
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: additional cytogenetic abnormalities
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: increase
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+  backed_by:
+  - e01
+  notes: Univariable death hazard. Testing denominators not specified.
+  reported_stats:
+    hazard_ratio: 0.95
+    ci:
+      low: 0.33
+      high: 2.74
+      level: 95
+    p_value: 0.92
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: none
+  claim_id: PMC13604275.c30
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: FLT3 internal tandem duplication
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: increase
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+  backed_by:
+  - e01
+  notes: Univariable death hazard. Testing denominators not specified.
+  reported_stats:
+    hazard_ratio: 0.91
+    ci:
+      low: 0.18
+      high: 4.68
+      level: 95
+    p_value: 0.64
+    read_from_figure: true
+  comparison:
+    type: survival
+    comparator:
+      label: absent
+  claim_id: PMC13604275.c31
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: CD15 expression above 20%
+  direction: decrease
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3
+    quote: In the corresponding Kaplan-Meier analysis, patients with CD15 expression > 20% had significantly shorter OS (p
+      = 0.015; Figure 3).
+  backed_by:
+  - e06
+  notes: Unadjusted log-rank result. Figure uses below 20% for 33 lower cases, whereas Table 2 includes equality. Upper group
+    n=24. One fewer plotted than the full cohort.
+  reported_stats:
+    p_value: 0.0149
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: at most 20%
+  claim_id: PMC13604275.c32
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: secondary APL
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: increase
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+  backed_by:
+  - e01
+  notes: Adjusted death hazard. Small sample, changing treatment eras and incomplete treatment records constrain inference.
+  reported_stats:
+    hazard_ratio: 0.4
+    ci:
+      low: 0.11
+      high: 1.55
+      level: 95
+    p_value: 0.19
+    read_from_figure: true
+  comparison:
+    type: survival
+    adjusted_for:
+    - label: high Sanz risk
+    - label: ECOG performance status 3–4
+    - label: grade 4 thrombocytopenia
+    - label: CD15 expression above 20%
+    comparator:
+      label: de novo APL
+  claim_id: PMC13604275.c33
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: high Sanz risk
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+  backed_by:
+  - e01
+  notes: Adjusted death hazard. Small sample, changing treatment eras and incomplete treatment records constrain inference.
+  reported_stats:
+    hazard_ratio: 2.22
+    ci:
+      low: 0.67
+      high: 7.31
+      level: 95
+    p_value: 0.19
+    read_from_figure: true
+  comparison:
+    type: survival
+    adjusted_for:
+    - label: secondary APL
+    - label: ECOG performance status 3–4
+    - label: grade 4 thrombocytopenia
+    - label: CD15 expression above 20%
+    comparator:
+      label: low or intermediate risk
+  claim_id: PMC13604275.c34
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: ECOG performance status 3–4
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: In the multivariable analysis, which included the variables significant in the univariable analysis together with
+      sAPL status, ECOG performance status ≥ 3 (adjusted HR 7.48, 95% CI 2.07-27.01; p = 0.0021) and CD15 expression > 20%
+      (adjusted HR 3.53, 95% CI 1.03-12.05; p = 0.0443) remained independently associated with inferior OS.
+  backed_by:
+  - e01
+  notes: Adjusted death hazard. Small sample, changing treatment eras and incomplete treatment records constrain inference.
+  reported_stats:
+    hazard_ratio: 7.48
+    ci:
+      low: 2.07
+      high: 27.01
+      level: 95
+    p_value: 0.0021
+    read_from_figure: true
+  comparison:
+    type: survival
+    adjusted_for:
+    - label: secondary APL
+    - label: high Sanz risk
+    - label: grade 4 thrombocytopenia
+    - label: CD15 expression above 20%
+    comparator:
+      label: ECOG 0–2
+  claim_id: PMC13604275.c35
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: grade 4 thrombocytopenia
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: not_significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+  backed_by:
+  - e01
+  notes: Adjusted death hazard. Small sample, changing treatment eras and incomplete treatment records constrain inference.
+  reported_stats:
+    hazard_ratio: 2.37
+    ci:
+      low: 0.66
+      high: 8.53
+      level: 95
+    p_value: 0.19
+    read_from_figure: true
+  comparison:
+    type: survival
+    adjusted_for:
+    - label: secondary APL
+    - label: high Sanz risk
+    - label: ECOG performance status 3–4
+    - label: CD15 expression above 20%
+    comparator:
+      label: no grade 4 thrombocytopenia
+  claim_id: PMC13604275.c36
+  context_id: ctx1
+- subject:
+    kind: measured_outcome
+    label: CD15 expression above 20%
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  asserted_strength: associational
+  claim_type: quantitative_result
+  author_certainty: demonstrated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: In the multivariable analysis, which included the variables significant in the univariable analysis together with
+      sAPL status, ECOG performance status ≥ 3 (adjusted HR 7.48, 95% CI 2.07-27.01; p = 0.0021) and CD15 expression > 20%
+      (adjusted HR 3.53, 95% CI 1.03-12.05; p = 0.0443) remained independently associated with inferior OS.
+  backed_by:
+  - e01
+  notes: Adjusted death hazard. Small sample, changing treatment eras and incomplete treatment records constrain inference.
+  reported_stats:
+    hazard_ratio: 3.53
+    ci:
+      low: 1.03
+      high: 12.05
+      level: 95
+    p_value: 0.0443
+    read_from_figure: true
+  comparison:
+    type: survival
+    adjusted_for:
+    - label: secondary APL
+    - label: high Sanz risk
+    - label: ECOG performance status 3–4
+    - label: grade 4 thrombocytopenia
+    comparator:
+      label: at most 20%
+  claim_id: PMC13604275.c37
+  context_id: ctx1
+- subject:
+    kind: disease
+    label: acute promyelocytic leukemia
+    id: MONDO:0012883
+  predicate: associated_with
+  object:
+    kind: disease
+    label: therapy-related myeloid neoplasm
+    id: MONDO:0006450
+  direction: not_stated
+  asserted_strength: associational
+  claim_type: open_question
+  author_certainty: speculated
+  backed_by:
+  - e01
+  rests_on: text
+  locator:
+    section: Discussion
+    quote: Further research is needed to elucidate the molecular underpinnings of sAPL, determine whether it constitutes a
+      distinct biological subtype, and identify therapeutic strategies aimed at reducing the risk of relapse.
+  notes: Does therapy-related presentation of APL define a biologically distinct subtype, and which molecular features might
+    distinguish it?
+  claim_id: PMC13604275.c38
+  context_id: ctx1
+discrepancies:
+- discrepancy_id: d01
+  kind: within_paper
+  claim_ids:
+  - PMC13604275.c16
+  statements:
+  - locator:
+      section: Results
+    quote: Overall, four (16.7%) patients in the sAPL group and one (4.35%) in the de novo APL group relapsed.
+  - locator:
+      section: Results
+      figure_or_table: Figure 1
+    read_from_figure: true
+    quote: Initial risk sets show 24 secondary and 22 de novo patients. One of 22 would not be 4.35%.
+- discrepancy_id: d02
+  kind: within_paper
+  claim_ids:
+  - PMC13604275.c20
+  statements:
+  - locator:
+      section: Table 2
+    quote: sAPL 0.36 1.57 0.59 4.13 0.19 0.40 0.11 1.55
+  - locator:
+      section: Results
+      figure_or_table: Figure 2
+    read_from_figure: true
+    quote: Panel displays HR 1.56 with limits 0.60 and 4.04. Table 2 reports a slightly different Cox estimate.
+- discrepancy_id: d03
+  kind: within_paper
+  claim_ids:
+  - PMC13604275.c32
+  statements:
+  - locator:
+      section: Table 2
+    quote: The reference categories were de novo APL, low/intermediate-risk APL, ECOG performance status 0-2, absence of grade
+      4 thrombocytopenia, and CD15 expression ≤ 20%, as applicable.
+  - locator:
+      section: Results
+      figure_or_table: Figure 3
+    read_from_figure: true
+    quote: Legend uses a strict less-than sign on the lower CD15 stratum.
