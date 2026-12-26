@@ -1,0 +1,95 @@
+schema_version: review-0.1
+paper_id: PMC12425823
+claims_sha256: fa696e66928124fa9090cb094ee2640e55be7c273640274e49d6640bba96532b
+claims_content_sha256: 3ca89c6ac3b7260444f4c1c0fdf173d17699b3313659d14e0b1cba59501f876b
+experiments_sha256: de4599dcc0409325dda9c667923dbd06c5abc870b61fc652b1b5ae09128103d5
+provenance:
+  reviewer: brandanVitro
+  reviewer_id: 207126911
+  model: gpt-6.3-astra
+  reviewed_at: '2026-12-26'
+verdicts:
+- claim_id: PMC12425823.c50
+  verdict: agrees
+  where: Results, Figure 2g
+  quote: Additionally, MethSig cancer genes were more strongly downregulated in tumor samples compared to canonical
+    TSGs or the random selection of genes (P = 1.50 × 10−6 and 2.30 × 10−4 respectively; t-test; Fig. 2g).
+  note: First P value is against canonical suppressors.
+- claim_id: PMC12425823.c68
+  verdict: agrees
+  where: Results, Extended Data Figure 8d
+  quote: Consistently, essential genes exhibited significantly lower MR/MN values compared to a random set of genes
+    (t-test, P = 0.028; Extended Data Fig. 8d), suggesting selection against DNA methylation-dependent reduced expression
+    for essential genes during tumor evolution.
+  note: Lower mean for essential genes. Plot reports 0.0284, rounded in text.
+- claim_id: PMC12425823.c80
+  verdict: conflicts
+  where: Results, Figure 2g
+  quote: Additionally, MethSig cancer genes were more strongly downregulated in tumor samples compared to canonical
+    TSGs or the random selection of genes (P = 1.50 × 10−6 and 2.30 × 10−4 respectively; t-test; Fig. 2g).
+  note: The MethSig group has stronger downregulation and a lower tumor-to-normal expression ratio than canonical
+    suppressors.
+- claim_id: PMC12425823.c24
+  verdict: agrees
+  where: Results, Extended Data Figure 8b
+  quote: As expected, genes with an MR/MN greater than 1 exhibited a significantly stronger downregulation of expression
+    in the tumor compared to genes with an MR/MN smaller than 1, observed in both LUAD and LUSC (P = 3.0 × 10−3
+    and P = 2.0 × 10−4, respectively; Extended Data Fig. 8b,c). Importantly, this effect was consistently observed
+    in the LUAD and LUSC datasets from The Cancer Genome Atlas (TCGA) (P = 1.0 × 10−4 and P = 4.9 × 10−2, respectively;
+    Extended Data Fig. 8b,c).
+  note: TCGA adenocarcinoma panel compares high and low MR/MN gene sets.
+- claim_id: PMC12425823.c64
+  verdict: agrees
+  where: Results, Figure 3e and Supplementary Table 7
+  quote: We also observed AllChAT at the locus of the MethSig cancer gene TMTC1 after co-amplification with the
+    KRAS oncogene in both tumor PDCs, along with concomitant changes in promoter methylation (Fig. 3e).
+  note: Both tumor cultures show the change. The article and diagram differ on one culture identifier.
+- claim_id: PMC12425823.c09
+  verdict: agrees
+  where: Results, Extended Data Figure 1h
+  quote: Intergenic and enhancer regions showed the highest variability, while promoter regions had significantly
+    lower methylation heterogeneity, suggesting tighter regulation in promoter regions (Extended Data Fig. 1h).
+  note: The authors describe lower promoter heterogeneity. The caption gives an overall ANOVA, without separate
+    pairwise estimates.
+- claim_id: PMC12425823.c49
+  verdict: agrees
+  where: Results, Figure 2f
+  quote: MethSig cancer genes, identified by selecting a single region per tumor, were more ubiquitously methylated
+    within tumors compared to canonical TSGs or a selection of 500 random genes (P = 7.70 × 10−6 and 5.70 × 10−6,
+    respectively; t-test; Fig. 2f).
+  note: Second P value compares against 500 random genes.
+- claim_id: PMC12425823.c57
+  verdict: agrees
+  where: Results, amplification comparisons, Figure 3c
+  quote: Oncogenes with expression scaling with amplification, such as RAC1 and CDK4, were less methylated when
+    amplified (P = 1.53 × 10−5 and 5.63 × 10−4, respectively; Mann-Whitney U-test) compared to non-amplified tumor
+    regions.
+  note: First P value is for RAC1.
+- claim_id: PMC12425823.c73
+  verdict: agrees
+  where: Results, Figure 4d, Supplementary Figure 6e and survival methods
+  quote: To further investigate the impact of MethSig cancer genes with an MR/MN greater than 1, we leveraged methylation
+    values and their associated gene expression levels in the TRACERx RRBS cohort to dichotomize the larger TRACERx
+    RNA-seq cohort (Methods). This approach allowed us to assess whether stratifying MethSig cancer genes according
+    to MR/MN status could reveal differences in disease-free survival (DFS). Unlike the MethSig cancer genes with
+    an MR/MN smaller than 1, three of the 52 MethSig cancer genes with an MR/MN greater than 1 (CYP4F2, MSC and
+    EIF5A2) were associated with worse survival in a multivariate Cox analysis (P = 0.022 for CYP4F2, P = 0.02 for
+    MSC and P = 0.011 for EIF5A2; Fig. 4d and Supplementary Fig. 6e).
+  note: Expression-based inference in the RNA cohort. Adjusted model uses predicted hypermethylation as reference
+    and reports HR 0.51 for the other group. The supplementary group sizes differ from the main plot.
+- claim_id: PMC12425823.c25
+  verdict: agrees
+  where: Results, Figure 1d
+  quote: 'The ITMD scores weakly correlated with mutation heterogeneity (SNV-ITH: LUAD, R = 0.13, P = 0.58; LUSC,
+    R = 0.41, P = 0.13; Fig. 1d) and significantly correlated with somatic CN alteration (SCNA) ITH (SCNA-ITH) (LUAD,
+    R = 0.47, P = 0.039; LUSC, R = 0.66, P = 0.007) and intratumoral expression distance (ITED) (LUAD, R = 0.54,
+    P = 0.03; LUSC, R = 0.59, P = 0.034; Fig.'
+  note: The squamous SNV comparison is positive but nonsignificant.
+- claim_id: PMC12425823.c63
+  verdict: agrees
+  where: Results, passenger loci and Supplementary Table 7
+  quote: Additionally, we found that essential passenger genes, including NOP2, DCTN6 and FOXD4, were associated
+    with closed chromatin and increased DNA methylation at the same respective loci when amplified compared to when
+    not amplified in tumor PDCs compared to normal PDCs (Supplementary Table 7).
+  note: The narrative states this association. The table supports increased methylation but individual marks do
+    not all change uniformly across loci.
