@@ -1,0 +1,81 @@
+schema_version: review-0.1
+paper_id: PMC8699516
+claims_sha256: e99ba9a49954e7742ee3a94fc84b01860d7989026e1fb0021e0d700b6aa28271
+claims_content_sha256: 71d70a593bf749ae50d8636a4a711983053abf4df4a50ac87a9e4a8aab690ade
+experiments_sha256: 9492bf7fbf185cb86ae9674aaaed9a1c380a19e68edc033888f8b29ab7f14b53
+provenance:
+  reviewer: brandanVitro
+  reviewer_id: 207126911
+  model: gpt-6.3-astra
+  reviewed_at: '2026-12-26'
+verdicts:
+- claim_id: PMC8699516.c30
+  verdict: agrees
+  where: Results 3.3.1 and Table 1
+  quote: The multilayer perceptron analysis correlated the 730 pancancer immune profiling genes with the molecular
+    subtypes as GCB versus ABC+Unspecified (Table 1, Figure 13 and Figure 14). In comparison to the other analyses,
+    this artificial neural network had the best prediction accuracy, with lower percentages of incorrect predictions
+    and cross-entropy errors. The percentages of correct classification were 100% for the training set and 96.4%
+    for the testing set.
+  note: Testing on 28 internally allocated cases for the two-class task.
+- claim_id: PMC8699516.c51
+  verdict: agrees
+  where: Table 3, last step
+  quote: NRP1 −0.53 0.28 3.67 1 0.055 0.6 0.3 1.0
+  note: The favorable point estimate remained nonsignificant at P=.055.
+- claim_id: PMC8699516.c25
+  verdict: agrees
+  where: Results 3.2 and Table 4
+  quote: Several machine learning techniques were applied, and logistic regression, discriminant analysis, and SVM
+    predicted the molecular subtypes with overall accuracies of 100% using the 730 genes of the panel.
+  note: The overall accuracy is reported without a separate discriminant test split.
+- claim_id: PMC8699516.c45
+  verdict: agrees
+  where: Table 3, step 14
+  quote: Step 14 (last) ARG1 −0.46 0.19 5.84 1 0.016 0.6 0.4 0.9
+  note: This is the final adjusted estimate, not the initial selection step.
+- claim_id: PMC8699516.c74
+  verdict: agrees
+  where: Results 3.1.3 and Figure 10
+  quote: 'The most important factors, according to their normalized importance (NI), for predicting the overall
+    survival outcome (dead/alive) were as follows: ARG1 (100% NI), REL (63.5%), CTSG (54.2%), IFNA8 (52.7%), NRP1
+    (52.0%), CASP1 (47.3%), TNFSF12 (36.0%), molecular subtypes (34.9%), EBER (22.8%), high-grade B-cell lymphoma
+    (8.7%), and IPI (6.7%).'
+  note: Normalized importance in the nonlinear model including clinical predictors.
+- claim_id: PMC8699516.c98
+  verdict: conflicts
+  where: Figure 1, IPI panel
+  quote: Cases with IPI high-intermediate/high and EBER positivity were associated with poor overall survival (p
+    < 0.01).
+  note: The high-intermediate/high group has lower survival in the plot, with P=.006.
+- claim_id: PMC8699516.c73
+  verdict: agrees
+  where: Results 3.1.3 and Figure 10
+  quote: Notably, a multilayer perceptron analysis could be used to perform the multivariate analysis in a nonlinear
+    manner (Figure 10). The input variables (predictors, 15 units) were the IPI, EBER, molecular subtypes, High-grade
+    B-cell lymphoma, and the seven genes of the set. The output variable was the overall survival outcome (dead
+    vs. alive, two units). The hidden layer had one layer with three units. The activation function was the hyperbolic
+    tangent in the hidden layer and softmax in the output layer. The network performance was good, with an ROC area
+    under the curve of 0.880 and 84.4% correct classification.
+  note: Both metrics are given without specifying a partition for this summary.
+- claim_id: PMC8699516.c06
+  verdict: agrees
+  where: Table 1, first outcome
+  quote: Classification (% correct) Training 84.7 98.7 100
+  note: 72 training cases. The prose gives 84.75% while the table prints 84.7%.
+- claim_id: PMC8699516.c96
+  verdict: agrees
+  where: Results 3.4
+  quote: The neural network predicted both the overall survival outcome and the molecular subtypes. The network
+    performance for the survival outcome was poor (AUC of 0.628).
+  note: This is the radial basis network survival endpoint, separate from both subtype AUCs.
+- claim_id: PMC8699516.c39
+  verdict: cannot_check
+  where: Results 3.3.3 and Figure 14
+  note: The C5 percentage is printed, but the surrounding text switches from subtypes to survival. Figure 14 concerns
+    subtypes and shows other algorithms. It cannot independently settle which endpoint the percentage describes.
+- claim_id: PMC8699516.c23
+  verdict: agrees
+  where: Table 2 and Figure 12
+  quote: 1 CD55 1.000 ARG1 1.000 CD37 1.000
+  note: Both show ARG1 first for three subtypes and A2M sixteenth, despite the narrative list.
