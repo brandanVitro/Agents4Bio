@@ -1,0 +1,84 @@
+schema_version: review-0.1
+paper_id: PMC8220200
+claims_sha256: 9a0579614e4e95719f6977632cc907ea52055be656dd04d64d943faee37277ee
+claims_content_sha256: ba865c7982520b6712dfce45115e965a193a243c8a950065b8151a3c27a9e3ec
+experiments_sha256: 5a38ae685f64417cb2b073f7a2a7fec413c19cedb106d2d544f30d749d20ed16
+provenance:
+  reviewer: brandanVitro
+  reviewer_id: 207126911
+  model: gpt-6.3-astra
+  reviewed_at: '2026-12-26'
+verdicts:
+- claim_id: PMC8220200.c72
+  verdict: conflicts
+  where: Early disease multivariate analysis, Table 2
+  quote: 'Also, low miR-10b expression was independently associated with shorter DFS (HR: 1.943, 95% CI: 1.053-3.581;
+    p = 0.033) and low miR-126 expression was revealed as an independent predictor for shorter OS (HR: 2.558, 95%
+    CI: 1.177-5.560; p = 0.018) (Table 2).'
+  note: Low expression predicts shorter OS. The increase direction contradicts the reported survival direction,
+    since the HR above one refers to mortality.
+- claim_id: PMC8220200.c47
+  verdict: agrees
+  where: Table 2 adjusted OS
+  quote: Lymph nodes (N3 vs N0-N2) 2.538 (1.396-4.614) 0.002* 3.537 (1.685-7.426) 0.001* miR-10b (low vs high) 1.943
+    (1.055-3.581) 0.033* - - miR-126 (low vs high) - - 2.558 (1.177-5.560) 0.018*
+  note: The OS column retains nodal status and miR-126. Nodal label follows table, while prose describes more than
+    three nodes.
+- claim_id: PMC8220200.c60
+  verdict: agrees
+  where: Metastatic multivariate results, Table 3
+  quote: 'In multivariate analysis, recurrent disease and PS 2 independently predicted for shorter PFS and OS, respectively
+    (HR: 2.657, 95% CI: 1.462-4.831; p = 0.001 and HR: 2.031, 95% CI: 1.069-3.860; p = 0.03, respectively) (Table
+    3). Also, miR-10b low expression independently predicted for decreased PFS (HR: 1.920, 95% CI: 1.126-3.273;
+    p = 0.017) (Table 3).'
+  note: PFS model retains recurrent disease and miR-10b. Figure 1 lists 17 recurrent cases whereas Table 1 and results
+    give 19.
+- claim_id: PMC8220200.c65
+  verdict: agrees
+  where: Table 4 univariate OS in early TNBC
+  quote: miR-19a (low vs high) 3.232 (0.873-11.965) 0.079 3.274 (0.679-15.774) 0.106
+  note: Wide interval includes one. The OS column is distinct from DFS.
+- claim_id: PMC8220200.c17
+  verdict: agrees
+  where: TNBC relapse and Figure 6B
+  quote: Specifically, miR-10b and miR-155 expression levels were lower in relapsed compared to non-relapsed patients
+    (Mann Whitney test, p = 0.023 and p = 0.012, respectively; Figures 6A,B).
+  note: The lower box corresponds to relapsed patients. Figure 6A covers a different RNA.
+- claim_id: PMC8220200.c36
+  verdict: agrees
+  where: Table 2 univariate DFS
+  quote: miR-20a (low vs high) 1.013 (0.568-1.806) 0.966 1.138 (0.549-2.359) 0.728
+  note: Early cohort, Cox estimate. Figure 3C gives the same P for the separate log-rank comparison.
+- claim_id: PMC8220200.c27
+  verdict: agrees
+  where: Metastatic OS, Figure 5B
+  quote: Kaplan Meier survival analysis showed that only patients with low miR-10b had shorter PFS and OS compared
+    to patients with high expression (13 vs 8 months; p = 0.017 and 39.7 vs 28 months; p = 0.042, respectively)
+    (Figures 5A,B).
+  note: Log-rank P and shorter survival stated in text and consistent with curve ordering. The numerical median
+    order in prose is ambiguous and the vertical axis is labeled probability of death despite descending curves.
+- claim_id: PMC8220200.c18
+  verdict: agrees
+  where: Differential expression, Figure 2
+  quote: 'However, when we assessed the combinations of miRNA expression levels using binary logistic regression,
+    the 4-miRNA panel consisting of miR-19a, mir-20a, miR-126, and miR-155 had the highest performance in distinguishing
+    eBC from mBC patients. The corresponding ROC curve for the 4-miRNA panel showed an AUC of 0.802 (95% CI: 0.728-0.870;
+    p < 0.001) with sensitivity of 75% and specificity of 76% (Figure 2)'
+  note: The four-marker panel has apparent performance evaluated on the study data. No held-out set described.
+- claim_id: PMC8220200.c42
+  verdict: agrees
+  where: Table 2 univariate DFS
+  quote: Lymph nodes (N3 vs N0-N2) 2.915 (1.618-5.253) <0.001** 3.059 (1.470-6.365) 0.003*
+  note: Nodal categories as printed in the table. Narrative instead uses a count threshold of more than three positive
+    nodes.
+- claim_id: PMC8220200.c59
+  verdict: agrees
+  where: Table 3 univariate OS
+  quote: PS (2-3 vs 0-1) 1.723 (0.933-3.182) 0.082 2.031 (1.069-3.860) 0.030*
+  note: The row combines PS 2 and 3 although the narrative mentions PS 2. The multivariable section repeats the
+    estimate.
+- claim_id: PMC8220200.c39
+  verdict: agrees
+  where: Table 2 univariate OS
+  quote: miR-126 (low vs high) 1.696 (0.943-3.052) 0.078 2.152 (1.000-4.632) 0.044*
+  note: Reported lower confidence bound rounds to one. Cox P .044, distinct from log-rank P .045 in Figure 4D.

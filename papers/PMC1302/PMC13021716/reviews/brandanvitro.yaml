@@ -1,0 +1,87 @@
+schema_version: review-0.1
+paper_id: PMC13021716
+claims_sha256: 3bc8dc6c0b1f19a7d931c244c995c15e3db35f036cbf9035fc57bf98ccb65133
+claims_content_sha256: 5f72a55c2b633e145d4b08d57386d981631223b66c735565439c448f434a3b68
+experiments_sha256: 173d3c7ccb67b1ebe4b886028c7e4efd2cd134ff37a7a4e6018b8956c7b4fb30
+provenance:
+  reviewer: brandanVitro
+  reviewer_id: 207126911
+  model: gpt-6.3-astra
+  reviewed_at: '2026-12-26'
+verdicts:
+- claim_id: PMC13021716.c29
+  verdict: agrees
+  where: Results, Figure 2B
+  quote: GO Molecular Function (MF) terms included single-stranded DNA binding, cadherin binding, damaged DNA binding,
+    ubiquitin-like protein conjugation enzyme activity, and RNA polymerase II-specific DNA-binding transcription
+    factor binding (Fig. 2B), while GO Cellular Component (CC) terms were enriched in spliceosomal complex, inner
+    mitochondrial membrane protein complex, U4/U6 x U5 tri-snRNP complex, respirasome, nuclear periphery, and chromosome
+    and telomeric region (Fig.
+  note: Named GO function. The panel encodes adjusted p by color without printing an exact value per term.
+- claim_id: PMC13021716.c54
+  verdict: agrees
+  where: Results, Figure 6E
+  quote: Feature importance analysis from the RF model, based on LASSO-Boruta-selected genes, highlighted RPRD1A,
+    ITGA6, S100P, ATP5MJ, RANBP9, VEGFA, NRDG2, and SLC11A2 as top predictors (Fig. 6E).
+  note: S100P is third in the RF ranking. Feature importance is a model property. The held-out sample evaluates
+    the classifier.
+- claim_id: PMC13021716.c63
+  verdict: agrees
+  where: Network analysis, Figure 7
+  quote: Among them, ITGA6 emerged as the most interconnected node, linking to VEGFA, VEGF, Integrin alpha 3/6,
+    USP1, and STK24.
+  note: An IPA link is reported. This is not a direct binding assay.
+- claim_id: PMC13021716.c15
+  verdict: agrees
+  where: Table 2 downregulated column and Figure 1
+  quote: S100P 2.18 0.06 TRA2B − 1.53 0.01
+  note: The training comparison is pCR versus residual disease.
+- claim_id: PMC13021716.c64
+  verdict: conflicts
+  where: Table 2 downregulated column and Figure 1
+  quote: SLC12A7 1.24 0.07 ENSA − 1.45 0.01
+  note: ENSA is in the downregulated column with log2 fold change −1.45 and adjusted p 0.01. The stated increase
+    reverses that comparison.
+- claim_id: PMC13021716.c59
+  verdict: agrees
+  where: Results, Figure 6E
+  quote: Feature importance analysis from the RF model, based on LASSO-Boruta-selected genes, highlighted RPRD1A,
+    ITGA6, S100P, ATP5MJ, RANBP9, VEGFA, NRDG2, and SLC11A2 as top predictors (Fig. 6E).
+  note: SLC11A2 appears in the RF ranking. This concerns the fitted model assessed on the holdout.
+- claim_id: PMC13021716.c42
+  verdict: agrees
+  where: Results, Figure 3B and Table 3
+  quote: Canonical pathways via IPA (Fig. 3B) identified 218 significantly enriched pathways based on adjusted p-values
+    and Z-scores, including processing of capped intron-containing pre-mRNA, cell-cycle checkpoints, class I MHC-mediated
+    antigen processing and presentation, neutrophil extracellular trap signaling pathway, chromatin organization,
+    oxidative phosphorylation, synthesis of DNA, nucleotide excision repair (NER), ribonucleotide reductase signaling,
+    and histone modification signaling pathway.
+  note: The IPA analysis explicitly includes this pathway among significant findings.
+- claim_id: PMC13021716.c16
+  verdict: agrees
+  where: Table 2 upregulated column
+  quote: SOX15 1.29 0.06 SMAD4 − 1.47 0.01
+  note: Adjusted p 0.06 meets the Methods cutoff of 0.1 but exceeds the 0.05 threshold in the Figure 1 legend.
+- claim_id: PMC13021716.c35
+  verdict: agrees
+  where: KEGG results, Figure 2D
+  quote: KEGG pathway analysis revealed multiple relevant pathways among the top 20, such as amyotrophic lateral
+    sclerosis, chemical carcinogenesis-reactive oxygen species, diabetic cardiomyopathy, spliceosome, thermogenesis,
+    Human T-cell leukemia virus 1 infection, cell cycle, viral carcinogenesis, alcoholism, oxidative phosphorylation,
+    protein processing in endoplasmic reticulum, mismatch repair, DNA replication, and base excision repair (Fig.
+    2D).Fig.
+  note: The KEGG plot uses a color scale for adjusted p. The separate IPA analysis explicitly reports significance.
+- claim_id: PMC13021716.c02
+  verdict: agrees
+  where: Results, training expression analysis
+  quote: '- Differential expression analysis performed in the training cohort identified 441 out of 6323 genes significantly
+    associated with treatment response that were found to be upregulated and 408 were downregulated in TNBC patients
+    with pCR.'
+  note: The Methods and Figure 1 legend use different cutoffs. The reported training count is explicit.
+- claim_id: PMC13021716.c25
+  verdict: agrees
+  where: Results, Figure 2A
+  quote: The GO Biological Process (BP) analysis revealed enrichment in RNA splicing, proton motive force-driven
+    ATP synthesis, ribonucleoside triphosphate biosynthetic process, regulation of DNA biosynthetic process, and
+    energy derivation by oxidation of organic compounds (Fig. 2A).
+  note: The biological process is reported. Adjusted p is color-coded with no exact term value printed.
