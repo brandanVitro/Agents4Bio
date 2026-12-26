@@ -1,0 +1,90 @@
+schema_version: review-0.1
+paper_id: PMC13361746
+claims_sha256: a2009ab5f88319964abc92114422ecba868baa03af6230bddf537e05205c1221
+claims_content_sha256: 9803803c8b943e1184d123a82138759e97529846642464fe03749b81a4a109ab
+experiments_sha256: 141f2a55a5eadb0e421c94898a296b777266f7679e58d039b851444f3eb53808
+provenance:
+  reviewer: brandanVitro
+  reviewer_id: 207126911
+  model: gpt-6.3-astra
+  reviewed_at: '2026-12-26'
+verdicts:
+- claim_id: PMC13361746.c25
+  verdict: agrees
+  where: Results 2.6
+  quote: To explore whether the ctDNA methylation panel provided incremental information beyond established clinicopathological
+    variables, exploratory multivariable logistic regression analyses were performed comparing patients with mCSPC
+    (n = 97) and patients with localised and locally advanced PCa (AS and RP combined; n = 118). Addition of the
+    ctDNA methylation panel significantly improved model fit compared with models including PSA alone (LR χ2 = 21.7,
+    p < 0.001), PSA and ISUP grade (LR χ2 = 13.2, p = 0.0003), and PSA, ISUP grade, and T-stage (LR χ2 = 11.5, p
+    = 0.0007).
+  note: The likelihood ratio is for adding panel positivity to PSA alone among 215 cases.
+- claim_id: PMC13361746.c05
+  verdict: agrees
+  where: Results 2.2 and Figure 1
+  quote: Positivity rates for the individual methylation markers across the four groups ranged from 0 to 4.6% in
+    controls, 1.8 to 5.5% in the AS group, 3.2 to 9.5% in the RP group, and 73.2 to 83.5% in the mCSPC group.
+  note: Baseline specimens from the 63 men later managed by radical prostatectomy.
+- claim_id: PMC13361746.c13
+  verdict: agrees
+  where: Table 2, DOCK2 row
+  quote: DOCK2 0 81 37.7% 100% 0.69 100% 32.7% (31.2-44.5) (94.5-100) (0.66-0.72) (95.5-100) (26.2-39.7)
+  note: 215 cases and 65 biopsy-negative controls. Only the AUC interval is used in the claim.
+- claim_id: PMC13361746.c16
+  verdict: different_form
+  where: Results 2.3 and Table S2
+  quote: Diagnostic performance using baseline PSA levels of 5, 10, and 20 µg/L showed AUC values of 0.53, 0.65,
+    and 0.68, respectively (Figure S3, Table S2).
+  note: AUC 0.53 is correct for PSA ≥5 µg/L. Table S2 and Figure S3 show a binary decision at this cutoff, whereas
+    the comparison is labeled continuous.
+- claim_id: PMC13361746.c30
+  verdict: conflicts
+  where: Results 2.6
+  quote: To explore whether the ctDNA methylation panel provided incremental information beyond established clinicopathological
+    variables, exploratory multivariable logistic regression analyses were performed comparing patients with mCSPC
+    (n = 97) and patients with localised and locally advanced PCa (AS and RP combined; n = 118). Addition of the
+    ctDNA methylation panel significantly improved model fit compared with models including PSA alone (LR χ2 = 21.7,
+    p < 0.001), PSA and ISUP grade (LR χ2 = 13.2, p = 0.0003), and PSA, ISUP grade, and T-stage (LR χ2 = 11.5, p
+    = 0.0007). In the fully adjusted model, ctDNA methylation panel positivity remained associated with metastatic
+    disease (OR 8.5, 95% CI 2.3-31.0, p = 0.001).
+  note: Panel positivity was associated with higher odds of metastatic disease after adjustment for PSA, grade and
+    T stage. The reported odds ratio of 8.5 and its interval are inconsistent with a decrease.
+- claim_id: PMC13361746.c14
+  verdict: agrees
+  where: Results 2.2, Figure S1 and Table S1
+  quote: 'For subsequent analyses, the panel was defined as positive if ≥1 marker was detected (data-derived in
+    this cohort), as this threshold yielded the highest combined sensitivity (52.1%) and specificity (89.2%). The
+    discriminative ability of the marker count corresponded to an AUC of 0.73 (95% CI: 0.68-0.77).'
+  note: Count ROC area 0.7274 rounds to 0.73. Sensitivity and specificity refer to the selected threshold of one
+    or more markers.
+- claim_id: PMC13361746.c19
+  verdict: agrees
+  where: Results 2.3, Figure 2 and Table S3
+  quote: 'In subgroup analyses, the AUC for the ctDNA methylation panel in the mCSPC group versus controls was 0.88
+    (95% CI: 0.83-0.93), and in localised/locally advanced PCa (both AS and RP) versus controls, it was 0.56 (95%
+    CI: 0.51-0.61) (Figure 2; Table S3).'
+  note: 97 metastatic castration-sensitive cases compared with 65 biopsy-negative controls.
+- claim_id: PMC13361746.c02
+  verdict: agrees
+  where: Results 2.2 and Figure 1
+  quote: Positivity for the combined panel (≥1 positive marker) was 10.8% in controls, 18.2% in the AS group, 27.0%
+    in the RP group, and 87.6% in the mCSPC group (Figure 1).
+  note: Seven of 65 controls at the study threshold.
+- claim_id: PMC13361746.c20
+  verdict: agrees
+  where: Results 2.3, Figure 2 and Table S3
+  quote: 'In subgroup analyses, the AUC for the ctDNA methylation panel in the mCSPC group versus controls was 0.88
+    (95% CI: 0.83-0.93), and in localised/locally advanced PCa (both AS and RP) versus controls, it was 0.56 (95%
+    CI: 0.51-0.61) (Figure 2; Table S3).'
+  note: 118 surveillance and prostatectomy cases pooled against 65 controls.
+- claim_id: PMC13361746.c15
+  verdict: agrees
+  where: Table 2, combined panel
+  quote: Combined ctDNA Panel 7 112 52% 89% 0.71 94.1% 36% (45.2-58.9) (79.1-95.6) (0.66-0.76) (88.3-97.6) (28.6-44)
+  note: The binary-result AUC and predictive values match the table.
+- claim_id: PMC13361746.c04
+  verdict: agrees
+  where: Results 2.2 and Figure 1
+  quote: Positivity for the combined panel (≥1 positive marker) was 10.8% in controls, 18.2% in the AS group, 27.0%
+    in the RP group, and 87.6% in the mCSPC group (Figure 1).
+  note: The active surveillance group had 55 men at baseline.

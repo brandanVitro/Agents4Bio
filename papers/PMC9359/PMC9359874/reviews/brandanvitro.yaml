@@ -1,0 +1,88 @@
+schema_version: review-0.1
+paper_id: PMC9359874
+claims_sha256: 678cc694ca4aac831c370b72b25d19ae2111985a8781cefb6d2a8b5485561348
+claims_content_sha256: ea8e99296618a428ddce4410e04c7c3f9277666177d60bfa660d62c357899a91
+experiments_sha256: 6d7c632aa00154e06f057a2c0e0e8f92e7f14c1bb1c032aa7c766ee97a17279d
+provenance:
+  reviewer: brandanVitro
+  reviewer_id: 207126911
+  model: gpt-6.3-astra
+  reviewed_at: '2026-12-26'
+verdicts:
+- claim_id: PMC9359874.c46
+  verdict: conflicts
+  where: Shengli Results, Figure 1E
+  quote: By using DCA methodology, the clinical impact of the UCA1 score model to identify patients for prostate
+    biopsy was observed at a probability threshold of approximately ≥0.05 (Figure 1E); maximal utility occurred
+    at approximately 0.4. Compared with serum PSA, UCA1 scores had a better net benefit in prostate biopsy decision‐making,
+    across the range of probability thresholds.
+  note: The authors describe greater net benefit for the combined score over PSA, opposite the stated decrease.
+- claim_id: PMC9359874.c36
+  verdict: agrees
+  where: Fuzhou Results, Table S3
+  quote: By using PSA <4 and UCA1 score ≥−0.475, all nine cancer patients were identified with a false negative
+    (FN) value of 0 (Table S3). The recommended number of biopsies decreased sharply from 52 to 20.
+  note: The PSA below 4 subgroup included 52 participants. All nine cancers met the stated cutoff.
+- claim_id: PMC9359874.c04
+  verdict: agrees
+  where: Shengli Results, Figure 1E
+  quote: By using DCA methodology, the clinical impact of the UCA1 score model to identify patients for prostate
+    biopsy was observed at a probability threshold of approximately ≥0.05 (Figure 1E); maximal utility occurred
+    at approximately 0.4. Compared with serum PSA, UCA1 scores had a better net benefit in prostate biopsy decision‐making,
+    across the range of probability thresholds.
+  note: The direction and the reported approximate threshold agree with the decision curve analysis in the training
+    cohort.
+- claim_id: PMC9359874.c30
+  verdict: agrees
+  where: Fuzhou Results, Figure 3A
+  quote: In the Fuzhou validation cohort, the UCA1 score also performed well in the detection of prostate cancer,
+    nonhigh‐risk prostate cancer, D'Amico, and CAPRA. The AUCs were 0.868, 0.827, 0.705, and 0.681, respectively
+    (Figure 3A-D).
+  note: Validation cohort cancer versus benign AUC.
+- claim_id: PMC9359874.c09
+  verdict: agrees
+  where: Shengli Results, Figure 1A
+  quote: The AUC was 0.880 (95% confidence interval [CI], 0.846-0.914), which was significantly higher than that
+    of serum PSA alone (AUC 0.747, 95% CI, 0.697-0.797) and similar to that of the urine UCA1 test only (AUC 0.877,
+    95% CI, 0.843-0.912) (Figure 1A).
+  note: The text states a significant advantage over PSA without a numerical between-AUC test. The standalone estimate
+    and interval agree.
+- claim_id: PMC9359874.c42
+  verdict: agrees
+  where: Pooled biopsy Results and Table S4
+  quote: Similarly, for detecting nonhigh‐risk, the difference was 2 percentage point (95% CI, −1 to 4) (Table S4).
+    The lower boundary of the two‐sided 95% CI was greater than −4 percentage points 28 , 29 , therefore the UCA1
+    score was noninferior to PSA only.
+  note: The estimated difference and interval are as published. Noninferiority used a minus four point margin. The
+    displayed percentages in S4 do not fully reconcile with 47/700 and 49/897.
+- claim_id: PMC9359874.c19
+  verdict: agrees
+  where: Shengli Results, Figure 2B
+  quote: The UCA1 score of high‐risk prostate cancer patients is dramatically higher than that of benign patients
+    (median 0.455 vs. −2.630, p < 0.0001, Figure 2B).
+- claim_id: PMC9359874.c23
+  verdict: agrees
+  where: Shengli Results, Table 2
+  quote: Similarly, at a UCA1 score threshold of ≥−3.47 (sensitivity close to 1.0 plus the highest specificity),
+    sensitivity and specificity were 0.992 and 0.294, respectively, and the NPV was 0.99 (Table 2).
+  note: Threshold for all 517 training patients.
+- claim_id: PMC9359874.c02
+  verdict: agrees
+  where: Table 1, Shengli PSA row
+  quote: PSA, median, ng/ml 6.63 16.58 <0.0001 6.6 13.25 <0.0001 7.9
+  note: Cancer and benign median PSA levels in ng/mL.
+- claim_id: PMC9359874.c11
+  verdict: agrees
+  where: Shengli Results, Figure 1A
+  quote: The AUC was 0.880 (95% confidence interval [CI], 0.846-0.914), which was significantly higher than that
+    of serum PSA alone (AUC 0.747, 95% CI, 0.697-0.797) and similar to that of the urine UCA1 test only (AUC 0.877,
+    95% CI, 0.843-0.912) (Figure 1A).
+  note: The urinary UCA1-only estimate and interval match the prose. The figure label instead shows 0.878.
+- claim_id: PMC9359874.c14
+  verdict: agrees
+  where: Shengli Results, Figure 2D
+  quote: For discriminating D'Amico high‐risk from low‐ and intermediate‐risk prostate cancer patients, the UCA1
+    score showed some usefulness. The AUC was 0.728 (95% CI, 0.617-0.838), which was better than that of serum PSA
+    alone (AUC 0.622, 95% CI, 0.503-0.741) or the urine UCA1 test alone (AUC 0.710, 95% CI, 0.597-0.823) (Figure
+    2D).
+  note: Urinary marker alone for high versus low or intermediate D’Amico risk.
