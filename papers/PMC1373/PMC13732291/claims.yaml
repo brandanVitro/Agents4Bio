@@ -1,0 +1,1344 @@
+schema_version: '0.4'
+paper_id: PMC13732291
+claims:
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: During the study period, there were 3165 breast cancer outpatient clinic appointments, in which 67 were unattended
+      and therefore excluded. A total of 3098 consultations involving 433 patients were included in our analysis (Figure 1).
+      The majority of these clinical encounters were face‐to‐face (66.1%, n = 2053).
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Attended appointments
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: All scheduled consultations
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    numerator: 3098
+    denominator: 3165
+    face_to_face: 2053
+    telephone: 1035
+    read_from_figure: true
+  notes: The reported mode counts sum to 3088. Figure 2 totals also give 3088. The reported total of 3098 is retained without
+    imputing encounters.
+  claim_id: PMC13732291.c01
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: The means of delivery was changed at the consultation in a small percentage (1% from telephone to face‐to‐face
+      and 4% vice versa). Reasons for changing to a face‐to‐face visit included comprehensive review after recent hospitalisation
+      (17%, n = 5), patient attending hospital for another reason (13%, n = 4), physical examination requested by clinician
+      (3%, n = 1) and patient preference (7%, n = 2). As for changing to a telephone consultation, most did so because of
+      physical illness (46%, n = 18), logistic reasons (26%, n = 10) or patient preference (13%, n = 5).
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Mode change at visit
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Attended appointments
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    to_in_person: 30
+    to_phone: 39
+    after_hospitalization: 5
+    illness_to_phone: 18
+    logistics_to_phone: 10
+    read_from_figure: true
+  notes: Prose gives 1% to in-person and 4% to phone. Reason lists are incomplete.
+  claim_id: PMC13732291.c02
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: Telephone consultations were more often used for urgent additional reviews (p < 0.0001), whereas new case appointments
+      were more frequently face‐to‐face (p < 0.0001).
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Urgent additional review
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Telephone
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value:
+      value: 0.0001
+      relation: below
+    telephone_count: 72
+    in_person_count: 54
+    read_from_figure: true
+  notes: Routine and additional counts in face-to-face arm sum to 2052, one below group total.
+  comparison:
+    type: two_group
+    comparator:
+      label: Face to face
+  claim_id: PMC13732291.c03
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: Telephone consultations were more often used for urgent additional reviews (p < 0.0001), whereas new case appointments
+      were more frequently face‐to‐face (p < 0.0001).
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: New case
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Telephone
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value:
+      value: 0.0001
+      relation: below
+    telephone_count: 19
+    in_person_count: 234
+    read_from_figure: true
+  notes: Routine and additional counts in face-to-face arm sum to 2052, one below group total.
+  comparison:
+    type: two_group
+    comparator:
+      label: Face to face
+  claim_id: PMC13732291.c04
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Figure 2
+    quote: From May to December 2023, 64% of clinic appointments were conducted face‐to‐face (Figure 2). The proportion of
+      teleconsultations decreased from 36% to 32.2% in the first half of 2024 but then slightly increased to 32.6% in the
+      latter half of the year and to 32.9% in the remainder of our study period in 2025.
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Telephone use by calendar period
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Attended consultations
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    may_dec_2023_percent: 36
+    first_half_2024: 32.2
+    second_half_2024: 32.6
+    first_half_2025: 32.9
+    read_from_figure: true
+  notes: Denominators 810, 664, 764 and 850. No trend test.
+  claim_id: PMC13732291.c05
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: During the study period, the patients had a median of 4 but up to 45 clinic consultations. Approximately one‐third
+      had face‐to‐face consultations only, whereas most had a combination of remote and in‐person appointments. Median follow‐up
+      time was 16.2 months (range 0.0-282.0 months).
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: No telephone visits
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: All patients
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    numerator: 150
+    denominator: 433
+    percent: 34.6
+    median_visits: 4
+    max_visits: 45
+    median_followup_months: 16.2
+  notes: Five groups by phone share, 150, 79, 128, 45 and 31. Table female percentage 99.7 inconsistent with 430 of 433, and
+    stage counts incomplete.
+  claim_id: PMC13732291.c06
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Teleconsultations, as opposed to face‐to‐face encounters, were associated with a lower median age (57 vs. 60, p
+      < 0.0001) and notably a lower percentage of patients aged over 80 (4.1% vs. 8.0%, p < 0.0001) (Table 2).
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: age
+    id: EFO:0000246
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Telephone
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value:
+      value: 0.0001
+      relation: below
+    median_years: 57
+    reference_years: 60
+    over_80_percent: 4.1
+    reference_over_80_percent: 8
+    age_category_p_below: 0.0001
+  notes: At consultation. Both age tests p<.0001.
+  comparison:
+    type: two_group
+    comparator:
+      label: Face to face
+  claim_id: PMC13732291.c07
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: A higher proportion of patients with Eastern Cooperative Oncology Group (ECOG) performance status (PS) of 0 were
+      recorded in the telephone group, with more patients with PS 2 or 3 in the face‐to‐face group (p = 0.0010).
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: ECOG performance status zero
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Telephone
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.001
+    percent: 57.2
+    reference_percent: 48.4
+  notes: Distribution test. Missing values retained as category, 242 versus 593.
+  comparison:
+    type: two_group
+    comparator:
+      label: Face to face
+  claim_id: PMC13732291.c08
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: In contrast, there was a slightly greater percentage of patients with Stage III (22.9% vs. 18.2%) or IV disease
+      (31.7% vs. 30.6%) in the telephone group (p = 0.0112).
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Stage III or IV disease
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Telephone
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.0112
+    stage_iii_percent: 22.9
+    reference_iii: 18.2
+    stage_iv_percent: 31.7
+    reference_iv: 30.6
+  notes: Distribution test across stages. Four and five missing.
+  comparison:
+    type: two_group
+    comparator:
+      label: Face to face
+  claim_id: PMC13732291.c09
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Patients who had been on follow‐up for longer tended to have telephone consultations (p < 0.0001).
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Length of prior follow-up
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Telephone
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value:
+      value: 0.0001
+      relation: below
+    over_60_months_percent: 17.7
+    reference_percent: 7.9
+  notes: Grouped comparison.
+  comparison:
+    type: two_group
+    comparator:
+      label: Face to face
+  claim_id: PMC13732291.c10
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: The majority of consultations in both groups were conducted for patients undergoing active cancer treatment, although
+      a higher proportion was observed in the telephone group (84.2% vs. 70.8%, p < 0.0001).
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: On active treatment
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Telephone
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value:
+      value: 0.0001
+      relation: below
+    percent: 84.2
+    reference_percent: 70.8
+    phone_count: 871
+    in_person_count: 1456
+  notes: Table lists 70.9% in person.
+  comparison:
+    type: two_group
+    comparator:
+      label: Face to face
+  claim_id: PMC13732291.c11
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Of these treatments, 60.7% in the telephone group were adjuvant intent (vs. 55.2% in the face‐to‐face group), whereas
+      only 6.7% were neoadjuvant (vs. 10.3%, p < 0.0001).
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Treatment intent
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Telephone
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value:
+      value: 0.0001
+      relation: below
+    adjuvant_percent: 60.7
+    reference_adjuvant: 55.2
+    neoadjuvant_percent: 6.7
+    reference_neoadjuvant: 10.3
+  notes: Text P retained. Table gives .0036 and 55.1% in person for adjuvant. Active treatment only.
+  comparison:
+    type: two_group
+    comparator:
+      label: Face to face
+  claim_id: PMC13732291.c12
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Chemotherapy, targeted and/or immunotherapy were discussed in 45.7% of telephone and 37.0% of face‐to‐face consultations,
+      compared with radiotherapy in 1.1% and 10.9%, respectively (p < 0.0001).
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Treatment type
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Telephone
+  direction: not_stated
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value:
+      value: 0.0001
+      relation: below
+    chemo_targeted_or_immunotherapy_percent: 45.7
+    reference_percent: 37
+    radiotherapy_percent: 1.1
+    reference_rt: 10.9
+  notes: Among 871 versus 1456 treated encounters.
+  comparison:
+    type: two_group
+    comparator:
+      label: Face to face
+  claim_id: PMC13732291.c13
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Grade 3 or above 5.1 (74) 3.7 (32) 0.1125
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Grade ≥3 toxicity
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Telephone
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.1125
+    phone_count: 32
+    percent: 3.7
+    reference_count: 74
+    reference_percent: 5.1
+  notes: Toxicity categories can overlap. Active treatment visits only.
+  comparison:
+    type: two_group
+    comparator:
+      label: Face to face
+  claim_id: PMC13732291.c14
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Recurrent grade 2 7.8 (114) 7.0 (61) 0.4563
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Recurrent grade 2 toxicity
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Telephone
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.4563
+    phone_count: 61
+    percent: 7
+    reference_count: 114
+    reference_percent: 7.8
+  notes: Toxicity categories can overlap. Active treatment visits only.
+  comparison:
+    type: two_group
+    comparator:
+      label: Face to face
+  claim_id: PMC13732291.c15
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Dose reduction 5.6 (81) 6.0 (52) 0.6911
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Dose reduction
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Telephone
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.6911
+    phone_count: 52
+    percent: 6
+    reference_count: 81
+    reference_percent: 5.6
+  notes: ' Active treatment visits only.'
+  comparison:
+    type: two_group
+    comparator:
+      label: Face to face
+  claim_id: PMC13732291.c16
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Both managed a similar proportion of dose reductions, but treatment changes took place in a larger percentage of
+      face‐to‐face consultations (10.4% vs. 6.3%, p < 0.0001).
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Treatment change
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Telephone
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value:
+      value: 0.0001
+      relation: below
+    phone_count: 55
+    percent: 6.3
+    reference_count: 151
+    reference_percent: 10.4
+  notes: Text gives p<.0001, Table 2 gives .0008. Active treatment visits only.
+  comparison:
+    type: two_group
+    comparator:
+      label: Face to face
+  claim_id: PMC13732291.c17
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Finally, an additional assessment for physical examination was required after a small number (8 of 1035) of telephone
+      consultations.
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Additional in-person assessment
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Telephone
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value:
+      value: 0.0001
+      relation: below
+    phone_count: 8
+    percent: 0.8
+    reference_count: 0
+    reference_percent: 0
+  notes: Across all consultations by mode.
+  comparison:
+    type: two_group
+    comparator:
+      label: Face to face
+  claim_id: PMC13732291.c18
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Partial or complete response 26.9 (169) 27.1 (89) Stable disease 26.9 (169) 31.1(102) Progressive disease 10.8
+      (68) 7.9 (26) Not due for assessment 35.5 (223) 33.8 (111) 0.2140
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Advanced disease response assessment
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Telephone
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.214
+    responders: 89
+    reference_responders: 169
+    stable: 102
+    reference_stable: 169
+    progression: 26
+    reference_progression: 68
+    not_due: 111
+    reference_not_due: 223
+  notes: 328 versus 629 advanced encounters, includes those not due.
+  comparison:
+    type: two_group
+    comparator:
+      label: Face to face
+  claim_id: PMC13732291.c19
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: AOS/SDEC contact within 7 days 2.6 (54) 2.3 (24)
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: All-cause acute contact
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Telephone
+  direction: decrease
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    phone_count: 24
+    phone_percent: 2.3
+    reference_count: 54
+    reference_percent: 2.6
+  notes: Descriptive contrast of 1035 vs 2053. One P printed per four-row block (.0160 all causes and .0186 cancer-specific).
+    Row-specific significance unclear.
+  comparison:
+    type: two_group
+    comparator:
+      label: Face to face
+    time:
+      label: Within seven days
+  claim_id: PMC13732291.c20
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: AOS/SDEC contact on Day 8 until 30 or next consultation 6.2 (127) 4.2 (43)
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: All-cause acute contact
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Telephone
+  direction: decrease
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    phone_count: 43
+    phone_percent: 4.2
+    reference_count: 127
+    reference_percent: 6.2
+  notes: Descriptive contrast of 1035 vs 2053. One P printed per four-row block (.0160 all causes and .0186 cancer-specific).
+    Row-specific significance unclear.
+  comparison:
+    type: two_group
+    comparator:
+      label: Face to face
+    time:
+      label: Day 8 through day 30 or next consultation, whichever earlier
+  claim_id: PMC13732291.c21
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Hospital admission within 7 days 0.9 (18) 1.8 (19)
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: All-cause emergency admission
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Telephone
+  direction: increase
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    phone_count: 19
+    phone_percent: 1.8
+    reference_count: 18
+    reference_percent: 0.9
+  notes: Descriptive contrast of 1035 vs 2053. One P printed per four-row block (.0160 all causes and .0186 cancer-specific).
+    Row-specific significance unclear.
+  comparison:
+    type: two_group
+    comparator:
+      label: Face to face
+    time:
+      label: Within seven days
+  claim_id: PMC13732291.c22
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Hospital admission on Day 8 until 30 or next consultation 3.3 (68) 2.4 (25) 0.0160
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: All-cause emergency admission
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Telephone
+  direction: decrease
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    phone_count: 25
+    phone_percent: 2.4
+    reference_count: 68
+    reference_percent: 3.3
+  notes: Descriptive contrast of 1035 vs 2053. One P printed per four-row block (.0160 all causes and .0186 cancer-specific).
+    Row-specific significance unclear.
+  comparison:
+    type: two_group
+    comparator:
+      label: Face to face
+    time:
+      label: Day 8 through day 30 or next consultation, whichever earlier
+  claim_id: PMC13732291.c23
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: AOS/SDEC contact within 7 days 2.3 (47) 2.0 (21)
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Cancer-related acute contact
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Telephone
+  direction: decrease
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    phone_count: 21
+    phone_percent: 2
+    reference_count: 47
+    reference_percent: 2.3
+  notes: Descriptive contrast of 1035 vs 2053. One P printed per four-row block (.0160 all causes and .0186 cancer-specific).
+    Row-specific significance unclear.
+  comparison:
+    type: two_group
+    comparator:
+      label: Face to face
+    time:
+      label: Within seven days
+  claim_id: PMC13732291.c24
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: AOS/SDEC contact on Day 8 until 30 or next consultation 5.6 (114) 3.4 (35)
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Cancer-related acute contact
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Telephone
+  direction: decrease
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    phone_count: 35
+    phone_percent: 3.4
+    reference_count: 114
+    reference_percent: 5.6
+  notes: Descriptive contrast of 1035 vs 2053. One P printed per four-row block (.0160 all causes and .0186 cancer-specific).
+    Row-specific significance unclear.
+  comparison:
+    type: two_group
+    comparator:
+      label: Face to face
+    time:
+      label: Day 8 through day 30 or next consultation, whichever earlier
+  claim_id: PMC13732291.c25
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Hospital admission within 7 days 0.9 (18) 1.7 (18)
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Cancer-related emergency admission
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Telephone
+  direction: increase
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    phone_count: 18
+    phone_percent: 1.7
+    reference_count: 18
+    reference_percent: 0.9
+  notes: Descriptive contrast of 1035 vs 2053. One P printed per four-row block (.0160 all causes and .0186 cancer-specific).
+    Row-specific significance unclear.
+  comparison:
+    type: two_group
+    comparator:
+      label: Face to face
+    time:
+      label: Within seven days
+  claim_id: PMC13732291.c26
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Hospital admission on Day 8 until 30 or next consultation 2.8 (57) 2.2 (23) 0.0186
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Cancer-related emergency admission
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Telephone
+  direction: decrease
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    phone_count: 23
+    phone_percent: 2.2
+    reference_count: 57
+    reference_percent: 2.8
+  notes: Descriptive contrast of 1035 vs 2053. One P printed per four-row block (.0160 all causes and .0186 cancer-specific).
+    Row-specific significance unclear.
+  comparison:
+    type: two_group
+    comparator:
+      label: Face to face
+    time:
+      label: Day 8 through day 30 or next consultation, whichever earlier
+  claim_id: PMC13732291.c27
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Although a larger percentage of remote follow‐up appointments led to emergency hospital admission within 7 days,
+      no statistically significant difference was found after adjusting for confounding factors by logistic regression (adjusted
+      odds ratio 1.82, 95% CI 0.93-3.58, p = 0.080) (Table 4).
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Emergency admission within seven days
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Telephone
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.08
+    odds_ratio: 1.82
+    ci:
+      low: 0.93
+      high: 3.58
+      level: 95
+  notes: Stage I excluded for zero events. Handling of stage 0, repeated visits and final model n unclear. Abstract reports
+    .6165 across acute service or admission outcomes, scope unclear.
+  comparison:
+    type: two_group
+    comparator:
+      label: Face to face
+    adjusted_for:
+    - label: Stage
+    - label: Treatment
+    - label: Age
+  claim_id: PMC13732291.c28
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: III 1.35 0.48‐3.55 0.549
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Emergency admission within seven days
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Stage III
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.549
+    odds_ratio: 1.35
+    ci:
+      low: 0.48
+      high: 3.55
+      level: 95
+  notes: Stage I excluded for zero events. Handling of stage 0, repeated visits and final model n unclear.
+  comparison:
+    type: two_group
+    comparator:
+      label: Stage II
+    adjusted_for:
+    - label: Mode
+    - label: Treatment
+    - label: Age
+  claim_id: PMC13732291.c29
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Instead, Stage IV disease was an independent predictor of early emergency hospital admissions, more than doubling
+      the odds compared with Stage II (adjusted OR 2.35, 95% CI 1.08-5.42, p = 0.036).
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Emergency admission within seven days
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Stage IV
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.036
+    odds_ratio: 2.35
+    ci:
+      low: 1.08
+      high: 5.42
+      level: 95
+  notes: Stage I excluded for zero events. Handling of stage 0, repeated visits and final model n unclear.
+  comparison:
+    type: two_group
+    comparator:
+      label: Stage II
+    adjusted_for:
+    - label: Mode
+    - label: Treatment
+    - label: Age
+  claim_id: PMC13732291.c30
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Chemotherapy, targeted therapy and/or immunotherapy 1.85 0.81-4.79 0.168
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Emergency admission within seven days
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Chemotherapy, targeted therapy or immunotherapy
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.168
+    odds_ratio: 1.85
+    ci:
+      low: 0.81
+      high: 4.79
+      level: 95
+  notes: Stage I excluded for zero events. Handling of stage 0, repeated visits and final model n unclear.
+  comparison:
+    type: two_group
+    comparator:
+      label: No treatment
+    adjusted_for:
+    - label: Mode
+    - label: Stage
+    - label: Age
+  claim_id: PMC13732291.c31
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Nonchemo, ‐targeted or ‐immunotherapy treatments such as hormone and bone‐directed agents, potentially reflecting
+      lower risk disease or stable disease control, showed a marginal trend towards lower admission odds (adjusted OR 0.34,
+      95% CI 0.11-1.05, p = 0.058).
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Emergency admission within seven days
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Other treatment
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.058
+    odds_ratio: 0.34
+    ci:
+      low: 0.11
+      high: 1.05
+      level: 95
+  notes: Stage I excluded for zero events. Handling of stage 0, repeated visits and final model n unclear.
+  comparison:
+    type: two_group
+    comparator:
+      label: No treatment
+    adjusted_for:
+    - label: Mode
+    - label: Stage
+    - label: Age
+  claim_id: PMC13732291.c32
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Age (per year) 1.00 0.97-1.03 0.974
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Emergency admission within seven days
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Per additional year
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.974
+    odds_ratio: 1
+    ci:
+      low: 0.97
+      high: 1.03
+      level: 95
+  notes: Stage I excluded for zero events. Handling of stage 0, repeated visits and final model n unclear.
+  comparison:
+    type: two_group
+    comparator:
+      label: One year younger
+    adjusted_for:
+    - label: Mode
+    - label: Stage
+    - label: Treatment
+  claim_id: PMC13732291.c33
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    quote: Survival data was immature, with only 42 deaths and 17 relapses recorded during the study period.
+  rests_on: text
+  subject:
+    kind: measured_outcome
+    label: Recorded outcome events
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: All patients
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    deaths: 42
+    relapses: 17
+  notes: Immature survival data.
+  claim_id: PMC13732291.c34
+  context_id: ctx1
+- backed_by:
+  - e4
+  locator:
+    section: Results
+    figure_or_table: Figure 3A
+    quote: Preliminarily, overall survival was not significantly different in patients who had various proportions of teleconsultations
+      (logrank p = 0.07, Figure 3A).
+  rests_on: both
+  subject:
+    kind: exposure
+    label: Telephone proportion in five groups
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.07
+  notes: Patient-level. Unadjusted Kaplan–Meier. Time axis units unspecified. Selection bias possible. No equivalence established.
+  comparison:
+    type: survival
+    comparator:
+      label: Across all five levels
+  claim_id: PMC13732291.c35
+  context_id: ctx1
+- backed_by:
+  - e5
+  locator:
+    section: Results
+    figure_or_table: Figure 3B
+    quote: In Stage IV patients specifically, similar findings were shown (logrank p = 0.092, Figure 3B).
+  rests_on: both
+  subject:
+    kind: exposure
+    label: Telephone proportion in five groups
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.092
+  notes: Patient-level. Unadjusted Kaplan–Meier. Time axis units unspecified. Selection bias possible. No equivalence established.
+  comparison:
+    type: survival
+    comparator:
+      label: Across all five levels
+  claim_id: PMC13732291.c36
+  context_id: ctx1
+- backed_by:
+  - e4
+  locator:
+    section: Results
+    quote: Furthermore, there was no difference in disease recurrence rate (p = 0.2194) or recurrence‐free survival (logrank
+      p = 0.052) in early breast cancer patients stratified by the proportion of teleconsultations.
+  rests_on: text
+  subject:
+    kind: exposure
+    label: Telephone proportion in five groups
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Early disease recurrence rate
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.2194
+  notes: Patient-level. Early disease subset n not given separately. No equivalence established.
+  comparison:
+    type: multi_level
+    comparator:
+      label: Across all five levels
+  claim_id: PMC13732291.c37
+  context_id: ctx1
+- backed_by:
+  - e4
+  locator:
+    section: Results
+    quote: Furthermore, there was no difference in disease recurrence rate (p = 0.2194) or recurrence‐free survival (logrank
+      p = 0.052) in early breast cancer patients stratified by the proportion of teleconsultations.
+  rests_on: text
+  subject:
+    kind: exposure
+    label: Telephone proportion in five groups
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Early disease recurrence-free survival
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.052
+  notes: Patient-level. Early disease subset n not given separately. No equivalence established.
+  comparison:
+    type: survival
+    comparator:
+      label: Across all five levels
+  claim_id: PMC13732291.c38
+  context_id: ctx1
+discrepancies:
+- discrepancy_id: PMC13732291.d01
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: A total of 3098 consultations involving 433 patients were included in our analysis (Figure 1).
+  - read_from_figure: true
+    quote: 2053 face-to-face plus 1035 telephone consultations are shown below the 3098 total.
+    locator:
+      section: Results
+      figure_or_table: Figure 1
+  claim_ids:
+  - PMC13732291.c01
+- discrepancy_id: PMC13732291.d02
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: The majority of consultations in both groups were conducted for patients undergoing active cancer treatment, although
+      a higher proportion was observed in the telephone group (84.2% vs. 70.8%, p < 0.0001).
+  - locator:
+      section: Results
+      figure_or_table: Table 2
+    quote: Undergoing treatment 70.9 (1456) 84.2 (871) < 0.0001
+  claim_ids:
+  - PMC13732291.c11
+- discrepancy_id: PMC13732291.d03
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: Of these treatments, 60.7% in the telephone group were adjuvant intent (vs. 55.2% in the face‐to‐face group), whereas
+      only 6.7% were neoadjuvant (vs. 10.3%, p < 0.0001).
+  - locator:
+      section: Results
+      figure_or_table: Table 2
+    quote: Adjuvant 55.1 (802) 60.7 (529) Neoadjuvant 10.3 (150) 6.7 (58) Palliative 34.6 (504) 32.6 (284) 0.0036
+  claim_ids:
+  - PMC13732291.c12
+- discrepancy_id: PMC13732291.d04
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: Both managed a similar proportion of dose reductions, but treatment changes took place in a larger percentage of
+      face‐to‐face consultations (10.4% vs. 6.3%, p < 0.0001).
+  - locator:
+      section: Results
+      figure_or_table: Table 2
+    quote: Treatment change 10.4 (151) 6.3 (55) 0.0008
+  claim_ids:
+  - PMC13732291.c17
+- discrepancy_id: PMC13732291.d05
+  kind: within_paper
+  statements:
+  - locator:
+      section: Abstract
+    quote: No significant difference was found in postconsultation acute services contact or emergency hospital admission
+      rate after adjusting for confounding factors (p = 0.6165).
+  - locator:
+      section: Results
+    quote: Although a larger percentage of remote follow‐up appointments led to emergency hospital admission within 7 days,
+      no statistically significant difference was found after adjusting for confounding factors by logistic regression (adjusted
+      odds ratio 1.82, 95% CI 0.93-3.58, p = 0.080) (Table 4).
+  claim_ids:
+  - PMC13732291.c28

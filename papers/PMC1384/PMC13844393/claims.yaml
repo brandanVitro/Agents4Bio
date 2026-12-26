@@ -1,0 +1,1102 @@
+schema_version: '0.4'
+paper_id: PMC13844393
+claims:
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Figure 2A
+    quote: DFS events occurred in 71 of 155 patients in the MetS group and 120 of 453 patients in the non-MetS group. The
+      10-year Kaplan-Meier DFS rate was 45.2% (95% CI, 36.0%-53.9%) in the MetS group and 61.5% (95% CI, 55.1%-67.3%) in the
+      non-MetS group (Figure 2A).
+  rests_on: both
+  subject:
+    kind: exposure
+    label: Baseline metabolic syndrome by modified ATP III criteria
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: disease free survival
+    id: EFO:0000409
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value:
+      value: 0.01
+      relation: below
+    km_percent: 45.2
+    ci:
+      low: 36
+      high: 53.9
+      level: 95
+    reference_percent: 61.5
+    reference_low: 55.1
+    reference_high: 67.3
+    events: 71
+    reference_events: 120
+  notes: Ten-year KM percentages with 95% intervals. Log-rank bound from sentence 182 for full curves. Event counts over follow-up,
+    median 78 months. DFS includes second primaries and all-cause death. Whether lifestyle changes reduce recurrence or mortality
+    remains open (Discussion 290–291).
+  comparison:
+    type: survival
+    comparator:
+      label: Fewer than three metabolic syndrome components
+  claim_id: PMC13844393.c01
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: 'In univariate Cox regression analysis, MetS was significantly associated with poorer DFS (HR = 1.91, 95% CI: 1.43-2.56,
+      P < 0.01).'
+  rests_on: both
+  subject:
+    kind: exposure
+    label: Baseline metabolic syndrome by modified ATP III criteria
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: disease free survival
+    id: EFO:0000409
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value:
+      value: 0.01
+      relation: below
+    hazard_ratio: 1.91
+    ci:
+      low: 1.43
+      high: 2.56
+      level: 95
+  notes: Univariate Cox. Baseline MetS requires three of five components, with BMI replacing waist circumference.
+  comparison:
+    type: survival
+    comparator:
+      label: Fewer than three metabolic syndrome components
+  claim_id: PMC13844393.c02
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: 'After multivariable adjustment for pTNM stage, MetS remained associated with poorer DFS (HR = 1.84, 95% CI: 1.37-2.47,
+      P < 0.01).'
+  rests_on: both
+  subject:
+    kind: exposure
+    label: Baseline metabolic syndrome by modified ATP III criteria
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: disease free survival
+    id: EFO:0000409
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value:
+      value: 0.01
+      relation: below
+    hazard_ratio: 1.84
+    ci:
+      low: 1.37
+      high: 2.47
+      level: 95
+  notes: Stage-adjusted only. Residual confounding, baseline misclassification and restriction to radiation completers limit
+    interpretation. Radiosensitivity was not measured.
+  comparison:
+    type: survival
+    comparator:
+      label: Fewer than three metabolic syndrome components
+    adjusted_for:
+    - label: Pathological TNM stage
+  claim_id: PMC13844393.c03
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Figure 2B
+    quote: Deaths occurred in 55 of 155 patients in the MetS group and 98 of 453 patients in the non-MetS group. The 10-year
+      OS rate was 55.4% (95% CI, 45.6%-64.1%) and 64.4% (95% CI, 57.3%-70.6%), respectively (Figure 2B).
+  rests_on: both
+  subject:
+    kind: exposure
+    label: Baseline metabolic syndrome by modified ATP III criteria
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value:
+      value: 0.01
+      relation: below
+    km_percent: 55.4
+    ci:
+      low: 45.6
+      high: 64.1
+      level: 95
+    reference_percent: 64.4
+    reference_low: 57.3
+    reference_high: 70.6
+    events: 55
+    reference_events: 98
+  notes: 'Ten-year KM percentages with 95% intervals. Log-rank bound from sentence 182 for full curves. Event counts over
+    follow-up, median 78 months. '
+  comparison:
+    type: survival
+    comparator:
+      label: Fewer than three metabolic syndrome components
+  claim_id: PMC13844393.c04
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 'In univariate analysis, MetS was associated with poorer OS (HR = 1.66, 95% CI: 1.20-2.32, P < 0.01), LRRFS (HR
+      = 2.43, 95% CI: 1.65-3.57, P < 0.01), and DMFS (HR = 1.66, 95% CI: 1.20-2.31, P < 0.01).'
+  rests_on: both
+  subject:
+    kind: exposure
+    label: Baseline metabolic syndrome by modified ATP III criteria
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value:
+      value: 0.01
+      relation: below
+    hazard_ratio: 1.66
+    ci:
+      low: 1.2
+      high: 2.32
+      level: 95
+  notes: Univariate Cox. Baseline MetS requires three of five components, with BMI replacing waist circumference.
+  comparison:
+    type: survival
+    comparator:
+      label: Fewer than three metabolic syndrome components
+  claim_id: PMC13844393.c05
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 'After adjustment for pTNM stage, MetS remained associated with poorer OS (HR = 1.58, 95% CI: 1.13-2.22, P < 0.01),
+      LRRFS (HR = 2.22, 95% CI: 1.51-3.27, P < 0.01), and DMFS (HR = 1.61, 95% CI: 1.16-2.23, P < 0.01; Table 3).'
+  rests_on: both
+  subject:
+    kind: exposure
+    label: Baseline metabolic syndrome by modified ATP III criteria
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value:
+      value: 0.01
+      relation: below
+    hazard_ratio: 1.58
+    ci:
+      low: 1.13
+      high: 2.22
+      level: 95
+  notes: Stage-adjusted only. Residual confounding, baseline misclassification and restriction to radiation completers limit
+    interpretation. Radiosensitivity was not measured.
+  comparison:
+    type: survival
+    comparator:
+      label: Fewer than three metabolic syndrome components
+    adjusted_for:
+    - label: Pathological TNM stage
+  claim_id: PMC13844393.c06
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Figure 2C
+    quote: Locoregional recurrence occurred in 45 MetS patients and 60 non-MetS patients. The 10-year LRRFS rate was 65.8%
+      (95% CI, 56.5%-73.5%) and 83.5% (95% CI, 79.1%-87.0%), respectively (Figure 2C).
+  rests_on: both
+  subject:
+    kind: exposure
+    label: Baseline metabolic syndrome by modified ATP III criteria
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: Locoregional recurrence-free survival
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value:
+      value: 0.01
+      relation: below
+    km_percent: 65.8
+    ci:
+      low: 56.5
+      high: 73.5
+      level: 95
+    reference_percent: 83.5
+    reference_low: 79.1
+    reference_high: 87
+    events: 45
+    reference_events: 60
+  notes: 'Ten-year KM percentages with 95% intervals. Log-rank bound from sentence 182 for full curves. Event counts over
+    follow-up, median 78 months. '
+  comparison:
+    type: survival
+    comparator:
+      label: Fewer than three metabolic syndrome components
+  claim_id: PMC13844393.c07
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 'In univariate analysis, MetS was associated with poorer OS (HR = 1.66, 95% CI: 1.20-2.32, P < 0.01), LRRFS (HR
+      = 2.43, 95% CI: 1.65-3.57, P < 0.01), and DMFS (HR = 1.66, 95% CI: 1.20-2.31, P < 0.01).'
+  rests_on: both
+  subject:
+    kind: exposure
+    label: Baseline metabolic syndrome by modified ATP III criteria
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: Locoregional recurrence-free survival
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value:
+      value: 0.01
+      relation: below
+    hazard_ratio: 2.43
+    ci:
+      low: 1.65
+      high: 3.57
+      level: 95
+  notes: Univariate Cox. Baseline MetS requires three of five components, with BMI replacing waist circumference.
+  comparison:
+    type: survival
+    comparator:
+      label: Fewer than three metabolic syndrome components
+  claim_id: PMC13844393.c08
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 'After adjustment for pTNM stage, MetS remained associated with poorer OS (HR = 1.58, 95% CI: 1.13-2.22, P < 0.01),
+      LRRFS (HR = 2.22, 95% CI: 1.51-3.27, P < 0.01), and DMFS (HR = 1.61, 95% CI: 1.16-2.23, P < 0.01; Table 3).'
+  rests_on: both
+  subject:
+    kind: exposure
+    label: Baseline metabolic syndrome by modified ATP III criteria
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: Locoregional recurrence-free survival
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value:
+      value: 0.01
+      relation: below
+    hazard_ratio: 2.22
+    ci:
+      low: 1.51
+      high: 3.27
+      level: 95
+  notes: Stage-adjusted only. Residual confounding, baseline misclassification and restriction to radiation completers limit
+    interpretation. Radiosensitivity was not measured.
+  comparison:
+    type: survival
+    comparator:
+      label: Fewer than three metabolic syndrome components
+    adjusted_for:
+    - label: Pathological TNM stage
+  claim_id: PMC13844393.c09
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Figure 2D
+    quote: Distant metastasis occurred in 55 MetS patients and 102 non-MetS patients. The 10-year DMFS rate was 53.5% (95%
+      CI, 43.5%-62.5%) and 65.7% (95% CI, 59.2%-71.5%), respectively (Figure 2D).
+  rests_on: both
+  subject:
+    kind: exposure
+    label: Baseline metabolic syndrome by modified ATP III criteria
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: distant metastasis free survival
+    id: EFO:0000412
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value:
+      value: 0.01
+      relation: below
+    km_percent: 53.5
+    ci:
+      low: 43.5
+      high: 62.5
+      level: 95
+    reference_percent: 65.7
+    reference_low: 59.2
+    reference_high: 71.5
+    events: 55
+    reference_events: 102
+  notes: 'Ten-year KM percentages with 95% intervals. Log-rank bound from sentence 182 for full curves. Event counts over
+    follow-up, median 78 months. '
+  comparison:
+    type: survival
+    comparator:
+      label: Fewer than three metabolic syndrome components
+  claim_id: PMC13844393.c10
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 'In univariate analysis, MetS was associated with poorer OS (HR = 1.66, 95% CI: 1.20-2.32, P < 0.01), LRRFS (HR
+      = 2.43, 95% CI: 1.65-3.57, P < 0.01), and DMFS (HR = 1.66, 95% CI: 1.20-2.31, P < 0.01).'
+  rests_on: both
+  subject:
+    kind: exposure
+    label: Baseline metabolic syndrome by modified ATP III criteria
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: distant metastasis free survival
+    id: EFO:0000412
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value:
+      value: 0.01
+      relation: below
+    hazard_ratio: 1.66
+    ci:
+      low: 1.2
+      high: 2.31
+      level: 95
+  notes: Univariate Cox. Baseline MetS requires three of five components, with BMI replacing waist circumference.
+  comparison:
+    type: survival
+    comparator:
+      label: Fewer than three metabolic syndrome components
+  claim_id: PMC13844393.c11
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 'After adjustment for pTNM stage, MetS remained associated with poorer OS (HR = 1.58, 95% CI: 1.13-2.22, P < 0.01),
+      LRRFS (HR = 2.22, 95% CI: 1.51-3.27, P < 0.01), and DMFS (HR = 1.61, 95% CI: 1.16-2.23, P < 0.01; Table 3).'
+  rests_on: both
+  subject:
+    kind: exposure
+    label: Baseline metabolic syndrome by modified ATP III criteria
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: distant metastasis free survival
+    id: EFO:0000412
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value:
+      value: 0.01
+      relation: below
+    hazard_ratio: 1.61
+    ci:
+      low: 1.16
+      high: 2.23
+      level: 95
+  notes: Stage-adjusted only. Residual confounding, baseline misclassification and restriction to radiation completers limit
+    interpretation. Radiosensitivity was not measured.
+  comparison:
+    type: survival
+    comparator:
+      label: Fewer than three metabolic syndrome components
+    adjusted_for:
+    - label: Pathological TNM stage
+  claim_id: PMC13844393.c12
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: 'Stage III disease was also associated with poorer DFS compared with stage II disease (HR = 1.79, 95% CI: 1.35-2.38,
+      P < 0.01).'
+  rests_on: both
+  subject:
+    kind: exposure
+    label: Pathological stage III
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: disease free survival
+    id: EFO:0000409
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value:
+      value: 0.01
+      relation: below
+    hazard_ratio: 1.79
+    ci:
+      low: 1.35
+      high: 2.38
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: Pathological stage II
+  claim_id: PMC13844393.c13
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: 'Stage III disease also remained independently associated with poorer DFS (HR = 1.73, 95% CI: 1.30-2.30, P < 0.01;
+      Table 2).'
+  rests_on: both
+  subject:
+    kind: exposure
+    label: Pathological stage III
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: disease free survival
+    id: EFO:0000409
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value:
+      value: 0.01
+      relation: below
+    hazard_ratio: 1.73
+    ci:
+      low: 1.3
+      high: 2.3
+      level: 95
+  comparison:
+    type: survival
+    comparator:
+      label: Pathological stage II
+    adjusted_for:
+    - label: Baseline metabolic syndrome by modified ATP III criteria
+  claim_id: PMC13844393.c14
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: '> 65 0.90 0.68-1.20 0.48'
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Age over 65
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: disease free survival
+    id: EFO:0000409
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.48
+    hazard_ratio: 0.9
+    ci:
+      low: 0.68
+      high: 1.2
+      level: 95
+  notes: Univariate Cox comparison. Other histology or fractionation categories are not shown in this table.
+  comparison:
+    type: survival
+    comparator:
+      label: Age 65 or less
+  claim_id: PMC13844393.c15
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Single 0.81 0.60-1.07 0.14
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Single
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: disease free survival
+    id: EFO:0000409
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.14
+    hazard_ratio: 0.81
+    ci:
+      low: 0.6
+      high: 1.07
+      level: 95
+  notes: Univariate Cox comparison. Other histology or fractionation categories are not shown in this table.
+  comparison:
+    type: survival
+    comparator:
+      label: Married
+  claim_id: PMC13844393.c16
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Postmenopausal 0.78 0.58-1.06 0.11
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Postmenopausal
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: disease free survival
+    id: EFO:0000409
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.11
+    hazard_ratio: 0.78
+    ci:
+      low: 0.58
+      high: 1.06
+      level: 95
+  notes: Univariate Cox comparison. Other histology or fractionation categories are not shown in this table.
+  comparison:
+    type: survival
+    comparator:
+      label: Premenopausal
+  claim_id: PMC13844393.c17
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: ILC 1.07 0.71-1.62 0.74
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Invasive lobular carcinoma
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: disease free survival
+    id: EFO:0000409
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.74
+    hazard_ratio: 1.07
+    ci:
+      low: 0.71
+      high: 1.62
+      level: 95
+  notes: Univariate Cox comparison. Other histology or fractionation categories are not shown in this table.
+  comparison:
+    type: survival
+    comparator:
+      label: Invasive ductal carcinoma
+  claim_id: PMC13844393.c18
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Luminal B-like 1.09 0.79-1.49 0.61
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Luminal B-like
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: disease free survival
+    id: EFO:0000409
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.61
+    hazard_ratio: 1.09
+    ci:
+      low: 0.79
+      high: 1.49
+      level: 95
+  notes: Univariate Cox comparison. Other histology or fractionation categories are not shown in this table.
+  comparison:
+    type: survival
+    comparator:
+      label: Luminal A-like
+  claim_id: PMC13844393.c19
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: HER2-enriched 0.98 0.47-2.04 0.95
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: HER2-enriched
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: disease free survival
+    id: EFO:0000409
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.95
+    hazard_ratio: 0.98
+    ci:
+      low: 0.47
+      high: 2.04
+      level: 95
+  notes: Univariate Cox comparison. Other histology or fractionation categories are not shown in this table.
+  comparison:
+    type: survival
+    comparator:
+      label: Luminal A-like
+  claim_id: PMC13844393.c20
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Triple-negative 0.87 0.53-1.40 0.56
+  rests_on: figure
+  subject:
+    kind: disease
+    label: triple-negative breast carcinoma
+    id: MONDO:0005494
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: disease free survival
+    id: EFO:0000409
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.56
+    hazard_ratio: 0.87
+    ci:
+      low: 0.53
+      high: 1.4
+      level: 95
+  notes: Univariate Cox comparison. Other histology or fractionation categories are not shown in this table.
+  comparison:
+    type: survival
+    comparator:
+      label: Luminal A-like
+  claim_id: PMC13844393.c21
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Mastectomy 1.08 0.80-1.45 0.62
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Mastectomy
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: disease free survival
+    id: EFO:0000409
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.62
+    hazard_ratio: 1.08
+    ci:
+      low: 0.8
+      high: 1.45
+      level: 95
+  notes: Univariate Cox comparison. Other histology or fractionation categories are not shown in this table.
+  comparison:
+    type: survival
+    comparator:
+      label: Breast-conserving surgery
+  claim_id: PMC13844393.c22
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Yes 1.11 0.81-1.51 0.52
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Chemotherapy
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: disease free survival
+    id: EFO:0000409
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.52
+    hazard_ratio: 1.11
+    ci:
+      low: 0.81
+      high: 1.51
+      level: 95
+  notes: Univariate Cox comparison. Other histology or fractionation categories are not shown in this table.
+  comparison:
+    type: survival
+    comparator:
+      label: No chemotherapy
+  claim_id: PMC13844393.c23
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: 40 Gy in 15 fractions 0.94 0.66-1.35 0.74
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: 40 Gy in 15 fractions
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: disease free survival
+    id: EFO:0000409
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.74
+    hazard_ratio: 0.94
+    ci:
+      low: 0.66
+      high: 1.35
+      level: 95
+  notes: Univariate Cox comparison. Other histology or fractionation categories are not shown in this table.
+  comparison:
+    type: survival
+    comparator:
+      label: 50 Gy in 25 fractions
+  claim_id: PMC13844393.c24
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Yes 1.04 0.78-1.38 0.81
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Tumor-bed boost
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: disease free survival
+    id: EFO:0000409
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.81
+    hazard_ratio: 1.04
+    ci:
+      low: 0.78
+      high: 1.38
+      level: 95
+  notes: Univariate Cox comparison. Other histology or fractionation categories are not shown in this table.
+  comparison:
+    type: survival
+    comparator:
+      label: No boost
+  claim_id: PMC13844393.c25
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: IMRT 0.91 0.67-1.22 0.52
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Intensity modulated radiation
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: disease free survival
+    id: EFO:0000409
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.52
+    hazard_ratio: 0.91
+    ci:
+      low: 0.67
+      high: 1.22
+      level: 95
+  notes: Univariate Cox comparison. Other histology or fractionation categories are not shown in this table.
+  comparison:
+    type: survival
+    comparator:
+      label: Three-dimensional conformal radiation
+  claim_id: PMC13844393.c26
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    quote: In the exploratory interaction analysis, there was no significant interaction between MetS and IHC-based breast
+      cancer subtype for DFS (likelihood-ratio test, P = 0.655).
+  rests_on: text
+  subject:
+    kind: exposure
+    label: MetS by immunohistochemical subtype interaction
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: disease free survival
+    id: EFO:0000409
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.655
+  notes: Exploratory likelihood ratio test.
+  comparison:
+    type: survival
+    comparator:
+      label: Cox model without interaction
+  claim_id: PMC13844393.c27
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Figure 3
+    quote: In the categorical Cox regression analysis (Figure 3), patients with 0-1 MetS component served as the reference
+      group. The HRs for DFS were 1.11 (95% CI, 0.74-1.68) for 2 components, 1.61 (95% CI, 1.03-2.53) for 3 components, and
+      2.20 (95% CI, 1.16-4.16) for 4-5 components.
+  rests_on: both
+  subject:
+    kind: exposure
+    label: 2 metabolic syndrome components
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: disease free survival
+    id: EFO:0000409
+  direction: decrease
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    hazard_ratio: 1.11
+    ci:
+      low: 0.74
+      high: 1.68
+      level: 95
+  notes: Exploratory point estimate. Interval includes unity. No individual p value, formal trend test or adjustment set stated
+    for this analysis.
+  comparison:
+    type: survival
+    comparator:
+      label: 0–1 metabolic syndrome components
+  claim_id: PMC13844393.c28
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Figure 3
+    quote: In the categorical Cox regression analysis (Figure 3), patients with 0-1 MetS component served as the reference
+      group. The HRs for DFS were 1.11 (95% CI, 0.74-1.68) for 2 components, 1.61 (95% CI, 1.03-2.53) for 3 components, and
+      2.20 (95% CI, 1.16-4.16) for 4-5 components.
+  rests_on: both
+  subject:
+    kind: exposure
+    label: 3 metabolic syndrome components
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: disease free survival
+    id: EFO:0000409
+  direction: decrease
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    hazard_ratio: 1.61
+    ci:
+      low: 1.03
+      high: 2.53
+      level: 95
+  notes: Exploratory point estimate. Interval excludes unity. No individual p value, formal trend test or adjustment set stated
+    for this analysis.
+  comparison:
+    type: survival
+    comparator:
+      label: 0–1 metabolic syndrome components
+  claim_id: PMC13844393.c29
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Figure 3
+    quote: In the categorical Cox regression analysis (Figure 3), patients with 0-1 MetS component served as the reference
+      group. The HRs for DFS were 1.11 (95% CI, 0.74-1.68) for 2 components, 1.61 (95% CI, 1.03-2.53) for 3 components, and
+      2.20 (95% CI, 1.16-4.16) for 4-5 components.
+  rests_on: both
+  subject:
+    kind: exposure
+    label: 4–5 metabolic syndrome components
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: disease free survival
+    id: EFO:0000409
+  direction: decrease
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    hazard_ratio: 2.2
+    ci:
+      low: 1.16
+      high: 4.16
+      level: 95
+  notes: Exploratory point estimate. Interval excludes unity. No individual p value, formal trend test or adjustment set stated
+    for this analysis.
+  comparison:
+    type: survival
+    comparator:
+      label: 0–1 metabolic syndrome components
+  claim_id: PMC13844393.c30
+  context_id: ctx1

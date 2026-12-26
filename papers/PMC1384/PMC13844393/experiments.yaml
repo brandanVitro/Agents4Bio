@@ -1,0 +1,39 @@
+schema_version: '0.4'
+paper_id: PMC13844393
+models: []
+contexts:
+- context_id: ctx1
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: breast
+    id: UBERON:0000310
+  cell_type: []
+  model_system: human_in_vivo
+  sex: female
+  age_or_stage: Adults aged 18 and older
+  strain_or_population: Single center, stage II–III primary breast cancer, completed postoperative radiotherapy
+    2015–2024. Baseline MetS in 155 and absent in 453, higher nodal and TNM stages with MetS.
+  disease_state:
+    kind: disease
+    label: breast cancer
+    id: MONDO:0007254
+experiments:
+- experiment_id: e1
+  locator: Figure 2, Kaplan-Meier and log-rank from radiotherapy start
+  assay: OBI:0200194
+  design: retrospective_cohort
+  context_id: ctx1
+  reported_n: 608
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: e2
+  locator: Tables 2–3 and Figure 3, Cox models
+  assay: OBI:0200194
+  design: retrospective_cohort
+  context_id: ctx1
+  reported_n: 608
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited

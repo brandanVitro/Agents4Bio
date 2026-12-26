@@ -1,0 +1,1598 @@
+schema_version: '0.4'
+paper_id: PMC13860802
+claims:
+- backed_by:
+  - e4
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: The mean age was 63.35 years in the upfront surgery group and 55.81 years in the neoadjuvant systemic therapy (NST)
+      group, with corresponding median ages of 68 and 54 years, respectively (Mann-Whitney U test, p = 0.021).
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: age
+    id: EFO:0000246
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Neoadjuvant systemic therapy followed by surgery
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.021
+    mean_years: 55.81
+    reference_mean: 63.35
+    median_years: 54
+    reference_median: 68
+  notes: Mann–Whitney test. Baseline imbalance and a higher proportion with stage IIB in the neoadjuvant group complicate
+    interpretation.
+  comparison:
+    type: two_group
+    comparator:
+      label: Upfront surgery
+  claim_id: PMC13860802.c01
+  context_id: ctx1
+- backed_by:
+  - e4
+  locator:
+    section: Results
+    figure_or_table: Figure 4
+    quote: The median largest tumor diameter on baseline imaging was 25 mm in both the upfront surgery group (IQR, 17.5-39.5
+      mm; n = 26) and the neoadjuvant systemic therapy (NST) group (IQR, 17-34 mm; n = 43), with no statistically significant
+      difference between groups (Mann-Whitney U test, p = 0.678).
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: tumor size
+    id: EFO:0004134
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Neoadjuvant systemic therapy followed by surgery
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.678
+    median_mm: 25
+    reference_median_mm: 25
+    q1: 17
+    q3: 34
+    reference_q1: 17.5
+    reference_q3: 39.5
+  notes: Largest diameter at baseline imaging. Mann–Whitney test.
+  comparison:
+    type: two_group
+    comparator:
+      label: Upfront surgery
+  claim_id: PMC13860802.c02
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Breast-conserving surgery (BCS) was performed in 23 of 26 patients (88.5%) in the upfront surgery group and 38
+      of 43 patients (88.4%) in the neoadjuvant systemic therapy (NST) group (absolute risk difference, −0.1 percentage points;
+      95% CI, −15.0 to 18.5; two-sided Fisher's exact test, p = 1.000).
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Final breast-conserving surgery
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Neoadjuvant systemic therapy followed by surgery
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    numerator: 38
+    denominator: 43
+    percent: 88.4
+    ref_count: 23
+    ref_n: 26
+    ref_percent: 88.5
+    risk_difference_pp: -0.1
+    ci:
+      low: -15
+      high: 18.5
+      level: 95
+    p_value: 1
+  notes: Most extensive final procedure. No equivalence or conversion inference. Risk difference in percentage points, unadjusted
+    for multiple comparisons.
+  comparison:
+    type: two_group
+    comparator:
+      label: Upfront surgery
+  claim_id: PMC13860802.c03
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Overall, 17 patients (39.5%) underwent at least two separate operative sessions, compared with four (15.4%) in
+      the upfront surgery group (absolute risk difference, 24.2 percentage points; 95% CI, 1.7-41.7; two-sided Fisher's exact
+      test, p = 0.057). Although the Newcombe confidence interval excluded zero, the comparison did not reach the nominal
+      threshold for statistical significance according to Fisher's exact test.
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: At least two separate operative sessions
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Neoadjuvant systemic therapy followed by surgery
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    numerator: 17
+    denominator: 43
+    percent: 39.5
+    ref_count: 4
+    ref_n: 26
+    ref_percent: 15.4
+    risk_difference_pp: 24.2
+    ci:
+      low: 1.7
+      high: 41.7
+      level: 95
+    p_value: 0.057
+  notes: Fisher test governs significance even though the Newcombe interval excludes zero. Indications overlap. Risk difference
+    in percentage points, unadjusted for multiple comparisons.
+  comparison:
+    type: two_group
+    comparator:
+      label: Upfront surgery
+  claim_id: PMC13860802.c04
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Axillary lymph node dissection (ALND) was performed in 3 of 26 patients (11.5%) in the upfront surgery group and
+      29 of 43 patients (67.4%) in the neoadjuvant systemic therapy (NST) group. The ratio of the observed ALND proportions
+      in the NST and upfront surgery groups was approximately 5.8 (67.4% vs. 11.5%), corresponding to an absolute risk difference
+      of 55.9 percentage points (95% CI, 33.0-70.1; two-sided Fisher's exact test, p < 0.001).
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Axillary lymph node dissection
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Neoadjuvant systemic therapy followed by surgery
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    numerator: 29
+    denominator: 43
+    percent: 67.4
+    ref_count: 3
+    ref_n: 26
+    ref_percent: 11.5
+    risk_difference_pp: 55.9
+    ci:
+      low: 33
+      high: 70.1
+      level: 95
+    p_value:
+      value: 0.001
+      relation: below
+  notes: Ratio approximately 5.8. Procedures performed under different criteria, confounding by indication and refusals preclude
+    a causal interpretation. Long-term control remains unknown. Risk difference in percentage points, unadjusted for multiple
+    comparisons.
+  comparison:
+    type: two_group
+    comparator:
+      label: Upfront surgery
+  claim_id: PMC13860802.c05
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Overall, mastectomy was performed in 3 of 26 patients (11.5%) in the upfront surgery group and 5 of 43 patients
+      (11.6%) in the NST group (two-sided Fisher's exact test, p = 1.000).
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Any mastectomy
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Neoadjuvant systemic therapy followed by surgery
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    numerator: 5
+    denominator: 43
+    percent: 11.6
+    ref_count: 3
+    ref_n: 26
+    ref_percent: 11.5
+    p_value: 1
+  notes: Includes nipple-sparing procedures. Complement of final breast conservation.
+  comparison:
+    type: two_group
+    comparator:
+      label: Upfront surgery
+  claim_id: PMC13860802.c06
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: ALND performed during the initial operative session 1 (3.8%) 16 (37.2%)
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Dissection during first operation
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Upfront surgery
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    numerator: 1
+    denominator: 26
+    percent: 3.8
+  notes: Full pathway denominator. Successful sentinel node biopsy and dissection may overlap.
+  claim_id: PMC13860802.c07
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Completion ALND during a subsequent operative session 2 (7.7%) 13 (30.2%)
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Completion dissection at subsequent operation
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Upfront surgery
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    numerator: 2
+    denominator: 26
+    percent: 7.7
+  notes: Full pathway denominator. Successful sentinel node biopsy and dissection may overlap.
+  claim_id: PMC13860802.c08
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Successful sentinel lymph node biopsy (SLNB) was documented in 25 of 26 patients (96.2%) in the upfront surgery
+      group and 27 of 43 patients (62.8%) in the NST group.
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Successful sentinel node biopsy
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Upfront surgery
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    numerator: 25
+    denominator: 26
+    percent: 96.2
+  notes: Full pathway denominator. Successful sentinel node biopsy and dissection may overlap.
+  claim_id: PMC13860802.c09
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: In the upfront surgery group, 22 of 26 patients (84.6%) underwent one operative session, whereas four (15.4%) underwent
+      two separate sessions.
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Operative session distribution
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Upfront surgery
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    one: 22
+    two: 4
+    more_than_two: 0
+  notes: Separate sessions, regardless of procedure count within each.
+  claim_id: PMC13860802.c10
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Among the latter, two underwent completion axillary lymph node dissection (ALND) during a subsequent operation,
+      one required repeat breast-conserving surgery (re-BCS), and postoperative bleeding was documented in one patient.
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Repeat breast conservation among patients with repeat operations
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Upfront surgery
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    numerator: 1
+    denominator: 4
+    completion_dissection: 2
+    bleeding: 1
+  notes: Indications and circumstances can overlap. Bleeding recorded without assuming it caused reoperation.
+  claim_id: PMC13860802.c11
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: ALND performed during the initial operative session 1 (3.8%) 16 (37.2%)
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Dissection during first operation
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Neoadjuvant systemic therapy followed by surgery
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    numerator: 16
+    denominator: 43
+    percent: 37.2
+  notes: Full pathway denominator. Successful sentinel node biopsy and dissection may overlap.
+  claim_id: PMC13860802.c12
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Completion ALND during a subsequent operative session 2 (7.7%) 13 (30.2%)
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Completion dissection at subsequent operation
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Neoadjuvant systemic therapy followed by surgery
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    numerator: 13
+    denominator: 43
+    percent: 30.2
+  notes: Full pathway denominator. Successful sentinel node biopsy and dissection may overlap.
+  claim_id: PMC13860802.c13
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Successful sentinel lymph node biopsy (SLNB) was documented in 25 of 26 patients (96.2%) in the upfront surgery
+      group and 27 of 43 patients (62.8%) in the NST group.
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Successful sentinel node biopsy
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Neoadjuvant systemic therapy followed by surgery
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    numerator: 27
+    denominator: 43
+    percent: 62.8
+  notes: Full pathway denominator. Successful sentinel node biopsy and dissection may overlap.
+  claim_id: PMC13860802.c14
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: In the NST group, 26 of 43 patients (60.5%) underwent one operative session, 16 (37.2%) underwent two sessions,
+      and one (2.3%) underwent more than two sessions because of wound-healing complications.
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Operative session distribution
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Neoadjuvant systemic therapy followed by surgery
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    one: 26
+    two: 16
+    more_than_two: 1
+  notes: Separate sessions, regardless of procedure count within each.
+  claim_id: PMC13860802.c15
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Among patients undergoing repeat surgery after NST, 13 underwent completion ALND during a subsequent operative
+      session, five required re-BCS, and one underwent mastectomy following BCS with involved surgical margins. Postoperative
+      bleeding was documented in one patient undergoing repeat surgery, and one patient required multiple operations associated
+      with wound-healing complications.
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Repeat breast conservation among patients with repeat operations
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Neoadjuvant systemic therapy followed by surgery
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    numerator: 5
+    denominator: 17
+    completion_dissection: 13
+    subsequent_mastectomy: 1
+    bleeding: 1
+    wound_complication: 1
+  notes: Indications and circumstances can overlap. Bleeding recorded without assuming it caused reoperation.
+  claim_id: PMC13860802.c16
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    quote: Targeted retrieval of the radiologically suspicious axillary lymph node was successful in all 26 patients (100.0%),
+      irrespective of the localization technique used.
+  rests_on: text
+  subject:
+    kind: measured_outcome
+    label: Targeted retrieval of suspicious axillary node
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Upfront surgery
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    numerator: 26
+    denominator: 26
+    percent: 100
+  notes: Distinct from sentinel identification. One failed identification led to dissection.
+  claim_id: PMC13860802.c17
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Figure 2
+    quote: Among the 25 patients with successful SLNB, five (20.0%) had no sentinel lymph node metastases [pN0(sn)], whereas
+      20 (80.0%) had metastatic sentinel lymph nodes [pN + (sn)].
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Positive sentinel nodes
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Successful sentinel node biopsy at upfront surgery
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    numerator: 20
+    denominator: 25
+    percent: 80
+    negative: 5
+  claim_id: PMC13860802.c18
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Figure 2
+    quote: Two of the 20 patients with positive SLNB (10.0%) underwent completion ALND because of extensive sentinel lymph
+      node involvement, with macrometastases identified in five of six and three of four sentinel lymph nodes, respectively.
+      The remaining 18 patients with positive SLNB did not undergo completion ALND.
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Completion axillary dissection
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Upfront surgery with positive sentinel nodes
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    numerator: 2
+    denominator: 20
+    percent: 10
+    without_dissection: 18
+  notes: Both performed for extensive involvement.
+  claim_id: PMC13860802.c19
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Figure 2
+    quote: Ten (55.6%) had one metastatic sentinel lymph node, and eight (44.4%) had two metastatic sentinel lymph nodes,
+      including one patient with one macrometastasis and one micrometastasis. None had more than two involved sentinel lymph
+      nodes.
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Positive sentinel node burden
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Upfront surgery with positive sentinel nodes and no dissection
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    one: 10
+    two: 8
+    above_two: 0
+  notes: Among 18 patients.
+  claim_id: PMC13860802.c20
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    quote: A total of 147 axillary lymph nodes were examined histopathologically in the upfront surgery group, including 42
+      metastatic nodes.
+  rests_on: text
+  subject:
+    kind: measured_outcome
+    label: Metastatic axillary nodes
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Upfront surgery
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    numerator: 42
+    denominator: 147
+  notes: Unit is lymph nodes, clustered within 26 patients.
+  claim_id: PMC13860802.c21
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Figure 3
+    quote: Following neoadjuvant systemic therapy (NST), 30 of 43 patients (69.8%) were classified as ycN0 based on physical
+      examination and axillary ultrasonography, whereas 13 (30.2%) had persistent suspicious axillary findings and were classified
+      as ycN+.
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Clinical node negativity after neoadjuvant therapy
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Neoadjuvant systemic therapy followed by surgery
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    numerator: 30
+    denominator: 43
+    percent: 69.8
+    persistent_suspicion: 13
+  notes: All 30 underwent attempted sentinel biopsy.
+  claim_id: PMC13860802.c22
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Figure 3
+    quote: All 13 patients with ycN+ status underwent primary axillary lymph node dissection (ALND) without preceding sentinel
+      lymph node biopsy (SLNB).
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Primary dissection without sentinel biopsy
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Persistent suspicious nodes after systemic treatment
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    numerator: 13
+    denominator: 13
+  claim_id: PMC13860802.c23
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Figure 3
+    quote: SLNB was attempted in all 30 patients classified as ycN0. Sentinel lymph node identification was successful in
+      27 patients (90.0%) and unsuccessful in three (10.0%).
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Successful sentinel node identification
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Clinically node-negative after systemic therapy
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    numerator: 27
+    denominator: 30
+    percent: 90
+    failed: 3
+  claim_id: PMC13860802.c24
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Figure 3
+    quote: All three patients with unsuccessful SLNB underwent ALND, with metastatic nodal involvement identified in one patient.
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Nodal metastasis at dissection
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Failed sentinel identification after systemic therapy
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    numerator: 1
+    denominator: 3
+  notes: All three underwent dissection in the same session.
+  claim_id: PMC13860802.c25
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Figure 3
+    quote: Among the 27 patients with successful SLNB, nine (33.3%) had no sentinel lymph node metastases [ypN0(sn)] and did
+      not undergo ALND. The remaining 18 (66.7%) had residual sentinel lymph node metastases [ypN + (sn)], including 16 patients
+      (88.9%) with macrometastases and two (11.1%) with micrometastases.
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Residual sentinel node metastases
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Successful sentinel biopsy after systemic therapy
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    numerator: 18
+    denominator: 27
+    percent: 66.7
+    macro: 16
+    micro: 2
+    negative: 9
+  notes: Nine negative patients had no indication for completion dissection.
+  claim_id: PMC13860802.c26
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Figure 3
+    quote: Completion ALND was performed in 13 of these 18 patients (72.2%), whereas five (27.8%) declined the recommended
+      procedure. Among the 16 patients with sentinel lymph node macrometastases, 12 underwent completion ALND and four declined
+      it. Of the two patients with micrometastases [ypN1mi(sn)], one underwent completion ALND, with no additional metastatic
+      lymph nodes identified, whereas the other declined further axillary surgery.
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Completion axillary dissection
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Residual positive sentinel nodes after systemic therapy
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    numerator: 13
+    denominator: 18
+    percent: 72.2
+    declined: 5
+    macro_completed: 12
+    micro_completed: 1
+  notes: Five declined after pathology results, citing concern over morbidity, especially lymphedema. Distinct from no indication.
+  claim_id: PMC13860802.c27
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Figure 3
+    quote: Among the 13 patients undergoing completion ALND, additional macrometastases were identified in five (38.5%), additional
+      micrometastases in one (7.7%), and no additional nodal metastases in seven (53.8%).
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Additional nodal disease at completion dissection
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Post-neoadjuvant sentinel-positive completion dissections
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    macro: 5
+    micro: 1
+    negative: 7
+    total: 13
+  notes: Five additional macro and one micro among 13 dissections.
+  claim_id: PMC13860802.c28
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    quote: A total of 123 sentinel lymph nodes were retrieved in the NST group (median, 5 per patient; range, 3-7), including
+      26 metastatic sentinel lymph nodes. ALND specimens yielded 312 axillary lymph nodes, including 64 metastatic nodes.
+      Overall, 435 axillary lymph nodes were examined histopathologically in the NST group, including 90 metastatic nodes.
+  rests_on: text
+  subject:
+    kind: measured_outcome
+    label: Metastatic axillary nodes
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Neoadjuvant systemic therapy followed by surgery
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    numerator: 90
+    denominator: 435
+    sentinel_positive: 26
+    sentinel_examined: 123
+    dissection_positive: 64
+    dissection_examined: 312
+    median_sentinel_yield: 5
+    minimum: 3
+    maximum: 7
+  notes: Node counts within 43 patients. Median refers to retrieved sentinel nodes per patient.
+  claim_id: PMC13860802.c29
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Following NST, ypN0 was recorded in 11 of 43 patients (25.6%), ypN1mi in four (9.3%), ypN1a in 22 (51.2%), and
+      ypN2a in six (14.0%). Residual nodal disease (ypN+) was present in 32 patients (74.4%), including macrometastatic disease
+      in 28 (65.1%).
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Residual pathological nodal involvement
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Neoadjuvant systemic therapy followed by surgery
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    numerator: 32
+    denominator: 43
+    percent: 74.4
+    macrometastatic: 28
+    ypN0: 11
+    ypN1mi: 4
+    ypN1a: 22
+    ypN2a: 6
+  notes: ypN0 cannot establish eradication because baseline nodes were rarely biopsy-confirmed.
+  claim_id: PMC13860802.c30
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: pN0 5 (19.2%) - pN1a 19 (73.1%) - pN2a 2 (7.7%) -
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Pathological nodal status
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Upfront surgery
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    pN0: 5
+    pN1a: 19
+    pN2a: 2
+  notes: Upfront pathology is distinct from post-treatment staging.
+  claim_id: PMC13860802.c31
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: ALND was performed in 22 of 32 patients (68.8%) receiving chemotherapy alone, six of eight (75.0%) receiving endocrine
+      therapy alone, and one of three (33.3%) receiving both modalities.
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Axillary lymph node dissection
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Neoadjuvant chemotherapy alone
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    numerator: 22
+    denominator: 32
+    percent: 68.8
+  notes: Small descriptive subgroup. No between-modality tests.
+  claim_id: PMC13860802.c32
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: At least two separate operative sessions were recorded in 12 (37.5%), four (50.0%), and one (33.3%) patients, respectively.
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: At least two separate operative sessions
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Neoadjuvant chemotherapy alone
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    numerator: 12
+    denominator: 32
+    percent: 37.5
+  notes: Small descriptive subgroup. No between-modality tests.
+  claim_id: PMC13860802.c33
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: ypN0 6 (18.8%) 3 (37.5%) 2 (66.7%) ypN1mi 4 (12.5%) 0 0 ypN1a 18 (56.3%) 3 (37.5%) 1 (33.3%) ypN2a 4 (12.5%) 2
+      (25.0%) 0
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Postoperative pathological nodal category
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Neoadjuvant chemotherapy alone
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    ypN0: 6
+    ypN1mi: 4
+    ypN1a: 18
+    ypN2a: 4
+    total: 32
+  notes: Small descriptive subgroup. No between-modality tests.
+  claim_id: PMC13860802.c34
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: ALND was performed in 22 of 32 patients (68.8%) receiving chemotherapy alone, six of eight (75.0%) receiving endocrine
+      therapy alone, and one of three (33.3%) receiving both modalities.
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Axillary lymph node dissection
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Neoadjuvant endocrine therapy alone
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    numerator: 6
+    denominator: 8
+    percent: 75
+  notes: Small descriptive subgroup. No between-modality tests.
+  claim_id: PMC13860802.c35
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: At least two separate operative sessions were recorded in 12 (37.5%), four (50.0%), and one (33.3%) patients, respectively.
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: At least two separate operative sessions
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Neoadjuvant endocrine therapy alone
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    numerator: 4
+    denominator: 8
+    percent: 50
+  notes: Small descriptive subgroup. No between-modality tests.
+  claim_id: PMC13860802.c36
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: ypN0 6 (18.8%) 3 (37.5%) 2 (66.7%) ypN1mi 4 (12.5%) 0 0 ypN1a 18 (56.3%) 3 (37.5%) 1 (33.3%) ypN2a 4 (12.5%) 2
+      (25.0%) 0
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Postoperative pathological nodal category
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Neoadjuvant endocrine therapy alone
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    ypN0: 3
+    ypN1mi: 0
+    ypN1a: 3
+    ypN2a: 2
+    total: 8
+  notes: Small descriptive subgroup. No between-modality tests.
+  claim_id: PMC13860802.c37
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: ALND was performed in 22 of 32 patients (68.8%) receiving chemotherapy alone, six of eight (75.0%) receiving endocrine
+      therapy alone, and one of three (33.3%) receiving both modalities.
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Axillary lymph node dissection
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Neoadjuvant both systemic modalities
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    numerator: 1
+    denominator: 3
+    percent: 33.3
+  notes: Small descriptive subgroup. No between-modality tests.
+  claim_id: PMC13860802.c38
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: At least two separate operative sessions were recorded in 12 (37.5%), four (50.0%), and one (33.3%) patients, respectively.
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: At least two separate operative sessions
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Neoadjuvant both systemic modalities
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    numerator: 1
+    denominator: 3
+    percent: 33.3
+  notes: Small descriptive subgroup. No between-modality tests.
+  claim_id: PMC13860802.c39
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: ypN0 6 (18.8%) 3 (37.5%) 2 (66.7%) ypN1mi 4 (12.5%) 0 0 ypN1a 18 (56.3%) 3 (37.5%) 1 (33.3%) ypN2a 4 (12.5%) 2
+      (25.0%) 0
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Postoperative pathological nodal category
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Neoadjuvant both systemic modalities
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    ypN0: 2
+    ypN1mi: 0
+    ypN1a: 1
+    ypN2a: 0
+    total: 3
+  notes: Small descriptive subgroup. No between-modality tests.
+  claim_id: PMC13860802.c40
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    quote: Data on neoadjuvant chemotherapy duration were available for 27 of 35 patients (77.1%), with a median treatment
+      duration of 4.4 months.
+  rests_on: text
+  subject:
+    kind: measured_outcome
+    label: Chemotherapy duration
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Available neoadjuvant chemotherapy records
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    median_months: 4.4
+    n: 27
+    eligible: 35
+  notes: Incomplete timing data.
+  claim_id: PMC13860802.c41
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    quote: Data on the interval from the initiation of neoadjuvant endocrine therapy to surgery were available for eight of
+      11 patients (72.7%), with a median interval of 8.0 months.
+  rests_on: text
+  subject:
+    kind: measured_outcome
+    label: Endocrine treatment initiation to surgery
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Available neoadjuvant endocrine records
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    median_months: 8
+    n: 8
+    eligible: 11
+  notes: Incomplete timing data.
+  claim_id: PMC13860802.c42
+  context_id: ctx1
+- backed_by:
+  - e5
+  locator:
+    section: Results
+    figure_or_table: Figure 4
+    quote: Following NST, the median largest lesion diameter on imaging was 20 mm (n = 42), with post-treatment imaging measurements
+      unavailable for one patient.
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: tumor size
+    id: EFO:0004134
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Post-treatment imaging in neoadjuvant group
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    median_mm: 20
+    n: 42
+  notes: One missing measurement. No paired inference.
+  claim_id: PMC13860802.c43
+  context_id: ctx1
+- backed_by:
+  - e6
+  locator:
+    section: Results
+    figure_or_table: Figure 4
+    quote: The median histopathological tumor diameter was 20 mm in the upfront surgery group and 18 mm in the NST group.
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: tumor size
+    id: EFO:0004134
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Upfront surgery on histopathology
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    median_mm: 20
+  notes: Imaging and pathology dimensions are not interchangeable.
+  claim_id: PMC13860802.c44
+  context_id: ctx1
+- backed_by:
+  - e6
+  locator:
+    section: Results
+    figure_or_table: Figure 4
+    quote: The median histopathological tumor diameter was 20 mm in the upfront surgery group and 18 mm in the NST group.
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: tumor size
+    id: EFO:0004134
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Neoadjuvant systemic therapy followed by surgery on histopathology
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    median_mm: 18
+  notes: Imaging and pathology dimensions are not interchangeable.
+  claim_id: PMC13860802.c45
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Two patients were classified as ycT3 following neoadjuvant systemic therapy.
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Clinical T3 after systemic therapy
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Neoadjuvant systemic therapy followed by surgery
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    numerator: 2
+    denominator: 43
+    percent: 4.7
+  notes: Only one ypT3 on pathology. Apparent imaging extent could include microcalcifications.
+  claim_id: PMC13860802.c46
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: ypT0 - 2 (4.7%) ypT1a - 3 (7.0%) ypT1b - 3 (7.0%) ypT1c - 18 (41.9%) ypT2 - 16 (37.2%) ypT3 - 1 (2.3%)
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Pathological tumor stage after systemic therapy
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Neoadjuvant systemic therapy followed by surgery
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    ypT0: 2
+    ypT1a: 3
+    ypT1b: 3
+    ypT1c: 18
+    ypT2: 16
+    ypT3: 1
+  notes: No inference of combined breast and nodal response.
+  claim_id: PMC13860802.c47
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: pT1a 1 (3.8%) - pT1b 2 (7.7%) - pT1c 12 (46.2%) - pT2 10 (38.5%) - pT2(m) 1 (3.8%) -
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Pathological tumor stage
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Upfront surgery
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    pT1a: 1
+    pT1b: 2
+    pT1c: 12
+    pT2: 10
+    pT2_multifocal: 1
+  claim_id: PMC13860802.c48
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    quote: In the upfront surgery group, postoperative radiotherapy was planned and accepted by 24 of 26 patients (92.3%).
+      Radiotherapy encompassing the axillary region was planned for 19 patients (73.1%), whereas breast irradiation alone
+      was planned for five patients (19.2%).
+  rests_on: text
+  subject:
+    kind: measured_outcome
+    label: Accepted postoperative radiation plan
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Upfront surgery
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    numerator: 24
+    denominator: 26
+    percent: 92.3
+    axillary: 19
+    breast_only: 5
+  notes: Nonprespecified planning outcome. All three dissection recipients had planned axillary irradiation.
+  claim_id: PMC13860802.c49
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    quote: Among the 18 patients with positive SLNB who did not undergo completion ALND, radiotherapy encompassing the axillary
+      region was planned and accepted by 16 patients (88.9%). The remaining two patients (11.1%) declined recommended radiotherapy
+      and subsequently declined completion ALND offered as an alternative approach to axillary treatment.
+  rests_on: text
+  subject:
+    kind: measured_outcome
+    label: Axillary radiation accepted
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Positive sentinel nodes without dissection at upfront surgery
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    numerator: 16
+    denominator: 18
+    percent: 88.9
+    declined: 2
+  notes: Both who declined radiation also declined alternative dissection.
+  claim_id: PMC13860802.c50
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    quote: In the neoadjuvant systemic therapy (NST) group, postoperative radiotherapy encompassing the axillary region was
+      planned and accepted by 42 of 43 patients (97.7%). In one patient with ypN0 disease following mastectomy, postoperative
+      radiotherapy was not indicated.
+  rests_on: text
+  subject:
+    kind: measured_outcome
+    label: Accepted axillary radiation plan
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Neoadjuvant systemic therapy followed by surgery
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    numerator: 42
+    denominator: 43
+    percent: 97.7
+  notes: One without indication. Planning was assessed retrospectively.
+  claim_id: PMC13860802.c51
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    quote: At the original study cutoff, six patients (23.1%) in the upfront surgery group and four patients (9.3%) in the
+      NST group had not yet completed their planned and accepted postoperative radiotherapy.
+  rests_on: text
+  subject:
+    kind: measured_outcome
+    label: Planned radiation unfinished at cutoff
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Upfront surgery
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    numerator: 6
+    denominator: 26
+    percent: 23.1
+  notes: Full pathway denominator.
+  claim_id: PMC13860802.c52
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: The median interval from the initial diagnostic biopsy to the data cutoff was 13.1 months (range, 2.2-23.8; n =
+      26) in the upfront surgery group and 18.3 months (range, 7.2-32.0; n = 43) in the NST group. The corresponding intervals
+      from the first surgical operation to the data cutoff were 10.2 months (range, 0.3-21.4; n = 26) and 9.0 months (range,
+      0.4-22.9; n = 43), respectively. When calculated from the final surgical intervention, the median interval to the data
+      cutoff was 10.2 months (range, 0.3-21.4; n = 26) in the upfront surgery group and 7.9 months (range, 0.4-20.7; n = 43)
+      in the NST group.
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Elapsed interval from final surgery to cutoff
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Upfront surgery
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    median_months: 10.2
+    min_months: 0.3
+    max_months: 21.4
+    first_surgery_median: 10.2
+    biopsy_median: 13.1
+  notes: Calendar intervals to October 1, 2026, not clinical follow-up. No outstanding documented operations despite some
+    refusals.
+  claim_id: PMC13860802.c53
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    quote: At the original study cutoff, six patients (23.1%) in the upfront surgery group and four patients (9.3%) in the
+      NST group had not yet completed their planned and accepted postoperative radiotherapy.
+  rests_on: text
+  subject:
+    kind: measured_outcome
+    label: Planned radiation unfinished at cutoff
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Neoadjuvant systemic therapy followed by surgery
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    numerator: 4
+    denominator: 43
+    percent: 9.3
+  notes: Full pathway denominator.
+  claim_id: PMC13860802.c54
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: The median interval from the initial diagnostic biopsy to the data cutoff was 13.1 months (range, 2.2-23.8; n =
+      26) in the upfront surgery group and 18.3 months (range, 7.2-32.0; n = 43) in the NST group. The corresponding intervals
+      from the first surgical operation to the data cutoff were 10.2 months (range, 0.3-21.4; n = 26) and 9.0 months (range,
+      0.4-22.9; n = 43), respectively. When calculated from the final surgical intervention, the median interval to the data
+      cutoff was 10.2 months (range, 0.3-21.4; n = 26) in the upfront surgery group and 7.9 months (range, 0.4-20.7; n = 43)
+      in the NST group.
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Elapsed interval from final surgery to cutoff
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Neoadjuvant systemic therapy followed by surgery
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    median_months: 7.9
+    min_months: 0.4
+    max_months: 20.7
+    first_surgery_median: 9
+    biopsy_median: 18.3
+  notes: Calendar intervals to October 1, 2026, not clinical follow-up. No outstanding documented operations despite some
+    refusals.
+  claim_id: PMC13860802.c55
+  context_id: ctx1

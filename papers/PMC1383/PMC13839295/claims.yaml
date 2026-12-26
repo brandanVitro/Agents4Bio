@@ -1,0 +1,2096 @@
+schema_version: '0.4'
+paper_id: PMC13839295
+claims:
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: Chemotherapy was administered to 45.1% of patients, radiation therapy to 69.3% and hormone therapy to 79.5% (Table
+      1).
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Treatment exposure
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Participants with paired measurements
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    chemotherapy: 1221
+    radiotherapy: 1878
+    hormone: 2155
+    chemotherapy_percent: 45.1
+    radiotherapy_percent: 69.3
+    hormone_percent: 79.5
+  notes: Modalities overlap.
+  claim_id: PMC13839295.c01
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: BMI, kg/m2 23.1 (3.4) FM, kg 19.3 (6.2)
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Baseline body composition
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Participants with paired measurements
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    bmi_mean: 23.1
+    bmi_sd: 3.4
+    fat_mass_mean_kg: 19.3
+    fat_mass_sd: 6.2
+  notes: Weighting S1 pre/post means by the listed stratum sizes does not reproduce these means. Composition-specific missingness
+    unclear.
+  claim_id: PMC13839295.c02
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table S1
+    quote: In analyses according to menopausal status, postmenopausal women more often received chemotherapy and radiation
+      therapy, whereas hormone therapy was more common among premenopausal women.
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Chemotherapy
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Postmenopausal
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.001
+    percent: 50.4
+    reference_percent: 41.7
+  notes: 1055 versus 1654 at diagnosis.
+  comparison:
+    type: two_group
+    comparator:
+      label: Premenopausal
+  claim_id: PMC13839295.c03
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table S1
+    quote: In analyses according to menopausal status, postmenopausal women more often received chemotherapy and radiation
+      therapy, whereas hormone therapy was more common among premenopausal women.
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Radiation therapy
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Postmenopausal
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.003
+    percent: 72.9
+    reference_percent: 67
+  notes: 1055 versus 1654 at diagnosis.
+  comparison:
+    type: two_group
+    comparator:
+      label: Premenopausal
+  claim_id: PMC13839295.c04
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table S1
+    quote: In analyses according to menopausal status, postmenopausal women more often received chemotherapy and radiation
+      therapy, whereas hormone therapy was more common among premenopausal women.
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Hormone therapy
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Postmenopausal
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    percent: 71
+    reference_percent: 85
+  notes: 1055 versus 1654 at diagnosis.
+  comparison:
+    type: two_group
+    comparator:
+      label: Premenopausal
+  claim_id: PMC13839295.c05
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table S1
+    quote: Tamoxifen‐based therapy predominated among premenopausal women, while aromatase inhibitor-based therapy predominated
+      among postmenopausal women (Table S1).
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Hormone therapy regimen
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Postmenopausal
+  direction: not_stated
+  significance: not_reported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    aromatase_inhibitor_percent: 67.7
+    reference_ai: 0
+    tamoxifen_percent: 28.8
+    reference_tamoxifen: 58.2
+  notes: Among recipients, 749 and 1406. Percentages for single-agent categories, GnRH combinations tabulated separately.
+  comparison:
+    type: two_group
+    comparator:
+      label: Premenopausal
+  claim_id: PMC13839295.c06
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: BMI (kg/m2) −0.32 (−0.37, −0.27)
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: BMI change
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Participants with paired measurements
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    mean_change: -0.32
+    lower: -0.37
+    upper: -0.27
+  notes: After minus before in kg/m². Interval type unspecified. Premeasurement conditions incompletely standardized.
+  claim_id: PMC13839295.c07
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: FM (kg) −0.54 (−0.66, −0.41)
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Fat mass change
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Participants with paired measurements
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    mean_change: -0.54
+    lower: -0.66
+    upper: -0.41
+  notes: After minus before in kg. Interval type unspecified. Premeasurement conditions incompletely standardized.
+  claim_id: PMC13839295.c08
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: FFMI (kg/m2) −0.10 (−0.12, −0.08)
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Fat-free mass index change
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Participants with paired measurements
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    mean_change: -0.1
+    lower: -0.12
+    upper: -0.08
+  notes: After minus before in kg/m². Interval type unspecified. Premeasurement conditions incompletely standardized.
+  claim_id: PMC13839295.c09
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: FFM/FM ratio 0.08 (0.05, 0.10)
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Fat-free mass to fat mass ratio change
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Participants with paired measurements
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    mean_change: 0.08
+    lower: 0.05
+    upper: 0.1
+  notes: After minus before in ratio. Interval type unspecified. Premeasurement conditions incompletely standardized.
+  claim_id: PMC13839295.c10
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: ASMI (kg/m2) −0.08 (−0.09, −0.07)
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Appendicular skeletal muscle index change
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Participants with paired measurements
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    mean_change: -0.08
+    lower: -0.09
+    upper: -0.07
+  notes: After minus before in kg/m². Interval type unspecified. Premeasurement conditions incompletely standardized.
+  claim_id: PMC13839295.c11
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: ASM/BMI ratio 0.00 (0.00, 0.00)
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Appendicular skeletal muscle mass to BMI ratio change
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Participants with paired measurements
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    mean_change: 0
+    lower: 0
+    upper: 0
+  notes: After minus before in ratio. Interval type unspecified. Premeasurement conditions incompletely standardized.
+  claim_id: PMC13839295.c12
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: ASM/FM ratio 0.02 (0.01, 0.03)
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Appendicular skeletal muscle mass to fat mass ratio change
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Participants with paired measurements
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    mean_change: 0.02
+    lower: 0.01
+    upper: 0.03
+  notes: After minus before in ratio. Interval type unspecified. Premeasurement conditions incompletely standardized.
+  claim_id: PMC13839295.c13
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table S2
+    quote: Descriptively, postmenopausal women had a larger reduction in FM than premenopausal women (−0.89 vs. −0.32 kg),
+      whereas FFMI decreased among premenopausal women but showed little change among postmenopausal women (−0.19 vs. 0.04
+      kg/m2).
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Fat mass change in kg
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Postmenopausal
+  direction: decrease
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    mean_change: -0.89
+    reference_change: -0.32
+  notes: Descriptive only.
+  comparison:
+    type: two_group
+    comparator:
+      label: Premenopausal
+  claim_id: PMC13839295.c14
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table S2
+    quote: Descriptively, postmenopausal women had a larger reduction in FM than premenopausal women (−0.89 vs. −0.32 kg),
+      whereas FFMI decreased among premenopausal women but showed little change among postmenopausal women (−0.19 vs. 0.04
+      kg/m2).
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Fat-free mass index change in kg/m²
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Postmenopausal
+  direction: increase
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    mean_change: 0.04
+    reference_change: -0.19
+  notes: Descriptive only.
+  comparison:
+    type: two_group
+    comparator:
+      label: Premenopausal
+  claim_id: PMC13839295.c15
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table S2
+    quote: Differences according to chemotherapy and hormone therapy were generally modest (Table S2).
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Body composition change
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Chemotherapy or hormone therapy strata
+  direction: not_stated
+  significance: not_reported
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  notes: Authors characterize differences as generally modest across all seven indices. Separate descriptive stratifications.
+  comparison:
+    type: two_group
+    comparator:
+      label: Corresponding no-therapy strata
+  claim_id: PMC13839295.c16
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Figure 1A
+    quote: Patients with reductions in the FFM/FM ratio, ASM/BMI ratio and ASM/FM ratio had lower RFS compared with those
+      with either no change or an increase in these parameters (Figure 1).
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Fat mass decrease ≥5%
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Recurrence-free survival including death
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.52
+    at_start: 1139
+    reference_at_start: 1570
+    read_from_figure: true
+  notes: Unadjusted log-rank. Risk sets from post-treatment assessment. Panels do not include BMI.
+  comparison:
+    type: survival
+    comparator:
+      label: Decrease below 5%, stable or increased
+  claim_id: PMC13839295.c17
+  context_id: ctx1
+- backed_by:
+  - e4
+  locator:
+    section: Results
+    figure_or_table: Figure 2A
+    quote: According to Kaplan-Meier analyses, a decrease in FFMI was associated with poorer OS, whereas changes in BMI, FM
+      and other muscle‐related parameters were not significantly associated with survival (Figure 2).
+  rests_on: both
+  subject:
+    kind: exposure
+    label: Fat mass decrease ≥5%
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.28
+    at_start: 1139
+    reference_at_start: 1570
+    read_from_figure: true
+  notes: Unadjusted log-rank. Risk sets from post-treatment assessment. Panels do not include BMI.
+  comparison:
+    type: survival
+    comparator:
+      label: Decrease below 5%, stable or increased
+  claim_id: PMC13839295.c18
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Figure 1B
+    quote: Patients with reductions in the FFM/FM ratio, ASM/BMI ratio and ASM/FM ratio had lower RFS compared with those
+      with either no change or an increase in these parameters (Figure 1).
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Fat-free mass index decrease ≥5%
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Recurrence-free survival including death
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.09
+    at_start: 286
+    reference_at_start: 2423
+    read_from_figure: true
+  notes: Unadjusted log-rank. Risk sets from post-treatment assessment. Panels do not include BMI.
+  comparison:
+    type: survival
+    comparator:
+      label: Decrease below 5%, stable or increased
+  claim_id: PMC13839295.c19
+  context_id: ctx1
+- backed_by:
+  - e4
+  locator:
+    section: Results
+    figure_or_table: Figure 2B
+    quote: According to Kaplan-Meier analyses, a decrease in FFMI was associated with poorer OS, whereas changes in BMI, FM
+      and other muscle‐related parameters were not significantly associated with survival (Figure 2).
+  rests_on: both
+  subject:
+    kind: exposure
+    label: Fat-free mass index decrease ≥5%
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.01
+    at_start: 286
+    reference_at_start: 2423
+    read_from_figure: true
+  notes: Unadjusted log-rank. Risk sets from post-treatment assessment. Panels do not include BMI.
+  comparison:
+    type: survival
+    comparator:
+      label: Decrease below 5%, stable or increased
+  claim_id: PMC13839295.c20
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Figure 1C
+    quote: Patients with reductions in the FFM/FM ratio, ASM/BMI ratio and ASM/FM ratio had lower RFS compared with those
+      with either no change or an increase in these parameters (Figure 1).
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Fat-free mass to fat mass ratio decrease ≥5%
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Recurrence-free survival including death
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.09
+    at_start: 915
+    reference_at_start: 1794
+    read_from_figure: true
+  notes: Unadjusted log-rank. Risk sets from post-treatment assessment. Panels do not include BMI. Numerical separation in
+    text does not imply significant log-rank test.
+  comparison:
+    type: survival
+    comparator:
+      label: Decrease below 5%, stable or increased
+  claim_id: PMC13839295.c21
+  context_id: ctx1
+- backed_by:
+  - e4
+  locator:
+    section: Results
+    figure_or_table: Figure 2C
+    quote: According to Kaplan-Meier analyses, a decrease in FFMI was associated with poorer OS, whereas changes in BMI, FM
+      and other muscle‐related parameters were not significantly associated with survival (Figure 2).
+  rests_on: both
+  subject:
+    kind: exposure
+    label: Fat-free mass to fat mass ratio decrease ≥5%
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.82
+    at_start: 915
+    reference_at_start: 1794
+    read_from_figure: true
+  notes: Unadjusted log-rank. Risk sets from post-treatment assessment. Panels do not include BMI.
+  comparison:
+    type: survival
+    comparator:
+      label: Decrease below 5%, stable or increased
+  claim_id: PMC13839295.c22
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Figure 1D
+    quote: Patients with reductions in the FFM/FM ratio, ASM/BMI ratio and ASM/FM ratio had lower RFS compared with those
+      with either no change or an increase in these parameters (Figure 1).
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Appendicular skeletal muscle index decrease ≥5%
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Recurrence-free survival including death
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.41
+    at_start: 394
+    reference_at_start: 2315
+    read_from_figure: true
+  notes: Unadjusted log-rank. Risk sets from post-treatment assessment. Panels do not include BMI.
+  comparison:
+    type: survival
+    comparator:
+      label: Decrease below 5%, stable or increased
+  claim_id: PMC13839295.c23
+  context_id: ctx1
+- backed_by:
+  - e4
+  locator:
+    section: Results
+    figure_or_table: Figure 2D
+    quote: According to Kaplan-Meier analyses, a decrease in FFMI was associated with poorer OS, whereas changes in BMI, FM
+      and other muscle‐related parameters were not significantly associated with survival (Figure 2).
+  rests_on: both
+  subject:
+    kind: exposure
+    label: Appendicular skeletal muscle index decrease ≥5%
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.16
+    at_start: 394
+    reference_at_start: 2315
+    read_from_figure: true
+  notes: Unadjusted log-rank. Risk sets from post-treatment assessment. Panels do not include BMI.
+  comparison:
+    type: survival
+    comparator:
+      label: Decrease below 5%, stable or increased
+  claim_id: PMC13839295.c24
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Figure 1E
+    quote: Patients with reductions in the FFM/FM ratio, ASM/BMI ratio and ASM/FM ratio had lower RFS compared with those
+      with either no change or an increase in these parameters (Figure 1).
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Appendicular skeletal muscle mass to BMI ratio decrease ≥5%
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Recurrence-free survival including death
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.07
+    at_start: 390
+    reference_at_start: 2319
+    read_from_figure: true
+  notes: Unadjusted log-rank. Risk sets from post-treatment assessment. Panels do not include BMI. Numerical separation in
+    text does not imply significant log-rank test.
+  comparison:
+    type: survival
+    comparator:
+      label: Decrease below 5%, stable or increased
+  claim_id: PMC13839295.c25
+  context_id: ctx1
+- backed_by:
+  - e4
+  locator:
+    section: Results
+    figure_or_table: Figure 2E
+    quote: According to Kaplan-Meier analyses, a decrease in FFMI was associated with poorer OS, whereas changes in BMI, FM
+      and other muscle‐related parameters were not significantly associated with survival (Figure 2).
+  rests_on: both
+  subject:
+    kind: exposure
+    label: Appendicular skeletal muscle mass to BMI ratio decrease ≥5%
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.4
+    at_start: 390
+    reference_at_start: 2319
+    read_from_figure: true
+  notes: Unadjusted log-rank. Risk sets from post-treatment assessment. Panels do not include BMI.
+  comparison:
+    type: survival
+    comparator:
+      label: Decrease below 5%, stable or increased
+  claim_id: PMC13839295.c26
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Figure 1F
+    quote: Patients with reductions in the FFM/FM ratio, ASM/BMI ratio and ASM/FM ratio had lower RFS compared with those
+      with either no change or an increase in these parameters (Figure 1).
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Appendicular skeletal muscle mass to fat mass ratio decrease ≥5%
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Recurrence-free survival including death
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.09
+    at_start: 931
+    reference_at_start: 1778
+    read_from_figure: true
+  notes: Unadjusted log-rank. Risk sets from post-treatment assessment. Panels do not include BMI. Numerical separation in
+    text does not imply significant log-rank test.
+  comparison:
+    type: survival
+    comparator:
+      label: Decrease below 5%, stable or increased
+  claim_id: PMC13839295.c27
+  context_id: ctx1
+- backed_by:
+  - e4
+  locator:
+    section: Results
+    figure_or_table: Figure 2F
+    quote: According to Kaplan-Meier analyses, a decrease in FFMI was associated with poorer OS, whereas changes in BMI, FM
+      and other muscle‐related parameters were not significantly associated with survival (Figure 2).
+  rests_on: both
+  subject:
+    kind: exposure
+    label: Appendicular skeletal muscle mass to fat mass ratio decrease ≥5%
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.85
+    at_start: 931
+    reference_at_start: 1778
+    read_from_figure: true
+  notes: Unadjusted log-rank. Risk sets from post-treatment assessment. Panels do not include BMI.
+  comparison:
+    type: survival
+    comparator:
+      label: Decrease below 5%, stable or increased
+  claim_id: PMC13839295.c28
+  context_id: ctx1
+- backed_by:
+  - e4
+  locator:
+    section: Results
+    quote: During a median follow‐up of 42 months (range, 0-94 months), 36 deaths occurred.
+  rests_on: text
+  subject:
+    kind: measured_outcome
+    label: mortality
+    id: EFO:0004352
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Participants with paired measurements
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    deaths: 36
+    median_followup_months: 42
+    minimum: 0
+    maximum: 94
+  notes: Follow-up starts at post-treatment assessment.
+  claim_id: PMC13839295.c29
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: BMI (kg/m2) 95 (9.9) 29 (10.2) 0.88 (0.58-1.35)
+  rests_on: both
+  subject:
+    kind: exposure
+    label: BMI decrease ≥5%
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Recurrence-free survival including death
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    hazard_ratio: 0.88
+    ci:
+      low: 0.58
+      high: 1.35
+      level: 95
+    events: 29
+    reference_events: 95
+    rate_per_1000_person_years: 10.2
+    reference_rate: 9.9
+  notes: Cox from second BIA. Endpoint includes death despite recurrence wording. Reverse causation possible.
+  comparison:
+    type: survival
+    comparator:
+      label: Decrease below 5%, stable or increased
+    adjusted_for:
+    - label: Age at diagnosis
+    - label: Stage
+    - label: Baseline fat mass
+    - label: Baseline skeletal muscle mass
+  claim_id: PMC13839295.c30
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: FM (kg) 76 (10.4) 48 (9.4) 0.80 (0.55-1.15)
+  rests_on: both
+  subject:
+    kind: exposure
+    label: Fat mass decrease ≥5%
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Recurrence-free survival including death
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    hazard_ratio: 0.8
+    ci:
+      low: 0.55
+      high: 1.15
+      level: 95
+    events: 48
+    reference_events: 76
+    rate_per_1000_person_years: 9.4
+    reference_rate: 10.4
+  notes: Cox from second BIA. Endpoint includes death despite recurrence wording. Reverse causation possible.
+  comparison:
+    type: survival
+    comparator:
+      label: Decrease below 5%, stable or increased
+    adjusted_for:
+    - label: Age at diagnosis
+    - label: Stage
+    - label: Baseline fat mass
+    - label: Baseline skeletal muscle mass
+  claim_id: PMC13839295.c31
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: FFMI (kg/m2) 105 (9.5) 19 (14.2) 1.38 (0.83-2.28)
+  rests_on: both
+  subject:
+    kind: exposure
+    label: Fat-free mass index decrease ≥5%
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Recurrence-free survival including death
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    hazard_ratio: 1.38
+    ci:
+      low: 0.83
+      high: 2.28
+      level: 95
+    events: 19
+    reference_events: 105
+    rate_per_1000_person_years: 14.2
+    reference_rate: 9.5
+  notes: Cox from second BIA. Endpoint includes death despite recurrence wording. Reverse causation possible.
+  comparison:
+    type: survival
+    comparator:
+      label: Decrease below 5%, stable or increased
+    adjusted_for:
+    - label: Age at diagnosis
+    - label: Stage
+    - label: Baseline fat mass
+    - label: Baseline skeletal muscle mass
+  claim_id: PMC13839295.c32
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: FFM/FM ratio 73 (8.9) 51 (12.0) 1.58 (1.09-2.31)
+  rests_on: both
+  subject:
+    kind: exposure
+    label: Fat-free mass to fat mass ratio decrease ≥5%
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: Recurrence-free survival including death
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    hazard_ratio: 1.58
+    ci:
+      low: 1.09
+      high: 2.31
+      level: 95
+    events: 51
+    reference_events: 73
+    rate_per_1000_person_years: 12
+    reference_rate: 8.9
+  notes: Cox from second BIA. Endpoint includes death despite recurrence wording. Reverse causation possible.
+  comparison:
+    type: survival
+    comparator:
+      label: Decrease below 5%, stable or increased
+    adjusted_for:
+    - label: Age at diagnosis
+    - label: Stage
+    - label: Baseline fat mass
+    - label: Baseline skeletal muscle mass
+  claim_id: PMC13839295.c33
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: ASMI (kg/m2) 103 (9.6) 21 (12.1) 1.08 (0.67-1.73)
+  rests_on: both
+  subject:
+    kind: exposure
+    label: Appendicular skeletal muscle index decrease ≥5%
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Recurrence-free survival including death
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    hazard_ratio: 1.08
+    ci:
+      low: 0.67
+      high: 1.73
+      level: 95
+    events: 21
+    reference_events: 103
+    rate_per_1000_person_years: 12.1
+    reference_rate: 9.6
+  notes: Cox from second BIA. Endpoint includes death despite recurrence wording. Reverse causation possible.
+  comparison:
+    type: survival
+    comparator:
+      label: Decrease below 5%, stable or increased
+    adjusted_for:
+    - label: Age at diagnosis
+    - label: Stage
+    - label: Baseline fat mass
+    - label: Baseline skeletal muscle mass
+  claim_id: PMC13839295.c34
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: ASM/BMI ratio 99 (9.3) 25 (14.0) 1.70 (1.08-2.67)
+  rests_on: both
+  subject:
+    kind: exposure
+    label: Appendicular skeletal muscle mass to BMI ratio decrease ≥5%
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: Recurrence-free survival including death
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    hazard_ratio: 1.7
+    ci:
+      low: 1.08
+      high: 2.67
+      level: 95
+    events: 25
+    reference_events: 99
+    rate_per_1000_person_years: 14
+    reference_rate: 9.3
+  notes: Cox from second BIA. Endpoint includes death despite recurrence wording. Reverse causation possible.
+  comparison:
+    type: survival
+    comparator:
+      label: Decrease below 5%, stable or increased
+    adjusted_for:
+    - label: Age at diagnosis
+    - label: Stage
+    - label: Baseline fat mass
+    - label: Baseline skeletal muscle mass
+  claim_id: PMC13839295.c35
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: ASM/FM ratio 72 (8.9) 52 (12.1) 1.68 (1.15-2.44)
+  rests_on: both
+  subject:
+    kind: exposure
+    label: Appendicular skeletal muscle mass to fat mass ratio decrease ≥5%
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: Recurrence-free survival including death
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    hazard_ratio: 1.68
+    ci:
+      low: 1.15
+      high: 2.44
+      level: 95
+    events: 52
+    reference_events: 72
+    rate_per_1000_person_years: 12.1
+    reference_rate: 8.9
+  notes: Cox from second BIA. Endpoint includes death despite recurrence wording. Reverse causation possible.
+  comparison:
+    type: survival
+    comparator:
+      label: Decrease below 5%, stable or increased
+    adjusted_for:
+    - label: Age at diagnosis
+    - label: Stage
+    - label: Baseline fat mass
+    - label: Baseline skeletal muscle mass
+  claim_id: PMC13839295.c36
+  context_id: ctx1
+- backed_by:
+  - e4
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: BMI (kg/m2) 22 (2.3) 14 (4.9) 1.82 (0.92-3.60)
+  rests_on: both
+  subject:
+    kind: exposure
+    label: BMI decrease ≥5%
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    hazard_ratio: 1.82
+    ci:
+      low: 0.92
+      high: 3.6
+      level: 95
+    events: 14
+    reference_events: 22
+    rate_per_1000_person_years: 4.9
+    reference_rate: 2.3
+  notes: Cox from second BIA. Few deaths. FFMI includes nonskeletal tissue.
+  comparison:
+    type: survival
+    comparator:
+      label: Decrease below 5%, stable or increased
+    adjusted_for:
+    - label: Age at diagnosis
+    - label: Stage
+    - label: Baseline BMI
+  claim_id: PMC13839295.c37
+  context_id: ctx1
+- backed_by:
+  - e4
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: FM (kg) 18 (2.4) 18 (3.5) 1.18 (0.61-2.28)
+  rests_on: both
+  subject:
+    kind: exposure
+    label: Fat mass decrease ≥5%
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    hazard_ratio: 1.18
+    ci:
+      low: 0.61
+      high: 2.28
+      level: 95
+    events: 18
+    reference_events: 18
+    rate_per_1000_person_years: 3.5
+    reference_rate: 2.4
+  notes: Cox from second BIA. Few deaths. FFMI includes nonskeletal tissue.
+  comparison:
+    type: survival
+    comparator:
+      label: Decrease below 5%, stable or increased
+    adjusted_for:
+    - label: Age at diagnosis
+    - label: Stage
+    - label: Baseline Fat mass
+  claim_id: PMC13839295.c38
+  context_id: ctx1
+- backed_by:
+  - e4
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: FFMI (kg/m2) 27 (2.4) 9 (6.6) 2.61 (1.18-5.78)
+  rests_on: both
+  subject:
+    kind: exposure
+    label: Fat-free mass index decrease ≥5%
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    hazard_ratio: 2.61
+    ci:
+      low: 1.18
+      high: 5.78
+      level: 95
+    events: 9
+    reference_events: 27
+    rate_per_1000_person_years: 6.6
+    reference_rate: 2.4
+  notes: Cox from second BIA. Few deaths. FFMI includes nonskeletal tissue.
+  comparison:
+    type: survival
+    comparator:
+      label: Decrease below 5%, stable or increased
+    adjusted_for:
+    - label: Age at diagnosis
+    - label: Stage
+    - label: Baseline Fat-free mass index
+  claim_id: PMC13839295.c39
+  context_id: ctx1
+- backed_by:
+  - e4
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: FFM/FM ratio 23 (2.8) 13 (3.0) 1.56 (0.76-3.20)
+  rests_on: both
+  subject:
+    kind: exposure
+    label: Fat-free mass to fat mass ratio decrease ≥5%
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    hazard_ratio: 1.56
+    ci:
+      low: 0.76
+      high: 3.2
+      level: 95
+    events: 13
+    reference_events: 23
+    rate_per_1000_person_years: 3
+    reference_rate: 2.8
+  notes: Cox from second BIA. Few deaths. FFMI includes nonskeletal tissue.
+  comparison:
+    type: survival
+    comparator:
+      label: Decrease below 5%, stable or increased
+    adjusted_for:
+    - label: Age at diagnosis
+    - label: Stage
+    - label: Baseline Fat-free mass to fat mass ratio
+  claim_id: PMC13839295.c40
+  context_id: ctx1
+- backed_by:
+  - e4
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: ASMI (kg/m2) 28 (2.6) 8 (4.5) 1.59 (0.71-3.56)
+  rests_on: both
+  subject:
+    kind: exposure
+    label: Appendicular skeletal muscle index decrease ≥5%
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    hazard_ratio: 1.59
+    ci:
+      low: 0.71
+      high: 3.56
+      level: 95
+    events: 8
+    reference_events: 28
+    rate_per_1000_person_years: 4.5
+    reference_rate: 2.6
+  notes: Cox from second BIA. Few deaths. FFMI includes nonskeletal tissue.
+  comparison:
+    type: survival
+    comparator:
+      label: Decrease below 5%, stable or increased
+    adjusted_for:
+    - label: Age at diagnosis
+    - label: Stage
+    - label: Baseline Appendicular skeletal muscle index
+  claim_id: PMC13839295.c41
+  context_id: ctx1
+- backed_by:
+  - e4
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: ASM/BMI ratio 29 (2.7) 7 (3.8) 1.73 (0.74-4.03)
+  rests_on: both
+  subject:
+    kind: exposure
+    label: Appendicular skeletal muscle mass to BMI ratio decrease ≥5%
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    hazard_ratio: 1.73
+    ci:
+      low: 0.74
+      high: 4.03
+      level: 95
+    events: 7
+    reference_events: 29
+    rate_per_1000_person_years: 3.8
+    reference_rate: 2.7
+  notes: Cox from second BIA. Few deaths. FFMI includes nonskeletal tissue.
+  comparison:
+    type: survival
+    comparator:
+      label: Decrease below 5%, stable or increased
+    adjusted_for:
+    - label: Age at diagnosis
+    - label: Stage
+    - label: Baseline Appendicular skeletal muscle mass to BMI ratio
+  claim_id: PMC13839295.c42
+  context_id: ctx1
+- backed_by:
+  - e4
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: ASM/FM ratio 24 (2.9) 12 (2.7) 1.42 (0.69-2.96)
+  rests_on: both
+  subject:
+    kind: exposure
+    label: Appendicular skeletal muscle mass to fat mass ratio decrease ≥5%
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    hazard_ratio: 1.42
+    ci:
+      low: 0.69
+      high: 2.96
+      level: 95
+    events: 12
+    reference_events: 24
+    rate_per_1000_person_years: 2.7
+    reference_rate: 2.9
+  notes: Cox from second BIA. Few deaths. FFMI includes nonskeletal tissue.
+  comparison:
+    type: survival
+    comparator:
+      label: Decrease below 5%, stable or increased
+    adjusted_for:
+    - label: Age at diagnosis
+    - label: Stage
+    - label: Baseline Appendicular skeletal muscle mass to fat mass ratio
+  claim_id: PMC13839295.c43
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table S3
+    quote: The primary RFS findings were materially unchanged after additional adjustment for cohort of origin and the BIA
+      assessment interval (Table S3).
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: BMI decrease ≥5%
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Recurrence-free survival including death
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    hazard_ratio: 0.87
+    ci:
+      low: 0.57
+      high: 1.33
+      level: 95
+  notes: Timing sensitivity, inference from 95% CI.
+  comparison:
+    type: survival
+    comparator:
+      label: Decrease below 5%, stable or increased
+    adjusted_for:
+    - label: Age at diagnosis
+    - label: Stage
+    - label: Baseline fat mass
+    - label: Baseline skeletal muscle mass
+    - label: Cohort
+    - label: Interval between BIA visits
+  claim_id: PMC13839295.c44
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table S3
+    quote: The primary RFS findings were materially unchanged after additional adjustment for cohort of origin and the BIA
+      assessment interval (Table S3).
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Fat mass decrease ≥5%
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Recurrence-free survival including death
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    hazard_ratio: 0.79
+    ci:
+      low: 0.55
+      high: 1.14
+      level: 95
+  notes: Timing sensitivity, inference from 95% CI.
+  comparison:
+    type: survival
+    comparator:
+      label: Decrease below 5%, stable or increased
+    adjusted_for:
+    - label: Age at diagnosis
+    - label: Stage
+    - label: Baseline fat mass
+    - label: Baseline skeletal muscle mass
+    - label: Cohort
+    - label: Interval between BIA visits
+  claim_id: PMC13839295.c45
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table S3
+    quote: The primary RFS findings were materially unchanged after additional adjustment for cohort of origin and the BIA
+      assessment interval (Table S3).
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Fat-free mass index decrease ≥5%
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Recurrence-free survival including death
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    hazard_ratio: 1.42
+    ci:
+      low: 0.85
+      high: 2.36
+      level: 95
+  notes: Timing sensitivity, inference from 95% CI.
+  comparison:
+    type: survival
+    comparator:
+      label: Decrease below 5%, stable or increased
+    adjusted_for:
+    - label: Age at diagnosis
+    - label: Stage
+    - label: Baseline fat mass
+    - label: Baseline skeletal muscle mass
+    - label: Cohort
+    - label: Interval between BIA visits
+  claim_id: PMC13839295.c46
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table S3
+    quote: The primary RFS findings were materially unchanged after additional adjustment for cohort of origin and the BIA
+      assessment interval (Table S3).
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Fat-free mass to fat mass ratio decrease ≥5%
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: Recurrence-free survival including death
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    hazard_ratio: 1.6
+    ci:
+      low: 1.1
+      high: 2.33
+      level: 95
+  notes: Timing sensitivity, inference from 95% CI.
+  comparison:
+    type: survival
+    comparator:
+      label: Decrease below 5%, stable or increased
+    adjusted_for:
+    - label: Age at diagnosis
+    - label: Stage
+    - label: Baseline fat mass
+    - label: Baseline skeletal muscle mass
+    - label: Cohort
+    - label: Interval between BIA visits
+  claim_id: PMC13839295.c47
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table S3
+    quote: The primary RFS findings were materially unchanged after additional adjustment for cohort of origin and the BIA
+      assessment interval (Table S3).
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Appendicular skeletal muscle index decrease ≥5%
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Recurrence-free survival including death
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    hazard_ratio: 1.06
+    ci:
+      low: 0.66
+      high: 1.71
+      level: 95
+  notes: Timing sensitivity, inference from 95% CI.
+  comparison:
+    type: survival
+    comparator:
+      label: Decrease below 5%, stable or increased
+    adjusted_for:
+    - label: Age at diagnosis
+    - label: Stage
+    - label: Baseline fat mass
+    - label: Baseline skeletal muscle mass
+    - label: Cohort
+    - label: Interval between BIA visits
+  claim_id: PMC13839295.c48
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table S3
+    quote: The primary RFS findings were materially unchanged after additional adjustment for cohort of origin and the BIA
+      assessment interval (Table S3).
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Appendicular skeletal muscle mass to BMI ratio decrease ≥5%
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: Recurrence-free survival including death
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    hazard_ratio: 1.69
+    ci:
+      low: 1.08
+      high: 2.66
+      level: 95
+  notes: Timing sensitivity, inference from 95% CI.
+  comparison:
+    type: survival
+    comparator:
+      label: Decrease below 5%, stable or increased
+    adjusted_for:
+    - label: Age at diagnosis
+    - label: Stage
+    - label: Baseline fat mass
+    - label: Baseline skeletal muscle mass
+    - label: Cohort
+    - label: Interval between BIA visits
+  claim_id: PMC13839295.c49
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table S3
+    quote: The primary RFS findings were materially unchanged after additional adjustment for cohort of origin and the BIA
+      assessment interval (Table S3).
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Appendicular skeletal muscle mass to fat mass ratio decrease ≥5%
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: Recurrence-free survival including death
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    hazard_ratio: 1.68
+    ci:
+      low: 1.15
+      high: 2.44
+      level: 95
+  notes: Timing sensitivity, inference from 95% CI.
+  comparison:
+    type: survival
+    comparator:
+      label: Decrease below 5%, stable or increased
+    adjusted_for:
+    - label: Age at diagnosis
+    - label: Stage
+    - label: Baseline fat mass
+    - label: Baseline skeletal muscle mass
+    - label: Cohort
+    - label: Interval between BIA visits
+  claim_id: PMC13839295.c50
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table S4
+    quote: However, increased BMI (aHR 1.85, 95% CI, 1.16-2.94) and FM (aHR 1.78; 95% CI, 1.09-2.90) was associated with poorer
+      RFS (Table S4).
+  rests_on: both
+  subject:
+    kind: exposure
+    label: BMI increase >5%
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: Recurrence-free survival including death
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    hazard_ratio: 1.85
+    ci:
+      low: 1.16
+      high: 2.94
+      level: 95
+  notes: Three-category sensitivity. Stable group includes exactly 5% loss, unlike primary analysis.
+  comparison:
+    type: survival
+    comparator:
+      label: Stable within ±5%
+    adjusted_for:
+    - label: Age at diagnosis
+    - label: Stage
+    - label: Baseline fat mass
+    - label: Baseline skeletal muscle mass
+  claim_id: PMC13839295.c51
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table S4
+    quote: However, increased BMI (aHR 1.85, 95% CI, 1.16-2.94) and FM (aHR 1.78; 95% CI, 1.09-2.90) was associated with poorer
+      RFS (Table S4).
+  rests_on: both
+  subject:
+    kind: exposure
+    label: Fat mass increase >5%
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: Recurrence-free survival including death
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    hazard_ratio: 1.78
+    ci:
+      low: 1.09
+      high: 2.9
+      level: 95
+  notes: Three-category sensitivity. Stable group includes exactly 5% loss, unlike primary analysis.
+  comparison:
+    type: survival
+    comparator:
+      label: Stable within ±5%
+    adjusted_for:
+    - label: Age at diagnosis
+    - label: Stage
+    - label: Baseline fat mass
+    - label: Baseline skeletal muscle mass
+  claim_id: PMC13839295.c52
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table S4
+    quote: In the three‐category sensitivity analysis, a decrease in the FFM/FM (aHR 1.76, 95% CI, 1.07-2.91), ASM/BMI (aHR
+      1.71, 95% CI, 1.08-2.72) and ASM/FM (aHR 2.08, 95% CI, 1.26-3.44) ratios were also associated with increased recurrence
+      risk.
+  rests_on: both
+  subject:
+    kind: exposure
+    label: Fat-free mass to fat mass ratio decrease >5%
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: Recurrence-free survival including death
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    hazard_ratio: 1.76
+    ci:
+      low: 1.07
+      high: 2.91
+      level: 95
+  notes: Three-category sensitivity. Stable group includes exactly 5% loss, unlike primary analysis.
+  comparison:
+    type: survival
+    comparator:
+      label: Stable within ±5%
+    adjusted_for:
+    - label: Age at diagnosis
+    - label: Stage
+    - label: Baseline fat mass
+    - label: Baseline skeletal muscle mass
+  claim_id: PMC13839295.c53
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table S4
+    quote: In the three‐category sensitivity analysis, a decrease in the FFM/FM (aHR 1.76, 95% CI, 1.07-2.91), ASM/BMI (aHR
+      1.71, 95% CI, 1.08-2.72) and ASM/FM (aHR 2.08, 95% CI, 1.26-3.44) ratios were also associated with increased recurrence
+      risk.
+  rests_on: both
+  subject:
+    kind: exposure
+    label: Appendicular skeletal muscle mass to BMI ratio decrease >5%
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: Recurrence-free survival including death
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    hazard_ratio: 1.71
+    ci:
+      low: 1.08
+      high: 2.72
+      level: 95
+  notes: Three-category sensitivity. Stable group includes exactly 5% loss, unlike primary analysis.
+  comparison:
+    type: survival
+    comparator:
+      label: Stable within ±5%
+    adjusted_for:
+    - label: Age at diagnosis
+    - label: Stage
+    - label: Baseline fat mass
+    - label: Baseline skeletal muscle mass
+  claim_id: PMC13839295.c54
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table S4
+    quote: In the three‐category sensitivity analysis, a decrease in the FFM/FM (aHR 1.76, 95% CI, 1.07-2.91), ASM/BMI (aHR
+      1.71, 95% CI, 1.08-2.72) and ASM/FM (aHR 2.08, 95% CI, 1.26-3.44) ratios were also associated with increased recurrence
+      risk.
+  rests_on: both
+  subject:
+    kind: exposure
+    label: Appendicular skeletal muscle mass to fat mass ratio decrease >5%
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: Recurrence-free survival including death
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    hazard_ratio: 2.08
+    ci:
+      low: 1.26
+      high: 3.44
+      level: 95
+  notes: Three-category sensitivity. Stable group includes exactly 5% loss, unlike primary analysis.
+  comparison:
+    type: survival
+    comparator:
+      label: Stable within ±5%
+    adjusted_for:
+    - label: Age at diagnosis
+    - label: Stage
+    - label: Baseline fat mass
+    - label: Baseline skeletal muscle mass
+  claim_id: PMC13839295.c55
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table S4
+    quote: However, increased BMI (aHR 1.85, 95% CI, 1.16-2.94) and FM (aHR 1.78; 95% CI, 1.09-2.90) was associated with poorer
+      RFS (Table S4).
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Other three-category contrasts
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Recurrence-free survival including death
+  direction: 'null'
+  significance: not_significant
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  notes: Intervals include one for BMI and fat mass declines, FFMI and ASMI changes in either direction and increases in FFM/FM,
+    ASM/BMI and ASM/FM.
+  comparison:
+    type: survival
+    comparator:
+      label: Stable within ±5%
+    adjusted_for:
+    - label: Age at diagnosis
+    - label: Stage
+    - label: Baseline fat mass
+    - label: Baseline skeletal muscle mass
+  claim_id: PMC13839295.c56
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table S5
+    quote: In exploratory subgroup analyses, some estimates varied numerically according to menopausal status, chemotherapy
+      and hormone therapy; however, none of the formal interaction tests was statistically significant (all p for interaction
+      > 0.05) (Table S5).
+  rests_on: both
+  subject:
+    kind: exposure
+    label: Menopause interaction with binary composition changes
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Recurrence-free survival including death
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    bmi_p: 0.642
+    fat_mass_p: 0.477
+    ffmi_p: 0.48
+    ffm_fm_p: 0.467
+    asmi_p: 0.738
+    asm_bmi_p: 0.746
+    asm_fm_p: 0.778
+  notes: Separate exploratory likelihood ratio tests. Within-stratum intervals excluding one do not establish effect modification.
+  comparison:
+    type: survival
+    comparator:
+      label: Models without corresponding interaction
+    adjusted_for:
+    - label: Age at diagnosis
+    - label: Stage
+    - label: Baseline fat mass
+    - label: Baseline skeletal muscle mass
+  claim_id: PMC13839295.c57
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table S5
+    quote: In exploratory subgroup analyses, some estimates varied numerically according to menopausal status, chemotherapy
+      and hormone therapy; however, none of the formal interaction tests was statistically significant (all p for interaction
+      > 0.05) (Table S5).
+  rests_on: both
+  subject:
+    kind: exposure
+    label: Chemotherapy interaction with binary composition changes
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Recurrence-free survival including death
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    bmi_p: 0.23
+    fat_mass_p: 0.082
+    ffmi_p: 0.462
+    ffm_fm_p: 0.704
+    asmi_p: 0.115
+    asm_bmi_p: 0.427
+    asm_fm_p: 0.793
+  notes: Separate exploratory likelihood ratio tests. Within-stratum intervals excluding one do not establish effect modification.
+  comparison:
+    type: survival
+    comparator:
+      label: Models without corresponding interaction
+    adjusted_for:
+    - label: Age at diagnosis
+    - label: Stage
+    - label: Baseline fat mass
+    - label: Baseline skeletal muscle mass
+  claim_id: PMC13839295.c58
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table S5
+    quote: In exploratory subgroup analyses, some estimates varied numerically according to menopausal status, chemotherapy
+      and hormone therapy; however, none of the formal interaction tests was statistically significant (all p for interaction
+      > 0.05) (Table S5).
+  rests_on: both
+  subject:
+    kind: exposure
+    label: Hormone therapy interaction with binary composition changes
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Recurrence-free survival including death
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    bmi_p: 0.892
+    fat_mass_p: 0.399
+    ffmi_p: 0.33
+    ffm_fm_p: 0.222
+    asmi_p: 0.707
+    asm_bmi_p: 0.541
+    asm_fm_p: 0.159
+  notes: Separate exploratory likelihood ratio tests. Within-stratum intervals excluding one do not establish effect modification.
+  comparison:
+    type: survival
+    comparator:
+      label: Models without corresponding interaction
+    adjusted_for:
+    - label: Age at diagnosis
+    - label: Stage
+    - label: Baseline fat mass
+    - label: Baseline skeletal muscle mass
+  claim_id: PMC13839295.c59
+  context_id: ctx1
+discrepancies:
+- discrepancy_id: PMC13839295.d01
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+      figure_or_table: Table 1
+    quote: BMI, kg/m2 23.1 (3.4) FM, kg 19.3 (6.2)
+  - read_from_figure: true
+    quote: Pre and post strata of 1654 and 1055 have BMI means 23.9 and 22.6 and fat mass means 20.5 and 18.5 kg.
+    locator:
+      section: Results
+      figure_or_table: Table S1
+  claim_ids:
+  - PMC13839295.c02

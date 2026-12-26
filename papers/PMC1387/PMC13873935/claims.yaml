@@ -1,0 +1,1168 @@
+schema_version: '0.4'
+paper_id: PMC13873935
+claims:
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: 'The remaining 84 were randomized.In the spa therapy group, 5 of 44 dropped out: 4 due to adverse events and 1
+      lost to follow-up. The remaining 39 completed the intervention and were analyzed.In the control group, 11 of 40 dropped
+      out: 10 did not answer baseline questionnaires and 1 was lost to follow-up.'
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Intervention completion
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Spa therapy arm
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    numerator: 39
+    denominator: 44
+  notes: Flowchart counts conflict with the statement of over 90% completion. Ten controls provided no baseline questionnaire
+    and one was lost. Differential attrition and requiring intervention completion limit inference.
+  claim_id: PMC13873935.c01
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: 'Five participants in the ST group withdrew from the study: four of them due to ST-associated adverse effects,
+      and one discontinued ST sessions due to sacroiliac joint dysfunction (not related to ST and considered as loss of follow-up).'
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Adverse event withdrawal
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Spa therapy arm
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    numerator: 4
+    denominator: 44
+  notes: Another withdrawal was attributed to an unrelated condition. No formal severity grading.
+  claim_id: PMC13873935.c02
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    quote: No severe adverse effects were reported.
+  rests_on: text
+  subject:
+    kind: measured_outcome
+    label: Absence of reported severe adverse effects
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Trial follow-up
+  direction: present
+  significance: not_tested
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  notes: Reporting focused on discontinuations, without systematic severity grading.
+  claim_id: PMC13873935.c03
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 3, Figure 2
+    quote: After 1 month of ST, significant improvements were detected in VAS (p = 0.002) and in most scales in the ST group
+      compared to the control group (Figs.
+  rests_on: both
+  subject:
+    action: treatment
+    entity:
+      kind: exposure
+      label: Spa therapy combining balneotherapy and aquatic exercise
+    time:
+      label: 4 weeks
+  predicate: increases
+  object:
+    kind: measured_outcome
+    label: Musculoskeletal pain relief on VAS
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.002
+    beta: 1.7
+    ci:
+      low: 0.64
+      high: 2.76
+      level: 95
+  notes: Mixed model coefficient in change points from baseline, positive favors spa therapy. Higher starting pain in the
+    spa group. Self-report, open allocation and no attention control. The 2-point planning assumption was not a clinical cutoff.
+  comparison:
+    type: two_group
+    comparator:
+      label: Usual care
+    adjusted_for:
+    - label: Age
+    - label: Body mass index
+    time:
+      label: 1 month from baseline
+  claim_id: PMC13873935.c04
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table 3, Figure 2
+    quote: At the 6-month follow-up, VAS change was not significant (p = 0.409) and most of the improvements observed following
+      ST were no longer sustained, with scores returning to levels comparable to those of the control group (Figs.
+  rests_on: both
+  subject:
+    action: treatment
+    entity:
+      kind: exposure
+      label: Spa therapy combining balneotherapy and aquatic exercise
+    time:
+      label: 4 weeks
+  predicate: no_effect_on
+  object:
+    kind: measured_outcome
+    label: Musculoskeletal pain relief on VAS
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.409
+    beta: 0.37
+    ci:
+      low: -0.51
+      high: 1.25
+      level: 95
+  notes: Mixed model coefficient in change points from baseline, positive favors spa therapy. Higher starting pain in the
+    spa group. Self-report, open allocation and no attention control. The 2-point planning assumption was not a clinical cutoff.
+  comparison:
+    type: two_group
+    comparator:
+      label: Usual care
+    adjusted_for:
+    - label: Age
+    - label: Body mass index
+    time:
+      label: 7 months from baseline
+  claim_id: PMC13873935.c05
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 3, Figure 3
+    quote: Physical functioning 7.31 [0.94, 13.67] 0.025 −0.31 [− 6.14, 5.51] 0.915
+  rests_on: figure
+  subject:
+    action: treatment
+    entity:
+      kind: exposure
+      label: Spa therapy combining balneotherapy and aquatic exercise
+    time:
+      label: 4 weeks
+  predicate: increases
+  object:
+    kind: measured_outcome
+    label: SF-36 physical functioning improvement
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.025
+    beta: 7.31
+    ci:
+      low: 0.94
+      high: 13.67
+      level: 95
+  notes: Mixed model coefficient in change points from baseline, positive favors spa therapy. Printed Table 3 test. Most early
+    effects survived FDR per authors, without individual corrected p values.
+  comparison:
+    type: two_group
+    comparator:
+      label: Usual care
+    adjusted_for:
+    - label: Age
+    - label: Body mass index
+    time:
+      label: 1 month from baseline
+  claim_id: PMC13873935.c06
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table 3, Figure 3
+    quote: Physical functioning 7.31 [0.94, 13.67] 0.025 −0.31 [− 6.14, 5.51] 0.915
+  rests_on: figure
+  subject:
+    action: treatment
+    entity:
+      kind: exposure
+      label: Spa therapy combining balneotherapy and aquatic exercise
+    time:
+      label: 4 weeks
+  predicate: no_effect_on
+  object:
+    kind: measured_outcome
+    label: SF-36 physical functioning improvement
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.915
+    beta: -0.31
+    ci:
+      low: -6.14
+      high: 5.51
+      level: 95
+  notes: Mixed model coefficient in change points from baseline, positive favors spa therapy.
+  comparison:
+    type: two_group
+    comparator:
+      label: Usual care
+    adjusted_for:
+    - label: Age
+    - label: Body mass index
+    time:
+      label: 7 months from baseline
+  claim_id: PMC13873935.c07
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 3, Figure 3
+    quote: Among these, SF-36's role limitations due to physical health, energy/fatigue, and pain subscales exhibited the
+      most prominent improvements with a beta-coefficient [95% CI] of 23.87 [3.73, 44], 13.74 [6.5, 20.99], and 17.2 [7.96,
+      26.45], respectively.
+  rests_on: both
+  subject:
+    action: treatment
+    entity:
+      kind: exposure
+      label: Spa therapy combining balneotherapy and aquatic exercise
+    time:
+      label: 4 weeks
+  predicate: increases
+  object:
+    kind: measured_outcome
+    label: SF-36 physical role improvement
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.02
+    beta: 23.87
+    ci:
+      low: 3.73
+      high: 44
+      level: 95
+  notes: Mixed model coefficient in change points from baseline, positive favors spa therapy. Printed Table 3 test. Most early
+    effects survived FDR per authors, without individual corrected p values.
+  comparison:
+    type: two_group
+    comparator:
+      label: Usual care
+    adjusted_for:
+    - label: Age
+    - label: Body mass index
+    time:
+      label: 1 month from baseline
+  claim_id: PMC13873935.c08
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table 3, Figure 3
+    quote: Role limitations due to physical health 23.87 [3.73, 44] 0.02 8.9 [− 9.5, 27.3] 0.341
+  rests_on: figure
+  subject:
+    action: treatment
+    entity:
+      kind: exposure
+      label: Spa therapy combining balneotherapy and aquatic exercise
+    time:
+      label: 4 weeks
+  predicate: no_effect_on
+  object:
+    kind: measured_outcome
+    label: SF-36 physical role improvement
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.341
+    beta: 8.9
+    ci:
+      low: -9.5
+      high: 27.3
+      level: 95
+  notes: Mixed model coefficient in change points from baseline, positive favors spa therapy.
+  comparison:
+    type: two_group
+    comparator:
+      label: Usual care
+    adjusted_for:
+    - label: Age
+    - label: Body mass index
+    time:
+      label: 7 months from baseline
+  claim_id: PMC13873935.c09
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 3, Figure 3
+    quote: Role limitations due to emotional problems 18.53 [− 1.35, 38.43] 0.068 −18.02 [− 35.67, −0.37] 0.045
+  rests_on: figure
+  subject:
+    action: treatment
+    entity:
+      kind: exposure
+      label: Spa therapy combining balneotherapy and aquatic exercise
+    time:
+      label: 4 weeks
+  predicate: no_effect_on
+  object:
+    kind: measured_outcome
+    label: SF-36 emotional role improvement
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.068
+    beta: 18.53
+    ci:
+      low: -1.35
+      high: 38.43
+      level: 95
+  notes: Mixed model coefficient in change points from baseline, positive favors spa therapy. Printed Table 3 test. Most early
+    effects survived FDR per authors, without individual corrected p values.
+  comparison:
+    type: two_group
+    comparator:
+      label: Usual care
+    adjusted_for:
+    - label: Age
+    - label: Body mass index
+    time:
+      label: 1 month from baseline
+  claim_id: PMC13873935.c10
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table 3, Figure 3
+    quote: Conversely, role limitations due to emotional problems worsened in the BT group compared with controls (p = 0.045),
+      but this difference also failed to remain significant after FDR correction (Table 3).
+  rests_on: both
+  subject:
+    action: treatment
+    entity:
+      kind: exposure
+      label: Spa therapy combining balneotherapy and aquatic exercise
+    time:
+      label: 4 weeks
+  predicate: decreases
+  object:
+    kind: measured_outcome
+    label: SF-36 emotional role improvement
+  direction: decrease
+  significance: nominal
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.045
+    beta: -18.02
+    ci:
+      low: -35.67
+      high: -0.37
+      level: 95
+  notes: Mixed model coefficient in change points from baseline, positive favors spa therapy. Lost significance after FDR
+    correction. No corresponding star visible on the emotional role panel.
+  comparison:
+    type: two_group
+    comparator:
+      label: Usual care
+    adjusted_for:
+    - label: Age
+    - label: Body mass index
+    time:
+      label: 7 months from baseline
+  claim_id: PMC13873935.c11
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 3, Figure 3
+    quote: Among these, SF-36's role limitations due to physical health, energy/fatigue, and pain subscales exhibited the
+      most prominent improvements with a beta-coefficient [95% CI] of 23.87 [3.73, 44], 13.74 [6.5, 20.99], and 17.2 [7.96,
+      26.45], respectively.
+  rests_on: both
+  subject:
+    action: treatment
+    entity:
+      kind: exposure
+      label: Spa therapy combining balneotherapy and aquatic exercise
+    time:
+      label: 4 weeks
+  predicate: increases
+  object:
+    kind: measured_outcome
+    label: SF-36 energy and fatigue improvement
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  reported_stats:
+    p_value:
+      value: 0.0001
+      relation: below
+    beta: 13.74
+    ci:
+      low: 6.5
+      high: 20.99
+      level: 95
+  notes: Mixed model coefficient in change points from baseline, positive favors spa therapy. Printed Table 3 test. Most early
+    effects survived FDR per authors, without individual corrected p values.
+  comparison:
+    type: two_group
+    comparator:
+      label: Usual care
+    adjusted_for:
+    - label: Age
+    - label: Body mass index
+    time:
+      label: 1 month from baseline
+  claim_id: PMC13873935.c12
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table 3, Figure 3
+    quote: Energy/fatigue 13.74 [6.5, 20.99] < 0.0001 3.84 [− 2.67, 10.37] 0.246
+  rests_on: figure
+  subject:
+    action: treatment
+    entity:
+      kind: exposure
+      label: Spa therapy combining balneotherapy and aquatic exercise
+    time:
+      label: 4 weeks
+  predicate: no_effect_on
+  object:
+    kind: measured_outcome
+    label: SF-36 energy and fatigue improvement
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.246
+    beta: 3.84
+    ci:
+      low: -2.67
+      high: 10.37
+      level: 95
+  notes: Mixed model coefficient in change points from baseline, positive favors spa therapy.
+  comparison:
+    type: two_group
+    comparator:
+      label: Usual care
+    adjusted_for:
+    - label: Age
+    - label: Body mass index
+    time:
+      label: 7 months from baseline
+  claim_id: PMC13873935.c13
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 3, Figure 3
+    quote: Emotional well-being 10.32 [3.1, 17.53] 0.005 0.22 [− 6.18, 6.62] 0.946
+  rests_on: figure
+  subject:
+    action: treatment
+    entity:
+      kind: exposure
+      label: Spa therapy combining balneotherapy and aquatic exercise
+    time:
+      label: 4 weeks
+  predicate: increases
+  object:
+    kind: measured_outcome
+    label: SF-36 emotional well-being improvement
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.005
+    beta: 10.32
+    ci:
+      low: 3.1
+      high: 17.53
+      level: 95
+  notes: Mixed model coefficient in change points from baseline, positive favors spa therapy. Printed Table 3 test. Most early
+    effects survived FDR per authors, without individual corrected p values.
+  comparison:
+    type: two_group
+    comparator:
+      label: Usual care
+    adjusted_for:
+    - label: Age
+    - label: Body mass index
+    time:
+      label: 1 month from baseline
+  claim_id: PMC13873935.c14
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table 3, Figure 3
+    quote: Emotional well-being 10.32 [3.1, 17.53] 0.005 0.22 [− 6.18, 6.62] 0.946
+  rests_on: figure
+  subject:
+    action: treatment
+    entity:
+      kind: exposure
+      label: Spa therapy combining balneotherapy and aquatic exercise
+    time:
+      label: 4 weeks
+  predicate: no_effect_on
+  object:
+    kind: measured_outcome
+    label: SF-36 emotional well-being improvement
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.946
+    beta: 0.22
+    ci:
+      low: -6.18
+      high: 6.62
+      level: 95
+  notes: Mixed model coefficient in change points from baseline, positive favors spa therapy.
+  comparison:
+    type: two_group
+    comparator:
+      label: Usual care
+    adjusted_for:
+    - label: Age
+    - label: Body mass index
+    time:
+      label: 7 months from baseline
+  claim_id: PMC13873935.c15
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 3, Figure 3
+    quote: Social functioning 6.37 [− 2.8, 15.55] 0.172 −4.91 [− 13.03, 3.20] 0.233
+  rests_on: figure
+  subject:
+    action: treatment
+    entity:
+      kind: exposure
+      label: Spa therapy combining balneotherapy and aquatic exercise
+    time:
+      label: 4 weeks
+  predicate: no_effect_on
+  object:
+    kind: measured_outcome
+    label: SF-36 social functioning improvement
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.172
+    beta: 6.37
+    ci:
+      low: -2.8
+      high: 15.55
+      level: 95
+  notes: Mixed model coefficient in change points from baseline, positive favors spa therapy. Printed Table 3 test. Most early
+    effects survived FDR per authors, without individual corrected p values.
+  comparison:
+    type: two_group
+    comparator:
+      label: Usual care
+    adjusted_for:
+    - label: Age
+    - label: Body mass index
+    time:
+      label: 1 month from baseline
+  claim_id: PMC13873935.c16
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table 3, Figure 3
+    quote: Social functioning 6.37 [− 2.8, 15.55] 0.172 −4.91 [− 13.03, 3.20] 0.233
+  rests_on: figure
+  subject:
+    action: treatment
+    entity:
+      kind: exposure
+      label: Spa therapy combining balneotherapy and aquatic exercise
+    time:
+      label: 4 weeks
+  predicate: no_effect_on
+  object:
+    kind: measured_outcome
+    label: SF-36 social functioning improvement
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.233
+    beta: -4.91
+    ci:
+      low: -13.03
+      high: 3.2
+      level: 95
+  notes: Mixed model coefficient in change points from baseline, positive favors spa therapy.
+  comparison:
+    type: two_group
+    comparator:
+      label: Usual care
+    adjusted_for:
+    - label: Age
+    - label: Body mass index
+    time:
+      label: 7 months from baseline
+  claim_id: PMC13873935.c17
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 3, Figure 3
+    quote: Among these, SF-36's role limitations due to physical health, energy/fatigue, and pain subscales exhibited the
+      most prominent improvements with a beta-coefficient [95% CI] of 23.87 [3.73, 44], 13.74 [6.5, 20.99], and 17.2 [7.96,
+      26.45], respectively.
+  rests_on: both
+  subject:
+    action: treatment
+    entity:
+      kind: exposure
+      label: Spa therapy combining balneotherapy and aquatic exercise
+    time:
+      label: 4 weeks
+  predicate: increases
+  object:
+    kind: measured_outcome
+    label: SF-36 pain improvement
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  reported_stats:
+    p_value:
+      value: 0.0001
+      relation: below
+    beta: 17.2
+    ci:
+      low: 7.96
+      high: 26.45
+      level: 95
+  notes: Mixed model coefficient in change points from baseline, positive favors spa therapy. Printed Table 3 test. Most early
+    effects survived FDR per authors, without individual corrected p values.
+  comparison:
+    type: two_group
+    comparator:
+      label: Usual care
+    adjusted_for:
+    - label: Age
+    - label: Body mass index
+    time:
+      label: 1 month from baseline
+  claim_id: PMC13873935.c18
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table 3, Figure 3
+    quote: However, the improvement observed in the SF-36 pain domain was partially maintained at the 6-month follow-up (p
+      = 0.038), although this association was no longer significant after FDR correction.
+  rests_on: both
+  subject:
+    action: treatment
+    entity:
+      kind: exposure
+      label: Spa therapy combining balneotherapy and aquatic exercise
+    time:
+      label: 4 weeks
+  predicate: increases
+  object:
+    kind: measured_outcome
+    label: SF-36 pain improvement
+  direction: increase
+  significance: nominal
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.038
+    beta: 9
+    ci:
+      low: 0.5
+      high: 17.5
+      level: 95
+  notes: Mixed model coefficient in change points from baseline, positive favors spa therapy. Lost significance after FDR
+    correction.
+  comparison:
+    type: two_group
+    comparator:
+      label: Usual care
+    adjusted_for:
+    - label: Age
+    - label: Body mass index
+    time:
+      label: 7 months from baseline
+  claim_id: PMC13873935.c19
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 3, Figure 3
+    quote: General health 8.98 [2.14, 15.83] 0.01 1.14 [− 5.32, 7.61] 0.727
+  rests_on: figure
+  subject:
+    action: treatment
+    entity:
+      kind: exposure
+      label: Spa therapy combining balneotherapy and aquatic exercise
+    time:
+      label: 4 weeks
+  predicate: increases
+  object:
+    kind: measured_outcome
+    label: SF-36 general health improvement
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.01
+    beta: 8.98
+    ci:
+      low: 2.14
+      high: 15.83
+      level: 95
+  notes: Mixed model coefficient in change points from baseline, positive favors spa therapy. Printed Table 3 test. Most early
+    effects survived FDR per authors, without individual corrected p values.
+  comparison:
+    type: two_group
+    comparator:
+      label: Usual care
+    adjusted_for:
+    - label: Age
+    - label: Body mass index
+    time:
+      label: 1 month from baseline
+  claim_id: PMC13873935.c20
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table 3, Figure 3
+    quote: General health 8.98 [2.14, 15.83] 0.01 1.14 [− 5.32, 7.61] 0.727
+  rests_on: figure
+  subject:
+    action: treatment
+    entity:
+      kind: exposure
+      label: Spa therapy combining balneotherapy and aquatic exercise
+    time:
+      label: 4 weeks
+  predicate: no_effect_on
+  object:
+    kind: measured_outcome
+    label: SF-36 general health improvement
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.727
+    beta: 1.14
+    ci:
+      low: -5.32
+      high: 7.61
+      level: 95
+  notes: Mixed model coefficient in change points from baseline, positive favors spa therapy.
+  comparison:
+    type: two_group
+    comparator:
+      label: Usual care
+    adjusted_for:
+    - label: Age
+    - label: Body mass index
+    time:
+      label: 7 months from baseline
+  claim_id: PMC13873935.c21
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 3, Figure 2
+    quote: PSQI 2.17 [0.33, 4.01] 0.021 0.78 [− 0.85, 2.42] 0.345
+  rests_on: figure
+  subject:
+    action: treatment
+    entity:
+      kind: exposure
+      label: Spa therapy combining balneotherapy and aquatic exercise
+    time:
+      label: 4 weeks
+  predicate: increases
+  object:
+    kind: measured_outcome
+    label: PSQI sleep quality improvement
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.021
+    beta: 2.17
+    ci:
+      low: 0.33
+      high: 4.01
+      level: 95
+  notes: Mixed model coefficient in change points from baseline, positive favors spa therapy. Printed Table 3 test. Most early
+    effects survived FDR per authors, without individual corrected p values.
+  comparison:
+    type: two_group
+    comparator:
+      label: Usual care
+    adjusted_for:
+    - label: Age
+    - label: Body mass index
+    time:
+      label: 1 month from baseline
+  claim_id: PMC13873935.c22
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table 3, Figure 2
+    quote: PSQI 2.17 [0.33, 4.01] 0.021 0.78 [− 0.85, 2.42] 0.345
+  rests_on: figure
+  subject:
+    action: treatment
+    entity:
+      kind: exposure
+      label: Spa therapy combining balneotherapy and aquatic exercise
+    time:
+      label: 4 weeks
+  predicate: no_effect_on
+  object:
+    kind: measured_outcome
+    label: PSQI sleep quality improvement
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.345
+    beta: 0.78
+    ci:
+      low: -0.85
+      high: 2.42
+      level: 95
+  notes: Mixed model coefficient in change points from baseline, positive favors spa therapy.
+  comparison:
+    type: two_group
+    comparator:
+      label: Usual care
+    adjusted_for:
+    - label: Age
+    - label: Body mass index
+    time:
+      label: 7 months from baseline
+  claim_id: PMC13873935.c23
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 3, Figure 2
+    quote: Anxiety 1.58 [0.26, 2.9] 0.02 0.36 [− 0.79, 1.51] 0.54
+  rests_on: figure
+  subject:
+    action: treatment
+    entity:
+      kind: exposure
+      label: Spa therapy combining balneotherapy and aquatic exercise
+    time:
+      label: 4 weeks
+  predicate: increases
+  object:
+    kind: measured_outcome
+    label: HADS anxiety improvement
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.02
+    beta: 1.58
+    ci:
+      low: 0.26
+      high: 2.9
+      level: 95
+  notes: Mixed model coefficient in change points from baseline, positive favors spa therapy. Printed Table 3 test. Most early
+    effects survived FDR per authors, without individual corrected p values.
+  comparison:
+    type: two_group
+    comparator:
+      label: Usual care
+    adjusted_for:
+    - label: Age
+    - label: Body mass index
+    time:
+      label: 1 month from baseline
+  claim_id: PMC13873935.c24
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table 3, Figure 2
+    quote: Anxiety 1.58 [0.26, 2.9] 0.02 0.36 [− 0.79, 1.51] 0.54
+  rests_on: figure
+  subject:
+    action: treatment
+    entity:
+      kind: exposure
+      label: Spa therapy combining balneotherapy and aquatic exercise
+    time:
+      label: 4 weeks
+  predicate: no_effect_on
+  object:
+    kind: measured_outcome
+    label: HADS anxiety improvement
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.54
+    beta: 0.36
+    ci:
+      low: -0.79
+      high: 1.51
+      level: 95
+  notes: Mixed model coefficient in change points from baseline, positive favors spa therapy.
+  comparison:
+    type: two_group
+    comparator:
+      label: Usual care
+    adjusted_for:
+    - label: Age
+    - label: Body mass index
+    time:
+      label: 7 months from baseline
+  claim_id: PMC13873935.c25
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 3, Figure 2
+    quote: Depression 1.57 [0.17, 2.96] 0.027 −0.06 [− 1.29, 1.16] 0.919
+  rests_on: figure
+  subject:
+    action: treatment
+    entity:
+      kind: exposure
+      label: Spa therapy combining balneotherapy and aquatic exercise
+    time:
+      label: 4 weeks
+  predicate: increases
+  object:
+    kind: measured_outcome
+    label: HADS depression improvement
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.027
+    beta: 1.57
+    ci:
+      low: 0.17
+      high: 2.96
+      level: 95
+  notes: Mixed model coefficient in change points from baseline, positive favors spa therapy. Printed Table 3 test. Most early
+    effects survived FDR per authors, without individual corrected p values.
+  comparison:
+    type: two_group
+    comparator:
+      label: Usual care
+    adjusted_for:
+    - label: Age
+    - label: Body mass index
+    time:
+      label: 1 month from baseline
+  claim_id: PMC13873935.c26
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table 3, Figure 2
+    quote: Depression 1.57 [0.17, 2.96] 0.027 −0.06 [− 1.29, 1.16] 0.919
+  rests_on: figure
+  subject:
+    action: treatment
+    entity:
+      kind: exposure
+      label: Spa therapy combining balneotherapy and aquatic exercise
+    time:
+      label: 4 weeks
+  predicate: no_effect_on
+  object:
+    kind: measured_outcome
+    label: HADS depression improvement
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.919
+    beta: -0.06
+    ci:
+      low: -1.29
+      high: 1.16
+      level: 95
+  notes: Mixed model coefficient in change points from baseline, positive favors spa therapy.
+  comparison:
+    type: two_group
+    comparator:
+      label: Usual care
+    adjusted_for:
+    - label: Age
+    - label: Body mass index
+    time:
+      label: 7 months from baseline
+  claim_id: PMC13873935.c27
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    quote: Because baseline pain levels were higher in the spa therapy group, an additional sensitivity analysis was conducted
+      adjusting for baseline scores. The estimated treatment effects were unchanged, and the group-by-time interaction remained
+      statistically significant, indicating that the observed improvement was not explained by baseline imbalances or regression
+      to the mean.
+  rests_on: text
+  subject:
+    action: treatment
+    entity:
+      kind: exposure
+      label: Spa therapy combining balneotherapy and aquatic exercise
+    time:
+      label: 4 weeks
+  predicate: increases
+  object:
+    kind: measured_outcome
+    label: Pain improvement across follow-up
+  direction: increase
+  significance: significant
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  notes: Significant group by time interaction in the baseline-adjusted sensitivity analysis. No separate coefficient reported.
+    Extra adjustment for endocrine regimen also left the main results materially unchanged (sentence 264).
+  comparison:
+    type: two_group
+    comparator:
+      label: Usual care
+    adjusted_for:
+    - label: Age
+    - label: Body mass index
+    - label: Baseline pain score
+    time:
+      label: Across follow-up
+  claim_id: PMC13873935.c28
+  context_id: ctx1
+discrepancies:
+- discrepancy_id: PMC13873935.d01
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: Compliance in the intervention group was very high, with more than 90% of participants completing the intervention.
+  - read_from_figure: true
+    quote: The intervention arm has 39 completions among 44 allocated participants.
+    locator:
+      section: Results
+      figure_or_table: Figure 1
+  claim_ids:
+  - PMC13873935.c01

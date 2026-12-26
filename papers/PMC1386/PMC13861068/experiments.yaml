@@ -1,0 +1,61 @@
+schema_version: '0.4'
+paper_id: PMC13861068
+models: []
+contexts:
+- context_id: ctx1
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: scalp
+    id: UBERON:0000403
+  cell_type: []
+  model_system: human_in_vivo
+  sex: not_reported
+  age_or_stage: Adults aged 47–70
+  strain_or_population: Consecutively enrolled at Kobe Kaisei Hospital for perioperative chemotherapy, heterogeneous
+    regimens, no prior chemotherapy or alopecia
+  disease_state:
+    kind: disease
+    label: breast cancer
+    id: MONDO:0007254
+experiments:
+- experiment_id: e1
+  locator: Figure 2 and Results, hair outcomes
+  assay: UNRESOLVED:Nurse assessment of serial scalp photographs
+  design: non_randomised_intervention
+  context_id: ctx1
+  reported_n: 5
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: treatment
+    entity:
+      kind: exposure
+      label: Manual scalp cooling cap
+    delivery:
+      mode: site_delivered
+      site:
+      - kind: anatomy
+        label: scalp
+        id: UBERON:0000403
+- experiment_id: e2
+  locator: Results, tolerability and follow-up
+  assay: UNRESOLVED:Participant reports and clinical follow-up
+  design: non_randomised_intervention
+  context_id: ctx1
+  reported_n: 5
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: treatment
+    entity:
+      kind: exposure
+      label: Manual scalp cooling cap
+    delivery:
+      mode: site_delivered
+      site:
+      - kind: anatomy
+        label: scalp
+        id: UBERON:0000403

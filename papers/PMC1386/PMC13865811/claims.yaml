@@ -1,0 +1,916 @@
+schema_version: '0.4'
+paper_id: PMC13865811
+claims:
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Stage I & II 93 (55.4) Stage III & IV 75 (44.6)
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Advanced stage at diagnosis
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Eligible women
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    numerator: 75
+    denominator: 168
+    percent: 44.6
+    early: 93
+    early_percent: 55.4
+  notes: Prose gives 55.1% early, discussion 44.9% advanced. Counts prioritized.
+  claim_id: PMC13865811.c01
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: In regards to metastasis, 49 (29.2%) had metastasis, with more than half having in multiple sites 26 (53.1%).
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: Metastatic disease
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Eligible women
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    numerator: 49
+    denominator: 168
+    percent: 29.2
+    multiple_sites: 26
+    multiple_site_percent: 53.1
+  notes: Two of 49 patients lacked site records.
+  claim_id: PMC13865811.c02
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Chemotherapy 160(95.0) Targeted therapy 81 (48.0) Surgery 141 (84.0) Radiotherapy 142(85.0)
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Recorded treatments
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Eligible women
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    chemotherapy: 160
+    targeted: 81
+    surgery: 141
+    radiotherapy: 142
+  notes: Nonexclusive.
+  claim_id: PMC13865811.c03
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: The overall mortality was 19.0%, (Table 2).
+  rests_on: both
+  subject:
+    kind: measured_outcome
+    label: mortality
+    id: EFO:0004352
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Eligible women
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    numerator: 32
+    denominator: 168
+    percent: 19
+  notes: Recorded deaths. Cause ascertainment unclear.
+  claim_id: PMC13865811.c04
+  context_id: ctx1
+- backed_by:
+  - e1
+  locator:
+    section: Results
+    quote: There were 9 deaths (12.5%) among participants with triple-negative breast cancer (TNBC) and 23 deaths (24.0%)
+      among those with triple-positive breast cancer (TPBC).
+  rests_on: text
+  subject:
+    kind: measured_outcome
+    label: mortality
+    id: EFO:0004352
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Triple positive
+  direction: increase
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    numerator: 23
+    denominator: 96
+    percent: 24
+    reference_count: 9
+    reference_n: 72
+    reference_percent: 12.5
+  notes: Crude proportions. Follow-up by reverse KM approximately 45 vs 48 months.
+  comparison:
+    type: two_group
+    comparator:
+      label: Triple negative
+  claim_id: PMC13865811.c05
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Median overall survival was not reached in either group. Kaplan-Meier analysis demonstrated a difference in overall
+      survival between the groups (log-rank test, χ² = 3.90, p = 0.048), with higher estimated survival among TNBC patients
+      in this cohort.
+  rests_on: both
+  subject:
+    kind: exposure
+    label: Triple positive
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: Survival labeled overall, cancer-specific death per Methods
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.048
+    chi_square: 3.9
+  notes: Unadjusted log-rank. Neither median reached. Methods specify cancer-specific deaths but results label overall survival.
+  comparison:
+    type: survival
+    comparator:
+      label: Triple negative
+  claim_id: PMC13865811.c06
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 12-month survival 95.8 (87.6-98.6) 95.8 (89.3-98.4) -
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Survival labeled overall, cancer-specific death per Methods
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Both receptor groups at 12 months
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    triple_positive_percent: 95.8
+    tp_lower: 89.3
+    tp_upper: 98.4
+    triple_negative_percent: 95.8
+    tn_lower: 87.6
+    tn_upper: 98.6
+  notes: KM estimates with 95% intervals. No pointwise test or risk table.
+  claim_id: PMC13865811.c07
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 24-month survival 91.5 (82.0-96.1) 89.3 (81.1-94.1) -
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Survival labeled overall, cancer-specific death per Methods
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Both receptor groups at 24 months
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    triple_positive_percent: 89.3
+    tp_lower: 81.1
+    tp_upper: 94.1
+    triple_negative_percent: 91.5
+    tn_lower: 82
+    tn_upper: 96.1
+  notes: KM estimates with 95% intervals. No pointwise test or risk table.
+  claim_id: PMC13865811.c08
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 36-month survival 88.0 (77.4-93.9) 82.8 (72.9-89.3) -
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Survival labeled overall, cancer-specific death per Methods
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Both receptor groups at 36 months
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    triple_positive_percent: 82.8
+    tp_lower: 72.9
+    tp_upper: 89.3
+    triple_negative_percent: 88
+    tn_lower: 77.4
+    tn_upper: 93.9
+  notes: KM estimates with 95% intervals. No pointwise test or risk table.
+  claim_id: PMC13865811.c09
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 48-month survival 88.0 (77.4-93.9) 69.2 (55.3-79.6) -
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Survival labeled overall, cancer-specific death per Methods
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Both receptor groups at 48 months
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    triple_positive_percent: 69.2
+    tp_lower: 55.3
+    tp_upper: 79.6
+    triple_negative_percent: 88
+    tn_lower: 77.4
+    tn_upper: 93.9
+  notes: KM estimates with 95% intervals. No pointwise test or risk table.
+  claim_id: PMC13865811.c10
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 60-month survival 88.0 (77.4-93.9) 66.2 (51.6-77.4) -
+  rests_on: figure
+  subject:
+    kind: measured_outcome
+    label: Survival labeled overall, cancer-specific death per Methods
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Both receptor groups at 60 months
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    triple_positive_percent: 66.2
+    tp_lower: 51.6
+    tp_upper: 77.4
+    triple_negative_percent: 88
+    tn_lower: 77.4
+    tn_upper: 93.9
+  notes: KM estimates with 95% intervals. No pointwise test or risk table.
+  claim_id: PMC13865811.c11
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: 'Unadjusted Cox regression(TPBC vs TNBC) HR = 2.14(95% CI: 0.98-4.64) 0.055'
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Triple positive
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Survival labeled overall, cancer-specific death per Methods
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.055
+    hazard_ratio: 2.14
+    ci:
+      low: 0.98
+      high: 4.64
+      level: 95
+  notes: Crude Cox with TNBC reference. Global PH test chi-square 2.00, df 1, P=.158. Log-rank crosses .05 while Cox does
+    not.
+  comparison:
+    type: survival
+    comparator:
+      label: Triple negative
+  claim_id: PMC13865811.c12
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Age (Years) 0.96 0.91, 1.02 0.172
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Per year of age
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Survival labeled overall, cancer-specific death per Methods
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.172
+    hazard_ratio: 0.96
+    ci:
+      low: 0.91
+      high: 1.02
+      level: 95
+  notes: 'Adjusted association with only 32 deaths. '
+  comparison:
+    type: survival
+    comparator:
+      label: One year younger
+    adjusted_for:
+    - label: Marital status
+    - label: Stage
+    - label: Menopause
+    - label: Subtype
+    - label: Chemotherapy
+    - label: Targeted therapy
+    - label: Surgery
+    - label: Radiotherapy
+  claim_id: PMC13865811.c13
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Married 0.57 0.14, 2.24 0.418
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Married
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Survival labeled overall, cancer-specific death per Methods
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.418
+    hazard_ratio: 0.57
+    ci:
+      low: 0.14
+      high: 2.24
+      level: 95
+  notes: 'Adjusted association with only 32 deaths. '
+  comparison:
+    type: survival
+    comparator:
+      label: Single
+    adjusted_for:
+    - label: Age
+    - label: Stage
+    - label: Menopause
+    - label: Subtype
+    - label: Chemotherapy
+    - label: Targeted therapy
+    - label: Surgery
+    - label: Radiotherapy
+  claim_id: PMC13865811.c14
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Divorced/Separated 0.60 0.09, 4.10 0.606
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Divorced or separated
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Survival labeled overall, cancer-specific death per Methods
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.606
+    hazard_ratio: 0.6
+    ci:
+      low: 0.09
+      high: 4.1
+      level: 95
+  notes: 'Adjusted association with only 32 deaths. '
+  comparison:
+    type: survival
+    comparator:
+      label: Single
+    adjusted_for:
+    - label: Age
+    - label: Stage
+    - label: Menopause
+    - label: Subtype
+    - label: Chemotherapy
+    - label: Targeted therapy
+    - label: Surgery
+    - label: Radiotherapy
+  claim_id: PMC13865811.c15
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Widowed 0.52 0.04, 6.60 0.617
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Widowed
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Survival labeled overall, cancer-specific death per Methods
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.617
+    hazard_ratio: 0.52
+    ci:
+      low: 0.04
+      high: 6.6
+      level: 95
+  notes: 'Adjusted association with only 32 deaths. '
+  comparison:
+    type: survival
+    comparator:
+      label: Single
+    adjusted_for:
+    - label: Age
+    - label: Stage
+    - label: Menopause
+    - label: Subtype
+    - label: Chemotherapy
+    - label: Targeted therapy
+    - label: Surgery
+    - label: Radiotherapy
+  claim_id: PMC13865811.c16
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: 'Participants diagnosed with stage III/IV disease had a higher hazard of death than those diagnosed with stage
+      I/II disease (HR = 12.67, 95% CI: 2.58-62.29; p = 0.002).'
+  rests_on: both
+  subject:
+    kind: exposure
+    label: Stage III or IV
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: Survival labeled overall, cancer-specific death per Methods
+  direction: decrease
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.002
+    hazard_ratio: 12.67
+    ci:
+      low: 2.58
+      high: 62.29
+      level: 95
+  notes: Adjusted association with only 32 deaths. Abstract HR 11.1 and P<.001 differ.
+  comparison:
+    type: survival
+    comparator:
+      label: Stage I or II
+    adjusted_for:
+    - label: Age
+    - label: Marital status
+    - label: Menopause
+    - label: Subtype
+    - label: Chemotherapy
+    - label: Targeted therapy
+    - label: Surgery
+    - label: Radiotherapy
+  claim_id: PMC13865811.c17
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: 'Menopausal status was also significantly associated with survival (p = 0.022), with pre-menopausal participants
+      showing a lower hazard of death (HR = 0.20, 95% CI: 0.05-0.79) compared to post-menopausal.'
+  rests_on: both
+  subject:
+    kind: exposure
+    label: Premenopausal
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: Survival labeled overall, cancer-specific death per Methods
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.022
+    hazard_ratio: 0.2
+    ci:
+      low: 0.05
+      high: 0.79
+      level: 95
+  notes: Adjusted association with only 32 deaths. Abstract .21, P=.017. Comorbidity and adherence not included.
+  comparison:
+    type: survival
+    comparator:
+      label: Postmenopausal
+    adjusted_for:
+    - label: Age
+    - label: Marital status
+    - label: Stage
+    - label: Subtype
+    - label: Chemotherapy
+    - label: Targeted therapy
+    - label: Surgery
+    - label: Radiotherapy
+  claim_id: PMC13865811.c18
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Triple Positive 1.26 0.21, 7.53 0.801
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Triple positive
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Survival labeled overall, cancer-specific death per Methods
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.801
+    hazard_ratio: 1.26
+    ci:
+      low: 0.21
+      high: 7.53
+      level: 95
+  notes: Adjusted association with only 32 deaths. Very imprecise. Subtype by locoregional therapy interaction remains untested.
+  comparison:
+    type: survival
+    comparator:
+      label: Triple negative
+    adjusted_for:
+    - label: Age
+    - label: Marital status
+    - label: Stage
+    - label: Menopause
+    - label: Chemotherapy
+    - label: Targeted therapy
+    - label: Surgery
+    - label: Radiotherapy
+  claim_id: PMC13865811.c19
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Yes 7.44 0.84, 65.27 0.070
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Received chemotherapy
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Survival labeled overall, cancer-specific death per Methods
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.07
+    hazard_ratio: 7.44
+    ci:
+      low: 0.84
+      high: 65.27
+      level: 95
+  notes: Adjusted association with only 32 deaths. Possible confounding by indication.
+  comparison:
+    type: survival
+    comparator:
+      label: No chemotherapy
+    adjusted_for:
+    - label: Age
+    - label: Marital status
+    - label: Stage
+    - label: Menopause
+    - label: Subtype
+    - label: Targeted therapy
+    - label: Surgery
+    - label: Radiotherapy
+  claim_id: PMC13865811.c20
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Yes 1.97 0.36, 10.78 0.437
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Received targeted therapy
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Survival labeled overall, cancer-specific death per Methods
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.437
+    hazard_ratio: 1.97
+    ci:
+      low: 0.36
+      high: 10.78
+      level: 95
+  notes: Adjusted association with only 32 deaths. Treatment completion uncertain.
+  comparison:
+    type: survival
+    comparator:
+      label: No targeted therapy
+    adjusted_for:
+    - label: Age
+    - label: Marital status
+    - label: Stage
+    - label: Menopause
+    - label: Subtype
+    - label: Chemotherapy
+    - label: Surgery
+    - label: Radiotherapy
+  claim_id: PMC13865811.c21
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: 'Conversely, participants who underwent surgery had a lower hazard of death than those who did not (HR = 0.11,
+      95% CI: 0.04-0.31; p < 0.001).'
+  rests_on: both
+  subject:
+    kind: exposure
+    label: Underwent surgery
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: Survival labeled overall, cancer-specific death per Methods
+  direction: increase
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    hazard_ratio: 0.11
+    ci:
+      low: 0.04
+      high: 0.31
+      level: 95
+  notes: Adjusted association with only 32 deaths. Abstract and discussion give .09. Selection and timing can confound.
+  comparison:
+    type: survival
+    comparator:
+      label: No surgery
+    adjusted_for:
+    - label: Age
+    - label: Marital status
+    - label: Stage
+    - label: Menopause
+    - label: Subtype
+    - label: Chemotherapy
+    - label: Targeted therapy
+    - label: Radiotherapy
+  claim_id: PMC13865811.c22
+  context_id: ctx1
+- backed_by:
+  - e3
+  locator:
+    section: Results
+    figure_or_table: Table 4
+    quote: Yes 0.81 0.29, 2.28 0.697
+  rests_on: figure
+  subject:
+    kind: exposure
+    label: Received radiotherapy
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Survival labeled overall, cancer-specific death per Methods
+  direction: 'null'
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  reported_stats:
+    p_value: 0.697
+    hazard_ratio: 0.81
+    ci:
+      low: 0.29
+      high: 2.28
+      level: 95
+  notes: 'Adjusted association with only 32 deaths. '
+  comparison:
+    type: survival
+    comparator:
+      label: No radiotherapy
+    adjusted_for:
+    - label: Age
+    - label: Marital status
+    - label: Stage
+    - label: Menopause
+    - label: Subtype
+    - label: Chemotherapy
+    - label: Targeted therapy
+    - label: Surgery
+  claim_id: PMC13865811.c23
+  context_id: ctx1
+- backed_by:
+  - e2
+  locator:
+    section: Abstract
+    quote: Overall survival exceeded 75% at 2,000 days of follow-up.
+  rests_on: text
+  subject:
+    kind: measured_outcome
+    label: Survival labeled overall, cancer-specific death per Methods
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Eligible women
+  direction: present
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  reported_stats:
+    days: 2000
+    survival_percent_above: 75
+  notes: Abstract only. Follow-up may extend beyond the treatment window, cutoff and risk set unclear.
+  claim_id: PMC13865811.c24
+  context_id: ctx1
+discrepancies:
+- discrepancy_id: PMC13865811.d01
+  kind: within_paper
+  statements:
+  - locator:
+      section: Results
+    quote: Slightly more than half of the participants were diagnosed at early stages (I & II) of the disease, 93 (55.1%).
+  - locator:
+      section: Results
+      figure_or_table: Table 2
+    quote: Stage I & II 93 (55.4) Stage III & IV 75 (44.6)
+  claim_ids:
+  - PMC13865811.c01
+- discrepancy_id: PMC13865811.d02
+  kind: within_paper
+  statements:
+  - locator:
+      section: Methods
+    quote: Survival time was measured from the date of breast cancer diagnosis to cancer-specific death or censoring. Cox
+      proportional hazard regression was used to assess factors associated with breast cause-specific mortality.
+  - locator:
+      section: Results
+      figure_or_table: Table 3
+    quote: Kaplan-Meier analysis demonstrated a difference in overall survival between the groups (log-rank test, χ² = 3.90,
+      p = 0.048), with higher estimated survival among TNBC patients in this cohort.
+  claim_ids:
+  - PMC13865811.c06
+- discrepancy_id: PMC13865811.d03
+  kind: within_paper
+  statements:
+  - locator:
+      section: Abstract
+    quote: 'Advanced stage at diagnosis was strongly associated with increased mortality (HR = 11.1, 95% CI: 2.39-51.3; p<0.001).'
+  - locator:
+      section: Results
+      figure_or_table: Table 4
+    quote: 'Participants diagnosed with stage III/IV disease had a higher hazard of death than those diagnosed with stage
+      I/II disease (HR = 12.67, 95% CI: 2.58-62.29; p = 0.002).'
+  claim_ids:
+  - PMC13865811.c17
+- discrepancy_id: PMC13865811.d04
+  kind: within_paper
+  statements:
+  - locator:
+      section: Abstract
+    quote: 'Premenopausal status was also independently associated with better survival outcomes (HR = 0.21; 95% CI: 0.06-0.77;
+      p = 0.017).'
+  - locator:
+      section: Results
+      figure_or_table: Table 4
+    quote: 'Menopausal status was also significantly associated with survival (p = 0.022), with pre-menopausal participants
+      showing a lower hazard of death (HR = 0.20, 95% CI: 0.05-0.79) compared to post-menopausal.'
+  claim_ids:
+  - PMC13865811.c18
+- discrepancy_id: PMC13865811.d05
+  kind: within_paper
+  statements:
+  - locator:
+      section: Abstract
+    quote: 'Conversely, undergoing surgical management was significantly associated with improved survival (HR = 0.09; 95%
+      CI: 0.03-0.26; p < 0.001).'
+  - locator:
+      section: Results
+      figure_or_table: Table 4
+    quote: 'Conversely, participants who underwent surgery had a lower hazard of death than those who did not (HR = 0.11,
+      95% CI: 0.04-0.31; p < 0.001).'
+  claim_ids:
+  - PMC13865811.c22
