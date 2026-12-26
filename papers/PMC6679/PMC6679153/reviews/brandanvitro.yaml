@@ -1,0 +1,84 @@
+schema_version: review-0.1
+paper_id: PMC6679153
+claims_sha256: 06c37e26a6873b96abf6232c055acbff79d85f6cac1570dc9aa08e4356fabae7
+claims_content_sha256: 372b7bdeb2f8525c4d67884dbe920b66ba97affb47201631e3c3aa1e6448e63e
+experiments_sha256: e49a5ea3b5d78fa36a232d0cc2a57bc93a038f79e8e1bd0d01d4caa640a6b54d
+provenance:
+  reviewer: brandanVitro
+  reviewer_id: 207126911
+  model: gpt-6.3-astra
+  reviewed_at: '2026-12-26'
+verdicts:
+- claim_id: PMC6679153.c56
+  verdict: different_form
+  where: Results 2.3 and Figure 5f
+  quote: CRC cell invasion was not further reduced by combined WNT11 gene silencing and Wnt-11 antibody treatment
+    (Figure 5f,g), consistent with the antibodies being specific for Wnt-11.
+  note: No additional reduction is described. The plotted nonsignificant brackets compare knockdown with control
+    under each antibody. They do not directly test antibody addition against knockdown alone.
+- claim_id: PMC6679153.c20
+  verdict: agrees
+  where: Table 2, GSE44076 Pearson correlation
+  quote: WNT11/FZD6 0.311, 0.17 0.00181, 0.00093
+- claim_id: PMC6679153.c53
+  verdict: different_form
+  where: Results 2.3 and Figure 5c
+  quote: In order to determine if Wnt secretion is required for CRC cell invasion, invasion assays were carried
+    out using LoVo cells treated with the porcupine inhibitor Wnt-C59, or carrier (DMSO) as a control. The results
+    indicated that Wnt-C59 reduced LoVo cell invasion by 20% (Figure 5c), with similar results observed in COLO
+    205 cells (Figure S9), suggesting that Wnt secretion is required, to some extent, for CRC cell invasion.
+  note: The direction and magnitude match. Figure 5c also marks P below 0.05 versus vehicle. The secondary cell
+    line is supported in the text, but the supplied archive lacks Figure S9.
+- claim_id: PMC6679153.c15
+  verdict: different_form
+  where: Results 2.1, Table 2
+  quote: To identify potential Wnt-11 receptors in colorectal cancer, we examined Wnt receptor expression in the
+    GSE44076 cohort. We found increased expression of FZD6, FZD7, RYK, and PTK7 in tumors, as well as a highly significant
+    increase in FZD7 in tumor-adjacent cells (Table 2 and Figure S1b).
+  note: Increase applies to the healthy colon comparison in GSE44076, for which Table 2 gives P = 2.7 × 10⁻⁹. The
+    separate GEPIA analysis reports a reduction.
+- claim_id: PMC6679153.c26
+  verdict: agrees
+  where: Results 2.1 and Figure 1d
+  quote: We noted trends in the TGCA dataset associating increased WNT11, FZD6, and PTK7 with lower disease-free
+    survival (Figure S3). Further analysis of patient survival data from two patient cohorts (GSE24551 [21] and
+    GSE30378 [22]) found trends for association of high WNT11 expression with reduced patient survival (Figure 1d
+    and Figure S4).
+  note: Trend only. The plotted log-rank P values are 0.087 and 0.063.
+- claim_id: PMC6679153.c19
+  verdict: agrees
+  where: Table 2, first comparison, adjacent versus normal
+  quote: WNT11 0.12 8.9 × 10−11, 1.21 × 10−14
+- claim_id: PMC6679153.c64
+  verdict: different_form
+  where: Results 2.3 and Figure 5h
+  quote: Wnt-11 inhibited β-catenin/Tcf-dependent activity both in HCT116 cells (TOP/FOP ratio 10.2 reduced to 2.6)
+    and, to a lesser extent, in HT29 cells (TOP/FOP ratio of 2.6 reduced to 1.6) (Figure 5h).
+  note: HT29 reporter ratios agree. The panel also marks P below 0.05 versus vector.
+- claim_id: PMC6679153.c66
+  verdict: conflicts
+  where: Results 2.1, Table 2
+  quote: To identify potential Wnt-11 receptors in colorectal cancer, we examined Wnt receptor expression in the
+    GSE44076 cohort. We found increased expression of FZD6, FZD7, RYK, and PTK7 in tumors, as well as a highly significant
+    increase in FZD7 in tumor-adjacent cells (Table 2 and Figure S1b).
+  note: The tumor comparison reports increased PTK7. The direction in the assigned claim is reversed.
+- claim_id: PMC6679153.c23
+  verdict: different_form
+  where: Results 2.1 and Table 2
+  quote: Correlation analysis found WNT11 expression was correlated with FZD6, RYK, and PTK7 expression in tumors
+    and with FZD7 expression both in normal mucosae and tumors (Table 2 and Figure S2). Correlations were also observed
+    in the TGCA dataset, analyzed using GEPIA (Table 2).
+  note: Positive correlations are recoverable from the separate lines of Table 2 in the article archive, r = 0.283
+    and 0.27. Both have reported P values below 0.05.
+- claim_id: PMC6679153.c25
+  verdict: agrees
+  where: Results 2.1 and Figure 1e
+  quote: Importantly, stratification for high expression of WNT11, FZD6, and RYK (GSE24551) or PTK7 (GSE30378) found
+    significant associations with reduced patient survival (Figure 1e).
+  note: The association is supported. Figure 1e labels the RYK combination GSE30378 with log-rank P = 0.008, whereas
+    the prose assigns it to GSE24551.
+- claim_id: PMC6679153.c29
+  verdict: agrees
+  where: Results 2.2 and Figure 2a
+  quote: Wnt-11 was expressed at a low level in areas of normal colon, apart from high expression in a small number
+    of cells that appeared to reside at the base of crypts (Figure 2a).
